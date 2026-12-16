@@ -1195,6 +1195,85 @@
 - **[DWG 与 DXF 导出配置、AI 比例和 SVG 输出](./skills/3d/rhino/zh-CN/vector-export/SKILL.md)** — 传递平面 CAD 曲线或定比矢量图，避免重复套用出图比例。
 - **[工作视窗目标点、旋转与已命名视图](./skills/3d/rhino/zh-CN/viewport-navigation/SKILL.md)** — 调整视图旋转中心，用已命名视图恢复摄影机位置。
 
+### [Unity Editor](./skills/3d/unity/zh-CN/INDEX.md)
+
+- **[自适应探针体积、间距与烘焙集](./skills/3d/unity/zh-CN/adaptive-probe-volumes/SKILL.md)** — 布置自适应辐照度采样，调整疏密区域并联合烘焙多场景。
+- **[Addressables 分组、资源包打包与配置文件](./skills/3d/unity/zh-CN/addressables-groups/SKILL.md)** — 控制资源如何合包，按配置解析本地或远程构建与加载路径。
+- **[动画曲线、断开切线与过冲](./skills/3d/unity/zh-CN/animation-curves/SKILL.md)** — 从斜率读取速度，分别控制关键帧的入射与离开速率。
+- **[动画窗口关键帧表（Dopesheet）录制与关键帧时序](./skills/3d/unity/zh-CN/animation-dopesheet/SKILL.md)** — 录制属性变化、同步移动多轨关键帧或拉伸时间范围，保留数值。
+- **[动画器层权重、Avatar 遮罩与 IK 通道](./skills/3d/unity/zh-CN/animator-layers/SKILL.md)** — 将动作限制到指定骨骼，区分替换姿势和叠加增量。
+- **[动画器过渡条件、退出时间与中断](./skills/3d/unity/zh-CN/animator-transitions/SKILL.md)** — 以归一化时间限制过渡，决定哪些竞争过渡可以打断混合。
+- **[混合树阈值与二维运动分布](./skills/3d/unity/zh-CN/blend-trees/SKILL.md)** — 将运动分布在数轴或双参数平面，预览插值权重。
+- **[Unity 6 构建配置文件、场景顺序与覆盖](./skills/3d/unity/zh-CN/build-profiles/SKILL.md)** — 分离目标配置、覆盖共享场景列表并确认构建的启动场景。
+- **[基础与叠加摄像机堆叠及深度](./skills/3d/unity/zh-CN/camera-stacking/SKILL.md)** — 排列摄像机输出、划分可见层，决定叠加摄像机是否继承深度。
+- **[画布渲染模式与屏幕尺寸匹配](./skills/3d/unity/zh-CN/canvas-scaling/SKILL.md)** — 选择屏幕或世界空间渲染，预测参考像素在不同比例屏幕上的缩放。
+- **[Cinemachine Brain 优先级、混合与时间轴镜头](./skills/3d/unity/zh-CN/cinemachine-blends/SKILL.md)** — 通过通道与优先级选择活动摄像机，或在 Timeline 中明确指定镜头时长。
+- **[Cinemachine 3 跟踪、构图与噪波](./skills/3d/unity/zh-CN/cinemachine-tracking/SKILL.md)** — 将旧版虚拟摄像机控制对应到第三版的位置、旋转与噪波组件。
+- **[导入剪辑区间、循环与根运动](./skills/3d/unity/zh-CN/clip-root-motion/SKILL.md)** — 切分导入动作，决定哪些位移保持在姿势中、哪些驱动场景变换。
+- **[物理层碰撞矩阵与碰撞体覆盖](./skills/3d/unity/zh-CN/collision-layers/SKILL.md)** — 全局筛选三维接触组合，再检查碰撞体特例与触发器行为。
+- **[CPU 时间轴、层级视图与分配调用栈](./skills/3d/unity/zh-CN/cpu-profiler/SKILL.md)** — 按时间查看并行采样，再定位总耗时、自身耗时与内存分配。
+- **[贴花渲染器功能与投影器边界](./skills/3d/unity/zh-CN/decal-projection/SKILL.md)** — 确定贴花投射范围，区分投影器尺寸与纹理裁剪。
+- **[脚本执行顺序优先级与事件阶段](./skills/3d/unity/zh-CN/execution-order/SKILL.md)** — 在各事件阶段排列已有组件类型，理解同优先级下的顺序限制。
+- **[帧调试器逐步绘制与 SRP 批次中断](./skills/3d/unity/zh-CN/frame-debugger/SKILL.md)** — 查找改变渲染目标的绘制事件，读取相邻 SRP 批次断开的原因。
+- **[GPU 用时与渲染模块计数器](./skills/3d/unity/zh-CN/gpu-rendering/SKILL.md)** — 结合图形 API 支持情况，对照 GPU 耗时、几何量与状态切换。
+- **[绝对网格对齐与增量变换](./skills/3d/unity/zh-CN/grid-increments/SKILL.md)** — 按步长保留初始偏移，或沿指定世界轴消除偏移。
+- **[人形 Avatar 映射与动画重定向](./skills/3d/unity/zh-CN/humanoid-retarget/SKILL.md)** — 用统一姿势校验不同骨架，在不同比例的模型间复用动画控制器。
+- **[预设排除项与导入器默认筛选](./skills/3d/unity/zh-CN/import-presets/SKILL.md)** — 保存部分导入设置，依次叠加通用默认值与路径专用预设。
+- **[输入动作资源、组合绑定与控制方案](./skills/3d/unity/zh-CN/input-actions/SKILL.md)** — 按上下文组织输入，组合方向键并按设备方案筛选绑定。
+- **[检视面板数值表达式与多选线性分布](./skills/3d/unity/zh-CN/inspector-expressions/SKILL.md)** — 在数值字段中为不同值批量加偏移，等距分配坐标或逐对象随机取值。
+- **[选择回看、检视面板锁定与调试模式](./skills/3d/unity/zh-CN/inspector-selection/SKILL.md)** — 保留先前选项并排比较，查看普通检视面板隐藏的序列化字段。
+- **[铰链锚点、角度限制与可配置关节](./skills/3d/unity/zh-CN/joint-constraints/SKILL.md)** — 对齐两个刚体坐标系，限制旋转弧段并区分约束与驱动。
+- **[布局组、弹性尺寸与内容大小适配器](./skills/3d/unity/zh-CN/layout-sizing/SKILL.md)** — 按顺序分配可用空间，解决矩形变换同轴多重驱动。
+- **[光照浏览器与混合光照模式](./skills/3d/unity/zh-CN/light-modes/SKILL.md)** — 比较各烘焙模式下的直接光、间接反弹与静态阴影。
+- **[光照探针组布置与插值](./skills/3d/unity/zh-CN/light-probe-groups/SKILL.md)** — 用三维探针包围移动接收物，并稳定采样位置。
+- **[光照贴图采样、过滤与曝光预览](./skills/3d/unity/zh-CN/lightmap-filtering/SKILL.md)** — 先判断直接光、间接光与环境光遮蔽的噪点来源，再平滑烘焙结果。
+- **[材质变体继承与属性锁定](./skills/3d/unity/zh-CN/material-variants/SKILL.md)** — 传播共享材质值，同时限制后代变体对特定属性的修改。
+- **[内存分析器快照对比与引用追踪](./skills/3d/unity/zh-CN/memory-snapshots/SKILL.md)** — 对比同等播放器状态下的对象留存数量和大小，追踪引用归属。
+- **[FBX 材质重映射与光照贴图 UV 图表](./skills/3d/unity/zh-CN/model-materials-uv/SKILL.md)** — 分离内嵌资源，为烘焙生成有间距且互不重叠的 UV。
+- **[FBX 比例、骨架类型与 Avatar 来源](./skills/3d/unity/zh-CN/model-rig-import/SKILL.md)** — 先处理源单位和根节点，再决定模型间如何共用动画。
+- **[叠加加载、活动场景与联合烘焙](./skills/3d/unity/zh-CN/multi-scene/SKILL.md)** — 指定新根对象的归属，单独保存场景，区分卸载与移除。
+- **[导航区域成本、链接与障碍物雕刻](./skills/3d/unity/zh-CN/navmesh-areas/SKILL.md)** — 区分路径偏好与禁行区域，以及局部避障与路径重算。
+- **[导航网格表面收集范围与代理净空](./skills/3d/unity/zh-CN/navmesh-surface/SKILL.md)** — 按代理类型烘焙通行净空，限定各表面收集的几何体。
+- **[遮挡剔除烘焙单元与可视化](./skills/3d/unity/zh-CN/occlusion-bake/SKILL.md)** — 区分遮挡物与被遮挡物，保留小开口并从摄像机单元检查可见性。
+- **[包管理器注册表、Git 与本地来源](./skills/3d/unity/zh-CN/package-sources/SKILL.md)** — 按命名空间解析包、固定 Git 修订版本或引用本地包清单。
+- **[粒子发射、生命周期曲线与子发射器](./skills/3d/unity/zh-CN/particle-modules/SKILL.md)** — 估算存活粒子数，按归一化年龄控制大小并串联事件爆发。
+- **[物理材质摩擦、弹性与合并规则](./skills/3d/unity/zh-CN/physics-materials/SKILL.md)** — 根据两个接触碰撞体的物理材质推算摩擦与反弹系数。
+- **[播放模式的域与场景重新加载](./skills/3d/unity/zh-CN/play-mode-reload/SKILL.md)** — 比较反复进入播放模式时的启动耗时与状态重置范围。
+- **[播放器设置、IL2CPP 与托管代码剥离](./skills/3d/unity/zh-CN/player-backend/SKILL.md)** — 选择目标后端，分清链接器剥离强度与原生构建配置。
+- **[预制件模式的单独编辑与上下文编辑](./skills/3d/unity/zh-CN/prefab-mode/SKILL.md)** — 对照周围环境编辑预制件资源，预览实例差异。
+- **[应用与还原预制件实例覆盖](./skills/3d/unity/zh-CN/prefab-overrides/SKILL.md)** — 追踪改动字段对应的资源，选择属性、组件或整个实例作为操作范围。
+- **[嵌套预制件与变体的解压缩层级](./skills/3d/unity/zh-CN/prefab-unpack/SKILL.md)** — 解除外层实例关联、保留变体基础链接，或一次移除所有嵌套预制件连接。
+- **[性能分析器目标、编辑器开销与深度分析](./skills/3d/unity/zh-CN/profiler-capture/SKILL.md)** — 采集有代表性的播放器帧，分辨编辑器与分析工具自身的开销。
+- **[渐进 GPU 烘焙与纹素密度](./skills/3d/unity/zh-CN/progressive-lightmaps/SKILL.md)** — 按渲染器分配光照贴图面积，区分图集容量问题与采样噪点。
+- **[平台质量级别默认值与图形设置](./skills/3d/unity/zh-CN/quality-levels/SKILL.md)** — 选择随包发布的质量级别，设置平台启动默认值并追踪继承的渲染设置。
+- **[矩形变换锚点、拉伸与轴心预设](./skills/3d/unity/zh-CN/rect-anchors/SKILL.md)** — 读懂归一化锚点跨度、像素偏移与预设组合键。
+- **[反射探针捕捉、影响范围与盒投影](./skills/3d/unity/zh-CN/reflection-probes/SKILL.md)** — 分开控制立方体贴图视点与影响盒，并分摊实时更新成本。
+- **[Render Objects 通道筛选与深度覆盖](./skills/3d/unity/zh-CN/render-objects/SKILL.md)** — 安排额外绘制，按需保留原材质属性并利用现有深度筛选像素。
+- **[URP 渲染调试器视图与游戏统计](./skills/3d/unity/zh-CN/rendering-debugger/SKILL.md)** — 单独检查过度绘制、材质通道和光照贡献，同时查看帧计数器。
+- **[URP 渲染层与自定义投影层](./skills/3d/unity/zh-CN/rendering-layers/SKILL.md)** — 独立于摄像机可见性分配光照与贴花，分别指定受光物和投影物。
+- **[刚体插值、碰撞检测模式与复合形状](./skills/3d/unity/zh-CN/rigidbody-colliders/SKILL.md)** — 确定运动控制方式，用多个简单形状组成刚体并减少穿透。
+- **[Scene 视图聚焦、环绕与飞越](./skills/3d/unity/zh-CN/scene-navigation/SKILL.md)** — 指定环绕中心、跟随移动对象并调节飞越速度，保持场景摄像机的变换不变。
+- **[Search 搜索提供程序、筛选与保存查询](./skills/3d/unity/zh-CN/search-providers/SKILL.md)** — 限定场景、项目资源或菜单命令的搜索范围，并复用查询表达式。
+- **[Shader Graph 黑板属性与子图](./skills/3d/unity/zh-CN/shader-properties/SKILL.md)** — 公开材质输入，将重复节点链转换成带类型端口的可复用子图。
+- **[Shader Graph 透明混合、透明裁剪与深度写入](./skills/3d/unity/zh-CN/shader-surface/SKILL.md)** — 区分片元丢弃与透明混合，控制保留像素对后续绘制的影响。
+- **[精灵编辑器边框与九宫格缩放](./skills/3d/unity/zh-CN/sprite-nine-slice/SKILL.md)** — 固定四角，分别拉伸或平铺边缘与中心区域。
+- **[屏幕空间环境光遮蔽的输入、半径与采样成本](./skills/3d/unity/zh-CN/ssao/SKILL.md)** — 选择法线来源，平衡接触细节、分辨率、采样与模糊成本。
+- **[动画器子状态机与进出路径](./skills/3d/unity/zh-CN/sub-state-machines/SKILL.md)** — 将状态分组，保留条件入口与父级退出路径。
+- **[纹理色彩空间、透明通道与多级渐远纹理](./skills/3d/unity/zh-CN/texture-color-mips/SKILL.md)** — 保留线性遮罩数值，减少透明边缘杂色并控制远处采样。
+- **[平台纹理覆盖、ASTC 块、BC7 与 Crunch](./skills/3d/unity/zh-CN/texture-platforms/SKILL.md)** — 区分显存块预算与下载压缩，按平台选择纹理尺寸。
+- **[Timeline 绑定、激活轨道与控制轨道](./skills/3d/unity/zh-CN/timeline-bindings/SKILL.md)** — 区分可复用的轨道时序和场景绑定，分别控制激活区间与嵌套播放。
+- **[Timeline 轨道偏移、剪辑匹配与外推](./skills/3d/unity/zh-CN/timeline-offsets/SKILL.md)** — 对齐剪辑切点的根节点轨迹，指定空隙中的动画来源。
+- **[信号轨道、发射标记与接收器响应](./skills/3d/unity/zh-CN/timeline-signals/SKILL.md)** — 将时间标记连接到检视面板事件，控制跳播和循环时的发送。
+- **[工具覆盖层、轴心位置与控制柄坐标系](./skills/3d/unity/zh-CN/transform-overlays/SKILL.md)** — 分别控制多选旋转中心和操纵轴方向。
+- **[UI Builder 层级、UXML 与可复用 USS 类](./skills/3d/unity/zh-CN/ui-builder-styles/SKILL.md)** — 分离文档结构与共享样式，排查类选择器被内联值覆盖的问题。
+- **[UI Toolkit 弹性布局轴向、增长与绝对边距](./skills/3d/unity/zh-CN/ui-flex-layout/SKILL.md)** — 沿行列分配剩余空间，让覆盖元素脱离常规布局。
+- **[URP 资源、渲染器列表与摄像机覆盖](./skills/3d/unity/zh-CN/urp-renderer-assets/SKILL.md)** — 从项目默认渲染管线追踪到单台摄像机使用的渲染器。
+- **[预制件变体与嵌套资源归属](./skills/3d/unity/zh-CN/variants-nesting/SKILL.md)** — 区分继承属性与子资源链接，将覆盖写入正确层级。
+- **[顶点对齐与碰撞体表面对齐](./skills/3d/unity/zh-CN/vertex-surface-snap/SKILL.md)** — 使用网格顶点作为临时拖动点，或将控制柄投到碰撞体表面。
+- **[视觉效果图上下文、容量与边界](./skills/3d/unity/zh-CN/vfx-contexts/SKILL.md)** — 沿 GPU 上下文追踪粒子数据，排查边界过小导致的剔除。
+- **[场景可见性、隔离与拾取锁定](./skills/3d/unity/zh-CN/visibility-picking/SKILL.md)** — 隐藏层级分支、防止误选可见几何体，并穿透重叠网格选择对象。
+- **[URP 全局与局部体积混合](./skills/3d/unity/zh-CN/volume-blending/SKILL.md)** — 按摄像机遮罩、距离、权重和优先级解析后期处理覆盖。
+
 ## 音频与音乐制作 (`audio`)
 
 ### [Ableton Live](./skills/audio/ableton-live/zh-CN/INDEX.md)

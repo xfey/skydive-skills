@@ -1,0 +1,177 @@
+{
+  "id": "unity",
+  "name": "Unity Editor",
+  "shortName": "Unity",
+  "category": "3d",
+  "aliases": [
+    "Unity",
+    "Unity 6",
+    "Unity3D",
+    "Unity 编辑器",
+    "URP",
+    "Shader Graph",
+    "Cinemachine",
+    "Timeline",
+    "Unity 引擎"
+  ],
+  "description": {
+    "en": "Unity 6 Editor reference for scene authoring, rendering, animation, UI, simulation, profiling and builds.",
+    "zh-CN": "Unity 6 编辑器功能参考，涵盖场景搭建、渲染、动画、界面、物理模拟、性能分析与构建。"
+  },
+  "website": "https://unity.com/products/unity-engine",
+  "os": [
+    "macos",
+    "windows"
+  ],
+  "brandColor": "#242C37",
+  "sections": [
+    {
+      "id": "scene",
+      "title": {
+        "en": "Scene",
+        "zh-CN": "场景"
+      },
+      "skills": [
+        "scene-navigation",
+        "transform-overlays",
+        "vertex-surface-snap",
+        "grid-increments",
+        "search-providers",
+        "visibility-picking",
+        "inspector-selection",
+        "inspector-expressions",
+        "multi-scene",
+        "play-mode-reload"
+      ]
+    },
+    {
+      "id": "assets",
+      "title": {
+        "en": "Assets",
+        "zh-CN": "资源"
+      },
+      "skills": [
+        "prefab-mode",
+        "prefab-overrides",
+        "variants-nesting",
+        "prefab-unpack",
+        "import-presets",
+        "model-rig-import",
+        "model-materials-uv",
+        "texture-color-mips",
+        "texture-platforms",
+        "sprite-nine-slice",
+        "addressables-groups",
+        "package-sources"
+      ]
+    },
+    {
+      "id": "rendering",
+      "title": {
+        "en": "URP & FX",
+        "zh-CN": "渲染特效"
+      },
+      "skills": [
+        "urp-renderer-assets",
+        "render-objects",
+        "decal-projection",
+        "ssao",
+        "volume-blending",
+        "camera-stacking",
+        "shader-properties",
+        "shader-surface",
+        "material-variants",
+        "particle-modules",
+        "vfx-contexts"
+      ]
+    },
+    {
+      "id": "lighting",
+      "title": {
+        "en": "Lighting",
+        "zh-CN": "光照"
+      },
+      "skills": [
+        "light-modes",
+        "progressive-lightmaps",
+        "lightmap-filtering",
+        "adaptive-probe-volumes",
+        "light-probe-groups",
+        "reflection-probes",
+        "rendering-layers",
+        "occlusion-bake"
+      ]
+    },
+    {
+      "id": "animation",
+      "title": {
+        "en": "Animation",
+        "zh-CN": "动画"
+      },
+      "skills": [
+        "animation-dopesheet",
+        "animation-curves",
+        "clip-root-motion",
+        "humanoid-retarget",
+        "animator-transitions",
+        "sub-state-machines",
+        "blend-trees",
+        "animator-layers"
+      ]
+    },
+    {
+      "id": "cinematics",
+      "title": {
+        "en": "Cinematics",
+        "zh-CN": "过场"
+      },
+      "skills": [
+        "timeline-bindings",
+        "timeline-offsets",
+        "timeline-signals",
+        "cinemachine-tracking",
+        "cinemachine-blends"
+      ]
+    },
+    {
+      "id": "interaction",
+      "title": {
+        "en": "UI & Physics",
+        "zh-CN": "界面物理"
+      },
+      "skills": [
+        "canvas-scaling",
+        "rect-anchors",
+        "layout-sizing",
+        "ui-builder-styles",
+        "ui-flex-layout",
+        "collision-layers",
+        "rigidbody-colliders",
+        "physics-materials",
+        "joint-constraints",
+        "navmesh-surface",
+        "navmesh-areas"
+      ]
+    },
+    {
+      "id": "delivery",
+      "title": {
+        "en": "Profile & Build",
+        "zh-CN": "分析构建"
+      },
+      "skills": [
+        "profiler-capture",
+        "cpu-profiler",
+        "gpu-rendering",
+        "frame-debugger",
+        "rendering-debugger",
+        "memory-snapshots",
+        "input-actions",
+        "quality-levels",
+        "execution-order",
+        "build-profiles",
+        "player-backend"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 286" lang="zh-CN" role="img" aria-labelledby="title" font-family="Inter, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">Shader Graph 透明混合、透明裁剪与深度写入 · Alpha 连续遮罩 · Clip ≥ 0.5 二值覆盖 · Z Write 记录深度</title>
+<rect width="960" height="286" rx="21" fill="#101a28"/>
+<path d="M28 25v21" stroke="#6ee5cb" stroke-width="6"/>
+<text x="47" y="44" text-anchor="start" font-weight="600" font-size="27" data-width="873" fill="#f1f6ff">Shader Graph 透明混合、透明裁剪与深度写入</text>
+<rect x="23" y="68" width="286" height="197" rx="13" fill="#1a2a40"/>
+<g transform="translate(46 84)"><path d="M24 5V79H221M24 42H221M120 6V79" stroke="#58718c" stroke-width="1.5" fill="none" opacity="1"/><path d="M26 76Q146 76 214 9" stroke="#77c4ff" stroke-width="4" fill="none" opacity="1"/><circle cx="26" cy="76" r="5" fill="#77c4ff"/><circle cx="214" cy="9" r="5" fill="#77c4ff"/></g>
+<text x="166" y="208" text-anchor="middle" font-weight="600" font-size="25" data-width="261" fill="#77c4ff">Alpha</text>
+<text x="166" y="242" text-anchor="middle" font-weight="600" font-size="22" data-width="261" fill="#d6e2f4">连续遮罩</text>
+<rect x="337" y="68" width="286" height="197" rx="13" fill="#1a2a40"/>
+<g transform="translate(360 84)"><path d="M24 5V79H221M24 42H221M120 6V79" stroke="#58718c" stroke-width="1.5" fill="none" opacity="1"/><path d="M26 76H120V9H214" stroke="#6ee5cb" stroke-width="4" fill="none" opacity="1"/><circle cx="26" cy="76" r="5" fill="#6ee5cb"/><circle cx="214" cy="9" r="5" fill="#6ee5cb"/></g>
+<text x="480" y="208" text-anchor="middle" font-weight="600" font-size="25" data-width="261" fill="#6ee5cb">Clip ≥ 0.5</text>
+<text x="480" y="242" text-anchor="middle" font-weight="600" font-size="22" data-width="261" fill="#d6e2f4">二值覆盖</text>
+<rect x="651" y="68" width="286" height="197" rx="13" fill="#1a2a40"/>
+<g transform="translate(674 84)"><path d="M30 43H204" stroke="#58718c" stroke-width="3" fill="none" opacity="1"/><rect x="89" y="8" width="14" height="70" rx="3" fill="#dae7fb" fill-opacity="0.75" stroke="#dae7fb" stroke-width="2"/><rect x="160" y="16" width="28" height="54" rx="3" fill="#ffc288" fill-opacity="0.55" stroke="#ffc288" stroke-width="2"/><path d="M37 29l24 14-24 14z" stroke="#ffc288" stroke-width="3" fill="none" opacity="1"/></g>
+<text x="794" y="208" text-anchor="middle" font-weight="600" font-size="25" data-width="261" fill="#ffc288">Z Write</text>
+<text x="794" y="242" text-anchor="middle" font-weight="600" font-size="22" data-width="261" fill="#d6e2f4">记录深度</text>
+</svg>
