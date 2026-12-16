@@ -1,0 +1,159 @@
+{
+  "id": "reaper",
+  "name": "REAPER",
+  "shortName": "REAPER",
+  "category": "audio",
+  "aliases": [
+    "Cockos REAPER",
+    "REAPER DAW",
+    "Reaper 7",
+    "REAPER 音频工作站"
+  ],
+  "description": {
+    "en": "Record and comp takes, edit audio and MIDI, route multichannel FX and render mixes or stems.",
+    "zh-CN": "录制与选编多个版本，剪辑音频与 MIDI，搭建多通道效果路由，渲染混音和分轨。"
+  },
+  "website": "https://www.reaper.fm/",
+  "os": [
+    "macos",
+    "windows",
+    "linux"
+  ],
+  "brandColor": "#49B59D",
+  "sections": [
+    {
+      "id": "recording",
+      "title": {
+        "en": "Recording",
+        "zh-CN": "录音"
+      },
+      "skills": [
+        "universal-tracks",
+        "tempo-timebase",
+        "input-monitoring",
+        "punch-recording",
+        "takes",
+        "fixed-lanes",
+        "swipe-comping"
+      ]
+    },
+    {
+      "id": "routing",
+      "title": {
+        "en": "Routing",
+        "zh-CN": "路由"
+      },
+      "skills": [
+        "folder-tracks",
+        "sends-receives",
+        "routing-matrix",
+        "track-wiring",
+        "pin-connector",
+        "sidechain",
+        "track-groups"
+      ]
+    },
+    {
+      "id": "editing",
+      "title": {
+        "en": "Editing",
+        "zh-CN": "剪辑"
+      },
+      "skills": [
+        "item-properties",
+        "snap-offset",
+        "ripple-editing",
+        "razor-edits",
+        "track-edit-groups",
+        "crossfades",
+        "stretch-markers",
+        "dynamic-split",
+        "take-fx",
+        "spectral-edits"
+      ]
+    },
+    {
+      "id": "midi",
+      "title": {
+        "en": "MIDI",
+        "zh-CN": "音序"
+      },
+      "skills": [
+        "midi-editor",
+        "multi-item-midi",
+        "cc-velocity",
+        "quantize-humanize",
+        "midi-recording",
+        "step-input",
+        "pooled-midi",
+        "midi-routing",
+        "multi-output-instruments"
+      ]
+    },
+    {
+      "id": "automation",
+      "title": {
+        "en": "Automation",
+        "zh-CN": "自动化"
+      },
+      "skills": [
+        "track-envelopes",
+        "automation-modes",
+        "latch-preview",
+        "automation-items",
+        "audio-modulation",
+        "parameter-links"
+      ]
+    },
+    {
+      "id": "fx",
+      "title": {
+        "en": "FX",
+        "zh-CN": "效果"
+      },
+      "skills": [
+        "fx-browser",
+        "parallel-fx",
+        "fx-containers",
+        "oversampling",
+        "freeze-render",
+        "performance-meter",
+        "monitoring-fx"
+      ]
+    },
+    {
+      "id": "workspace",
+      "title": {
+        "en": "Workspace",
+        "zh-CN": "工作区"
+      },
+      "skills": [
+        "action-list",
+        "custom-actions",
+        "mouse-modifiers",
+        "screensets",
+        "media-explorer",
+        "templates",
+        "subprojects"
+      ]
+    },
+    {
+      "id": "delivery",
+      "title": {
+        "en": "Delivery",
+        "zh-CN": "交付"
+      },
+      "skills": [
+        "markers-regions",
+        "render-sources",
+        "region-render-matrix",
+        "dry-run",
+        "loudness-normalization",
+        "render-queue",
+        "batch-converter",
+        "project-bay",
+        "consolidate-tracks"
+      ]
+    }
+  ]
+}

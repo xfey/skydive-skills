@@ -1604,6 +1604,176 @@
       ]
     },
     {
+      "id": "reaper",
+      "name": "REAPER",
+      "shortName": "REAPER",
+      "category": "audio",
+      "aliases": [
+        "Cockos REAPER",
+        "REAPER DAW",
+        "Reaper 7",
+        "REAPER 音频工作站"
+      ],
+      "description": {
+        "en": "Record and comp takes, edit audio and MIDI, route multichannel FX and render mixes or stems.",
+        "zh-CN": "录制与选编多个版本，剪辑音频与 MIDI，搭建多通道效果路由，渲染混音和分轨。"
+      },
+      "website": "https://www.reaper.fm/",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "brandColor": "#49B59D",
+      "icon": "skills/audio/reaper/icon.svg",
+      "languages": [
+        "en",
+        "zh-CN"
+      ],
+      "skillCounts": {
+        "en": 62,
+        "zh-CN": 62
+      },
+      "uniqueSkillCount": 62,
+      "indexPath": "skills/audio/reaper/INDEX.md",
+      "sections": [
+        {
+          "id": "recording",
+          "title": {
+            "en": "Recording",
+            "zh-CN": "录音"
+          },
+          "skills": [
+            "universal-tracks",
+            "tempo-timebase",
+            "input-monitoring",
+            "punch-recording",
+            "takes",
+            "fixed-lanes",
+            "swipe-comping"
+          ]
+        },
+        {
+          "id": "routing",
+          "title": {
+            "en": "Routing",
+            "zh-CN": "路由"
+          },
+          "skills": [
+            "folder-tracks",
+            "sends-receives",
+            "routing-matrix",
+            "track-wiring",
+            "pin-connector",
+            "sidechain",
+            "track-groups"
+          ]
+        },
+        {
+          "id": "editing",
+          "title": {
+            "en": "Editing",
+            "zh-CN": "剪辑"
+          },
+          "skills": [
+            "item-properties",
+            "snap-offset",
+            "ripple-editing",
+            "razor-edits",
+            "track-edit-groups",
+            "crossfades",
+            "stretch-markers",
+            "dynamic-split",
+            "take-fx",
+            "spectral-edits"
+          ]
+        },
+        {
+          "id": "midi",
+          "title": {
+            "en": "MIDI",
+            "zh-CN": "音序"
+          },
+          "skills": [
+            "midi-editor",
+            "multi-item-midi",
+            "cc-velocity",
+            "quantize-humanize",
+            "midi-recording",
+            "step-input",
+            "pooled-midi",
+            "midi-routing",
+            "multi-output-instruments"
+          ]
+        },
+        {
+          "id": "automation",
+          "title": {
+            "en": "Automation",
+            "zh-CN": "自动化"
+          },
+          "skills": [
+            "track-envelopes",
+            "automation-modes",
+            "latch-preview",
+            "automation-items",
+            "audio-modulation",
+            "parameter-links"
+          ]
+        },
+        {
+          "id": "fx",
+          "title": {
+            "en": "FX",
+            "zh-CN": "效果"
+          },
+          "skills": [
+            "fx-browser",
+            "parallel-fx",
+            "fx-containers",
+            "oversampling",
+            "freeze-render",
+            "performance-meter",
+            "monitoring-fx"
+          ]
+        },
+        {
+          "id": "workspace",
+          "title": {
+            "en": "Workspace",
+            "zh-CN": "工作区"
+          },
+          "skills": [
+            "action-list",
+            "custom-actions",
+            "mouse-modifiers",
+            "screensets",
+            "media-explorer",
+            "templates",
+            "subprojects"
+          ]
+        },
+        {
+          "id": "delivery",
+          "title": {
+            "en": "Delivery",
+            "zh-CN": "交付"
+          },
+          "skills": [
+            "markers-regions",
+            "render-sources",
+            "region-render-matrix",
+            "dry-run",
+            "loudness-normalization",
+            "render-queue",
+            "batch-converter",
+            "project-bay",
+            "consolidate-tracks"
+          ]
+        }
+      ]
+    },
+    {
       "id": "power-bi",
       "name": "Microsoft Power BI Desktop",
       "shortName": "Power BI",
@@ -57390,6 +57560,5254 @@
       ],
       "imageCount": 1,
       "section": "mixing-automation"
+    },
+    {
+      "id": "reaper/en/action-list",
+      "slug": "action-list",
+      "name": "reaper-action-list",
+      "title": "Action List sections and shortcut scope",
+      "description": "Find commands by name or binding and decide which window receives a shortcut.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Action List",
+        "Section",
+        "Shortcuts",
+        "Global"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 299",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=299"
+        },
+        {
+          "title": "REAPER Videos · Multiple Main Keyboard Sections",
+          "url": "https://www.reaper.fm/videos.php#tT7sjrBlcVA"
+        }
+      ],
+      "path": "skills/audio/reaper/en/action-list/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/action-list/SKILL.md",
+      "webPath": "skills/audio/reaper/en/action-list/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/action-list/",
+      "assets": [
+        "skills/audio/reaper/en/action-list/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "workspace"
+    },
+    {
+      "id": "reaper/en/audio-modulation",
+      "slug": "audio-modulation",
+      "name": "reaper-audio-modulation",
+      "title": "Audio-driven parameter modulation",
+      "description": "Map a sidechain’s level range to a plug-in control and smooth the response.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Parameter modulation",
+        "Audio control signal",
+        "Sidechain"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 396",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=396"
+        },
+        {
+          "title": "REAPER Videos · FX Chains for Parameter Modulation",
+          "url": "https://www.reaper.fm/videos.php#v3itkh9vQJE"
+        }
+      ],
+      "path": "skills/audio/reaper/en/audio-modulation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/audio-modulation/SKILL.md",
+      "webPath": "skills/audio/reaper/en/audio-modulation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/audio-modulation/",
+      "assets": [
+        "skills/audio/reaper/en/audio-modulation/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "automation"
+    },
+    {
+      "id": "reaper/en/automation-items",
+      "slug": "automation-items",
+      "name": "reaper-automation-items",
+      "title": "Automation item loops, pools and LFO shapes",
+      "description": "Repeat envelope patterns and vary their depth without redrawing points.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Automation items",
+        "Pool",
+        "LFO",
+        "Amplitude"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 383",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=383"
+        },
+        {
+          "title": "REAPER Videos · Automation Items (Pooled)",
+          "url": "https://www.reaper.fm/videos.php#k7TlVPZhgds"
+        },
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 384",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=384"
+        }
+      ],
+      "path": "skills/audio/reaper/en/automation-items/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/automation-items/SKILL.md",
+      "webPath": "skills/audio/reaper/en/automation-items/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/automation-items/",
+      "assets": [
+        "skills/audio/reaper/en/automation-items/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "automation"
+    },
+    {
+      "id": "reaper/en/automation-modes",
+      "slug": "automation-modes",
+      "name": "reaper-automation-modes",
+      "title": "Automation modes and fader release",
+      "description": "Determine when an armed envelope starts writing and what survives after release.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Trim/Read",
+        "Touch",
+        "Latch",
+        "Write"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 365",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=365"
+        },
+        {
+          "title": "REAPER Videos · Best Ways to Switch Automation Modes",
+          "url": "https://www.reaper.fm/videos.php#JHGGZiXUnqI"
+        }
+      ],
+      "path": "skills/audio/reaper/en/automation-modes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/automation-modes/SKILL.md",
+      "webPath": "skills/audio/reaper/en/automation-modes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/automation-modes/",
+      "assets": [
+        "skills/audio/reaper/en/automation-modes/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "automation"
+    },
+    {
+      "id": "reaper/en/batch-converter",
+      "slug": "batch-converter",
+      "name": "reaper-batch-converter",
+      "title": "Batch File/Item Converter and channel formats",
+      "description": "Convert mixed source files or selected items with a shared naming, FX and resampling setup.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Batch File/Item Converter",
+        "Sample rate",
+        "Channels",
+        "FX"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 423",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=423"
+        },
+        {
+          "title": "REAPER Videos · The Batch/File Item Converter",
+          "url": "https://www.reaper.fm/videos.php#utvZdKixbsc"
+        }
+      ],
+      "path": "skills/audio/reaper/en/batch-converter/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/batch-converter/SKILL.md",
+      "webPath": "skills/audio/reaper/en/batch-converter/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/batch-converter/",
+      "assets": [
+        "skills/audio/reaper/en/batch-converter/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "delivery"
+    },
+    {
+      "id": "reaper/en/cc-velocity",
+      "slug": "cc-velocity",
+      "name": "reaper-cc-velocity",
+      "title": "Velocity bars and continuous controller curves",
+      "description": "Edit note attacks separately from expression, sustain and pitch bend messages.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Velocity",
+        "CC lanes",
+        "Pitch bend",
+        "Bézier"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 249",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=249"
+        },
+        {
+          "title": "REAPER Videos · Editing MIDI Drum Velocity",
+          "url": "https://www.reaper.fm/videos.php#gEGpYf5gUNY"
+        }
+      ],
+      "path": "skills/audio/reaper/en/cc-velocity/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/cc-velocity/SKILL.md",
+      "webPath": "skills/audio/reaper/en/cc-velocity/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/cc-velocity/",
+      "assets": [
+        "skills/audio/reaper/en/cc-velocity/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "midi"
+    },
+    {
+      "id": "reaper/en/consolidate-tracks",
+      "slug": "consolidate-tracks",
+      "name": "reaper-consolidate-tracks",
+      "title": "Consolidate tracks for time-aligned interchange",
+      "description": "Create aligned audio files from fragmented edits while leaving track mix processing out.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Consolidate/Export tracks",
+        "WAV",
+        "Time selection"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 414",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=414"
+        },
+        {
+          "title": "REAPER Videos · Consolidate & Export Tracks",
+          "url": "https://www.reaper.fm/videos.php#KClN0Pl-PWs"
+        }
+      ],
+      "path": "skills/audio/reaper/en/consolidate-tracks/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/consolidate-tracks/SKILL.md",
+      "webPath": "skills/audio/reaper/en/consolidate-tracks/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/consolidate-tracks/",
+      "assets": [
+        "skills/audio/reaper/en/consolidate-tracks/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "delivery"
+    },
+    {
+      "id": "reaper/en/crossfades",
+      "slug": "crossfades",
+      "name": "reaper-crossfades",
+      "title": "Auto-crossfade and the Crossfade Editor",
+      "description": "Shape both sides of an overlap and audition its center and duration.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Auto-crossfade",
+        "Crossfade Editor",
+        "Fades"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 145",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=145"
+        },
+        {
+          "title": "REAPER Videos · The Crossfade Editor",
+          "url": "https://www.reaper.fm/videos.php#2-cqEofBG70"
+        }
+      ],
+      "path": "skills/audio/reaper/en/crossfades/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/crossfades/SKILL.md",
+      "webPath": "skills/audio/reaper/en/crossfades/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/crossfades/",
+      "assets": [
+        "skills/audio/reaper/en/crossfades/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "editing"
+    },
+    {
+      "id": "reaper/en/custom-actions",
+      "slug": "custom-actions",
+      "name": "reaper-custom-actions",
+      "title": "Custom actions and SWS Cycle Actions",
+      "description": "Run an ordered sequence per invocation or advance to a different step on each press.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Custom actions",
+        "Cycle Actions",
+        "SWS",
+        "Undo"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 307",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=307"
+        },
+        {
+          "title": "REAPER Videos · Custom Actions",
+          "url": "https://www.reaper.fm/videos.php#15Evzb7rWCo"
+        },
+        {
+          "title": "SWS Extension · Cycle Actions",
+          "url": "https://www.sws-extension.org/"
+        }
+      ],
+      "path": "skills/audio/reaper/en/custom-actions/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/custom-actions/SKILL.md",
+      "webPath": "skills/audio/reaper/en/custom-actions/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/custom-actions/",
+      "assets": [
+        "skills/audio/reaper/en/custom-actions/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "workspace"
+    },
+    {
+      "id": "reaper/en/dry-run",
+      "slug": "dry-run",
+      "name": "reaper-dry-run",
+      "title": "Dry run render and loudness statistics",
+      "description": "Inspect integrated loudness, short peaks and dynamic range without writing audio.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Dry run",
+        "LUFS-I",
+        "True peak",
+        "LRA"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 418",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=418"
+        },
+        {
+          "title": "REAPER Videos · Dry Render Run",
+          "url": "https://www.reaper.fm/videos.php#A1xYDfY_vdQ"
+        }
+      ],
+      "path": "skills/audio/reaper/en/dry-run/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/dry-run/SKILL.md",
+      "webPath": "skills/audio/reaper/en/dry-run/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/dry-run/",
+      "assets": [
+        "skills/audio/reaper/en/dry-run/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "delivery"
+    },
+    {
+      "id": "reaper/en/dynamic-split",
+      "slug": "dynamic-split",
+      "name": "reaper-dynamic-split",
+      "title": "Dynamic Split at transients or gate crossings",
+      "description": "Preview slice points, preserve attacks and remove only sustained quiet intervals.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Dynamic split",
+        "Transients",
+        "Gate",
+        "Hysteresis"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 150",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=150"
+        },
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 189",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=189"
+        }
+      ],
+      "path": "skills/audio/reaper/en/dynamic-split/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/dynamic-split/SKILL.md",
+      "webPath": "skills/audio/reaper/en/dynamic-split/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/dynamic-split/",
+      "assets": [
+        "skills/audio/reaper/en/dynamic-split/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "editing"
+    },
+    {
+      "id": "reaper/en/fixed-lanes",
+      "slug": "fixed-lanes",
+      "name": "reaper-fixed-lanes",
+      "title": "Fixed track lanes and layered playback",
+      "description": "Record separate passes without splitting earlier items and choose which lanes sound together.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Fixed item lanes",
+        "Layers",
+        "Recording"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 169",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=169"
+        },
+        {
+          "title": "REAPER Videos · Recording & Comping & Lanes",
+          "url": "https://www.reaper.fm/videos.php#5YwwJ4ouvoM"
+        }
+      ],
+      "path": "skills/audio/reaper/en/fixed-lanes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/fixed-lanes/SKILL.md",
+      "webPath": "skills/audio/reaper/en/fixed-lanes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/fixed-lanes/",
+      "assets": [
+        "skills/audio/reaper/en/fixed-lanes/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "recording"
+    },
+    {
+      "id": "reaper/en/folder-tracks",
+      "slug": "folder-tracks",
+      "name": "reaper-folder-tracks",
+      "title": "Folder boundaries and parent sends",
+      "description": "Define a submix by track order and trace its path through nested parents.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Folder",
+        "Parent send",
+        "Master"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 100",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=100"
+        },
+        {
+          "title": "REAPER Videos · 10. Folders",
+          "url": "https://www.reaper.fm/videos.php#GGY4UYBbxyM"
+        }
+      ],
+      "path": "skills/audio/reaper/en/folder-tracks/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/folder-tracks/SKILL.md",
+      "webPath": "skills/audio/reaper/en/folder-tracks/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/folder-tracks/",
+      "assets": [
+        "skills/audio/reaper/en/folder-tracks/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "routing"
+    },
+    {
+      "id": "reaper/en/freeze-render",
+      "slug": "freeze-render",
+      "name": "reaper-freeze-render",
+      "title": "Freeze, render stems or apply FX to items",
+      "description": "Choose between reversible track processing, a separate stem and a printed take.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Freeze",
+        "Stem render",
+        "Apply FX",
+        "Take"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 119",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=119"
+        },
+        {
+          "title": "REAPER Videos · Freezing Parts of an FX Chain",
+          "url": "https://www.reaper.fm/videos.php#wiwU6F2fhhQ"
+        }
+      ],
+      "path": "skills/audio/reaper/en/freeze-render/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/freeze-render/SKILL.md",
+      "webPath": "skills/audio/reaper/en/freeze-render/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/freeze-render/",
+      "assets": [
+        "skills/audio/reaper/en/freeze-render/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "fx"
+    },
+    {
+      "id": "reaper/en/fx-browser",
+      "slug": "fx-browser",
+      "name": "reaper-fx-browser",
+      "title": "FX Browser folders and reusable chains",
+      "description": "Filter the plug-in list, save dynamic searches and recall ordered processors with settings.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "FX Browser",
+        "Smart folder",
+        "FX chains",
+        "RfxChain"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 111",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=111"
+        },
+        {
+          "title": "REAPER Videos · The Search Filters",
+          "url": "https://www.reaper.fm/videos.php#27y1nA0gTR4"
+        }
+      ],
+      "path": "skills/audio/reaper/en/fx-browser/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/fx-browser/SKILL.md",
+      "webPath": "skills/audio/reaper/en/fx-browser/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/fx-browser/",
+      "assets": [
+        "skills/audio/reaper/en/fx-browser/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "fx"
+    },
+    {
+      "id": "reaper/en/fx-containers",
+      "slug": "fx-containers",
+      "name": "reaper-fx-containers",
+      "title": "FX Containers, nested chains and wet mix",
+      "description": "Treat a serial or parallel network as one effect and expose selected internal controls.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Container",
+        "Parallel FX",
+        "Wet",
+        "Parameter mapping"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 344",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=344"
+        },
+        {
+          "title": "REAPER Videos · FX Containers & Parallel Routing",
+          "url": "https://www.reaper.fm/videos.php#cX5Cq_Roa9E"
+        }
+      ],
+      "path": "skills/audio/reaper/en/fx-containers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/fx-containers/SKILL.md",
+      "webPath": "skills/audio/reaper/en/fx-containers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/fx-containers/",
+      "assets": [
+        "skills/audio/reaper/en/fx-containers/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "fx"
+    },
+    {
+      "id": "reaper/en/input-monitoring",
+      "slug": "input-monitoring",
+      "name": "reaper-input-monitoring",
+      "title": "Record input, monitor and print track output",
+      "description": "Separate the signal committed to disk from what passes through the monitor path.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Record",
+        "Monitor",
+        "Input FX",
+        "Output"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 60",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=60"
+        },
+        {
+          "title": "REAPER Videos · Audio Track - Recording Modes",
+          "url": "https://www.reaper.fm/videos.php#HqKjC0W9eLE"
+        }
+      ],
+      "path": "skills/audio/reaper/en/input-monitoring/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/input-monitoring/SKILL.md",
+      "webPath": "skills/audio/reaper/en/input-monitoring/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/input-monitoring/",
+      "assets": [
+        "skills/audio/reaper/en/input-monitoring/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "recording"
+    },
+    {
+      "id": "reaper/en/item-properties",
+      "slug": "item-properties",
+      "name": "reaper-item-properties",
+      "title": "Item bounds, slip editing and playback rate",
+      "description": "Change the audible source range independently of the item’s timeline position.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "F2",
+        "Start in source",
+        "Slip editing",
+        "Loop source"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 134",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=134"
+        },
+        {
+          "title": "REAPER Videos · Media Item Properties - Part 1",
+          "url": "https://www.reaper.fm/videos.php#2h7Z61V3u5w"
+        }
+      ],
+      "path": "skills/audio/reaper/en/item-properties/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/item-properties/SKILL.md",
+      "webPath": "skills/audio/reaper/en/item-properties/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/item-properties/",
+      "assets": [
+        "skills/audio/reaper/en/item-properties/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "editing"
+    },
+    {
+      "id": "reaper/en/latch-preview",
+      "slug": "latch-preview",
+      "name": "reaper-latch-preview",
+      "title": "Latch Preview and bounded writes",
+      "description": "Audition several parameter changes together and commit only touched controls over a range.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Latch Preview",
+        "Time selection",
+        "Automation"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 366",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=366"
+        },
+        {
+          "title": "REAPER Videos · Ducking with Latch Preview",
+          "url": "https://www.reaper.fm/videos.php#RTXEE-4a--0"
+        }
+      ],
+      "path": "skills/audio/reaper/en/latch-preview/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/latch-preview/SKILL.md",
+      "webPath": "skills/audio/reaper/en/latch-preview/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/latch-preview/",
+      "assets": [
+        "skills/audio/reaper/en/latch-preview/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "automation"
+    },
+    {
+      "id": "reaper/en/loudness-normalization",
+      "slug": "loudness-normalization",
+      "name": "reaper-loudness-normalization",
+      "title": "LUFS-I normalization and true-peak limiting",
+      "description": "Calculate gain from a loudness target and control peaks across separate or related files.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Normalize",
+        "LUFS-I",
+        "True peak",
+        "Brickwall limit"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 416",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=416"
+        },
+        {
+          "title": "REAPER Videos · Post Processing Render",
+          "url": "https://www.reaper.fm/videos.php#M7QW3CTxWXo"
+        },
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 418",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=418"
+        }
+      ],
+      "path": "skills/audio/reaper/en/loudness-normalization/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/loudness-normalization/SKILL.md",
+      "webPath": "skills/audio/reaper/en/loudness-normalization/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/loudness-normalization/",
+      "assets": [
+        "skills/audio/reaper/en/loudness-normalization/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "delivery"
+    },
+    {
+      "id": "reaper/en/markers-regions",
+      "slug": "markers-regions",
+      "name": "reaper-markers-regions",
+      "title": "Markers, regions and moving contents",
+      "description": "Name points and spans, then move a region with or without its arrangement.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Markers",
+        "Regions",
+        "Region/Marker Manager"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 179",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=179"
+        },
+        {
+          "title": "REAPER Videos · 12. Markers & Regions",
+          "url": "https://www.reaper.fm/videos.php#rPUFHabfdI0"
+        }
+      ],
+      "path": "skills/audio/reaper/en/markers-regions/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/markers-regions/SKILL.md",
+      "webPath": "skills/audio/reaper/en/markers-regions/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/markers-regions/",
+      "assets": [
+        "skills/audio/reaper/en/markers-regions/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "delivery"
+    },
+    {
+      "id": "reaper/en/media-explorer",
+      "slug": "media-explorer",
+      "name": "reaper-media-explorer",
+      "title": "Media Explorer preview, databases and sampler insertion",
+      "description": "Search across folders, audition loops at project tempo and send a selection to the sampler.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Media Explorer",
+        "Tempo match",
+        "Database",
+        "ReaSamplOmatic5000"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 89",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=89"
+        },
+        {
+          "title": "REAPER Videos · The Media Explorer",
+          "url": "https://www.reaper.fm/videos.php#G003L7RrZVE"
+        }
+      ],
+      "path": "skills/audio/reaper/en/media-explorer/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/media-explorer/SKILL.md",
+      "webPath": "skills/audio/reaper/en/media-explorer/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/media-explorer/",
+      "assets": [
+        "skills/audio/reaper/en/media-explorer/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "workspace"
+    },
+    {
+      "id": "reaper/en/midi-editor",
+      "slug": "midi-editor",
+      "name": "reaper-midi-editor",
+      "title": "Piano roll, note length and key snap",
+      "description": "Control pitch constraints and rhythmic placement independently in the MIDI editor.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Piano roll",
+        "Key snap",
+        "Grid",
+        "MIDI editor"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 256",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=256"
+        },
+        {
+          "title": "REAPER Videos · Snap to Key - MIDI",
+          "url": "https://www.reaper.fm/videos.php#dRN5NToxBlw"
+        }
+      ],
+      "path": "skills/audio/reaper/en/midi-editor/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/midi-editor/SKILL.md",
+      "webPath": "skills/audio/reaper/en/midi-editor/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/midi-editor/",
+      "assets": [
+        "skills/audio/reaper/en/midi-editor/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "midi"
+    },
+    {
+      "id": "reaper/en/midi-recording",
+      "slug": "midi-recording",
+      "name": "reaper-midi-recording",
+      "title": "MIDI overdub, replace, touch and latch",
+      "description": "Choose which old notes survive recording gaps and the first incoming note.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "MIDI overdub",
+        "Replace",
+        "Touch",
+        "Latch"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 73",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=73"
+        },
+        {
+          "title": "REAPER Videos · MIDI Track Recording Modes",
+          "url": "https://www.reaper.fm/videos.php#9S89oKjUfvs"
+        }
+      ],
+      "path": "skills/audio/reaper/en/midi-recording/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/midi-recording/SKILL.md",
+      "webPath": "skills/audio/reaper/en/midi-recording/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/midi-recording/",
+      "assets": [
+        "skills/audio/reaper/en/midi-recording/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "midi"
+    },
+    {
+      "id": "reaper/en/midi-routing",
+      "slug": "midi-routing",
+      "name": "reaper-midi-routing",
+      "title": "MIDI bus filtering and JSFX remapping",
+      "description": "Filter events by source channel, remap their destination and target a specific instrument.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "MIDI buses",
+        "Channels",
+        "JSFX",
+        "MIDI routing"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 356",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=356"
+        },
+        {
+          "title": "REAPER Videos · Creating MIDI Sends",
+          "url": "https://www.reaper.fm/videos.php#YTQVIHPKzc0"
+        }
+      ],
+      "path": "skills/audio/reaper/en/midi-routing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/midi-routing/SKILL.md",
+      "webPath": "skills/audio/reaper/en/midi-routing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/midi-routing/",
+      "assets": [
+        "skills/audio/reaper/en/midi-routing/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "midi"
+    },
+    {
+      "id": "reaper/en/monitoring-fx",
+      "slug": "monitoring-fx",
+      "name": "reaper-monitoring-fx",
+      "title": "Monitoring FX and the master render path",
+      "description": "Keep headphone correction and monitoring analysis outside the exported master.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Monitoring FX",
+        "Master",
+        "Input FX"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 118",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=118"
+        },
+        {
+          "title": "REAPER Videos · Bypassing Master Buss FX - Reference Mixes",
+          "url": "https://www.reaper.fm/videos.php#IQcCbj_cOnA"
+        }
+      ],
+      "path": "skills/audio/reaper/en/monitoring-fx/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/monitoring-fx/SKILL.md",
+      "webPath": "skills/audio/reaper/en/monitoring-fx/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/monitoring-fx/",
+      "assets": [
+        "skills/audio/reaper/en/monitoring-fx/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "fx"
+    },
+    {
+      "id": "reaper/en/mouse-modifiers",
+      "slug": "mouse-modifiers",
+      "name": "reaper-mouse-modifiers",
+      "title": "Mouse Modifier contexts and gestures",
+      "description": "Change one hit zone and gesture while keeping adjacent item and arrange behaviors intact.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Mouse Modifiers",
+        "Context",
+        "Drag",
+        "Mousemap"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 310",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=310"
+        },
+        {
+          "title": "REAPER Videos · The Best Mouse Modifiers - You Didn't Know - Part 1",
+          "url": "https://www.reaper.fm/videos.php#miPeqs0m3rM"
+        }
+      ],
+      "path": "skills/audio/reaper/en/mouse-modifiers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/mouse-modifiers/SKILL.md",
+      "webPath": "skills/audio/reaper/en/mouse-modifiers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/mouse-modifiers/",
+      "assets": [
+        "skills/audio/reaper/en/mouse-modifiers/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "workspace"
+    },
+    {
+      "id": "reaper/en/multi-item-midi",
+      "slug": "multi-item-midi",
+      "name": "reaper-multi-item-midi",
+      "title": "Multi-item MIDI visibility and editability",
+      "description": "Overlay reference notes, unlock several parts for editing and choose where new events land.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "MIDI Editor",
+        "Track list",
+        "Active item",
+        "Event filter"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 266",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=266"
+        },
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 265",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=265"
+        }
+      ],
+      "path": "skills/audio/reaper/en/multi-item-midi/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/multi-item-midi/SKILL.md",
+      "webPath": "skills/audio/reaper/en/multi-item-midi/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/multi-item-midi/",
+      "assets": [
+        "skills/audio/reaper/en/multi-item-midi/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "midi"
+    },
+    {
+      "id": "reaper/en/multi-output-instruments",
+      "slug": "multi-output-instruments",
+      "name": "reaper-multi-output-instruments",
+      "title": "Multi-output instruments and MIDI feeds",
+      "description": "Build separate returns for instrument output pairs and address parts by MIDI channel.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "VSTi",
+        "Multichannel",
+        "Outputs",
+        "MIDI"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 340",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=340"
+        },
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 73",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=73"
+        }
+      ],
+      "path": "skills/audio/reaper/en/multi-output-instruments/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/multi-output-instruments/SKILL.md",
+      "webPath": "skills/audio/reaper/en/multi-output-instruments/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/multi-output-instruments/",
+      "assets": [
+        "skills/audio/reaper/en/multi-output-instruments/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "midi"
+    },
+    {
+      "id": "reaper/en/oversampling",
+      "slug": "oversampling",
+      "name": "reaper-oversampling",
+      "title": "Chain and FX instance oversampling",
+      "description": "Raise processing rates for nonlinear FX and predict the effective rate when two settings overlap.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Oversampling",
+        "FX instance",
+        "Chain",
+        "Sample rate"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 340",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=340"
+        },
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 117",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=117"
+        }
+      ],
+      "path": "skills/audio/reaper/en/oversampling/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/oversampling/SKILL.md",
+      "webPath": "skills/audio/reaper/en/oversampling/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/oversampling/",
+      "assets": [
+        "skills/audio/reaper/en/oversampling/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "fx"
+    },
+    {
+      "id": "reaper/en/parallel-fx",
+      "slug": "parallel-fx",
+      "name": "reaper-parallel-fx",
+      "title": "Parallel FX rows and summed outputs",
+      "description": "Split a chain at adjacent plug-ins and control the level entering the next serial stage.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Parallel FX",
+        "Merge MIDI",
+        "Wet",
+        "Gain"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 116",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=116"
+        },
+        {
+          "title": "REAPER Videos · Parallel FX on the Same Track",
+          "url": "https://www.reaper.fm/videos.php#jep4qzrZIo0"
+        }
+      ],
+      "path": "skills/audio/reaper/en/parallel-fx/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/parallel-fx/SKILL.md",
+      "webPath": "skills/audio/reaper/en/parallel-fx/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/parallel-fx/",
+      "assets": [
+        "skills/audio/reaper/en/parallel-fx/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "fx"
+    },
+    {
+      "id": "reaper/en/parameter-links",
+      "slug": "parameter-links",
+      "name": "reaper-parameter-links",
+      "title": "LFO, MIDI and FX parameter links",
+      "description": "Scale or invert another control, follow a MIDI CC or synchronize a repeating modulation.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Parameter Modulation/Link",
+        "LFO",
+        "MIDI CC",
+        "Scale"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 395",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=395"
+        },
+        {
+          "title": "REAPER Videos · Parameter Modulation with an LFO",
+          "url": "https://www.reaper.fm/videos.php#K9OdMf8A92A"
+        },
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 397",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=397"
+        }
+      ],
+      "path": "skills/audio/reaper/en/parameter-links/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/parameter-links/SKILL.md",
+      "webPath": "skills/audio/reaper/en/parameter-links/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/parameter-links/",
+      "assets": [
+        "skills/audio/reaper/en/parameter-links/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "automation"
+    },
+    {
+      "id": "reaper/en/performance-meter",
+      "slug": "performance-meter",
+      "name": "reaper-performance-meter",
+      "title": "Performance Meter, buffering and anticipative FX",
+      "description": "Compare real-time block deadlines with track CPU cost and plug-in delay compensation.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Performance Meter",
+        "RT CPU",
+        "PDC",
+        "Buffering"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 45",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=45"
+        },
+        {
+          "title": "REAPER Videos · Adjusting the Buffer or Block Size",
+          "url": "https://www.reaper.fm/videos.php#303eDz-8SW0"
+        }
+      ],
+      "path": "skills/audio/reaper/en/performance-meter/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/performance-meter/SKILL.md",
+      "webPath": "skills/audio/reaper/en/performance-meter/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/performance-meter/",
+      "assets": [
+        "skills/audio/reaper/en/performance-meter/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "fx"
+    },
+    {
+      "id": "reaper/en/pin-connector",
+      "slug": "pin-connector",
+      "name": "reaper-pin-connector",
+      "title": "Multichannel tracks and plug-in pins",
+      "description": "Keep a dry stereo pair intact while writing processed output to a second pair.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Plugin pin connector",
+        "Track channels",
+        "Parallel"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 342",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=342"
+        },
+        {
+          "title": "REAPER Videos · The Plugin Pin Connector",
+          "url": "https://www.reaper.fm/videos.php#NIhFXvkB120"
+        }
+      ],
+      "path": "skills/audio/reaper/en/pin-connector/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/pin-connector/SKILL.md",
+      "webPath": "skills/audio/reaper/en/pin-connector/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/pin-connector/",
+      "assets": [
+        "skills/audio/reaper/en/pin-connector/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "routing"
+    },
+    {
+      "id": "reaper/en/pooled-midi",
+      "slug": "pooled-midi",
+      "name": "reaper-pooled-midi",
+      "title": "Item groups and pooled MIDI sources",
+      "description": "Link arrange edits with groups and propagate note changes through pooled copies.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Pooled MIDI",
+        "Item grouping",
+        "Unpool"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 125",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=125"
+        },
+        {
+          "title": "REAPER Videos · Pooled MIDI Items",
+          "url": "https://www.reaper.fm/videos.php#ZljUFJYg8gk"
+        },
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 133",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=133"
+        }
+      ],
+      "path": "skills/audio/reaper/en/pooled-midi/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/pooled-midi/SKILL.md",
+      "webPath": "skills/audio/reaper/en/pooled-midi/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/pooled-midi/",
+      "assets": [
+        "skills/audio/reaper/en/pooled-midi/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "midi"
+    },
+    {
+      "id": "reaper/en/project-bay",
+      "slug": "project-bay",
+      "name": "reaper-project-bay",
+      "title": "Project Bay references and directory cleanup",
+      "description": "Distinguish timeline instances, retained sources and files outside the current project’s references.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Project Bay",
+        "Source Media",
+        "Retain",
+        "Clean directory"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 221",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=221"
+        },
+        {
+          "title": "REAPER Videos · Cleaning Up & Deleting Unused Files",
+          "url": "https://www.reaper.fm/videos.php#93PmxVjqZBI"
+        },
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 453",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=453"
+        }
+      ],
+      "path": "skills/audio/reaper/en/project-bay/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/project-bay/SKILL.md",
+      "webPath": "skills/audio/reaper/en/project-bay/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/project-bay/",
+      "assets": [
+        "skills/audio/reaper/en/project-bay/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "delivery"
+    },
+    {
+      "id": "reaper/en/punch-recording",
+      "slug": "punch-recording",
+      "name": "reaper-punch-recording",
+      "title": "Auto punch by time selection or item",
+      "description": "Set independent playback and recording boundaries and recover extra material at the edges.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Auto punch",
+        "Loop",
+        "Record mode"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 65",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=65"
+        },
+        {
+          "title": "REAPER Videos · Recording Modes (Punching)",
+          "url": "https://www.reaper.fm/videos.php#bjb8G6jnkUo"
+        }
+      ],
+      "path": "skills/audio/reaper/en/punch-recording/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/punch-recording/SKILL.md",
+      "webPath": "skills/audio/reaper/en/punch-recording/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/punch-recording/",
+      "assets": [
+        "skills/audio/reaper/en/punch-recording/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "recording"
+    },
+    {
+      "id": "reaper/en/quantize-humanize",
+      "slug": "quantize-humanize",
+      "name": "reaper-quantize-humanize",
+      "title": "Quantize strength and humanize bias",
+      "description": "Correct note starts or ends, then vary timing and velocity independently.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Quantize",
+        "Humanize",
+        "Strength",
+        "Swing"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 261",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=261"
+        },
+        {
+          "title": "REAPER Videos · Quantizing MIDI",
+          "url": "https://www.reaper.fm/videos.php#lyDSCKfr2uc"
+        }
+      ],
+      "path": "skills/audio/reaper/en/quantize-humanize/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/quantize-humanize/SKILL.md",
+      "webPath": "skills/audio/reaper/en/quantize-humanize/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/quantize-humanize/",
+      "assets": [
+        "skills/audio/reaper/en/quantize-humanize/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "midi"
+    },
+    {
+      "id": "reaper/en/razor-edits",
+      "slug": "razor-edits",
+      "name": "reaper-razor-edits",
+      "title": "Razor areas for media and envelopes",
+      "description": "Move, copy or stretch bounded material across tracks without splitting first.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Razor edits",
+        "Area selection",
+        "Envelopes",
+        "Stretch"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 125",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=125"
+        },
+        {
+          "title": "REAPER Videos · Razor Editing",
+          "url": "https://www.reaper.fm/videos.php#dl8OWuMVN8s"
+        }
+      ],
+      "path": "skills/audio/reaper/en/razor-edits/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/razor-edits/SKILL.md",
+      "webPath": "skills/audio/reaper/en/razor-edits/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/razor-edits/",
+      "assets": [
+        "skills/audio/reaper/en/razor-edits/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "editing"
+    },
+    {
+      "id": "reaper/en/region-render-matrix",
+      "slug": "region-render-matrix",
+      "name": "reaper-region-render-matrix",
+      "title": "Region Render Matrix and filename wildcards",
+      "description": "Select track and region intersections and generate distinct output names for each.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Region Render Matrix",
+        "Wildcards",
+        "Stems"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 422",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=422"
+        },
+        {
+          "title": "REAPER Videos · 16. Rendering",
+          "url": "https://www.reaper.fm/videos.php#S5zSy-fOu2s"
+        }
+      ],
+      "path": "skills/audio/reaper/en/region-render-matrix/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/region-render-matrix/SKILL.md",
+      "webPath": "skills/audio/reaper/en/region-render-matrix/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/region-render-matrix/",
+      "assets": [
+        "skills/audio/reaper/en/region-render-matrix/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "delivery"
+    },
+    {
+      "id": "reaper/en/render-queue",
+      "slug": "render-queue",
+      "name": "reaper-render-queue",
+      "title": "Queued renders and project snapshots",
+      "description": "Queue several output configurations and replace stale jobs after project edits.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Render queue",
+        "Presets",
+        "Snapshot"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 421",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=421"
+        },
+        {
+          "title": "REAPER Videos · The Render Queue",
+          "url": "https://www.reaper.fm/videos.php#A9EQGs2mUVc"
+        }
+      ],
+      "path": "skills/audio/reaper/en/render-queue/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/render-queue/SKILL.md",
+      "webPath": "skills/audio/reaper/en/render-queue/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/render-queue/",
+      "assets": [
+        "skills/audio/reaper/en/render-queue/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "delivery"
+    },
+    {
+      "id": "reaper/en/render-sources",
+      "slug": "render-sources",
+      "name": "reaper-render-sources",
+      "title": "Render sources, master processing and bounds",
+      "description": "Choose the signal path and decide whether tracks, items or edit areas define the files.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Render to File",
+        "Stems",
+        "Bounds",
+        "Razor edit areas"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 419",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=419"
+        },
+        {
+          "title": "REAPER Videos · Adjusting the Render Bounds",
+          "url": "https://www.reaper.fm/videos.php#vgbKG9UCVcU"
+        },
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 416",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=416"
+        }
+      ],
+      "path": "skills/audio/reaper/en/render-sources/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/render-sources/SKILL.md",
+      "webPath": "skills/audio/reaper/en/render-sources/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/render-sources/",
+      "assets": [
+        "skills/audio/reaper/en/render-sources/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "delivery"
+    },
+    {
+      "id": "reaper/en/ripple-editing",
+      "slug": "ripple-editing",
+      "name": "reaper-ripple-editing",
+      "title": "Ripple scope and timeline continuity",
+      "description": "Close gaps locally or shift the arrangement together with its markers and tempo changes.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Ripple editing",
+        "Tempo map",
+        "Markers"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 139",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=139"
+        },
+        {
+          "title": "REAPER Videos · Ripple Editing",
+          "url": "https://www.reaper.fm/videos.php#rXwrW5Dc9nE"
+        }
+      ],
+      "path": "skills/audio/reaper/en/ripple-editing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/ripple-editing/SKILL.md",
+      "webPath": "skills/audio/reaper/en/ripple-editing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/ripple-editing/",
+      "assets": [
+        "skills/audio/reaper/en/ripple-editing/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "editing"
+    },
+    {
+      "id": "reaper/en/routing-matrix",
+      "slug": "routing-matrix",
+      "name": "reaper-routing-matrix",
+      "title": "Routing Matrix and hardware outputs",
+      "description": "Read track intersections and route an independent cue mix to an interface pair.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Routing Matrix",
+        "Hardware Outputs",
+        "Cue mix"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 49",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=49"
+        },
+        {
+          "title": "REAPER Videos · The Routing Matrix",
+          "url": "https://www.reaper.fm/videos.php#oAfF6lNlMQk"
+        }
+      ],
+      "path": "skills/audio/reaper/en/routing-matrix/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/routing-matrix/SKILL.md",
+      "webPath": "skills/audio/reaper/en/routing-matrix/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/routing-matrix/",
+      "assets": [
+        "skills/audio/reaper/en/routing-matrix/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "routing"
+    },
+    {
+      "id": "reaper/en/screensets",
+      "slug": "screensets",
+      "name": "reaper-screensets",
+      "title": "Track Views and Windows screensets",
+      "description": "Recall project-specific track visibility separately from reusable window arrangements.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Screensets",
+        "Track Views",
+        "Windows",
+        "Track Manager"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 228",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=228"
+        },
+        {
+          "title": "REAPER Videos · Screensets - Part 1 - Windows",
+          "url": "https://www.reaper.fm/videos.php#HnFVhBhyzkY"
+        }
+      ],
+      "path": "skills/audio/reaper/en/screensets/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/screensets/SKILL.md",
+      "webPath": "skills/audio/reaper/en/screensets/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/screensets/",
+      "assets": [
+        "skills/audio/reaper/en/screensets/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "workspace"
+    },
+    {
+      "id": "reaper/en/sends-receives",
+      "slug": "sends-receives",
+      "name": "reaper-sends-receives",
+      "title": "Drag sends and choose the signal tap",
+      "description": "Predict whether insert processing, fader rides and pan reach a destination.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Sends",
+        "Receives",
+        "Pre-Fader",
+        "Post-Fader"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 49",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=49"
+        },
+        {
+          "title": "REAPER Videos · Types of Sends",
+          "url": "https://www.reaper.fm/videos.php#q2doJ2NBpmE"
+        }
+      ],
+      "path": "skills/audio/reaper/en/sends-receives/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/sends-receives/SKILL.md",
+      "webPath": "skills/audio/reaper/en/sends-receives/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/sends-receives/",
+      "assets": [
+        "skills/audio/reaper/en/sends-receives/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "routing"
+    },
+    {
+      "id": "reaper/en/sidechain",
+      "slug": "sidechain",
+      "name": "reaper-sidechain",
+      "title": "ReaComp sidechain on channels 3/4",
+      "description": "Feed a detector from another track while compressing only the program pair.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "ReaComp",
+        "Sidechain",
+        "Auxiliary",
+        "Detector"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 343",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=343"
+        },
+        {
+          "title": "REAPER Videos · Drag and Drop Sidechains",
+          "url": "https://www.reaper.fm/videos.php#qL7qRzFGrkI"
+        },
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 342",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=342"
+        }
+      ],
+      "path": "skills/audio/reaper/en/sidechain/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/sidechain/SKILL.md",
+      "webPath": "skills/audio/reaper/en/sidechain/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/sidechain/",
+      "assets": [
+        "skills/audio/reaper/en/sidechain/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "routing"
+    },
+    {
+      "id": "reaper/en/snap-offset",
+      "slug": "snap-offset",
+      "name": "reaper-snap-offset",
+      "title": "Grid snapping and item snap offsets",
+      "description": "Align an internal transient to the grid without trimming away its lead-in.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Snap",
+        "Grid",
+        "Snap offset"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 141",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=141"
+        },
+        {
+          "title": "REAPER Videos · The Snap Offset",
+          "url": "https://www.reaper.fm/videos.php#x4Snx3xV-cA"
+        }
+      ],
+      "path": "skills/audio/reaper/en/snap-offset/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/snap-offset/SKILL.md",
+      "webPath": "skills/audio/reaper/en/snap-offset/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/snap-offset/",
+      "assets": [
+        "skills/audio/reaper/en/snap-offset/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "editing"
+    },
+    {
+      "id": "reaper/en/spectral-edits",
+      "slug": "spectral-edits",
+      "name": "reaper-spectral-edits",
+      "title": "Spectral peaks and time-limited frequency edits",
+      "description": "Find a narrow band on the spectrogram and attenuate it only during a selected interval.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Spectral peaks",
+        "Spectrogram",
+        "Spectral edits",
+        "FFT"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 154",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=154"
+        },
+        {
+          "title": "REAPER Videos · Spectral Editing",
+          "url": "https://www.reaper.fm/videos.php#vSBO_VC9q3E"
+        }
+      ],
+      "path": "skills/audio/reaper/en/spectral-edits/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/spectral-edits/SKILL.md",
+      "webPath": "skills/audio/reaper/en/spectral-edits/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/spectral-edits/",
+      "assets": [
+        "skills/audio/reaper/en/spectral-edits/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "editing"
+    },
+    {
+      "id": "reaper/en/step-input",
+      "slug": "step-input",
+      "name": "reaper-step-input",
+      "title": "Step recording with MIDI or function keys",
+      "description": "Enter pitches at the edit cursor and control the increment without real-time recording.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Step input",
+        "F1-F12",
+        "Note length"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 263",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=263"
+        },
+        {
+          "title": "REAPER Videos · Step Recording MIDI Keys",
+          "url": "https://www.reaper.fm/videos.php#gUMc243NxSM"
+        }
+      ],
+      "path": "skills/audio/reaper/en/step-input/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/step-input/SKILL.md",
+      "webPath": "skills/audio/reaper/en/step-input/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/step-input/",
+      "assets": [
+        "skills/audio/reaper/en/step-input/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "midi"
+    },
+    {
+      "id": "reaper/en/stretch-markers",
+      "slug": "stretch-markers",
+      "name": "reaper-stretch-markers",
+      "title": "Stretch markers and local rate changes",
+      "description": "Move an attack between anchors and decide where the compensating stretch falls.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Stretch markers",
+        "Playback rate",
+        "Transient"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 196",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=196"
+        },
+        {
+          "title": "REAPER Videos · Stretch Markers",
+          "url": "https://www.reaper.fm/videos.php#rMg_3AI6MKo"
+        }
+      ],
+      "path": "skills/audio/reaper/en/stretch-markers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/stretch-markers/SKILL.md",
+      "webPath": "skills/audio/reaper/en/stretch-markers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/stretch-markers/",
+      "assets": [
+        "skills/audio/reaper/en/stretch-markers/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "editing"
+    },
+    {
+      "id": "reaper/en/subprojects",
+      "slug": "subprojects",
+      "name": "reaper-subprojects",
+      "title": "Subprojects and rendered audio proxies",
+      "description": "Edit a nested RPP in its own tab and control the rendered range heard in the parent.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Subprojects",
+        "RPP",
+        "Proxy",
+        "Project tabs"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 236",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=236"
+        },
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 239",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=239"
+        }
+      ],
+      "path": "skills/audio/reaper/en/subprojects/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/subprojects/SKILL.md",
+      "webPath": "skills/audio/reaper/en/subprojects/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/subprojects/",
+      "assets": [
+        "skills/audio/reaper/en/subprojects/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "workspace"
+    },
+    {
+      "id": "reaper/en/swipe-comping",
+      "slug": "swipe-comping",
+      "name": "reaper-swipe-comping",
+      "title": "Swipe comping and synchronized areas",
+      "description": "Assemble a comp lane from source ranges, adjust joins and handle edits that lose sync.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Comping",
+        "Comp areas",
+        "Fixed lanes"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 171",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=171"
+        },
+        {
+          "title": "REAPER Videos · Track Lanes & Comping",
+          "url": "https://www.reaper.fm/videos.php#QKql5MD-dCA"
+        }
+      ],
+      "path": "skills/audio/reaper/en/swipe-comping/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/swipe-comping/SKILL.md",
+      "webPath": "skills/audio/reaper/en/swipe-comping/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/swipe-comping/",
+      "assets": [
+        "skills/audio/reaper/en/swipe-comping/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "recording"
+    },
+    {
+      "id": "reaper/en/take-fx",
+      "slug": "take-fx",
+      "name": "reaper-take-fx",
+      "title": "Take FX and item-local envelopes",
+      "description": "Process one take, draw pitch or gain corrections and carry them with the item.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Take FX",
+        "Take envelopes",
+        "Pitch",
+        "Mute"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 377",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=377"
+        },
+        {
+          "title": "REAPER Videos · Take Envelopes",
+          "url": "https://www.reaper.fm/videos.php#hl9X3CVkdLQ"
+        }
+      ],
+      "path": "skills/audio/reaper/en/take-fx/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/take-fx/SKILL.md",
+      "webPath": "skills/audio/reaper/en/take-fx/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/take-fx/",
+      "assets": [
+        "skills/audio/reaper/en/take-fx/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "editing"
+    },
+    {
+      "id": "reaper/en/takes",
+      "slug": "takes",
+      "name": "reaper-takes",
+      "title": "Active takes and split-based comping",
+      "description": "Switch performances independently on each split and retain alternatives in the same item.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Takes",
+        "Crop",
+        "Split",
+        "Comp"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 161",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=161"
+        },
+        {
+          "title": "REAPER Videos · Comping Takes",
+          "url": "https://www.reaper.fm/videos.php#9zyld5BicWQ"
+        }
+      ],
+      "path": "skills/audio/reaper/en/takes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/takes/SKILL.md",
+      "webPath": "skills/audio/reaper/en/takes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/takes/",
+      "assets": [
+        "skills/audio/reaper/en/takes/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "recording"
+    },
+    {
+      "id": "reaper/en/templates",
+      "slug": "templates",
+      "name": "reaper-templates",
+      "title": "Track and project template scope",
+      "description": "Reuse connected tracks in an open session or initialize a new project with saved settings.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Track templates",
+        "Project templates",
+        "Routing"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 63",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=63"
+        },
+        {
+          "title": "REAPER Videos · Track Templates",
+          "url": "https://www.reaper.fm/videos.php#ipPjRkvYm34"
+        },
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 233",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=233"
+        }
+      ],
+      "path": "skills/audio/reaper/en/templates/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/templates/SKILL.md",
+      "webPath": "skills/audio/reaper/en/templates/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/templates/",
+      "assets": [
+        "skills/audio/reaper/en/templates/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "workspace"
+    },
+    {
+      "id": "reaper/en/tempo-timebase",
+      "slug": "tempo-timebase",
+      "name": "reaper-tempo-timebase",
+      "title": "Tempo markers, meter and audio timebases",
+      "description": "Choose what stays fixed when beats move against elapsed time.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Timebase",
+        "Tempo map",
+        "Time signature",
+        "BPM"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 200",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=200"
+        },
+        {
+          "title": "REAPER Videos · Creating a Tempo Map",
+          "url": "https://www.reaper.fm/videos.php#sjT9WuC1Zc0"
+        }
+      ],
+      "path": "skills/audio/reaper/en/tempo-timebase/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/tempo-timebase/SKILL.md",
+      "webPath": "skills/audio/reaper/en/tempo-timebase/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/tempo-timebase/",
+      "assets": [
+        "skills/audio/reaper/en/tempo-timebase/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "recording"
+    },
+    {
+      "id": "reaper/en/track-edit-groups",
+      "slug": "track-edit-groups",
+      "name": "reaper-track-edit-groups",
+      "title": "Track edit groups and matching item boundaries",
+      "description": "Propagate razor areas across linked tracks and limit which items follow an edge edit.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Media/Razor Edit",
+        "Track Group Manager",
+        "Grouping"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 129",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=129"
+        },
+        {
+          "title": "REAPER Videos · Track Edit Grouping",
+          "url": "https://www.reaper.fm/videos.php#nu_eQydFCLg"
+        },
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 130",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=130"
+        }
+      ],
+      "path": "skills/audio/reaper/en/track-edit-groups/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/track-edit-groups/SKILL.md",
+      "webPath": "skills/audio/reaper/en/track-edit-groups/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/track-edit-groups/",
+      "assets": [
+        "skills/audio/reaper/en/track-edit-groups/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "editing"
+    },
+    {
+      "id": "reaper/en/track-envelopes",
+      "slug": "track-envelopes",
+      "name": "reaper-track-envelopes",
+      "title": "Track envelopes before and after FX",
+      "description": "Set the gain entering a processor separately from the level reaching the mix.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Volume (Pre-FX)",
+        "Trim Volume",
+        "Envelope points"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 362",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=362"
+        },
+        {
+          "title": "REAPER Videos · The Automation Basics",
+          "url": "https://www.reaper.fm/videos.php#IBPIjLLnDhk"
+        }
+      ],
+      "path": "skills/audio/reaper/en/track-envelopes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/track-envelopes/SKILL.md",
+      "webPath": "skills/audio/reaper/en/track-envelopes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/track-envelopes/",
+      "assets": [
+        "skills/audio/reaper/en/track-envelopes/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "automation"
+    },
+    {
+      "id": "reaper/en/track-groups",
+      "slug": "track-groups",
+      "name": "reaper-track-groups",
+      "title": "Track groups and VCA Lead/Follow",
+      "description": "Link controls or apply an automated gain offset while retaining individual fader settings.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "VCA Lead",
+        "VCA Follow",
+        "Track Grouping Matrix"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 107",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=107"
+        },
+        {
+          "title": "REAPER Videos · VCAs or VCA Lead & Follow Tracks",
+          "url": "https://www.reaper.fm/videos.php#G-aZE97PD4w"
+        }
+      ],
+      "path": "skills/audio/reaper/en/track-groups/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/track-groups/SKILL.md",
+      "webPath": "skills/audio/reaper/en/track-groups/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/track-groups/",
+      "assets": [
+        "skills/audio/reaper/en/track-groups/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "routing"
+    },
+    {
+      "id": "reaper/en/track-wiring",
+      "slug": "track-wiring",
+      "name": "reaper-track-wiring",
+      "title": "Track Wiring Diagram and send handles",
+      "description": "Trace connections through inserts and create sends from three points on a track box.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Track Wiring Diagram",
+        "FX",
+        "Routing"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 52",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=52"
+        },
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 51",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=51"
+        }
+      ],
+      "path": "skills/audio/reaper/en/track-wiring/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/track-wiring/SKILL.md",
+      "webPath": "skills/audio/reaper/en/track-wiring/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/track-wiring/",
+      "assets": [
+        "skills/audio/reaper/en/track-wiring/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "routing"
+    },
+    {
+      "id": "reaper/en/universal-tracks",
+      "slug": "universal-tracks",
+      "name": "reaper-universal-tracks",
+      "title": "Universal tracks, media and buses",
+      "description": "Use the same track for file playback, instrument input, video or a return.",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Track",
+        "Input",
+        "FX",
+        "Routing"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 59",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=59"
+        },
+        {
+          "title": "REAPER Videos · Creating New Tracks",
+          "url": "https://www.reaper.fm/videos.php#Y8PgOA1zAwA"
+        },
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 405",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=405"
+        }
+      ],
+      "path": "skills/audio/reaper/en/universal-tracks/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/en/universal-tracks/SKILL.md",
+      "webPath": "skills/audio/reaper/en/universal-tracks/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/en/universal-tracks/",
+      "assets": [
+        "skills/audio/reaper/en/universal-tracks/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "recording"
+    },
+    {
+      "id": "reaper/zh-CN/action-list",
+      "slug": "action-list",
+      "name": "reaper-action-list",
+      "title": "动作列表分区与快捷键作用域",
+      "description": "按名称或按键查找动作，指定快捷键在哪个窗口生效。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "动作列表",
+        "作用域",
+        "快捷键",
+        "全局"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 299",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=299"
+        },
+        {
+          "title": "REAPER Videos · Multiple Main Keyboard Sections",
+          "url": "https://www.reaper.fm/videos.php#tT7sjrBlcVA"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/action-list/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/action-list/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/action-list/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/action-list/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/action-list/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "workspace"
+    },
+    {
+      "id": "reaper/zh-CN/audio-modulation",
+      "slug": "audio-modulation",
+      "name": "reaper-audio-modulation",
+      "title": "用音频电平调制插件参数",
+      "description": "把侧链电平区间映射到插件参数，并平滑参数响应。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "参数调制",
+        "音频控制信号",
+        "侧链"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 396",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=396"
+        },
+        {
+          "title": "REAPER Videos · FX Chains for Parameter Modulation",
+          "url": "https://www.reaper.fm/videos.php#v3itkh9vQJE"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/audio-modulation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/audio-modulation/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/audio-modulation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/audio-modulation/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/audio-modulation/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "automation"
+    },
+    {
+      "id": "reaper/zh-CN/automation-items",
+      "slug": "automation-items",
+      "name": "reaper-automation-items",
+      "title": "自动化对象的循环、共享与 LFO 曲线",
+      "description": "重复包络图案，调整变化深度而无需重画节点。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "自动化对象",
+        "共享池",
+        "低频振荡器",
+        "振幅"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 383",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=383"
+        },
+        {
+          "title": "REAPER Videos · Automation Items (Pooled)",
+          "url": "https://www.reaper.fm/videos.php#k7TlVPZhgds"
+        },
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 384",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=384"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/automation-items/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/automation-items/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/automation-items/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/automation-items/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/automation-items/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "automation"
+    },
+    {
+      "id": "reaper/zh-CN/automation-modes",
+      "slug": "automation-modes",
+      "name": "reaper-automation-modes",
+      "title": "自动化模式与松手行为",
+      "description": "判断已预备包络何时开始写入，以及松开推子后保留哪些变化。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "微调读取",
+        "触摸",
+        "锁定",
+        "写入"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 365",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=365"
+        },
+        {
+          "title": "REAPER Videos · Best Ways to Switch Automation Modes",
+          "url": "https://www.reaper.fm/videos.php#JHGGZiXUnqI"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/automation-modes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/automation-modes/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/automation-modes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/automation-modes/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/automation-modes/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "automation"
+    },
+    {
+      "id": "reaper/zh-CN/batch-converter",
+      "slug": "batch-converter",
+      "name": "reaper-batch-converter",
+      "title": "批量文件与对象转换及通道格式",
+      "description": "用同一套命名、处理和重采样设置批量转换文件或选中对象。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "批量转换",
+        "采样率",
+        "通道",
+        "效果"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 423",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=423"
+        },
+        {
+          "title": "REAPER Videos · The Batch/File Item Converter",
+          "url": "https://www.reaper.fm/videos.php#utvZdKixbsc"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/batch-converter/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/batch-converter/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/batch-converter/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/batch-converter/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/batch-converter/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "delivery"
+    },
+    {
+      "id": "reaper/zh-CN/cc-velocity",
+      "slug": "cc-velocity",
+      "name": "reaper-cc-velocity",
+      "title": "力度条与连续控制器曲线",
+      "description": "分别编辑起音力度、表情、延音和弯音消息。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "力度",
+        "控制器分道",
+        "弯音",
+        "贝塞尔"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 249",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=249"
+        },
+        {
+          "title": "REAPER Videos · Editing MIDI Drum Velocity",
+          "url": "https://www.reaper.fm/videos.php#gEGpYf5gUNY"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/cc-velocity/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/cc-velocity/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/cc-velocity/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/cc-velocity/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/cc-velocity/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "midi"
+    },
+    {
+      "id": "reaper/zh-CN/consolidate-tracks",
+      "slug": "consolidate-tracks",
+      "name": "reaper-consolidate-tracks",
+      "title": "整合轨道并按统一时间起点导出",
+      "description": "把分散剪辑整合到统一起点的音频文件，保留轨道混音处理的调整空间。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "整合导出",
+        "分轨文件",
+        "时间选区"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 414",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=414"
+        },
+        {
+          "title": "REAPER Videos · Consolidate & Export Tracks",
+          "url": "https://www.reaper.fm/videos.php#KClN0Pl-PWs"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/consolidate-tracks/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/consolidate-tracks/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/consolidate-tracks/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/consolidate-tracks/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/consolidate-tracks/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "delivery"
+    },
+    {
+      "id": "reaper/zh-CN/crossfades",
+      "slug": "crossfades",
+      "name": "reaper-crossfades",
+      "title": "自动交叉淡化与交叉淡化编辑器",
+      "description": "调整重叠段两侧的曲线，试听交接位置与持续时间。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "自动交叉淡化",
+        "交叉淡化编辑器",
+        "淡变"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 145",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=145"
+        },
+        {
+          "title": "REAPER Videos · The Crossfade Editor",
+          "url": "https://www.reaper.fm/videos.php#2-cqEofBG70"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/crossfades/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/crossfades/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/crossfades/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/crossfades/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/crossfades/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "editing"
+    },
+    {
+      "id": "reaper/zh-CN/custom-actions",
+      "slug": "custom-actions",
+      "name": "reaper-custom-actions",
+      "title": "自定义动作与 SWS 循环动作",
+      "description": "每次执行完整命令序列，或让同一按键逐次切换步骤。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "自定义动作",
+        "循环动作",
+        "SWS",
+        "撤销"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 307",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=307"
+        },
+        {
+          "title": "REAPER Videos · Custom Actions",
+          "url": "https://www.reaper.fm/videos.php#15Evzb7rWCo"
+        },
+        {
+          "title": "SWS Extension · Cycle Actions",
+          "url": "https://www.sws-extension.org/"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/custom-actions/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/custom-actions/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/custom-actions/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/custom-actions/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/custom-actions/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "workspace"
+    },
+    {
+      "id": "reaper/zh-CN/dry-run",
+      "slug": "dry-run",
+      "name": "reaper-dry-run",
+      "title": "渲染试算与响度统计",
+      "description": "不写出音频文件，直接查看综合响度、短时峰值与响度范围。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "渲染试算",
+        "综合响度",
+        "真峰值",
+        "响度范围"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 418",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=418"
+        },
+        {
+          "title": "REAPER Videos · Dry Render Run",
+          "url": "https://www.reaper.fm/videos.php#A1xYDfY_vdQ"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/dry-run/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/dry-run/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/dry-run/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/dry-run/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/dry-run/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "delivery"
+    },
+    {
+      "id": "reaper/zh-CN/dynamic-split",
+      "slug": "dynamic-split",
+      "name": "reaper-dynamic-split",
+      "title": "按瞬态或门限动态分割",
+      "description": "预览切点、保留起音，只移除持续低于门限的区间。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "动态分割",
+        "瞬态",
+        "噪声门",
+        "迟滞"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 150",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=150"
+        },
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 189",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=189"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/dynamic-split/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/dynamic-split/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/dynamic-split/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/dynamic-split/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/dynamic-split/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "editing"
+    },
+    {
+      "id": "reaper/zh-CN/fixed-lanes",
+      "slug": "fixed-lanes",
+      "name": "reaper-fixed-lanes",
+      "title": "固定分道与多层回放",
+      "description": "将每遍录音保存在独立分道，保留原对象的边界并指定同时发声的分道。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "固定分道",
+        "叠录",
+        "录音"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 169",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=169"
+        },
+        {
+          "title": "REAPER Videos · Recording & Comping & Lanes",
+          "url": "https://www.reaper.fm/videos.php#5YwwJ4ouvoM"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/fixed-lanes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/fixed-lanes/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/fixed-lanes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/fixed-lanes/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/fixed-lanes/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "recording"
+    },
+    {
+      "id": "reaper/zh-CN/folder-tracks",
+      "slug": "folder-tracks",
+      "name": "reaper-folder-tracks",
+      "title": "文件夹边界与父级发送",
+      "description": "按轨道顺序划定子混音，逐级追踪嵌套轨道的输出。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "文件夹轨",
+        "父级发送",
+        "主控"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 100",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=100"
+        },
+        {
+          "title": "REAPER Videos · 10. Folders",
+          "url": "https://www.reaper.fm/videos.php#GGY4UYBbxyM"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/folder-tracks/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/folder-tracks/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/folder-tracks/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/folder-tracks/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/folder-tracks/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "routing"
+    },
+    {
+      "id": "reaper/zh-CN/freeze-render",
+      "slug": "freeze-render",
+      "name": "reaper-freeze-render",
+      "title": "冻结、渲染分轨与应用对象效果",
+      "description": "按需选择可还原轨道、独立分轨文件或对象内的处理版本。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "冻结",
+        "分轨渲染",
+        "应用效果",
+        "录音版本"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 119",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=119"
+        },
+        {
+          "title": "REAPER Videos · Freezing Parts of an FX Chain",
+          "url": "https://www.reaper.fm/videos.php#wiwU6F2fhhQ"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/freeze-render/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/freeze-render/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/freeze-render/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/freeze-render/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/freeze-render/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "fx"
+    },
+    {
+      "id": "reaper/zh-CN/fx-browser",
+      "slug": "fx-browser",
+      "name": "reaper-fx-browser",
+      "title": "效果浏览器文件夹与效果链复用",
+      "description": "筛选插件列表，保存动态搜索，调用带顺序和设置的效果链。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "效果浏览器",
+        "智能文件夹",
+        "效果链",
+        "RfxChain"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 111",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=111"
+        },
+        {
+          "title": "REAPER Videos · The Search Filters",
+          "url": "https://www.reaper.fm/videos.php#27y1nA0gTR4"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/fx-browser/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/fx-browser/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/fx-browser/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/fx-browser/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/fx-browser/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "fx"
+    },
+    {
+      "id": "reaper/zh-CN/fx-containers",
+      "slug": "fx-containers",
+      "name": "reaper-fx-containers",
+      "title": "效果容器、嵌套链与干湿比",
+      "description": "把串并联组合当作一个效果处理，并映射需要控制的内部参数。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "效果容器",
+        "并行效果",
+        "干湿比",
+        "参数映射"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 344",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=344"
+        },
+        {
+          "title": "REAPER Videos · FX Containers & Parallel Routing",
+          "url": "https://www.reaper.fm/videos.php#cX5Cq_Roa9E"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/fx-containers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/fx-containers/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/fx-containers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/fx-containers/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/fx-containers/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "fx"
+    },
+    {
+      "id": "reaper/zh-CN/input-monitoring",
+      "slug": "input-monitoring",
+      "name": "reaper-input-monitoring",
+      "title": "输入录音、监听与录制轨道输出",
+      "description": "区分实际写入文件的信号和耳机中听到的信号。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "录音",
+        "监听",
+        "输入效果",
+        "输出"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 60",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=60"
+        },
+        {
+          "title": "REAPER Videos · Audio Track - Recording Modes",
+          "url": "https://www.reaper.fm/videos.php#HqKjC0W9eLE"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/input-monitoring/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/input-monitoring/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/input-monitoring/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/input-monitoring/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/input-monitoring/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "recording"
+    },
+    {
+      "id": "reaper/zh-CN/item-properties",
+      "slug": "item-properties",
+      "name": "reaper-item-properties",
+      "title": "对象边界、内容滑移与播放速率",
+      "description": "保持对象时间线位置不变，独立改变实际播放的源片段。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "对象属性",
+        "源偏移",
+        "滑移",
+        "循环源"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 134",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=134"
+        },
+        {
+          "title": "REAPER Videos · Media Item Properties - Part 1",
+          "url": "https://www.reaper.fm/videos.php#2h7Z61V3u5w"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/item-properties/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/item-properties/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/item-properties/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/item-properties/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/item-properties/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "editing"
+    },
+    {
+      "id": "reaper/zh-CN/latch-preview",
+      "slug": "latch-preview",
+      "name": "reaper-latch-preview",
+      "title": "锁定预览与选区写入",
+      "description": "联合试听多项参数变化，只把碰过的控件写入选区。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "锁定预览",
+        "时间选区",
+        "自动化"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 366",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=366"
+        },
+        {
+          "title": "REAPER Videos · Ducking with Latch Preview",
+          "url": "https://www.reaper.fm/videos.php#RTXEE-4a--0"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/latch-preview/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/latch-preview/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/latch-preview/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/latch-preview/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/latch-preview/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "automation"
+    },
+    {
+      "id": "reaper/zh-CN/loudness-normalization",
+      "slug": "loudness-normalization",
+      "name": "reaper-loudness-normalization",
+      "title": "综合响度归一化与真峰值限制",
+      "description": "根据目标响度计算增益，为独立文件或相关分轨设置峰值上限。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "归一化",
+        "综合响度",
+        "真峰值",
+        "砖墙限制"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 416",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=416"
+        },
+        {
+          "title": "REAPER Videos · Post Processing Render",
+          "url": "https://www.reaper.fm/videos.php#M7QW3CTxWXo"
+        },
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 418",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=418"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/loudness-normalization/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/loudness-normalization/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/loudness-normalization/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/loudness-normalization/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/loudness-normalization/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "delivery"
+    },
+    {
+      "id": "reaper/zh-CN/markers-regions",
+      "slug": "markers-regions",
+      "name": "reaper-markers-regions",
+      "title": "标记、区域与内容联动",
+      "description": "为时间点和区间命名，移动区域时选择是否带上编排内容。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "标记",
+        "区域",
+        "区域管理器"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 179",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=179"
+        },
+        {
+          "title": "REAPER Videos · 12. Markers & Regions",
+          "url": "https://www.reaper.fm/videos.php#rPUFHabfdI0"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/markers-regions/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/markers-regions/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/markers-regions/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/markers-regions/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/markers-regions/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "delivery"
+    },
+    {
+      "id": "reaper/zh-CN/media-explorer",
+      "slug": "media-explorer",
+      "name": "reaper-media-explorer",
+      "title": "媒体浏览器试听、数据库与采样器载入",
+      "description": "跨文件夹检索，按工程速度试听循环，把选区送入采样器。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "媒体浏览器",
+        "速度匹配",
+        "数据库",
+        "采样器"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 89",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=89"
+        },
+        {
+          "title": "REAPER Videos · The Media Explorer",
+          "url": "https://www.reaper.fm/videos.php#G003L7RrZVE"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/media-explorer/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/media-explorer/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/media-explorer/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/media-explorer/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/media-explorer/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "workspace"
+    },
+    {
+      "id": "reaper/zh-CN/midi-editor",
+      "slug": "midi-editor",
+      "name": "reaper-midi-editor",
+      "title": "钢琴卷帘、音符长度与音阶吸附",
+      "description": "在 MIDI 编辑器中分别控制音高范围和节奏位置。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "钢琴卷帘",
+        "音阶吸附",
+        "网格",
+        "MIDI 编辑器"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 256",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=256"
+        },
+        {
+          "title": "REAPER Videos · Snap to Key - MIDI",
+          "url": "https://www.reaper.fm/videos.php#dRN5NToxBlw"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/midi-editor/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/midi-editor/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/midi-editor/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/midi-editor/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/midi-editor/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "midi"
+    },
+    {
+      "id": "reaper/zh-CN/midi-recording",
+      "slug": "midi-recording",
+      "name": "reaper-midi-recording",
+      "title": "MIDI 叠录、替换、触摸与锁定",
+      "description": "判断新音符到来前后及演奏停顿期间，哪些原音符会保留。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "MIDI 叠录",
+        "替换",
+        "触摸",
+        "锁定"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 73",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=73"
+        },
+        {
+          "title": "REAPER Videos · MIDI Track Recording Modes",
+          "url": "https://www.reaper.fm/videos.php#9S89oKjUfvs"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/midi-recording/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/midi-recording/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/midi-recording/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/midi-recording/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/midi-recording/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "midi"
+    },
+    {
+      "id": "reaper/zh-CN/midi-routing",
+      "slug": "midi-routing",
+      "name": "reaper-midi-routing",
+      "title": "MIDI 总线筛选与 JSFX 通道映射",
+      "description": "按来源通道筛选事件，重映射目标通道并送入指定乐器。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "MIDI 总线",
+        "通道",
+        "JSFX",
+        "路由"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 356",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=356"
+        },
+        {
+          "title": "REAPER Videos · Creating MIDI Sends",
+          "url": "https://www.reaper.fm/videos.php#YTQVIHPKzc0"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/midi-routing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/midi-routing/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/midi-routing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/midi-routing/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/midi-routing/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "midi"
+    },
+    {
+      "id": "reaper/zh-CN/monitoring-fx",
+      "slug": "monitoring-fx",
+      "name": "reaper-monitoring-fx",
+      "title": "监听效果与主控渲染路径",
+      "description": "让耳机校正和监听分析独立于导出的主混音。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "监听效果",
+        "主控",
+        "输入效果"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 118",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=118"
+        },
+        {
+          "title": "REAPER Videos · Bypassing Master Buss FX - Reference Mixes",
+          "url": "https://www.reaper.fm/videos.php#IQcCbj_cOnA"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/monitoring-fx/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/monitoring-fx/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/monitoring-fx/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/monitoring-fx/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/monitoring-fx/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "fx"
+    },
+    {
+      "id": "reaper/zh-CN/mouse-modifiers",
+      "slug": "mouse-modifiers",
+      "name": "reaper-mouse-modifiers",
+      "title": "鼠标修饰键、上下文与手势",
+      "description": "仅更改指定命中区域和手势，保留相邻区域的拖动行为。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "鼠标修饰键",
+        "上下文",
+        "拖动",
+        "鼠标映射"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 310",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=310"
+        },
+        {
+          "title": "REAPER Videos · The Best Mouse Modifiers - You Didn't Know - Part 1",
+          "url": "https://www.reaper.fm/videos.php#miPeqs0m3rM"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/mouse-modifiers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/mouse-modifiers/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/mouse-modifiers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/mouse-modifiers/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/mouse-modifiers/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "workspace"
+    },
+    {
+      "id": "reaper/zh-CN/multi-item-midi",
+      "slug": "multi-item-midi",
+      "name": "reaper-multi-item-midi",
+      "title": "多对象 MIDI 显示与编辑权限",
+      "description": "叠加参考音符，解锁多个声部一起编辑，并指定新事件写入的位置。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "MIDI 编辑器",
+        "轨道列表",
+        "当前对象",
+        "事件筛选"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 266",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=266"
+        },
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 265",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=265"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/multi-item-midi/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/multi-item-midi/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/multi-item-midi/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/multi-item-midi/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/multi-item-midi/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "midi"
+    },
+    {
+      "id": "reaper/zh-CN/multi-output-instruments",
+      "slug": "multi-output-instruments",
+      "name": "reaper-multi-output-instruments",
+      "title": "多输出乐器与 MIDI 输入分配",
+      "description": "为乐器各输出对建立独立返回轨，用 MIDI 通道指定声部。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "虚拟乐器",
+        "多通道",
+        "独立输出",
+        "MIDI"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 340",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=340"
+        },
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 73",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=73"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/multi-output-instruments/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/multi-output-instruments/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/multi-output-instruments/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/multi-output-instruments/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/multi-output-instruments/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "midi"
+    },
+    {
+      "id": "reaper/zh-CN/oversampling",
+      "slug": "oversampling",
+      "name": "reaper-oversampling",
+      "title": "效果链与单插件过采样",
+      "description": "提高非线性插件的处理采样率，判断效果链和实例同时设置时的实际速率。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "过采样",
+        "插件实例",
+        "效果链",
+        "采样率"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 340",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=340"
+        },
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 117",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=117"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/oversampling/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/oversampling/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/oversampling/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/oversampling/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/oversampling/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "fx"
+    },
+    {
+      "id": "reaper/zh-CN/parallel-fx",
+      "slug": "parallel-fx",
+      "name": "reaper-parallel-fx",
+      "title": "并行效果与输出叠加",
+      "description": "将相邻插件改成并行，控制送往下一级串联效果的合成电平。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "并行效果",
+        "MIDI 合并",
+        "湿声",
+        "增益"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 116",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=116"
+        },
+        {
+          "title": "REAPER Videos · Parallel FX on the Same Track",
+          "url": "https://www.reaper.fm/videos.php#jep4qzrZIo0"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/parallel-fx/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/parallel-fx/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/parallel-fx/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/parallel-fx/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/parallel-fx/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "fx"
+    },
+    {
+      "id": "reaper/zh-CN/parameter-links",
+      "slug": "parameter-links",
+      "name": "reaper-parameter-links",
+      "title": "LFO、MIDI 与插件参数链接",
+      "description": "缩放或反转另一控件的变化，跟随 MIDI CC 或同步周期调制。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "参数链接",
+        "LFO",
+        "MIDI 控制器",
+        "缩放"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 395",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=395"
+        },
+        {
+          "title": "REAPER Videos · Parameter Modulation with an LFO",
+          "url": "https://www.reaper.fm/videos.php#K9OdMf8A92A"
+        },
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 397",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=397"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/parameter-links/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/parameter-links/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/parameter-links/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/parameter-links/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/parameter-links/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "automation"
+    },
+    {
+      "id": "reaper/zh-CN/performance-meter",
+      "slug": "performance-meter",
+      "name": "reaper-performance-meter",
+      "title": "性能表、缓冲与预处理",
+      "description": "对照实时音频块时限、各轨处理负载和插件延迟补偿。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "性能表",
+        "实时负载",
+        "延迟补偿",
+        "缓冲"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 45",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=45"
+        },
+        {
+          "title": "REAPER Videos · Adjusting the Buffer or Block Size",
+          "url": "https://www.reaper.fm/videos.php#303eDz-8SW0"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/performance-meter/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/performance-meter/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/performance-meter/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/performance-meter/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/performance-meter/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "fx"
+    },
+    {
+      "id": "reaper/zh-CN/pin-connector",
+      "slug": "pin-connector",
+      "name": "reaper-pin-connector",
+      "title": "多通道轨道与插件引脚",
+      "description": "保留原始立体声，把处理结果写到另一对通道。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "插件引脚",
+        "轨道通道",
+        "并行处理"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 342",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=342"
+        },
+        {
+          "title": "REAPER Videos · The Plugin Pin Connector",
+          "url": "https://www.reaper.fm/videos.php#NIhFXvkB120"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/pin-connector/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/pin-connector/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/pin-connector/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/pin-connector/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/pin-connector/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "routing"
+    },
+    {
+      "id": "reaper/zh-CN/pooled-midi",
+      "slug": "pooled-midi",
+      "name": "reaper-pooled-midi",
+      "title": "对象编组与 MIDI 源共享",
+      "description": "用编组联动编排操作，通过共享源同步音符修改。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "共享 MIDI",
+        "对象编组",
+        "解除共享"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 125",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=125"
+        },
+        {
+          "title": "REAPER Videos · Pooled MIDI Items",
+          "url": "https://www.reaper.fm/videos.php#ZljUFJYg8gk"
+        },
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 133",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=133"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/pooled-midi/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/pooled-midi/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/pooled-midi/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/pooled-midi/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/pooled-midi/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "midi"
+    },
+    {
+      "id": "reaper/zh-CN/project-bay",
+      "slug": "project-bay",
+      "name": "reaper-project-bay",
+      "title": "工程资源池引用与目录清理",
+      "description": "区分编排区实例、保留的媒体源与当前工程未引用的磁盘文件。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "工程资源池",
+        "源媒体",
+        "保留",
+        "清理目录"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 221",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=221"
+        },
+        {
+          "title": "REAPER Videos · Cleaning Up & Deleting Unused Files",
+          "url": "https://www.reaper.fm/videos.php#93PmxVjqZBI"
+        },
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 453",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=453"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/project-bay/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/project-bay/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/project-bay/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/project-bay/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/project-bay/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "delivery"
+    },
+    {
+      "id": "reaper/zh-CN/punch-recording",
+      "slug": "punch-recording",
+      "name": "reaper-punch-recording",
+      "title": "按时间选区或对象穿插录音",
+      "description": "分别指定播放和补录范围，通过对象边缘找回多录的片段。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "自动穿插录音",
+        "循环",
+        "录音模式"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 65",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=65"
+        },
+        {
+          "title": "REAPER Videos · Recording Modes (Punching)",
+          "url": "https://www.reaper.fm/videos.php#bjb8G6jnkUo"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/punch-recording/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/punch-recording/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/punch-recording/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/punch-recording/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/punch-recording/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "recording"
+    },
+    {
+      "id": "reaper/zh-CN/quantize-humanize",
+      "slug": "quantize-humanize",
+      "name": "reaper-quantize-humanize",
+      "title": "量化强度与人性化偏移",
+      "description": "校正音符起点或终点，分别控制时序和力度的随机变化。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "量化",
+        "人性化",
+        "强度",
+        "摇摆"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 261",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=261"
+        },
+        {
+          "title": "REAPER Videos · Quantizing MIDI",
+          "url": "https://www.reaper.fm/videos.php#lyDSCKfr2uc"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/quantize-humanize/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/quantize-humanize/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/quantize-humanize/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/quantize-humanize/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/quantize-humanize/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "midi"
+    },
+    {
+      "id": "reaper/zh-CN/razor-edits",
+      "slug": "razor-edits",
+      "name": "reaper-razor-edits",
+      "title": "媒体与包络的剃刀区域编辑",
+      "description": "跨轨框选后直接移动、复制或伸缩内容，无需预先切开。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "剃刀编辑",
+        "区域选择",
+        "包络",
+        "伸缩"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 125",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=125"
+        },
+        {
+          "title": "REAPER Videos · Razor Editing",
+          "url": "https://www.reaper.fm/videos.php#dl8OWuMVN8s"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/razor-edits/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/razor-edits/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/razor-edits/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/razor-edits/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/razor-edits/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "editing"
+    },
+    {
+      "id": "reaper/zh-CN/region-render-matrix",
+      "slug": "region-render-matrix",
+      "name": "reaper-region-render-matrix",
+      "title": "区域渲染矩阵与文件名通配符",
+      "description": "勾选轨道与区域交叉点，为每个输出生成可区分的名称。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "区域渲染矩阵",
+        "通配符",
+        "分轨"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 422",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=422"
+        },
+        {
+          "title": "REAPER Videos · 16. Rendering",
+          "url": "https://www.reaper.fm/videos.php#S5zSy-fOu2s"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/region-render-matrix/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/region-render-matrix/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/region-render-matrix/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/region-render-matrix/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/region-render-matrix/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "delivery"
+    },
+    {
+      "id": "reaper/zh-CN/render-queue",
+      "slug": "render-queue",
+      "name": "reaper-render-queue",
+      "title": "渲染队列与工程快照",
+      "description": "把多套输出配置加入队列，工程修改后替换旧任务。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "渲染队列",
+        "预设",
+        "工程快照"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 421",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=421"
+        },
+        {
+          "title": "REAPER Videos · The Render Queue",
+          "url": "https://www.reaper.fm/videos.php#A9EQGs2mUVc"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/render-queue/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/render-queue/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/render-queue/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/render-queue/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/render-queue/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "delivery"
+    },
+    {
+      "id": "reaper/zh-CN/render-sources",
+      "slug": "render-sources",
+      "name": "reaper-render-sources",
+      "title": "渲染来源、主控处理与时间范围",
+      "description": "选择信号路径，决定按轨道、媒体对象还是剃刀区域分文件。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "渲染到文件",
+        "分轨",
+        "范围",
+        "剃刀区域"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 419",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=419"
+        },
+        {
+          "title": "REAPER Videos · Adjusting the Render Bounds",
+          "url": "https://www.reaper.fm/videos.php#vgbKG9UCVcU"
+        },
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 416",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=416"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/render-sources/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/render-sources/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/render-sources/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/render-sources/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/render-sources/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "delivery"
+    },
+    {
+      "id": "reaper/zh-CN/ripple-editing",
+      "slug": "ripple-editing",
+      "name": "reaper-ripple-editing",
+      "title": "波纹编辑范围与时间线联动",
+      "description": "单轨消除空隙，或让编排、标记与速度变化一起移动。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "波纹编辑",
+        "速度图",
+        "标记"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 139",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=139"
+        },
+        {
+          "title": "REAPER Videos · Ripple Editing",
+          "url": "https://www.reaper.fm/videos.php#rXwrW5Dc9nE"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/ripple-editing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/ripple-editing/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/ripple-editing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/ripple-editing/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/ripple-editing/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "editing"
+    },
+    {
+      "id": "reaper/zh-CN/routing-matrix",
+      "slug": "routing-matrix",
+      "name": "reaper-routing-matrix",
+      "title": "路由矩阵与硬件输出",
+      "description": "读懂轨道交叉点，把独立监听混音送到指定声卡输出对。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "路由矩阵",
+        "硬件输出",
+        "监听混音"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 49",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=49"
+        },
+        {
+          "title": "REAPER Videos · The Routing Matrix",
+          "url": "https://www.reaper.fm/videos.php#oAfF6lNlMQk"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/routing-matrix/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/routing-matrix/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/routing-matrix/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/routing-matrix/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/routing-matrix/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "routing"
+    },
+    {
+      "id": "reaper/zh-CN/screensets",
+      "slug": "screensets",
+      "name": "reaper-screensets",
+      "title": "轨道视图与窗口屏幕集",
+      "description": "分别调用工程内轨道可见性与跨工程窗口布局。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "屏幕集",
+        "轨道视图",
+        "窗口集",
+        "轨道管理器"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 228",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=228"
+        },
+        {
+          "title": "REAPER Videos · Screensets - Part 1 - Windows",
+          "url": "https://www.reaper.fm/videos.php#HnFVhBhyzkY"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/screensets/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/screensets/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/screensets/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/screensets/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/screensets/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "workspace"
+    },
+    {
+      "id": "reaper/zh-CN/sends-receives",
+      "slug": "sends-receives",
+      "name": "reaper-sends-receives",
+      "title": "拖建发送与选择取样位置",
+      "description": "根据取样位置判断插入效果、推子和声像是否影响接收端。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "发送",
+        "接收",
+        "推子前",
+        "推子后"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 49",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=49"
+        },
+        {
+          "title": "REAPER Videos · Types of Sends",
+          "url": "https://www.reaper.fm/videos.php#q2doJ2NBpmE"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/sends-receives/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/sends-receives/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/sends-receives/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/sends-receives/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/sends-receives/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "routing"
+    },
+    {
+      "id": "reaper/zh-CN/sidechain",
+      "slug": "sidechain",
+      "name": "reaper-sidechain",
+      "title": "用 3/4 通道驱动 ReaComp 侧链",
+      "description": "用另一轨控制检测电平，只压缩主信号通道对。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "ReaComp",
+        "侧链",
+        "辅助输入",
+        "检测器"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 343",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=343"
+        },
+        {
+          "title": "REAPER Videos · Drag and Drop Sidechains",
+          "url": "https://www.reaper.fm/videos.php#qL7qRzFGrkI"
+        },
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 342",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=342"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/sidechain/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/sidechain/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/sidechain/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/sidechain/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/sidechain/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "routing"
+    },
+    {
+      "id": "reaper/zh-CN/snap-offset",
+      "slug": "snap-offset",
+      "name": "reaper-snap-offset",
+      "title": "网格吸附与对象吸附偏移",
+      "description": "把对象内部的瞬态对齐网格，保留起音前的素材。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "吸附",
+        "网格",
+        "吸附偏移"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 141",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=141"
+        },
+        {
+          "title": "REAPER Videos · The Snap Offset",
+          "url": "https://www.reaper.fm/videos.php#x4Snx3xV-cA"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/snap-offset/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/snap-offset/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/snap-offset/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/snap-offset/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/snap-offset/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "editing"
+    },
+    {
+      "id": "reaper/zh-CN/spectral-edits",
+      "slug": "spectral-edits",
+      "name": "reaper-spectral-edits",
+      "title": "频谱峰值与局部频段编辑",
+      "description": "在声谱图中定位窄频段，只在所选时段内衰减。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "频谱峰值",
+        "声谱图",
+        "频谱编辑",
+        "FFT"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 154",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=154"
+        },
+        {
+          "title": "REAPER Videos · Spectral Editing",
+          "url": "https://www.reaper.fm/videos.php#vSBO_VC9q3E"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/spectral-edits/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/spectral-edits/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/spectral-edits/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/spectral-edits/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/spectral-edits/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "editing"
+    },
+    {
+      "id": "reaper/zh-CN/step-input",
+      "slug": "step-input",
+      "name": "reaper-step-input",
+      "title": "用 MIDI 键盘或功能键步进输入",
+      "description": "无需实时录音，在编辑光标处逐步输入音高并控制步长。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "步进输入",
+        "功能键",
+        "音符长度"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 263",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=263"
+        },
+        {
+          "title": "REAPER Videos · Step Recording MIDI Keys",
+          "url": "https://www.reaper.fm/videos.php#gUMc243NxSM"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/step-input/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/step-input/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/step-input/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/step-input/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/step-input/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "midi"
+    },
+    {
+      "id": "reaper/zh-CN/stretch-markers",
+      "slug": "stretch-markers",
+      "name": "reaper-stretch-markers",
+      "title": "伸缩标记与局部变速",
+      "description": "在锚点之间移动起音，控制相邻区间的伸缩分配。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "伸缩标记",
+        "播放速率",
+        "瞬态"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 196",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=196"
+        },
+        {
+          "title": "REAPER Videos · Stretch Markers",
+          "url": "https://www.reaper.fm/videos.php#rMg_3AI6MKo"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/stretch-markers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/stretch-markers/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/stretch-markers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/stretch-markers/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/stretch-markers/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "editing"
+    },
+    {
+      "id": "reaper/zh-CN/subprojects",
+      "slug": "subprojects",
+      "name": "reaper-subprojects",
+      "title": "子工程与渲染代理音频",
+      "description": "在独立标签页编辑嵌套 RPP，控制父工程听到的渲染范围。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "子工程",
+        "RPP",
+        "代理音频",
+        "工程标签页"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 236",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=236"
+        },
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 239",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=239"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/subprojects/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/subprojects/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/subprojects/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/subprojects/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/subprojects/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "workspace"
+    },
+    {
+      "id": "reaper/zh-CN/swipe-comping",
+      "slug": "swipe-comping",
+      "name": "reaper-swipe-comping",
+      "title": "滑选合成与区域同步",
+      "description": "滑选源分道片段合成新分道，微调衔接并处理失去同步的区域。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "选编",
+        "合成区域",
+        "固定分道"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 171",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=171"
+        },
+        {
+          "title": "REAPER Videos · Track Lanes & Comping",
+          "url": "https://www.reaper.fm/videos.php#QKql5MD-dCA"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/swipe-comping/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/swipe-comping/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/swipe-comping/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/swipe-comping/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/swipe-comping/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "recording"
+    },
+    {
+      "id": "reaper/zh-CN/take-fx",
+      "slug": "take-fx",
+      "name": "reaper-take-fx",
+      "title": "单个录音版本的效果与包络",
+      "description": "对单个版本加效果，绘制随对象移动的音高或增益修正。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "版本效果",
+        "对象包络",
+        "音高",
+        "静音"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 377",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=377"
+        },
+        {
+          "title": "REAPER Videos · Take Envelopes",
+          "url": "https://www.reaper.fm/videos.php#hl9X3CVkdLQ"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/take-fx/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/take-fx/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/take-fx/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/take-fx/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/take-fx/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "editing"
+    },
+    {
+      "id": "reaper/zh-CN/takes",
+      "slug": "takes",
+      "name": "reaper-takes",
+      "title": "切换录音版本与分段选编",
+      "description": "在同一对象中保留多次录音，切开后逐段选择要播放的版本。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "录音版本",
+        "裁剪",
+        "分割",
+        "合成"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 161",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=161"
+        },
+        {
+          "title": "REAPER Videos · Comping Takes",
+          "url": "https://www.reaper.fm/videos.php#9zyld5BicWQ"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/takes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/takes/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/takes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/takes/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/takes/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "recording"
+    },
+    {
+      "id": "reaper/zh-CN/templates",
+      "slug": "templates",
+      "name": "reaper-templates",
+      "title": "轨道模板与工程模板的保存范围",
+      "description": "在现有工程插入成组轨道，或用保存的设置初始化新工程。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "轨道模板",
+        "工程模板",
+        "路由"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 63",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=63"
+        },
+        {
+          "title": "REAPER Videos · Track Templates",
+          "url": "https://www.reaper.fm/videos.php#ipPjRkvYm34"
+        },
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 233",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=233"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/templates/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/templates/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/templates/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/templates/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/templates/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "workspace"
+    },
+    {
+      "id": "reaper/zh-CN/tempo-timebase",
+      "slug": "tempo-timebase",
+      "name": "reaper-tempo-timebase",
+      "title": "速度标记、拍号与音频时间基准",
+      "description": "速度变化时，决定音频跟随拍点还是固定在绝对时间。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "时间基准",
+        "速度图",
+        "拍号",
+        "BPM"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 200",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=200"
+        },
+        {
+          "title": "REAPER Videos · Creating a Tempo Map",
+          "url": "https://www.reaper.fm/videos.php#sjT9WuC1Zc0"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/tempo-timebase/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/tempo-timebase/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/tempo-timebase/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/tempo-timebase/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/tempo-timebase/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "recording"
+    },
+    {
+      "id": "reaper/zh-CN/track-edit-groups",
+      "slug": "track-edit-groups",
+      "name": "reaper-track-edit-groups",
+      "title": "轨道剪辑编组与对象边界匹配",
+      "description": "跨轨同步剃刀选区，限定哪些对象跟随边缘编辑。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "多轨联动",
+        "剃刀编辑",
+        "轨道组管理器"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 129",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=129"
+        },
+        {
+          "title": "REAPER Videos · Track Edit Grouping",
+          "url": "https://www.reaper.fm/videos.php#nu_eQydFCLg"
+        },
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 130",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=130"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/track-edit-groups/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/track-edit-groups/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/track-edit-groups/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/track-edit-groups/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/track-edit-groups/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "editing"
+    },
+    {
+      "id": "reaper/zh-CN/track-envelopes",
+      "slug": "track-envelopes",
+      "name": "reaper-track-envelopes",
+      "title": "效果前后的轨道包络",
+      "description": "分开控制进入处理器的增益和送入混音的音量。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "效果前音量",
+        "音量微调",
+        "包络点"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 362",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=362"
+        },
+        {
+          "title": "REAPER Videos · The Automation Basics",
+          "url": "https://www.reaper.fm/videos.php#IBPIjLLnDhk"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/track-envelopes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/track-envelopes/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/track-envelopes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/track-envelopes/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/track-envelopes/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "automation"
+    },
+    {
+      "id": "reaper/zh-CN/track-groups",
+      "slug": "track-groups",
+      "name": "reaper-track-groups",
+      "title": "轨道编组与 VCA 主控跟随",
+      "description": "联动多个控件，或保留各轨推子位置并叠加自动化增益偏移。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "VCA 主控",
+        "VCA 跟随",
+        "轨道编组矩阵"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 107",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=107"
+        },
+        {
+          "title": "REAPER Videos · VCAs or VCA Lead & Follow Tracks",
+          "url": "https://www.reaper.fm/videos.php#G-aZE97PD4w"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/track-groups/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/track-groups/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/track-groups/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/track-groups/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/track-groups/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "routing"
+    },
+    {
+      "id": "reaper/zh-CN/track-wiring",
+      "slug": "track-wiring",
+      "name": "reaper-track-wiring",
+      "title": "轨道接线图与发送手柄",
+      "description": "沿效果链追踪连线，从轨道框的三个位置建立发送。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "轨道接线图",
+        "效果链",
+        "路由"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 52",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=52"
+        },
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 51",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=51"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/track-wiring/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/track-wiring/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/track-wiring/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/track-wiring/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/track-wiring/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "routing"
+    },
+    {
+      "id": "reaper/zh-CN/universal-tracks",
+      "slug": "universal-tracks",
+      "name": "reaper-universal-tracks",
+      "title": "通用轨道、媒体与总线",
+      "description": "用同一种轨道播放文件、接入乐器、承载视频或接收发送信号。",
+      "app": "reaper",
+      "appName": "REAPER",
+      "appVersion": "7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "通用轨道",
+        "输入",
+        "效果链",
+        "路由"
+      ],
+      "sources": [
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 59",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=59"
+        },
+        {
+          "title": "REAPER Videos · Creating New Tracks",
+          "url": "https://www.reaper.fm/videos.php#Y8PgOA1zAwA"
+        },
+        {
+          "title": "Cockos · REAPER User Guide 7.86 · p. 405",
+          "url": "https://www.reaper.fm/userguide/ReaperUserGuide786c.pdf#page=405"
+        }
+      ],
+      "path": "skills/audio/reaper/zh-CN/universal-tracks/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/reaper/zh-CN/universal-tracks/SKILL.md",
+      "webPath": "skills/audio/reaper/zh-CN/universal-tracks/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/reaper/zh-CN/universal-tracks/",
+      "assets": [
+        "skills/audio/reaper/zh-CN/universal-tracks/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "recording"
     },
     {
       "id": "power-bi/en/analytics-lines",

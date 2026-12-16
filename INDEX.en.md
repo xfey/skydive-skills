@@ -1586,6 +1586,71 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 - **[Varispeed modes and resulting tempo](./skills/audio/logic-pro/en/varispeed/SKILL.md)** — Scale project speed with pitch compensation, tape-style pitch change or external MIDI transposition.
 - **[VCA faders and audio subgroups](./skills/audio/logic-pro/en/vca-faders/SKILL.md)** — Move levels across different outputs and predict how grouped post-fader sends respond.
 
+### [REAPER](./skills/audio/reaper/en/INDEX.md)
+
+- **[Action List sections and shortcut scope](./skills/audio/reaper/en/action-list/SKILL.md)** — Find commands by name or binding and decide which window receives a shortcut.
+- **[Audio-driven parameter modulation](./skills/audio/reaper/en/audio-modulation/SKILL.md)** — Map a sidechain’s level range to a plug-in control and smooth the response.
+- **[Automation item loops, pools and LFO shapes](./skills/audio/reaper/en/automation-items/SKILL.md)** — Repeat envelope patterns and vary their depth without redrawing points.
+- **[Automation modes and fader release](./skills/audio/reaper/en/automation-modes/SKILL.md)** — Determine when an armed envelope starts writing and what survives after release.
+- **[Batch File/Item Converter and channel formats](./skills/audio/reaper/en/batch-converter/SKILL.md)** — Convert mixed source files or selected items with a shared naming, FX and resampling setup.
+- **[Velocity bars and continuous controller curves](./skills/audio/reaper/en/cc-velocity/SKILL.md)** — Edit note attacks separately from expression, sustain and pitch bend messages.
+- **[Consolidate tracks for time-aligned interchange](./skills/audio/reaper/en/consolidate-tracks/SKILL.md)** — Create aligned audio files from fragmented edits while leaving track mix processing out.
+- **[Auto-crossfade and the Crossfade Editor](./skills/audio/reaper/en/crossfades/SKILL.md)** — Shape both sides of an overlap and audition its center and duration.
+- **[Custom actions and SWS Cycle Actions](./skills/audio/reaper/en/custom-actions/SKILL.md)** — Run an ordered sequence per invocation or advance to a different step on each press.
+- **[Dry run render and loudness statistics](./skills/audio/reaper/en/dry-run/SKILL.md)** — Inspect integrated loudness, short peaks and dynamic range without writing audio.
+- **[Dynamic Split at transients or gate crossings](./skills/audio/reaper/en/dynamic-split/SKILL.md)** — Preview slice points, preserve attacks and remove only sustained quiet intervals.
+- **[Fixed track lanes and layered playback](./skills/audio/reaper/en/fixed-lanes/SKILL.md)** — Record separate passes without splitting earlier items and choose which lanes sound together.
+- **[Folder boundaries and parent sends](./skills/audio/reaper/en/folder-tracks/SKILL.md)** — Define a submix by track order and trace its path through nested parents.
+- **[Freeze, render stems or apply FX to items](./skills/audio/reaper/en/freeze-render/SKILL.md)** — Choose between reversible track processing, a separate stem and a printed take.
+- **[FX Browser folders and reusable chains](./skills/audio/reaper/en/fx-browser/SKILL.md)** — Filter the plug-in list, save dynamic searches and recall ordered processors with settings.
+- **[FX Containers, nested chains and wet mix](./skills/audio/reaper/en/fx-containers/SKILL.md)** — Treat a serial or parallel network as one effect and expose selected internal controls.
+- **[Record input, monitor and print track output](./skills/audio/reaper/en/input-monitoring/SKILL.md)** — Separate the signal committed to disk from what passes through the monitor path.
+- **[Item bounds, slip editing and playback rate](./skills/audio/reaper/en/item-properties/SKILL.md)** — Change the audible source range independently of the item’s timeline position.
+- **[Latch Preview and bounded writes](./skills/audio/reaper/en/latch-preview/SKILL.md)** — Audition several parameter changes together and commit only touched controls over a range.
+- **[LUFS-I normalization and true-peak limiting](./skills/audio/reaper/en/loudness-normalization/SKILL.md)** — Calculate gain from a loudness target and control peaks across separate or related files.
+- **[Markers, regions and moving contents](./skills/audio/reaper/en/markers-regions/SKILL.md)** — Name points and spans, then move a region with or without its arrangement.
+- **[Media Explorer preview, databases and sampler insertion](./skills/audio/reaper/en/media-explorer/SKILL.md)** — Search across folders, audition loops at project tempo and send a selection to the sampler.
+- **[Piano roll, note length and key snap](./skills/audio/reaper/en/midi-editor/SKILL.md)** — Control pitch constraints and rhythmic placement independently in the MIDI editor.
+- **[MIDI overdub, replace, touch and latch](./skills/audio/reaper/en/midi-recording/SKILL.md)** — Choose which old notes survive recording gaps and the first incoming note.
+- **[MIDI bus filtering and JSFX remapping](./skills/audio/reaper/en/midi-routing/SKILL.md)** — Filter events by source channel, remap their destination and target a specific instrument.
+- **[Monitoring FX and the master render path](./skills/audio/reaper/en/monitoring-fx/SKILL.md)** — Keep headphone correction and monitoring analysis outside the exported master.
+- **[Mouse Modifier contexts and gestures](./skills/audio/reaper/en/mouse-modifiers/SKILL.md)** — Change one hit zone and gesture while keeping adjacent item and arrange behaviors intact.
+- **[Multi-item MIDI visibility and editability](./skills/audio/reaper/en/multi-item-midi/SKILL.md)** — Overlay reference notes, unlock several parts for editing and choose where new events land.
+- **[Multi-output instruments and MIDI feeds](./skills/audio/reaper/en/multi-output-instruments/SKILL.md)** — Build separate returns for instrument output pairs and address parts by MIDI channel.
+- **[Chain and FX instance oversampling](./skills/audio/reaper/en/oversampling/SKILL.md)** — Raise processing rates for nonlinear FX and predict the effective rate when two settings overlap.
+- **[Parallel FX rows and summed outputs](./skills/audio/reaper/en/parallel-fx/SKILL.md)** — Split a chain at adjacent plug-ins and control the level entering the next serial stage.
+- **[LFO, MIDI and FX parameter links](./skills/audio/reaper/en/parameter-links/SKILL.md)** — Scale or invert another control, follow a MIDI CC or synchronize a repeating modulation.
+- **[Performance Meter, buffering and anticipative FX](./skills/audio/reaper/en/performance-meter/SKILL.md)** — Compare real-time block deadlines with track CPU cost and plug-in delay compensation.
+- **[Multichannel tracks and plug-in pins](./skills/audio/reaper/en/pin-connector/SKILL.md)** — Keep a dry stereo pair intact while writing processed output to a second pair.
+- **[Item groups and pooled MIDI sources](./skills/audio/reaper/en/pooled-midi/SKILL.md)** — Link arrange edits with groups and propagate note changes through pooled copies.
+- **[Project Bay references and directory cleanup](./skills/audio/reaper/en/project-bay/SKILL.md)** — Distinguish timeline instances, retained sources and files outside the current project’s references.
+- **[Auto punch by time selection or item](./skills/audio/reaper/en/punch-recording/SKILL.md)** — Set independent playback and recording boundaries and recover extra material at the edges.
+- **[Quantize strength and humanize bias](./skills/audio/reaper/en/quantize-humanize/SKILL.md)** — Correct note starts or ends, then vary timing and velocity independently.
+- **[Razor areas for media and envelopes](./skills/audio/reaper/en/razor-edits/SKILL.md)** — Move, copy or stretch bounded material across tracks without splitting first.
+- **[Region Render Matrix and filename wildcards](./skills/audio/reaper/en/region-render-matrix/SKILL.md)** — Select track and region intersections and generate distinct output names for each.
+- **[Queued renders and project snapshots](./skills/audio/reaper/en/render-queue/SKILL.md)** — Queue several output configurations and replace stale jobs after project edits.
+- **[Render sources, master processing and bounds](./skills/audio/reaper/en/render-sources/SKILL.md)** — Choose the signal path and decide whether tracks, items or edit areas define the files.
+- **[Ripple scope and timeline continuity](./skills/audio/reaper/en/ripple-editing/SKILL.md)** — Close gaps locally or shift the arrangement together with its markers and tempo changes.
+- **[Routing Matrix and hardware outputs](./skills/audio/reaper/en/routing-matrix/SKILL.md)** — Read track intersections and route an independent cue mix to an interface pair.
+- **[Track Views and Windows screensets](./skills/audio/reaper/en/screensets/SKILL.md)** — Recall project-specific track visibility separately from reusable window arrangements.
+- **[Drag sends and choose the signal tap](./skills/audio/reaper/en/sends-receives/SKILL.md)** — Predict whether insert processing, fader rides and pan reach a destination.
+- **[ReaComp sidechain on channels 3/4](./skills/audio/reaper/en/sidechain/SKILL.md)** — Feed a detector from another track while compressing only the program pair.
+- **[Grid snapping and item snap offsets](./skills/audio/reaper/en/snap-offset/SKILL.md)** — Align an internal transient to the grid without trimming away its lead-in.
+- **[Spectral peaks and time-limited frequency edits](./skills/audio/reaper/en/spectral-edits/SKILL.md)** — Find a narrow band on the spectrogram and attenuate it only during a selected interval.
+- **[Step recording with MIDI or function keys](./skills/audio/reaper/en/step-input/SKILL.md)** — Enter pitches at the edit cursor and control the increment without real-time recording.
+- **[Stretch markers and local rate changes](./skills/audio/reaper/en/stretch-markers/SKILL.md)** — Move an attack between anchors and decide where the compensating stretch falls.
+- **[Subprojects and rendered audio proxies](./skills/audio/reaper/en/subprojects/SKILL.md)** — Edit a nested RPP in its own tab and control the rendered range heard in the parent.
+- **[Swipe comping and synchronized areas](./skills/audio/reaper/en/swipe-comping/SKILL.md)** — Assemble a comp lane from source ranges, adjust joins and handle edits that lose sync.
+- **[Take FX and item-local envelopes](./skills/audio/reaper/en/take-fx/SKILL.md)** — Process one take, draw pitch or gain corrections and carry them with the item.
+- **[Active takes and split-based comping](./skills/audio/reaper/en/takes/SKILL.md)** — Switch performances independently on each split and retain alternatives in the same item.
+- **[Track and project template scope](./skills/audio/reaper/en/templates/SKILL.md)** — Reuse connected tracks in an open session or initialize a new project with saved settings.
+- **[Tempo markers, meter and audio timebases](./skills/audio/reaper/en/tempo-timebase/SKILL.md)** — Choose what stays fixed when beats move against elapsed time.
+- **[Track edit groups and matching item boundaries](./skills/audio/reaper/en/track-edit-groups/SKILL.md)** — Propagate razor areas across linked tracks and limit which items follow an edge edit.
+- **[Track envelopes before and after FX](./skills/audio/reaper/en/track-envelopes/SKILL.md)** — Set the gain entering a processor separately from the level reaching the mix.
+- **[Track groups and VCA Lead/Follow](./skills/audio/reaper/en/track-groups/SKILL.md)** — Link controls or apply an automated gain offset while retaining individual fader settings.
+- **[Track Wiring Diagram and send handles](./skills/audio/reaper/en/track-wiring/SKILL.md)** — Trace connections through inserts and create sends from three points on a track box.
+- **[Universal tracks, media and buses](./skills/audio/reaper/en/universal-tracks/SKILL.md)** — Use the same track for file playback, instrument input, video or a return.
+
 ## Office & Docs (`office`)
 
 ### [Microsoft Excel](./skills/office/excel/en/INDEX.md)

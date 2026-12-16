@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="REAPER">
+  <defs>
+    <linearGradient id="shell" x2=".6" y2="1">
+      <stop stop-color="#5a738b"/>
+      <stop offset="1" stop-color="#1e2835"/>
+    </linearGradient>
+    <linearGradient id="blue" x2=".8" y2="1">
+      <stop stop-color="#9ae9ff"/>
+      <stop offset="1" stop-color="#4d91c9"/>
+    </linearGradient>
+    <linearGradient id="green" x2=".7" y2=".9">
+      <stop stop-color="#b3ee99"/>
+      <stop offset="1" stop-color="#31af99"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#shell)" stroke="#182431" stroke-width="3" d="M63 5C94 5 120 15 120 37c0 28-33 85-56 85S8 66 8 37C8 15 34 5 63 5Z"/>
+  <path fill="url(#blue)" d="M17 40C14 23 38 14 65 14c8 0 16 1 22 3C64 24 55 53 28 68c-5-8-9-18-11-28Z"/>
+  <path fill="#f6be66" d="M30 73C62 60 73 22 95 21c9 3 14 7 16 14-23-8-40 34-72 51Z"/>
+  <path fill="url(#green)" d="M42 90C72 80 92 30 111 42c-3 24-31 70-47 70-7 0-15-10-22-22Z"/>
+  <path fill="none" stroke="#fff" stroke-opacity=".65" stroke-width="3" stroke-linecap="round" d="M21 34C27 19 55 17 69 18"/>
+</svg>
