@@ -1,7 +1,7 @@
 ---
 name: blender-cycles-agx-denoise
-title: "Balance Cycles sampling, OpenImageDenoise and AgX"
-description: "Compare a fixed render region at two noise thresholds, preserve fine detail and deliver a display-ready image or linear EXR."
+title: "Cycles adaptive sampling, OpenImageDenoise and AgX output"
+description: "Set the adaptive noise target and sample cap, then choose denoising inputs and a display or scene-linear output."
 app: blender
 app_name: "Blender"
 app_version: "4.5 LTS / 5.0"
@@ -20,18 +20,22 @@ sources:
     url: "https://www.blenderguru.com/posts/10-easy-ways-to-render-faster-in-blender"
 ---
 
-# Balance Cycles sampling, OpenImageDenoise and AgX
+# Cycles adaptive sampling, OpenImageDenoise and AgX output
 
-Include a shadow, a glossy edge and fine lettering in one test region. They reveal different sampling failures.
+Sampling controls source noise. Denoising filters the result before the display transform.
 
-1. Choose `Render Properties → Render Engine → Cycles`. In camera view press **Ctrl+B** and drag a region. Keep resolution and lighting fixed.
-2. In **Sampling → Render** enable **Noise Threshold 0.03**, set **Max Samples 256** and **Min Samples 0** for automatic minimums. Disable render denoising for the first **F12**.
-3. Compare at **0.01**. Adaptive sampling stops clean pixels early. Raise the cap to **512** if the noisy areas already exhaust 256 samples.
+- Choose `Render Properties → Render Engine → Cycles`. In camera view press **Ctrl+B** and drag a region. Keep resolution and lighting fixed.
+
+- In **Sampling → Render** enable **Noise Threshold 0.03**, set **Max Samples 256** and **Min Samples 0** for automatic minimums. Disable render denoising for the first **F12**.
+
+- Adaptive sampling stops clean pixels early. Reducing the threshold to **0.01** requests less residual noise. Raise the cap to **512** if the noisy areas already exhaust 256 samples.
 
 ![Adaptive sampling · Clean pixels stop early · Shadow reaches cap](./assets/setup-sample.svg)
 
-4. Enable **Render → Denoise** under Sampling, choose **OpenImageDenoise**, **Albedo + Normal**, **Prefilter → Accurate**. Compare lettering at 100%. Increase source samples if thin strokes smear.
-5. Set `Color Management → View Transform` to **AgX**. Start at **Exposure 0**. A change of **+1** doubles the scene-linear values before display mapping. Choose Look after exposure.
-6. Clear the region with **Ctrl+Option+B** (Windows **Ctrl+Alt+B**) in camera view. Render again. Save PNG with **Save As Render** for the AgX appearance or OpenEXR for scene-linear compositing.
+- Enable **Render → Denoise** under Sampling, choose **OpenImageDenoise**, **Albedo + Normal**, **Prefilter → Accurate**. Compare lettering at 100%. Increase source samples if thin strokes smear.
+
+- Set `Color Management → View Transform` to **AgX**. Start at **Exposure 0**. A change of **+1** doubles the scene-linear values before display mapping. Choose Look after exposure.
+
+- Clear the region with **Ctrl+Option+B** (Windows **Ctrl+Alt+B**) in camera view. Render again. Save PNG with **Save As Render** for the AgX appearance or OpenEXR for scene-linear compositing.
 
 ![Output paths · Linear image · PNG · OpenEXR](./assets/result-net.svg)

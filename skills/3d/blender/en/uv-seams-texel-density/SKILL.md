@@ -1,7 +1,7 @@
 ---
 name: blender-uv-seams-texel-density
-title: "Unwrap a canister at consistent texel density"
-description: "Cut a cylinder into a side strip and caps, average island scale and pack with a resolution-based margin."
+title: "UV seams, Average Islands Scale and packing margins"
+description: "Choose an unwrap method, equalize texel density and convert pixel margins into UV fractions."
 app: blender
 app_name: "Blender"
 app_version: "4.5 LTS / 5.0"
@@ -22,18 +22,22 @@ sources:
     url: "https://www.blenderguru.com/posts/how-to-texture-in-blender-full-course"
 ---
 
-# Unwrap a canister at consistent texel density
+# UV seams, Average Islands Scale and packing margins
 
-A label needs a continuous front. Put the lengthwise seam behind the canister and cut around both caps.
+Seams define where the UV surface opens. Unwrapping determines distortion, averaging adjusts relative density and packing places the islands.
 
-1. Apply scale with **Ctrl+A → Scale**. In Edit Mode select the two rim loops plus a single rear edge chain joining them. Use **Ctrl+E → Mark Seam**.
-2. Select all faces. Use **U → Unwrap Conformal** for the regular cylinder, or **F3** and search the operator. Inspect the strip and two disks in the UV Editor.
-3. Create a **2048 × 2048 UV Grid** image and connect it via **Image Texture → Base Color**. In Material Preview compare square size on the side and ends.
+- Apply **Ctrl+A → Scale** in Object Mode. In Edit Mode select edges and use **Ctrl+E → Mark Seam** or **F3**. Split closed regions and add a lengthwise cut to open tubular surfaces.
+
+- Select faces and press **U**. Try **Unwrap Conformal** for regular grids or **Unwrap Angle Based** for irregular curvature. **Unwrap Minimum Stretch** iteratively reduces distortion.
+
+- Preview a generated **UV Grid** through **Image Texture → Base Color**. Rectangles indicate stretch. Different square sizes indicate unequal density.
 
 ![Seam layout · Rear cut + rims · Strip and two caps](./assets/setup-uvcut.svg)
 
-4. Select all islands in the UV Editor. Use `UV → Average Islands Scale` so equal surface lengths occupy comparable UV lengths.
-5. Run `UV → Pack Islands`. In **F9** choose **Margin Method → Fraction**. Start at **0.00390625** for an 8 px margin at 2048 px (8 ÷ 2048).
-6. Packing can rescale the whole set. For a fixed target of **512 px/m**, a 1 m edge should span **0.25 UV** on this map. Scale the set together and repack with **Scale** disabled if it fits.
+- In the UV Editor press **A** to select all islands. Use `UV → Average Islands Scale` so equal surface lengths occupy comparable UV lengths.
+
+- Use `UV → Pack Islands` or search **Pack Islands** with **F3** in the UV Editor. In **F9** choose **Margin Method → Fraction**. Start at **0.00390625** for an 8 px margin at 2048 px (8 ÷ 2048).
+
+- Packing can rescale the whole set. For a fixed target of **512 px/m**, a 1 m edge should span **0.25 UV** on this map. Scale the set together and repack with **Scale** disabled if it fits.
 
 ![Checker comparison · Mismatched scale · Equal texels per metre](./assets/result-density.svg)

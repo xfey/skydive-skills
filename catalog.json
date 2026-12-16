@@ -90,10 +90,10 @@
         "zh-CN"
       ],
       "skillCounts": {
-        "en": 30,
-        "zh-CN": 30
+        "en": 72,
+        "zh-CN": 72
       },
-      "uniqueSkillCount": 30,
+      "uniqueSkillCount": 72,
       "indexPath": "skills/3d/blender/INDEX.md"
     },
     {
@@ -439,11 +439,11 @@
       "id": "blender/en/asset-library-packaging",
       "slug": "asset-library-packaging",
       "name": "blender-asset-library-packaging",
-      "title": "Package a portable Asset Browser library",
-      "description": "Bundle textures, assign asset catalogs and choose how linked or appended instances reuse data.",
+      "title": "Asset Browser catalogs, packed resources and import methods",
+      "description": "Map catalog IDs to paths and choose how linked, appended and reused data respond to source edits.",
       "app": "blender",
       "appName": "Blender",
-      "appVersion": "4.5 LTS",
+      "appVersion": "4.5 LTS / 5.0",
       "category": "3d",
       "lang": "en",
       "os": [
@@ -487,14 +487,59 @@
       "imageCount": 2
     },
     {
+      "id": "blender/en/bake-action-visual-keying",
+      "slug": "bake-action-visual-keying",
+      "name": "blender-bake-action-visual-keying",
+      "title": "Bake Action visual keying, frame step and constraint removal",
+      "description": "Sample evaluated object or pose transforms into an action and prevent constraints from applying twice.",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Bake Action",
+        "Visual Keying",
+        "Constraints",
+        "Pose"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · Editing Strips",
+          "url": "https://docs.blender.org/manual/en/4.5/editors/nla/editing/strip.html"
+        },
+        {
+          "title": "Blender 5.0 · Editing Strips",
+          "url": "https://docs.blender.org/manual/en/5.0/editors/nla/editing/strip.html"
+        },
+        {
+          "title": "Blender 4.5 · Actions",
+          "url": "https://docs.blender.org/manual/en/4.5/animation/actions.html"
+        }
+      ],
+      "path": "skills/3d/blender/en/bake-action-visual-keying/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/en/bake-action-visual-keying/SKILL.md",
+      "webPath": "skills/3d/blender/en/bake-action-visual-keying/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/en/bake-action-visual-keying/",
+      "assets": [
+        "skills/3d/blender/en/bake-action-visual-keying/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "blender/en/bevel-weighted-normals",
       "slug": "bevel-weighted-normals",
       "name": "blender-bevel-weighted-normals",
-      "title": "Flat panels with Bevel and Weighted Normal",
-      "description": "Build a small three-segment bevel and bias the shading toward broad faces on a hard-surface enclosure.",
+      "title": "Bevel limits, face strength and Weighted Normal order",
+      "description": "Limit edge rounding by angle and bias smooth shading toward the original adjacent faces.",
       "app": "blender",
       "appName": "Blender",
-      "appVersion": "4.5 LTS",
+      "appVersion": "4.5 LTS / 5.0",
       "category": "3d",
       "lang": "en",
       "os": [
@@ -536,11 +581,11 @@
       "id": "blender/en/boolean-panel-cutouts",
       "slug": "boolean-panel-cutouts",
       "name": "blender-boolean-panel-cutouts",
-      "title": "Editable Boolean recesses without sliver faces",
-      "description": "Keep a live cutter, repair the operands and bevel the cut rim without collapsing the modifier stack.",
+      "title": "Boolean operands, solver selection and intersection cleanup",
+      "description": "Choose Difference, Union or Intersect and control coincident boundaries before downstream beveling.",
       "app": "blender",
       "appName": "Blender",
-      "appVersion": "4.5 LTS",
+      "appVersion": "4.5 LTS / 5.0",
       "category": "3d",
       "lang": "en",
       "os": [
@@ -583,11 +628,11 @@
       "id": "blender/en/camera-motion-solve",
       "slug": "camera-motion-solve",
       "name": "blender-camera-motion-solve",
-      "title": "Solve a moving camera and align the floor",
+      "title": "Camera motion solving, reprojection error and scene orientation",
       "description": "Track parallax across depths, refine the camera solution and define a measured ground plane for CG inserts.",
       "app": "blender",
       "appName": "Blender",
-      "appVersion": "4.5 LTS",
+      "appVersion": "4.5 LTS / 5.0",
       "category": "3d",
       "lang": "en",
       "os": [
@@ -622,14 +667,55 @@
       "imageCount": 2
     },
     {
+      "id": "blender/en/camera-projection-shift",
+      "slug": "camera-projection-shift",
+      "name": "blender-camera-projection-shift",
+      "title": "Camera projection, sensor fit and lens shift",
+      "description": "Calculate field of view, frame an orthographic image and shift composition without tilting the camera.",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Camera",
+        "Sensor Fit",
+        "Lens Shift",
+        "Orthographic Scale"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · Cameras",
+          "url": "https://docs.blender.org/manual/en/4.5/render/cameras.html"
+        },
+        {
+          "title": "Blender 4.5 · Camera View",
+          "url": "https://docs.blender.org/manual/en/4.5/editors/3dview/navigate/camera_view.html"
+        }
+      ],
+      "path": "skills/3d/blender/en/camera-projection-shift/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/en/camera-projection-shift/SKILL.md",
+      "webPath": "skills/3d/blender/en/camera-projection-shift/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/en/camera-projection-shift/",
+      "assets": [
+        "skills/3d/blender/en/camera-projection-shift/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "blender/en/camera-track-focus",
       "slug": "camera-track-focus",
       "name": "blender-camera-track-focus",
-      "title": "Separate camera aim and depth of field",
-      "description": "Use two empties to track a subject and pull focus between foreground and background without reframing.",
+      "title": "Camera Track To axes, focus distance and aperture",
+      "description": "Separate camera rotation from the focus plane and animate either target independently.",
       "app": "blender",
       "appName": "Blender",
-      "appVersion": "4.5 LTS",
+      "appVersion": "4.5 LTS / 5.0",
       "category": "3d",
       "lang": "en",
       "os": [
@@ -665,14 +751,59 @@
       "imageCount": 2
     },
     {
+      "id": "blender/en/child-of-space-switch",
+      "slug": "child-of-space-switch",
+      "name": "blender-child-of-space-switch",
+      "title": "Child Of inverse offsets and animated space switching",
+      "description": "Switch parents with keyed influence and compensate the owner pose to prevent a jump.",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Child Of",
+        "Set Inverse",
+        "Influence",
+        "Space Switching"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · Child Of Constraint",
+          "url": "https://docs.blender.org/manual/en/4.5/animation/constraints/relationship/child_of.html"
+        },
+        {
+          "title": "Blender 4.5 · Stack",
+          "url": "https://docs.blender.org/manual/en/4.5/animation/constraints/interface/stack.html"
+        },
+        {
+          "title": "Blender 4.5 · Editing Keyframes",
+          "url": "https://docs.blender.org/manual/en/4.5/animation/keyframes/editing.html"
+        }
+      ],
+      "path": "skills/3d/blender/en/child-of-space-switch/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/en/child-of-space-switch/SKILL.md",
+      "webPath": "skills/3d/blender/en/child-of-space-switch/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/en/child-of-space-switch/",
+      "assets": [
+        "skills/3d/blender/en/child-of-space-switch/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "blender/en/cloth-pinned-drape",
       "slug": "cloth-pinned-drape",
       "name": "blender-cloth-pinned-drape",
-      "title": "Drape pinned cloth over a collider and bake the folds",
-      "description": "Use a graded pin group and collision distances appropriate to the grid, then cache a stable drape.",
+      "title": "Cloth pin weights, collision distances and cache order",
+      "description": "Control attachment strength per vertex and separate collision resolution from render thickness.",
       "app": "blender",
       "appName": "Blender",
-      "appVersion": "4.5 LTS",
+      "appVersion": "4.5 LTS / 5.0",
       "category": "3d",
       "lang": "en",
       "os": [
@@ -712,11 +843,195 @@
       "imageCount": 2
     },
     {
+      "id": "blender/en/compositor-color-balance",
+      "slug": "compositor-color-balance",
+      "name": "blender-compositor-color-balance",
+      "title": "Color Balance tonal wheels, ASC-CDL and white point",
+      "description": "Choose a correction model and limit its influence with a grayscale factor.",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Color Balance",
+        "Lift Gamma Gain",
+        "ASC-CDL",
+        "White Point"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · Color Balance Node",
+          "url": "https://docs.blender.org/manual/en/4.5/compositing/types/color/adjust/color_balance.html"
+        },
+        {
+          "title": "Blender 5.0 · Color Balance Node",
+          "url": "https://docs.blender.org/manual/en/5.0/compositing/types/color/adjust/color_balance.html"
+        },
+        {
+          "title": "Blender 4.5 · Color Management",
+          "url": "https://docs.blender.org/manual/en/4.5/render/color_management.html"
+        }
+      ],
+      "path": "skills/3d/blender/en/compositor-color-balance/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/en/compositor-color-balance/SKILL.md",
+      "webPath": "skills/3d/blender/en/compositor-color-balance/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/en/compositor-color-balance/",
+      "assets": [
+        "skills/3d/blender/en/compositor-color-balance/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "blender/en/compositor-file-output",
+      "slug": "compositor-file-output",
+      "name": "blender-compositor-file-output",
+      "title": "File Output slots, multilayer EXR and compositor outputs",
+      "description": "Write intermediate passes independently of the main render and map 4.5 output slots to 5.0 image inputs.",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "File Output",
+        "OpenEXR MultiLayer",
+        "Composite",
+        "Group Output"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · File Output Node",
+          "url": "https://docs.blender.org/manual/en/4.5/compositing/types/output/file_output.html"
+        },
+        {
+          "title": "Blender 5.0 · File Output Node",
+          "url": "https://docs.blender.org/manual/en/5.0/compositing/types/output/file_output.html"
+        },
+        {
+          "title": "Blender 5.0 · Group Output",
+          "url": "https://docs.blender.org/manual/en/5.0/compositing/types/output/group_output.html"
+        },
+        {
+          "title": "Blender 4.5 · Supported Graphics Formats",
+          "url": "https://docs.blender.org/manual/en/4.5/files/media/image_formats.html"
+        }
+      ],
+      "path": "skills/3d/blender/en/compositor-file-output/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/en/compositor-file-output/SKILL.md",
+      "webPath": "skills/3d/blender/en/compositor-file-output/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/en/compositor-file-output/",
+      "assets": [
+        "skills/3d/blender/en/compositor-file-output/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "blender/en/compositor-glare",
+      "slug": "compositor-glare",
+      "name": "blender-compositor-glare",
+      "title": "Compositor Glare threshold, spread and isolated outputs",
+      "description": "Separate highlight extraction from glare intensity and choose between Bloom, Fog Glow and Streaks.",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Glare",
+        "Bloom",
+        "Fog Glow",
+        "Streaks"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · Glare Node",
+          "url": "https://docs.blender.org/manual/en/4.5/compositing/types/filter/glare.html"
+        },
+        {
+          "title": "Blender 5.0 · Glare Node",
+          "url": "https://docs.blender.org/manual/en/5.0/compositing/types/filter/glare.html"
+        },
+        {
+          "title": "Blender 5.0 · Group Output",
+          "url": "https://docs.blender.org/manual/en/5.0/compositing/types/output/group_output.html"
+        }
+      ],
+      "path": "skills/3d/blender/en/compositor-glare/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/en/compositor-glare/SKILL.md",
+      "webPath": "skills/3d/blender/en/compositor-glare/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/en/compositor-glare/",
+      "assets": [
+        "skills/3d/blender/en/compositor-glare/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "blender/en/copy-transforms-spaces",
+      "slug": "copy-transforms-spaces",
+      "name": "blender-copy-transforms-spaces",
+      "title": "Copy Transforms spaces, mix order and shear",
+      "description": "Read a target in one space and apply it before, after or instead of the owner transform.",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Copy Transforms",
+        "World Space",
+        "Local Space",
+        "Constraints"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · Copy Transforms Constraint",
+          "url": "https://docs.blender.org/manual/en/4.5/animation/constraints/transform/copy_transforms.html"
+        },
+        {
+          "title": "Blender 4.5 · Common",
+          "url": "https://docs.blender.org/manual/en/4.5/animation/constraints/interface/common.html"
+        },
+        {
+          "title": "Blender 4.5 · Stack",
+          "url": "https://docs.blender.org/manual/en/4.5/animation/constraints/interface/stack.html"
+        }
+      ],
+      "path": "skills/3d/blender/en/copy-transforms-spaces/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/en/copy-transforms-spaces/SKILL.md",
+      "webPath": "skills/3d/blender/en/copy-transforms-spaces/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/en/copy-transforms-spaces/",
+      "assets": [
+        "skills/3d/blender/en/copy-transforms-spaces/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "blender/en/cryptomatte-selective-grade",
       "slug": "cryptomatte-selective-grade",
       "name": "blender-cryptomatte-selective-grade",
-      "title": "Isolate a product for grading with Cryptomatte",
-      "description": "Pick multiple object IDs in the Compositor and use their matte to localize a saturation change.",
+      "title": "Cryptomatte passes, ID picking and masked grading",
+      "description": "Select multiple object or material IDs and route fractional coverage to a compositor factor.",
       "app": "blender",
       "appName": "Blender",
       "appVersion": "4.5 LTS / 5.0",
@@ -770,8 +1085,8 @@
       "id": "blender/en/cycles-agx-denoise",
       "slug": "cycles-agx-denoise",
       "name": "blender-cycles-agx-denoise",
-      "title": "Balance Cycles sampling, OpenImageDenoise and AgX",
-      "description": "Compare a fixed render region at two noise thresholds, preserve fine detail and deliver a display-ready image or linear EXR.",
+      "title": "Cycles adaptive sampling, OpenImageDenoise and AgX output",
+      "description": "Set the adaptive noise target and sample cap, then choose denoising inputs and a display or scene-linear output.",
       "app": "blender",
       "appName": "Blender",
       "appVersion": "4.5 LTS / 5.0",
@@ -818,14 +1133,182 @@
       "imageCount": 2
     },
     {
+      "id": "blender/en/cycles-shadow-catcher",
+      "slug": "cycles-shadow-catcher",
+      "name": "blender-cycles-shadow-catcher",
+      "title": "Cycles Shadow Catcher pass and alpha compositing",
+      "description": "Keep contact shadows on an invisible receiver and combine the separate pass with a background image.",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Cycles",
+        "Shadow Catcher",
+        "Alpha Over",
+        "Multiply"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · Object",
+          "url": "https://docs.blender.org/manual/en/4.5/render/cycles/object_settings/object_data.html"
+        },
+        {
+          "title": "Blender 4.5 · Passes",
+          "url": "https://docs.blender.org/manual/en/4.5/render/layers/passes.html"
+        },
+        {
+          "title": "Blender 4.5 · Alpha Over Node",
+          "url": "https://docs.blender.org/manual/en/4.5/compositing/types/color/mix/alpha_over.html"
+        }
+      ],
+      "path": "skills/3d/blender/en/cycles-shadow-catcher/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/en/cycles-shadow-catcher/SKILL.md",
+      "webPath": "skills/3d/blender/en/cycles-shadow-catcher/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/en/cycles-shadow-catcher/",
+      "assets": [
+        "skills/3d/blender/en/cycles-shadow-catcher/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "blender/en/data-transfer-normals",
+      "slug": "data-transfer-normals",
+      "name": "blender-data-transfer-normals",
+      "title": "Data Transfer face corner normals and mapping distance",
+      "description": "Transfer split normals between surfaces using topology or spatial interpolation and a distance cutoff.",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Data Transfer",
+        "Custom Normals",
+        "Face Corner Data",
+        "Mapping"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · Data Transfer Modifier",
+          "url": "https://docs.blender.org/manual/en/4.5/modeling/modifiers/modify/data_transfer.html"
+        },
+        {
+          "title": "Blender 4.5 · Geometry Data",
+          "url": "https://docs.blender.org/manual/en/4.5/modeling/meshes/properties/custom_data.html"
+        }
+      ],
+      "path": "skills/3d/blender/en/data-transfer-normals/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/en/data-transfer-normals/SKILL.md",
+      "webPath": "skills/3d/blender/en/data-transfer-normals/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/en/data-transfer-normals/",
+      "assets": [
+        "skills/3d/blender/en/data-transfer-normals/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "blender/en/decimate-modes",
+      "slug": "decimate-modes",
+      "name": "blender-decimate-modes",
+      "title": "Decimate ratios, reverse subdivision and planar delimiters",
+      "description": "Reduce triangle count, undo regular grid subdivision or dissolve coplanar boundaries selectively.",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Decimate",
+        "Collapse",
+        "Un-Subdivide",
+        "Planar"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · Decimate Modifier",
+          "url": "https://docs.blender.org/manual/en/4.5/modeling/modifiers/generate/decimate.html"
+        }
+      ],
+      "path": "skills/3d/blender/en/decimate-modes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/en/decimate-modes/SKILL.md",
+      "webPath": "skills/3d/blender/en/decimate-modes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/en/decimate-modes/",
+      "assets": [
+        "skills/3d/blender/en/decimate-modes/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "blender/en/drivers-custom-properties",
+      "slug": "drivers-custom-properties",
+      "name": "blender-drivers-custom-properties",
+      "title": "Custom property drivers and expression variables",
+      "description": "Connect one numeric control to multiple properties, remap units and resolve data paths.",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Drivers",
+        "Custom Properties",
+        "Scripted Expression",
+        "Single Property"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · Custom Properties",
+          "url": "https://docs.blender.org/manual/en/4.5/files/custom_properties.html"
+        },
+        {
+          "title": "Blender 4.5 · Usage",
+          "url": "https://docs.blender.org/manual/en/4.5/animation/drivers/usage.html"
+        },
+        {
+          "title": "Blender 4.5 · Drivers Panel",
+          "url": "https://docs.blender.org/manual/en/4.5/animation/drivers/drivers_panel.html"
+        }
+      ],
+      "path": "skills/3d/blender/en/drivers-custom-properties/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/en/drivers-custom-properties/SKILL.md",
+      "webPath": "skills/3d/blender/en/drivers-custom-properties/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/en/drivers-custom-properties/",
+      "assets": [
+        "skills/3d/blender/en/drivers-custom-properties/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "blender/en/dynamic-paint-waves",
       "slug": "dynamic-paint-waves",
       "name": "blender-dynamic-paint-waves",
-      "title": "Generate a moving wake with Dynamic Paint",
-      "description": "Use a moving brush to excite vertex waves, open the boundary and cache a reusable water surface.",
+      "title": "Dynamic Paint wave sources, damping and open borders",
+      "description": "Couple brush intersection depth to vertex displacement and control wave propagation at the canvas edge.",
       "app": "blender",
       "appName": "Blender",
-      "appVersion": "4.5 LTS",
+      "appVersion": "4.5 LTS / 5.0",
       "category": "3d",
       "lang": "en",
       "os": [
@@ -838,7 +1321,7 @@
         "Waves",
         "Canvas",
         "Brush",
-        "wake"
+        "Damping"
       ],
       "sources": [
         {
@@ -865,10 +1348,51 @@
       "imageCount": 2
     },
     {
+      "id": "blender/en/dyntopo-detail",
+      "slug": "dyntopo-detail",
+      "name": "blender-dyntopo-detail",
+      "title": "Dyntopo refinement and detail units",
+      "description": "Choose brush, pixel or object-space detail and control when edges split or collapse.",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Dyntopo",
+        "Sculpt Mode",
+        "Constant Detail",
+        "Detail Flood Fill"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · Dyntopo",
+          "url": "https://docs.blender.org/manual/en/4.5/sculpt_paint/sculpting/tool_settings/dyntopo.html"
+        },
+        {
+          "title": "Blender 4.5 · Remesh",
+          "url": "https://docs.blender.org/manual/en/4.5/sculpt_paint/sculpting/tool_settings/remesh.html"
+        }
+      ],
+      "path": "skills/3d/blender/en/dyntopo-detail/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/en/dyntopo-detail/SKILL.md",
+      "webPath": "skills/3d/blender/en/dyntopo-detail/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/en/dyntopo-detail/",
+      "assets": [
+        "skills/3d/blender/en/dyntopo-detail/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "blender/en/eevee-reflections-shadows",
       "slug": "eevee-reflections-shadows",
       "name": "blender-eevee-reflections-shadows",
-      "title": "Stabilize EEVEE reflections and soft shadows",
+      "title": "EEVEE screen tracing, reflection probes and shadow sampling",
       "description": "Separate screen-trace misses from shadow noise and tune probes, thickness and shadow rays for a moving camera.",
       "app": "blender",
       "appName": "Blender",
@@ -920,14 +1444,365 @@
       "imageCount": 2
     },
     {
+      "id": "blender/en/eevee-volume-probes",
+      "slug": "eevee-volume-probes",
+      "name": "blender-eevee-volume-probes",
+      "title": "EEVEE volume probe resolution, bias and light baking",
+      "description": "Distribute diffuse lighting samples in space and distinguish grid leaks from bake noise.",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "EEVEE",
+        "Light Probe Volume",
+        "Irradiance",
+        "Bake"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · Light Probe Volume",
+          "url": "https://docs.blender.org/manual/en/4.5/render/eevee/light_probes/volume.html"
+        },
+        {
+          "title": "Blender 4.5 · Light Probes",
+          "url": "https://docs.blender.org/manual/en/4.5/render/eevee/light_probes/index.html"
+        }
+      ],
+      "path": "skills/3d/blender/en/eevee-volume-probes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/en/eevee-volume-probes/SKILL.md",
+      "webPath": "skills/3d/blender/en/eevee-volume-probes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/en/eevee-volume-probes/",
+      "assets": [
+        "skills/3d/blender/en/eevee-volume-probes/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "blender/en/fbx-scale-animation",
+      "slug": "fbx-scale-animation",
+      "name": "blender-fbx-scale-animation",
+      "title": "FBX unit scaling, axis conversion and armature baking",
+      "description": "Coordinate scene units with receiver axes, deform-bone filtering and animation sampling.",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "FBX",
+        "Apply Unit",
+        "Forward",
+        "Armature",
+        "Baked Animation"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · FBX",
+          "url": "https://docs.blender.org/manual/en/4.5/addons/import_export/scene_fbx.html"
+        },
+        {
+          "title": "Blender 4.5 · FBX (Experimental)",
+          "url": "https://docs.blender.org/manual/en/4.5/files/import_export/fbx.html"
+        },
+        {
+          "title": "Blender 5.0 · FBX",
+          "url": "https://docs.blender.org/manual/en/5.0/files/import_export/fbx.html"
+        }
+      ],
+      "path": "skills/3d/blender/en/fbx-scale-animation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/en/fbx-scale-animation/SKILL.md",
+      "webPath": "skills/3d/blender/en/fbx-scale-animation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/en/fbx-scale-animation/",
+      "assets": [
+        "skills/3d/blender/en/fbx-scale-animation/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "blender/en/fluid-domain-flow",
+      "slug": "fluid-domain-flow",
+      "name": "blender-fluid-domain-flow",
+      "title": "Fluid domains, flow behavior and adaptive time steps",
+      "description": "Match domain resolution to source thickness and adjust solver steps for fast flows and obstacles.",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Fluid",
+        "Domain",
+        "Flow",
+        "Effector",
+        "CFL"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · Settings",
+          "url": "https://docs.blender.org/manual/en/4.5/physics/fluid/type/domain/settings.html"
+        },
+        {
+          "title": "Blender 4.5 · Flow",
+          "url": "https://docs.blender.org/manual/en/4.5/physics/fluid/type/flow.html"
+        },
+        {
+          "title": "Blender 4.5 · Effector",
+          "url": "https://docs.blender.org/manual/en/4.5/physics/fluid/type/effector.html"
+        }
+      ],
+      "path": "skills/3d/blender/en/fluid-domain-flow/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/en/fluid-domain-flow/SKILL.md",
+      "webPath": "skills/3d/blender/en/fluid-domain-flow/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/en/fluid-domain-flow/",
+      "assets": [
+        "skills/3d/blender/en/fluid-domain-flow/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "blender/en/fluid-modular-cache",
+      "slug": "fluid-modular-cache",
+      "name": "blender-fluid-modular-cache",
+      "title": "Fluid Replay, Modular caches and secondary bakes",
+      "description": "Order the data, liquid mesh and gas noise stages and release only the caches affected by edits.",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Fluid",
+        "Modular",
+        "Resumable",
+        "Bake Mesh",
+        "Bake Noise"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · Cache",
+          "url": "https://docs.blender.org/manual/en/4.5/physics/fluid/type/domain/cache.html"
+        },
+        {
+          "title": "Blender 4.5 · Mesh",
+          "url": "https://docs.blender.org/manual/en/4.5/physics/fluid/type/domain/liquid/mesh.html"
+        },
+        {
+          "title": "Blender 4.5 · Noise",
+          "url": "https://docs.blender.org/manual/en/4.5/physics/fluid/type/domain/gas/noise.html"
+        }
+      ],
+      "path": "skills/3d/blender/en/fluid-modular-cache/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/en/fluid-modular-cache/SKILL.md",
+      "webPath": "skills/3d/blender/en/fluid-modular-cache/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/en/fluid-modular-cache/",
+      "assets": [
+        "skills/3d/blender/en/fluid-modular-cache/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "blender/en/follow-path-timing",
+      "slug": "follow-path-timing",
+      "name": "blender-follow-path-timing",
+      "title": "Follow Path timing, fixed position and axis alignment",
+      "description": "Drive travel with curve evaluation time or an independent offset factor and align the forward axis.",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Follow Path",
+        "Offset Factor",
+        "Path Animation",
+        "Follow Curve"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · Follow Path Constraint",
+          "url": "https://docs.blender.org/manual/en/4.5/animation/constraints/relationship/follow_path.html"
+        },
+        {
+          "title": "Blender 4.5 · Path Animation",
+          "url": "https://docs.blender.org/manual/en/4.5/modeling/curves/properties/path_animation.html"
+        }
+      ],
+      "path": "skills/3d/blender/en/follow-path-timing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/en/follow-path-timing/SKILL.md",
+      "webPath": "skills/3d/blender/en/follow-path-timing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/en/follow-path-timing/",
+      "assets": [
+        "skills/3d/blender/en/follow-path-timing/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "blender/en/geometry-nodes-capture-attribute",
+      "slug": "geometry-nodes-capture-attribute",
+      "name": "blender-geometry-nodes-capture-attribute",
+      "title": "Capture Attribute domains and field evaluation order",
+      "description": "Preserve values before deformation and distinguish anonymous attributes from named data.",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Geometry Nodes",
+        "Capture Attribute",
+        "Store Named Attribute",
+        "Fields"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · Capture Attribute Node",
+          "url": "https://docs.blender.org/manual/en/4.5/modeling/geometry_nodes/attribute/capture_attribute.html"
+        },
+        {
+          "title": "Blender 4.5 · Store Named Attribute Node",
+          "url": "https://docs.blender.org/manual/en/4.5/modeling/geometry_nodes/attribute/store_named_attribute.html"
+        },
+        {
+          "title": "Blender 4.5 · Set Position Node",
+          "url": "https://docs.blender.org/manual/en/4.5/modeling/geometry_nodes/geometry/write/set_position.html"
+        }
+      ],
+      "path": "skills/3d/blender/en/geometry-nodes-capture-attribute/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/en/geometry-nodes-capture-attribute/SKILL.md",
+      "webPath": "skills/3d/blender/en/geometry-nodes-capture-attribute/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/en/geometry-nodes-capture-attribute/",
+      "assets": [
+        "skills/3d/blender/en/geometry-nodes-capture-attribute/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "blender/en/geometry-nodes-instance-realization",
+      "slug": "geometry-nodes-instance-realization",
+      "name": "blender-geometry-nodes-instance-realization",
+      "title": "Collection instances, index selection and realization depth",
+      "description": "Choose one collection member per point and realize only the hierarchy needed for geometry edits.",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Geometry Nodes",
+        "Collection Info",
+        "Pick Instance",
+        "Realize Instances"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · Collection Info Node",
+          "url": "https://docs.blender.org/manual/en/4.5/modeling/geometry_nodes/input/scene/collection_info.html"
+        },
+        {
+          "title": "Blender 4.5 · Instance on Points Node",
+          "url": "https://docs.blender.org/manual/en/4.5/modeling/geometry_nodes/instances/instance_on_points.html"
+        },
+        {
+          "title": "Blender 4.5 · Realize Instances Node",
+          "url": "https://docs.blender.org/manual/en/4.5/modeling/geometry_nodes/instances/realize_instances.html"
+        }
+      ],
+      "path": "skills/3d/blender/en/geometry-nodes-instance-realization/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/en/geometry-nodes-instance-realization/SKILL.md",
+      "webPath": "skills/3d/blender/en/geometry-nodes-instance-realization/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/en/geometry-nodes-instance-realization/",
+      "assets": [
+        "skills/3d/blender/en/geometry-nodes-instance-realization/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "blender/en/geometry-nodes-repeat-zone",
+      "slug": "geometry-nodes-repeat-zone",
+      "name": "blender-geometry-nodes-repeat-zone",
+      "title": "Geometry Nodes Repeat Zone iterations and accumulators",
+      "description": "Pass geometry and values through successive iterations and separate the current result from accumulated copies.",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Geometry Nodes",
+        "Repeat Zone",
+        "Iterations",
+        "Join Geometry"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · Repeat Zone",
+          "url": "https://docs.blender.org/manual/en/4.5/modeling/geometry_nodes/utilities/repeat_zone.html"
+        },
+        {
+          "title": "Blender 4.5 · Transform Geometry Node",
+          "url": "https://docs.blender.org/manual/en/4.5/modeling/geometry_nodes/geometry/operations/transform_geometry.html"
+        }
+      ],
+      "path": "skills/3d/blender/en/geometry-nodes-repeat-zone/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/en/geometry-nodes-repeat-zone/SKILL.md",
+      "webPath": "skills/3d/blender/en/geometry-nodes-repeat-zone/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/en/geometry-nodes-repeat-zone/",
+      "assets": [
+        "skills/3d/blender/en/geometry-nodes-repeat-zone/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "blender/en/geometry-nodes-scatter",
       "slug": "geometry-nodes-scatter",
       "name": "blender-geometry-nodes-scatter",
-      "title": "Scatter instances with a painted mask and path clearance",
-      "description": "Multiply vertex weights by a proximity falloff to keep Poisson-distributed rocks clear of a path.",
+      "title": "Geometry Nodes Poisson density, vertex weights and proximity masks",
+      "description": "Combine a painted weight field with distance to a target mesh to control instance density.",
       "app": "blender",
       "appName": "Blender",
-      "appVersion": "4.5 LTS",
+      "appVersion": "4.5 LTS / 5.0",
       "category": "3d",
       "lang": "en",
       "os": [
@@ -975,14 +1850,104 @@
       "imageCount": 2
     },
     {
+      "id": "blender/en/geometry-nodes-simulation-zone",
+      "slug": "geometry-nodes-simulation-zone",
+      "name": "blender-geometry-nodes-simulation-zone",
+      "title": "Geometry Nodes Simulation Zone state, Delta Time and baking",
+      "description": "Initialize persistent geometry, update it with time-scaled motion and bake for nonsequential rendering.",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Geometry Nodes",
+        "Simulation Zone",
+        "Delta Time",
+        "Bake"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · Simulation Zone",
+          "url": "https://docs.blender.org/manual/en/4.5/modeling/geometry_nodes/simulation/simulation_zone.html"
+        },
+        {
+          "title": "Blender 4.5 · Baking",
+          "url": "https://docs.blender.org/manual/en/4.5/modeling/geometry_nodes/baking.html"
+        },
+        {
+          "title": "Blender 4.5 · Set Position Node",
+          "url": "https://docs.blender.org/manual/en/4.5/modeling/geometry_nodes/geometry/write/set_position.html"
+        }
+      ],
+      "path": "skills/3d/blender/en/geometry-nodes-simulation-zone/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/en/geometry-nodes-simulation-zone/SKILL.md",
+      "webPath": "skills/3d/blender/en/geometry-nodes-simulation-zone/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/en/geometry-nodes-simulation-zone/",
+      "assets": [
+        "skills/3d/blender/en/geometry-nodes-simulation-zone/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "blender/en/geometry-nodes-surface-sampling",
+      "slug": "geometry-nodes-surface-sampling",
+      "name": "blender-geometry-nodes-surface-sampling",
+      "title": "Surface sampling, ray hits and indexed lookup",
+      "description": "Transfer fields between meshes using spatial proximity, directed rays or matching element indices.",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Geometry Nodes",
+        "Sample Nearest Surface",
+        "Raycast",
+        "Sample Index"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · Sample Nearest Surface Node",
+          "url": "https://docs.blender.org/manual/en/4.5/modeling/geometry_nodes/mesh/sample/sample_nearest_surface.html"
+        },
+        {
+          "title": "Blender 4.5 · Raycast Node",
+          "url": "https://docs.blender.org/manual/en/4.5/modeling/geometry_nodes/geometry/sample/raycast.html"
+        },
+        {
+          "title": "Blender 4.5 · Sample Index Node",
+          "url": "https://docs.blender.org/manual/en/4.5/modeling/geometry_nodes/geometry/sample/sample_index.html"
+        }
+      ],
+      "path": "skills/3d/blender/en/geometry-nodes-surface-sampling/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/en/geometry-nodes-surface-sampling/SKILL.md",
+      "webPath": "skills/3d/blender/en/geometry-nodes-surface-sampling/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/en/geometry-nodes-surface-sampling/",
+      "assets": [
+        "skills/3d/blender/en/geometry-nodes-surface-sampling/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "blender/en/geometry-nodes-tapered-cable",
       "slug": "geometry-nodes-tapered-cable",
       "name": "blender-geometry-nodes-tapered-cable",
-      "title": "Sweep a tapered cable with Geometry Nodes",
-      "description": "Drive a circular profile with spline position to taper a cable while keeping its path editable.",
+      "title": "Curve to Mesh profile scale and spline falloff",
+      "description": "Map spline length to the Scale socket and tune axial and radial resolution separately.",
       "app": "blender",
       "appName": "Blender",
-      "appVersion": "4.5 LTS",
+      "appVersion": "4.5 LTS / 5.0",
       "category": "3d",
       "lang": "en",
       "os": [
@@ -994,7 +1959,7 @@
         "Geometry Nodes",
         "Curve to Mesh",
         "Spline Parameter",
-        "cable"
+        "Float Curve"
       ],
       "sources": [
         {
@@ -1002,8 +1967,12 @@
           "url": "https://docs.blender.org/manual/en/4.5/modeling/geometry_nodes/curve/operations/curve_to_mesh.html"
         },
         {
-          "title": "Blender 4.5 · Set Curve Radius Node",
-          "url": "https://docs.blender.org/manual/en/4.5/modeling/geometry_nodes/curve/write/set_curve_radius.html"
+          "title": "Blender 4.5 · Spline Parameter Node",
+          "url": "https://docs.blender.org/manual/en/4.5/modeling/geometry_nodes/curve/read/spline_parameter.html"
+        },
+        {
+          "title": "Blender 4.5 · Float Curve",
+          "url": "https://docs.blender.org/manual/en/4.5/modeling/geometry_nodes/utilities/math/float_curve.html"
         }
       ],
       "path": "skills/3d/blender/en/geometry-nodes-tapered-cable/SKILL.md",
@@ -1017,14 +1986,105 @@
       "imageCount": 2
     },
     {
+      "id": "blender/en/glass-transmission",
+      "slug": "glass-transmission",
+      "name": "blender-glass-transmission",
+      "title": "Glass BSDF, transmission and refraction limits",
+      "description": "Set interface reflection, roughness and optical depth, then choose the tracing controls for Cycles or EEVEE.",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Glass BSDF",
+        "Transmission",
+        "IOR",
+        "Raytracing"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · Glass BSDF",
+          "url": "https://docs.blender.org/manual/en/4.5/render/shader_nodes/shader/glass.html"
+        },
+        {
+          "title": "Blender 4.5 · Principled BSDF",
+          "url": "https://docs.blender.org/manual/en/4.5/render/shader_nodes/shader/principled.html"
+        },
+        {
+          "title": "Blender 4.5 · Materials",
+          "url": "https://docs.blender.org/manual/en/4.5/render/eevee/material_settings.html"
+        },
+        {
+          "title": "Blender 4.5 · Light Paths",
+          "url": "https://docs.blender.org/manual/en/4.5/render/cycles/render_settings/light_paths.html"
+        }
+      ],
+      "path": "skills/3d/blender/en/glass-transmission/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/en/glass-transmission/SKILL.md",
+      "webPath": "skills/3d/blender/en/glass-transmission/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/en/glass-transmission/",
+      "assets": [
+        "skills/3d/blender/en/glass-transmission/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "blender/en/gltf-export-pbr",
+      "slug": "gltf-export-pbr",
+      "name": "blender-gltf-export-pbr",
+      "title": "glTF axis conversion, PBR textures and morph export",
+      "description": "Choose GLB or separate files, preserve metallic-roughness channels and export compatible animation data.",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "glTF 2.0",
+        "GLB",
+        "Shape Keys",
+        "PBR",
+        "+Y Up"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · glTF 2.0",
+          "url": "https://docs.blender.org/manual/en/4.5/addons/import_export/scene_gltf2.html"
+        },
+        {
+          "title": "Blender 5.0 · glTF 2.0",
+          "url": "https://docs.blender.org/manual/en/5.0/addons/import_export/scene_gltf2.html"
+        }
+      ],
+      "path": "skills/3d/blender/en/gltf-export-pbr/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/en/gltf-export-pbr/SKILL.md",
+      "webPath": "skills/3d/blender/en/gltf-export-pbr/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/en/gltf-export-pbr/",
+      "assets": [
+        "skills/3d/blender/en/gltf-export-pbr/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "blender/en/graph-editor-cycles",
       "slug": "graph-editor-cycles",
       "name": "blender-graph-editor-cycles",
-      "title": "Loop a mechanical lift in the Graph Editor",
+      "title": "Graph Editor interpolation, handle types and F-curve cycles",
       "description": "Control overshoot with Bézier handles and repeat an F-curve without duplicating the turnaround frame.",
       "app": "blender",
       "appName": "Blender",
-      "appVersion": "4.5 LTS",
+      "appVersion": "4.5 LTS / 5.0",
       "category": "3d",
       "lang": "en",
       "os": [
@@ -1063,11 +2123,11 @@
       "id": "blender/en/grease-pencil-line-art",
       "slug": "grease-pencil-line-art",
       "name": "blender-grease-pencil-line-art",
-      "title": "Ink a 3D object with Grease Pencil Line Art",
+      "title": "Grease Pencil Line Art edge types, occlusion and baking",
       "description": "Extract camera-visible contours and creases, control occlusion levels and bake editable strokes.",
       "app": "blender",
       "appName": "Blender",
-      "appVersion": "4.5 LTS",
+      "appVersion": "4.5 LTS / 5.0",
       "category": "3d",
       "lang": "en",
       "os": [
@@ -1099,14 +2159,63 @@
       "imageCount": 2
     },
     {
+      "id": "blender/en/hair-curves-groom",
+      "slug": "hair-curves-groom",
+      "name": "blender-hair-curves-groom",
+      "title": "Hair Curves attachment, grooming and interpolation",
+      "description": "Edit sparse guides in Sculpt Mode and generate denser clumps with surface-aware modifiers.",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Hair Curves",
+        "Empty Hair",
+        "Interpolate Hair Curves",
+        "Clump Hair Curves"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · Curve Primitives",
+          "url": "https://docs.blender.org/manual/en/4.5/modeling/curves_new/primitives.html"
+        },
+        {
+          "title": "Blender 4.5 · Introduction",
+          "url": "https://docs.blender.org/manual/en/4.5/sculpt_paint/curves_sculpting/introduction.html"
+        },
+        {
+          "title": "Blender 4.5 · Interpolate Hair Curves",
+          "url": "https://docs.blender.org/manual/en/4.5/modeling/geometry_nodes/hair/generation/interpolate_hair_curves.html"
+        },
+        {
+          "title": "Blender 4.5 · Clump Hair Curves",
+          "url": "https://docs.blender.org/manual/en/4.5/modeling/geometry_nodes/hair/guides/clump_hair_curves.html"
+        }
+      ],
+      "path": "skills/3d/blender/en/hair-curves-groom/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/en/hair-curves-groom/SKILL.md",
+      "webPath": "skills/3d/blender/en/hair-curves-groom/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/en/hair-curves-groom/",
+      "assets": [
+        "skills/3d/blender/en/hair-curves-groom/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "blender/en/hdri-world-rotation",
       "slug": "hdri-world-rotation",
       "name": "blender-hdri-world-rotation",
-      "title": "Rotate HDRI reflections in the World shader",
+      "title": "World HDRI mapping, Z rotation and background strength",
       "description": "Aim a panoramic light source with a Mapping node and tune illumination independently of its angle.",
       "app": "blender",
       "appName": "Blender",
-      "appVersion": "4.5 LTS",
+      "appVersion": "4.5 LTS / 5.0",
       "category": "3d",
       "lang": "en",
       "os": [
@@ -1149,7 +2258,7 @@
       "id": "blender/en/high-low-normal-ao-bake",
       "slug": "high-low-normal-ao-bake",
       "name": "blender-high-low-normal-ao-bake",
-      "title": "Bake tangent normals and AO from high to low poly",
+      "title": "Cycles Selected to Active baking, cage projection and image targets",
       "description": "Choose active image targets, fit a projection cage and save separate normal and occlusion textures in Cycles.",
       "app": "blender",
       "appName": "Blender",
@@ -1193,14 +2302,96 @@
       "imageCount": 2
     },
     {
+      "id": "blender/en/ik-pole-target",
+      "slug": "ik-pole-target",
+      "name": "blender-ik-pole-target",
+      "title": "Inverse Kinematics chain length, pole targets and bend planes",
+      "description": "Place an IK constraint on the end bone and stabilize its bend direction with a separate pole.",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Inverse Kinematics",
+        "IK",
+        "Pole Target",
+        "Chain Length"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · Inverse Kinematics Constraint",
+          "url": "https://docs.blender.org/manual/en/4.5/animation/constraints/tracking/ik_solver.html"
+        },
+        {
+          "title": "Blender 4.5 · Inverse Kinematics",
+          "url": "https://docs.blender.org/manual/en/4.5/animation/armatures/bones/properties/inverse_kinematics.html"
+        }
+      ],
+      "path": "skills/3d/blender/en/ik-pole-target/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/en/ik-pole-target/SKILL.md",
+      "webPath": "skills/3d/blender/en/ik-pole-target/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/en/ik-pole-target/",
+      "assets": [
+        "skills/3d/blender/en/ik-pole-target/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "blender/en/library-overrides",
+      "slug": "library-overrides",
+      "name": "blender-library-overrides",
+      "title": "Library Overrides, local edits and hierarchy resync",
+      "description": "Override linked properties selectively and distinguish resetting local changes from resyncing source relationships.",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Link",
+        "Library Override",
+        "Resync",
+        "Collections"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · Link & Append",
+          "url": "https://docs.blender.org/manual/en/4.5/files/linked_libraries/link_append.html"
+        },
+        {
+          "title": "Blender 4.5 · Library Overrides",
+          "url": "https://docs.blender.org/manual/en/4.5/files/linked_libraries/library_overrides.html"
+        }
+      ],
+      "path": "skills/3d/blender/en/library-overrides/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/en/library-overrides/SKILL.md",
+      "webPath": "skills/3d/blender/en/library-overrides/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/en/library-overrides/",
+      "assets": [
+        "skills/3d/blender/en/library-overrides/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "blender/en/mirror-array-curve",
       "slug": "mirror-array-curve",
       "name": "blender-mirror-array-curve",
-      "title": "Bend a mirrored tread array along a curve",
-      "description": "Align origins and deformation axes so a single half-tread drives a complete curved walkway.",
+      "title": "Mirror, Array and Curve origins, spacing and deform axes",
+      "description": "Align local axes and use the mirrored bounds to space copies before deforming them along a spline.",
       "app": "blender",
       "appName": "Blender",
-      "appVersion": "4.5 LTS",
+      "appVersion": "4.5 LTS / 5.0",
       "category": "3d",
       "lang": "en",
       "os": [
@@ -1227,6 +2418,14 @@
         {
           "title": "Blender 4.5 · Curve Modifier",
           "url": "https://docs.blender.org/manual/en/4.5/modeling/modifiers/deform/curve.html"
+        },
+        {
+          "title": "Blender 5.0 · Array Modifier",
+          "url": "https://docs.blender.org/manual/en/5.0/modeling/modifiers/generate/array.html"
+        },
+        {
+          "title": "Blender 5.0 · Array (Legacy) Modifier",
+          "url": "https://docs.blender.org/manual/en/5.0/modeling/modifiers/generate/array_legacy.html"
         }
       ],
       "path": "skills/3d/blender/en/mirror-array-curve/SKILL.md",
@@ -1240,14 +2439,59 @@
       "imageCount": 2
     },
     {
+      "id": "blender/en/mist-pass-depth",
+      "slug": "mist-pass-depth",
+      "name": "blender-mist-pass-depth",
+      "title": "Mist pass range, falloff and depth compositing",
+      "description": "Map camera distance to a bounded mask and blend a color using a render pass.",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Mist Pass",
+        "Depth",
+        "Render Layers",
+        "Compositor"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · Passes",
+          "url": "https://docs.blender.org/manual/en/4.5/render/layers/passes.html"
+        },
+        {
+          "title": "Blender 4.5 · World Environment",
+          "url": "https://docs.blender.org/manual/en/4.5/render/lights/world.html"
+        },
+        {
+          "title": "Blender 4.5 · Mix Color Node",
+          "url": "https://docs.blender.org/manual/en/4.5/compositing/types/color/mix/mix_color.html"
+        }
+      ],
+      "path": "skills/3d/blender/en/mist-pass-depth/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/en/mist-pass-depth/SKILL.md",
+      "webPath": "skills/3d/blender/en/mist-pass-depth/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/en/mist-pass-depth/",
+      "assets": [
+        "skills/3d/blender/en/mist-pass-depth/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "blender/en/multires-face-sets",
       "slug": "multires-face-sets",
       "name": "blender-multires-face-sets",
-      "title": "Sculpt panel seams with Multiresolution and Face Sets",
-      "description": "Split armor by material, isolate a panel and separate broad silhouette edits from fine seam detail.",
+      "title": "Multiresolution sculpt levels and Face Set isolation",
+      "description": "Separate viewport, sculpt and render levels and constrain brush edits to visible face sets.",
       "app": "blender",
       "appName": "Blender",
-      "appVersion": "4.5 LTS",
+      "appVersion": "4.5 LTS / 5.0",
       "category": "3d",
       "lang": "en",
       "os": [
@@ -1259,7 +2503,7 @@
         "sculpting",
         "Multiresolution",
         "Face Sets",
-        "armor"
+        "visibility"
       ],
       "sources": [
         {
@@ -1289,8 +2533,8 @@
       "id": "blender/en/nla-action-blending",
       "slug": "nla-action-blending",
       "name": "blender-nla-action-blending",
-      "title": "Blend a gesture over a repeating NLA walk",
-      "description": "Repeat an in-place action and fade a second action in and out without freezing the base pose.",
+      "title": "NLA action slots, strip repetition and blend ranges",
+      "description": "Combine repeating and partial actions by controlling channel coverage, strip influence and extrapolation.",
       "app": "blender",
       "appName": "Blender",
       "appVersion": "4.5 LTS / 5.0",
@@ -1341,14 +2585,59 @@
       "imageCount": 2
     },
     {
+      "id": "blender/en/pivot-transform-orientation",
+      "slug": "pivot-transform-orientation",
+      "name": "blender-pivot-transform-orientation",
+      "title": "Transform pivot points and custom orientations",
+      "description": "Set a rotation center independently from the axis and reuse a face normal as a transform orientation.",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Pivot Point",
+        "Transform Orientation",
+        "3D Cursor",
+        "Local"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · Transform Orientation",
+          "url": "https://docs.blender.org/manual/en/4.5/editors/3dview/controls/orientation.html"
+        },
+        {
+          "title": "Blender 4.5 · Transform Pivot Point",
+          "url": "https://docs.blender.org/manual/en/4.5/editors/3dview/controls/pivot_point/index.html"
+        },
+        {
+          "title": "Blender 4.5 · Individual Origins",
+          "url": "https://docs.blender.org/manual/en/4.5/editors/3dview/controls/pivot_point/individual_origins.html"
+        }
+      ],
+      "path": "skills/3d/blender/en/pivot-transform-orientation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/en/pivot-transform-orientation/SKILL.md",
+      "webPath": "skills/3d/blender/en/pivot-transform-orientation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/en/pivot-transform-orientation/",
+      "assets": [
+        "skills/3d/blender/en/pivot-transform-orientation/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "blender/en/principled-pbr-maps",
       "slug": "principled-pbr-maps",
       "name": "blender-principled-pbr-maps",
-      "title": "Wire a metal–roughness PBR material",
+      "title": "Principled BSDF color spaces, ORM channels and tangent normals",
       "description": "Route color, packed ORM channels and tangent normals through the correct color spaces into Principled BSDF.",
       "app": "blender",
       "appName": "Blender",
-      "appVersion": "4.5 LTS",
+      "appVersion": "4.5 LTS / 5.0",
       "category": "3d",
       "lang": "en",
       "os": [
@@ -1391,11 +2680,11 @@
       "id": "blender/en/procedural-edge-wear",
       "slug": "procedural-edge-wear",
       "name": "blender-procedural-edge-wear",
-      "title": "Break up painted edges with Cycles Pointiness",
-      "description": "Combine a convex-edge mask and noise to reveal bare metal through paint on a beveled part.",
+      "title": "Cycles Pointiness, ramp thresholds and noise masks",
+      "description": "Use convexity and noise as independent factors for procedural shader mixing.",
       "app": "blender",
       "appName": "Blender",
-      "appVersion": "4.5 LTS",
+      "appVersion": "4.5 LTS / 5.0",
       "category": "3d",
       "lang": "en",
       "os": [
@@ -1439,14 +2728,92 @@
       "imageCount": 2
     },
     {
+      "id": "blender/en/proportional-editing",
+      "slug": "proportional-editing",
+      "name": "blender-proportional-editing",
+      "title": "Proportional Editing radius, falloff and connectivity",
+      "description": "Change how distance and mesh connectivity distribute a transform across unselected elements.",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Proportional Editing",
+        "Connected Only",
+        "Falloff",
+        "Projected from View"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · Proportional Editing",
+          "url": "https://docs.blender.org/manual/en/4.5/editors/3dview/controls/proportional_editing.html"
+        }
+      ],
+      "path": "skills/3d/blender/en/proportional-editing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/en/proportional-editing/SKILL.md",
+      "webPath": "skills/3d/blender/en/proportional-editing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/en/proportional-editing/",
+      "assets": [
+        "skills/3d/blender/en/proportional-editing/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "blender/en/remesh-voxel-quadriflow",
+      "slug": "remesh-voxel-quadriflow",
+      "name": "blender-remesh-voxel-quadriflow",
+      "title": "Voxel Remesh and QuadriFlow resolution controls",
+      "description": "Choose between uniform volume sampling and a target quad budget while preserving selected surface attributes.",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Voxel Remesh",
+        "QuadriFlow",
+        "Sculpt Mode",
+        "Topology"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · Remeshing",
+          "url": "https://docs.blender.org/manual/en/4.5/modeling/meshes/retopology.html"
+        },
+        {
+          "title": "Blender 4.5 · Remesh",
+          "url": "https://docs.blender.org/manual/en/4.5/sculpt_paint/sculpting/tool_settings/remesh.html"
+        }
+      ],
+      "path": "skills/3d/blender/en/remesh-voxel-quadriflow/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/en/remesh-voxel-quadriflow/SKILL.md",
+      "webPath": "skills/3d/blender/en/remesh-voxel-quadriflow/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/en/remesh-voxel-quadriflow/",
+      "assets": [
+        "skills/3d/blender/en/remesh-voxel-quadriflow/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "blender/en/rigid-body-stack",
       "slug": "rigid-body-stack",
       "name": "blender-rigid-body-stack",
-      "title": "Settle and bake a rigid-body stack",
-      "description": "Choose collision shapes, separate time resolution from solver iterations and cache a falling stack.",
+      "title": "Rigid body collision shapes, substeps and solver iterations",
+      "description": "Separate missed collisions from unstable contacts and cache the rigid body world.",
       "app": "blender",
       "appName": "Blender",
-      "appVersion": "4.5 LTS",
+      "appVersion": "4.5 LTS / 5.0",
       "category": "3d",
       "lang": "en",
       "os": [
@@ -1489,11 +2856,11 @@
       "id": "blender/en/rigify-weight-cleanup",
       "slug": "rigify-weight-cleanup",
       "name": "blender-rigify-weight-cleanup",
-      "title": "Bind a Rigify character and clean elbow weights",
-      "description": "Fit a metarig, bind to the generated rig and normalize painted deform groups at a bent joint.",
+      "title": "Rigify metarigs, automatic weights and deform group normalization",
+      "description": "Fit rest bones, parent to the generated armature and normalize only the groups that deform the mesh.",
       "app": "blender",
       "appName": "Blender",
-      "appVersion": "4.5 LTS",
+      "appVersion": "4.5 LTS / 5.0",
       "category": "3d",
       "lang": "en",
       "os": [
@@ -1544,11 +2911,11 @@
       "id": "blender/en/sequencer-proxy-retime",
       "slug": "sequencer-proxy-retime",
       "name": "blender-sequencer-proxy-retime",
-      "title": "Edit with proxies and retime a silent insert",
-      "description": "Generate smaller previews and stretch a video insert to twice its duration with a Speed Control strip.",
+      "title": "Video Sequencer proxies, Speed Control and strip duration",
+      "description": "Set preview resolution and calculate source coverage for a speed multiplier.",
       "app": "blender",
       "appName": "Blender",
-      "appVersion": "4.5 LTS",
+      "appVersion": "4.5 LTS / 5.0",
       "category": "3d",
       "lang": "en",
       "os": [
@@ -1584,14 +2951,149 @@
       "imageCount": 2
     },
     {
+      "id": "blender/en/shader-aov-passes",
+      "slug": "shader-aov-passes",
+      "name": "blender-shader-aov-passes",
+      "title": "Shader AOV names, data types and custom passes",
+      "description": "Expose intermediate shader colors or scalar masks as named compositor inputs.",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Shader AOV",
+        "AOV Output",
+        "Render Layers",
+        "Passes"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · AOV Output Node",
+          "url": "https://docs.blender.org/manual/en/4.5/render/shader_nodes/output/aov.html"
+        },
+        {
+          "title": "Blender 4.5 · Passes",
+          "url": "https://docs.blender.org/manual/en/4.5/render/layers/passes.html"
+        },
+        {
+          "title": "Blender 4.5 · Render Layers Node",
+          "url": "https://docs.blender.org/manual/en/4.5/compositing/types/input/scene/render_layers.html"
+        }
+      ],
+      "path": "skills/3d/blender/en/shader-aov-passes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/en/shader-aov-passes/SKILL.md",
+      "webPath": "skills/3d/blender/en/shader-aov-passes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/en/shader-aov-passes/",
+      "assets": [
+        "skills/3d/blender/en/shader-aov-passes/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "blender/en/shader-displacement",
+      "slug": "shader-displacement",
+      "name": "blender-shader-displacement",
+      "title": "Cycles displacement midlevel, scale and bump detail",
+      "description": "Interpret height maps as signed offsets and choose which frequencies affect the silhouette.",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Displacement",
+        "Bump",
+        "Cycles",
+        "Midlevel"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · Displacement Node",
+          "url": "https://docs.blender.org/manual/en/4.5/render/shader_nodes/vector/displacement.html"
+        },
+        {
+          "title": "Blender 4.5 · Displacement",
+          "url": "https://docs.blender.org/manual/en/4.5/render/materials/components/displacement.html"
+        },
+        {
+          "title": "Blender 4.5 · Material Settings",
+          "url": "https://docs.blender.org/manual/en/4.5/render/cycles/material_settings.html"
+        }
+      ],
+      "path": "skills/3d/blender/en/shader-displacement/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/en/shader-displacement/SKILL.md",
+      "webPath": "skills/3d/blender/en/shader-displacement/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/en/shader-displacement/",
+      "assets": [
+        "skills/3d/blender/en/shader-displacement/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "blender/en/shape-keys-drivers",
+      "slug": "shape-keys-drivers",
+      "name": "blender-shape-keys-drivers",
+      "title": "Relative shape keys, morph masks and rotation drivers",
+      "description": "Blend vertex offsets relative to a reference shape and drive a corrective key over a joint angle range.",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Shape Keys",
+        "Morph Targets",
+        "Relative",
+        "Drivers"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · Shape Keys Panel",
+          "url": "https://docs.blender.org/manual/en/4.5/animation/shape_keys/shape_keys_panel.html"
+        },
+        {
+          "title": "Blender 4.5 · Workflow",
+          "url": "https://docs.blender.org/manual/en/4.5/animation/shape_keys/workflow.html"
+        },
+        {
+          "title": "Blender 4.5 · Drivers Panel",
+          "url": "https://docs.blender.org/manual/en/4.5/animation/drivers/drivers_panel.html"
+        }
+      ],
+      "path": "skills/3d/blender/en/shape-keys-drivers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/en/shape-keys-drivers/SKILL.md",
+      "webPath": "skills/3d/blender/en/shape-keys-drivers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/en/shape-keys-drivers/",
+      "assets": [
+        "skills/3d/blender/en/shape-keys-drivers/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "blender/en/shrinkwrap-retopology",
       "slug": "shrinkwrap-retopology",
       "name": "blender-shrinkwrap-retopology",
-      "title": "Retopologize a sculpt with snapping and Shrinkwrap",
-      "description": "Lay quad rings over a sculpt and limit projection around lips, eyelids and thin surfaces.",
+      "title": "Face Project snapping and Shrinkwrap projection limits",
+      "description": "Select snap targets and constrain nearest-point or directional projection on closely spaced surfaces.",
       "app": "blender",
       "appName": "Blender",
-      "appVersion": "4.5 LTS",
+      "appVersion": "4.5 LTS / 5.0",
       "category": "3d",
       "lang": "en",
       "os": [
@@ -1630,14 +3132,55 @@
       "imageCount": 2
     },
     {
+      "id": "blender/en/solidify-thickness",
+      "slug": "solidify-thickness",
+      "name": "blender-solidify-thickness",
+      "title": "Solidify offset, rim fill and thickness limits",
+      "description": "Place a shell relative to its source and manage corners, boundaries and non-manifold intersections.",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Solidify",
+        "Thickness",
+        "Offset",
+        "Normals"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · Solidify Modifier",
+          "url": "https://docs.blender.org/manual/en/4.5/modeling/modifiers/generate/solidify.html"
+        },
+        {
+          "title": "Blender 4.5 · Editing Normals",
+          "url": "https://docs.blender.org/manual/en/4.5/modeling/meshes/editing/mesh/normals.html"
+        }
+      ],
+      "path": "skills/3d/blender/en/solidify-thickness/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/en/solidify-thickness/SKILL.md",
+      "webPath": "skills/3d/blender/en/solidify-thickness/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/en/solidify-thickness/",
+      "assets": [
+        "skills/3d/blender/en/solidify-thickness/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "blender/en/studio-light-linking",
       "slug": "studio-light-linking",
       "name": "blender-studio-light-linking",
-      "title": "Three-point studio lighting with a linked rim",
-      "description": "Balance three area lights around a product and restrict the rim to the subject without lighting the backdrop.",
+      "title": "Area light size, receiver lists and shadow linking",
+      "description": "Control penumbra size and restrict direct lighting and shadow casting independently.",
       "app": "blender",
       "appName": "Blender",
-      "appVersion": "4.5 LTS",
+      "appVersion": "4.5 LTS / 5.0",
       "category": "3d",
       "lang": "en",
       "os": [
@@ -1679,11 +3222,11 @@
       "id": "blender/en/subdivision-holding-loops",
       "slug": "subdivision-holding-loops",
       "name": "blender-subdivision-holding-loops",
-      "title": "Hold a machined corner with subdivision support loops",
-      "description": "Space quad loops around a rim to control the highlight radius without sharpening the whole shell.",
+      "title": "Subdivision Surface support loops, sliding and edge flow",
+      "description": "Control Catmull-Clark curvature with local loop spacing and route poles away from sharp transitions.",
       "app": "blender",
       "appName": "Blender",
-      "appVersion": "4.5 LTS",
+      "appVersion": "4.5 LTS / 5.0",
       "category": "3d",
       "lang": "en",
       "os": [
@@ -1722,14 +3265,55 @@
       "imageCount": 2
     },
     {
+      "id": "blender/en/subsurface-scattering",
+      "slug": "subsurface-scattering",
+      "name": "blender-subsurface-scattering",
+      "title": "Subsurface scattering weight, RGB radius and scale",
+      "description": "Separate the diffuse blend from per-channel scattering distances and choose a Cycles scattering method.",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Subsurface Scattering",
+        "Principled BSDF",
+        "Random Walk",
+        "Radius"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · Principled BSDF",
+          "url": "https://docs.blender.org/manual/en/4.5/render/shader_nodes/shader/principled.html"
+        },
+        {
+          "title": "Blender 4.5 · Subsurface Scattering",
+          "url": "https://docs.blender.org/manual/en/4.5/render/shader_nodes/shader/sss.html"
+        }
+      ],
+      "path": "skills/3d/blender/en/subsurface-scattering/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/en/subsurface-scattering/SKILL.md",
+      "webPath": "skills/3d/blender/en/subsurface-scattering/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/en/subsurface-scattering/",
+      "assets": [
+        "skills/3d/blender/en/subsurface-scattering/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "blender/en/texture-paint-seam-repair",
       "slug": "texture-paint-seam-repair",
       "name": "blender-texture-paint-seam-repair",
-      "title": "Paint across UV seams without back-face bleed",
+      "title": "Texture Paint image slots, seam bleed and projection culling",
       "description": "Target one canvas and UV layer, extend paint past island borders and protect hidden surfaces.",
       "app": "blender",
       "appName": "Blender",
-      "appVersion": "4.5 LTS",
+      "appVersion": "4.5 LTS / 5.0",
       "category": "3d",
       "lang": "en",
       "os": [
@@ -1765,14 +3349,55 @@
       "imageCount": 2
     },
     {
+      "id": "blender/en/transform-snapping",
+      "slug": "transform-snapping",
+      "name": "blender-transform-snapping",
+      "title": "Snap bases, geometry targets and grid increments",
+      "description": "Choose which point moves to the target and switch between absolute and relative grid placement.",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Snapping",
+        "Snap Base",
+        "Grid",
+        "Vertex"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · Snapping",
+          "url": "https://docs.blender.org/manual/en/4.5/editors/3dview/controls/snapping.html"
+        },
+        {
+          "title": "Blender 4.5 · Snap",
+          "url": "https://docs.blender.org/manual/en/4.5/scene_layout/object/editing/snap.html"
+        }
+      ],
+      "path": "skills/3d/blender/en/transform-snapping/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/en/transform-snapping/SKILL.md",
+      "webPath": "skills/3d/blender/en/transform-snapping/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/en/transform-snapping/",
+      "assets": [
+        "skills/3d/blender/en/transform-snapping/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "blender/en/triplanar-box-mapping",
       "slug": "triplanar-box-mapping",
       "name": "blender-triplanar-box-mapping",
-      "title": "Triplanar stone with Box projection",
+      "title": "Box projection, axis blending and shared texture coordinates",
       "description": "Share object-space mapping across color and height maps and blend the three projection axes.",
       "app": "blender",
       "appName": "Blender",
-      "appVersion": "4.5 LTS",
+      "appVersion": "4.5 LTS / 5.0",
       "category": "3d",
       "lang": "en",
       "os": [
@@ -1812,11 +3437,94 @@
       "imageCount": 2
     },
     {
+      "id": "blender/en/usd-stage-units",
+      "slug": "usd-stage-units",
+      "name": "blender-usd-stage-units",
+      "title": "USD stage units, up axis and asset references",
+      "description": "Map metersPerUnit and upAxis to scene transforms while preserving the root hierarchy and texture references.",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "USD",
+        "metersPerUnit",
+        "upAxis",
+        "Root Prim",
+        "USDZ"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · Universal Scene Description",
+          "url": "https://docs.blender.org/manual/en/4.5/files/import_export/usd.html"
+        },
+        {
+          "title": "Blender 5.0 · Universal Scene Description",
+          "url": "https://docs.blender.org/manual/en/5.0/files/import_export/usd.html"
+        }
+      ],
+      "path": "skills/3d/blender/en/usd-stage-units/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/en/usd-stage-units/SKILL.md",
+      "webPath": "skills/3d/blender/en/usd-stage-units/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/en/usd-stage-units/",
+      "assets": [
+        "skills/3d/blender/en/usd-stage-units/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "blender/en/uv-pin-relax",
+      "slug": "uv-pin-relax",
+      "name": "blender-uv-pin-relax",
+      "title": "UV pinning, live unwrap and stretch minimization",
+      "description": "Anchor UV coordinates during re-unwrapping and redistribute interior distortion without moving the boundary.",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "UV Editor",
+        "Pin",
+        "Live Unwrap",
+        "Minimize Stretch"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · Editing UVs",
+          "url": "https://docs.blender.org/manual/en/4.5/modeling/meshes/uv/editing.html"
+        },
+        {
+          "title": "Blender 4.5 · UV Operators",
+          "url": "https://docs.blender.org/manual/en/4.5/modeling/meshes/editing/uv.html"
+        }
+      ],
+      "path": "skills/3d/blender/en/uv-pin-relax/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/en/uv-pin-relax/SKILL.md",
+      "webPath": "skills/3d/blender/en/uv-pin-relax/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/en/uv-pin-relax/",
+      "assets": [
+        "skills/3d/blender/en/uv-pin-relax/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "blender/en/uv-seams-texel-density",
       "slug": "uv-seams-texel-density",
       "name": "blender-uv-seams-texel-density",
-      "title": "Unwrap a canister at consistent texel density",
-      "description": "Cut a cylinder into a side strip and caps, average island scale and pack with a resolution-based margin.",
+      "title": "UV seams, Average Islands Scale and packing margins",
+      "description": "Choose an unwrap method, equalize texel density and convert pixel margins into UV fractions.",
       "app": "blender",
       "appName": "Blender",
       "appVersion": "4.5 LTS / 5.0",
@@ -1866,14 +3574,153 @@
       "imageCount": 2
     },
     {
+      "id": "blender/en/uv-udim-tiles",
+      "slug": "uv-udim-tiles",
+      "name": "blender-uv-udim-tiles",
+      "title": "UDIM tile numbering, UV offsets and file tokens",
+      "description": "Move islands by whole tiles and map one image data-block to numbered texture files.",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "UDIM",
+        "UV Editor",
+        "Tiled",
+        "Image Texture"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · UDIMs",
+          "url": "https://docs.blender.org/manual/en/4.5/modeling/meshes/uv/workflows/udims.html"
+        },
+        {
+          "title": "Blender 4.5 · Image Settings",
+          "url": "https://docs.blender.org/manual/en/4.5/editors/image/image_settings.html"
+        }
+      ],
+      "path": "skills/3d/blender/en/uv-udim-tiles/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/en/uv-udim-tiles/SKILL.md",
+      "webPath": "skills/3d/blender/en/uv-udim-tiles/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/en/uv-udim-tiles/",
+      "assets": [
+        "skills/3d/blender/en/uv-udim-tiles/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "blender/en/view-layer-holdout",
+      "slug": "view-layer-holdout",
+      "name": "blender-view-layer-holdout",
+      "title": "View Layer exclusion, holdouts and indirect visibility",
+      "description": "Separate collection visibility per layer and choose between removal, alpha cutouts and indirect contributions.",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "View Layer",
+        "Holdout",
+        "Indirect Only",
+        "Collections"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · Introduction",
+          "url": "https://docs.blender.org/manual/en/4.5/scene_layout/view_layers/introduction.html"
+        },
+        {
+          "title": "Blender 4.5 · Interface",
+          "url": "https://docs.blender.org/manual/en/4.5/editors/outliner/interface.html"
+        },
+        {
+          "title": "Blender 4.5 · Film",
+          "url": "https://docs.blender.org/manual/en/4.5/render/cycles/render_settings/film.html"
+        },
+        {
+          "title": "Blender 4.5 · Render Layers Node",
+          "url": "https://docs.blender.org/manual/en/4.5/compositing/types/input/scene/render_layers.html"
+        }
+      ],
+      "path": "skills/3d/blender/en/view-layer-holdout/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/en/view-layer-holdout/SKILL.md",
+      "webPath": "skills/3d/blender/en/view-layer-holdout/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/en/view-layer-holdout/",
+      "assets": [
+        "skills/3d/blender/en/view-layer-holdout/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "blender/en/volume-scatter",
+      "slug": "volume-scatter",
+      "name": "blender-volume-scatter",
+      "title": "Volume Scatter density, phase direction and absorption",
+      "description": "Bound a participating medium and tune optical thickness and forward scattering independently.",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Volume Scatter",
+        "Volume Absorption",
+        "Anisotropy",
+        "Cycles"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · Volume Scatter",
+          "url": "https://docs.blender.org/manual/en/4.5/render/shader_nodes/shader/volume_scatter.html"
+        },
+        {
+          "title": "Blender 4.5 · Volume Absorption",
+          "url": "https://docs.blender.org/manual/en/4.5/render/shader_nodes/shader/volume_absorption.html"
+        },
+        {
+          "title": "Blender 4.5 · World Environment",
+          "url": "https://docs.blender.org/manual/en/4.5/render/lights/world.html"
+        },
+        {
+          "title": "Blender 4.5 · Volumes",
+          "url": "https://docs.blender.org/manual/en/4.5/render/cycles/render_settings/volumes.html"
+        }
+      ],
+      "path": "skills/3d/blender/en/volume-scatter/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/en/volume-scatter/SKILL.md",
+      "webPath": "skills/3d/blender/en/volume-scatter/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/en/volume-scatter/",
+      "assets": [
+        "skills/3d/blender/en/volume-scatter/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "blender/zh-CN/asset-library-packaging",
       "slug": "asset-library-packaging",
       "name": "blender-asset-library-packaging",
-      "title": "打包可迁移的资产浏览器资源库",
-      "description": "打包纹理，整理资产目录，按更新与复用需求选择关联或追加方式。",
+      "title": "资产浏览器的目录、资源打包与导入方式",
+      "description": "用目录标识关联分类路径，按源文件更新与本地复用需求选择导入方式。",
       "app": "blender",
       "appName": "Blender",
-      "appVersion": "4.5 LTS",
+      "appVersion": "4.5 LTS / 5.0",
       "category": "3d",
       "lang": "zh-CN",
       "os": [
@@ -1917,14 +3764,59 @@
       "imageCount": 2
     },
     {
+      "id": "blender/zh-CN/bake-action-visual-keying",
+      "slug": "bake-action-visual-keying",
+      "name": "blender-bake-action-visual-keying",
+      "title": "烘焙动作的可视插帧、帧步长与约束清除",
+      "description": "将物体或姿态的求值变换采样到动作，避免约束重复作用。",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "烘焙动作",
+        "可视插帧",
+        "约束",
+        "姿态"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · 编辑片段",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/editors/nla/editing/strip.html"
+        },
+        {
+          "title": "Blender 5.0 · 编辑片段",
+          "url": "https://docs.blender.org/manual/zh-hans/5.0/editors/nla/editing/strip.html"
+        },
+        {
+          "title": "Blender 4.5 · 动作",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/animation/actions.html"
+        }
+      ],
+      "path": "skills/3d/blender/zh-CN/bake-action-visual-keying/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/zh-CN/bake-action-visual-keying/SKILL.md",
+      "webPath": "skills/3d/blender/zh-CN/bake-action-visual-keying/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/zh-CN/bake-action-visual-keying/",
+      "assets": [
+        "skills/3d/blender/zh-CN/bake-action-visual-keying/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "blender/zh-CN/bevel-weighted-normals",
       "slug": "bevel-weighted-normals",
       "name": "blender-bevel-weighted-normals",
-      "title": "倒角配合加权法向，消除面板鼓包",
-      "description": "用三段倒角做出窄高光，再提高大面的法向权重，保持机壳平整。",
+      "title": "倒角限定方式、面强度与加权法向顺序",
+      "description": "按夹角限定倒角边，用面强度控制平滑着色时相邻原面的法向权重。",
       "app": "blender",
       "appName": "Blender",
-      "appVersion": "4.5 LTS",
+      "appVersion": "4.5 LTS / 5.0",
       "category": "3d",
       "lang": "zh-CN",
       "os": [
@@ -1966,11 +3858,11 @@
       "id": "blender/zh-CN/boolean-panel-cutouts",
       "slug": "boolean-panel-cutouts",
       "name": "blender-boolean-panel-cutouts",
-      "title": "用非破坏性布尔开槽并清理碎面",
-      "description": "保留可移动的切割体，从源网格消除重面与窄边，再对切口倒角。",
+      "title": "布尔运算的操作对象、解算器与交线清理",
+      "description": "按保留区域选择差集、并集或交集，在后续倒角前处理重合边界。",
       "app": "blender",
       "appName": "Blender",
-      "appVersion": "4.5 LTS",
+      "appVersion": "4.5 LTS / 5.0",
       "category": "3d",
       "lang": "zh-CN",
       "os": [
@@ -2013,11 +3905,11 @@
       "id": "blender/zh-CN/camera-motion-solve",
       "slug": "camera-motion-solve",
       "name": "blender-camera-motion-solve",
-      "title": "摄像机运动解算与地面对齐",
+      "title": "摄像机运动解算、重投影误差与场景定向",
       "description": "跨景深追踪视差，优化摄像机解算，用实测尺寸确定地面与比例。",
       "app": "blender",
       "appName": "Blender",
-      "appVersion": "4.5 LTS",
+      "appVersion": "4.5 LTS / 5.0",
       "category": "3d",
       "lang": "zh-CN",
       "os": [
@@ -2052,14 +3944,55 @@
       "imageCount": 2
     },
     {
+      "id": "blender/zh-CN/camera-projection-shift",
+      "slug": "camera-projection-shift",
+      "name": "blender-camera-projection-shift",
+      "title": "摄像机投影、传感器适配与镜头移位",
+      "description": "计算视场角，设置正交取景范围，在不倾斜摄像机的情况下移动构图。",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "摄像机",
+        "传感器适配",
+        "镜头移位",
+        "正交比例"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · 摄像机",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/render/cameras.html"
+        },
+        {
+          "title": "Blender 4.5 · 摄像机视图",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/editors/3dview/navigate/camera_view.html"
+        }
+      ],
+      "path": "skills/3d/blender/zh-CN/camera-projection-shift/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/zh-CN/camera-projection-shift/SKILL.md",
+      "webPath": "skills/3d/blender/zh-CN/camera-projection-shift/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/zh-CN/camera-projection-shift/",
+      "assets": [
+        "skills/3d/blender/zh-CN/camera-projection-shift/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "blender/zh-CN/camera-track-focus",
       "slug": "camera-track-focus",
       "name": "blender-camera-track-focus",
-      "title": "分离摄像机标准追踪与景深焦点",
-      "description": "用两个空物体分别控制取景和焦点，保持构图完成前后景移焦。",
+      "title": "摄像机标准追踪轴、对焦距离与光圈",
+      "description": "分别用约束目标和焦点物体控制镜头朝向与焦平面，可独立插帧。",
       "app": "blender",
       "appName": "Blender",
-      "appVersion": "4.5 LTS",
+      "appVersion": "4.5 LTS / 5.0",
       "category": "3d",
       "lang": "zh-CN",
       "os": [
@@ -2095,14 +4028,59 @@
       "imageCount": 2
     },
     {
+      "id": "blender/zh-CN/child-of-space-switch",
+      "slug": "child-of-space-switch",
+      "name": "blender-child-of-space-switch",
+      "title": "子级约束的反向矩阵与动画空间切换",
+      "description": "用影响关键帧切换父级，补偿主体变换以保持交接帧连续。",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "子级",
+        "设置反向",
+        "影响",
+        "空间切换"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · 子级约束",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/animation/constraints/relationship/child_of.html"
+        },
+        {
+          "title": "Blender 4.5 · 堆栈",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/animation/constraints/interface/stack.html"
+        },
+        {
+          "title": "Blender 4.5 · 编辑关键帧",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/animation/keyframes/editing.html"
+        }
+      ],
+      "path": "skills/3d/blender/zh-CN/child-of-space-switch/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/zh-CN/child-of-space-switch/SKILL.md",
+      "webPath": "skills/3d/blender/zh-CN/child-of-space-switch/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/zh-CN/child-of-space-switch/",
+      "assets": [
+        "skills/3d/blender/zh-CN/child-of-space-switch/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "blender/zh-CN/cloth-pinned-drape",
       "slug": "cloth-pinned-drape",
       "name": "blender-cloth-pinned-drape",
-      "title": "钉固布料、碰撞垂坠与褶皱烘焙",
-      "description": "用渐变钉固权重与合适的碰撞距离控制网格，烘焙稳定垂坠形态。",
+      "title": "布料钉固权重、碰撞距离与缓存顺序",
+      "description": "按顶点控制固定程度，将碰撞精度与渲染厚度分开调整。",
       "app": "blender",
       "appName": "Blender",
-      "appVersion": "4.5 LTS",
+      "appVersion": "4.5 LTS / 5.0",
       "category": "3d",
       "lang": "zh-CN",
       "os": [
@@ -2142,11 +4120,197 @@
       "imageCount": 2
     },
     {
+      "id": "blender/zh-CN/compositor-color-balance",
+      "slug": "compositor-color-balance",
+      "name": "blender-compositor-color-balance",
+      "title": "色彩平衡的分区色轮、ASC-CDL 与白点",
+      "description": "选择调色模型，用灰度系数控制校正范围。",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "色彩平衡",
+        "提升",
+        "伽玛",
+        "增益",
+        "白点",
+        "ASC-CDL"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · 色彩平衡节点",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/compositing/types/color/adjust/color_balance.html"
+        },
+        {
+          "title": "Blender 5.0 · 色彩平衡节点",
+          "url": "https://docs.blender.org/manual/zh-hans/5.0/compositing/types/color/adjust/color_balance.html"
+        },
+        {
+          "title": "Blender 4.5 · 色彩管理",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/render/color_management.html"
+        }
+      ],
+      "path": "skills/3d/blender/zh-CN/compositor-color-balance/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/zh-CN/compositor-color-balance/SKILL.md",
+      "webPath": "skills/3d/blender/zh-CN/compositor-color-balance/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/zh-CN/compositor-color-balance/",
+      "assets": [
+        "skills/3d/blender/zh-CN/compositor-color-balance/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "blender/zh-CN/compositor-file-output",
+      "slug": "compositor-file-output",
+      "name": "blender-compositor-file-output",
+      "title": "文件输出插口、多层 EXR 与合成结果",
+      "description": "将中间通道与主渲染分开写入，对照 4.5 的输出槽与 5.0 的图像输入。",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "文件输出",
+        "OpenEXR 多层",
+        "合成",
+        "组输出"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · 文件输出节点",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/compositing/types/output/file_output.html"
+        },
+        {
+          "title": "Blender 5.0 · 文件输出节点",
+          "url": "https://docs.blender.org/manual/zh-hans/5.0/compositing/types/output/file_output.html"
+        },
+        {
+          "title": "Blender 5.0 · 组输出",
+          "url": "https://docs.blender.org/manual/zh-hans/5.0/compositing/types/output/group_output.html"
+        },
+        {
+          "title": "Blender 4.5 · 支持的图像格式",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/files/media/image_formats.html"
+        }
+      ],
+      "path": "skills/3d/blender/zh-CN/compositor-file-output/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/zh-CN/compositor-file-output/SKILL.md",
+      "webPath": "skills/3d/blender/zh-CN/compositor-file-output/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/zh-CN/compositor-file-output/",
+      "assets": [
+        "skills/3d/blender/zh-CN/compositor-file-output/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "blender/zh-CN/compositor-glare",
+      "slug": "compositor-glare",
+      "name": "blender-compositor-glare",
+      "title": "合成器眩光的阈值、范围与独立输出",
+      "description": "分开控制高亮提取与眩光强度，区分辉光、雾晕和条斑。",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "眩光",
+        "辉光",
+        "雾晕",
+        "条斑"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · 眩光节点",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/compositing/types/filter/glare.html"
+        },
+        {
+          "title": "Blender 5.0 · 眩光节点",
+          "url": "https://docs.blender.org/manual/zh-hans/5.0/compositing/types/filter/glare.html"
+        },
+        {
+          "title": "Blender 5.0 · 组输出",
+          "url": "https://docs.blender.org/manual/zh-hans/5.0/compositing/types/output/group_output.html"
+        }
+      ],
+      "path": "skills/3d/blender/zh-CN/compositor-glare/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/zh-CN/compositor-glare/SKILL.md",
+      "webPath": "skills/3d/blender/zh-CN/compositor-glare/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/zh-CN/compositor-glare/",
+      "assets": [
+        "skills/3d/blender/zh-CN/compositor-glare/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "blender/zh-CN/copy-transforms-spaces",
+      "slug": "copy-transforms-spaces",
+      "name": "blender-copy-transforms-spaces",
+      "title": "复制变换的空间、混合顺序与切变",
+      "description": "指定目标读取空间与主体应用空间，控制矩阵前乘、后乘或替换。",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "复制变换",
+        "世界空间",
+        "局部空间",
+        "约束"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · 复制变换约束",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/animation/constraints/transform/copy_transforms.html"
+        },
+        {
+          "title": "Blender 4.5 · 通用选项",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/animation/constraints/interface/common.html"
+        },
+        {
+          "title": "Blender 4.5 · 堆栈",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/animation/constraints/interface/stack.html"
+        }
+      ],
+      "path": "skills/3d/blender/zh-CN/copy-transforms-spaces/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/zh-CN/copy-transforms-spaces/SKILL.md",
+      "webPath": "skills/3d/blender/zh-CN/copy-transforms-spaces/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/zh-CN/copy-transforms-spaces/",
+      "assets": [
+        "skills/3d/blender/zh-CN/copy-transforms-spaces/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "blender/zh-CN/cryptomatte-selective-grade",
       "slug": "cryptomatte-selective-grade",
       "name": "blender-cryptomatte-selective-grade",
-      "title": "用 Cryptomatte 单独调整产品颜色",
-      "description": "在合成器拾取多个物体 ID，用合并的蒙版只调整产品饱和度。",
+      "title": "Cryptomatte 通道、ID 拾取与蒙版调色",
+      "description": "合并多个物体或材质 ID，将边缘覆盖率接入合成节点的系数。",
       "app": "blender",
       "appName": "Blender",
       "appVersion": "4.5 LTS / 5.0",
@@ -2200,8 +4364,8 @@
       "id": "blender/zh-CN/cycles-agx-denoise",
       "slug": "cycles-agx-denoise",
       "name": "blender-cycles-agx-denoise",
-      "title": "平衡 Cycles 采样、降噪和 AgX 色彩管理",
-      "description": "在同一区域对比两档噪波阈值，保留细节并输出显示图或线性 EXR。",
+      "title": "Cycles 自适应采样、OpenImageDenoise 降噪与 AgX 输出",
+      "description": "设定自适应噪波阈值与采样上限，选择降噪输入及显示或场景线性输出。",
       "app": "blender",
       "appName": "Blender",
       "appVersion": "4.5 LTS / 5.0",
@@ -2248,14 +4412,182 @@
       "imageCount": 2
     },
     {
+      "id": "blender/zh-CN/cycles-shadow-catcher",
+      "slug": "cycles-shadow-catcher",
+      "name": "blender-cycles-shadow-catcher",
+      "title": "Cycles 阴影捕捉通道与 Alpha 合成",
+      "description": "让接收面只保留接触阴影，将独立阴影通道与背景图合成。",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Cycles",
+        "阴影捕捉",
+        "Alpha上叠",
+        "相乘"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · 物体",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/render/cycles/object_settings/object_data.html"
+        },
+        {
+          "title": "Blender 4.5 · 通道",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/render/layers/passes.html"
+        },
+        {
+          "title": "Blender 4.5 · Alpha 上叠节点",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/compositing/types/color/mix/alpha_over.html"
+        }
+      ],
+      "path": "skills/3d/blender/zh-CN/cycles-shadow-catcher/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/zh-CN/cycles-shadow-catcher/SKILL.md",
+      "webPath": "skills/3d/blender/zh-CN/cycles-shadow-catcher/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/zh-CN/cycles-shadow-catcher/",
+      "assets": [
+        "skills/3d/blender/zh-CN/cycles-shadow-catcher/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "blender/zh-CN/data-transfer-normals",
+      "slug": "data-transfer-normals",
+      "name": "blender-data-transfer-normals",
+      "title": "数据传递的面拐法向与映射距离",
+      "description": "按拓扑或空间插值传递分离法向，限制跨层采样距离。",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "数据传递",
+        "自定义法向",
+        "面拐数据",
+        "映射"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · 数据传递修改器",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/modeling/modifiers/modify/data_transfer.html"
+        },
+        {
+          "title": "Blender 4.5 · 几何数据",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/modeling/meshes/properties/custom_data.html"
+        }
+      ],
+      "path": "skills/3d/blender/zh-CN/data-transfer-normals/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/zh-CN/data-transfer-normals/SKILL.md",
+      "webPath": "skills/3d/blender/zh-CN/data-transfer-normals/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/zh-CN/data-transfer-normals/",
+      "assets": [
+        "skills/3d/blender/zh-CN/data-transfer-normals/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "blender/zh-CN/decimate-modes",
+      "slug": "decimate-modes",
+      "name": "blender-decimate-modes",
+      "title": "精简修改器的折叠比率、反细分与平面划界",
+      "description": "按三角面预算简化网格、逆转规则细分，或选择性融并共面边界。",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "精简",
+        "折叠",
+        "反细分",
+        "平面"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · 精简修改器",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/modeling/modifiers/generate/decimate.html"
+        }
+      ],
+      "path": "skills/3d/blender/zh-CN/decimate-modes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/zh-CN/decimate-modes/SKILL.md",
+      "webPath": "skills/3d/blender/zh-CN/decimate-modes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/zh-CN/decimate-modes/",
+      "assets": [
+        "skills/3d/blender/zh-CN/decimate-modes/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "blender/zh-CN/drivers-custom-properties",
+      "slug": "drivers-custom-properties",
+      "name": "blender-drivers-custom-properties",
+      "title": "自定义属性驱动器与表达式变量",
+      "description": "用一个数值控制多个属性，转换单位并定位数据路径。",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "驱动器",
+        "自定义属性",
+        "脚本表达式",
+        "单个属性"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · 自定义属性",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/files/custom_properties.html"
+        },
+        {
+          "title": "Blender 4.5 · 用法",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/animation/drivers/usage.html"
+        },
+        {
+          "title": "Blender 4.5 · 驱动器面板",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/animation/drivers/drivers_panel.html"
+        }
+      ],
+      "path": "skills/3d/blender/zh-CN/drivers-custom-properties/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/zh-CN/drivers-custom-properties/SKILL.md",
+      "webPath": "skills/3d/blender/zh-CN/drivers-custom-properties/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/zh-CN/drivers-custom-properties/",
+      "assets": [
+        "skills/3d/blender/zh-CN/drivers-custom-properties/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "blender/zh-CN/dynamic-paint-waves",
       "slug": "dynamic-paint-waves",
       "name": "blender-dynamic-paint-waves",
-      "title": "动态绘画制作移动尾波",
-      "description": "用移动笔刷激发顶点波浪，开放边界，缓存可重复播放的水面。",
+      "title": "动态绘画的波浪源、阻尼与开放边界",
+      "description": "用笔刷相交深度驱动画布顶点位移，控制波浪衰减与边界反射。",
       "app": "blender",
       "appName": "Blender",
-      "appVersion": "4.5 LTS",
+      "appVersion": "4.5 LTS / 5.0",
       "category": "3d",
       "lang": "zh-CN",
       "os": [
@@ -2268,7 +4600,7 @@
         "波浪",
         "画布",
         "笔刷",
-        "尾波"
+        "阻尼"
       ],
       "sources": [
         {
@@ -2295,10 +4627,51 @@
       "imageCount": 2
     },
     {
+      "id": "blender/zh-CN/dyntopo-detail",
+      "slug": "dyntopo-detail",
+      "name": "blender-dyntopo-detail",
+      "title": "动态拓扑的细化方式与细节单位",
+      "description": "按笔刷、像素或物体空间指定细节，控制边线细分与塌陷时机。",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "动态拓扑",
+        "雕刻模式",
+        "恒定细节",
+        "细节批量填充"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · 动态拓扑",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/sculpt_paint/sculpting/tool_settings/dyntopo.html"
+        },
+        {
+          "title": "Blender 4.5 · 重构网格",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/sculpt_paint/sculpting/tool_settings/remesh.html"
+        }
+      ],
+      "path": "skills/3d/blender/zh-CN/dyntopo-detail/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/zh-CN/dyntopo-detail/SKILL.md",
+      "webPath": "skills/3d/blender/zh-CN/dyntopo-detail/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/zh-CN/dyntopo-detail/",
+      "assets": [
+        "skills/3d/blender/zh-CN/dyntopo-detail/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "blender/zh-CN/eevee-reflections-shadows",
       "slug": "eevee-reflections-shadows",
       "name": "blender-eevee-reflections-shadows",
-      "title": "稳定 EEVEE 的屏幕反射与软阴影",
+      "title": "EEVEE 屏幕追踪、反射探头与阴影采样",
       "description": "区分屏幕追踪缺失和阴影噪波，调整光照探头、厚度与阴影射线数。",
       "app": "blender",
       "appName": "Blender",
@@ -2350,14 +4723,365 @@
       "imageCount": 2
     },
     {
+      "id": "blender/zh-CN/eevee-volume-probes",
+      "slug": "eevee-volume-probes",
+      "name": "blender-eevee-volume-probes",
+      "title": "EEVEE 体积光照探头的分辨率、偏差与烘焙",
+      "description": "在空间中布置漫射光采样，区分网格漏光与烘焙噪点。",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "EEVEE",
+        "体积光照探头",
+        "辐照度",
+        "烘焙"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · 光照探头体积",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/render/eevee/light_probes/volume.html"
+        },
+        {
+          "title": "Blender 4.5 · 光照探头",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/render/eevee/light_probes/index.html"
+        }
+      ],
+      "path": "skills/3d/blender/zh-CN/eevee-volume-probes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/zh-CN/eevee-volume-probes/SKILL.md",
+      "webPath": "skills/3d/blender/zh-CN/eevee-volume-probes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/zh-CN/eevee-volume-probes/",
+      "assets": [
+        "skills/3d/blender/zh-CN/eevee-volume-probes/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "blender/zh-CN/fbx-scale-animation",
+      "slug": "fbx-scale-animation",
+      "name": "blender-fbx-scale-animation",
+      "title": "FBX 单位缩放、轴向转换与骨架烘焙",
+      "description": "按目标软件配置单位与朝向，筛选形变骨骼并设置动画采样。",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "FBX",
+        "应用单位",
+        "前进轴",
+        "骨架",
+        "烘焙动画"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · FBX",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/addons/import_export/scene_fbx.html"
+        },
+        {
+          "title": "Blender 4.5 · FBX（实验性）",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/files/import_export/fbx.html"
+        },
+        {
+          "title": "Blender 5.0 · FBX",
+          "url": "https://docs.blender.org/manual/zh-hans/5.0/files/import_export/fbx.html"
+        }
+      ],
+      "path": "skills/3d/blender/zh-CN/fbx-scale-animation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/zh-CN/fbx-scale-animation/SKILL.md",
+      "webPath": "skills/3d/blender/zh-CN/fbx-scale-animation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/zh-CN/fbx-scale-animation/",
+      "assets": [
+        "skills/3d/blender/zh-CN/fbx-scale-animation/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "blender/zh-CN/fluid-domain-flow",
+      "slug": "fluid-domain-flow",
+      "name": "blender-fluid-domain-flow",
+      "title": "流体域、流动行为与自适应时间步长",
+      "description": "按源厚度设域分辨率，用时间步长处理高速流动和障碍碰撞。",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "流体",
+        "域",
+        "流",
+        "效果器",
+        "CFL"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · 设置",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/physics/fluid/type/domain/settings.html"
+        },
+        {
+          "title": "Blender 4.5 · 流",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/physics/fluid/type/flow.html"
+        },
+        {
+          "title": "Blender 4.5 · 效果器",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/physics/fluid/type/effector.html"
+        }
+      ],
+      "path": "skills/3d/blender/zh-CN/fluid-domain-flow/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/zh-CN/fluid-domain-flow/SKILL.md",
+      "webPath": "skills/3d/blender/zh-CN/fluid-domain-flow/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/zh-CN/fluid-domain-flow/",
+      "assets": [
+        "skills/3d/blender/zh-CN/fluid-domain-flow/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "blender/zh-CN/fluid-modular-cache",
+      "slug": "fluid-modular-cache",
+      "name": "blender-fluid-modular-cache",
+      "title": "流体重播、模块化缓存与二次烘焙",
+      "description": "区分数据、液体网格与气体噪波阶段，按依赖关系释放需要重算的缓存。",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "流体",
+        "模块化",
+        "可恢复",
+        "烘焙网格",
+        "烘焙噪波"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · 缓存",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/physics/fluid/type/domain/cache.html"
+        },
+        {
+          "title": "Blender 4.5 · 网格",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/physics/fluid/type/domain/liquid/mesh.html"
+        },
+        {
+          "title": "Blender 4.5 · 噪波",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/physics/fluid/type/domain/gas/noise.html"
+        }
+      ],
+      "path": "skills/3d/blender/zh-CN/fluid-modular-cache/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/zh-CN/fluid-modular-cache/SKILL.md",
+      "webPath": "skills/3d/blender/zh-CN/fluid-modular-cache/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/zh-CN/fluid-modular-cache/",
+      "assets": [
+        "skills/3d/blender/zh-CN/fluid-modular-cache/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "blender/zh-CN/follow-path-timing",
+      "slug": "follow-path-timing",
+      "name": "blender-follow-path-timing",
+      "title": "跟随路径的时间、固定位置与轴向对齐",
+      "description": "用曲线估算时刻或独立偏移系数控制进度，指定前进轴与向上轴。",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "跟随路径",
+        "偏移系数",
+        "路径动画",
+        "跟随曲线"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · 跟随路径约束",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/animation/constraints/relationship/follow_path.html"
+        },
+        {
+          "title": "Blender 4.5 · 路径动画",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/modeling/curves/properties/path_animation.html"
+        }
+      ],
+      "path": "skills/3d/blender/zh-CN/follow-path-timing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/zh-CN/follow-path-timing/SKILL.md",
+      "webPath": "skills/3d/blender/zh-CN/follow-path-timing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/zh-CN/follow-path-timing/",
+      "assets": [
+        "skills/3d/blender/zh-CN/follow-path-timing/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "blender/zh-CN/geometry-nodes-capture-attribute",
+      "slug": "geometry-nodes-capture-attribute",
+      "name": "blender-geometry-nodes-capture-attribute",
+      "title": "捕捉属性的域与场求值顺序",
+      "description": "在形变前保存场值，区分匿名属性与按名称访问的数据。",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "几何节点",
+        "捕捉属性",
+        "存储已命名属性",
+        "场"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · 捕捉属性",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/modeling/geometry_nodes/attribute/capture_attribute.html"
+        },
+        {
+          "title": "Blender 4.5 · 存储已命名属性",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/modeling/geometry_nodes/attribute/store_named_attribute.html"
+        },
+        {
+          "title": "Blender 4.5 · 设置位置",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/modeling/geometry_nodes/geometry/write/set_position.html"
+        }
+      ],
+      "path": "skills/3d/blender/zh-CN/geometry-nodes-capture-attribute/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/zh-CN/geometry-nodes-capture-attribute/SKILL.md",
+      "webPath": "skills/3d/blender/zh-CN/geometry-nodes-capture-attribute/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/zh-CN/geometry-nodes-capture-attribute/",
+      "assets": [
+        "skills/3d/blender/zh-CN/geometry-nodes-capture-attribute/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "blender/zh-CN/geometry-nodes-instance-realization",
+      "slug": "geometry-nodes-instance-realization",
+      "name": "blender-geometry-nodes-instance-realization",
+      "title": "集合实例的编号选择与实现深度",
+      "description": "按点选择集合成员，只将需要编辑的实例层级转为真实几何。",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "几何节点",
+        "集合信息",
+        "选择实例",
+        "实现实例"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · 集合信息",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/modeling/geometry_nodes/input/scene/collection_info.html"
+        },
+        {
+          "title": "Blender 4.5 · 实例化于点上",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/modeling/geometry_nodes/instances/instance_on_points.html"
+        },
+        {
+          "title": "Blender 4.5 · 实现实例",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/modeling/geometry_nodes/instances/realize_instances.html"
+        }
+      ],
+      "path": "skills/3d/blender/zh-CN/geometry-nodes-instance-realization/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/zh-CN/geometry-nodes-instance-realization/SKILL.md",
+      "webPath": "skills/3d/blender/zh-CN/geometry-nodes-instance-realization/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/zh-CN/geometry-nodes-instance-realization/",
+      "assets": [
+        "skills/3d/blender/zh-CN/geometry-nodes-instance-realization/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "blender/zh-CN/geometry-nodes-repeat-zone",
+      "slug": "geometry-nodes-repeat-zone",
+      "name": "blender-geometry-nodes-repeat-zone",
+      "title": "几何节点重复区的迭代与累积",
+      "description": "在迭代间传递几何与数值，分别保存当前结果和累积副本。",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "几何节点",
+        "重复区",
+        "迭代",
+        "合并几何"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · 重复区",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/modeling/geometry_nodes/utilities/repeat_zone.html"
+        },
+        {
+          "title": "Blender 4.5 · 变换几何体",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/modeling/geometry_nodes/geometry/operations/transform_geometry.html"
+        }
+      ],
+      "path": "skills/3d/blender/zh-CN/geometry-nodes-repeat-zone/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/zh-CN/geometry-nodes-repeat-zone/SKILL.md",
+      "webPath": "skills/3d/blender/zh-CN/geometry-nodes-repeat-zone/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/zh-CN/geometry-nodes-repeat-zone/",
+      "assets": [
+        "skills/3d/blender/zh-CN/geometry-nodes-repeat-zone/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "blender/zh-CN/geometry-nodes-scatter",
       "slug": "geometry-nodes-scatter",
       "name": "blender-geometry-nodes-scatter",
-      "title": "几何节点散布与道路避让",
-      "description": "顶点权重乘距离衰减，让泊松盘散布的石块避开道路。",
+      "title": "几何节点的泊松盘密度、顶点权重与距离遮罩",
+      "description": "将绘制的顶点权重乘以到目标网格的距离衰减，控制实例密度。",
       "app": "blender",
       "appName": "Blender",
-      "appVersion": "4.5 LTS",
+      "appVersion": "4.5 LTS / 5.0",
       "category": "3d",
       "lang": "zh-CN",
       "os": [
@@ -2405,14 +5129,104 @@
       "imageCount": 2
     },
     {
+      "id": "blender/zh-CN/geometry-nodes-simulation-zone",
+      "slug": "geometry-nodes-simulation-zone",
+      "name": "blender-geometry-nodes-simulation-zone",
+      "title": "几何节点模拟区的状态、增量时间与烘焙",
+      "description": "初始化跨帧几何状态，按时间步更新位置，烘焙后支持非顺序渲染。",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "几何节点",
+        "模拟区",
+        "增量时间",
+        "烘焙"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · 模拟区",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/modeling/geometry_nodes/simulation/simulation_zone.html"
+        },
+        {
+          "title": "Blender 4.5 · 烘焙",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/modeling/geometry_nodes/baking.html"
+        },
+        {
+          "title": "Blender 4.5 · 设置位置",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/modeling/geometry_nodes/geometry/write/set_position.html"
+        }
+      ],
+      "path": "skills/3d/blender/zh-CN/geometry-nodes-simulation-zone/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/zh-CN/geometry-nodes-simulation-zone/SKILL.md",
+      "webPath": "skills/3d/blender/zh-CN/geometry-nodes-simulation-zone/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/zh-CN/geometry-nodes-simulation-zone/",
+      "assets": [
+        "skills/3d/blender/zh-CN/geometry-nodes-simulation-zone/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "blender/zh-CN/geometry-nodes-surface-sampling",
+      "slug": "geometry-nodes-surface-sampling",
+      "name": "blender-geometry-nodes-surface-sampling",
+      "title": "表面采样、射线命中与编号查找",
+      "description": "按最近表面、指定射线或对应元素编号在网格间传递场值。",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "几何节点",
+        "采样最近的表面",
+        "光线投射",
+        "采样编号"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · 采样最近的表面",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/modeling/geometry_nodes/mesh/sample/sample_nearest_surface.html"
+        },
+        {
+          "title": "Blender 4.5 · 光线投射",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/modeling/geometry_nodes/geometry/sample/raycast.html"
+        },
+        {
+          "title": "Blender 4.5 · 采样编号",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/modeling/geometry_nodes/geometry/sample/sample_index.html"
+        }
+      ],
+      "path": "skills/3d/blender/zh-CN/geometry-nodes-surface-sampling/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/zh-CN/geometry-nodes-surface-sampling/SKILL.md",
+      "webPath": "skills/3d/blender/zh-CN/geometry-nodes-surface-sampling/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/zh-CN/geometry-nodes-surface-sampling/",
+      "assets": [
+        "skills/3d/blender/zh-CN/geometry-nodes-surface-sampling/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "blender/zh-CN/geometry-nodes-tapered-cable",
       "slug": "geometry-nodes-tapered-cable",
       "name": "blender-geometry-nodes-tapered-cable",
-      "title": "几何节点生成变径线缆",
-      "description": "用样条线位置控制圆形截面，让线缆逐渐变细并保留可编辑路径。",
+      "title": "曲线转换为网格的轮廓缩放与样条线衰减",
+      "description": "将沿样条线的长度比例映射到缩放输入，分别控制轴向与径向分辨率。",
       "app": "blender",
       "appName": "Blender",
-      "appVersion": "4.5 LTS",
+      "appVersion": "4.5 LTS / 5.0",
       "category": "3d",
       "lang": "zh-CN",
       "os": [
@@ -2424,7 +5238,7 @@
         "几何节点",
         "曲线转换为网格",
         "样条线参数",
-        "线缆"
+        "浮点曲线"
       ],
       "sources": [
         {
@@ -2432,8 +5246,12 @@
           "url": "https://docs.blender.org/manual/zh-hans/4.5/modeling/geometry_nodes/curve/operations/curve_to_mesh.html"
         },
         {
-          "title": "Blender 4.5 · 设置曲线半径",
-          "url": "https://docs.blender.org/manual/zh-hans/4.5/modeling/geometry_nodes/curve/write/set_curve_radius.html"
+          "title": "Blender 4.5 · 样条线参数",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/modeling/geometry_nodes/curve/read/spline_parameter.html"
+        },
+        {
+          "title": "Blender 4.5 · 浮点曲线",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/modeling/geometry_nodes/utilities/math/float_curve.html"
         }
       ],
       "path": "skills/3d/blender/zh-CN/geometry-nodes-tapered-cable/SKILL.md",
@@ -2447,14 +5265,105 @@
       "imageCount": 2
     },
     {
+      "id": "blender/zh-CN/glass-transmission",
+      "slug": "glass-transmission",
+      "name": "blender-glass-transmission",
+      "title": "玻璃 BSDF、透射权重与折射限制",
+      "description": "控制界面反射、糙度与光学厚度，分别设置 Cycles 和 EEVEE 的追踪参数。",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "玻璃 BSDF",
+        "透射",
+        "折射率",
+        "光线追踪"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · 玻璃 BSDF",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/render/shader_nodes/shader/glass.html"
+        },
+        {
+          "title": "Blender 4.5 · 原理化 BSDF",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/render/shader_nodes/shader/principled.html"
+        },
+        {
+          "title": "Blender 4.5 · 材质",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/render/eevee/material_settings.html"
+        },
+        {
+          "title": "Blender 4.5 · 光程",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/render/cycles/render_settings/light_paths.html"
+        }
+      ],
+      "path": "skills/3d/blender/zh-CN/glass-transmission/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/zh-CN/glass-transmission/SKILL.md",
+      "webPath": "skills/3d/blender/zh-CN/glass-transmission/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/zh-CN/glass-transmission/",
+      "assets": [
+        "skills/3d/blender/zh-CN/glass-transmission/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "blender/zh-CN/gltf-export-pbr",
+      "slug": "gltf-export-pbr",
+      "name": "blender-gltf-export-pbr",
+      "title": "glTF 轴向转换、PBR 纹理与形态键导出",
+      "description": "选择 GLB 或分离文件，保留金属度与糙度通道并导出兼容的动画数据。",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "glTF 2.0",
+        "GLB",
+        "形态键",
+        "PBR",
+        "+Y 向上"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · glTF 2.0",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/addons/import_export/scene_gltf2.html"
+        },
+        {
+          "title": "Blender 5.0 · glTF 2.0",
+          "url": "https://docs.blender.org/manual/zh-hans/5.0/addons/import_export/scene_gltf2.html"
+        }
+      ],
+      "path": "skills/3d/blender/zh-CN/gltf-export-pbr/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/zh-CN/gltf-export-pbr/SKILL.md",
+      "webPath": "skills/3d/blender/zh-CN/gltf-export-pbr/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/zh-CN/gltf-export-pbr/",
+      "assets": [
+        "skills/3d/blender/zh-CN/gltf-export-pbr/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "blender/zh-CN/graph-editor-cycles",
       "slug": "graph-editor-cycles",
       "name": "blender-graph-editor-cycles",
-      "title": "曲线编辑器制作循环升降动画",
+      "title": "曲线编辑器插值、控制柄与函数曲线循环",
       "description": "用贝塞尔控制柄消除过冲，通过函数曲线循环避免重复播放首尾帧。",
       "app": "blender",
       "appName": "Blender",
-      "appVersion": "4.5 LTS",
+      "appVersion": "4.5 LTS / 5.0",
       "category": "3d",
       "lang": "zh-CN",
       "os": [
@@ -2493,11 +5402,11 @@
       "id": "blender/zh-CN/grease-pencil-line-art",
       "slug": "grease-pencil-line-art",
       "name": "blender-grease-pencil-line-art",
-      "title": "用蜡笔线条画为三维物体描边",
+      "title": "蜡笔线条画的边类型、遮挡层级与烘焙",
       "description": "按摄像机提取轮廓与折痕，控制遮挡层级，烘焙为可编辑笔画。",
       "app": "blender",
       "appName": "Blender",
-      "appVersion": "4.5 LTS",
+      "appVersion": "4.5 LTS / 5.0",
       "category": "3d",
       "lang": "zh-CN",
       "os": [
@@ -2529,14 +5438,63 @@
       "imageCount": 2
     },
     {
+      "id": "blender/zh-CN/hair-curves-groom",
+      "slug": "hair-curves-groom",
+      "name": "blender-hair-curves-groom",
+      "title": "毛发曲线的表面附着、梳理与插值",
+      "description": "在雕刻模式梳理稀疏引导曲线，再按表面 UV 插值加密并聚束。",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "毛发曲线",
+        "空白毛发",
+        "插值毛发曲线",
+        "束发曲线"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · 曲线基本体",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/modeling/curves_new/primitives.html"
+        },
+        {
+          "title": "Blender 4.5 · 简介",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/sculpt_paint/curves_sculpting/introduction.html"
+        },
+        {
+          "title": "Blender 4.5 · 插值毛发曲线",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/modeling/geometry_nodes/hair/generation/interpolate_hair_curves.html"
+        },
+        {
+          "title": "Blender 4.5 · 束发曲线",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/modeling/geometry_nodes/hair/guides/clump_hair_curves.html"
+        }
+      ],
+      "path": "skills/3d/blender/zh-CN/hair-curves-groom/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/zh-CN/hair-curves-groom/SKILL.md",
+      "webPath": "skills/3d/blender/zh-CN/hair-curves-groom/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/zh-CN/hair-curves-groom/",
+      "assets": [
+        "skills/3d/blender/zh-CN/hair-curves-groom/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "blender/zh-CN/hdri-world-rotation",
       "slug": "hdri-world-rotation",
       "name": "blender-hdri-world-rotation",
-      "title": "在世界着色器中旋转 HDRI 反射",
+      "title": "世界环境 HDRI 映射、Z 轴旋转与背景强度",
       "description": "用映射节点旋转全景环境光，分别控制反射方位与光照强度。",
       "app": "blender",
       "appName": "Blender",
-      "appVersion": "4.5 LTS",
+      "appVersion": "4.5 LTS / 5.0",
       "category": "3d",
       "lang": "zh-CN",
       "os": [
@@ -2579,7 +5537,7 @@
       "id": "blender/zh-CN/high-low-normal-ao-bake",
       "slug": "high-low-normal-ao-bake",
       "name": "blender-high-low-normal-ao-bake",
-      "title": "高模向低模烘焙切线法线与 AO",
+      "title": "Cycles 所选物体到活动物体烘焙、罩体投射与图像目标",
       "description": "指定活动图像，调整投射罩体，在 Cycles 中分别输出法线和环境光遮蔽贴图。",
       "app": "blender",
       "appName": "Blender",
@@ -2623,14 +5581,96 @@
       "imageCount": 2
     },
     {
+      "id": "blender/zh-CN/ik-pole-target",
+      "slug": "ik-pole-target",
+      "name": "blender-ik-pole-target",
+      "title": "反向运动学的链长、极向目标与弯曲平面",
+      "description": "在链末骨骼添加 IK 约束，用独立极向目标稳定弯曲方向。",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "反向运动学",
+        "IK",
+        "极向目标",
+        "链长"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · 反向运动学约束",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/animation/constraints/tracking/ik_solver.html"
+        },
+        {
+          "title": "Blender 4.5 · 反向运动学",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/animation/armatures/bones/properties/inverse_kinematics.html"
+        }
+      ],
+      "path": "skills/3d/blender/zh-CN/ik-pole-target/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/zh-CN/ik-pole-target/SKILL.md",
+      "webPath": "skills/3d/blender/zh-CN/ik-pole-target/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/zh-CN/ik-pole-target/",
+      "assets": [
+        "skills/3d/blender/zh-CN/ik-pole-target/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "blender/zh-CN/library-overrides",
+      "slug": "library-overrides",
+      "name": "blender-library-overrides",
+      "title": "库重写、本地编辑与层级重新同步",
+      "description": "选择性重写关联属性，区分重置本地修改与重新同步源层级。",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "关联",
+        "库重写",
+        "重新同步",
+        "集合"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · 关联与追加",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/files/linked_libraries/link_append.html"
+        },
+        {
+          "title": "Blender 4.5 · 库重写",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/files/linked_libraries/library_overrides.html"
+        }
+      ],
+      "path": "skills/3d/blender/zh-CN/library-overrides/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/zh-CN/library-overrides/SKILL.md",
+      "webPath": "skills/3d/blender/zh-CN/library-overrides/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/zh-CN/library-overrides/",
+      "assets": [
+        "skills/3d/blender/zh-CN/library-overrides/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "blender/zh-CN/mirror-array-curve",
       "slug": "mirror-array-curve",
       "name": "blender-mirror-array-curve",
-      "title": "用镜像、阵列和曲线铺设弯道踏板",
-      "description": "统一原点与形变轴，用半块踏板驱动整条弯曲栈道。",
+      "title": "镜像、阵列与曲线修改器的原点和形变轴配合",
+      "description": "对齐局部轴，以镜像后的包围盒计算阵列间距，再沿样条线形变。",
       "app": "blender",
       "appName": "Blender",
-      "appVersion": "4.5 LTS",
+      "appVersion": "4.5 LTS / 5.0",
       "category": "3d",
       "lang": "zh-CN",
       "os": [
@@ -2657,6 +5697,14 @@
         {
           "title": "Blender 4.5 · 曲线修改器",
           "url": "https://docs.blender.org/manual/zh-hans/4.5/modeling/modifiers/deform/curve.html"
+        },
+        {
+          "title": "Blender 5.0 · 阵列修改器",
+          "url": "https://docs.blender.org/manual/zh-hans/5.0/modeling/modifiers/generate/array.html"
+        },
+        {
+          "title": "Blender 5.0 · 阵列 (旧版) 修改器",
+          "url": "https://docs.blender.org/manual/zh-hans/5.0/modeling/modifiers/generate/array_legacy.html"
         }
       ],
       "path": "skills/3d/blender/zh-CN/mirror-array-curve/SKILL.md",
@@ -2670,14 +5718,59 @@
       "imageCount": 2
     },
     {
+      "id": "blender/zh-CN/mist-pass-depth",
+      "slug": "mist-pass-depth",
+      "name": "blender-mist-pass-depth",
+      "title": "雾场通道的起点、深度衰减与合成",
+      "description": "将摄像机距离映射为有限范围的遮罩，用渲染通道混合远景颜色。",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "雾场通道",
+        "深度",
+        "渲染层",
+        "合成器"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · 通道",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/render/layers/passes.html"
+        },
+        {
+          "title": "Blender 4.5 · 世界环境",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/render/lights/world.html"
+        },
+        {
+          "title": "Blender 4.5 · 混合颜色节点",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/compositing/types/color/mix/mix_color.html"
+        }
+      ],
+      "path": "skills/3d/blender/zh-CN/mist-pass-depth/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/zh-CN/mist-pass-depth/SKILL.md",
+      "webPath": "skills/3d/blender/zh-CN/mist-pass-depth/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/zh-CN/mist-pass-depth/",
+      "assets": [
+        "skills/3d/blender/zh-CN/mist-pass-depth/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "blender/zh-CN/multires-face-sets",
       "slug": "multires-face-sets",
       "name": "blender-multires-face-sets",
-      "title": "多级精度雕刻与面组隔离",
-      "description": "按材质划分护甲面组，隔离单块面板，分级处理轮廓与接缝细节。",
+      "title": "多级精度雕刻与面组隔离控制",
+      "description": "分别指定视图、雕刻与渲染层级，用面组可见性限定笔刷范围。",
       "app": "blender",
       "appName": "Blender",
-      "appVersion": "4.5 LTS",
+      "appVersion": "4.5 LTS / 5.0",
       "category": "3d",
       "lang": "zh-CN",
       "os": [
@@ -2689,7 +5782,7 @@
         "雕刻",
         "多级精度",
         "面组",
-        "护甲"
+        "可见性"
       ],
       "sources": [
         {
@@ -2719,8 +5812,8 @@
       "id": "blender/zh-CN/nla-action-blending",
       "slug": "nla-action-blending",
       "name": "blender-nla-action-blending",
-      "title": "在 NLA 循环行走上叠加挥手动作",
-      "description": "让原地行走循环播放，在上层淡入淡出挥手动作，避免基础姿势被锁住。",
+      "title": "NLA 动作槽、片段重复与淡入淡出范围",
+      "description": "用通道范围、片段影响力与外插模式控制循环动作和局部动作的叠加。",
       "app": "blender",
       "appName": "Blender",
       "appVersion": "4.5 LTS / 5.0",
@@ -2771,14 +5864,59 @@
       "imageCount": 2
     },
     {
+      "id": "blender/zh-CN/pivot-transform-orientation",
+      "slug": "pivot-transform-orientation",
+      "name": "blender-pivot-transform-orientation",
+      "title": "变换轴心点与自定义坐标系",
+      "description": "分别指定旋转中心与轴向，将面法向保存为可复用的变换坐标系。",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "变换轴心点",
+        "变换坐标系",
+        "3D 游标",
+        "局部"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · 变换方向",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/editors/3dview/controls/orientation.html"
+        },
+        {
+          "title": "Blender 4.5 · 变换轴心点",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/editors/3dview/controls/pivot_point/index.html"
+        },
+        {
+          "title": "Blender 4.5 · 各自的原点",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/editors/3dview/controls/pivot_point/individual_origins.html"
+        }
+      ],
+      "path": "skills/3d/blender/zh-CN/pivot-transform-orientation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/zh-CN/pivot-transform-orientation/SKILL.md",
+      "webPath": "skills/3d/blender/zh-CN/pivot-transform-orientation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/zh-CN/pivot-transform-orientation/",
+      "assets": [
+        "skills/3d/blender/zh-CN/pivot-transform-orientation/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "blender/zh-CN/principled-pbr-maps",
       "slug": "principled-pbr-maps",
       "name": "blender-principled-pbr-maps",
-      "title": "用原理化 BSDF 连接金属度与糙度贴图",
+      "title": "原理化 BSDF 的色彩空间、ORM 通道与切线法线",
       "description": "分离 ORM 通道，为颜色、数据和切线法线选择正确色彩空间，再接入原理化 BSDF。",
       "app": "blender",
       "appName": "Blender",
-      "appVersion": "4.5 LTS",
+      "appVersion": "4.5 LTS / 5.0",
       "category": "3d",
       "lang": "zh-CN",
       "os": [
@@ -2821,11 +5959,11 @@
       "id": "blender/zh-CN/procedural-edge-wear",
       "slug": "procedural-edge-wear",
       "name": "blender-procedural-edge-wear",
-      "title": "用 Cycles 尖锐度制作程序化掉漆",
-      "description": "用凸边遮罩乘噪波，在倒角部件的漆面下露出不规则金属。",
+      "title": "Cycles 尖锐度、颜色渐变阈值与噪波遮罩",
+      "description": "分别控制凸度与噪波的阈值，将两路遮罩相乘驱动着色器混合。",
       "app": "blender",
       "appName": "Blender",
-      "appVersion": "4.5 LTS",
+      "appVersion": "4.5 LTS / 5.0",
       "category": "3d",
       "lang": "zh-CN",
       "os": [
@@ -2869,14 +6007,92 @@
       "imageCount": 2
     },
     {
+      "id": "blender/zh-CN/proportional-editing",
+      "slug": "proportional-editing",
+      "name": "blender-proportional-editing",
+      "title": "衰减编辑的半径、衰减曲线与连通限制",
+      "description": "用距离函数与网格连通性控制变换对未选元素的影响。",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "衰减编辑",
+        "仅相连项",
+        "衰减",
+        "从视角投影"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · 衰减编辑",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/editors/3dview/controls/proportional_editing.html"
+        }
+      ],
+      "path": "skills/3d/blender/zh-CN/proportional-editing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/zh-CN/proportional-editing/SKILL.md",
+      "webPath": "skills/3d/blender/zh-CN/proportional-editing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/zh-CN/proportional-editing/",
+      "assets": [
+        "skills/3d/blender/zh-CN/proportional-editing/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "blender/zh-CN/remesh-voxel-quadriflow",
+      "slug": "remesh-voxel-quadriflow",
+      "name": "blender-remesh-voxel-quadriflow",
+      "title": "体素重构与 QuadriFlow 网格重构的精度控制",
+      "description": "在均匀体素采样与目标四边面数量之间选择，并按需保留表面属性。",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "体素重构",
+        "QuadriFlow",
+        "雕刻模式",
+        "拓扑"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · 重构网格",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/modeling/meshes/retopology.html"
+        },
+        {
+          "title": "Blender 4.5 · 重构网格",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/sculpt_paint/sculpting/tool_settings/remesh.html"
+        }
+      ],
+      "path": "skills/3d/blender/zh-CN/remesh-voxel-quadriflow/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/zh-CN/remesh-voxel-quadriflow/SKILL.md",
+      "webPath": "skills/3d/blender/zh-CN/remesh-voxel-quadriflow/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/zh-CN/remesh-voxel-quadriflow/",
+      "assets": [
+        "skills/3d/blender/zh-CN/remesh-voxel-quadriflow/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "blender/zh-CN/rigid-body-stack",
       "slug": "rigid-body-stack",
       "name": "blender-rigid-body-stack",
-      "title": "刚体堆叠稳定性与缓存烘焙",
-      "description": "选择碰撞形状，分别调整时间子步与解算迭代，烘焙堆叠落体。",
+      "title": "刚体碰撞形状、每帧子步与解算器迭代",
+      "description": "按碰撞遗漏与接触抖动分别调节时间精度和解算精度，烘焙刚体世界环境缓存。",
       "app": "blender",
       "appName": "Blender",
-      "appVersion": "4.5 LTS",
+      "appVersion": "4.5 LTS / 5.0",
       "category": "3d",
       "lang": "zh-CN",
       "os": [
@@ -2919,11 +6135,11 @@
       "id": "blender/zh-CN/rigify-weight-cleanup",
       "slug": "rigify-weight-cleanup",
       "name": "blender-rigify-weight-cleanup",
-      "title": "Rigify 角色绑定与肘部权重修整",
-      "description": "对齐元骨骼，绑定生成的控制骨架，在屈肘姿势下修整并规格化形变组权重。",
+      "title": "Rigify 元骨骼、自动权重与形变组规格化",
+      "description": "对齐静置骨骼，绑定生成的骨架，只规格化参与网格形变的顶点组。",
       "app": "blender",
       "appName": "Blender",
-      "appVersion": "4.5 LTS",
+      "appVersion": "4.5 LTS / 5.0",
       "category": "3d",
       "lang": "zh-CN",
       "os": [
@@ -2974,11 +6190,11 @@
       "id": "blender/zh-CN/sequencer-proxy-retime",
       "slug": "sequencer-proxy-retime",
       "name": "blender-sequencer-proxy-retime",
-      "title": "用代理剪辑并制作半速空镜",
-      "description": "用低分辨率代理预览，再通过速度控制片段把空镜时长延长一倍。",
+      "title": "视频序列编辑器的代理、速度控制与片段时长",
+      "description": "设置代理预览分辨率，按播放倍率计算源片段覆盖范围和时间线时长。",
       "app": "blender",
       "appName": "Blender",
-      "appVersion": "4.5 LTS",
+      "appVersion": "4.5 LTS / 5.0",
       "category": "3d",
       "lang": "zh-CN",
       "os": [
@@ -3014,14 +6230,149 @@
       "imageCount": 2
     },
     {
+      "id": "blender/zh-CN/shader-aov-passes",
+      "slug": "shader-aov-passes",
+      "name": "blender-shader-aov-passes",
+      "title": "着色器 AOV 的名称、数据类型与自定义通道",
+      "description": "将着色器中间颜色或标量遮罩输出为合成器可读取的命名通道。",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "着色器 AOV",
+        "AOV 输出",
+        "渲染层",
+        "通道"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · AOV 输出节点",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/render/shader_nodes/output/aov.html"
+        },
+        {
+          "title": "Blender 4.5 · 通道",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/render/layers/passes.html"
+        },
+        {
+          "title": "Blender 4.5 · 渲染层节点",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/compositing/types/input/scene/render_layers.html"
+        }
+      ],
+      "path": "skills/3d/blender/zh-CN/shader-aov-passes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/zh-CN/shader-aov-passes/SKILL.md",
+      "webPath": "skills/3d/blender/zh-CN/shader-aov-passes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/zh-CN/shader-aov-passes/",
+      "assets": [
+        "skills/3d/blender/zh-CN/shader-aov-passes/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "blender/zh-CN/shader-displacement",
+      "slug": "shader-displacement",
+      "name": "blender-shader-displacement",
+      "title": "Cycles 置换的中间值、缩放与凹凸细节",
+      "description": "把高度图换算成带符号偏移，决定哪些细节改变轮廓。",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "置换",
+        "凹凸",
+        "Cycles",
+        "中间值"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · 置换着色器节点",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/render/shader_nodes/vector/displacement.html"
+        },
+        {
+          "title": "Blender 4.5 · 置换",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/render/materials/components/displacement.html"
+        },
+        {
+          "title": "Blender 4.5 · 材质设置",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/render/cycles/material_settings.html"
+        }
+      ],
+      "path": "skills/3d/blender/zh-CN/shader-displacement/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/zh-CN/shader-displacement/SKILL.md",
+      "webPath": "skills/3d/blender/zh-CN/shader-displacement/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/zh-CN/shader-displacement/",
+      "assets": [
+        "skills/3d/blender/zh-CN/shader-displacement/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "blender/zh-CN/shape-keys-drivers",
+      "slug": "shape-keys-drivers",
+      "name": "blender-shape-keys-drivers",
+      "title": "相对形态键、形变遮罩与旋转驱动",
+      "description": "按参照形态混合顶点位移，在指定关节角度范围驱动校正形态键。",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "形态键",
+        "形变目标",
+        "相对",
+        "驱动器"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · 形态键面板",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/animation/shape_keys/shape_keys_panel.html"
+        },
+        {
+          "title": "Blender 4.5 · 工作流程",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/animation/shape_keys/workflow.html"
+        },
+        {
+          "title": "Blender 4.5 · 驱动器面板",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/animation/drivers/drivers_panel.html"
+        }
+      ],
+      "path": "skills/3d/blender/zh-CN/shape-keys-drivers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/zh-CN/shape-keys-drivers/SKILL.md",
+      "webPath": "skills/3d/blender/zh-CN/shape-keys-drivers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/zh-CN/shape-keys-drivers/",
+      "assets": [
+        "skills/3d/blender/zh-CN/shape-keys-drivers/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "blender/zh-CN/shrinkwrap-retopology",
       "slug": "shrinkwrap-retopology",
       "name": "blender-shrinkwrap-retopology",
-      "title": "面吸附配合缩裹重拓扑",
-      "description": "在雕刻模型表面铺四边面环线，限制嘴唇、眼睑等薄层区域的投射范围。",
+      "title": "面投射吸附与缩裹修改器的投射限制",
+      "description": "筛选吸附目标，按表面间距选择最近点或单向投影，限制跨层吸附。",
       "app": "blender",
       "appName": "Blender",
-      "appVersion": "4.5 LTS",
+      "appVersion": "4.5 LTS / 5.0",
       "category": "3d",
       "lang": "zh-CN",
       "os": [
@@ -3060,14 +6411,55 @@
       "imageCount": 2
     },
     {
+      "id": "blender/zh-CN/solidify-thickness",
+      "slug": "solidify-thickness",
+      "name": "blender-solidify-thickness",
+      "title": "实体化的偏移、边缘填充与厚度限制",
+      "description": "按原始表面定位厚度，处理转角、开口边界与非流形交汇处。",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "实体化",
+        "厚度",
+        "偏移",
+        "法向"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · 实体化修改器",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/modeling/modifiers/generate/solidify.html"
+        },
+        {
+          "title": "Blender 4.5 · 编辑法向",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/modeling/meshes/editing/mesh/normals.html"
+        }
+      ],
+      "path": "skills/3d/blender/zh-CN/solidify-thickness/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/zh-CN/solidify-thickness/SKILL.md",
+      "webPath": "skills/3d/blender/zh-CN/solidify-thickness/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/zh-CN/solidify-thickness/",
+      "assets": [
+        "skills/3d/blender/zh-CN/solidify-thickness/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "blender/zh-CN/studio-light-linking",
       "slug": "studio-light-linking",
       "name": "blender-studio-light-linking",
-      "title": "三点布光与轮廓光的灯光链接",
-      "description": "用三盏面光塑造产品体积，通过灯光链接让轮廓光只照主体。",
+      "title": "面光尺寸、灯光接收列表与阴影链接",
+      "description": "用面光尺寸控制半影，分别指定直接受光物体与投影遮挡物。",
       "app": "blender",
       "appName": "Blender",
-      "appVersion": "4.5 LTS",
+      "appVersion": "4.5 LTS / 5.0",
       "category": "3d",
       "lang": "zh-CN",
       "os": [
@@ -3110,11 +6502,11 @@
       "id": "blender/zh-CN/subdivision-holding-loops",
       "slug": "subdivision-holding-loops",
       "name": "blender-subdivision-holding-loops",
-      "title": "用支撑线控制表面细分后的硬边",
-      "description": "围绕外壳边缘布置四边面循环边，用间距控制圆角与高光宽度。",
+      "title": "表面细分的支撑线间距、滑移与布线",
+      "description": "用局部环线间距控制 Catmull-Clark 曲率，将极点移出急转区域。",
       "app": "blender",
       "appName": "Blender",
-      "appVersion": "4.5 LTS",
+      "appVersion": "4.5 LTS / 5.0",
       "category": "3d",
       "lang": "zh-CN",
       "os": [
@@ -3154,14 +6546,55 @@
       "imageCount": 2
     },
     {
+      "id": "blender/zh-CN/subsurface-scattering",
+      "slug": "subsurface-scattering",
+      "name": "blender-subsurface-scattering",
+      "title": "次表面散射的权重、RGB 半径与缩放",
+      "description": "分开控制漫反射混合量与各通道散射距离，选择 Cycles 散射算法。",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "次表面散射",
+        "原理化 BSDF",
+        "随机游走",
+        "半径"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · 原理化 BSDF",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/render/shader_nodes/shader/principled.html"
+        },
+        {
+          "title": "Blender 4.5 · 次表面散射 (SSS)",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/render/shader_nodes/shader/sss.html"
+        }
+      ],
+      "path": "skills/3d/blender/zh-CN/subsurface-scattering/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/zh-CN/subsurface-scattering/SKILL.md",
+      "webPath": "skills/3d/blender/zh-CN/subsurface-scattering/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/zh-CN/subsurface-scattering/",
+      "assets": [
+        "skills/3d/blender/zh-CN/subsurface-scattering/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "blender/zh-CN/texture-paint-seam-repair",
       "slug": "texture-paint-seam-repair",
       "name": "blender-texture-paint-seam-repair",
-      "title": "跨 UV 缝绘制并避免背面穿色",
+      "title": "纹理绘制的图像槽、接缝出血与投射剔除",
       "description": "锁定画布和 UV 层，让笔触越过孤岛边界，同时保护被遮挡的表面。",
       "app": "blender",
       "appName": "Blender",
-      "appVersion": "4.5 LTS",
+      "appVersion": "4.5 LTS / 5.0",
       "category": "3d",
       "lang": "zh-CN",
       "os": [
@@ -3197,14 +6630,55 @@
       "imageCount": 2
     },
     {
+      "id": "blender/zh-CN/transform-snapping",
+      "slug": "transform-snapping",
+      "name": "blender-transform-snapping",
+      "title": "吸附基准、几何目标与栅格增量",
+      "description": "指定与目标对齐的源点，区分绝对栅格位置与相对步距。",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "吸附",
+        "吸附基准",
+        "栅格",
+        "顶点"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · 吸附",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/editors/3dview/controls/snapping.html"
+        },
+        {
+          "title": "Blender 4.5 · 吸附",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/scene_layout/object/editing/snap.html"
+        }
+      ],
+      "path": "skills/3d/blender/zh-CN/transform-snapping/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/zh-CN/transform-snapping/SKILL.md",
+      "webPath": "skills/3d/blender/zh-CN/transform-snapping/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/zh-CN/transform-snapping/",
+      "assets": [
+        "skills/3d/blender/zh-CN/transform-snapping/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "blender/zh-CN/triplanar-box-mapping",
       "slug": "triplanar-box-mapping",
       "name": "blender-triplanar-box-mapping",
-      "title": "用方框投影做三平面石材贴图",
+      "title": "方框投影的轴向混合与纹理坐标共享",
       "description": "颜色与高度贴图共用物体空间坐标，混合三个投影方向，弱化转角接缝。",
       "app": "blender",
       "appName": "Blender",
-      "appVersion": "4.5 LTS",
+      "appVersion": "4.5 LTS / 5.0",
       "category": "3d",
       "lang": "zh-CN",
       "os": [
@@ -3244,11 +6718,94 @@
       "imageCount": 2
     },
     {
+      "id": "blender/zh-CN/usd-stage-units",
+      "slug": "usd-stage-units",
+      "name": "blender-usd-stage-units",
+      "title": "USD 舞台单位、向上轴与资产引用",
+      "description": "按 metersPerUnit 与 upAxis 换算场景变换，保留根层级与纹理引用。",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "USD",
+        "每单位米数",
+        "向上轴",
+        "根基图元",
+        "USDZ"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · 通用场景描述（USD）",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/files/import_export/usd.html"
+        },
+        {
+          "title": "Blender 5.0 · 通用场景描述（USD）",
+          "url": "https://docs.blender.org/manual/zh-hans/5.0/files/import_export/usd.html"
+        }
+      ],
+      "path": "skills/3d/blender/zh-CN/usd-stage-units/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/zh-CN/usd-stage-units/SKILL.md",
+      "webPath": "skills/3d/blender/zh-CN/usd-stage-units/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/zh-CN/usd-stage-units/",
+      "assets": [
+        "skills/3d/blender/zh-CN/usd-stage-units/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "blender/zh-CN/uv-pin-relax",
+      "slug": "uv-pin-relax",
+      "name": "blender-uv-pin-relax",
+      "title": "UV 钉固、实时展开与最小化拉伸",
+      "description": "重新展开时固定 UV 坐标，保持边界并重新分配内部拉伸。",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "UV 编辑器",
+        "钉固",
+        "实时展开",
+        "最小化拉伸"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · 编辑 UV",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/modeling/meshes/uv/editing.html"
+        },
+        {
+          "title": "Blender 4.5 · UV 操作",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/modeling/meshes/editing/uv.html"
+        }
+      ],
+      "path": "skills/3d/blender/zh-CN/uv-pin-relax/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/zh-CN/uv-pin-relax/SKILL.md",
+      "webPath": "skills/3d/blender/zh-CN/uv-pin-relax/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/zh-CN/uv-pin-relax/",
+      "assets": [
+        "skills/3d/blender/zh-CN/uv-pin-relax/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "blender/zh-CN/uv-seams-texel-density",
       "slug": "uv-seams-texel-density",
       "name": "blender-uv-seams-texel-density",
-      "title": "罐体 UV 展开与纹素密度统一",
-      "description": "把圆柱切成侧壁和端盖，统一孤岛比例，按贴图分辨率设置间隔。",
+      "title": "UV 展开：缝合边、孤岛比例平均化与拼排间距",
+      "description": "选择展开算法，统一纹素密度，把像素边距换算为 UV 比例。",
       "app": "blender",
       "appName": "Blender",
       "appVersion": "4.5 LTS / 5.0",
@@ -3296,6 +6853,145 @@
         "skills/3d/blender/zh-CN/uv-seams-texel-density/assets/result-density.svg"
       ],
       "imageCount": 2
+    },
+    {
+      "id": "blender/zh-CN/uv-udim-tiles",
+      "slug": "uv-udim-tiles",
+      "name": "blender-uv-udim-tiles",
+      "title": "UDIM 分块编号、UV 偏移与文件名标记",
+      "description": "整格移动孤岛，用同一图像数据块管理多张编号纹理。",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "UDIM",
+        "UV 编辑器",
+        "拼贴",
+        "图像纹理"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · UDIM",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/modeling/meshes/uv/workflows/udims.html"
+        },
+        {
+          "title": "Blender 4.5 · 图像设置",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/editors/image/image_settings.html"
+        }
+      ],
+      "path": "skills/3d/blender/zh-CN/uv-udim-tiles/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/zh-CN/uv-udim-tiles/SKILL.md",
+      "webPath": "skills/3d/blender/zh-CN/uv-udim-tiles/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/zh-CN/uv-udim-tiles/",
+      "assets": [
+        "skills/3d/blender/zh-CN/uv-udim-tiles/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "blender/zh-CN/view-layer-holdout",
+      "slug": "view-layer-holdout",
+      "name": "blender-view-layer-holdout",
+      "title": "视图层的集合排除、阻隔与间接可见性",
+      "description": "按视图层设置集合可见性，区分完全排除、透明挖空与仅间接贡献。",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "视图层",
+        "阻隔",
+        "仅间接",
+        "集合"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · 简介",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/scene_layout/view_layers/introduction.html"
+        },
+        {
+          "title": "Blender 4.5 · 界面",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/editors/outliner/interface.html"
+        },
+        {
+          "title": "Blender 4.5 · 胶片",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/render/cycles/render_settings/film.html"
+        },
+        {
+          "title": "Blender 4.5 · 渲染层节点",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/compositing/types/input/scene/render_layers.html"
+        }
+      ],
+      "path": "skills/3d/blender/zh-CN/view-layer-holdout/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/zh-CN/view-layer-holdout/SKILL.md",
+      "webPath": "skills/3d/blender/zh-CN/view-layer-holdout/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/zh-CN/view-layer-holdout/",
+      "assets": [
+        "skills/3d/blender/zh-CN/view-layer-holdout/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "blender/zh-CN/volume-scatter",
+      "slug": "volume-scatter",
+      "name": "blender-volume-scatter",
+      "title": "体积散射的密度、散射方向与吸收",
+      "description": "限定介质范围，分别控制光学厚度与前向散射。",
+      "app": "blender",
+      "appName": "Blender",
+      "appVersion": "4.5 LTS / 5.0",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "体积散射",
+        "体积吸收",
+        "各向异性",
+        "Cycles"
+      ],
+      "sources": [
+        {
+          "title": "Blender 4.5 · 体积散射",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/render/shader_nodes/shader/volume_scatter.html"
+        },
+        {
+          "title": "Blender 4.5 · 体积吸收",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/render/shader_nodes/shader/volume_absorption.html"
+        },
+        {
+          "title": "Blender 4.5 · 世界环境",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/render/lights/world.html"
+        },
+        {
+          "title": "Blender 4.5 · 体积(卷标)",
+          "url": "https://docs.blender.org/manual/zh-hans/4.5/render/cycles/render_settings/volumes.html"
+        }
+      ],
+      "path": "skills/3d/blender/zh-CN/volume-scatter/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/blender/zh-CN/volume-scatter/SKILL.md",
+      "webPath": "skills/3d/blender/zh-CN/volume-scatter/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/zh-CN/volume-scatter/",
+      "assets": [
+        "skills/3d/blender/zh-CN/volume-scatter/assets/controls.svg"
+      ],
+      "imageCount": 1
     },
     {
       "id": "figma/en/alpha-mask",

@@ -1,10 +1,10 @@
 ---
 name: blender-rigify-weight-cleanup
-title: "Bind a Rigify character and clean elbow weights"
-description: "Fit a metarig, bind to the generated rig and normalize painted deform groups at a bent joint."
+title: "Rigify metarigs, automatic weights and deform group normalization"
+description: "Fit rest bones, parent to the generated armature and normalize only the groups that deform the mesh."
 app: blender
 app_name: "Blender"
-app_version: "4.5 LTS"
+app_version: "4.5 LTS / 5.0"
 category: 3d
 lang: en
 os: [macos, windows, linux]
@@ -22,18 +22,22 @@ sources:
     url: "https://www.gamedev.tv/courses/blender4-character-creator"
 ---
 
-# Bind a Rigify character and clean elbow weights
+# Rigify metarigs, automatic weights and deform group normalization
 
-Work with a neutral mesh and slightly bent elbows. The bend gives the IK chain a preferred direction.
+The metarig defines rest placement. The generated rig supplies pose controls and deform bones.
 
-1. Enable **Rigify** under `Edit → Preferences → Add-ons`. In Object Mode press **F3** and search **Human** to add the human metarig. Apply mesh and armature scale before binding.
-2. Fit the metarig in **Edit Mode**, checking elbow centers in front and side views. In Object Mode open Armature Data and click **Generate Rig**. Hide the metarig.
-3. Select the body, Shift-select the generated **rig** last and press **Ctrl+P → With Automatic Weights**. Confirm the mesh’s Armature modifier targets **rig**.
+- Enable **Rigify** under `Edit → Preferences → Add-ons`. In Object Mode use **Shift+A → Armature → Rigify Meta-Rigs** to add a suitable metarig. Apply mesh and armature scale before binding.
 
-![Binding order · Fit metarig / Edit Mode · Generate rig / Object Mode · Body → rig / Ctrl+P](./assets/setup-stack.svg)
+- Fit joint centers in **Edit Mode** with a slight bend for IK. In Object Mode open Armature Data and click **Generate Rig**. Hide the metarig.
 
-4. In Pose Mode use the arm control to bend the elbow about **90°**. Select the mesh in Object Mode. In its vertex groups find the **DEF-forearm** group on the affected side.
-5. Enter **Weight Paint → Options → Auto Normalize**. Remove forearm influence leaking onto the torso with weight **0**, then smooth the joint over two or three edge rings at low strength.
-6. Use `Weights → Normalize All` with **Subset → Deform Pose Bones**, **Lock Active** off. Bend and straighten again. For a collapsed inner elbow, restore some upper-arm weight on the crease.
+- Select the mesh, Shift-select the generated rig last and use **Ctrl+P → With Automatic Weights**. The Armature modifier should target the generated rig.
 
-![Elbow transition · Abrupt weighting · Blended rings](./assets/result-weights.svg)
+![Binding order · Fit metarig / Edit Mode · Generate rig / Object Mode · Mesh → rig / Ctrl+P](./assets/setup-stack.svg)
+
+- Pose a control across its range in Pose Mode. On the mesh select the corresponding **DEF-** vertex group to inspect the deformation.
+
+- Enable **Weight Paint → Options → Auto Normalize**. Paint weight **0** to remove stray influence. Smooth transitions over adjacent edge loops at low strength.
+
+- Run **Weights → Normalize All** with **Subset → Deform Pose Bones** and **Lock Active** off. Locked groups reserve their share of the total weight of 1.
+
+![Weight transition · Abrupt weighting · Blended rings](./assets/result-weights.svg)

@@ -1,10 +1,10 @@
 ---
 name: blender-geometry-nodes-scatter
-title: "Scatter instances with a painted mask and path clearance"
-description: "Multiply vertex weights by a proximity falloff to keep Poisson-distributed rocks clear of a path."
+title: "Geometry Nodes Poisson density, vertex weights and proximity masks"
+description: "Combine a painted weight field with distance to a target mesh to control instance density."
 app: blender
 app_name: "Blender"
-app_version: "4.5 LTS"
+app_version: "4.5 LTS / 5.0"
 category: 3d
 lang: en
 os: [macos, windows, linux]
@@ -22,18 +22,22 @@ sources:
     url: "https://www.youtube.com/watch?v=Zvi8wFpekGM"
 ---
 
-# Scatter instances with a painted mask and path clearance
+# Geometry Nodes Poisson density, vertex weights and proximity masks
 
-Use a subdivided terrain, a road mesh following its surface and a rock with its origin at the base. Apply scale on the terrain.
+Distance Min limits spacing between point origins. Density Factor controls where points can survive.
 
-1. Paint a vertex group named **Rocks** on the terrain. In Geometry Nodes click **New**. Use **Shift+A** to add **Distribute Points on Faces**. Connect Group Input geometry to **Mesh**.
-2. Select **Poisson Disk**, **Distance Min 0.4 m**, **Density Max 12**. Feed **Named Attribute** (Float, **Rocks**) into the first input of **Math → Multiply**.
-3. Use **Object Info** for the road, **Relative** space, **As Instance** off. Connect Geometry to **Geometry Proximity** (Faces). Remap Distance in a clamped **Map Range** from **0.3…1.2 m** to **0…1**.
+- On the distribution mesh create a vertex group. In **Geometry Nodes → New**, use **Shift+A** to add **Distribute Points on Faces**. Connect input geometry to **Mesh**.
+
+- Choose **Poisson Disk**. Try **Distance Min 0.4 m**, **Density Max 12** per square meter. Set **Named Attribute** to Float and enter the exact group name.
+
+- Read the exclusion mesh through **Object Info → Relative** with **As Instance** off. Feed geometry to **Geometry Proximity → Faces** and clamp **Map Range** from **0.3…1.2 m** to **0…1** on Distance.
 
 ![Density mask · Distance · Falloff · Density Factor](./assets/setup-net.svg)
 
-4. Connect the remapped result to the other Multiply input and send the product to **Density Factor**. Add terrain vertices if the painted boundary is too coarse.
-5. Wire **Points** and **Rotation** to the matching sockets on **Instance on Points**. A second **Object Info** with the rock and **As Instance** enabled supplies **Instance**.
-6. Join instances and original terrain with **Join Geometry → Group Output**. Increase the zero-density distance if wide rocks overhang the road. Clearance is measured to their origins.
+- Use **Math → Multiply** on the remapped distance and named attribute. Connect to **Density Factor**. Increase mesh resolution for sharper painted boundaries.
 
-![Road clearance · Uniform density · Weight × distance](./assets/result-scatter.svg)
+- Connect Points and Rotation to **Instance on Points**. A second **Object Info** with **As Instance** enabled supplies the instance geometry.
+
+- Use **Join Geometry → Group Output** to keep both mesh and instances. Extend the zero band by the instance radius to prevent overhang.
+
+![Exclusion zone · Uniform density · Weight × distance](./assets/result-scatter.svg)

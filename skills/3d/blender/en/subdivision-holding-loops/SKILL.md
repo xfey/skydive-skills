@@ -1,10 +1,10 @@
 ---
 name: blender-subdivision-holding-loops
-title: "Hold a machined corner with subdivision support loops"
-description: "Space quad loops around a rim to control the highlight radius without sharpening the whole shell."
+title: "Subdivision Surface support loops, sliding and edge flow"
+description: "Control Catmull-Clark curvature with local loop spacing and route poles away from sharp transitions."
 app: blender
 app_name: "Blender"
-app_version: "4.5 LTS"
+app_version: "4.5 LTS / 5.0"
 category: 3d
 lang: en
 os: [macos, windows, linux]
@@ -18,18 +18,22 @@ sources:
     url: "https://github.com/1DoubleHelix/7day-blender-practice"
 ---
 
-# Hold a machined corner with subdivision support loops
+# Subdivision Surface support loops, sliding and edge flow
 
-A box lid needs a tight lip and a softer shoulder. Both can share one subdivision level.
+Extra levels refine the same limit surface. Tighter support loops change its shape.
 
-1. Start from a closed quad shell. In Object Mode use **Ctrl+A → Scale** (macOS and Windows) so equal offsets give equal widths.
-2. In `Modifiers → Add Modifier` search **Subdivision Surface**. Choose **Catmull-Clark**, set viewport and render levels to **2** and enable display in Edit Mode.
-3. In Edit Mode hover a side edge. Use **Ctrl+R** or **F3 → Loop Cut and Slide**. Click once, slide toward the lip and click again. Leave about **5%** of the side height.
+- Start from a closed quad shell. In Object Mode use **Ctrl+A → Scale** (macOS and Windows) so equal offsets give equal widths.
+
+- In `Modifiers → Add Modifier` search **Subdivision Surface**. Choose **Catmull-Clark**, set viewport and render levels to **2** and enable display in Edit Mode.
+
+- Hover an edge in Edit Mode. Use **Ctrl+R** or **F3 → Loop Cut and Slide**. Click to start sliding, click again to confirm or right-click to center.
 
 ![Corner cross-section · Wide spacing · Paired supports](./assets/setup-corner.svg)
 
-4. Cut a second loop on the top just inside the rim. If the top is a single face, inset it with **I** to form a continuous border.
-5. Select a support loop with **Option+click** (Windows **Alt+click**). Press **G G** to slide it away for a broader reflection. Adjust both sides for a round profile.
-6. If the cut stops at a triangle or n-gon, redirect the quad strip onto the flat panel. Disable **Optimal Display** to inspect the evaluated grid around a pinch.
+- Add a support loop on each side of the transition. Use **I** to inset a face when the loop would terminate at an n-gon.
+
+- Select a support loop with **Option+click** (Windows **Alt+click**). Press **G G** to slide it away for a broader reflection. Adjust both sides for a round profile.
+
+- If the cut stops at a triangle or n-gon, redirect the quad strip onto a flat region. Disable **Optimal Display** to inspect the evaluated grid around a pinch.
 
 ![Rim topology · Continuous quad strip · Pole on the flat](./assets/result-loops.svg)

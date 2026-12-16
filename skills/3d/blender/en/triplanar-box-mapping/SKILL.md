@@ -1,10 +1,10 @@
 ---
 name: blender-triplanar-box-mapping
-title: "Triplanar stone with Box projection"
+title: "Box projection, axis blending and shared texture coordinates"
 description: "Share object-space mapping across color and height maps and blend the three projection axes."
 app: blender
 app_name: "Blender"
-app_version: "4.5 LTS"
+app_version: "4.5 LTS / 5.0"
 category: 3d
 lang: en
 os: [macos, windows, linux]
@@ -18,18 +18,22 @@ sources:
     url: "https://www.blenderguru.com/posts/how-to-texture-in-blender-full-course"
 ---
 
-# Triplanar stone with Box projection
+# Box projection, axis blending and shared texture coordinates
 
-Tileable rock works on an irregular mesh without UVs. Use a grayscale height map for relief across projection boundaries.
+Box projection samples three planar mappings and blends by surface normal. Grayscale height can drive relief without a UV tangent basis.
 
-1. Apply scale to the rock. In the Shader Editor add **Texture Coordinate**, **Mapping** and **Image Texture** with **Shift+A**.
-2. Wire **Object → Mapping · Vector → Image Texture · Vector**. Keep Mapping type **Point**, scale **(2, 2, 2)** for two repeats per local unit.
-3. Load albedo, choose **Projection → Box**, **Extension → Repeat** and wire Color to **Principled BSDF · Base Color**.
+- Apply object scale with **Ctrl+A → Scale**. In the Shader Editor add **Texture Coordinate**, **Mapping** and **Image Texture** with **Shift+A**.
+
+- Wire **Object → Mapping · Vector → Image Texture · Vector**. Keep Mapping type **Point**, scale **(2, 2, 2)** for two repeats per local unit.
+
+- Load albedo, choose **Projection → Box**, **Extension → Repeat** and wire Color to **Principled BSDF · Base Color**.
 
 ![Three projections · XY · top · XZ + YZ · sides](./assets/setup-box.svg)
 
-4. Raise **Blend** from **0** to **0.2–0.35** while viewing a diagonal face. Reduce it if details double along a ridge.
-5. Duplicate the texture, load height as **Non-Color** and reuse the same Mapping output. Connect **Color → Bump · Height → Normal** on the BSDF. Start at **Distance 0.002 m**.
-6. For a continuous pattern across separate slabs choose one Empty in **Texture Coordinate** on all slabs. Moving the Empty then moves the shared projection.
+- Raise **Blend** from **0** to **0.2–0.35** while viewing a diagonal face. Reduce it if details double along a ridge.
+
+- Duplicate the texture, load height as **Non-Color** and reuse the same Mapping output. Connect **Color → Bump · Height → Normal** on the BSDF. Start at **Distance 0.002 m**.
+
+- For a continuous pattern across objects choose the same Empty in each **Texture Coordinate** node. Its transform moves the shared projection.
 
 ![Shared coordinates · Vector · Base Color · Bump · Height](./assets/result-net.svg)

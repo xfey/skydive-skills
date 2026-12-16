@@ -1,10 +1,10 @@
 ---
 name: blender-shrinkwrap-retopology
-title: "Retopologize a sculpt with snapping and Shrinkwrap"
-description: "Lay quad rings over a sculpt and limit projection around lips, eyelids and thin surfaces."
+title: "Face Project snapping and Shrinkwrap projection limits"
+description: "Select snap targets and constrain nearest-point or directional projection on closely spaced surfaces."
 app: blender
 app_name: "Blender"
-app_version: "4.5 LTS"
+app_version: "4.5 LTS / 5.0"
 category: 3d
 lang: en
 os: [macos, windows, linux]
@@ -18,18 +18,22 @@ sources:
     url: "https://www.gamedev.tv/courses/blender4-character-creator"
 ---
 
-# Retopologize a sculpt with snapping and Shrinkwrap
+# Face Project snapping and Shrinkwrap projection limits
 
 Use snapping while extending the cage and a live modifier to keep relaxed vertices on the sculpt.
 
-1. Place a quad near the cheek. Turn on **In Front** in its `Object Properties → Viewport Display`. For a symmetric head, add **Mirror** first with the origin on the midline.
-2. In the viewport magnet popover set **Snap Target for Individual Elements → Face Project**. Under **Target Selection** turn off **Include Active** and keep **Include Non-Edited** on. Toggle snapping with **Shift+Tab**.
-3. Extrude the boundary with **E** from a view facing the surface. Follow the eyelid in a closed loop, then bridge toward the cheek. Keep poles out of the fold.
+- On the editable mesh enable **Object Properties → Viewport Display → In Front**. If needed add **Mirror** with its origin on the symmetry plane.
 
-![Eyelid topology · Concentric loops · Flow into the cheek](./assets/setup-rings.svg)
+- In the viewport magnet popover set **Snap Target for Individual Elements → Face Project**. Under **Target Selection** turn off **Include Active** and keep **Include Non-Edited** on. Toggle snapping with **Shift+Tab**.
 
-4. Add **Shrinkwrap** after Mirror, target the sculpt and select **Nearest Surface Point → Above Surface**. Try **Offset 0.001 m** on a life-size head.
-5. If vertices jump across a lip, isolate that patch with a vertex group. Exclude it from the nearest pass using the inverted group. Add a second Shrinkwrap restricted to the original group.
-6. On that pass use **Project** along the local axis pointing into the sculpt. Enable only the matching direction and keep the projection limit shorter than the distance to the far wall.
+- In Edit Mode extrude with **E** from a view facing the target. Each new vertex projects independently along the view direction.
+
+![Boundary topology · Concentric loops · Outer edge flow](./assets/setup-rings.svg)
+
+- Add **Shrinkwrap** after Mirror and choose the target. **Nearest Surface Point → Above Surface** uses the target normals for the offset.
+
+- For thin gaps assign problem vertices to a group. Use the inverted group on the nearest pass and the original group on a second Shrinkwrap.
+
+- On that pass use **Project** along the local axis pointing into the sculpt. Enable only the matching direction and keep the projection limit shorter than the distance to the far wall.
 
 ![Thin surfaces · Nearest can jump · One direction + limit](./assets/result-project.svg)

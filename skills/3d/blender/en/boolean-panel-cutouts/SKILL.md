@@ -1,10 +1,10 @@
 ---
 name: blender-boolean-panel-cutouts
-title: "Editable Boolean recesses without sliver faces"
-description: "Keep a live cutter, repair the operands and bevel the cut rim without collapsing the modifier stack."
+title: "Boolean operands, solver selection and intersection cleanup"
+description: "Choose Difference, Union or Intersect and control coincident boundaries before downstream beveling."
 app: blender
 app_name: "Blender"
-app_version: "4.5 LTS"
+app_version: "4.5 LTS / 5.0"
 category: 3d
 lang: en
 os: [macos, windows, linux]
@@ -18,18 +18,22 @@ sources:
     url: "https://github.com/1DoubleHelix/7day-blender-practice"
 ---
 
-# Editable Boolean recesses without sliver faces
+# Boolean operands, solver selection and intersection cleanup
 
-Use a closed cutter for a blind recess. Its top must clear the panel and its bottom sets the depth.
+Difference subtracts the operand from the modified mesh. Union combines volumes. Intersect keeps only their common volume.
 
-1. Apply scale to both meshes. In Edit Mode on each, select all and press **Shift+N** to recalculate outside. Run **F3 → Non Manifold** in vertex mode after deselecting to locate open rims.
-2. On the panel add `Modifiers → Boolean`. Set **Difference**, **Object** and pick the cutter. Choose **Exact** for overlapping geometry.
-3. Set the cutter’s `Object Properties → Viewport Display → Display As` to **Wire**. Turn off its camera icon in the Outliner so the solid cutter stays out of the render.
+- Apply scale to both meshes. In Edit Mode on each, select all and press **Shift+N** to recalculate outside. Run **F3 → Non Manifold** in vertex mode after deselecting to locate open rims.
 
-![Recess section · Coplanar top · Cutter crosses the skin](./assets/setup-cut.svg)
+- Add `Modifiers → Add Modifier → Boolean`. Choose **Object** for a single operand or **Collection** for a set. **Float** favors speed on clean intersections. **Exact** handles overlapping faces. **Manifold** favors closed manifold inputs.
 
-4. Move a tangent cutter wall clear of existing edges. For a through-hole, extend both ends past the shell instead of stopping flush.
-5. For doubled vertices, edit the offending operand, select the seam and use **M → By Distance** with a threshold below the smallest intentional gap.
-6. Place **Bevel** after Boolean, starting at **0.5 mm** on a 10 cm part. If a corner pinches, disable Bevel temporarily to find the short intersection edge and reposition the cutter.
+- Set the cutter’s `Object Properties → Viewport Display → Display As` to **Wire**. Turn off its camera icon in the Outliner so the solid cutter stays out of the render.
 
-![Live panel · Closed operands · Difference / Exact · Bevel / 0.5 mm](./assets/result-stack.svg)
+![Intersection · Coplanar top · Crossing faces](./assets/setup-cut.svg)
+
+- For **Difference**, cross the surface cleanly. A tangent boundary can leave a zero-width contact. Offset it before adjusting tolerances.
+
+- For doubled vertices, edit the offending operand, select the seam and use **M → By Distance** with a threshold below the smallest intentional gap.
+
+- Put **Bevel** below Boolean to include the intersection edges. If shading pinches, disable Bevel and inspect short segments at the intersection.
+
+![Modifier order · Closed operands · Difference / Exact · Bevel / 0.5 mm](./assets/result-stack.svg)

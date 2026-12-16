@@ -1,10 +1,10 @@
 ---
 name: blender-cloth-pinned-drape
-title: "Drape pinned cloth over a collider and bake the folds"
-description: "Use a graded pin group and collision distances appropriate to the grid, then cache a stable drape."
+title: "Cloth pin weights, collision distances and cache order"
+description: "Control attachment strength per vertex and separate collision resolution from render thickness."
 app: blender
 app_name: "Blender"
-app_version: "4.5 LTS"
+app_version: "4.5 LTS / 5.0"
 category: 3d
 lang: en
 os: [macos, windows, linux]
@@ -18,18 +18,22 @@ sources:
     url: "https://docs.blender.org/manual/en/4.5/physics/baking.html"
 ---
 
-# Drape pinned cloth over a collider and bake the folds
+# Cloth pin weights, collision distances and cache order
 
-For a hanging banner use a 1 m square grid with roughly 2 cm spacing and a rounded rail in its swing path.
+Pin weights pull vertices toward their input positions. Modifiers above Cloth can animate those positions.
 
-1. Apply scale to both objects. In Edit Mode assign the top row to **Pins** at weight **1**, and the next row at **0.4** via `Object Data → Vertex Groups → Assign`.
-2. Enable **Physics → Collision** on the rail. Start with the fabric clear of its collision shell. Enable **Cloth** on the grid and select **Shape → Pin Group → Pins**.
-3. Start with **Quality Steps 8** and **Object Collisions → Distance 0.005 m**. For folds touching each other enable **Self Collisions** and try **0.004 m**.
+- Apply scale with **Ctrl+A → Scale**. In Edit Mode use `Object Data → Vertex Groups → Assign`. Set anchors to **1**, transitional vertices to **0.4** and leave free vertices unassigned.
+
+- On the collider enable **Physics → Collision**. On the deforming mesh enable **Cloth** and assign the group in **Shape → Pin Group**. Leave clearance at the simulation start.
+
+- For **20 mm** vertex spacing try **Quality Steps 8**, **Collisions → Object Collisions → Distance 5 mm**. Enable **Self Collisions** for interacting folds and start around **4 mm**.
 
 ![Pin weights · Top row · 1.0 · Transition · 0.4](./assets/setup-cloth.svg)
 
-4. Play from frame **1**. Exploding folds at rest often indicate initial overlap or an excessive self-collision distance. For fast impacts raise quality before thickening the collision shell.
-5. Put **Subdivision Surface** and **Solidify** after Cloth for smooth, thick fabric without solving both sides of the shell.
-6. Set `Cloth → Cache` to **1–120**, return to frame 1 and click **Bake** in Object Mode. Use **Delete Bake** before changing Pins or collision settings and rebake.
+- Play from frame **1**. Exploding folds at rest often indicate initial overlap or an excessive self-collision distance. For fast impacts raise quality before thickening the collision shell.
+
+- Put **Subdivision Surface** and **Solidify** after Cloth for smooth, thick fabric without solving both sides of the shell.
+
+- Set the frame range in **Cloth → Cache** and click **Bake** in Object Mode. Use **Delete Bake** before changing weights or collisions.
 
 ![Fabric evaluation · Cloth / single sheet · Subdivision Surface · Solidify / thickness](./assets/result-stack.svg)

@@ -1,14 +1,14 @@
 ---
 name: blender-multires-face-sets
-title: "Sculpt panel seams with Multiresolution and Face Sets"
-description: "Split armor by material, isolate a panel and separate broad silhouette edits from fine seam detail."
+title: "Multiresolution sculpt levels and Face Set isolation"
+description: "Separate viewport, sculpt and render levels and constrain brush edits to visible face sets."
 app: blender
 app_name: "Blender"
-app_version: "4.5 LTS"
+app_version: "4.5 LTS / 5.0"
 category: 3d
 lang: en
 os: [macos, windows, linux]
-tags: ["sculpting", "Multiresolution", "Face Sets", "armor"]
+tags: ["sculpting", "Multiresolution", "Face Sets", "visibility"]
 sources:
   - title: "Blender 4.5 · Multiresolution Modifier"
     url: "https://docs.blender.org/manual/en/4.5/modeling/modifiers/generate/multiresolution.html"
@@ -18,18 +18,22 @@ sources:
     url: "https://www.gamedev.tv/courses/blender4-character-creator"
 ---
 
-# Sculpt panel seams with Multiresolution and Face Sets
+# Multiresolution sculpt levels and Face Set isolation
 
-Use a quad base with separate material assignments on adjacent plates. Each subdivision quadruples the face count.
+Each subdivision splits a quad into four faces. Face sets partition the surface without splitting vertices.
 
-1. Finalize topology first. On the mesh add `Modifiers → Multiresolution` ahead of any geometry-generating modifiers. Click **Subdivide** twice.
-2. Enter Sculpt Mode. Choose `Face Sets → Initialize Face Sets → By Materials`. Material slots now define the colored regions. Use **By UV Seams** instead for an existing UV split.
-3. Hover the desired plate and press **Shift+H** to isolate its face set. Use **Option+H** (Windows **Alt+H**) to reveal everything after shaping the panel.
+- Finalize topology first. On the mesh add `Modifiers → Multiresolution` before modifiers that change topology. Click **Subdivide** twice.
 
-![Working area · Material boundaries · Isolated plate](./assets/setup-sets.svg)
+- Enter Sculpt Mode. Choose `Face Sets → Initialize Face Sets → By Materials`. Material slots now define the colored regions. Use **By UV Seams** instead for an existing UV split.
 
-4. Use **Sculpt 1** and a large Grab brush for the silhouette. Switch between levels with **Option+1 / 2** (Windows **Alt+1 / 2**).
-5. In Object Mode subdivide once more. Return to **Sculpt 3** for narrow grooves. Keep the groove several mesh edges wide to avoid stair steps.
-6. Set **Levels Viewport 1**, **Render 3** to keep layout light while retaining detail in **F12**. If the groove disappears only in the render, inspect the Render level.
+- Hover a face set and press **Shift+H** to isolate it from a fully visible mesh. **H** hides the hovered set. **Option+H** (Windows **Alt+H**) reveals all.
 
-![Detail budget · Level 1 / silhouette · Level 2 / panel lip · Level 3 / grooves](./assets/result-stack.svg)
+![Working area · Material boundaries · Isolated set](./assets/setup-sets.svg)
+
+- Use **Sculpt 1** and a large Grab brush for the silhouette. Switch between levels with **Option+1 / 2** (Windows **Alt+1 / 2**).
+
+- Subdivide again in Object Mode for finer detail. At **Sculpt 3** keep the smallest features several edges wide to avoid stepping.
+
+- Set **Levels Viewport 1**, **Render 3** for a lighter Object Mode display while preserving the highest of three levels at **F12**.
+
+![Detail budget · Level 1 / silhouette · Level 2 / edges · Level 3 / detail](./assets/result-stack.svg)

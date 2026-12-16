@@ -1,10 +1,10 @@
 ---
 name: blender-asset-library-packaging
-title: "Package a portable Asset Browser library"
-description: "Bundle textures, assign asset catalogs and choose how linked or appended instances reuse data."
+title: "Asset Browser catalogs, packed resources and import methods"
+description: "Map catalog IDs to paths and choose how linked, appended and reused data respond to source edits."
 app: blender
 app_name: "Blender"
-app_version: "4.5 LTS"
+app_version: "4.5 LTS / 5.0"
 category: 3d
 lang: en
 os: [macos, windows, linux]
@@ -20,18 +20,22 @@ sources:
     url: "https://docs.blender.org/manual/en/4.5/editors/preferences/file_paths.html"
 ---
 
-# Package a portable Asset Browser library
+# Asset Browser catalogs, packed resources and import methods
 
-Keep the library root, catalog file and source blend-files together. Catalogs organize assets independently of the folder tree.
+Library roots tell Blender where to scan. Catalogs group assets across files, independently of disk folders.
 
-1. Create a folder such as **StudioKit**. Add it under `Edit → Preferences → File Paths → Asset Libraries` with **+**. Store a source file such as **Props.blend** inside it.
-2. In the Outliner right-click the finished object or collection and choose **Mark as Asset**. Open **Asset Browser → Current File** and select the new thumbnail.
-3. Use **+** in the catalog tree to create **Props**, then a child **Ceramics**. Drag the thumbnail there. In the **N** sidebar add a description and search tags.
+- In `Edit → Preferences → File Paths → Asset Libraries` click **+** and register a directory containing source blend-files.
 
-![Library root · StudioKit · Props.blend · blender_assets.cats.txt · Props / Ceramics](./assets/setup-tree.svg)
+- In the Outliner right-click the finished object or collection and choose **Mark as Asset**. Open **Asset Browser → Current File** and select the new thumbnail.
 
-4. Use `File → External Data → Pack Resources` and save the blend-file. This embeds eligible textures. Keep non-packable media such as movie clips alongside the library with relative paths.
-5. Save catalog changes and include **blender_assets.cats.txt** from the root when copying StudioKit. It maps catalog identifiers to paths, so copying only Props.blend loses the library hierarchy.
-6. In another file select StudioKit in the browser header. Use **Link** for upstream edits, **Append** for independent copies, or **Append (Reuse Data)** to reuse previously imported dependencies.
+- In the catalog tree **+** adds a catalog under the selection. Drag thumbnails into it. Use **N** for tags and descriptions.
+
+![Library root · Library · Source.blend · blender_assets.cats.txt · Catalog / Child](./assets/setup-tree.svg)
+
+- Use `File → External Data → Pack Resources` and save the blend-file. This embeds eligible textures. Keep non-packable media such as movie clips alongside the library with relative paths.
+
+- Save catalog changes. Copy **blender_assets.cats.txt** with the library root. It maps the catalog IDs stored on assets to readable paths.
+
+- In the destination browser header choose **Link** for source updates on reload, **Append** for local copies or **Append (Reuse Data)** to share previously imported dependencies.
 
 ![Import behavior · Shared updates · Independent · Reuse dependencies](./assets/result-net.svg)
