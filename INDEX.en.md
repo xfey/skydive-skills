@@ -879,6 +879,61 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 - **[One- and two-variable Data Tables for sensitivity analysis](./skills/office/excel/en/what-if-data-tables/SKILL.md)** — Map row and column test values to model inputs and recalculate a complete sensitivity matrix.
 - **[WORKDAY.INTL and NETWORKDAYS.INTL with custom work calendars](./skills/office/excel/en/workday-custom-calendar/SKILL.md)** — Define a weekend mask, exclude holidays and handle irregular working weekends with a date list.
 
+### [Apple Keynote](./skills/office/keynote/en/INDEX.md)
+
+- **[Build In, Action and Build Out on one object](./skills/office/keynote/en/action-builds/SKILL.md)** — Combine an entrance, simultaneous transformations and an exit without duplicating the slide.
+- **[Align, Distribute and numeric positioning](./skills/office/keynote/en/align-distribute/SKILL.md)** — Choose the reference edge, equalize gaps or set an exact top-left position.
+- **[Alignment guides, rulers and master guides](./skills/office/keynote/en/alignment-guides/SKILL.md)** — Align objects while dragging, pin guides to one slide or reuse alignment across a layout.
+- **[Animated GIF frame rate, range and transparency](./skills/office/keynote/en/animated-gif/SKILL.md)** — Render selected slides into a silent animation with automatic timing for click-driven steps.
+- **[Unite, Intersect, Subtract and Exclude shapes](./skills/office/keynote/en/boolean-shapes/SKILL.md)** — Combine overlapping shapes into a new contour using the overlap and layer order.
+- **[Build Order timing, groups and delays](./skills/office/keynote/en/build-order/SKILL.md)** — Anchor each effect to a click, transition, previous start or previous finish.
+- **[Custom cell formats, tokens and number rules](./skills/office/keynote/en/cell-formats/SKILL.md)** — Combine literal text with number or date tokens and keep text identifiers intact.
+- **[2D and 3D chart builds by series or category](./skills/office/keynote/en/chart-builds/SKILL.md)** — Choose a data grouping and reveal chart components in a controlled sequence.
+- **[Chart data orientation, scatter pairs and bubble size](./skills/office/keynote/en/chart-data/SKILL.md)** — Plot rows or columns as series and distinguish shared X values from independent coordinates.
+- **[Reference lines, error bars and trendlines](./skills/office/keynote/en/chart-markings/SKILL.md)** — Compare data with a baseline, show uncertainty by series and fit a trend.
+- **[Shared presentation access and editing permissions](./skills/office/keynote/en/collaboration/SKILL.md)** — Separate link access, editing privileges and permission to invite more collaborators.
+- **[Conditional highlighting, rule priority and cell comparisons](./skills/office/keynote/en/conditional-highlighting/SKILL.md)** — Compare values with a dynamic threshold and combine rules across table cells.
+- **[Connection lines, routing and endpoint offsets](./skills/office/keynote/en/connection-lines/SKILL.md)** — Keep two objects connected as they move and adjust the route independently of arrow styling.
+- **[Copy Style, Paste Style and reusable object styles](./skills/office/keynote/en/copy-paste-style/SKILL.md)** — Transfer formatting by selection type or store a reusable style in the Format sidebar.
+- **[Save Theme, install .kth files and switch themes](./skills/office/keynote/en/custom-themes/SKILL.md)** — Turn edited slide layouts into a reusable theme and control which style changes survive a theme switch.
+- **[Dynamic backgrounds across consecutive slides](./skills/office/keynote/en/dynamic-backgrounds/SKILL.md)** — Tune motion, blend color stops and preserve animation continuity while changing slides.
+- **[LaTeX and MathML equations inline or floating](./skills/office/keynote/en/equations/SKILL.md)** — Insert typeset expressions, preserve editable source and switch between text flow and free positioning.
+- **[Grouping, locking and transform pivots](./skills/office/keynote/en/group-lock/SKILL.md)** — Transform multiple objects around a shared center or opposite handle while preserving the layer stack.
+- **[Image Gallery framing, sequence and transitions](./skills/office/keynote/en/image-gallery/SKILL.md)** — Present a sequence of independently framed images inside one slide object.
+- **[Edit Mask, Mask with Shape and custom clipping paths](./skills/office/keynote/en/image-masks/SKILL.md)** — Adjust the visible window independently of the image underneath it.
+- **[Interactive chart datasets and Magic Chart builds](./skills/office/keynote/en/interactive-charts/SKILL.md)** — Move through datasets using a slider, buttons or an animated build.
+- **[Pair Keynote Remote and control slide navigation](./skills/office/keynote/en/keynote-remote/SKILL.md)** — Link an iPhone or iPad to a Mac and distinguish temporary disabling from unlinking.
+- **[Live Video sources, masks and camera controls](./skills/office/keynote/en/live-video/SKILL.md)** — Route a camera or device screen into a slide and switch the feed during playback.
+- **[Magic Move matching, acceleration and unmatched objects](./skills/office/keynote/en/magic-move/SKILL.md)** — Pair objects on adjacent slides and choose whether text moves as boxes, words or characters.
+- **[Play across slides and document soundtracks](./skills/office/keynote/en/media-across-slides/SKILL.md)** — Continue a clip through consecutive slides or run a playlist for the whole presentation.
+- **[Media import settings for ProRes, HEVC and HEIC](./skills/office/keynote/en/media-optimization/SKILL.md)** — Control automatic conversions on import and distinguish them from reducing existing media.
+- **[USDZ rotation and embedded 3D animation](./skills/office/keynote/en/model-rotation/SKILL.md)** — Set precise model orientation, play embedded motion or interpolate two poses across slides.
+- **[Move actions, path curves and orientation](./skills/office/keynote/en/motion-paths/SKILL.md)** — Edit start and end positions, bend a motion path and turn an object along its tangent.
+- **[Movie export with recorded or automatic timing](./skills/office/keynote/en/movie-export/SKILL.md)** — Choose the playback clock, slide range, resolution and frame rate for video output.
+- **[Movie trim, poster frame and repeat modes](./skills/office/keynote/en/movie-trim-loop/SKILL.md)** — Set a playback interval, choose a still frame and control start and repeat behavior.
+- **[Multi-presenter hosting and shared slide control](./skills/office/keynote/en/multi-presenter/SKILL.md)** — Host a shared presentation and pass navigation control without transferring host settings.
+- **[Object List filters, search and stacking order](./skills/office/keynote/en/object-list/SKILL.md)** — Select obscured objects, isolate types and move layers within or between slides.
+- **[Outline editing, Light Table and skipped slides](./skills/office/keynote/en/outline-light-table/SKILL.md)** — Restructure text and slide order while keeping alternate slides outside normal playback.
+- **[PDF pages for builds, presenter notes and skipped slides](./skills/office/keynote/en/pdf-builds/SKILL.md)** — Control which slide states and supporting text appear on static PDF pages.
+- **[Draw with Pen and edit sharp, smooth and Bézier points](./skills/office/keynote/en/pen-bezier/SKILL.md)** — Create open or closed paths and choose how each point controls adjacent segments.
+- **[Text, media and object placeholders with matching tags](./skills/office/keynote/en/placeholder-tags/SKILL.md)** — Route content between layouts by matching placeholder tags independently of the visible prompt.
+- **[Windowed and fullscreen playback shortcuts](./skills/office/keynote/en/playback-modes/SKILL.md)** — Separate audience and presenter windows and navigate builds without leaving playback.
+- **[PowerPoint and HTML export for editing or browser playback](./skills/office/keynote/en/powerpoint-html/SKILL.md)** — Choose an editable slide file or browser output with builds and understand what survives conversion.
+- **[Customize Presenter Display and swap screens](./skills/office/keynote/en/presenter-display/SKILL.md)** — Allocate current and next slides, notes and status indicators across displays.
+- **[Record Slideshow narration and replace a timed section](./skills/office/keynote/en/record-slideshow/SKILL.md)** — Capture spoken audio and build timings, then resume recording from the playback slider.
+- **[Reduce File Size, package storage and single files](./skills/office/keynote/en/reduce-file-size/SKILL.md)** — Reduce embedded media or change the document’s storage structure for large presentations.
+- **[Rehearse Slideshow with presenter notes and timed cues](./skills/office/keynote/en/rehearse-notes/SKILL.md)** — Practice builds on one screen, edit speaking notes and navigate to a cue by slide number.
+- **[Remove Background and Instant Alpha color selection](./skills/office/keynote/en/remove-background/SKILL.md)** — Remove a contiguous color range, target disconnected regions or restore fine edges.
+- **[Self-playing slideshows and kiosk restart controls](./skills/office/keynote/en/self-playing/SKILL.md)** — Set automatic build delays, idle return, looping and a Mac-specific exit password.
+- **[Break Apart SVG artwork and save to My Shapes](./skills/office/keynote/en/shape-library/SKILL.md)** — Extract editable vector components and reuse closed outlines independently of their styling.
+- **[Slide layout inheritance and local overrides](./skills/office/keynote/en/slide-layouts/SKILL.md)** — Separate shared artwork from replaceable content and reset local formatting without losing slide text.
+- **[Slide links and Links Only navigation](./skills/office/keynote/en/slide-links/SKILL.md)** — Wire objects to relative or fixed destinations and keep a return path through branching slides.
+- **[Slide size, aspect ratio and background image scaling](./skills/office/keynote/en/slide-size/SKILL.md)** — Set the canvas for the entire presentation and fit or crop background images on selected slides.
+- **[Table formulas and absolute cell references](./skills/office/keynote/en/table-formulas/SKILL.md)** — Build calculations from ranges, preserve selected coordinates and paste a result as a value.
+- **[Paragraph and character styles, overrides and shortcuts](./skills/office/keynote/en/text-styles/SKILL.md)** — Define styles at two text levels, update shared definitions and assign function keys.
+- **[Text and table delivery by paragraph, bullet group or row](./skills/office/keynote/en/text-table-builds/SKILL.md)** — Divide a single text box or table into separately timed reveals and exits.
+- **[Transparent movie export with Apple ProRes 4444](./skills/office/keynote/en/transparent-prores/SKILL.md)** — Preserve the alpha channel of animated objects for compositing over other footage.
+
 ### [Microsoft PowerPoint](./skills/office/powerpoint/en/INDEX.md)
 
 - **[Accessibility Checker, reading order and alt text](./skills/office/powerpoint/en/accessibility-order/SKILL.md)** — Control how assistive technology announces slides, decorative shapes and meaningful graphics.

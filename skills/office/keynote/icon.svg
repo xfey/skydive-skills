@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Apple Keynote</title>
+  <defs>
+    <linearGradient id="sky" x2=".15" y2="1">
+      <stop stop-color="#5ddafa"/>
+      <stop offset=".55" stop-color="#168df2"/>
+      <stop offset="1" stop-color="#1855cf"/>
+    </linearGradient>
+    <linearGradient id="desk" x2="0" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-color="#dbf4ff"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="62" height="62" rx="14" fill="url(#sky)"/>
+  <path d="M29 36h6v14l10 2v3H19v-3l10-2z" fill="#134fb7" opacity=".5"/>
+  <path d="M29 34h6v14l10 2v3H19v-3l10-2z" fill="url(#desk)"/>
+  <path d="M29 36h6v5h-6z" fill="#97cff4"/>
+  <path d="M10 32h44v4q0 2-2 2H12q-2 0-2-2z" fill="#a5dbff"/>
+  <path d="M16 15q.6-2 3-2h26q2.4 0 3 2l6 17q.5 2-2 2H12q-2.5 0-2-2z" fill="url(#desk)"/>
+  <path d="M19 29l2-6h4l-1 6zm8 0 1-9h4v9zm8 0-.7-12h4L40 29z" fill="#248bf1"/>
+  <path d="M45 24v-8q0-5-5-5h-2" fill="none" stroke="#175dba" stroke-width="2.2" stroke-linecap="round"/>
+  <rect x="33" y="9" width="7" height="4" rx="2" fill="#134994"/>
+</svg>

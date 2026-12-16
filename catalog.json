@@ -352,6 +352,44 @@
       "indexPath": "skills/office/excel/INDEX.md"
     },
     {
+      "id": "keynote",
+      "name": "Apple Keynote",
+      "shortName": "Keynote",
+      "category": "office",
+      "aliases": [
+        "keynote",
+        "Keynote",
+        "Apple Keynote",
+        "Keynote for Mac",
+        "iWork Keynote",
+        "Keynote 讲演",
+        "苹果讲演",
+        "演示文稿",
+        "幻灯片",
+        ".key"
+      ],
+      "description": {
+        "en": "Design slide layouts, animate objects with Magic Move and builds, present live and export narrated movies.",
+        "zh-CN": "设计幻灯片布局，用神奇移动和构件编排动画，现场放映并导出带旁白的影片。"
+      },
+      "website": "https://www.apple.com/keynote/",
+      "os": [
+        "macos"
+      ],
+      "brandColor": "#1686E9",
+      "icon": "skills/office/keynote/icon.svg",
+      "languages": [
+        "en",
+        "zh-CN"
+      ],
+      "skillCounts": {
+        "en": 52,
+        "zh-CN": 52
+      },
+      "uniqueSkillCount": 52,
+      "indexPath": "skills/office/keynote/INDEX.md"
+    },
+    {
       "id": "powerpoint",
       "name": "Microsoft PowerPoint",
       "shortName": "PowerPoint",
@@ -38279,6 +38317,4253 @@
       "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/workday-custom-calendar/",
       "assets": [
         "skills/office/excel/zh-CN/workday-custom-calendar/assets/workday-custom-calendar.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/en/action-builds",
+      "slug": "action-builds",
+      "name": "keynote-action-builds",
+      "title": "Build In, Action and Build Out on one object",
+      "description": "Combine an entrance, simultaneous transformations and an exit without duplicating the slide.",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Build In",
+        "Action",
+        "Build Out",
+        "Add Action"
+      ],
+      "sources": [
+        {
+          "title": "Animate objects onto and off a slide in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/animate-objects-onto-and-off-a-slide-tan72234bb6/mac"
+        },
+        {
+          "title": "Animate objects on a slide in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/animate-objects-on-a-slide-tanf96d92cb6/16.0/mac/1.0"
+        },
+        {
+          "title": "Change the order and timing of builds in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/change-build-order-and-timing-tan3ad5f8d82/mac"
+        }
+      ],
+      "path": "skills/office/keynote/en/action-builds/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/en/action-builds/SKILL.md",
+      "webPath": "skills/office/keynote/en/action-builds/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/en/action-builds/",
+      "assets": [
+        "skills/office/keynote/en/action-builds/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/en/align-distribute",
+      "slug": "align-distribute",
+      "name": "keynote-align-distribute",
+      "title": "Align, Distribute and numeric positioning",
+      "description": "Choose the reference edge, equalize gaps or set an exact top-left position.",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Arrange",
+        "Position",
+        "Align",
+        "Distribute"
+      ],
+      "sources": [
+        {
+          "title": "Position and align objects in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/position-and-align-objects-tanb46504b79/mac"
+        },
+        {
+          "title": "Keyboard shortcuts for Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/keyboard-shortcuts-tanfde4a3e6d/mac"
+        }
+      ],
+      "path": "skills/office/keynote/en/align-distribute/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/en/align-distribute/SKILL.md",
+      "webPath": "skills/office/keynote/en/align-distribute/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/en/align-distribute/",
+      "assets": [
+        "skills/office/keynote/en/align-distribute/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/en/alignment-guides",
+      "slug": "alignment-guides",
+      "name": "keynote-alignment-guides",
+      "title": "Alignment guides, rulers and master guides",
+      "description": "Align objects while dragging, pin guides to one slide or reuse alignment across a layout.",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Alignment Guides",
+        "Rulers",
+        "Master Alignment Guides",
+        "Slide Layout"
+      ],
+      "sources": [
+        {
+          "title": "Use alignment guides in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/use-alignment-guides-tan738df74cb/16.0/mac/1.0"
+        },
+        {
+          "title": "Use rulers in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/use-rulers-tan39158adbe/mac"
+        },
+        {
+          "title": "Add and edit slide layouts in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/add-and-edit-slide-layouts-tan7a2b69972/mac"
+        },
+        {
+          "title": "Keyboard shortcuts for Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/keyboard-shortcuts-tanfde4a3e6d/mac"
+        },
+        {
+          "title": "Alignment guides on all slides · MacMost Q&A",
+          "url": "https://macmost.com/forum/how-to-i-add-alignment-guides-to-all-slides.html"
+        }
+      ],
+      "path": "skills/office/keynote/en/alignment-guides/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/en/alignment-guides/SKILL.md",
+      "webPath": "skills/office/keynote/en/alignment-guides/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/en/alignment-guides/",
+      "assets": [
+        "skills/office/keynote/en/alignment-guides/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/en/animated-gif",
+      "slug": "animated-gif",
+      "name": "keynote-animated-gif",
+      "title": "Animated GIF frame rate, range and transparency",
+      "description": "Render selected slides into a silent animation with automatic timing for click-driven steps.",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Animated GIF",
+        "Frame Rate",
+        "Auto-advance",
+        "No Fill"
+      ],
+      "sources": [
+        {
+          "title": "Create an animated GIF in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/create-an-animated-gif-tan30ff1f63c/16.0/mac/1.0"
+        },
+        {
+          "title": "Change a slide background in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/change-a-slide-background-tan52c1cf827/mac"
+        }
+      ],
+      "path": "skills/office/keynote/en/animated-gif/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/en/animated-gif/SKILL.md",
+      "webPath": "skills/office/keynote/en/animated-gif/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/en/animated-gif/",
+      "assets": [
+        "skills/office/keynote/en/animated-gif/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/en/boolean-shapes",
+      "slug": "boolean-shapes",
+      "name": "keynote-boolean-shapes",
+      "title": "Unite, Intersect, Subtract and Exclude shapes",
+      "description": "Combine overlapping shapes into a new contour using the overlap and layer order.",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Unite",
+        "Intersect",
+        "Subtract",
+        "Exclude"
+      ],
+      "sources": [
+        {
+          "title": "Combine or break apart shapes in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/combine-or-break-apart-shapes-tane80cfd59d/16.0/mac/1.0"
+        },
+        {
+          "title": "Keyboard shortcuts for Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/keyboard-shortcuts-tanfde4a3e6d/mac"
+        }
+      ],
+      "path": "skills/office/keynote/en/boolean-shapes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/en/boolean-shapes/SKILL.md",
+      "webPath": "skills/office/keynote/en/boolean-shapes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/en/boolean-shapes/",
+      "assets": [
+        "skills/office/keynote/en/boolean-shapes/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/en/build-order",
+      "slug": "build-order",
+      "name": "keynote-build-order",
+      "title": "Build Order timing, groups and delays",
+      "description": "Anchor each effect to a click, transition, previous start or previous finish.",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Build Order",
+        "With Build",
+        "After Build",
+        "Delay"
+      ],
+      "sources": [
+        {
+          "title": "Change the order and timing of builds in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/change-build-order-and-timing-tan3ad5f8d82/mac"
+        },
+        {
+          "title": "Animate objects on a slide in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/animate-objects-on-a-slide-tanf96d92cb6/16.0/mac/1.0"
+        }
+      ],
+      "path": "skills/office/keynote/en/build-order/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/en/build-order/SKILL.md",
+      "webPath": "skills/office/keynote/en/build-order/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/en/build-order/",
+      "assets": [
+        "skills/office/keynote/en/build-order/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/en/cell-formats",
+      "slug": "cell-formats",
+      "name": "keynote-cell-formats",
+      "title": "Custom cell formats, tokens and number rules",
+      "description": "Combine literal text with number or date tokens and keep text identifiers intact.",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Data Format",
+        "Create Custom Format",
+        "Number",
+        "Date & Time"
+      ],
+      "sources": [
+        {
+          "title": "Create a custom cell format in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/create-a-custom-cell-format-tana0c3cad0e/mac"
+        },
+        {
+          "title": "Highlight cells conditionally in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/tan7919debab/mac"
+        }
+      ],
+      "path": "skills/office/keynote/en/cell-formats/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/en/cell-formats/SKILL.md",
+      "webPath": "skills/office/keynote/en/cell-formats/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/en/cell-formats/",
+      "assets": [
+        "skills/office/keynote/en/cell-formats/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/en/chart-builds",
+      "slug": "chart-builds",
+      "name": "keynote-chart-builds",
+      "title": "2D and 3D chart builds by series or category",
+      "description": "Choose a data grouping and reveal chart components in a controlled sequence.",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "2D Charts",
+        "3D Charts",
+        "Delivery",
+        "Build Order"
+      ],
+      "sources": [
+        {
+          "title": "Add or delete a chart in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/add-or-delete-a-chart-tan1a8924264/mac"
+        },
+        {
+          "title": "Move, resize, and rotate a chart in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/tan2769aa2ba/mac"
+        },
+        {
+          "title": "Animate objects onto and off a slide in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/animate-objects-onto-and-off-a-slide-tan72234bb6/mac"
+        },
+        {
+          "title": "Change the order and timing of builds in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/change-build-order-and-timing-tan3ad5f8d82/mac"
+        }
+      ],
+      "path": "skills/office/keynote/en/chart-builds/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/en/chart-builds/SKILL.md",
+      "webPath": "skills/office/keynote/en/chart-builds/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/en/chart-builds/",
+      "assets": [
+        "skills/office/keynote/en/chart-builds/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/en/chart-data",
+      "slug": "chart-data",
+      "name": "keynote-chart-data",
+      "title": "Chart data orientation, scatter pairs and bubble size",
+      "description": "Plot rows or columns as series and distinguish shared X values from independent coordinates.",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Edit Chart Data",
+        "Share X Values",
+        "Scatter",
+        "Bubble"
+      ],
+      "sources": [
+        {
+          "title": "Add or delete a chart in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/add-or-delete-a-chart-tan1a8924264/mac"
+        },
+        {
+          "title": "Modify chart data in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/tand1d449c87/mac"
+        },
+        {
+          "title": "Move, resize, and rotate a chart in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/tan2769aa2ba/mac"
+        }
+      ],
+      "path": "skills/office/keynote/en/chart-data/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/en/chart-data/SKILL.md",
+      "webPath": "skills/office/keynote/en/chart-data/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/en/chart-data/",
+      "assets": [
+        "skills/office/keynote/en/chart-data/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/en/chart-markings",
+      "slug": "chart-markings",
+      "name": "keynote-chart-markings",
+      "title": "Reference lines, error bars and trendlines",
+      "description": "Compare data with a baseline, show uncertainty by series and fit a trend.",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Reference Lines",
+        "Error Bars",
+        "Trendlines",
+        "Auto-Fit"
+      ],
+      "sources": [
+        {
+          "title": "Add a legend, gridlines, and other markings in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/add-a-legend-gridlines-and-other-markings-tan0b74aa833/16.0/mac/1.0"
+        },
+        {
+          "title": "Add or delete a chart in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/add-or-delete-a-chart-tan1a8924264/mac"
+        }
+      ],
+      "path": "skills/office/keynote/en/chart-markings/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/en/chart-markings/SKILL.md",
+      "webPath": "skills/office/keynote/en/chart-markings/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/en/chart-markings/",
+      "assets": [
+        "skills/office/keynote/en/chart-markings/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/en/collaboration",
+      "slug": "collaboration",
+      "name": "keynote-collaboration",
+      "title": "Shared presentation access and editing permissions",
+      "description": "Separate link access, editing privileges and permission to invite more collaborators.",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Share a Link",
+        "Permissions",
+        "View only",
+        "Manage Shared Presentation"
+      ],
+      "sources": [
+        {
+          "title": "Invite others to collaborate in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/invite-others-to-collaborate-tan9874ef245/15.4/mac/1.0"
+        },
+        {
+          "title": "Change a shared presentation’s settings in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/tan7147820db/14.2/mac/1.0"
+        }
+      ],
+      "path": "skills/office/keynote/en/collaboration/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/en/collaboration/SKILL.md",
+      "webPath": "skills/office/keynote/en/collaboration/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/en/collaboration/",
+      "assets": [
+        "skills/office/keynote/en/collaboration/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/en/conditional-highlighting",
+      "slug": "conditional-highlighting",
+      "name": "keynote-conditional-highlighting",
+      "title": "Conditional highlighting, rule priority and cell comparisons",
+      "description": "Compare values with a dynamic threshold and combine rules across table cells.",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Conditional Highlighting",
+        "Cell Reference",
+        "Custom Style",
+        "Combine Rules"
+      ],
+      "sources": [
+        {
+          "title": "Highlight cells conditionally in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/tan7919debab/mac"
+        },
+        {
+          "title": "Calculate values using data in table cells in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/calculate-values-using-data-in-table-cells-tanfb0588a84/16.0/mac/1.0"
+        }
+      ],
+      "path": "skills/office/keynote/en/conditional-highlighting/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/en/conditional-highlighting/SKILL.md",
+      "webPath": "skills/office/keynote/en/conditional-highlighting/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/en/conditional-highlighting/",
+      "assets": [
+        "skills/office/keynote/en/conditional-highlighting/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/en/connection-lines",
+      "slug": "connection-lines",
+      "name": "keynote-connection-lines",
+      "title": "Connection lines, routing and endpoint offsets",
+      "description": "Keep two objects connected as they move and adjust the route independently of arrow styling.",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Connection",
+        "Curve",
+        "Corner",
+        "Offset",
+        "Endpoints"
+      ],
+      "sources": [
+        {
+          "title": "Add lines and arrows in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/add-lines-and-arrows-tan411206157/16.0/mac/1.0"
+        },
+        {
+          "title": "Use object styles in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/tanac67fc782/mac"
+        }
+      ],
+      "path": "skills/office/keynote/en/connection-lines/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/en/connection-lines/SKILL.md",
+      "webPath": "skills/office/keynote/en/connection-lines/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/en/connection-lines/",
+      "assets": [
+        "skills/office/keynote/en/connection-lines/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/en/copy-paste-style",
+      "slug": "copy-paste-style",
+      "name": "keynote-copy-paste-style",
+      "title": "Copy Style, Paste Style and reusable object styles",
+      "description": "Transfer formatting by selection type or store a reusable style in the Format sidebar.",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Copy Style",
+        "Paste Style",
+        "Apply Shape Style Only",
+        "Redefine Style from Selection"
+      ],
+      "sources": [
+        {
+          "title": "Use object styles in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/tanac67fc782/mac"
+        },
+        {
+          "title": "Keyboard shortcuts for Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/keyboard-shortcuts-tanfde4a3e6d/mac"
+        }
+      ],
+      "path": "skills/office/keynote/en/copy-paste-style/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/en/copy-paste-style/SKILL.md",
+      "webPath": "skills/office/keynote/en/copy-paste-style/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/en/copy-paste-style/",
+      "assets": [
+        "skills/office/keynote/en/copy-paste-style/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/en/custom-themes",
+      "slug": "custom-themes",
+      "name": "keynote-custom-themes",
+      "title": "Save Theme, install .kth files and switch themes",
+      "description": "Turn edited slide layouts into a reusable theme and control which style changes survive a theme switch.",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Save Theme",
+        "My Themes",
+        "Change Theme",
+        "kth"
+      ],
+      "sources": [
+        {
+          "title": "Create and manage Keynote themes on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/tanb343cb739/mac"
+        },
+        {
+          "title": "Change a Keynote theme on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/change-a-theme-tan20c95bae6/mac"
+        },
+        {
+          "title": "Add and edit slide layouts in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/add-and-edit-slide-layouts-tan7a2b69972/mac"
+        }
+      ],
+      "path": "skills/office/keynote/en/custom-themes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/en/custom-themes/SKILL.md",
+      "webPath": "skills/office/keynote/en/custom-themes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/en/custom-themes/",
+      "assets": [
+        "skills/office/keynote/en/custom-themes/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/en/dynamic-backgrounds",
+      "slug": "dynamic-backgrounds",
+      "name": "keynote-dynamic-backgrounds",
+      "title": "Dynamic backgrounds across consecutive slides",
+      "description": "Tune motion, blend color stops and preserve animation continuity while changing slides.",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Dynamic",
+        "Preview Motion",
+        "Color",
+        "Magic Move"
+      ],
+      "sources": [
+        {
+          "title": "Change a slide background in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/change-a-slide-background-tan52c1cf827/mac"
+        },
+        {
+          "title": "Add transitions between slides in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/add-transitions-tanff5ae749e/mac"
+        }
+      ],
+      "path": "skills/office/keynote/en/dynamic-backgrounds/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/en/dynamic-backgrounds/SKILL.md",
+      "webPath": "skills/office/keynote/en/dynamic-backgrounds/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/en/dynamic-backgrounds/",
+      "assets": [
+        "skills/office/keynote/en/dynamic-backgrounds/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/en/equations",
+      "slug": "equations",
+      "name": "keynote-equations",
+      "title": "LaTeX and MathML equations inline or floating",
+      "description": "Insert typeset expressions, preserve editable source and switch between text flow and free positioning.",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Equation",
+        "LaTeX",
+        "MathML",
+        "Inline"
+      ],
+      "sources": [
+        {
+          "title": "Add mathematical equations in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/tan72a69d01f/mac"
+        },
+        {
+          "title": "Keyboard shortcuts for Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/keyboard-shortcuts-tanfde4a3e6d/mac"
+        }
+      ],
+      "path": "skills/office/keynote/en/equations/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/en/equations/SKILL.md",
+      "webPath": "skills/office/keynote/en/equations/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/en/equations/",
+      "assets": [
+        "skills/office/keynote/en/equations/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/en/group-lock",
+      "slug": "group-lock",
+      "name": "keynote-group-lock",
+      "title": "Grouping, locking and transform pivots",
+      "description": "Transform multiple objects around a shared center or opposite handle while preserving the layer stack.",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Group",
+        "Ungroup",
+        "Lock",
+        "Rotate"
+      ],
+      "sources": [
+        {
+          "title": "Layer, group, and lock objects in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/tan003ee8980/mac"
+        },
+        {
+          "title": "Resize, rotate, and flip objects in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/resize-rotate-and-flip-objects-tanc0606ae81/16.0/mac/1.0"
+        },
+        {
+          "title": "Keyboard shortcuts for Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/keyboard-shortcuts-tanfde4a3e6d/mac"
+        }
+      ],
+      "path": "skills/office/keynote/en/group-lock/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/en/group-lock/SKILL.md",
+      "webPath": "skills/office/keynote/en/group-lock/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/en/group-lock/",
+      "assets": [
+        "skills/office/keynote/en/group-lock/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/en/image-gallery",
+      "slug": "image-gallery",
+      "name": "keynote-image-gallery",
+      "title": "Image Gallery framing, sequence and transitions",
+      "description": "Present a sequence of independently framed images inside one slide object.",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Image Gallery",
+        "Gallery",
+        "Action",
+        "Change"
+      ],
+      "sources": [
+        {
+          "title": "Add an image gallery in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/tance60e4739/mac"
+        },
+        {
+          "title": "Animate objects on a slide in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/animate-objects-on-a-slide-tanf96d92cb6/16.0/mac/1.0"
+        }
+      ],
+      "path": "skills/office/keynote/en/image-gallery/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/en/image-gallery/SKILL.md",
+      "webPath": "skills/office/keynote/en/image-gallery/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/en/image-gallery/",
+      "assets": [
+        "skills/office/keynote/en/image-gallery/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/en/image-masks",
+      "slug": "image-masks",
+      "name": "keynote-image-masks",
+      "title": "Edit Mask, Mask with Shape and custom clipping paths",
+      "description": "Adjust the visible window independently of the image underneath it.",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Edit Mask",
+        "Mask with Shape",
+        "Mask with Selection"
+      ],
+      "sources": [
+        {
+          "title": "Edit an image in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/edit-an-image-tan811faceea/mac"
+        },
+        {
+          "title": "Keyboard shortcuts for Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/keyboard-shortcuts-tanfde4a3e6d/mac"
+        }
+      ],
+      "path": "skills/office/keynote/en/image-masks/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/en/image-masks/SKILL.md",
+      "webPath": "skills/office/keynote/en/image-masks/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/en/image-masks/",
+      "assets": [
+        "skills/office/keynote/en/image-masks/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/en/interactive-charts",
+      "slug": "interactive-charts",
+      "name": "keynote-interactive-charts",
+      "title": "Interactive chart datasets and Magic Chart builds",
+      "description": "Move through datasets using a slider, buttons or an animated build.",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Interactive Chart",
+        "Buttons Only",
+        "Magic Chart",
+        "After Transition"
+      ],
+      "sources": [
+        {
+          "title": "Add or delete a chart in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/add-or-delete-a-chart-tan1a8924264/mac"
+        },
+        {
+          "title": "Modify chart data in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/tand1d449c87/mac"
+        },
+        {
+          "title": "Change the order and timing of builds in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/change-build-order-and-timing-tan3ad5f8d82/mac"
+        }
+      ],
+      "path": "skills/office/keynote/en/interactive-charts/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/en/interactive-charts/SKILL.md",
+      "webPath": "skills/office/keynote/en/interactive-charts/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/en/interactive-charts/",
+      "assets": [
+        "skills/office/keynote/en/interactive-charts/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/en/keynote-remote",
+      "slug": "keynote-remote",
+      "name": "keynote-keynote-remote",
+      "title": "Pair Keynote Remote and control slide navigation",
+      "description": "Link an iPhone or iPad to a Mac and distinguish temporary disabling from unlinking.",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Keynote Remote",
+        "Enable",
+        "Link",
+        "Unlink"
+      ],
+      "sources": [
+        {
+          "title": "Use a remote to control a presentation in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/use-a-remote-tan85f5c958c/mac"
+        },
+        {
+          "title": "Play a Keynote presentation on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/tan72233051/mac"
+        }
+      ],
+      "path": "skills/office/keynote/en/keynote-remote/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/en/keynote-remote/SKILL.md",
+      "webPath": "skills/office/keynote/en/keynote-remote/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/en/keynote-remote/",
+      "assets": [
+        "skills/office/keynote/en/keynote-remote/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/en/live-video",
+      "slug": "live-video",
+      "name": "keynote-live-video",
+      "title": "Live Video sources, masks and camera controls",
+      "description": "Route a camera or device screen into a slide and switch the feed during playback.",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Live Video",
+        "Source",
+        "Mask",
+        "Live Camera"
+      ],
+      "sources": [
+        {
+          "title": "Add live video in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/add-live-video-tan6a7b90433/mac"
+        }
+      ],
+      "path": "skills/office/keynote/en/live-video/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/en/live-video/SKILL.md",
+      "webPath": "skills/office/keynote/en/live-video/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/en/live-video/",
+      "assets": [
+        "skills/office/keynote/en/live-video/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/en/magic-move",
+      "slug": "magic-move",
+      "name": "keynote-magic-move",
+      "title": "Magic Move matching, acceleration and unmatched objects",
+      "description": "Pair objects on adjacent slides and choose whether text moves as boxes, words or characters.",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Magic Move",
+        "Match",
+        "Acceleration",
+        "Fade Unmatched Objects"
+      ],
+      "sources": [
+        {
+          "title": "Add transitions between slides in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/add-transitions-tanff5ae749e/mac"
+        },
+        {
+          "title": "How To Animate In Keynote Using Magic Move · MacMost",
+          "url": "https://macmost.com/how-to-animate-in-keynote-using-magic-move.html"
+        }
+      ],
+      "path": "skills/office/keynote/en/magic-move/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/en/magic-move/SKILL.md",
+      "webPath": "skills/office/keynote/en/magic-move/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/en/magic-move/",
+      "assets": [
+        "skills/office/keynote/en/magic-move/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/en/media-across-slides",
+      "slug": "media-across-slides",
+      "name": "keynote-media-across-slides",
+      "title": "Play across slides and document soundtracks",
+      "description": "Continue a clip through consecutive slides or run a playlist for the whole presentation.",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Play movie across slides",
+        "Play audio across slides",
+        "Soundtrack",
+        "Loop"
+      ],
+      "sources": [
+        {
+          "title": "Edit video and audio in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/tan9c4a69ca6/mac"
+        },
+        {
+          "title": "Add video and audio in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/tan63d61519a/mac"
+        }
+      ],
+      "path": "skills/office/keynote/en/media-across-slides/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/en/media-across-slides/SKILL.md",
+      "webPath": "skills/office/keynote/en/media-across-slides/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/en/media-across-slides/",
+      "assets": [
+        "skills/office/keynote/en/media-across-slides/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/en/media-optimization",
+      "slug": "media-optimization",
+      "name": "keynote-media-optimization",
+      "title": "Media import settings for ProRes, HEVC and HEIC",
+      "description": "Control automatic conversions on import and distinguish them from reducing existing media.",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Adding Media",
+        "Optimize media for older devices",
+        "HEVC",
+        "HEIC",
+        "ProRes"
+      ],
+      "sources": [
+        {
+          "title": "Set movie and image formats for Keynote presentations on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/tan12af068f9/mac"
+        },
+        {
+          "title": "Reduce a presentation’s file size in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/tand16e52f8w/14.3/mac/1.0"
+        }
+      ],
+      "path": "skills/office/keynote/en/media-optimization/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/en/media-optimization/SKILL.md",
+      "webPath": "skills/office/keynote/en/media-optimization/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/en/media-optimization/",
+      "assets": [
+        "skills/office/keynote/en/media-optimization/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/en/model-rotation",
+      "slug": "model-rotation",
+      "name": "keynote-model-rotation",
+      "title": "USDZ rotation and embedded 3D animation",
+      "description": "Set precise model orientation, play embedded motion or interpolate two poses across slides.",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "USDZ",
+        "3D Rotation",
+        "Play in Slideshow",
+        "Magic Move"
+      ],
+      "sources": [
+        {
+          "title": "Add 3D objects in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/add-3d-objects-tane2b2f4354/mac"
+        },
+        {
+          "title": "Add transitions between slides in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/add-transitions-tanff5ae749e/mac"
+        }
+      ],
+      "path": "skills/office/keynote/en/model-rotation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/en/model-rotation/SKILL.md",
+      "webPath": "skills/office/keynote/en/model-rotation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/en/model-rotation/",
+      "assets": [
+        "skills/office/keynote/en/model-rotation/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/en/motion-paths",
+      "slug": "motion-paths",
+      "name": "keynote-motion-paths",
+      "title": "Move actions, path curves and orientation",
+      "description": "Edit start and end positions, bend a motion path and turn an object along its tangent.",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Move",
+        "Motion Path",
+        "Align to path",
+        "Scale"
+      ],
+      "sources": [
+        {
+          "title": "Animate objects on a slide in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/animate-objects-on-a-slide-tanf96d92cb6/16.0/mac/1.0"
+        },
+        {
+          "title": "Change the order and timing of builds in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/change-build-order-and-timing-tan3ad5f8d82/mac"
+        }
+      ],
+      "path": "skills/office/keynote/en/motion-paths/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/en/motion-paths/SKILL.md",
+      "webPath": "skills/office/keynote/en/motion-paths/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/en/motion-paths/",
+      "assets": [
+        "skills/office/keynote/en/motion-paths/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/en/movie-export",
+      "slug": "movie-export",
+      "name": "keynote-movie-export",
+      "title": "Movie export with recorded or automatic timing",
+      "description": "Choose the playback clock, slide range, resolution and frame rate for video output.",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Movie",
+        "Playback",
+        "Slideshow Recording",
+        "Self-Playing"
+      ],
+      "sources": [
+        {
+          "title": "Export to PowerPoint or another file format in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/export-to-powerpoint-or-another-file-format-tana0d19882a/mac"
+        },
+        {
+          "title": "Record Keynote presentations on Mac · Apple Support",
+          "url": "https://support.apple.com/en-au/guide/keynote/record-presentations-tan81813d552/mac"
+        },
+        {
+          "title": "Change the order and timing of builds in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/change-build-order-and-timing-tan3ad5f8d82/mac"
+        }
+      ],
+      "path": "skills/office/keynote/en/movie-export/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/en/movie-export/SKILL.md",
+      "webPath": "skills/office/keynote/en/movie-export/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/en/movie-export/",
+      "assets": [
+        "skills/office/keynote/en/movie-export/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/en/movie-trim-loop",
+      "slug": "movie-trim-loop",
+      "name": "keynote-movie-trim-loop",
+      "title": "Movie trim, poster frame and repeat modes",
+      "description": "Set a playback interval, choose a still frame and control start and repeat behavior.",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Edit Movie",
+        "Trim",
+        "Poster Frame",
+        "Loop Back and Forth"
+      ],
+      "sources": [
+        {
+          "title": "Edit video and audio in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/tan9c4a69ca6/mac"
+        },
+        {
+          "title": "Add video and audio in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/tan63d61519a/mac"
+        }
+      ],
+      "path": "skills/office/keynote/en/movie-trim-loop/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/en/movie-trim-loop/SKILL.md",
+      "webPath": "skills/office/keynote/en/movie-trim-loop/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/en/movie-trim-loop/",
+      "assets": [
+        "skills/office/keynote/en/movie-trim-loop/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/en/multi-presenter",
+      "slug": "multi-presenter",
+      "name": "keynote-multi-presenter",
+      "title": "Multi-presenter hosting and shared slide control",
+      "description": "Host a shared presentation and pass navigation control without transferring host settings.",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Play Multi-Presenter Slideshow",
+        "Start as Host",
+        "Driver",
+        "Control Slideshow"
+      ],
+      "sources": [
+        {
+          "title": "Play a slideshow with multiple presenters in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/play-a-slideshow-with-multiple-presenters-tan6bcce3310/mac"
+        },
+        {
+          "title": "Invite others to collaborate in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/invite-others-to-collaborate-tan9874ef245/15.4/mac/1.0"
+        }
+      ],
+      "path": "skills/office/keynote/en/multi-presenter/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/en/multi-presenter/SKILL.md",
+      "webPath": "skills/office/keynote/en/multi-presenter/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/en/multi-presenter/",
+      "assets": [
+        "skills/office/keynote/en/multi-presenter/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/en/object-list",
+      "slug": "object-list",
+      "name": "keynote-object-list",
+      "title": "Object List filters, search and stacking order",
+      "description": "Select obscured objects, isolate types and move layers within or between slides.",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Object List",
+        "Filter",
+        "Clear All",
+        "Lock"
+      ],
+      "sources": [
+        {
+          "title": "Move and edit objects using the object list in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/move-and-edit-objects-using-the-object-list-tanc5f5e5382/mac"
+        },
+        {
+          "title": "Keyboard shortcuts for Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/keyboard-shortcuts-tanfde4a3e6d/mac"
+        }
+      ],
+      "path": "skills/office/keynote/en/object-list/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/en/object-list/SKILL.md",
+      "webPath": "skills/office/keynote/en/object-list/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/en/object-list/",
+      "assets": [
+        "skills/office/keynote/en/object-list/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/en/outline-light-table",
+      "slug": "outline-light-table",
+      "name": "keynote-outline-light-table",
+      "title": "Outline editing, Light Table and skipped slides",
+      "description": "Restructure text and slide order while keeping alternate slides outside normal playback.",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Outline",
+        "Light Table",
+        "Skip Slide",
+        "Navigator"
+      ],
+      "sources": [
+        {
+          "title": "Change the working view in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/change-the-working-view-tanae4979928/mac"
+        },
+        {
+          "title": "Group or ungroup slides in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/group-or-ungroup-slides-tan98841ef85/mac"
+        },
+        {
+          "title": "Skip or unskip a slide in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/skip-or-unskip-a-slide-tan9cbb7c9fe/mac"
+        },
+        {
+          "title": "Keyboard shortcuts for Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/keyboard-shortcuts-tanfde4a3e6d/mac"
+        }
+      ],
+      "path": "skills/office/keynote/en/outline-light-table/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/en/outline-light-table/SKILL.md",
+      "webPath": "skills/office/keynote/en/outline-light-table/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/en/outline-light-table/",
+      "assets": [
+        "skills/office/keynote/en/outline-light-table/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/en/pdf-builds",
+      "slug": "pdf-builds",
+      "name": "keynote-pdf-builds",
+      "title": "PDF pages for builds, presenter notes and skipped slides",
+      "description": "Control which slide states and supporting text appear on static PDF pages.",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "PDF",
+        "Print each stage of builds",
+        "Include comments",
+        "Image Quality"
+      ],
+      "sources": [
+        {
+          "title": "Export to PowerPoint or another file format in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/export-to-powerpoint-or-another-file-format-tana0d19882a/mac"
+        },
+        {
+          "title": "Add and view presenter notes in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/add-and-view-presenter-notes-tand1a4ee7c/mac"
+        },
+        {
+          "title": "Skip or unskip a slide in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/skip-or-unskip-a-slide-tan9cbb7c9fe/mac"
+        }
+      ],
+      "path": "skills/office/keynote/en/pdf-builds/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/en/pdf-builds/SKILL.md",
+      "webPath": "skills/office/keynote/en/pdf-builds/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/en/pdf-builds/",
+      "assets": [
+        "skills/office/keynote/en/pdf-builds/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/en/pen-bezier",
+      "slug": "pen-bezier",
+      "name": "keynote-pen-bezier",
+      "title": "Draw with Pen and edit sharp, smooth and Bézier points",
+      "description": "Create open or closed paths and choose how each point controls adjacent segments.",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Draw with Pen",
+        "Make Editable",
+        "Bézier",
+        "Sharp Point"
+      ],
+      "sources": [
+        {
+          "title": "Draw a shape in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/draw-a-shape-tana1f067dfc/mac"
+        },
+        {
+          "title": "Add and edit a shape in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/add-and-edit-a-shape-tanbbe3614e0/mac"
+        },
+        {
+          "title": "Keyboard shortcuts for Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/keyboard-shortcuts-tanfde4a3e6d/mac"
+        }
+      ],
+      "path": "skills/office/keynote/en/pen-bezier/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/en/pen-bezier/SKILL.md",
+      "webPath": "skills/office/keynote/en/pen-bezier/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/en/pen-bezier/",
+      "assets": [
+        "skills/office/keynote/en/pen-bezier/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/en/placeholder-tags",
+      "slug": "placeholder-tags",
+      "name": "keynote-placeholder-tags",
+      "title": "Text, media and object placeholders with matching tags",
+      "description": "Route content between layouts by matching placeholder tags independently of the visible prompt.",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Define as Text Placeholder",
+        "Define as Media Placeholder",
+        "Tag",
+        "Object Placeholder"
+      ],
+      "sources": [
+        {
+          "title": "Add and edit slide layouts in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/add-and-edit-slide-layouts-tan7a2b69972/mac"
+        },
+        {
+          "title": "Keyboard shortcuts for Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/keyboard-shortcuts-tanfde4a3e6d/mac"
+        }
+      ],
+      "path": "skills/office/keynote/en/placeholder-tags/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/en/placeholder-tags/SKILL.md",
+      "webPath": "skills/office/keynote/en/placeholder-tags/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/en/placeholder-tags/",
+      "assets": [
+        "skills/office/keynote/en/placeholder-tags/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/en/playback-modes",
+      "slug": "playback-modes",
+      "name": "keynote-playback-modes",
+      "title": "Windowed and fullscreen playback shortcuts",
+      "description": "Separate audience and presenter windows and navigate builds without leaving playback.",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "In Window",
+        "In Fullscreen",
+        "Show Presenter Display in Window",
+        "Play"
+      ],
+      "sources": [
+        {
+          "title": "Play a Keynote presentation on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/tan72233051/mac"
+        },
+        {
+          "title": "Keyboard shortcuts for Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/keyboard-shortcuts-tanfde4a3e6d/mac"
+        }
+      ],
+      "path": "skills/office/keynote/en/playback-modes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/en/playback-modes/SKILL.md",
+      "webPath": "skills/office/keynote/en/playback-modes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/en/playback-modes/",
+      "assets": [
+        "skills/office/keynote/en/playback-modes/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/en/powerpoint-html",
+      "slug": "powerpoint-html",
+      "name": "keynote-powerpoint-html",
+      "title": "PowerPoint and HTML export for editing or browser playback",
+      "description": "Choose an editable slide file or browser output with builds and understand what survives conversion.",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "PowerPoint",
+        "pptx",
+        "HTML",
+        "index.html"
+      ],
+      "sources": [
+        {
+          "title": "Export to PowerPoint or another file format in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/export-to-powerpoint-or-another-file-format-tana0d19882a/mac"
+        },
+        {
+          "title": "Add 3D objects in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/add-3d-objects-tane2b2f4354/mac"
+        }
+      ],
+      "path": "skills/office/keynote/en/powerpoint-html/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/en/powerpoint-html/SKILL.md",
+      "webPath": "skills/office/keynote/en/powerpoint-html/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/en/powerpoint-html/",
+      "assets": [
+        "skills/office/keynote/en/powerpoint-html/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/en/presenter-display",
+      "slug": "presenter-display",
+      "name": "keynote-presenter-display",
+      "title": "Customize Presenter Display and swap screens",
+      "description": "Allocate current and next slides, notes and status indicators across displays.",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Display Configuration",
+        "Customize Presenter Display",
+        "Ready to Advance Indicator",
+        "Use Auto Layout"
+      ],
+      "sources": [
+        {
+          "title": "Play a presentation on a separate display in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/tana4da2681/16.0/mac/1.0"
+        },
+        {
+          "title": "Rehearse a Keynote presentation on your Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/rehearse-on-your-mac-tan1cb6ca7a3/16.0/mac/1.0"
+        },
+        {
+          "title": "Keyboard shortcuts for Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/keyboard-shortcuts-tanfde4a3e6d/mac"
+        }
+      ],
+      "path": "skills/office/keynote/en/presenter-display/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/en/presenter-display/SKILL.md",
+      "webPath": "skills/office/keynote/en/presenter-display/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/en/presenter-display/",
+      "assets": [
+        "skills/office/keynote/en/presenter-display/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/en/record-slideshow",
+      "slug": "record-slideshow",
+      "name": "keynote-record-slideshow",
+      "title": "Record Slideshow narration and replace a timed section",
+      "description": "Capture spoken audio and build timings, then resume recording from the playback slider.",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Record Slideshow",
+        "Start Recording",
+        "Clear Recording",
+        "Slideshow Recording"
+      ],
+      "sources": [
+        {
+          "title": "Record Keynote presentations on Mac · Apple Support",
+          "url": "https://support.apple.com/en-au/guide/keynote/record-presentations-tan81813d552/mac"
+        },
+        {
+          "title": "Export to PowerPoint or another file format in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/export-to-powerpoint-or-another-file-format-tana0d19882a/mac"
+        }
+      ],
+      "path": "skills/office/keynote/en/record-slideshow/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/en/record-slideshow/SKILL.md",
+      "webPath": "skills/office/keynote/en/record-slideshow/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/en/record-slideshow/",
+      "assets": [
+        "skills/office/keynote/en/record-slideshow/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/en/reduce-file-size",
+      "slug": "reduce-file-size",
+      "name": "keynote-reduce-file-size",
+      "title": "Reduce File Size, package storage and single files",
+      "description": "Reduce embedded media or change the document’s storage structure for large presentations.",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Reduce File Size",
+        "Reduce a Copy",
+        "Package",
+        "Single File"
+      ],
+      "sources": [
+        {
+          "title": "Reduce a presentation’s file size in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/tand16e52f8w/14.3/mac/1.0"
+        },
+        {
+          "title": "Save a large Keynote presentation as a package file on Mac · Apple Support",
+          "url": "https://support.apple.com/en-ca/guide/keynote/tanaa443947b/mac"
+        }
+      ],
+      "path": "skills/office/keynote/en/reduce-file-size/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/en/reduce-file-size/SKILL.md",
+      "webPath": "skills/office/keynote/en/reduce-file-size/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/en/reduce-file-size/",
+      "assets": [
+        "skills/office/keynote/en/reduce-file-size/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/en/rehearse-notes",
+      "slug": "rehearse-notes",
+      "name": "keynote-rehearse-notes",
+      "title": "Rehearse Slideshow with presenter notes and timed cues",
+      "description": "Practice builds on one screen, edit speaking notes and navigate to a cue by slide number.",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Rehearse Slideshow",
+        "Presenter Notes",
+        "Display Configuration"
+      ],
+      "sources": [
+        {
+          "title": "Add and view presenter notes in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/add-and-view-presenter-notes-tand1a4ee7c/mac"
+        },
+        {
+          "title": "Rehearse a Keynote presentation on your Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/rehearse-on-your-mac-tan1cb6ca7a3/16.0/mac/1.0"
+        },
+        {
+          "title": "Keyboard shortcuts for Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/keyboard-shortcuts-tanfde4a3e6d/mac"
+        }
+      ],
+      "path": "skills/office/keynote/en/rehearse-notes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/en/rehearse-notes/SKILL.md",
+      "webPath": "skills/office/keynote/en/rehearse-notes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/en/rehearse-notes/",
+      "assets": [
+        "skills/office/keynote/en/rehearse-notes/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/en/remove-background",
+      "slug": "remove-background",
+      "name": "keynote-remove-background",
+      "title": "Remove Background and Instant Alpha color selection",
+      "description": "Remove a contiguous color range, target disconnected regions or restore fine edges.",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Remove Background",
+        "Instant Alpha",
+        "Reset"
+      ],
+      "sources": [
+        {
+          "title": "Edit an image in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/edit-an-image-tan811faceea/mac"
+        }
+      ],
+      "path": "skills/office/keynote/en/remove-background/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/en/remove-background/SKILL.md",
+      "webPath": "skills/office/keynote/en/remove-background/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/en/remove-background/",
+      "assets": [
+        "skills/office/keynote/en/remove-background/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/en/self-playing",
+      "slug": "self-playing",
+      "name": "keynote-self-playing",
+      "title": "Self-playing slideshows and kiosk restart controls",
+      "description": "Set automatic build delays, idle return, looping and a Mac-specific exit password.",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Self-Playing",
+        "Loop slideshow",
+        "Restart show if idle",
+        "Slideshow Settings"
+      ],
+      "sources": [
+        {
+          "title": "Choose how to navigate your presentation on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/choose-how-to-navigate-your-presentation-tanaf84dabdd/mac"
+        },
+        {
+          "title": "Make a presentation advance automatically in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/make-a-presentation-advance-automatically-tane722d1655/mac"
+        },
+        {
+          "title": "Require a password to exit a presentation in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/tan77ae78c6f/mac"
+        }
+      ],
+      "path": "skills/office/keynote/en/self-playing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/en/self-playing/SKILL.md",
+      "webPath": "skills/office/keynote/en/self-playing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/en/self-playing/",
+      "assets": [
+        "skills/office/keynote/en/self-playing/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/en/shape-library",
+      "slug": "shape-library",
+      "name": "keynote-shape-library",
+      "title": "Break Apart SVG artwork and save to My Shapes",
+      "description": "Extract editable vector components and reuse closed outlines independently of their styling.",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Break Apart",
+        "SVG",
+        "Save to My Shapes",
+        "Delete Shape"
+      ],
+      "sources": [
+        {
+          "title": "Save a shape to the shapes library in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/save-a-shape-to-the-shapes-library-tan95e0af440/mac"
+        },
+        {
+          "title": "Combine or break apart shapes in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/combine-or-break-apart-shapes-tane80cfd59d/16.0/mac/1.0"
+        },
+        {
+          "title": "Use object styles in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/tanac67fc782/mac"
+        }
+      ],
+      "path": "skills/office/keynote/en/shape-library/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/en/shape-library/SKILL.md",
+      "webPath": "skills/office/keynote/en/shape-library/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/en/shape-library/",
+      "assets": [
+        "skills/office/keynote/en/shape-library/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/en/slide-layouts",
+      "slug": "slide-layouts",
+      "name": "keynote-slide-layouts",
+      "title": "Slide layout inheritance and local overrides",
+      "description": "Separate shared artwork from replaceable content and reset local formatting without losing slide text.",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Slide Layout",
+        "Allow layering",
+        "Reapply Layout to Slide"
+      ],
+      "sources": [
+        {
+          "title": "Add and edit slide layouts in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/add-and-edit-slide-layouts-tan7a2b69972/mac"
+        },
+        {
+          "title": "Apply a slide layout in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/apply-a-slide-layout-tan584189747/mac"
+        },
+        {
+          "title": "Keyboard shortcuts for Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/keyboard-shortcuts-tanfde4a3e6d/mac"
+        }
+      ],
+      "path": "skills/office/keynote/en/slide-layouts/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/en/slide-layouts/SKILL.md",
+      "webPath": "skills/office/keynote/en/slide-layouts/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/en/slide-layouts/",
+      "assets": [
+        "skills/office/keynote/en/slide-layouts/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/en/slide-links",
+      "slug": "slide-links",
+      "name": "keynote-slide-links",
+      "title": "Slide links and Links Only navigation",
+      "description": "Wire objects to relative or fixed destinations and keep a return path through branching slides.",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Add Link",
+        "Go to Slide",
+        "Links Only",
+        "Presentation Type"
+      ],
+      "sources": [
+        {
+          "title": "Add linked objects to make your presentation interactive in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/tanf84672be7/mac"
+        },
+        {
+          "title": "Link to a webpage, email, phone number, or slide in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/add-links-tande32a1b86/mac"
+        },
+        {
+          "title": "Choose how to navigate your presentation on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/choose-how-to-navigate-your-presentation-tanaf84dabdd/mac"
+        }
+      ],
+      "path": "skills/office/keynote/en/slide-links/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/en/slide-links/SKILL.md",
+      "webPath": "skills/office/keynote/en/slide-links/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/en/slide-links/",
+      "assets": [
+        "skills/office/keynote/en/slide-links/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/en/slide-size",
+      "slug": "slide-size",
+      "name": "keynote-slide-size",
+      "title": "Slide size, aspect ratio and background image scaling",
+      "description": "Set the canvas for the entire presentation and fit or crop background images on selected slides.",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Custom Slide Size",
+        "Image Fill",
+        "Scale to Fit",
+        "Scale to Fill"
+      ],
+      "sources": [
+        {
+          "title": "Change the slide size in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/change-the-slide-size-tan929f13a1f/mac"
+        },
+        {
+          "title": "Change a slide background in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/change-a-slide-background-tan52c1cf827/mac"
+        }
+      ],
+      "path": "skills/office/keynote/en/slide-size/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/en/slide-size/SKILL.md",
+      "webPath": "skills/office/keynote/en/slide-size/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/en/slide-size/",
+      "assets": [
+        "skills/office/keynote/en/slide-size/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/en/table-formulas",
+      "slug": "table-formulas",
+      "name": "keynote-table-formulas",
+      "title": "Table formulas and absolute cell references",
+      "description": "Build calculations from ranges, preserve selected coordinates and paste a result as a value.",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Formula Editor",
+        "Preserve Row",
+        "Preserve Column",
+        "Function Browser"
+      ],
+      "sources": [
+        {
+          "title": "Calculate values using data in table cells in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/calculate-values-using-data-in-table-cells-tanfb0588a84/16.0/mac/1.0"
+        },
+        {
+          "title": "Keyboard shortcuts for Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/keyboard-shortcuts-tanfde4a3e6d/mac"
+        }
+      ],
+      "path": "skills/office/keynote/en/table-formulas/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/en/table-formulas/SKILL.md",
+      "webPath": "skills/office/keynote/en/table-formulas/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/en/table-formulas/",
+      "assets": [
+        "skills/office/keynote/en/table-formulas/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/en/text-styles",
+      "slug": "text-styles",
+      "name": "keynote-text-styles",
+      "title": "Paragraph and character styles, overrides and shortcuts",
+      "description": "Define styles at two text levels, update shared definitions and assign function keys.",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Paragraph Styles",
+        "Character Styles",
+        "Update",
+        "Shortcut"
+      ],
+      "sources": [
+        {
+          "title": "Create, rename, or delete paragraph styles in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/tan0c11b82ea/mac"
+        },
+        {
+          "title": "Update or revert a paragraph style in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/update-or-revert-a-paragraph-style-tan649555295/mac"
+        },
+        {
+          "title": "Create and use character styles in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/create-and-use-character-styles-tan7aaef6765/15.4/mac/1.0"
+        },
+        {
+          "title": "Use a keyboard shortcut to apply a style in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/use-a-keyboard-shortcut-to-apply-a-style-tan2328cae32/15.4/mac/1.0"
+        }
+      ],
+      "path": "skills/office/keynote/en/text-styles/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/en/text-styles/SKILL.md",
+      "webPath": "skills/office/keynote/en/text-styles/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/en/text-styles/",
+      "assets": [
+        "skills/office/keynote/en/text-styles/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/en/text-table-builds",
+      "slug": "text-table-builds",
+      "name": "keynote-text-table-builds",
+      "title": "Text and table delivery by paragraph, bullet group or row",
+      "description": "Divide a single text box or table into separately timed reveals and exits.",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Delivery",
+        "By Bullet Group",
+        "Build from",
+        "Build Order"
+      ],
+      "sources": [
+        {
+          "title": "Animate objects onto and off a slide in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/animate-objects-onto-and-off-a-slide-tan72234bb6/mac"
+        },
+        {
+          "title": "Change the order and timing of builds in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/change-build-order-and-timing-tan3ad5f8d82/mac"
+        }
+      ],
+      "path": "skills/office/keynote/en/text-table-builds/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/en/text-table-builds/SKILL.md",
+      "webPath": "skills/office/keynote/en/text-table-builds/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/en/text-table-builds/",
+      "assets": [
+        "skills/office/keynote/en/text-table-builds/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/en/transparent-prores",
+      "slug": "transparent-prores",
+      "name": "keynote-transparent-prores",
+      "title": "Transparent movie export with Apple ProRes 4444",
+      "description": "Preserve the alpha channel of animated objects for compositing over other footage.",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Apple ProRes 4444",
+        "No Fill",
+        "Advanced Options",
+        "Alpha"
+      ],
+      "sources": [
+        {
+          "title": "Export to PowerPoint or another file format in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/export-to-powerpoint-or-another-file-format-tana0d19882a/mac"
+        },
+        {
+          "title": "Change a slide background in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/change-a-slide-background-tan52c1cf827/mac"
+        },
+        {
+          "title": "Reduce a presentation’s file size in Keynote on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/keynote/tand16e52f8w/14.3/mac/1.0"
+        },
+        {
+          "title": "Creating Animated Video Overlays With Keynote · MacMost",
+          "url": "https://macmost.com/creating-animated-video-overlays-with-keynote.html"
+        }
+      ],
+      "path": "skills/office/keynote/en/transparent-prores/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/en/transparent-prores/SKILL.md",
+      "webPath": "skills/office/keynote/en/transparent-prores/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/en/transparent-prores/",
+      "assets": [
+        "skills/office/keynote/en/transparent-prores/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/zh-CN/action-builds",
+      "slug": "action-builds",
+      "name": "keynote-action-builds",
+      "title": "同一对象的构件出现、动作与构件消失",
+      "description": "在同一页内安排对象入场、同步变换及退场。",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "构件出现",
+        "动作",
+        "构件消失",
+        "添加动作"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 上的 Keynote 讲演中使对象以动画方式移到幻灯片上或移出幻灯片 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tan72234bb6/mac"
+        },
+        {
+          "title": "在 Mac 上的 Keynote 讲演中对幻灯片上的对象进行动画处理 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tanf96d92cb6/mac"
+        },
+        {
+          "title": "在 Mac 上的 Keynote 讲演中更改构件的顺序和时序 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tan3ad5f8d82/mac"
+        },
+        {
+          "title": "教你5步快速制作移动动效 · 优设",
+          "url": "https://www.uisdc.com/sketch-keynote-design-animation"
+        }
+      ],
+      "path": "skills/office/keynote/zh-CN/action-builds/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/zh-CN/action-builds/SKILL.md",
+      "webPath": "skills/office/keynote/zh-CN/action-builds/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/zh-CN/action-builds/",
+      "assets": [
+        "skills/office/keynote/zh-CN/action-builds/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/zh-CN/align-distribute",
+      "slug": "align-distribute",
+      "name": "keynote-align-distribute",
+      "title": "对齐、分布与按坐标定位",
+      "description": "确定对齐基准边、均分间距或精确指定左上角位置。",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "排列",
+        "位置",
+        "对齐",
+        "分布"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 上的 Keynote 讲演中放置和对齐对象 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tanb46504b79/mac"
+        },
+        {
+          "title": "Mac 上 Keynote 讲演的键盘快捷键 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tanfde4a3e6d/16.0/mac/1.0"
+        }
+      ],
+      "path": "skills/office/keynote/zh-CN/align-distribute/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/zh-CN/align-distribute/SKILL.md",
+      "webPath": "skills/office/keynote/zh-CN/align-distribute/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/zh-CN/align-distribute/",
+      "assets": [
+        "skills/office/keynote/zh-CN/align-distribute/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/zh-CN/alignment-guides",
+      "slug": "alignment-guides",
+      "name": "keynote-alignment-guides",
+      "title": "对齐参考线、标尺与母版参考线",
+      "description": "拖移时吸附对象，为单页保留参考线，或在同一布局的多个页面复用对齐基准。",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "对齐参考线",
+        "标尺",
+        "母版参考线",
+        "幻灯片布局"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 上的 Keynote 讲演中使用对齐参考线 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tan738df74cb/14.0/mac/1.0"
+        },
+        {
+          "title": "在 Mac 上的 Keynote 讲演中使用标尺 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tan39158adbe/mac"
+        },
+        {
+          "title": "在 Mac 上的 Keynote 讲演中添加和编辑幻灯片布局 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/add-and-edit-slide-layouts-tan7a2b69972/mac"
+        },
+        {
+          "title": "Mac 上 Keynote 讲演的键盘快捷键 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tanfde4a3e6d/16.0/mac/1.0"
+        },
+        {
+          "title": "Alignment guides on all slides · MacMost Q&A",
+          "url": "https://macmost.com/forum/how-to-i-add-alignment-guides-to-all-slides.html"
+        }
+      ],
+      "path": "skills/office/keynote/zh-CN/alignment-guides/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/zh-CN/alignment-guides/SKILL.md",
+      "webPath": "skills/office/keynote/zh-CN/alignment-guides/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/zh-CN/alignment-guides/",
+      "assets": [
+        "skills/office/keynote/zh-CN/alignment-guides/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/zh-CN/animated-gif",
+      "slug": "animated-gif",
+      "name": "keynote-animated-gif",
+      "title": "动画 GIF 的帧速率、页码范围与透明背景",
+      "description": "将所选页面导出为无声动画，为原本需要点按的步骤设置自动推进时间。",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "动画 GIF",
+        "帧速率",
+        "自动前进",
+        "无填充"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 上的 Keynote 讲演中创建动画 GIF · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tan30ff1f63c/14.4/mac/1.0"
+        },
+        {
+          "title": "在 Mac 上的 Keynote 讲演中更改幻灯片背景 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tan52c1cf827/mac"
+        }
+      ],
+      "path": "skills/office/keynote/zh-CN/animated-gif/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/zh-CN/animated-gif/SKILL.md",
+      "webPath": "skills/office/keynote/zh-CN/animated-gif/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/zh-CN/animated-gif/",
+      "assets": [
+        "skills/office/keynote/zh-CN/animated-gif/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/zh-CN/boolean-shapes",
+      "slug": "boolean-shapes",
+      "name": "keynote-boolean-shapes",
+      "title": "形状布尔运算的混合、交叉、减少与排除",
+      "description": "根据重叠区域及堆叠顺序合并形状、取交集或切割轮廓。",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "混合",
+        "交叉",
+        "减少",
+        "排除",
+        "合并",
+        "交集",
+        "减去"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 上的 Keynote 讲演中合并或拆分形状 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tane80cfd59d/16.0/mac/1.0"
+        },
+        {
+          "title": "Mac 上 Keynote 讲演的键盘快捷键 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tanfde4a3e6d/16.0/mac/1.0"
+        }
+      ],
+      "path": "skills/office/keynote/zh-CN/boolean-shapes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/zh-CN/boolean-shapes/SKILL.md",
+      "webPath": "skills/office/keynote/zh-CN/boolean-shapes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/zh-CN/boolean-shapes/",
+      "assets": [
+        "skills/office/keynote/zh-CN/boolean-shapes/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/zh-CN/build-order",
+      "slug": "build-order",
+      "name": "keynote-build-order",
+      "title": "构件顺序的时序、分组与延迟",
+      "description": "让效果由点按、过渡、上一构件的开始或结束触发。",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "构件顺序",
+        "与构件一起",
+        "在构件之后",
+        "延迟"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 上的 Keynote 讲演中更改构件的顺序和时序 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tan3ad5f8d82/mac"
+        },
+        {
+          "title": "在 Mac 上的 Keynote 讲演中对幻灯片上的对象进行动画处理 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tanf96d92cb6/mac"
+        }
+      ],
+      "path": "skills/office/keynote/zh-CN/build-order/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/zh-CN/build-order/SKILL.md",
+      "webPath": "skills/office/keynote/zh-CN/build-order/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/zh-CN/build-order/",
+      "assets": [
+        "skills/office/keynote/zh-CN/build-order/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/zh-CN/cell-formats",
+      "slug": "cell-formats",
+      "name": "keynote-cell-formats",
+      "title": "自定义单元格格式、符号与数字规则",
+      "description": "组合固定文字与数字或日期符号，保留文本标识符的原貌。",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "数据格式",
+        "创建自定义格式",
+        "数字",
+        "日期与时间"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 上的 Keynote 讲演中创建自定义单元格格式 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tana0c3cad0e/16.0/mac/1.0"
+        },
+        {
+          "title": "在 Mac 上的 Keynote 讲演中有条件地高亮标记单元格 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tan7919debab/mac"
+        }
+      ],
+      "path": "skills/office/keynote/zh-CN/cell-formats/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/zh-CN/cell-formats/SKILL.md",
+      "webPath": "skills/office/keynote/zh-CN/cell-formats/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/zh-CN/cell-formats/",
+      "assets": [
+        "skills/office/keynote/zh-CN/cell-formats/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/zh-CN/chart-builds",
+      "slug": "chart-builds",
+      "name": "keynote-chart-builds",
+      "title": "二维与三维图表按序列或类别播放构件",
+      "description": "选择数据分组方式，控制图表各组成部分出现的顺序。",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "二维图表",
+        "三维图表",
+        "播放方式",
+        "构件顺序"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 上的 Keynote 讲演中添加或删除图表 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tan1a8924264/16.0/mac/1.0"
+        },
+        {
+          "title": "在 Mac 上的 Keynote 讲演中移动图表、调整图表大小以及旋转图表 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tan2769aa2ba/mac"
+        },
+        {
+          "title": "在 Mac 上的 Keynote 讲演中使对象以动画方式移到幻灯片上或移出幻灯片 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tan72234bb6/mac"
+        },
+        {
+          "title": "在 Mac 上的 Keynote 讲演中更改构件的顺序和时序 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tan3ad5f8d82/mac"
+        }
+      ],
+      "path": "skills/office/keynote/zh-CN/chart-builds/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/zh-CN/chart-builds/SKILL.md",
+      "webPath": "skills/office/keynote/zh-CN/chart-builds/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/zh-CN/chart-builds/",
+      "assets": [
+        "skills/office/keynote/zh-CN/chart-builds/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/zh-CN/chart-data",
+      "slug": "chart-data",
+      "name": "keynote-chart-data",
+      "title": "图表数据方向、散点坐标与气泡大小",
+      "description": "按行或按列绘制序列，区分共享 X 值与独立坐标。",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "编辑图表数据",
+        "共享 X 值",
+        "散点图",
+        "气泡图"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 上的 Keynote 讲演中添加或删除图表 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tan1a8924264/16.0/mac/1.0"
+        },
+        {
+          "title": "在 Mac 上的 Keynote 讲演中修改图表数据 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tand1d449c87/mac"
+        },
+        {
+          "title": "在 Mac 上的 Keynote 讲演中移动图表、调整图表大小以及旋转图表 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tan2769aa2ba/mac"
+        }
+      ],
+      "path": "skills/office/keynote/zh-CN/chart-data/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/zh-CN/chart-data/SKILL.md",
+      "webPath": "skills/office/keynote/zh-CN/chart-data/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/zh-CN/chart-data/",
+      "assets": [
+        "skills/office/keynote/zh-CN/chart-data/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/zh-CN/chart-markings",
+      "slug": "chart-markings",
+      "name": "keynote-chart-markings",
+      "title": "图表参照线、误差线与趋势线",
+      "description": "用基准线比较数据，按序列标出误差并拟合趋势。",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "参照线",
+        "参考线",
+        "误差线",
+        "趋势线",
+        "自动适合"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 上的 Keynote 讲演中添加图例、网格线和其他标记 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tan0b74aa833/16.0/mac/1.0"
+        },
+        {
+          "title": "在 Mac 上的 Keynote 讲演中添加或删除图表 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tan1a8924264/16.0/mac/1.0"
+        }
+      ],
+      "path": "skills/office/keynote/zh-CN/chart-markings/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/zh-CN/chart-markings/SKILL.md",
+      "webPath": "skills/office/keynote/zh-CN/chart-markings/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/zh-CN/chart-markings/",
+      "assets": [
+        "skills/office/keynote/zh-CN/chart-markings/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/zh-CN/collaboration",
+      "slug": "collaboration",
+      "name": "keynote-collaboration",
+      "title": "共享演示文稿的访问与编辑权限",
+      "description": "分别设置链接访问范围、编辑权限和邀请其他协作者的权限。",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "共享链接",
+        "权限",
+        "仅查看",
+        "管理共享演示文稿"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 上的 Keynote 讲演中邀请他人协作 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tan9874ef245/mac"
+        },
+        {
+          "title": "在 Mac 上的 Keynote 讲演中更改共享演示文稿的设置 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tan7147820db/14.4/mac/1.0"
+        }
+      ],
+      "path": "skills/office/keynote/zh-CN/collaboration/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/zh-CN/collaboration/SKILL.md",
+      "webPath": "skills/office/keynote/zh-CN/collaboration/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/zh-CN/collaboration/",
+      "assets": [
+        "skills/office/keynote/zh-CN/collaboration/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/zh-CN/conditional-highlighting",
+      "slug": "conditional-highlighting",
+      "name": "keynote-conditional-highlighting",
+      "title": "条件高亮标记、规则优先级与单元格比较",
+      "description": "用动态阈值比较数据，在多个表格单元格之间合并规则。",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "条件高亮标记",
+        "单元格引用",
+        "自定义样式",
+        "合并规则"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 上的 Keynote 讲演中有条件地高亮标记单元格 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tan7919debab/mac"
+        },
+        {
+          "title": "在 Mac 上的 Keynote 讲演中使用表格单元格中的数据计算值 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tanfb0588a84/15.4/mac/1.0"
+        }
+      ],
+      "path": "skills/office/keynote/zh-CN/conditional-highlighting/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/zh-CN/conditional-highlighting/SKILL.md",
+      "webPath": "skills/office/keynote/zh-CN/conditional-highlighting/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/zh-CN/conditional-highlighting/",
+      "assets": [
+        "skills/office/keynote/zh-CN/conditional-highlighting/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/zh-CN/connection-lines",
+      "slug": "connection-lines",
+      "name": "keynote-connection-lines",
+      "title": "连接线走向与端点偏移",
+      "description": "让对象移动时保持连接，分别调整走线和箭头样式。",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "连接",
+        "曲线",
+        "直角",
+        "偏移",
+        "端点"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 上的 Keynote 讲演中添加线条和箭头 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/add-lines-and-arrows-tan411206157/mac"
+        },
+        {
+          "title": "在 Mac 上的 Keynote 讲演中使用对象样式 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tanac67fc782/mac"
+        }
+      ],
+      "path": "skills/office/keynote/zh-CN/connection-lines/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/zh-CN/connection-lines/SKILL.md",
+      "webPath": "skills/office/keynote/zh-CN/connection-lines/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/zh-CN/connection-lines/",
+      "assets": [
+        "skills/office/keynote/zh-CN/connection-lines/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/zh-CN/copy-paste-style",
+      "slug": "copy-paste-style",
+      "name": "keynote-copy-paste-style",
+      "title": "拷贝样式、粘贴样式与对象样式复用",
+      "description": "根据选择范围传递格式，或在格式边栏保存可复用的样式。",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "拷贝样式",
+        "粘贴样式",
+        "仅应用形状样式",
+        "重新定义所选部分的样式"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 上的 Keynote 讲演中使用对象样式 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tanac67fc782/mac"
+        },
+        {
+          "title": "Mac 上 Keynote 讲演的键盘快捷键 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tanfde4a3e6d/16.0/mac/1.0"
+        }
+      ],
+      "path": "skills/office/keynote/zh-CN/copy-paste-style/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/zh-CN/copy-paste-style/SKILL.md",
+      "webPath": "skills/office/keynote/zh-CN/copy-paste-style/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/zh-CN/copy-paste-style/",
+      "assets": [
+        "skills/office/keynote/zh-CN/copy-paste-style/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/zh-CN/custom-themes",
+      "slug": "custom-themes",
+      "name": "keynote-custom-themes",
+      "title": "保存主题、安装 .kth 文件与切换主题",
+      "description": "将编辑过的幻灯片布局存为主题，控制更换主题时保留哪些样式。",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "保存主题",
+        "我的主题",
+        "更改主题",
+        "kth"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 上创建和管理 Keynote 讲演主题 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tanb343cb739/mac"
+        },
+        {
+          "title": "在 Mac 上更改 Keynote 讲演主题 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/change-a-theme-tan20c95bae6/16.0/mac/1.0"
+        },
+        {
+          "title": "在 Mac 上的 Keynote 讲演中添加和编辑幻灯片布局 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/add-and-edit-slide-layouts-tan7a2b69972/mac"
+        }
+      ],
+      "path": "skills/office/keynote/zh-CN/custom-themes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/zh-CN/custom-themes/SKILL.md",
+      "webPath": "skills/office/keynote/zh-CN/custom-themes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/zh-CN/custom-themes/",
+      "assets": [
+        "skills/office/keynote/zh-CN/custom-themes/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/zh-CN/dynamic-backgrounds",
+      "slug": "dynamic-backgrounds",
+      "name": "keynote-dynamic-backgrounds",
+      "title": "跨幻灯片连续播放动态背景",
+      "description": "调整背景动画与色标混合，让切换幻灯片时的动态效果保持连贯。",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "动态",
+        "预览动画",
+        "颜色",
+        "神奇移动"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 上的 Keynote 讲演中更改幻灯片背景 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tan52c1cf827/mac"
+        },
+        {
+          "title": "在 Mac 上 Keynote 讲演中的幻灯片之间添加过渡 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tanff5ae749e/16.0/mac/1.0"
+        }
+      ],
+      "path": "skills/office/keynote/zh-CN/dynamic-backgrounds/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/zh-CN/dynamic-backgrounds/SKILL.md",
+      "webPath": "skills/office/keynote/zh-CN/dynamic-backgrounds/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/zh-CN/dynamic-backgrounds/",
+      "assets": [
+        "skills/office/keynote/zh-CN/dynamic-backgrounds/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/zh-CN/equations",
+      "slug": "equations",
+      "name": "keynote-equations",
+      "title": "行内与浮动的 LaTeX、MathML 方程",
+      "description": "插入可修改源码的数学表达式，切换随文排版与自由定位。",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "方程",
+        "公式",
+        "LaTeX",
+        "MathML",
+        "行内"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 上的 Keynote 讲演中添加数学方程 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tan72a69d01f/mac"
+        },
+        {
+          "title": "Mac 上 Keynote 讲演的键盘快捷键 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tanfde4a3e6d/16.0/mac/1.0"
+        }
+      ],
+      "path": "skills/office/keynote/zh-CN/equations/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/zh-CN/equations/SKILL.md",
+      "webPath": "skills/office/keynote/zh-CN/equations/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/zh-CN/equations/",
+      "assets": [
+        "skills/office/keynote/zh-CN/equations/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/zh-CN/group-lock",
+      "slug": "group-lock",
+      "name": "keynote-group-lock",
+      "title": "成组、锁定与变换支点",
+      "description": "将多个对象作为整体，绕中心或对侧控制柄变换，并管理堆叠顺序。",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "成组",
+        "取消成组",
+        "锁定",
+        "旋转"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 上的 Keynote 讲演中给对象分层、分组以及锁定对象 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tan003ee8980/mac"
+        },
+        {
+          "title": "在 Mac 上的 Keynote 讲演中调整对象大小、旋转以及翻转对象 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tanc0606ae81/mac"
+        },
+        {
+          "title": "Mac 上 Keynote 讲演的键盘快捷键 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tanfde4a3e6d/16.0/mac/1.0"
+        }
+      ],
+      "path": "skills/office/keynote/zh-CN/group-lock/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/zh-CN/group-lock/SKILL.md",
+      "webPath": "skills/office/keynote/zh-CN/group-lock/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/zh-CN/group-lock/",
+      "assets": [
+        "skills/office/keynote/zh-CN/group-lock/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/zh-CN/image-gallery",
+      "slug": "image-gallery",
+      "name": "keynote-image-gallery",
+      "title": "图像画廊取景、顺序与过渡",
+      "description": "在同一幻灯片对象中依次显示可单独取景的图像。",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "图像画廊",
+        "画廊",
+        "动作",
+        "更改"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 上的 Keynote 讲演中添加图像画廊 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tance60e4739/mac"
+        },
+        {
+          "title": "在 Mac 上的 Keynote 讲演中对幻灯片上的对象进行动画处理 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tanf96d92cb6/mac"
+        }
+      ],
+      "path": "skills/office/keynote/zh-CN/image-gallery/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/zh-CN/image-gallery/SKILL.md",
+      "webPath": "skills/office/keynote/zh-CN/image-gallery/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/zh-CN/image-gallery/",
+      "assets": [
+        "skills/office/keynote/zh-CN/image-gallery/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/zh-CN/image-masks",
+      "slug": "image-masks",
+      "name": "keynote-image-masks",
+      "title": "编辑遮罩、用形状进行遮罩与自绘轮廓",
+      "description": "分别调整可见区域和底层图像，保留画框外的图像内容。",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "编辑遮罩",
+        "用形状进行遮罩",
+        "用形状遮罩",
+        "使用所选进行遮罩"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 上的 Keynote 讲演中编辑图像 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tan811faceea/mac"
+        },
+        {
+          "title": "Mac 上 Keynote 讲演的键盘快捷键 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tanfde4a3e6d/16.0/mac/1.0"
+        }
+      ],
+      "path": "skills/office/keynote/zh-CN/image-masks/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/zh-CN/image-masks/SKILL.md",
+      "webPath": "skills/office/keynote/zh-CN/image-masks/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/zh-CN/image-masks/",
+      "assets": [
+        "skills/office/keynote/zh-CN/image-masks/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/zh-CN/interactive-charts",
+      "slug": "interactive-charts",
+      "name": "keynote-interactive-charts",
+      "title": "交互式图表数据集与神奇图表构件",
+      "description": "用滑块、按钮或动画构件切换图表数据集。",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "交互式图表",
+        "仅按钮",
+        "神奇图表",
+        "过渡之后"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 上的 Keynote 讲演中添加或删除图表 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tan1a8924264/16.0/mac/1.0"
+        },
+        {
+          "title": "在 Mac 上的 Keynote 讲演中修改图表数据 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tand1d449c87/mac"
+        },
+        {
+          "title": "在 Mac 上的 Keynote 讲演中更改构件的顺序和时序 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tan3ad5f8d82/mac"
+        }
+      ],
+      "path": "skills/office/keynote/zh-CN/interactive-charts/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/zh-CN/interactive-charts/SKILL.md",
+      "webPath": "skills/office/keynote/zh-CN/interactive-charts/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/zh-CN/interactive-charts/",
+      "assets": [
+        "skills/office/keynote/zh-CN/interactive-charts/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/zh-CN/keynote-remote",
+      "slug": "keynote-remote",
+      "name": "keynote-keynote-remote",
+      "title": "配对 Keynote 遥控并控制放映",
+      "description": "将 iPhone 或 iPad 连接到 Mac，切换遥控布局并管理配对状态。",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Keynote 遥控",
+        "启用",
+        "连接",
+        "取消连接"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 上的 Keynote 讲演中使用遥控器控制演示文稿 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tan85f5c958c/mac"
+        },
+        {
+          "title": "在 Mac 上播放 Keynote 演示文稿 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tan72233051/16.0/mac/1.0"
+        }
+      ],
+      "path": "skills/office/keynote/zh-CN/keynote-remote/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/zh-CN/keynote-remote/SKILL.md",
+      "webPath": "skills/office/keynote/zh-CN/keynote-remote/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/zh-CN/keynote-remote/",
+      "assets": [
+        "skills/office/keynote/zh-CN/keynote-remote/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/zh-CN/live-video",
+      "slug": "live-video",
+      "name": "keynote-live-video",
+      "title": "实时视频来源、遮罩与摄像头控制",
+      "description": "将摄像头或设备画面放入幻灯片，放映时控制实时来源。",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "实时视频",
+        "来源",
+        "遮罩",
+        "实时摄像头"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 上的 Keynote 讲演中添加实时视频 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tan6a7b90433/15.1/mac/1.0"
+        }
+      ],
+      "path": "skills/office/keynote/zh-CN/live-video/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/zh-CN/live-video/SKILL.md",
+      "webPath": "skills/office/keynote/zh-CN/live-video/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/zh-CN/live-video/",
+      "assets": [
+        "skills/office/keynote/zh-CN/live-video/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/zh-CN/magic-move",
+      "slug": "magic-move",
+      "name": "keynote-magic-move",
+      "title": "神奇移动的匹配、加速与不匹配对象",
+      "description": "配对相邻幻灯片上的对象，指定文本按整框、单词或字符移动。",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "神奇移动",
+        "匹配",
+        "加速",
+        "使不匹配的对象渐变"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 上 Keynote 讲演中的幻灯片之间添加过渡 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tanff5ae749e/16.0/mac/1.0"
+        },
+        {
+          "title": "教你用Keynote快速制作高保真交互原型 · 优设",
+          "url": "https://www.uisdc.com/keynote-fidelity-interactive-prototypes"
+        }
+      ],
+      "path": "skills/office/keynote/zh-CN/magic-move/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/zh-CN/magic-move/SKILL.md",
+      "webPath": "skills/office/keynote/zh-CN/magic-move/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/zh-CN/magic-move/",
+      "assets": [
+        "skills/office/keynote/zh-CN/magic-move/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/zh-CN/media-across-slides",
+      "slug": "media-across-slides",
+      "name": "keynote-media-across-slides",
+      "title": "跨幻灯片播放与文稿声音轨道",
+      "description": "让片段跨连续页面播放，或为整份演示文稿设置播放列表。",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "跨幻灯片播放影片",
+        "跨幻灯片播放音频",
+        "声音轨道",
+        "循环"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 上的 Keynote 讲演中编辑视频和音频 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tan9c4a69ca6/16.0/mac/1.0"
+        },
+        {
+          "title": "在 Mac 上的 Keynote 讲演中添加视频和音频 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tan63d61519a/16.0/mac/1.0"
+        }
+      ],
+      "path": "skills/office/keynote/zh-CN/media-across-slides/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/zh-CN/media-across-slides/SKILL.md",
+      "webPath": "skills/office/keynote/zh-CN/media-across-slides/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/zh-CN/media-across-slides/",
+      "assets": [
+        "skills/office/keynote/zh-CN/media-across-slides/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/zh-CN/media-optimization",
+      "slug": "media-optimization",
+      "name": "keynote-media-optimization",
+      "title": "ProRes、HEVC 与 HEIC 的导入优化设置",
+      "description": "控制新导入媒体的自动转换，区分导入优化与已有媒体的压缩。",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "添加媒体",
+        "为较旧设备优化媒体",
+        "HEVC",
+        "HEIC",
+        "ProRes"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 上的 Keynote 演示文稿中设定影片和图像格式 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tan12af068f9/mac"
+        },
+        {
+          "title": "在 Mac 上的 Keynote 讲演中缩小演示文稿文件大小 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tand16e52f8w/16.0/mac/1.0"
+        }
+      ],
+      "path": "skills/office/keynote/zh-CN/media-optimization/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/zh-CN/media-optimization/SKILL.md",
+      "webPath": "skills/office/keynote/zh-CN/media-optimization/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/zh-CN/media-optimization/",
+      "assets": [
+        "skills/office/keynote/zh-CN/media-optimization/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/zh-CN/model-rotation",
+      "slug": "model-rotation",
+      "name": "keynote-model-rotation",
+      "title": "USDZ 三维旋转与嵌入式动画",
+      "description": "精确设置模型方向，播放内嵌动画，或在两页间过渡到新姿态。",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "USDZ",
+        "3D 旋转",
+        "在幻灯片放映中播放",
+        "神奇移动"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 上的 Keynote 讲演中添加 3D 对象 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tane2b2f4354/mac"
+        },
+        {
+          "title": "在 Mac 上 Keynote 讲演中的幻灯片之间添加过渡 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tanff5ae749e/16.0/mac/1.0"
+        }
+      ],
+      "path": "skills/office/keynote/zh-CN/model-rotation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/zh-CN/model-rotation/SKILL.md",
+      "webPath": "skills/office/keynote/zh-CN/model-rotation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/zh-CN/model-rotation/",
+      "assets": [
+        "skills/office/keynote/zh-CN/model-rotation/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/zh-CN/motion-paths",
+      "slug": "motion-paths",
+      "name": "keynote-motion-paths",
+      "title": "移动动作、运动路径曲线与朝向",
+      "description": "调整起止位置、弯曲运动路径，并让对象随切线方向转动。",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "移动",
+        "运动路径",
+        "对齐到路径",
+        "缩放"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 上的 Keynote 讲演中对幻灯片上的对象进行动画处理 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tanf96d92cb6/mac"
+        },
+        {
+          "title": "在 Mac 上的 Keynote 讲演中更改构件的顺序和时序 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tan3ad5f8d82/mac"
+        }
+      ],
+      "path": "skills/office/keynote/zh-CN/motion-paths/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/zh-CN/motion-paths/SKILL.md",
+      "webPath": "skills/office/keynote/zh-CN/motion-paths/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/zh-CN/motion-paths/",
+      "assets": [
+        "skills/office/keynote/zh-CN/motion-paths/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/zh-CN/movie-export",
+      "slug": "movie-export",
+      "name": "keynote-movie-export",
+      "title": "用录制时序或自动间隔导出影片",
+      "description": "设置影片的播放时序、幻灯片范围、分辨率和帧速率。",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "影片",
+        "播放",
+        "幻灯片放映录制",
+        "自行播放"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 上的 Keynote 讲演中导出为 PowerPoint 或其他文件格式 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/export-to-powerpoint-or-another-file-format-tana0d19882a/mac"
+        },
+        {
+          "title": "在 Mac 上录制 Keynote 演示文稿 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tan81813d552/16.0/mac/1.0"
+        },
+        {
+          "title": "在 Mac 上的 Keynote 讲演中更改构件的顺序和时序 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tan3ad5f8d82/mac"
+        }
+      ],
+      "path": "skills/office/keynote/zh-CN/movie-export/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/zh-CN/movie-export/SKILL.md",
+      "webPath": "skills/office/keynote/zh-CN/movie-export/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/zh-CN/movie-export/",
+      "assets": [
+        "skills/office/keynote/zh-CN/movie-export/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/zh-CN/movie-trim-loop",
+      "slug": "movie-trim-loop",
+      "name": "keynote-movie-trim-loop",
+      "title": "影片修剪、标记帧与重复方式",
+      "description": "设定播放区间和静止画面，控制启动与循环方式。",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "编辑影片",
+        "修剪",
+        "标记帧",
+        "前后循环"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 上的 Keynote 讲演中编辑视频和音频 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tan9c4a69ca6/16.0/mac/1.0"
+        },
+        {
+          "title": "在 Mac 上的 Keynote 讲演中添加视频和音频 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tan63d61519a/16.0/mac/1.0"
+        }
+      ],
+      "path": "skills/office/keynote/zh-CN/movie-trim-loop/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/zh-CN/movie-trim-loop/SKILL.md",
+      "webPath": "skills/office/keynote/zh-CN/movie-trim-loop/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/zh-CN/movie-trim-loop/",
+      "assets": [
+        "skills/office/keynote/zh-CN/movie-trim-loop/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/zh-CN/multi-presenter",
+      "slug": "multi-presenter",
+      "name": "keynote-multi-presenter",
+      "title": "多演讲者放映的主持与控制权共享",
+      "description": "主持共享演示文稿的放映，让其他演讲者翻页并保留主持权限。",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "播放多演讲者幻灯片放映",
+        "以主持人身份开始",
+        "驱动器",
+        "控制幻灯片放映"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 上的 Keynote 讲演中与多名演讲者一起播放幻灯片放映 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tan6bcce3310/15.2/mac/1.0"
+        },
+        {
+          "title": "在 Mac 上的 Keynote 讲演中邀请他人协作 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tan9874ef245/mac"
+        }
+      ],
+      "path": "skills/office/keynote/zh-CN/multi-presenter/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/zh-CN/multi-presenter/SKILL.md",
+      "webPath": "skills/office/keynote/zh-CN/multi-presenter/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/zh-CN/multi-presenter/",
+      "assets": [
+        "skills/office/keynote/zh-CN/multi-presenter/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/zh-CN/object-list",
+      "slug": "object-list",
+      "name": "keynote-object-list",
+      "title": "对象列表过滤、搜索与堆叠顺序",
+      "description": "选择被遮挡的对象，按类型筛选，在同页或跨页调整图层。",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "对象列表",
+        "过滤",
+        "全部清除",
+        "锁定"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 上的 Keynote 讲演中使用对象列表移动和编辑对象 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tanc5f5e5382/mac"
+        },
+        {
+          "title": "Mac 上 Keynote 讲演的键盘快捷键 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tanfde4a3e6d/16.0/mac/1.0"
+        }
+      ],
+      "path": "skills/office/keynote/zh-CN/object-list/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/zh-CN/object-list/SKILL.md",
+      "webPath": "skills/office/keynote/zh-CN/object-list/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/zh-CN/object-list/",
+      "assets": [
+        "skills/office/keynote/zh-CN/object-list/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/zh-CN/outline-light-table",
+      "slug": "outline-light-table",
+      "name": "keynote-outline-light-table",
+      "title": "大纲编辑、看片台与跳过幻灯片",
+      "description": "调整文本层级和幻灯片顺序，让备用页面退出正常放映序列。",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "大纲",
+        "看片台",
+        "跳过幻灯片",
+        "导航器"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 上的 Keynote 讲演中更改工作视图 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tanae4979928/16.0/mac/1.0"
+        },
+        {
+          "title": "在 Mac 上的 Keynote 讲演中成组或取消成组幻灯片 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tan98841ef85/mac"
+        },
+        {
+          "title": "在 Mac 上的 Keynote 讲演中跳过或取消跳过幻灯片 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/skip-or-unskip-a-slide-tan9cbb7c9fe/mac"
+        },
+        {
+          "title": "Mac 上 Keynote 讲演的键盘快捷键 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tanfde4a3e6d/16.0/mac/1.0"
+        }
+      ],
+      "path": "skills/office/keynote/zh-CN/outline-light-table/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/zh-CN/outline-light-table/SKILL.md",
+      "webPath": "skills/office/keynote/zh-CN/outline-light-table/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/zh-CN/outline-light-table/",
+      "assets": [
+        "skills/office/keynote/zh-CN/outline-light-table/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/zh-CN/pdf-builds",
+      "slug": "pdf-builds",
+      "name": "keynote-pdf-builds",
+      "title": "按构件阶段、演讲者注释与跳过页导出 PDF",
+      "description": "指定静态 PDF 中呈现的构件阶段、附加文字和页面范围。",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "PDF",
+        "打印构件的每个阶段",
+        "包括批注",
+        "图像质量"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 上的 Keynote 讲演中导出为 PowerPoint 或其他文件格式 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/export-to-powerpoint-or-another-file-format-tana0d19882a/mac"
+        },
+        {
+          "title": "在 Mac 上的 Keynote 讲演中添加并查看演讲者注释 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/add-and-view-presenter-notes-tand1a4ee7c/mac"
+        },
+        {
+          "title": "在 Mac 上的 Keynote 讲演中跳过或取消跳过幻灯片 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/skip-or-unskip-a-slide-tan9cbb7c9fe/mac"
+        }
+      ],
+      "path": "skills/office/keynote/zh-CN/pdf-builds/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/zh-CN/pdf-builds/SKILL.md",
+      "webPath": "skills/office/keynote/zh-CN/pdf-builds/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/zh-CN/pdf-builds/",
+      "assets": [
+        "skills/office/keynote/zh-CN/pdf-builds/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/zh-CN/pen-bezier",
+      "slug": "pen-bezier",
+      "name": "keynote-pen-bezier",
+      "title": "用笔绘制并编辑尖角点、平滑点与贝塞尔点",
+      "description": "绘制开放或闭合路径，控制各节点两侧的线段与曲率。",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "用笔绘制",
+        "使可以编辑",
+        "变为可编辑",
+        "贝塞尔曲线"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 上的 Keynote 讲演中绘制形状 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tana1f067dfc/16.0/mac/1.0"
+        },
+        {
+          "title": "在 Mac 上的 Keynote 讲演中添加和编辑形状 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tanbbe3614e0/mac"
+        },
+        {
+          "title": "Mac 上 Keynote 讲演的键盘快捷键 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tanfde4a3e6d/16.0/mac/1.0"
+        }
+      ],
+      "path": "skills/office/keynote/zh-CN/pen-bezier/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/zh-CN/pen-bezier/SKILL.md",
+      "webPath": "skills/office/keynote/zh-CN/pen-bezier/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/zh-CN/pen-bezier/",
+      "assets": [
+        "skills/office/keynote/zh-CN/pen-bezier/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/zh-CN/placeholder-tags",
+      "slug": "placeholder-tags",
+      "name": "keynote-placeholder-tags",
+      "title": "文本、媒体与对象占位符的标记匹配",
+      "description": "用相同标记在布局间转移内容，单独设置占位符的提示文字。",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "定义为文本占位符",
+        "定义为媒体占位符",
+        "标记",
+        "对象占位符"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 上的 Keynote 讲演中添加和编辑幻灯片布局 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/add-and-edit-slide-layouts-tan7a2b69972/mac"
+        },
+        {
+          "title": "Mac 上 Keynote 讲演的键盘快捷键 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tanfde4a3e6d/16.0/mac/1.0"
+        }
+      ],
+      "path": "skills/office/keynote/zh-CN/placeholder-tags/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/zh-CN/placeholder-tags/SKILL.md",
+      "webPath": "skills/office/keynote/zh-CN/placeholder-tags/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/zh-CN/placeholder-tags/",
+      "assets": [
+        "skills/office/keynote/zh-CN/placeholder-tags/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/zh-CN/playback-modes",
+      "slug": "playback-modes",
+      "name": "keynote-playback-modes",
+      "title": "窗口与全屏幕播放快捷键",
+      "description": "分离观众与演讲者窗口，在播放期间跳转页面或略过动画。",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "在窗口中",
+        "在全屏幕中",
+        "在窗口中显示演讲者显示",
+        "播放"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 上播放 Keynote 演示文稿 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tan72233051/16.0/mac/1.0"
+        },
+        {
+          "title": "Mac 上 Keynote 讲演的键盘快捷键 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tanfde4a3e6d/16.0/mac/1.0"
+        }
+      ],
+      "path": "skills/office/keynote/zh-CN/playback-modes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/zh-CN/playback-modes/SKILL.md",
+      "webPath": "skills/office/keynote/zh-CN/playback-modes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/zh-CN/playback-modes/",
+      "assets": [
+        "skills/office/keynote/zh-CN/playback-modes/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/zh-CN/powerpoint-html",
+      "slug": "powerpoint-html",
+      "name": "keynote-powerpoint-html",
+      "title": "导出 PowerPoint 供编辑或导出 HTML 供浏览器播放",
+      "description": "选择可编辑的幻灯片文件或保留构件的网页输出，区分转换后可用的内容。",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "PowerPoint",
+        "pptx",
+        "HTML",
+        "index.html"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 上的 Keynote 讲演中导出为 PowerPoint 或其他文件格式 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/export-to-powerpoint-or-another-file-format-tana0d19882a/mac"
+        },
+        {
+          "title": "在 Mac 上的 Keynote 讲演中添加 3D 对象 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tane2b2f4354/mac"
+        }
+      ],
+      "path": "skills/office/keynote/zh-CN/powerpoint-html/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/zh-CN/powerpoint-html/SKILL.md",
+      "webPath": "skills/office/keynote/zh-CN/powerpoint-html/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/zh-CN/powerpoint-html/",
+      "assets": [
+        "skills/office/keynote/zh-CN/powerpoint-html/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/zh-CN/presenter-display",
+      "slug": "presenter-display",
+      "name": "keynote-presenter-display",
+      "title": "自定义演讲者显示与交换屏幕",
+      "description": "在多个屏幕上分配当前页、下一页、演讲者注释与状态指示器。",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "显示配置",
+        "自定义演讲者显示",
+        "可执行下一步的指示器",
+        "使用自动布局"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 上用 Keynote 讲演在单独的显示器上播放演示文稿 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tana4da2681/14.0/mac/1.0"
+        },
+        {
+          "title": "在 Mac 上预演 Keynote 演示文稿 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tan1cb6ca7a3/mac"
+        },
+        {
+          "title": "Mac 上 Keynote 讲演的键盘快捷键 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tanfde4a3e6d/16.0/mac/1.0"
+        }
+      ],
+      "path": "skills/office/keynote/zh-CN/presenter-display/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/zh-CN/presenter-display/SKILL.md",
+      "webPath": "skills/office/keynote/zh-CN/presenter-display/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/zh-CN/presenter-display/",
+      "assets": [
+        "skills/office/keynote/zh-CN/presenter-display/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/zh-CN/record-slideshow",
+      "slug": "record-slideshow",
+      "name": "keynote-record-slideshow",
+      "title": "录制幻灯片放映旁白与定点重录",
+      "description": "记录旁白与构件时序，通过播放滑块指定重新录制的起点。",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "录制幻灯片放映",
+        "开始录制",
+        "清除录制的内容",
+        "幻灯片放映录制"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 上录制 Keynote 演示文稿 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tan81813d552/16.0/mac/1.0"
+        },
+        {
+          "title": "在 Mac 上的 Keynote 讲演中导出为 PowerPoint 或其他文件格式 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/export-to-powerpoint-or-another-file-format-tana0d19882a/mac"
+        }
+      ],
+      "path": "skills/office/keynote/zh-CN/record-slideshow/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/zh-CN/record-slideshow/SKILL.md",
+      "webPath": "skills/office/keynote/zh-CN/record-slideshow/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/zh-CN/record-slideshow/",
+      "assets": [
+        "skills/office/keynote/zh-CN/record-slideshow/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/zh-CN/reduce-file-size",
+      "slug": "reduce-file-size",
+      "name": "keynote-reduce-file-size",
+      "title": "缩小文件大小、软件包与单个文件",
+      "description": "按需精简内嵌媒体，或更改大型演示文稿的存储结构。",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "缩小文件大小",
+        "减小文件大小",
+        "缩小副本",
+        "软件包",
+        "单个文件"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 上的 Keynote 讲演中缩小演示文稿文件大小 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tand16e52f8w/16.0/mac/1.0"
+        },
+        {
+          "title": "在 Mac 上将大 Keynote 演示文稿保存为软件包文件 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/save-a-large-presentation-as-a-package-file-tanaa443947b/mac"
+        }
+      ],
+      "path": "skills/office/keynote/zh-CN/reduce-file-size/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/zh-CN/reduce-file-size/SKILL.md",
+      "webPath": "skills/office/keynote/zh-CN/reduce-file-size/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/zh-CN/reduce-file-size/",
+      "assets": [
+        "skills/office/keynote/zh-CN/reduce-file-size/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/zh-CN/rehearse-notes",
+      "slug": "rehearse-notes",
+      "name": "keynote-rehearse-notes",
+      "title": "配合演讲者注释与计时预演幻灯片放映",
+      "description": "在单屏上排练构件、编辑讲稿并按页码跳到指定节点。",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "预演幻灯片放映",
+        "演讲者注释",
+        "显示配置"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 上的 Keynote 讲演中添加并查看演讲者注释 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/add-and-view-presenter-notes-tand1a4ee7c/mac"
+        },
+        {
+          "title": "在 Mac 上预演 Keynote 演示文稿 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tan1cb6ca7a3/mac"
+        },
+        {
+          "title": "Mac 上 Keynote 讲演的键盘快捷键 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tanfde4a3e6d/16.0/mac/1.0"
+        }
+      ],
+      "path": "skills/office/keynote/zh-CN/rehearse-notes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/zh-CN/rehearse-notes/SKILL.md",
+      "webPath": "skills/office/keynote/zh-CN/rehearse-notes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/zh-CN/rehearse-notes/",
+      "assets": [
+        "skills/office/keynote/zh-CN/rehearse-notes/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/zh-CN/remove-background",
+      "slug": "remove-background",
+      "name": "keynote-remove-background",
+      "title": "移除背景与即时 Alpha 颜色选取",
+      "description": "按相近颜色清除连续区域或分散色块，再局部恢复边缘。",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "移除背景",
+        "即时 Alpha",
+        "还原"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 上的 Keynote 讲演中编辑图像 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tan811faceea/mac"
+        }
+      ],
+      "path": "skills/office/keynote/zh-CN/remove-background/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/zh-CN/remove-background/SKILL.md",
+      "webPath": "skills/office/keynote/zh-CN/remove-background/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/zh-CN/remove-background/",
+      "assets": [
+        "skills/office/keynote/zh-CN/remove-background/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/zh-CN/self-playing",
+      "slug": "self-playing",
+      "name": "keynote-self-playing",
+      "title": "自行播放与展台闲置重启",
+      "description": "设置自动构件延迟、闲置返回、循环放映与本机退出密码。",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "自行播放",
+        "循环幻灯片放映",
+        "重新开始播放",
+        "幻灯片放映设置"
+      ],
+      "sources": [
+        {
+          "title": "选取在 Mac 上导览演示文稿的方式 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/choose-how-to-navigate-your-presentation-tanaf84dabdd/mac"
+        },
+        {
+          "title": "在 Mac 上的 Keynote 讲演中让演示文稿自动前进 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tane722d1655/16.0/mac/1.0"
+        },
+        {
+          "title": "在 Mac 上的 Keynote 讲演中需要密码才能退出演示文稿 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/require-a-password-to-exit-a-presentation-tan77ae78c6f/15.4/mac/1.0"
+        }
+      ],
+      "path": "skills/office/keynote/zh-CN/self-playing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/zh-CN/self-playing/SKILL.md",
+      "webPath": "skills/office/keynote/zh-CN/self-playing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/zh-CN/self-playing/",
+      "assets": [
+        "skills/office/keynote/zh-CN/self-playing/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/zh-CN/shape-library",
+      "slug": "shape-library",
+      "name": "keynote-shape-library",
+      "title": "拆分 SVG 图像与保存到我的形状",
+      "description": "提取可编辑的矢量部件，将闭合轮廓和外观样式分开复用。",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "拆分",
+        "SVG",
+        "保存到我的形状",
+        "删除形状"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 上的 Keynote 讲演中将形状保存到形状库 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/save-a-shape-to-the-shapes-library-tan95e0af440/16.0/mac/1.0"
+        },
+        {
+          "title": "在 Mac 上的 Keynote 讲演中合并或拆分形状 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tane80cfd59d/16.0/mac/1.0"
+        },
+        {
+          "title": "在 Mac 上的 Keynote 讲演中使用对象样式 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tanac67fc782/mac"
+        }
+      ],
+      "path": "skills/office/keynote/zh-CN/shape-library/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/zh-CN/shape-library/SKILL.md",
+      "webPath": "skills/office/keynote/zh-CN/shape-library/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/zh-CN/shape-library/",
+      "assets": [
+        "skills/office/keynote/zh-CN/shape-library/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/zh-CN/slide-layouts",
+      "slug": "slide-layouts",
+      "name": "keynote-slide-layouts",
+      "title": "幻灯片布局的继承与局部修改",
+      "description": "区分共用图形与可替换内容，保留幻灯片文字并还原局部格式。",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "幻灯片布局",
+        "允许分层",
+        "将布局重新应用到幻灯片"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 上的 Keynote 讲演中添加和编辑幻灯片布局 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/add-and-edit-slide-layouts-tan7a2b69972/mac"
+        },
+        {
+          "title": "在 Mac 上的 Keynote 讲演中应用幻灯片布局 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tan584189747/16.0/mac/1.0"
+        },
+        {
+          "title": "Mac 上 Keynote 讲演的键盘快捷键 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tanfde4a3e6d/16.0/mac/1.0"
+        }
+      ],
+      "path": "skills/office/keynote/zh-CN/slide-layouts/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/zh-CN/slide-layouts/SKILL.md",
+      "webPath": "skills/office/keynote/zh-CN/slide-layouts/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/zh-CN/slide-layouts/",
+      "assets": [
+        "skills/office/keynote/zh-CN/slide-layouts/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/zh-CN/slide-links",
+      "slug": "slide-links",
+      "name": "keynote-slide-links",
+      "title": "幻灯片链接与仅链接导览",
+      "description": "将对象链接到相邻页或指定页，为分支页面保留返回路径。",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "添加链接",
+        "前往幻灯片",
+        "仅链接",
+        "演示文稿类型"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 上的 Keynote 讲演中，添加带链接的对象来制作交互式演示文稿 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tanf84672be7/15.4/mac/1.0"
+        },
+        {
+          "title": "在 Mac 上的 Keynote 讲演中链接到网页、电子邮件、电话号码或幻灯片 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/add-links-tande32a1b86/mac"
+        },
+        {
+          "title": "选取在 Mac 上导览演示文稿的方式 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/choose-how-to-navigate-your-presentation-tanaf84dabdd/mac"
+        }
+      ],
+      "path": "skills/office/keynote/zh-CN/slide-links/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/zh-CN/slide-links/SKILL.md",
+      "webPath": "skills/office/keynote/zh-CN/slide-links/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/zh-CN/slide-links/",
+      "assets": [
+        "skills/office/keynote/zh-CN/slide-links/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/zh-CN/slide-size",
+      "slug": "slide-size",
+      "name": "keynote-slide-size",
+      "title": "幻灯片大小、宽高比与背景图像缩放",
+      "description": "设置整份演示文稿的画布比例，分别控制所选幻灯片背景图的缩放和裁切。",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "自定义幻灯片大小",
+        "图像填充",
+        "缩放以适合",
+        "缩放以填充"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 上的 Keynote 讲演中更改幻灯片大小 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/change-the-slide-size-tan929f13a1f/mac"
+        },
+        {
+          "title": "在 Mac 上的 Keynote 讲演中更改幻灯片背景 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tan52c1cf827/mac"
+        }
+      ],
+      "path": "skills/office/keynote/zh-CN/slide-size/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/zh-CN/slide-size/SKILL.md",
+      "webPath": "skills/office/keynote/zh-CN/slide-size/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/zh-CN/slide-size/",
+      "assets": [
+        "skills/office/keynote/zh-CN/slide-size/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/zh-CN/table-formulas",
+      "slug": "table-formulas",
+      "name": "keynote-table-formulas",
+      "title": "表格公式与绝对单元格引用",
+      "description": "用范围计算，固定行列引用，或仅粘贴计算结果。",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "公式编辑器",
+        "保留行",
+        "保留列",
+        "函数浏览器"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 上的 Keynote 讲演中使用表格单元格中的数据计算值 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tanfb0588a84/15.4/mac/1.0"
+        },
+        {
+          "title": "Mac 上 Keynote 讲演的键盘快捷键 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tanfde4a3e6d/16.0/mac/1.0"
+        }
+      ],
+      "path": "skills/office/keynote/zh-CN/table-formulas/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/zh-CN/table-formulas/SKILL.md",
+      "webPath": "skills/office/keynote/zh-CN/table-formulas/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/zh-CN/table-formulas/",
+      "assets": [
+        "skills/office/keynote/zh-CN/table-formulas/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/zh-CN/text-styles",
+      "slug": "text-styles",
+      "name": "keynote-text-styles",
+      "title": "段落与字符样式、局部覆盖和快捷键",
+      "description": "分层定义文字样式，更新共用格式并分配功能键。",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "段落样式",
+        "字符样式",
+        "更新",
+        "快捷键"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 上的 Keynote 讲演中创建、重新命名或删除段落样式 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tan0c11b82ea/15.2/mac/1.0"
+        },
+        {
+          "title": "在 Mac 上的 Keynote 讲演中更新或复原段落样式 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tan649555295/mac"
+        },
+        {
+          "title": "在 Mac 上的 Keynote 讲演中创建和使用字符样式 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tan7aaef6765/16.0/mac/1.0"
+        },
+        {
+          "title": "在 Mac 上的 Keynote 讲演中使用键盘快捷键应用样式 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tan2328cae32/mac"
+        }
+      ],
+      "path": "skills/office/keynote/zh-CN/text-styles/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/zh-CN/text-styles/SKILL.md",
+      "webPath": "skills/office/keynote/zh-CN/text-styles/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/zh-CN/text-styles/",
+      "assets": [
+        "skills/office/keynote/zh-CN/text-styles/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/zh-CN/text-table-builds",
+      "slug": "text-table-builds",
+      "name": "keynote-text-table-builds",
+      "title": "按段落、项目符号组或表格行播放构件",
+      "description": "将一个文本框或表格拆成可单独计时的出现或消失步骤。",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "播放方式",
+        "按项目符号成组",
+        "构件顺序",
+        "段落"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 上的 Keynote 讲演中使对象以动画方式移到幻灯片上或移出幻灯片 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tan72234bb6/mac"
+        },
+        {
+          "title": "在 Mac 上的 Keynote 讲演中更改构件的顺序和时序 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tan3ad5f8d82/mac"
+        }
+      ],
+      "path": "skills/office/keynote/zh-CN/text-table-builds/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/zh-CN/text-table-builds/SKILL.md",
+      "webPath": "skills/office/keynote/zh-CN/text-table-builds/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/zh-CN/text-table-builds/",
+      "assets": [
+        "skills/office/keynote/zh-CN/text-table-builds/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "keynote/zh-CN/transparent-prores",
+      "slug": "transparent-prores",
+      "name": "keynote-transparent-prores",
+      "title": "用 Apple ProRes 4444 导出透明背景影片",
+      "description": "为动画对象保留 Alpha 通道，便于叠加到其他视频画面上。",
+      "app": "keynote",
+      "appName": "Apple Keynote",
+      "appVersion": "15+",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Apple ProRes 4444",
+        "无填充",
+        "高级选项",
+        "Alpha 通道"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 上的 Keynote 讲演中导出为 PowerPoint 或其他文件格式 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/export-to-powerpoint-or-another-file-format-tana0d19882a/mac"
+        },
+        {
+          "title": "在 Mac 上的 Keynote 讲演中更改幻灯片背景 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tan52c1cf827/mac"
+        },
+        {
+          "title": "在 Mac 上的 Keynote 讲演中缩小演示文稿文件大小 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/keynote/tand16e52f8w/16.0/mac/1.0"
+        },
+        {
+          "title": "Creating Animated Video Overlays With Keynote · MacMost",
+          "url": "https://macmost.com/creating-animated-video-overlays-with-keynote.html"
+        }
+      ],
+      "path": "skills/office/keynote/zh-CN/transparent-prores/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/keynote/zh-CN/transparent-prores/SKILL.md",
+      "webPath": "skills/office/keynote/zh-CN/transparent-prores/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/keynote/zh-CN/transparent-prores/",
+      "assets": [
+        "skills/office/keynote/zh-CN/transparent-prores/assets/diagram.svg"
       ],
       "imageCount": 1
     },

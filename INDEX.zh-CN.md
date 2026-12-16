@@ -879,6 +879,61 @@
 - **[模拟运算表：单变量与双变量敏感性分析](./skills/office/excel/zh-CN/what-if-data-tables/SKILL.md)** — 区分行输入与列输入，指定模型变量和输出公式，生成敏感性矩阵。
 - **[WORKDAY.INTL 与 NETWORKDAYS.INTL：自定义工作日历](./skills/office/excel/zh-CN/workday-custom-calendar/SKILL.md)** — 用七位掩码自定义周末，排除节假日，用实际工作日清单处理调休补班。
 
+### [Apple Keynote](./skills/office/keynote/zh-CN/INDEX.md)
+
+- **[同一对象的构件出现、动作与构件消失](./skills/office/keynote/zh-CN/action-builds/SKILL.md)** — 在同一页内安排对象入场、同步变换及退场。
+- **[对齐、分布与按坐标定位](./skills/office/keynote/zh-CN/align-distribute/SKILL.md)** — 确定对齐基准边、均分间距或精确指定左上角位置。
+- **[对齐参考线、标尺与母版参考线](./skills/office/keynote/zh-CN/alignment-guides/SKILL.md)** — 拖移时吸附对象，为单页保留参考线，或在同一布局的多个页面复用对齐基准。
+- **[动画 GIF 的帧速率、页码范围与透明背景](./skills/office/keynote/zh-CN/animated-gif/SKILL.md)** — 将所选页面导出为无声动画，为原本需要点按的步骤设置自动推进时间。
+- **[形状布尔运算的混合、交叉、减少与排除](./skills/office/keynote/zh-CN/boolean-shapes/SKILL.md)** — 根据重叠区域及堆叠顺序合并形状、取交集或切割轮廓。
+- **[构件顺序的时序、分组与延迟](./skills/office/keynote/zh-CN/build-order/SKILL.md)** — 让效果由点按、过渡、上一构件的开始或结束触发。
+- **[自定义单元格格式、符号与数字规则](./skills/office/keynote/zh-CN/cell-formats/SKILL.md)** — 组合固定文字与数字或日期符号，保留文本标识符的原貌。
+- **[二维与三维图表按序列或类别播放构件](./skills/office/keynote/zh-CN/chart-builds/SKILL.md)** — 选择数据分组方式，控制图表各组成部分出现的顺序。
+- **[图表数据方向、散点坐标与气泡大小](./skills/office/keynote/zh-CN/chart-data/SKILL.md)** — 按行或按列绘制序列，区分共享 X 值与独立坐标。
+- **[图表参照线、误差线与趋势线](./skills/office/keynote/zh-CN/chart-markings/SKILL.md)** — 用基准线比较数据，按序列标出误差并拟合趋势。
+- **[共享演示文稿的访问与编辑权限](./skills/office/keynote/zh-CN/collaboration/SKILL.md)** — 分别设置链接访问范围、编辑权限和邀请其他协作者的权限。
+- **[条件高亮标记、规则优先级与单元格比较](./skills/office/keynote/zh-CN/conditional-highlighting/SKILL.md)** — 用动态阈值比较数据，在多个表格单元格之间合并规则。
+- **[连接线走向与端点偏移](./skills/office/keynote/zh-CN/connection-lines/SKILL.md)** — 让对象移动时保持连接，分别调整走线和箭头样式。
+- **[拷贝样式、粘贴样式与对象样式复用](./skills/office/keynote/zh-CN/copy-paste-style/SKILL.md)** — 根据选择范围传递格式，或在格式边栏保存可复用的样式。
+- **[保存主题、安装 .kth 文件与切换主题](./skills/office/keynote/zh-CN/custom-themes/SKILL.md)** — 将编辑过的幻灯片布局存为主题，控制更换主题时保留哪些样式。
+- **[跨幻灯片连续播放动态背景](./skills/office/keynote/zh-CN/dynamic-backgrounds/SKILL.md)** — 调整背景动画与色标混合，让切换幻灯片时的动态效果保持连贯。
+- **[行内与浮动的 LaTeX、MathML 方程](./skills/office/keynote/zh-CN/equations/SKILL.md)** — 插入可修改源码的数学表达式，切换随文排版与自由定位。
+- **[成组、锁定与变换支点](./skills/office/keynote/zh-CN/group-lock/SKILL.md)** — 将多个对象作为整体，绕中心或对侧控制柄变换，并管理堆叠顺序。
+- **[图像画廊取景、顺序与过渡](./skills/office/keynote/zh-CN/image-gallery/SKILL.md)** — 在同一幻灯片对象中依次显示可单独取景的图像。
+- **[编辑遮罩、用形状进行遮罩与自绘轮廓](./skills/office/keynote/zh-CN/image-masks/SKILL.md)** — 分别调整可见区域和底层图像，保留画框外的图像内容。
+- **[交互式图表数据集与神奇图表构件](./skills/office/keynote/zh-CN/interactive-charts/SKILL.md)** — 用滑块、按钮或动画构件切换图表数据集。
+- **[配对 Keynote 遥控并控制放映](./skills/office/keynote/zh-CN/keynote-remote/SKILL.md)** — 将 iPhone 或 iPad 连接到 Mac，切换遥控布局并管理配对状态。
+- **[实时视频来源、遮罩与摄像头控制](./skills/office/keynote/zh-CN/live-video/SKILL.md)** — 将摄像头或设备画面放入幻灯片，放映时控制实时来源。
+- **[神奇移动的匹配、加速与不匹配对象](./skills/office/keynote/zh-CN/magic-move/SKILL.md)** — 配对相邻幻灯片上的对象，指定文本按整框、单词或字符移动。
+- **[跨幻灯片播放与文稿声音轨道](./skills/office/keynote/zh-CN/media-across-slides/SKILL.md)** — 让片段跨连续页面播放，或为整份演示文稿设置播放列表。
+- **[ProRes、HEVC 与 HEIC 的导入优化设置](./skills/office/keynote/zh-CN/media-optimization/SKILL.md)** — 控制新导入媒体的自动转换，区分导入优化与已有媒体的压缩。
+- **[USDZ 三维旋转与嵌入式动画](./skills/office/keynote/zh-CN/model-rotation/SKILL.md)** — 精确设置模型方向，播放内嵌动画，或在两页间过渡到新姿态。
+- **[移动动作、运动路径曲线与朝向](./skills/office/keynote/zh-CN/motion-paths/SKILL.md)** — 调整起止位置、弯曲运动路径，并让对象随切线方向转动。
+- **[用录制时序或自动间隔导出影片](./skills/office/keynote/zh-CN/movie-export/SKILL.md)** — 设置影片的播放时序、幻灯片范围、分辨率和帧速率。
+- **[影片修剪、标记帧与重复方式](./skills/office/keynote/zh-CN/movie-trim-loop/SKILL.md)** — 设定播放区间和静止画面，控制启动与循环方式。
+- **[多演讲者放映的主持与控制权共享](./skills/office/keynote/zh-CN/multi-presenter/SKILL.md)** — 主持共享演示文稿的放映，让其他演讲者翻页并保留主持权限。
+- **[对象列表过滤、搜索与堆叠顺序](./skills/office/keynote/zh-CN/object-list/SKILL.md)** — 选择被遮挡的对象，按类型筛选，在同页或跨页调整图层。
+- **[大纲编辑、看片台与跳过幻灯片](./skills/office/keynote/zh-CN/outline-light-table/SKILL.md)** — 调整文本层级和幻灯片顺序，让备用页面退出正常放映序列。
+- **[按构件阶段、演讲者注释与跳过页导出 PDF](./skills/office/keynote/zh-CN/pdf-builds/SKILL.md)** — 指定静态 PDF 中呈现的构件阶段、附加文字和页面范围。
+- **[用笔绘制并编辑尖角点、平滑点与贝塞尔点](./skills/office/keynote/zh-CN/pen-bezier/SKILL.md)** — 绘制开放或闭合路径，控制各节点两侧的线段与曲率。
+- **[文本、媒体与对象占位符的标记匹配](./skills/office/keynote/zh-CN/placeholder-tags/SKILL.md)** — 用相同标记在布局间转移内容，单独设置占位符的提示文字。
+- **[窗口与全屏幕播放快捷键](./skills/office/keynote/zh-CN/playback-modes/SKILL.md)** — 分离观众与演讲者窗口，在播放期间跳转页面或略过动画。
+- **[导出 PowerPoint 供编辑或导出 HTML 供浏览器播放](./skills/office/keynote/zh-CN/powerpoint-html/SKILL.md)** — 选择可编辑的幻灯片文件或保留构件的网页输出，区分转换后可用的内容。
+- **[自定义演讲者显示与交换屏幕](./skills/office/keynote/zh-CN/presenter-display/SKILL.md)** — 在多个屏幕上分配当前页、下一页、演讲者注释与状态指示器。
+- **[录制幻灯片放映旁白与定点重录](./skills/office/keynote/zh-CN/record-slideshow/SKILL.md)** — 记录旁白与构件时序，通过播放滑块指定重新录制的起点。
+- **[缩小文件大小、软件包与单个文件](./skills/office/keynote/zh-CN/reduce-file-size/SKILL.md)** — 按需精简内嵌媒体，或更改大型演示文稿的存储结构。
+- **[配合演讲者注释与计时预演幻灯片放映](./skills/office/keynote/zh-CN/rehearse-notes/SKILL.md)** — 在单屏上排练构件、编辑讲稿并按页码跳到指定节点。
+- **[移除背景与即时 Alpha 颜色选取](./skills/office/keynote/zh-CN/remove-background/SKILL.md)** — 按相近颜色清除连续区域或分散色块，再局部恢复边缘。
+- **[自行播放与展台闲置重启](./skills/office/keynote/zh-CN/self-playing/SKILL.md)** — 设置自动构件延迟、闲置返回、循环放映与本机退出密码。
+- **[拆分 SVG 图像与保存到我的形状](./skills/office/keynote/zh-CN/shape-library/SKILL.md)** — 提取可编辑的矢量部件，将闭合轮廓和外观样式分开复用。
+- **[幻灯片布局的继承与局部修改](./skills/office/keynote/zh-CN/slide-layouts/SKILL.md)** — 区分共用图形与可替换内容，保留幻灯片文字并还原局部格式。
+- **[幻灯片链接与仅链接导览](./skills/office/keynote/zh-CN/slide-links/SKILL.md)** — 将对象链接到相邻页或指定页，为分支页面保留返回路径。
+- **[幻灯片大小、宽高比与背景图像缩放](./skills/office/keynote/zh-CN/slide-size/SKILL.md)** — 设置整份演示文稿的画布比例，分别控制所选幻灯片背景图的缩放和裁切。
+- **[表格公式与绝对单元格引用](./skills/office/keynote/zh-CN/table-formulas/SKILL.md)** — 用范围计算，固定行列引用，或仅粘贴计算结果。
+- **[段落与字符样式、局部覆盖和快捷键](./skills/office/keynote/zh-CN/text-styles/SKILL.md)** — 分层定义文字样式，更新共用格式并分配功能键。
+- **[按段落、项目符号组或表格行播放构件](./skills/office/keynote/zh-CN/text-table-builds/SKILL.md)** — 将一个文本框或表格拆成可单独计时的出现或消失步骤。
+- **[用 Apple ProRes 4444 导出透明背景影片](./skills/office/keynote/zh-CN/transparent-prores/SKILL.md)** — 为动画对象保留 Alpha 通道，便于叠加到其他视频画面上。
+
 ### [Microsoft PowerPoint](./skills/office/powerpoint/zh-CN/INDEX.md)
 
 - **[辅助功能检查器、阅读顺序与替换文字](./skills/office/powerpoint/zh-CN/accessibility-order/SKILL.md)** — 设置辅助技术朗读页面、装饰形状及信息图形的顺序和内容。
