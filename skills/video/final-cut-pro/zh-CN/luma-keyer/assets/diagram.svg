@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" role="img" aria-labelledby="title desc" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<title id="title">亮度 → 不透明度</title>
+<desc id="desc">硬阈值 · 柔和过渡</desc>
+<defs><linearGradient id="gray"><stop offset="0.000" stop-color="#0c1625"/><stop offset="1.000" stop-color="#f1f6ff"/></linearGradient></defs>
+<rect x="0" y="0" width="960" height="360" rx="18" fill="#101b2b" stroke="none" stroke-width="2" opacity="1"/>
+<path d="M34 54l7 -27h6l-7 27Z" fill="#62e3c4" stroke="#62e3c4" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none" opacity="1"/>
+<path d="M44 54l7 -27h6l-7 27Z" fill="#7abaff" stroke="#7abaff" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none" opacity="1"/>
+<path d="M54 54l7 -27h6l-7 27Z" fill="#bc9bff" stroke="#bc9bff" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none" opacity="1"/>
+<text x="87" y="51" font-size="27" fill="#f1f6ff" font-weight="700" text-anchor="start">亮度 → 不透明度</text>
+<text x="925" y="50" font-size="19" fill="#62e3c4" font-weight="600" text-anchor="end">亮度抠像器</text>
+<path d="M33 77L927 77" fill="none" stroke="#374e6b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none" opacity="1"/>
+<text x="252" y="119" font-size="23" fill="#7abaff" font-weight="600" text-anchor="middle">硬阈值</text>
+<rect x="58" y="141" width="388" height="166" rx="4" fill="#0c1625" stroke="#374e6b" stroke-width="2" opacity="1"/>
+<path d="M155.0 141L155.0 307" fill="none" stroke="#17293f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none" opacity="1"/>
+<path d="M58 182.5L446 182.5" fill="none" stroke="#17293f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none" opacity="1"/>
+<path d="M252.0 141L252.0 307" fill="none" stroke="#17293f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none" opacity="1"/>
+<path d="M58 224.0L446 224.0" fill="none" stroke="#17293f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none" opacity="1"/>
+<path d="M349.0 141L349.0 307" fill="none" stroke="#17293f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none" opacity="1"/>
+<path d="M58 265.5L446 265.5" fill="none" stroke="#17293f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none" opacity="1"/>
+<g transform="translate(58 141)">
+<rect x="0" y="176" width="388" height="11" rx="0" fill="url(#gray)" stroke="none" stroke-width="2" opacity="1"/>
+<path d="M0 148H194V18H388" fill="none" stroke="#7abaff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none" opacity="1"/>
+<circle cx="194" cy="148" r="7" fill="#ffce68" stroke="#0c1625" stroke-width="2"/>
+<circle cx="194" cy="18" r="7" fill="#ffce68" stroke="#0c1625" stroke-width="2"/>
+</g>
+<text x="710" y="119" font-size="23" fill="#62e3c4" font-weight="600" text-anchor="middle">柔和过渡</text>
+<rect x="516" y="141" width="388" height="166" rx="4" fill="#0c1625" stroke="#374e6b" stroke-width="2" opacity="1"/>
+<path d="M613.0 141L613.0 307" fill="none" stroke="#17293f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none" opacity="1"/>
+<path d="M516 182.5L904 182.5" fill="none" stroke="#17293f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none" opacity="1"/>
+<path d="M710.0 141L710.0 307" fill="none" stroke="#17293f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none" opacity="1"/>
+<path d="M516 224.0L904 224.0" fill="none" stroke="#17293f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none" opacity="1"/>
+<path d="M807.0 141L807.0 307" fill="none" stroke="#17293f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none" opacity="1"/>
+<path d="M516 265.5L904 265.5" fill="none" stroke="#17293f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none" opacity="1"/>
+<g transform="translate(516 141)">
+<rect x="0" y="176" width="388" height="11" rx="0" fill="url(#gray)" stroke="none" stroke-width="2" opacity="1"/>
+<path d="M0 148H99L290 18H388" fill="none" stroke="#62e3c4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none" opacity="1"/>
+<circle cx="99" cy="148" r="7" fill="#ffce68" stroke="#0c1625" stroke-width="2"/>
+<circle cx="290" cy="18" r="7" fill="#ffce68" stroke="#0c1625" stroke-width="2"/>
+</g>
+</svg>

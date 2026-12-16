@@ -437,6 +437,99 @@
 - **[Fairlight 侧链闪避与 −14 LUFS 整体响度](./skills/video/davinci-resolve/zh-CN/voice-sidechain-ducking/SKILL.md)** — 采集底噪，用对白触发音乐压缩，再用 Fairlight 响度计测量整段节目。
 - **[XML 与 AAF 套底及往返交付预设](./skills/video/davinci-resolve/zh-CN/xml-aaf-roundtrip/SKILL.md)** — 用交换文件引用的媒体或预载原片套底，并为画面或声音后期生成回传文件。
 
+### [Final Cut Pro](./skills/video/final-cut-pro/zh-CN/INDEX.md)
+
+- **[在平面项目中重构 360° 视频](./skills/video/final-cut-pro/zh-CN/360-reframe/SKILL.md)** — 在球面画面中为虚拟视角制作动画，输出标准视频。
+- **[调整片段的覆盖范围与版本切换](./skills/video/final-cut-pro/zh-CN/adjustment-clips/SKILL.md)** — 跨片段应用同一处理，让指定叠层保留原貌。
+- **[角度编辑器的监视与同步修正](./skills/video/final-cut-pro/zh-CN/angle-editor/SKILL.md)** — 根据参考帧重新对齐整个角度或单段录制。
+- **[立体声、双单声道与音频组件](./skills/video/final-cut-pro/zh-CN/audio-components/SKILL.md)** — 将独立麦克风拆成组件并分别修剪，无需分离音频。
+- **[淡入淡出控制柄、曲线与音频交叉淡化](./skills/video/final-cut-pro/zh-CN/audio-fades/SKILL.md)** — 用媒体余量或展开后的音频重叠平滑过渡。
+- **[试演备选项、挑选项与最终确定](./skills/video/final-cut-pro/zh-CN/audition-picks/SKILL.md)** — 在时间线同一位置对比剪辑或效果版本。
+- **[自动蒙版类型与边界控制](./skills/video/final-cut-pro/zh-CN/auto-mask/SKILL.md)** — 选择识别出的区域或面部特征，细化边界。
+- **[批量共享与目的位置捆绑包](./skills/video/final-cut-pro/zh-CN/batch-destinations/SKILL.md)** — 为多个源项目同时生成多种交付格式。
+- **[节拍检测网格与磁性修剪](./skills/video/final-cut-pro/zh-CN/beat-detection/SKILL.md)** — 将剪辑点对齐到歌曲声部、小节和节拍。
+- **[切割范围、直通编辑与接合片段](./skills/video/final-cut-pro/zh-CN/blade-through-edits/SKILL.md)** — 拆分单层或所有相交层，移除源帧连续的剪切点。
+- **[混合模式、不透明度与 Alpha 复合](./skills/video/final-cut-pro/zh-CN/blend-alpha/SKILL.md)** — 按中性值选混合模式，交付时保留透明度。
+- **[MotionVFX 三维摄像机追踪与字幕锚定](./skills/video/final-cut-pro/zh-CN/camera-tracking/SKILL.md)** — 把分析得到的摄像机运动传给兼容的三维字幕。
+- **[字幕关联文件、开始时间与内嵌输出](./skills/video/final-cut-pro/zh-CN/caption-delivery/SKILL.md)** — 导入或导出定时文本时统一时间码基准。
+- **[将音频转写为隐藏式字幕与样式化翻译字幕](./skills/video/final-cut-pro/zh-CN/caption-generation/SKILL.md)** — 根据交付需求生成定时文本或具有样式的连接字幕。
+- **[字幕角色、语言副本与格式验证](./skills/video/final-cut-pro/zh-CN/caption-languages/SKILL.md)** — 对齐不同语言的字幕，并按字幕格式制作独立交付版本。
+- **[Channel EQ 频段、Q 值与分析器](./skills/video/final-cut-pro/zh-CN/channel-eq/SKILL.md)** — 用频谱区分低频轰鸣、共振峰与整体音色。
+- **[待办事项、章节标记与缩略图帧](./skills/video/final-cut-pro/zh-CN/chapter-markers/SKILL.md)** — 记录审片位置，为导航章节单独指定缩略图。
+- **[电影效果模式的焦点与景深](./skills/video/final-cut-pro/zh-CN/cinematic-focus/SKILL.md)** — 在支持的 iPhone 电影效果片段中修改录制时的对焦选择。
+- **[颜色调整与曝光动画](./skills/video/final-cut-pro/zh-CN/color-adjustments/SKILL.md)** — 建立可编辑的自动校正，用关键帧补偿光线变化。
+- **[颜色板控制与色调范围](./skills/video/final-cut-pro/zh-CN/color-board/SKILL.md)** — 按色调范围调整曝光、饱和度和颜色。
+- **[用颜色曲线调整亮度对比与通道偏色](./skills/video/final-cut-pro/zh-CN/color-curves/SKILL.md)** — 固定色调范围，分别调整 RGB 通道。
+- **[颜色蒙版与形状蒙版取交集](./skills/video/final-cut-pro/zh-CN/color-shape-masks/SKILL.md)** — 把一项校正中的颜色选区限制在指定空间区域。
+- **[色轮、亮度与饱和度](./skills/video/final-cut-pro/zh-CN/color-wheels/SKILL.md)** — 使用色轮中心和两侧滑块平衡不同色调范围。
+- **[命令编辑器搜索与自定义快捷键集](./skills/video/final-cut-pro/zh-CN/command-editor/SKILL.md)** — 查找未分配命令，处理按键冲突并迁移自定义命令集。
+- **[复合片段的父项、实例与拆分](./skills/video/final-cut-pro/zh-CN/compound-parents/SKILL.md)** — 控制嵌套编辑的作用范围，隔离单个实例。
+- **[Compressor 预置与可编辑批次](./skills/video/final-cut-pro/zh-CN/compressor-handoff/SKILL.md)** — 在 Final Cut Pro 调用编码预置，或在 Compressor 打开可调任务。
+- **[Compressor 增益减少与 Limiter 上限](./skills/video/final-cut-pro/zh-CN/compressor-limiter/SKILL.md)** — 先控制持续的动态变化，再限制短暂峰值。
+- **[修剪、裁剪与 Ken Burns 构图](./skills/video/final-cut-pro/zh-CN/crop-ken-burns/SKILL.md)** — 选择露出下层、放大选区或动态推拉。
+- **[自定义 LUT 的输入、输出与效果顺序](./skills/video/final-cut-pro/zh-CN/custom-lut/SKILL.md)** — 在片段效果列表的指定位置插入 LUT。
+- **[绘制蒙版的控制点、切线与动画](./skills/video/final-cut-pro/zh-CN/draw-mask/SKILL.md)** — 建立闭合遮罩，分别控制轮廓变化和整体运动。
+- **[FCPXML 版本、元数据与往返交换](./skills/video/final-cut-pro/zh-CN/fcpxml-exchange/SKILL.md)** — 按接收应用选择交换范围、元数据视图和 XML 版本。
+- **[绿幕抠像器的遮罩与溢出控制](./skills/video/final-cut-pro/zh-CN/green-screen-keyer/SKILL.md)** — 分别处理背景取样、遮罩边缘与反射偏色。
+- **[广色域 HDR 项目与颜色符合](./skills/video/final-cut-pro/zh-CN/hdr-color-conform/SKILL.md)** — 协调资源库处理、项目色彩空间与片段色调映射。
+- **[静止分段、静帧与倒转播放](./skills/video/final-cut-pro/zh-CN/hold-freeze/SKILL.md)** — 在变速中暂停，或插入可独立修剪的静帧。
+- **[色相/饱和度曲线与取样范围](./skills/video/final-cut-pro/zh-CN/hue-saturation-curves/SKILL.md)** — 选取一种颜色，分别修改色相、饱和度或亮度。
+- **[导入储存方式、文件夹关键词与摄像机归档](./skills/video/final-cut-pro/zh-CN/import-storage/SKILL.md)** — 保留摄像机存储卡结构，或链接已整理的文件并导入元数据。
+- **[资源库储存位置、整合与数据库备份](./skills/video/final-cut-pro/zh-CN/library-storage/SKILL.md)** — 把外部媒体整合进资源库，区分缓存与备份。
+- **[摄像机 LUT 与 Log 转 Rec. 709 调色](./skills/video/final-cut-pro/zh-CN/log-camera-lut/SKILL.md)** — 在源端还原 Log，在 SDR 项目中调整转换后的画面。
+- **[亮度抠像器的阈值与透明度](./skills/video/final-cut-pro/zh-CN/luma-keyer/SKILL.md)** — 颜色难以区分图层时，按亮度生成透明度。
+- **[磁性时间线的连接点与覆盖连接](./skills/video/final-cut-pro/zh-CN/magnetic-connections/SKILL.md)** — 移动连接点，或在剪辑时保持连接的片段在项目中的时间位置。
+- **[磁性蒙版参考帧与边缘修正](./skills/video/final-cut-pro/zh-CN/magnetic-mask/SKILL.md)** — 通过正负取样分离运动区域，再修正漂移。
+- **[母版文件、HDR 元数据与范围导出](./skills/video/final-cut-pro/zh-CN/master-export/SKILL.md)** — 设定输出区间、母版编解码器与交付色彩空间。
+- **[元数据视图与批量命名记号](./skills/video/final-cut-pro/zh-CN/metadata-renaming/SKILL.md)** — 用摄像机元数据和固定分隔符生成可读的浏览器名称。
+- **[Motion 标题字幕模板与发布控制](./skills/video/final-cut-pro/zh-CN/motion-templates/SKILL.md)** — 开放可复用的标题字幕控制，保护片头与片尾动画。
+- **[多机位角度编排与同步](./skills/video/final-cut-pro/zh-CN/multicam-assembly/SKILL.md)** — 按摄像机归组多段录制，使用时间码、标记或声音对齐角度。
+- **[多机位剪切、切换与连续音频](./skills/video/final-cut-pro/zh-CN/multicam-switching/SKILL.md)** — 实时切换机位画面，保持一路音频连续播放。
+- **[视频降噪与细节保留](./skills/video/final-cut-pro/zh-CN/noise-reduction/SKILL.md)** — 在增强对比度前控制噪声与边缘清晰度。
+- **[对象跟踪器分析与叠层偏移](./skills/video/final-cut-pro/zh-CN/object-tracker/SKILL.md)** — 让效果或叠层跟随运动，并在不移动跟踪区域的情况下调整偏移。
+- **[自动速度、光流与流畅慢动作](./skills/video/final-cut-pro/zh-CN/optical-flow/SKILL.md)** — 按素材帧率选择直接使用实拍帧或生成中间帧。
+- **[优化媒体、代理媒体与检视器质量](./skills/video/final-cut-pro/zh-CN/optimized-proxy/SKILL.md)** — 选择剪辑媒体，区分切换文件与降低检视器分辨率。
+- **[粘贴属性、关键帧时序与效果预置](./skills/video/final-cut-pro/zh-CN/paste-attributes/SKILL.md)** — 将选定参数传递给不同时长的片段。
+- **[定位工具、磁性移动与空隙片段](./skills/video/final-cut-pro/zh-CN/position-gaps/SKILL.md)** — 控制重新排列时相邻片段是随动还是被覆盖。
+- **[精确度编辑器与未用媒体余量](./skills/video/final-cut-pro/zh-CN/precision-editor/SKILL.md)** — 展开剪切点两边，根据未用源帧精修。
+- **[用 MultiMeter 测量节目响度与真实峰值](./skills/video/final-cut-pro/zh-CN/program-loudness/SKILL.md)** — 测量完整混音，根据交付目标计算增益修正。
+- **[项目快照与独立版本](./skills/video/final-cut-pro/zh-CN/project-snapshots/SKILL.md)** — 决定复合片段或多机位片段后续的修改是否影响项目副本。
+- **[色彩校正前的 ProRes RAW 解码](./skills/video/final-cut-pro/zh-CN/prores-raw/SKILL.md)** — 在调色前设置 RAW 解释、白平衡及转换路径。
+- **[仅代理资源库交接与回连](./skills/video/final-cut-pro/zh-CN/proxy-handoff/SKILL.md)** — 移交轻量项目，把剪辑结果带回原始资源库。
+- **[浏览器中的多段范围、评价与关键词快捷键](./skills/video/final-cut-pro/zh-CN/range-keywords/SKILL.md)** — 在一个源文件内标记多个可用区段，保留完整媒体。
+- **[重新链接已移动的原始媒体与替换代理](./skills/video/final-cut-pro/zh-CN/relink-media/SKILL.md)** — 分别修复原始与代理文件的链接。
+- **[后台渲染与生成文件清理](./skills/video/final-cut-pro/zh-CN/render-cache/SKILL.md)** — 按需渲染复杂区段，按范围回收缓存空间。
+- **[替换编辑与重新定时适配](./skills/video/final-cut-pro/zh-CN/replace-retime/SKILL.md)** — 替换整个片段，按需保留源节奏或目标时长。
+- **[自定义速度、波纹与保留音高](./skills/video/final-cut-pro/zh-CN/retime-rate/SKILL.md)** — 计算匀速变速后的时长，控制后续片段是否移动。
+- **[波纹、卷动与逐帧延长编辑](./skills/video/final-cut-pro/zh-CN/ripple-roll/SKILL.md)** — 选择剪切点一侧进行波纹修剪，选两侧交换帧数。
+- **[处理复合片段中的角色混音](./skills/video/final-cut-pro/zh-CN/role-component-mix/SKILL.md)** — 对相同角色的多个片段统一施加音频处理。
+- **[按角色导出分轨与多轨道 QuickTime](./skills/video/final-cut-pro/zh-CN/roles-stems/SKILL.md)** — 将对白、音乐与效果分别映射到文件或轨道并配置通道。
+- **[音频角色、子角色与时间线通道条](./skills/video/final-cut-pro/zh-CN/roles-subroles/SKILL.md)** — 按用途标记音频，跨时间线归组相关组件。
+- **[场景移除蒙版与空景参考帧](./skills/video/final-cut-pro/zh-CN/scene-removal/SKILL.md)** — 用同一镜头中的空景帧移除固定背景。
+- **[滑移源帧与滑动片段](./skills/video/final-cut-pro/zh-CN/slip-slide/SKILL.md)** — 在固定区间内改换源画面，或将同一段画面在相邻片段间移动。
+- **[事件与资源库智能精选](./skills/video/final-cut-pro/zh-CN/smart-collections/SKILL.md)** — 保存针对单个事件或整个资源库的动态搜索。
+- **[独奏监听、停用片段与角色开关](./skills/video/final-cut-pro/zh-CN/solo-disable/SKILL.md)** — 区分监听比较与实际输出的改变。
+- **[空间符合与竖屏智能符合](./skills/video/final-cut-pro/zh-CN/spatial-conform/SKILL.md)** — 选择缩放规则，在新宽高比下为偏离中心的内容重新构图。
+- **[切割速度分段与速度斜坡](./skills/video/final-cut-pro/zh-CN/speed-ramps/SKILL.md)** — 创建可以分别调节转场的变速片段。
+- **[展开音频制作 J 剪辑和 L 剪辑](./skills/video/final-cut-pro/zh-CN/split-edits/SKILL.md)** — 保留片段关联，让声音和画面的剪切点错开。
+- **[防抖动方法与果冻效应校正](./skills/video/final-cut-pro/zh-CN/stabilization/SKILL.md)** — 区分意外抖动、主动运镜与传感器歪斜。
+- **[空间视频与立体聚焦](./skills/video/final-cut-pro/zh-CN/stereo-convergence/SKILL.md)** — 在立体项目中指定画面细节或字幕的深度。
+- **[次要故事情节与成组连接](./skills/video/final-cut-pro/zh-CN/storyline-groups/SKILL.md)** — 用单个连接点承载一组可以磁性剪辑的连接片段。
+- **[MotionVFX 表面追踪与角定位](./skills/video/final-cut-pro/zh-CN/surface-tracking/SKILL.md)** — 将替换图层贴合到透视变化的运动平面上。
+- **[立体声平衡与环绕声声相](./skills/video/final-cut-pro/zh-CN/surround-panning/SKILL.md)** — 定位混音中的声源，并以关键帧控制扬声器间的移动。
+- **[同步片段与分机录音](./skills/video/final-cut-pro/zh-CN/synchronized-clips/SKILL.md)** — 对齐独立录音，停用机内参考声。
+- **[三点编辑与反向时序覆盖](./skills/video/final-cut-pro/zh-CN/three-point-edits/SKILL.md)** — 用首帧或尾帧定位剪辑，可单独送入视频或音频。
+- **[时间线索引、重复范围与源帧](./skills/video/final-cut-pro/zh-CN/timeline-index/SKILL.md)** — 按片段名称或标记定位剪辑，找出重复使用的源帧。
+- **[默认字幕、文本样式与安全区域](./skills/video/final-cut-pro/zh-CN/title-controls/SKILL.md)** — 分别控制模板动画、文字格式与整层字幕位置。
+- **[听写文本搜索与视觉搜索过滤器](./skills/video/final-cut-pro/zh-CN/transcript-visual-search/SKILL.md)** — 在已分析的媒体中查找说过的短语和画面动作。
+- **[转场重叠区与修剪控制柄](./skills/video/final-cut-pro/zh-CN/transition-handles/SKILL.md)** — 分别调整转场时长、中心或底层源边界。
+- **[视频动画曲线与关键帧时序](./skills/video/final-cut-pro/zh-CN/video-animation/SKILL.md)** — 改变关键帧位置和帧间过渡曲线。
+- **[波形、RGB 分量与矢量显示器](./skills/video/final-cut-pro/zh-CN/video-scopes/SKILL.md)** — 分别读取曝光、通道平衡和色度。
+- **[语音突显、噪点消除与嗡嗡声消除](./skills/video/final-cut-pro/zh-CN/voice-isolation/SKILL.md)** — 针对环境声、持续噪声和电源嗡声选择音频增强。
+- **[画外音监听与多次录制试演](./skills/video/final-cut-pro/zh-CN/voiceover-takes/SKILL.md)** — 指定麦克风，把同一起点的多次录音归入试演。
+- **[范围压低与音量关键帧](./skills/video/final-cut-pro/zh-CN/volume-ducking/SKILL.md)** — 用四个可编辑关键帧在指定区间压低音乐。
+- **[手动白平衡与镜头颜色匹配](./skills/video/final-cut-pro/zh-CN/white-balance-match/SKILL.md)** — 消除偏色或匹配参考帧的整体外观。
+
 ### [Adobe Premiere Pro](./skills/video/premiere-pro/zh-CN/INDEX.md)
 
 - **[AAF 导出：单声道拆分、音频文件与过渡帧](./skills/video/premiere-pro/zh-CN/aaf-audio-interchange/SKILL.md)** — 配置 AAF 链接或渲染音频，保留无效果副本并设置混音修剪余量。

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" role="img" aria-labelledby="title desc" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<title id="title">边界位置与柔和度</title>
+<desc id="desc">收缩 · 展开 · 模糊</desc>
+<rect x="0" y="0" width="960" height="360" rx="18" fill="#101b2b" stroke="none" stroke-width="2" opacity="1"/>
+<path d="M34 54l7 -27h6l-7 27Z" fill="#62e3c4" stroke="#62e3c4" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none" opacity="1"/>
+<path d="M44 54l7 -27h6l-7 27Z" fill="#7abaff" stroke="#7abaff" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none" opacity="1"/>
+<path d="M54 54l7 -27h6l-7 27Z" fill="#bc9bff" stroke="#bc9bff" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none" opacity="1"/>
+<text x="87" y="51" font-size="27" fill="#f1f6ff" font-weight="700" text-anchor="start">边界位置与柔和度</text>
+<text x="925" y="50" font-size="19" fill="#62e3c4" font-weight="600" text-anchor="end">自动蒙版</text>
+<path d="M33 77L927 77" fill="none" stroke="#374e6b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none" opacity="1"/>
+<text x="176" y="121" font-size="23" fill="#7abaff" font-weight="600" text-anchor="middle">收缩</text>
+<text x="480" y="121" font-size="23" fill="#62e3c4" font-weight="600" text-anchor="middle">展开</text>
+<text x="784" y="121" font-size="23" fill="#bc9bff" font-weight="600" text-anchor="middle">模糊</text>
+<rect x="47" y="145" width="258" height="168" rx="7" fill="#17293f" stroke="#374e6b" stroke-width="2" opacity="1"/>
+<circle cx="176" cy="229" r="36" fill="#f1f6ff" stroke="none" stroke-width="2"/>
+<circle cx="176" cy="229" r="51" fill="none" stroke="#ffce68" stroke-width="3" stroke-dasharray="6 6"/>
+<rect x="351" y="145" width="258" height="168" rx="7" fill="#17293f" stroke="#374e6b" stroke-width="2" opacity="1"/>
+<circle cx="480" cy="229" r="65" fill="#f1f6ff" stroke="none" stroke-width="2"/>
+<circle cx="480" cy="229" r="51" fill="none" stroke="#bc9bff" stroke-width="3" stroke-dasharray="6 6"/>
+<rect x="655" y="145" width="258" height="168" rx="7" fill="#17293f" stroke="#374e6b" stroke-width="2" opacity="1"/>
+<defs><radialGradient id="blur"><stop offset=".58" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+<circle cx="784" cy="229" r="71" fill="url(#blur)" stroke="none" stroke-width="2"/>
+<circle cx="784" cy="229" r="51" fill="none" stroke="#bc9bff" stroke-width="3" stroke-dasharray="6 6"/>
+</svg>

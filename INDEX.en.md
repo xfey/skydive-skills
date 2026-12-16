@@ -437,6 +437,99 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 - **[Fairlight sidechain ducking and −14 LUFS integrated loudness](./skills/video/davinci-resolve/en/voice-sidechain-ducking/SKILL.md)** — Learn room noise, drive music compression from dialogue and measure the complete mix in Fairlight.
 - **[XML and AAF conform and round-trip presets](./skills/video/davinci-resolve/en/xml-aaf-roundtrip/SKILL.md)** — Conform an interchange timeline against referenced or preloaded media and generate return files for picture or sound.
 
+### [Final Cut Pro](./skills/video/final-cut-pro/en/INDEX.md)
+
+- **[Reframe 360° video in a flat project](./skills/video/final-cut-pro/en/360-reframe/SKILL.md)** — Animate a virtual view inside spherical footage for a standard export.
+- **[Adjustment clip coverage and version switches](./skills/video/final-cut-pro/en/adjustment-clips/SKILL.md)** — Apply one treatment across a sequence and exclude selected overlays.
+- **[Angle Editor monitoring and sync repair](./skills/video/final-cut-pro/en/angle-editor/SKILL.md)** — Realign a complete angle or a single recording against a reference frame.
+- **[Stereo, dual mono and audio components](./skills/video/final-cut-pro/en/audio-components/SKILL.md)** — Split independent microphones into components and trim them without detaching.
+- **[Fade handles, curves and audio crossfades](./skills/video/final-cut-pro/en/audio-fades/SKILL.md)** — Smooth an audio edit using hidden source handles or overlapping expanded audio.
+- **[Audition alternatives, picks and finalization](./skills/video/final-cut-pro/en/audition-picks/SKILL.md)** — Compare cuts or effect versions in a single timeline position.
+- **[Auto Mask types and boundary controls](./skills/video/final-cut-pro/en/auto-mask/SKILL.md)** — Select a recognized region or facial feature and refine its boundary.
+- **[Batch sharing and destination bundles](./skills/video/final-cut-pro/en/batch-destinations/SKILL.md)** — Combine several source items with several delivery presets.
+- **[Beat Detection grid and magnetic trims](./skills/video/final-cut-pro/en/beat-detection/SKILL.md)** — Align edit points to musical sections, bars and beats.
+- **[Blade selection, through edits and Join Clips](./skills/video/final-cut-pro/en/blade-through-edits/SKILL.md)** — Split one layer or every intersecting layer and remove continuous cuts.
+- **[Blend modes, opacity and alpha compositing](./skills/video/final-cut-pro/en/blend-alpha/SKILL.md)** — Choose a blend by its neutral value and preserve transparency for delivery.
+- **[MotionVFX 3D camera tracking and title anchors](./skills/video/final-cut-pro/en/camera-tracking/SKILL.md)** — Transfer solved camera movement to a compatible 3D title.
+- **[Caption sidecars, start times and burn-in](./skills/video/final-cut-pro/en/caption-delivery/SKILL.md)** — Keep timecode references consistent when importing or exporting timed text.
+- **[Transcribe to Captions and styled subtitles](./skills/video/final-cut-pro/en/caption-generation/SKILL.md)** — Choose timed text for delivery or connected titles for styled on-screen speech.
+- **[Caption roles, language copies and format validation](./skills/video/final-cut-pro/en/caption-languages/SKILL.md)** — Keep translations aligned and create separate deliverables by caption format.
+- **[Channel EQ bands, Q and analyzer](./skills/video/final-cut-pro/en/channel-eq/SKILL.md)** — Use the spectrum display to separate rumble, resonances and broad tonal balance.
+- **[To-do markers, chapters and poster frames](./skills/video/final-cut-pro/en/chapter-markers/SKILL.md)** — Track review points and set navigation chapters with independent thumbnails.
+- **[Cinematic mode focus points and depth](./skills/video/final-cut-pro/en/cinematic-focus/SKILL.md)** — Override recorded focus decisions on compatible iPhone Cinematic clips.
+- **[Color Adjustments and animated exposure](./skills/video/final-cut-pro/en/color-adjustments/SKILL.md)** — Set an editable automatic correction and interpolate a lighting change.
+- **[Color Board pucks and tonal ranges](./skills/video/final-cut-pro/en/color-board/SKILL.md)** — Adjust exposure, saturation and color by tonal range.
+- **[Color Curves for luma contrast and channel bias](./skills/video/final-cut-pro/en/color-curves/SKILL.md)** — Anchor tonal ranges and adjust individual RGB channels.
+- **[Intersect Color and Shape Masks](./skills/video/final-cut-pro/en/color-shape-masks/SKILL.md)** — Restrict a sampled color to a spatial region inside one correction.
+- **[Color Wheels, brightness and saturation](./skills/video/final-cut-pro/en/color-wheels/SKILL.md)** — Balance tonal zones using wheel centers and independent side sliders.
+- **[Command Editor search and custom shortcut sets](./skills/video/final-cut-pro/en/command-editor/SKILL.md)** — Locate an unassigned command, resolve a keyboard collision and transfer a custom set.
+- **[Compound clip parents, instances and break apart](./skills/video/final-cut-pro/en/compound-parents/SKILL.md)** — Choose the scope of nested edits and isolate a single instance.
+- **[Compressor presets and editable batches](./skills/video/final-cut-pro/en/compressor-handoff/SKILL.md)** — Use a saved encoding preset from Final Cut Pro or open an adjustable job in Compressor.
+- **[Compressor gain reduction and Limiter ceiling](./skills/video/final-cut-pro/en/compressor-limiter/SKILL.md)** — Control sustained dynamics before catching brief peaks.
+- **[Trim, Crop and Ken Burns framing](./skills/video/final-cut-pro/en/crop-ken-burns/SKILL.md)** — Choose between revealing lower layers, enlarging a selection and animating a crop.
+- **[Custom LUT input, output and effect order](./skills/video/final-cut-pro/en/custom-lut/SKILL.md)** — Insert a LUT at a deliberate point in the clip effect stack.
+- **[Draw Mask points, tangents and animation](./skills/video/final-cut-pro/en/draw-mask/SKILL.md)** — Build a closed matte and animate its contour separately from overall motion.
+- **[FCPXML versioning, metadata and round trips](./skills/video/final-cut-pro/en/fcpxml-exchange/SKILL.md)** — Choose the interchange scope, metadata view and XML version for another application.
+- **[Green Screen Keyer matte and spill controls](./skills/video/final-cut-pro/en/green-screen-keyer/SKILL.md)** — Refine a chroma key by separating background selection, matte edges and reflected color.
+- **[Wide Gamut HDR projects and Color Conform](./skills/video/final-cut-pro/en/hdr-color-conform/SKILL.md)** — Coordinate library processing, project color space and clip tone mapping.
+- **[Hold segments, freeze frames and reverse motion](./skills/video/final-cut-pro/en/hold-freeze/SKILL.md)** — Pause inside a retime or insert a separately trimmable still.
+- **[Hue/Saturation Curves and sampled ranges](./skills/video/final-cut-pro/en/hue-saturation-curves/SKILL.md)** — Change a sampled hue, its saturation or its brightness without shifting unrelated colors.
+- **[Import storage, folder keywords and camera archives](./skills/video/final-cut-pro/en/import-storage/SKILL.md)** — Preserve camera card structure or link organized files while importing their metadata.
+- **[Library storage, consolidation and database backups](./skills/video/final-cut-pro/en/library-storage/SKILL.md)** — Move external media into managed storage and distinguish cache files from backups.
+- **[Camera LUTs and a Log to Rec. 709 grade](./skills/video/final-cut-pro/en/log-camera-lut/SKILL.md)** — Normalize Log at source and grade the converted image in an SDR project.
+- **[Luma Keyer thresholds and transparency](./skills/video/final-cut-pro/en/luma-keyer/SKILL.md)** — Build transparency from brightness when a color sample cannot separate layers.
+- **[Magnetic Timeline connections and overrides](./skills/video/final-cut-pro/en/magnetic-connections/SKILL.md)** — Move an attachment point or hold a connected clip in project time during an edit.
+- **[Magnetic Mask reference frames and edge repair](./skills/video/final-cut-pro/en/magnetic-mask/SKILL.md)** — Isolate a moving region with positive and negative samples, then correct drift.
+- **[Master files, HDR metadata and export ranges](./skills/video/final-cut-pro/en/master-export/SKILL.md)** — Set the output range, master codec and color space for a deliverable.
+- **[Metadata views and batch naming tokens](./skills/video/final-cut-pro/en/metadata-renaming/SKILL.md)** — Build readable browser names from camera metadata and reusable separators.
+- **[Motion title templates and published controls](./skills/video/final-cut-pro/en/motion-templates/SKILL.md)** — Expose reusable title controls and protect the opening and closing animation.
+- **[Multicam angle assembly and synchronization](./skills/video/final-cut-pro/en/multicam-assembly/SKILL.md)** — Group interrupted takes by camera and align angles by timecode, marker or sound.
+- **[Multicam cuts, switches and continuous audio](./skills/video/final-cut-pro/en/multicam-switching/SKILL.md)** — Cut live between pictures while leaving one audio angle running.
+- **[Video Noise Reduction and detail retention](./skills/video/final-cut-pro/en/noise-reduction/SKILL.md)** — Control noise and edge definition before contrast amplification.
+- **[Object Tracker analysis and overlay offsets](./skills/video/final-cut-pro/en/object-tracker/SKILL.md)** — Attach an effect or overlay to motion and offset it without moving the tracked region.
+- **[Automatic Speed, Optical Flow and Smooth Slo-Mo](./skills/video/final-cut-pro/en/optical-flow/SKILL.md)** — Choose between using captured frames and generating intermediate frames.
+- **[Optimized media, proxies and viewer quality](./skills/video/final-cut-pro/en/optimized-proxy/SKILL.md)** — Choose editing media and distinguish file switching from reduced viewer resolution.
+- **[Paste Attributes, keyframe timing and presets](./skills/video/final-cut-pro/en/paste-attributes/SKILL.md)** — Transfer selected parameters to clips of different lengths.
+- **[Position tool, magnetic moves and gap clips](./skills/video/final-cut-pro/en/position-gaps/SKILL.md)** — Control whether rearranging a storyline ripples neighbors or overwrites frames.
+- **[Precision Editor and unused media handles](./skills/video/final-cut-pro/en/precision-editor/SKILL.md)** — Expose both sides of an edit and trim against the unused source frames.
+- **[Program loudness with MultiMeter and true peaks](./skills/video/final-cut-pro/en/program-loudness/SKILL.md)** — Measure an entire mix and calculate a gain change against a delivery target.
+- **[Project snapshots and independent versions](./skills/video/final-cut-pro/en/project-snapshots/SKILL.md)** — Choose how a project copy responds to later compound or multicam edits.
+- **[ProRes RAW decoding before color correction](./skills/video/final-cut-pro/en/prores-raw/SKILL.md)** — Set RAW interpretation, white balance and the conversion path before grading.
+- **[Proxy-only library handoff and reconnection](./skills/video/final-cut-pro/en/proxy-handoff/SKILL.md)** — Transfer a lightweight project and return its edit decisions to the original library.
+- **[Browser ranges, ratings and keyword shortcuts](./skills/video/final-cut-pro/en/range-keywords/SKILL.md)** — Index several usable sections of a single source without splitting the file.
+- **[Relink moved originals and replacement proxies](./skills/video/final-cut-pro/en/relink-media/SKILL.md)** — Repair broken file references while keeping original and proxy paths separate.
+- **[Background rendering and generated file cleanup](./skills/video/final-cut-pro/en/render-cache/SKILL.md)** — Render demanding sections on demand and reclaim cache space by scope.
+- **[Replace edits and Retime to Fit](./skills/video/final-cut-pro/en/replace-retime/SKILL.md)** — Exchange a whole clip while preserving either source timing or target duration.
+- **[Custom speed, ripple and pitch preservation](./skills/video/final-cut-pro/en/retime-rate/SKILL.md)** — Calculate a constant retime and control downstream clip movement.
+- **[Ripple, roll and extend edits by frame](./skills/video/final-cut-pro/en/ripple-roll/SKILL.md)** — Select one side of a cut to ripple or both sides to exchange frames.
+- **[Process a role mix inside a compound clip](./skills/video/final-cut-pro/en/role-component-mix/SKILL.md)** — Apply one processor across clips with a shared audio role.
+- **[Role stems and multitrack QuickTime export](./skills/video/final-cut-pro/en/roles-stems/SKILL.md)** — Map dialogue, music and effects to files or tracks with discrete channel layouts.
+- **[Audio roles, subroles and timeline lanes](./skills/video/final-cut-pro/en/roles-subroles/SKILL.md)** — Classify audio by function and group related components across the timeline.
+- **[Scene Removal Mask and clean reference frames](./skills/video/final-cut-pro/en/scene-removal/SKILL.md)** — Remove a stationary background using an unobstructed frame from the same shot.
+- **[Slip source frames or slide a clip](./skills/video/final-cut-pro/en/slip-slide/SKILL.md)** — Change the content inside a fixed slot or move that content between its neighbors.
+- **[Event and library Smart Collections](./skills/video/final-cut-pro/en/smart-collections/SKILL.md)** — Save a live search over one event or across a library.
+- **[Solo monitoring, disabled clips and role switches](./skills/video/final-cut-pro/en/solo-disable/SKILL.md)** — Separate a listening comparison from a change to program output.
+- **[Spatial Conform and vertical Smart Conform](./skills/video/final-cut-pro/en/spatial-conform/SKILL.md)** — Choose a scaling rule and reframe off-center content for a new aspect ratio.
+- **[Blade Speed segments and speed ramps](./skills/video/final-cut-pro/en/speed-ramps/SKILL.md)** — Build a variable-speed clip with independently adjustable transitions.
+- **[J and L cuts with expanded audio](./skills/video/final-cut-pro/en/split-edits/SKILL.md)** — Offset sound edits from picture edits while retaining the clip relationship.
+- **[Stabilization methods and rolling shutter](./skills/video/final-cut-pro/en/stabilization/SKILL.md)** — Separate unwanted camera motion from intentional movement and sensor skew.
+- **[Spatial video and stereoscopic convergence](./skills/video/final-cut-pro/en/stereo-convergence/SKILL.md)** — Place picture detail or titles at a chosen depth in a stereoscopic project.
+- **[Secondary storylines and grouped connections](./skills/video/final-cut-pro/en/storyline-groups/SKILL.md)** — Edit a connected sequence magnetically while retaining one connection to the primary storyline.
+- **[MotionVFX surface tracking and corner pinning](./skills/video/final-cut-pro/en/surface-tracking/SKILL.md)** — Attach a replacement layer to a moving plane with perspective changes.
+- **[Stereo balance and surround panning](./skills/video/final-cut-pro/en/surround-panning/SKILL.md)** — Position a source in the mix and automate a move between speakers.
+- **[Synchronized clips and dual-system sound](./skills/video/final-cut-pro/en/synchronized-clips/SKILL.md)** — Align separately recorded audio and suppress the camera reference track.
+- **[Three-point edits and backtimed overwrites](./skills/video/final-cut-pro/en/three-point-edits/SKILL.md)** — Anchor an edit by its first or last frame and route only video or audio.
+- **[Timeline Index, duplicate ranges and source frames](./skills/video/final-cut-pro/en/timeline-index/SKILL.md)** — Locate repeated source frames and navigate the cut by clip name or tag.
+- **[Title defaults, text styling and safe areas](./skills/video/final-cut-pro/en/title-controls/SKILL.md)** — Separate template animation, text formatting and whole-title placement.
+- **[Transcript Search and Visual Search filters](./skills/video/final-cut-pro/en/transcript-visual-search/SKILL.md)** — Find spoken phrases and visible actions across analyzed media.
+- **[Transition overlap and trim handles](./skills/video/final-cut-pro/en/transition-handles/SKILL.md)** — Change a transition’s duration, center or underlying source boundaries separately.
+- **[Video Animation curves and keyframe timing](./skills/video/final-cut-pro/en/video-animation/SKILL.md)** — Move keyframes in time and reshape how values change between them.
+- **[Waveform, RGB Parade and vectorscope](./skills/video/final-cut-pro/en/video-scopes/SKILL.md)** — Read exposure, channel balance and chroma on separate displays.
+- **[Voice Isolation, noise and hum removal](./skills/video/final-cut-pro/en/voice-isolation/SKILL.md)** — Choose the appropriate enhancement for background sound, steady noise or mains hum.
+- **[Voiceover monitoring and take auditions](./skills/video/final-cut-pro/en/voiceover-takes/SKILL.md)** — Route a microphone and group repeat recordings at the same cue.
+- **[Range ducking and volume keyframes](./skills/video/final-cut-pro/en/volume-ducking/SKILL.md)** — Lower a music bed for a defined interval with four editable keyframes.
+- **[Manual white balance and shot matching](./skills/video/final-cut-pro/en/white-balance-match/SKILL.md)** — Neutralize a cast or transfer the appearance of a reference frame.
+
 ### [Adobe Premiere Pro](./skills/video/premiere-pro/en/INDEX.md)
 
 - **[AAF Export: Channel Breakout, Audio Files and Handles](./skills/video/premiere-pro/en/aaf-audio-interchange/SKILL.md)** — Configure linked or rendered AAF audio, preserve clean copies and set trim handles for a mix session.

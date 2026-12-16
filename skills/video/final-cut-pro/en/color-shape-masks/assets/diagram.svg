@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" role="img" aria-labelledby="title desc" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<title id="title">Only overlapping pixels survive</title>
+<desc id="desc">Color Mask · Shape Mask · Intersect</desc>
+<rect x="0" y="0" width="960" height="360" rx="18" fill="#101b2b" stroke="none" stroke-width="2" opacity="1"/>
+<path d="M34 54l7 -27h6l-7 27Z" fill="#62e3c4" stroke="#62e3c4" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none" opacity="1"/>
+<path d="M44 54l7 -27h6l-7 27Z" fill="#7abaff" stroke="#7abaff" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none" opacity="1"/>
+<path d="M54 54l7 -27h6l-7 27Z" fill="#bc9bff" stroke="#bc9bff" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none" opacity="1"/>
+<text x="87" y="51" font-size="27" fill="#f1f6ff" font-weight="700" text-anchor="start">Only overlapping pixels survive</text>
+<text x="925" y="50" font-size="19" fill="#62e3c4" font-weight="600" text-anchor="end">Color Mask</text>
+<path d="M33 77L927 77" fill="none" stroke="#374e6b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none" opacity="1"/>
+<text x="176" y="121" font-size="23" fill="#7abaff" font-weight="600" text-anchor="middle">Color Mask</text>
+<text x="480" y="121" font-size="23" fill="#62e3c4" font-weight="600" text-anchor="middle">Shape Mask</text>
+<text x="784" y="121" font-size="23" fill="#bc9bff" font-weight="600" text-anchor="middle">Intersect</text>
+<rect x="48" y="145" width="256" height="166" rx="7" fill="#060d16" stroke="#374e6b" stroke-width="2" opacity="1"/>
+<defs><clipPath id="gate0"><ellipse cx="151" cy="228" rx="66" ry="61"/></clipPath></defs>
+<circle cx="124" cy="229" r="42" fill="#f1f6ff" stroke="none" stroke-width="2"/>
+<circle cx="195" cy="197" r="25" fill="#f1f6ff" stroke="none" stroke-width="2"/>
+<circle cx="264" cy="260" r="26" fill="#f1f6ff" stroke="none" stroke-width="2"/>
+<rect x="352" y="145" width="256" height="166" rx="7" fill="#060d16" stroke="#374e6b" stroke-width="2" opacity="1"/>
+<defs><clipPath id="gate1"><ellipse cx="455" cy="228" rx="66" ry="61"/></clipPath></defs>
+<ellipse cx="455" cy="228" rx="66" ry="61" fill="#f1f6ff" stroke="#62e3c4" stroke-width="3"/>
+<rect x="656" y="145" width="256" height="166" rx="7" fill="#060d16" stroke="#374e6b" stroke-width="2" opacity="1"/>
+<defs><clipPath id="gate2"><ellipse cx="759" cy="228" rx="66" ry="61"/></clipPath></defs>
+<g clip-path="url(#gate2)">
+<circle cx="732" cy="229" r="42" fill="#f1f6ff" stroke="none" stroke-width="2"/>
+<circle cx="803" cy="197" r="25" fill="#f1f6ff" stroke="none" stroke-width="2"/>
+<circle cx="872" cy="260" r="26" fill="#f1f6ff" stroke="none" stroke-width="2"/>
+</g>
+<ellipse cx="759" cy="228" rx="66" ry="61" fill="none" stroke="#62e3c4" stroke-width="3"/>
+</svg>
