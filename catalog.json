@@ -89,6 +89,51 @@
       "indexPath": "skills/design/figma/INDEX.md"
     },
     {
+      "id": "illustrator",
+      "name": "Adobe Illustrator",
+      "shortName": "Illustrator",
+      "category": "design",
+      "aliases": [
+        "ai",
+        "AI",
+        "Ai",
+        "illustrator",
+        "Adobe Illustrator",
+        "Illustrator CC",
+        "Adobe AI",
+        "vector graphics",
+        "logo design",
+        "矢量设计",
+        "矢量绘图",
+        "插画",
+        "Logo设计",
+        "标志设计",
+        "包装设计",
+        "印前制作"
+      ],
+      "description": {
+        "en": "Vector illustration and brand design with editable paths, typography, patterns, color separations and production exports.",
+        "zh-CN": "用可编辑路径、文字和图案制作矢量插画与品牌标识，完成包装分色、印前输出和多尺寸资源导出。"
+      },
+      "website": "https://www.adobe.com/products/illustrator.html",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "brandColor": "#FF9A00",
+      "icon": "skills/design/illustrator/icon.svg",
+      "languages": [
+        "en",
+        "zh-CN"
+      ],
+      "skillCounts": {
+        "en": 34,
+        "zh-CN": 34
+      },
+      "uniqueSkillCount": 34,
+      "indexPath": "skills/design/illustrator/INDEX.md"
+    },
+    {
       "id": "photoshop",
       "name": "Adobe Photoshop",
       "shortName": "Photoshop",
@@ -1320,6 +1365,3116 @@
       "assets": [
         "skills/design/figma/zh-CN/variable-themes/assets/aliases.svg",
         "skills/design/figma/zh-CN/variable-themes/assets/inheritance.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/en/appearance-depth",
+      "slug": "appearance-depth",
+      "name": "illustrator-appearance-depth",
+      "title": "Stack two borders and a live shadow on one badge",
+      "description": "Order fills and strokes in Appearance, then target Transform copies to the shadow fill alone.",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Appearance",
+        "Transform",
+        "multiple strokes",
+        "graphic styles"
+      ],
+      "sources": [
+        {
+          "title": "Create multiple fills and strokes",
+          "url": "https://helpx.adobe.com/illustrator/desktop/paint-and-fill/learn-painting-basics/create-multiple-fills-and-strokes.html"
+        },
+        {
+          "title": "Edit appearance attributes",
+          "url": "https://helpx.adobe.com/illustrator/desktop/special-effects-styles/apply-graphic-styles/edit-appearance-attributes.html"
+        },
+        {
+          "title": "Distort and transform effects in Illustrator",
+          "url": "https://helpx.adobe.com/illustrator/desktop/manage-objects/reshape-transform-objects/distort-and-transform-effects-in-illustrator.html"
+        },
+        {
+          "title": "Set graphic appearance styles",
+          "url": "https://helpx.adobe.com/illustrator/desktop/special-effects-styles/apply-graphic-styles/apply-graphic-styles.html"
+        }
+      ],
+      "path": "skills/design/illustrator/en/appearance-depth/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/en/appearance-depth/SKILL.md",
+      "webPath": "skills/design/illustrator/en/appearance-depth/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/en/appearance-depth/",
+      "assets": [
+        "skills/design/illustrator/en/appearance-depth/assets/setup.svg",
+        "skills/design/illustrator/en/appearance-depth/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/en/art-brush",
+      "slug": "art-brush",
+      "name": "illustrator-art-brush",
+      "title": "Stretch a vine brush while protecting its tips",
+      "description": "Constrain stretching to the stem and recolor a black brush drawing through its stroke.",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Art Brush",
+        "stretch guides",
+        "Tints",
+        "botanical"
+      ],
+      "sources": [
+        {
+          "title": "Create brushes",
+          "url": "https://helpx.adobe.com/illustrator/desktop/paint-and-fill/apply-and-edit-strokes/create-brushes.html"
+        },
+        {
+          "title": "Brushes panel overview",
+          "url": "https://helpx.adobe.com/illustrator/desktop/paint-and-fill/apply-and-edit-strokes/brushes-panel-overview.html"
+        },
+        {
+          "title": "Modify brushes",
+          "url": "https://helpx.adobe.com/illustrator/desktop/paint-and-fill/apply-and-edit-strokes/modify-brushes.html"
+        }
+      ],
+      "path": "skills/design/illustrator/en/art-brush/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/en/art-brush/SKILL.md",
+      "webPath": "skills/design/illustrator/en/art-brush/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/en/art-brush/",
+      "assets": [
+        "skills/design/illustrator/en/art-brush/assets/setup.svg",
+        "skills/design/illustrator/en/art-brush/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/en/blend-spine",
+      "slug": "blend-spine",
+      "name": "illustrator-blend-spine",
+      "title": "Space a tapered ribbon along a curved blend spine",
+      "description": "Interpolate size and color across ten bars, then control their orientation and direction on a curve.",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Blend",
+        "Replace Spine",
+        "Specified Steps",
+        "orientation"
+      ],
+      "sources": [
+        {
+          "title": "Create blends",
+          "url": "https://helpx.adobe.com/illustrator/desktop/manage-colors/apply-transparency-and-blending/create-object-blends.html"
+        },
+        {
+          "title": "Blend Options overview",
+          "url": "https://helpx.adobe.com/illustrator/desktop/manage-colors/apply-transparency-and-blending/blend-options-overview.html"
+        },
+        {
+          "title": "Modify the spine of blended objects",
+          "url": "https://helpx.adobe.com/illustrator/desktop/manage-colors/apply-transparency-and-blending/modify-spine-of-blended-objects.html"
+        }
+      ],
+      "path": "skills/design/illustrator/en/blend-spine/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/en/blend-spine/SKILL.md",
+      "webPath": "skills/design/illustrator/en/blend-spine/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/en/blend-spine/",
+      "assets": [
+        "skills/design/illustrator/en/blend-spine/assets/setup.svg",
+        "skills/design/illustrator/en/blend-spine/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/en/brand-recolor",
+      "slug": "brand-recolor",
+      "name": "illustrator-brand-recolor",
+      "title": "Explore brand palettes and link approved colors",
+      "description": "Rotate linked hues, sample a reference palette and turn final colors into reusable global swatches.",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Recolor Artwork",
+        "global swatches",
+        "harmony",
+        "brand"
+      ],
+      "sources": [
+        {
+          "title": "Recolor artwork",
+          "url": "https://helpx.adobe.com/illustrator/desktop/manage-colors/modify-colors/recolor-artwork.html"
+        },
+        {
+          "title": "Recolor options overview",
+          "url": "https://helpx.adobe.com/illustrator/desktop/manage-colors/modify-colors/recolor-options-overview.html"
+        },
+        {
+          "title": "Create process color swatches",
+          "url": "https://helpx.adobe.com/illustrator/desktop/manage-colors/use-swatches/create-process-color-swatches.html"
+        },
+        {
+          "title": "Select objects with same fill and stroke",
+          "url": "https://helpx.adobe.com/illustrator/desktop/paint-and-fill/learn-painting-basics/select-objects-with-same-fill-and-stroke.html"
+        }
+      ],
+      "path": "skills/design/illustrator/en/brand-recolor/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/en/brand-recolor/SKILL.md",
+      "webPath": "skills/design/illustrator/en/brand-recolor/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/en/brand-recolor/",
+      "assets": [
+        "skills/design/illustrator/en/brand-recolor/assets/setup.svg",
+        "skills/design/illustrator/en/brand-recolor/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/en/brick-pattern",
+      "slug": "brick-pattern",
+      "name": "illustrator-brick-pattern",
+      "title": "Build a half-brick repeat for wrapping paper",
+      "description": "Set a fixed repeat, control edge overlap and resize the pattern independently of the package.",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Pattern Options",
+        "Brick by Row",
+        "seamless",
+        "swatches"
+      ],
+      "sources": [
+        {
+          "title": "Create and apply patterns",
+          "url": "https://helpx.adobe.com/illustrator/desktop/paint-and-fill/create-and-edit-patterns/create-patterns.html"
+        },
+        {
+          "title": "Edit patterns",
+          "url": "https://helpx.adobe.com/illustrator/desktop/paint-and-fill/create-and-edit-patterns/edit-patterns.html"
+        },
+        {
+          "title": "Scale objects",
+          "url": "https://helpx.adobe.com/illustrator/desktop/manage-objects/reshape-transform-objects/scale-objects.html"
+        }
+      ],
+      "path": "skills/design/illustrator/en/brick-pattern/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/en/brick-pattern/SKILL.md",
+      "webPath": "skills/design/illustrator/en/brick-pattern/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/en/brick-pattern/",
+      "assets": [
+        "skills/design/illustrator/en/brick-pattern/assets/setup.svg",
+        "skills/design/illustrator/en/brick-pattern/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/en/circular-type",
+      "slug": "circular-type",
+      "name": "illustrator-circular-type",
+      "title": "Set upright type on both arcs of a seal",
+      "description": "Use two concentric type paths, center brackets and baseline offsets to balance a circular lockup.",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Type on a Path",
+        "badge",
+        "baseline",
+        "typography"
+      ],
+      "sources": [
+        {
+          "title": "Create type on a path",
+          "url": "https://helpx.adobe.com/illustrator/desktop/design-with-text/edit-format-text/create-type-on-a-path.html"
+        },
+        {
+          "title": "Move or flip text",
+          "url": "https://helpx.adobe.com/illustrator/desktop/design-with-text/edit-format-text/move-or-flip-text-on-paths.html"
+        },
+        {
+          "title": "Adjust text alignment and spacing on paths",
+          "url": "https://helpx.adobe.com/illustrator/desktop/design-with-text/edit-format-text/adjust-text-alignment-and-spacing-on-paths.html"
+        }
+      ],
+      "path": "skills/design/illustrator/en/circular-type/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/en/circular-type/SKILL.md",
+      "webPath": "skills/design/illustrator/en/circular-type/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/en/circular-type/",
+      "assets": [
+        "skills/design/illustrator/en/circular-type/assets/setup.svg",
+        "skills/design/illustrator/en/circular-type/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/en/combo-graph",
+      "slug": "combo-graph",
+      "name": "illustrator-combo-graph",
+      "title": "Combine actuals and targets in a live graph",
+      "description": "Use the legend to change one data series to a line and preserve the editable graph data.",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Column Graph",
+        "Line Graph",
+        "Group Selection",
+        "data"
+      ],
+      "sources": [
+        {
+          "title": "Create graphs",
+          "url": "https://helpx.adobe.com/illustrator/desktop/automate-visualize-data/visualize-data/create-graphs.html"
+        },
+        {
+          "title": "Add graph labels and data sets",
+          "url": "https://helpx.adobe.com/illustrator/desktop/automate-visualize-data/visualize-data/add-graph-labels-and-data-sets.html"
+        },
+        {
+          "title": "Select parts of a graph",
+          "url": "https://helpx.adobe.com/illustrator/desktop/automate-visualize-data/visualize-data/select-parts-of-a-graph.html"
+        },
+        {
+          "title": "Combine different graph types",
+          "url": "https://helpx.adobe.com/illustrator/desktop/automate-visualize-data/visualize-data/combine-different-graph-types.html"
+        },
+        {
+          "title": "Add graph data",
+          "url": "https://helpx.adobe.com/illustrator/desktop/automate-visualize-data/visualize-data/add-graph-data.html"
+        }
+      ],
+      "path": "skills/design/illustrator/en/combo-graph/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/en/combo-graph/SKILL.md",
+      "webPath": "skills/design/illustrator/en/combo-graph/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/en/combo-graph/",
+      "assets": [
+        "skills/design/illustrator/en/combo-graph/assets/setup.svg",
+        "skills/design/illustrator/en/combo-graph/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/en/compound-logo",
+      "slug": "compound-logo",
+      "name": "illustrator-compound-logo",
+      "title": "Build a cloud logo with a movable cutout",
+      "description": "Merge overlapping lobes with Shape Builder and keep the negative space editable in Pathfinder.",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Shape Builder",
+        "Pathfinder",
+        "compound shape",
+        "logo"
+      ],
+      "sources": [
+        {
+          "title": "Create shapes using the Shape Builder tool",
+          "url": "https://helpx.adobe.com/illustrator/desktop/manage-objects/reshape-transform-objects/create-shapes-using-the-shape-builder-tool.html"
+        },
+        {
+          "title": "Create compound shapes with Pathfinder",
+          "url": "https://helpx.adobe.com/illustrator/desktop/manage-objects/reshape-transform-objects/create-compound-shapes-with-pathfinder.html"
+        },
+        {
+          "title": "Pathfinder panel overview",
+          "url": "https://helpx.adobe.com/illustrator/desktop/manage-objects/reshape-transform-objects/pathfinder-panel-overview.html"
+        },
+        {
+          "title": "Design a Modern Gradient Logo Using Adobe Illustrator’s Shape Builder Tool",
+          "url": "https://blog.spoongraphics.co.uk/tutorials/videos/design-a-modern-gradient-logo-using-adobe-illustrators-shape-builder-tool"
+        }
+      ],
+      "path": "skills/design/illustrator/en/compound-logo/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/en/compound-logo/SKILL.md",
+      "webPath": "skills/design/illustrator/en/compound-logo/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/en/compound-logo/",
+      "assets": [
+        "skills/design/illustrator/en/compound-logo/assets/setup.svg",
+        "skills/design/illustrator/en/compound-logo/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/en/dimension-sheet",
+      "slug": "dimension-sheet",
+      "name": "illustrator-dimension-sheet",
+      "title": "Annotate a product drawing with dimensions",
+      "description": "Distinguish aligned and projected lengths, then dimension a corner and a circular hole at scale.",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Dimension",
+        "scale",
+        "diameter",
+        "technical drawing"
+      ],
+      "sources": [
+        {
+          "title": "Dimension tool options and settings",
+          "url": "https://helpx.adobe.com/illustrator/desktop/measure-and-align/plot-and-measure/dimension-tool-options-and-settings.html"
+        },
+        {
+          "title": "Plot the linear dimensions of objects",
+          "url": "https://helpx.adobe.com/illustrator/desktop/measure-and-align/plot-and-measure/plot-linear-dimensions-of-objects.html"
+        },
+        {
+          "title": "Plot the angular dimensions of objects",
+          "url": "https://helpx.adobe.com/illustrator/desktop/measure-and-align/plot-and-measure/plot-angular-dimensions-of-objects.html"
+        },
+        {
+          "title": "Plot radial dimensions of objects",
+          "url": "https://helpx.adobe.com/illustrator/desktop/measure-and-align/plot-and-measure/plot-radial-dimensions-of-objects.html"
+        }
+      ],
+      "path": "skills/design/illustrator/en/dimension-sheet/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/en/dimension-sheet/SKILL.md",
+      "webPath": "skills/design/illustrator/en/dimension-sheet/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/en/dimension-sheet/",
+      "assets": [
+        "skills/design/illustrator/en/dimension-sheet/assets/setup.svg",
+        "skills/design/illustrator/en/dimension-sheet/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/en/dynamic-symbols",
+      "slug": "dynamic-symbols",
+      "name": "illustrator-dynamic-symbols",
+      "title": "Build a family of color variants with Dynamic Symbols",
+      "description": "Override colors on individual instances while sharing geometry across an icon family.",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Dynamic Symbols",
+        "instances",
+        "overrides",
+        "icons"
+      ],
+      "sources": [
+        {
+          "title": "Create and place symbols",
+          "url": "https://helpx.adobe.com/illustrator/desktop/manage-objects/traces-mockups-symbols/create-and-place-symbols.html"
+        },
+        {
+          "title": "Symbols panel options",
+          "url": "https://helpx.adobe.com/illustrator/desktop/manage-objects/traces-mockups-symbols/symbols-panel-options.html"
+        },
+        {
+          "title": "Edit symbols",
+          "url": "https://helpx.adobe.com/illustrator/desktop/manage-objects/traces-mockups-symbols/edit-symbols.html"
+        }
+      ],
+      "path": "skills/design/illustrator/en/dynamic-symbols/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/en/dynamic-symbols/SKILL.md",
+      "webPath": "skills/design/illustrator/en/dynamic-symbols/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/en/dynamic-symbols/",
+      "assets": [
+        "skills/design/illustrator/en/dynamic-symbols/assets/setup.svg",
+        "skills/design/illustrator/en/dynamic-symbols/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/en/envelope-lettering",
+      "slug": "envelope-lettering",
+      "name": "illustrator-envelope-lettering",
+      "title": "Bend editable lettering into a pennant",
+      "description": "Use a top object as an envelope, switch between content and contour edits and add a mesh when needed.",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Envelope Distort",
+        "warp",
+        "lettering",
+        "mesh"
+      ],
+      "sources": [
+        {
+          "title": "Distort objects with envelopes",
+          "url": "https://helpx.adobe.com/illustrator/desktop/manage-objects/reshape-transform-objects/distort-objects-with-envelopes.html"
+        },
+        {
+          "title": "Edit the contents of envelopes",
+          "url": "https://helpx.adobe.com/illustrator/desktop/manage-objects/reshape-transform-objects/edit-the-contents-of-envelopes.html"
+        }
+      ],
+      "path": "skills/design/illustrator/en/envelope-lettering/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/en/envelope-lettering/SKILL.md",
+      "webPath": "skills/design/illustrator/en/envelope-lettering/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/en/envelope-lettering/",
+      "assets": [
+        "skills/design/illustrator/en/envelope-lettering/assets/setup.svg",
+        "skills/design/illustrator/en/envelope-lettering/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/en/freeform-gradient",
+      "slug": "freeform-gradient",
+      "name": "illustrator-freeform-gradient",
+      "title": "Shape a flowing color field with Freeform Gradient",
+      "description": "Combine independent points with a curved line of stops and tune the spread of each color pool.",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Freeform Gradient",
+        "Points",
+        "Lines",
+        "Spread"
+      ],
+      "sources": [
+        {
+          "title": "Apply freeform gradients",
+          "url": "https://helpx.adobe.com/illustrator/desktop/paint-and-fill/create-and-edit-gradients/create-and-apply-freeform-gradients.html"
+        },
+        {
+          "title": "Recolor artwork",
+          "url": "https://helpx.adobe.com/illustrator/desktop/manage-colors/modify-colors/recolor-artwork.html"
+        }
+      ],
+      "path": "skills/design/illustrator/en/freeform-gradient/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/en/freeform-gradient/SKILL.md",
+      "webPath": "skills/design/illustrator/en/freeform-gradient/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/en/freeform-gradient/",
+      "assets": [
+        "skills/design/illustrator/en/freeform-gradient/assets/setup.svg",
+        "skills/design/illustrator/en/freeform-gradient/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/en/gradient-mesh",
+      "slug": "gradient-mesh",
+      "name": "illustrator-gradient-mesh",
+      "title": "Model a glossy bead with Gradient Mesh",
+      "description": "Shape a highlight with mesh handles and keep reflected light separate from the core shadow.",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Gradient Mesh",
+        "mesh points",
+        "shading",
+        "highlights"
+      ],
+      "sources": [
+        {
+          "title": "Create mesh objects",
+          "url": "https://helpx.adobe.com/illustrator/desktop/paint-and-fill/create-and-edit-meshes/create-mesh-objects.html"
+        },
+        {
+          "title": "Edit mesh objects",
+          "url": "https://helpx.adobe.com/illustrator/desktop/paint-and-fill/create-and-edit-meshes/edit-mesh-objects.html"
+        }
+      ],
+      "path": "skills/design/illustrator/en/gradient-mesh/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/en/gradient-mesh/SKILL.md",
+      "webPath": "skills/design/illustrator/en/gradient-mesh/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/en/gradient-mesh/",
+      "assets": [
+        "skills/design/illustrator/en/gradient-mesh/assets/setup.svg",
+        "skills/design/illustrator/en/gradient-mesh/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/en/icon-export",
+      "slug": "icon-export",
+      "name": "illustrator-icon-export",
+      "title": "Export an icon family as SVG and scaled PNGs",
+      "description": "Collect grouped icons separately, preserve intended padding and export named 1×, 2× and vector files.",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Asset Export",
+        "SVG",
+        "PNG",
+        "Export for Screens",
+        "pixel preview"
+      ],
+      "sources": [
+        {
+          "title": "Collect and export assets from the Asset Export panel",
+          "url": "https://helpx.adobe.com/illustrator/desktop/save-and-export/export-files-to-different-formats/collect-and-export-assets-from-asset-export-panel.html"
+        },
+        {
+          "title": "Export artboards and assets for screens",
+          "url": "https://helpx.adobe.com/illustrator/desktop/save-and-export/export-files-to-different-formats/export-artboards-and-assets-for-screens.html"
+        },
+        {
+          "title": "Draw pixel-perfect art",
+          "url": "https://helpx.adobe.com/illustrator/desktop/measure-and-align/grids-and-guides/draw-pixel-perfect-art.html"
+        }
+      ],
+      "path": "skills/design/illustrator/en/icon-export/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/en/icon-export/SKILL.md",
+      "webPath": "skills/design/illustrator/en/icon-export/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/en/icon-export/",
+      "assets": [
+        "skills/design/illustrator/en/icon-export/assets/setup.svg",
+        "skills/design/illustrator/en/icon-export/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/en/inflated-icon",
+      "slug": "inflated-icon",
+      "name": "illustrator-inflated-icon",
+      "title": "Light and render an inflated 3D icon",
+      "description": "Compare Inflate and Extrude on a flat emblem, then balance highlights, ambient light and ray tracing.",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "3D and Materials",
+        "Inflate",
+        "Extrude",
+        "lighting",
+        "ray tracing"
+      ],
+      "sources": [
+        {
+          "title": "Create 3D vector artwork",
+          "url": "https://helpx.adobe.com/illustrator/desktop/special-effects-styles/create-3d-graphics/create-3d-vector-artwork.html"
+        },
+        {
+          "title": "3D and Materials panel options",
+          "url": "https://helpx.adobe.com/illustrator/desktop/special-effects-styles/create-3d-graphics/3d-materials-panel-options.html"
+        },
+        {
+          "title": "Render 3D vector artwork",
+          "url": "https://helpx.adobe.com/illustrator/desktop/special-effects-styles/create-3d-graphics/render-3d-vector-artwork.html"
+        }
+      ],
+      "path": "skills/design/illustrator/en/inflated-icon/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/en/inflated-icon/SKILL.md",
+      "webPath": "skills/design/illustrator/en/inflated-icon/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/en/inflated-icon/",
+      "assets": [
+        "skills/design/illustrator/en/inflated-icon/assets/setup.svg",
+        "skills/design/illustrator/en/inflated-icon/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/en/intertwine-rings",
+      "slug": "intertwine-rings",
+      "name": "illustrator-intertwine-rings",
+      "title": "Weave two rings into an editable monogram",
+      "description": "Reverse one crossing locally, then refine the weave without cutting the ring paths.",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Intertwine",
+        "logo",
+        "overlap",
+        "stacking order"
+      ],
+      "sources": [
+        {
+          "title": "Intertwine objects",
+          "url": "https://helpx.adobe.com/illustrator/desktop/manage-objects/reshape-transform-objects/create-intertwined-objects.html"
+        }
+      ],
+      "path": "skills/design/illustrator/en/intertwine-rings/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/en/intertwine-rings/SKILL.md",
+      "webPath": "skills/design/illustrator/en/intertwine-rings/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/en/intertwine-rings/",
+      "assets": [
+        "skills/design/illustrator/en/intertwine-rings/assets/setup.svg",
+        "skills/design/illustrator/en/intertwine-rings/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/en/isometric-ssr",
+      "slug": "isometric-ssr",
+      "name": "illustrator-isometric-ssr",
+      "title": "Project three isometric faces with scale, shear and rotate",
+      "description": "Project flat artwork onto a 30° isometric grid with exact scale and signed angles for each face.",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "isometric",
+        "SSR",
+        "Scale",
+        "Shear",
+        "Rotate"
+      ],
+      "sources": [
+        {
+          "title": "Scale objects",
+          "url": "https://helpx.adobe.com/illustrator/desktop/manage-objects/reshape-transform-objects/scale-objects.html"
+        },
+        {
+          "title": "Shear objects",
+          "url": "https://helpx.adobe.com/illustrator/desktop/manage-objects/reshape-transform-objects/shear-objects.html"
+        },
+        {
+          "title": "Align graphic objects with guides",
+          "url": "https://helpx.adobe.com/illustrator/desktop/measure-and-align/grids-and-guides/align-graphic-objects-with-guides.html"
+        },
+        {
+          "title": "How to Create Advanced Isometric Illustrations Using the SSR Method | Envato Tuts+",
+          "url": "https://design.tutsplus.com/tutorials/how-to-create-advanced-isometric-illustrations-using-the-ssr-method--vector-1058"
+        }
+      ],
+      "path": "skills/design/illustrator/en/isometric-ssr/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/en/isometric-ssr/SKILL.md",
+      "webPath": "skills/design/illustrator/en/isometric-ssr/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/en/isometric-ssr/",
+      "assets": [
+        "skills/design/illustrator/en/isometric-ssr/assets/setup.svg",
+        "skills/design/illustrator/en/isometric-ssr/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/en/live-paint-gaps",
+      "slug": "live-paint-gaps",
+      "name": "illustrator-live-paint-gaps",
+      "title": "Color open linework without leaking across gaps",
+      "description": "Detect tiny gaps, isolate paintable faces and convert temporary gap closures into real paths.",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Live Paint",
+        "Gap Options",
+        "faces",
+        "illustration"
+      ],
+      "sources": [
+        {
+          "title": "Create Live Paint groups",
+          "url": "https://helpx.adobe.com/illustrator/desktop/paint-and-fill/learn-painting-basics/create-live-paint-groups.html"
+        },
+        {
+          "title": "Paint with the Live Paint Bucket tool",
+          "url": "https://helpx.adobe.com/illustrator/desktop/paint-and-fill/learn-painting-basics/paint-with-the-live-paint-bucket-tool.html"
+        },
+        {
+          "title": "Find and close gaps in Live Paint groups",
+          "url": "https://helpx.adobe.com/illustrator/desktop/paint-and-fill/learn-painting-basics/find-and-close-gaps-in-live-paint-groups.html"
+        }
+      ],
+      "path": "skills/design/illustrator/en/live-paint-gaps/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/en/live-paint-gaps/SKILL.md",
+      "webPath": "skills/design/illustrator/en/live-paint-gaps/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/en/live-paint-gaps/",
+      "assets": [
+        "skills/design/illustrator/en/live-paint-gaps/assets/setup.svg",
+        "skills/design/illustrator/en/live-paint-gaps/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/en/map-packaging",
+      "slug": "map-packaging",
+      "name": "illustrator-map-packaging",
+      "title": "Map grouped label artwork onto a 3D carton",
+      "description": "Extrude a front panel, add one graphic to Materials and position it on the correct face.",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "3D and Materials",
+        "map artwork",
+        "packaging",
+        "graphics"
+      ],
+      "sources": [
+        {
+          "title": "3D and Materials panel options",
+          "url": "https://helpx.adobe.com/illustrator/desktop/special-effects-styles/create-3d-graphics/3d-materials-panel-options.html"
+        },
+        {
+          "title": "Map artworks on 3D object",
+          "url": "https://helpx.adobe.com/illustrator/desktop/special-effects-styles/create-3d-graphics/map-artwork-on-3d-objects.html"
+        },
+        {
+          "title": "Add artworks to the 3D panel",
+          "url": "https://helpx.adobe.com/illustrator/desktop/special-effects-styles/create-3d-graphics/add-artwork-to-the-3d-panel.html"
+        }
+      ],
+      "path": "skills/design/illustrator/en/map-packaging/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/en/map-packaging/SKILL.md",
+      "webPath": "skills/design/illustrator/en/map-packaging/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/en/map-packaging/",
+      "assets": [
+        "skills/design/illustrator/en/map-packaging/assets/setup.svg",
+        "skills/design/illustrator/en/map-packaging/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/en/mask-fade",
+      "slug": "mask-fade",
+      "name": "illustrator-mask-fade",
+      "title": "Clip a photo to a circle and fade one edge",
+      "description": "Nest a hard vector crop inside a grayscale opacity mask and reposition each independently.",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "clipping mask",
+        "opacity mask",
+        "Transparency",
+        "gradient"
+      ],
+      "sources": [
+        {
+          "title": "Hide parts of objects with clipping masks",
+          "url": "https://helpx.adobe.com/illustrator/desktop/manage-objects/edit-objects/hide-parts-of-objects-with-clipping-masks.html"
+        },
+        {
+          "title": "Adjust transparency using opacity masks",
+          "url": "https://helpx.adobe.com/illustrator/desktop/manage-colors/apply-transparency-and-blending/create-transparency-using-opacity-masks.html"
+        },
+        {
+          "title": "Clip and invert opacity masks",
+          "url": "https://helpx.adobe.com/illustrator/desktop/manage-colors/apply-transparency-and-blending/invert-or-clip-opacity-masks.html"
+        }
+      ],
+      "path": "skills/design/illustrator/en/mask-fade/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/en/mask-fade/SKILL.md",
+      "webPath": "skills/design/illustrator/en/mask-fade/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/en/mask-fade/",
+      "assets": [
+        "skills/design/illustrator/en/mask-fade/assets/setup.svg",
+        "skills/design/illustrator/en/mask-fade/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/en/pattern-brush",
+      "slug": "pattern-brush",
+      "name": "illustrator-pattern-brush",
+      "title": "Wrap a Pattern Brush around frame corners",
+      "description": "Define side and corner artwork, then distribute complete repeats along a frame.",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Pattern Brush",
+        "corner tiles",
+        "border",
+        "spacing"
+      ],
+      "sources": [
+        {
+          "title": "Create brushes",
+          "url": "https://helpx.adobe.com/illustrator/desktop/paint-and-fill/apply-and-edit-strokes/create-brushes.html"
+        },
+        {
+          "title": "Brushes panel overview",
+          "url": "https://helpx.adobe.com/illustrator/desktop/paint-and-fill/apply-and-edit-strokes/brushes-panel-overview.html"
+        },
+        {
+          "title": "Modify brushes",
+          "url": "https://helpx.adobe.com/illustrator/desktop/paint-and-fill/apply-and-edit-strokes/modify-brushes.html"
+        }
+      ],
+      "path": "skills/design/illustrator/en/pattern-brush/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/en/pattern-brush/SKILL.md",
+      "webPath": "skills/design/illustrator/en/pattern-brush/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/en/pattern-brush/",
+      "assets": [
+        "skills/design/illustrator/en/pattern-brush/assets/setup.svg",
+        "skills/design/illustrator/en/pattern-brush/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/en/pdfx-bleed",
+      "slug": "pdfx-bleed",
+      "name": "illustrator-pdfx-bleed",
+      "title": "Export a full-bleed business card as PDF/X-4",
+      "description": "Separate trim from bleed, set mark offsets and preserve a printer-approved PDF/X output intent.",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "PDF/X-4",
+        "bleed",
+        "trim marks",
+        "output intent",
+        "prepress"
+      ],
+      "sources": [
+        {
+          "title": "Save and export Adobe PDF files",
+          "url": "https://helpx.adobe.com/illustrator/desktop/save-and-export/export-files-to-different-formats/save-and-export-adobe-pdf-files.html"
+        },
+        {
+          "title": "Adobe PDF presets",
+          "url": "https://helpx.adobe.com/illustrator/desktop/save-and-export/export-files-to-different-formats/adobe-pdf-presets.html"
+        },
+        {
+          "title": "PDF marks, bleeds, and color output options",
+          "url": "https://helpx.adobe.com/illustrator/desktop/save-and-export/export-files-to-different-formats/pdf-marks-bleeds-and-color-output-options.html"
+        },
+        {
+          "title": "How To Prepare a Business Card Design for Print",
+          "url": "https://blog.spoongraphics.co.uk/tutorials/how-to-prepare-a-business-card-design-for-print"
+        }
+      ],
+      "path": "skills/design/illustrator/en/pdfx-bleed/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/en/pdfx-bleed/SKILL.md",
+      "webPath": "skills/design/illustrator/en/pdfx-bleed/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/en/pdfx-bleed/",
+      "assets": [
+        "skills/design/illustrator/en/pdfx-bleed/assets/setup.svg",
+        "skills/design/illustrator/en/pdfx-bleed/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/en/pen-curvature",
+      "slug": "pen-curvature",
+      "name": "illustrator-pen-curvature",
+      "title": "Draw a leaf with smooth shoulders and pointed tips",
+      "description": "Control Bézier tangents at the widest points and split handles where two curves meet at a tip.",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Pen",
+        "Curvature",
+        "Bézier",
+        "anchors",
+        "handles"
+      ],
+      "sources": [
+        {
+          "title": "Draw curves with the Pen tool",
+          "url": "https://helpx.adobe.com/illustrator/desktop/draw-shapes-and-paths/draw-shapes/draw-curves-with-the-pen-tool.html"
+        },
+        {
+          "title": "Draw shapes with the Curvature tool",
+          "url": "https://helpx.adobe.com/illustrator/desktop/draw-shapes-and-paths/draw-shapes/draw-shapes-with-the-curvature-tool.html"
+        },
+        {
+          "title": "Convert anchor points on a path",
+          "url": "https://helpx.adobe.com/illustrator/desktop/draw-shapes-and-paths/modify-paths/convert-anchor-points-on-a-path.html"
+        }
+      ],
+      "path": "skills/design/illustrator/en/pen-curvature/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/en/pen-curvature/SKILL.md",
+      "webPath": "skills/design/illustrator/en/pen-curvature/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/en/pen-curvature/",
+      "assets": [
+        "skills/design/illustrator/en/pen-curvature/assets/setup.svg",
+        "skills/design/illustrator/en/pen-curvature/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/en/perspective-signage",
+      "slug": "perspective-signage",
+      "name": "illustrator-perspective-signage",
+      "title": "Put matching signs on two perspective planes",
+      "description": "Transfer flat graphics onto left and right grid planes and move them without losing convergence.",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Perspective Grid",
+        "Perspective Selection",
+        "vanishing point"
+      ],
+      "sources": [
+        {
+          "title": "Draw objects in perspective",
+          "url": "https://helpx.adobe.com/illustrator/desktop/manage-objects/reshape-transform-objects/draw-objects-in-perspective.html"
+        },
+        {
+          "title": "Draw and modify objects on the perspective grid",
+          "url": "https://helpx.adobe.com/illustrator/desktop/manage-objects/reshape-transform-objects/draw-and-modify-objects-on-perspective-grid.html"
+        },
+        {
+          "title": "Default keyboard shortcuts for Illustrator",
+          "url": "https://helpx.adobe.com/illustrator/desktop/get-started/preferences-and-settings/default-keyboard-shortcuts-for-illustrator.html"
+        }
+      ],
+      "path": "skills/design/illustrator/en/perspective-signage/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/en/perspective-signage/SKILL.md",
+      "webPath": "skills/design/illustrator/en/perspective-signage/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/en/perspective-signage/",
+      "assets": [
+        "skills/design/illustrator/en/perspective-signage/assets/setup.svg",
+        "skills/design/illustrator/en/perspective-signage/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/en/photo-mockup",
+      "slug": "photo-mockup",
+      "name": "illustrator-photo-mockup",
+      "title": "Wrap a brand mark around a product photo",
+      "description": "Fit a vector mark to a photographed surface, reposition the artwork and revise the embedded symbol.",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Mockup",
+        "branding",
+        "packaging",
+        "symbols"
+      ],
+      "sources": [
+        {
+          "title": "Create mockups for images",
+          "url": "https://helpx.adobe.com/illustrator/desktop/manage-objects/traces-mockups-symbols/create-mockups-for-images.html"
+        },
+        {
+          "title": "Edit mockups",
+          "url": "https://helpx.adobe.com/illustrator/desktop/manage-objects/traces-mockups-symbols/edit-mockups.html"
+        }
+      ],
+      "path": "skills/design/illustrator/en/photo-mockup/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/en/photo-mockup/SKILL.md",
+      "webPath": "skills/design/illustrator/en/photo-mockup/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/en/photo-mockup/",
+      "assets": [
+        "skills/design/illustrator/en/photo-mockup/assets/setup.svg",
+        "skills/design/illustrator/en/photo-mockup/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/en/radial-repeat",
+      "slug": "radial-repeat",
+      "name": "illustrator-radial-repeat",
+      "title": "Construct a live twelve-petal rosette",
+      "description": "Set angular spacing by instance count and tune overlap with the radius and split handles.",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Radial Repeat",
+        "rosette",
+        "instances",
+        "symmetry"
+      ],
+      "sources": [
+        {
+          "title": "Create radial repeats",
+          "url": "https://helpx.adobe.com/illustrator/desktop/paint-and-fill/create-and-edit-patterns/create-radial-repeats.html"
+        },
+        {
+          "title": "Set radial repeat options",
+          "url": "https://helpx.adobe.com/illustrator/desktop/paint-and-fill/create-and-edit-patterns/set-radial-repeat-options.html"
+        }
+      ],
+      "path": "skills/design/illustrator/en/radial-repeat/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/en/radial-repeat/SKILL.md",
+      "webPath": "skills/design/illustrator/en/radial-repeat/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/en/radial-repeat/",
+      "assets": [
+        "skills/design/illustrator/en/radial-repeat/assets/setup.svg",
+        "skills/design/illustrator/en/radial-repeat/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/en/scatter-texture",
+      "slug": "scatter-texture",
+      "name": "illustrator-scatter-texture",
+      "title": "Brush a controlled spray of grain along a curve",
+      "description": "Randomize size, spacing and perpendicular offset while keeping a directional texture editable.",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Scatter Brush",
+        "grain",
+        "random",
+        "texture"
+      ],
+      "sources": [
+        {
+          "title": "Create brushes",
+          "url": "https://helpx.adobe.com/illustrator/desktop/paint-and-fill/apply-and-edit-strokes/create-brushes.html"
+        },
+        {
+          "title": "Brushes panel overview",
+          "url": "https://helpx.adobe.com/illustrator/desktop/paint-and-fill/apply-and-edit-strokes/brushes-panel-overview.html"
+        },
+        {
+          "title": "Modify brushes",
+          "url": "https://helpx.adobe.com/illustrator/desktop/paint-and-fill/apply-and-edit-strokes/modify-brushes.html"
+        }
+      ],
+      "path": "skills/design/illustrator/en/scatter-texture/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/en/scatter-texture/SKILL.md",
+      "webPath": "skills/design/illustrator/en/scatter-texture/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/en/scatter-texture/",
+      "assets": [
+        "skills/design/illustrator/en/scatter-texture/assets/setup.svg",
+        "skills/design/illustrator/en/scatter-texture/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/en/spot-dieline",
+      "slug": "spot-dieline",
+      "name": "illustrator-spot-dieline",
+      "title": "Separate a spot-color cut contour from print artwork",
+      "description": "Put a closed die line on its own plate, apply overprint when requested and inspect the inks underneath.",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "dieline",
+        "spot color",
+        "Overprint Stroke",
+        "Separations Preview"
+      ],
+      "sources": [
+        {
+          "title": "Create spot-color swatches",
+          "url": "https://helpx.adobe.com/illustrator/desktop/manage-colors/use-swatches/create-spot-color-swatches.html"
+        },
+        {
+          "title": "Set up and manage overprinting",
+          "url": "https://helpx.adobe.com/illustrator/desktop/manage-colors/apply-transparency-and-blending/set-up-and-manage-overprinting.html"
+        },
+        {
+          "title": "Preview color separations",
+          "url": "https://helpx.adobe.com/illustrator/desktop/manage-colors/learn-color-basics/preview-color-separations.html"
+        },
+        {
+          "title": "Default keyboard shortcuts for Illustrator",
+          "url": "https://helpx.adobe.com/illustrator/desktop/get-started/preferences-and-settings/default-keyboard-shortcuts-for-illustrator.html"
+        }
+      ],
+      "path": "skills/design/illustrator/en/spot-dieline/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/en/spot-dieline/SKILL.md",
+      "webPath": "skills/design/illustrator/en/spot-dieline/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/en/spot-dieline/",
+      "assets": [
+        "skills/design/illustrator/en/spot-dieline/assets/setup.svg",
+        "skills/design/illustrator/en/spot-dieline/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/en/threaded-panels",
+      "slug": "threaded-panels",
+      "name": "illustrator-threaded-panels",
+      "title": "Flow package copy through columns and panels",
+      "description": "Calculate the column width after insets, then thread excess copy into a second package panel.",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Area Type",
+        "threaded text",
+        "columns",
+        "packaging"
+      ],
+      "sources": [
+        {
+          "title": "Add rows and columns to text",
+          "url": "https://helpx.adobe.com/illustrator/desktop/design-with-text/add-manage-text/add-rows-and-columns-to-text.html"
+        },
+        {
+          "title": "Add margins to text and adjust the first baseline",
+          "url": "https://helpx.adobe.com/illustrator/desktop/design-with-text/add-manage-text/add-margins-to-text-and-adjust-the-first-baseline.html"
+        },
+        {
+          "title": "Create text threads between objects",
+          "url": "https://helpx.adobe.com/illustrator/desktop/design-with-text/add-manage-text/create-text-threads-between-objects.html"
+        }
+      ],
+      "path": "skills/design/illustrator/en/threaded-panels/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/en/threaded-panels/SKILL.md",
+      "webPath": "skills/design/illustrator/en/threaded-panels/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/en/threaded-panels/",
+      "assets": [
+        "skills/design/illustrator/en/threaded-panels/assets/setup.svg",
+        "skills/design/illustrator/en/threaded-panels/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/en/touch-type",
+      "slug": "touch-type",
+      "name": "illustrator-touch-type",
+      "title": "Fit a variable-font wordmark and tune one letter",
+      "description": "Fit a headline with the width axis, rotate one character and repair spacing on either side.",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Touch Type",
+        "variable font",
+        "kerning",
+        "wordmark"
+      ],
+      "sources": [
+        {
+          "title": "Find, apply, and adjust variable fonts",
+          "url": "https://helpx.adobe.com/illustrator/desktop/design-with-text/fonts-and-scripts/find-apply-and-adjust-variable-fonts.html"
+        },
+        {
+          "title": "Add text in Illustrator with Type, Area Type, and Touch Type tools",
+          "url": "https://helpx.adobe.com/illustrator/desktop/design-with-text/add-manage-text/add-text-illustrator-text-tools.html"
+        },
+        {
+          "title": "Adjust kerning and tracking",
+          "url": "https://helpx.adobe.com/illustrator/desktop/design-with-text/edit-format-text/adjust-kerning-and-tracking.html"
+        },
+        {
+          "title": "Default keyboard shortcuts for Illustrator",
+          "url": "https://helpx.adobe.com/illustrator/desktop/get-started/preferences-and-settings/default-keyboard-shortcuts-for-illustrator.html"
+        }
+      ],
+      "path": "skills/design/illustrator/en/touch-type/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/en/touch-type/SKILL.md",
+      "webPath": "skills/design/illustrator/en/touch-type/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/en/touch-type/",
+      "assets": [
+        "skills/design/illustrator/en/touch-type/assets/setup.svg",
+        "skills/design/illustrator/en/touch-type/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/en/trace-cleanup",
+      "slug": "trace-cleanup",
+      "name": "illustrator-trace-cleanup",
+      "title": "Trace a scanned ink mark into clean paths",
+      "description": "Tune threshold and noise before expanding, then simplify selected contours without closing small counters.",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Image Trace",
+        "Threshold",
+        "Noise",
+        "Expand",
+        "Simplify"
+      ],
+      "sources": [
+        {
+          "title": "Vectorize images using Image Trace",
+          "url": "https://helpx.adobe.com/illustrator/desktop/manage-objects/traces-mockups-symbols/trace-images-to-convert-raster-into-vector-artwork.html"
+        },
+        {
+          "title": "Image Trace panel options",
+          "url": "https://helpx.adobe.com/illustrator/desktop/manage-objects/traces-mockups-symbols/image-trace-panel-options.html"
+        },
+        {
+          "title": "Edit tracing results",
+          "url": "https://helpx.adobe.com/illustrator/desktop/manage-objects/traces-mockups-symbols/edit-image-trace-results.html"
+        },
+        {
+          "title": "Manually simplify paths",
+          "url": "https://helpx.adobe.com/illustrator/desktop/draw-shapes-and-paths/modify-paths/manually-simplify-paths.html"
+        }
+      ],
+      "path": "skills/design/illustrator/en/trace-cleanup/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/en/trace-cleanup/SKILL.md",
+      "webPath": "skills/design/illustrator/en/trace-cleanup/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/en/trace-cleanup/",
+      "assets": [
+        "skills/design/illustrator/en/trace-cleanup/assets/setup.svg",
+        "skills/design/illustrator/en/trace-cleanup/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/en/variable-badges",
+      "slug": "variable-badges",
+      "name": "illustrator-variable-badges",
+      "title": "Generate event badges from CSV data sets",
+      "description": "Bind text and linked portraits to Variables and export one numbered file for each row with Actions.",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Variables",
+        "CSV",
+        "data sets",
+        "Actions",
+        "batch export"
+      ],
+      "sources": [
+        {
+          "title": "Set up data source files",
+          "url": "https://helpx.adobe.com/illustrator/desktop/automate-visualize-data/automate-actions/set-up-data-source-files.html"
+        },
+        {
+          "title": "Import data source files",
+          "url": "https://helpx.adobe.com/illustrator/desktop/automate-visualize-data/automate-actions/import-data-source-files.html"
+        },
+        {
+          "title": "Work with variables",
+          "url": "https://helpx.adobe.com/illustrator/desktop/automate-visualize-data/automate-actions/work-with-variables.html"
+        },
+        {
+          "title": "Create new actions",
+          "url": "https://helpx.adobe.com/illustrator/desktop/automate-visualize-data/automate-actions/record-actions.html"
+        },
+        {
+          "title": "Batch options",
+          "url": "https://helpx.adobe.com/illustrator/desktop/automate-visualize-data/automate-actions/batch-options.html"
+        }
+      ],
+      "path": "skills/design/illustrator/en/variable-badges/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/en/variable-badges/SKILL.md",
+      "webPath": "skills/design/illustrator/en/variable-badges/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/en/variable-badges/",
+      "assets": [
+        "skills/design/illustrator/en/variable-badges/assets/setup.svg",
+        "skills/design/illustrator/en/variable-badges/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/en/vertical-cjk",
+      "slug": "vertical-cjk",
+      "name": "illustrator-vertical-cjk",
+      "title": "Keep dates upright in vertical CJK labels",
+      "description": "Fit a two-digit date and a compact two-line note into live vertical East Asian type.",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Tate-chu-yoko",
+        "Warichu",
+        "vertical type",
+        "East Asian"
+      ],
+      "sources": [
+        {
+          "title": "Set up East Asian type options",
+          "url": "https://helpx.adobe.com/illustrator/desktop/design-with-text/fonts-and-scripts/set-up-east-asian-type-options.html"
+        },
+        {
+          "title": "Format East Asian characters in vertical text",
+          "url": "https://helpx.adobe.com/illustrator/desktop/design-with-text/edit-format-text/format-east-asian-characters-in-vertical-text.html"
+        }
+      ],
+      "path": "skills/design/illustrator/en/vertical-cjk/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/en/vertical-cjk/SKILL.md",
+      "webPath": "skills/design/illustrator/en/vertical-cjk/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/en/vertical-cjk/",
+      "assets": [
+        "skills/design/illustrator/en/vertical-cjk/assets/setup.svg",
+        "skills/design/illustrator/en/vertical-cjk/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/en/width-profile",
+      "slug": "width-profile",
+      "name": "illustrator-width-profile",
+      "title": "Draw a tapered flourish and save its width profile",
+      "description": "Build an asymmetric downstroke, taper both ends and transfer the weight pattern to another curve.",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Width tool",
+        "calligraphy",
+        "variable stroke",
+        "width profile"
+      ],
+      "sources": [
+        {
+          "title": "Create variable-width strokes",
+          "url": "https://helpx.adobe.com/illustrator/desktop/paint-and-fill/apply-and-edit-strokes/create-variable-width-strokes.html"
+        },
+        {
+          "title": "Edit appearance attributes",
+          "url": "https://helpx.adobe.com/illustrator/desktop/special-effects-styles/apply-graphic-styles/edit-appearance-attributes.html"
+        }
+      ],
+      "path": "skills/design/illustrator/en/width-profile/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/en/width-profile/SKILL.md",
+      "webPath": "skills/design/illustrator/en/width-profile/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/en/width-profile/",
+      "assets": [
+        "skills/design/illustrator/en/width-profile/assets/setup.svg",
+        "skills/design/illustrator/en/width-profile/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/zh-CN/appearance-depth",
+      "slug": "appearance-depth",
+      "name": "illustrator-appearance-depth",
+      "title": "用外观面板给徽章叠双边框和立体投影",
+      "description": "在外观面板排列多重填充与描边，只给底层填充添加变换副本。",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "外观",
+        "变换",
+        "多重描边",
+        "多重填色",
+        "图形样式"
+      ],
+      "sources": [
+        {
+          "title": "创建多种填充和描边",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/paint-and-fill/learn-painting-basics/create-multiple-fills-and-strokes.html"
+        },
+        {
+          "title": "编辑外观属性",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/special-effects-styles/apply-graphic-styles/edit-appearance-attributes.html"
+        },
+        {
+          "title": "Illustrator 中的扭曲和变换效果",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/manage-objects/reshape-transform-objects/distort-and-transform-effects-in-illustrator.html"
+        },
+        {
+          "title": "设置图形外观样式",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/special-effects-styles/apply-graphic-styles/apply-graphic-styles.html"
+        }
+      ],
+      "path": "skills/design/illustrator/zh-CN/appearance-depth/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/zh-CN/appearance-depth/SKILL.md",
+      "webPath": "skills/design/illustrator/zh-CN/appearance-depth/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/zh-CN/appearance-depth/",
+      "assets": [
+        "skills/design/illustrator/zh-CN/appearance-depth/assets/setup.svg",
+        "skills/design/illustrator/zh-CN/appearance-depth/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/zh-CN/art-brush",
+      "slug": "art-brush",
+      "name": "illustrator-art-brush",
+      "title": "用艺术画笔拉长藤蔓并保护两端",
+      "description": "让拉伸只发生在藤茎中段，用描边颜色为黑色笔刷原稿着色。",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "艺术画笔",
+        "参考线",
+        "淡色",
+        "植物插画"
+      ],
+      "sources": [
+        {
+          "title": "创建画笔",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/paint-and-fill/apply-and-edit-strokes/create-brushes.html"
+        },
+        {
+          "title": "画笔面板概述",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/paint-and-fill/apply-and-edit-strokes/brushes-panel-overview.html"
+        },
+        {
+          "title": "修改画笔",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/paint-and-fill/apply-and-edit-strokes/modify-brushes.html"
+        }
+      ],
+      "path": "skills/design/illustrator/zh-CN/art-brush/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/zh-CN/art-brush/SKILL.md",
+      "webPath": "skills/design/illustrator/zh-CN/art-brush/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/zh-CN/art-brush/",
+      "assets": [
+        "skills/design/illustrator/zh-CN/art-brush/assets/setup.svg",
+        "skills/design/illustrator/zh-CN/art-brush/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/zh-CN/blend-spine",
+      "slug": "blend-spine",
+      "name": "illustrator-blend-spine",
+      "title": "用替换混合轴制作渐变节奏带",
+      "description": "让十根色条沿曲线改变长短和颜色，再切换朝向和排列方向。",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "混合工具",
+        "替换混合轴",
+        "指定步数",
+        "对齐路径"
+      ],
+      "sources": [
+        {
+          "title": "创建混合",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/manage-colors/apply-transparency-and-blending/create-object-blends.html"
+        },
+        {
+          "title": "混合选项概述",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/manage-colors/apply-transparency-and-blending/blend-options-overview.html"
+        },
+        {
+          "title": "修改混合对象的混合轴",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/manage-colors/apply-transparency-and-blending/modify-spine-of-blended-objects.html"
+        }
+      ],
+      "path": "skills/design/illustrator/zh-CN/blend-spine/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/zh-CN/blend-spine/SKILL.md",
+      "webPath": "skills/design/illustrator/zh-CN/blend-spine/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/zh-CN/blend-spine/",
+      "assets": [
+        "skills/design/illustrator/zh-CN/blend-spine/assets/setup.svg",
+        "skills/design/illustrator/zh-CN/blend-spine/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/zh-CN/brand-recolor",
+      "slug": "brand-recolor",
+      "name": "illustrator-brand-recolor",
+      "title": "用重新着色图稿和全局色色板管理品牌色",
+      "description": "联动旋转色相，从参考图提取配色，再把定稿颜色绑定到全局色色板。",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "重新着色图稿",
+        "全局色",
+        "色彩和谐",
+        "品牌色"
+      ],
+      "sources": [
+        {
+          "title": "重新着色图稿",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/manage-colors/modify-colors/recolor-artwork.html"
+        },
+        {
+          "title": "重新着色选项概述",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/manage-colors/modify-colors/recolor-options-overview.html"
+        },
+        {
+          "title": "创建印刷色色板",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/manage-colors/use-swatches/create-process-color-swatches.html"
+        },
+        {
+          "title": "选择具有相同填充和描边的对象",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/paint-and-fill/learn-painting-basics/select-objects-with-same-fill-and-stroke.html"
+        }
+      ],
+      "path": "skills/design/illustrator/zh-CN/brand-recolor/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/zh-CN/brand-recolor/SKILL.md",
+      "webPath": "skills/design/illustrator/zh-CN/brand-recolor/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/zh-CN/brand-recolor/",
+      "assets": [
+        "skills/design/illustrator/zh-CN/brand-recolor/assets/setup.svg",
+        "skills/design/illustrator/zh-CN/brand-recolor/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/zh-CN/brick-pattern",
+      "slug": "brick-pattern",
+      "name": "illustrator-brick-pattern",
+      "title": "用半砖错位图案制作无缝包装纸",
+      "description": "固定图块周期，控制交叠顺序，单独缩放包装上的图案。",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "图案选项",
+        "砖形",
+        "无缝图案",
+        "色板"
+      ],
+      "sources": [
+        {
+          "title": "创建和应用图案",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/paint-and-fill/create-and-edit-patterns/create-patterns.html"
+        },
+        {
+          "title": "编辑图案",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/paint-and-fill/create-and-edit-patterns/edit-patterns.html"
+        },
+        {
+          "title": "缩放对象",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/manage-objects/reshape-transform-objects/scale-objects.html"
+        }
+      ],
+      "path": "skills/design/illustrator/zh-CN/brick-pattern/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/zh-CN/brick-pattern/SKILL.md",
+      "webPath": "skills/design/illustrator/zh-CN/brick-pattern/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/zh-CN/brick-pattern/",
+      "assets": [
+        "skills/design/illustrator/zh-CN/brick-pattern/assets/setup.svg",
+        "skills/design/illustrator/zh-CN/brick-pattern/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/zh-CN/circular-type",
+      "slug": "circular-type",
+      "name": "illustrator-circular-type",
+      "title": "让圆形徽章的上下弧文字都正向可读",
+      "description": "用两条同心文字路径、中间括号和基线偏移平衡徽章上下两行字。",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "路径文字",
+        "徽章",
+        "基线偏移",
+        "环形排版"
+      ],
+      "sources": [
+        {
+          "title": "创建路径文字",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/design-with-text/edit-format-text/create-type-on-a-path.html"
+        },
+        {
+          "title": "移动或翻转文本",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/design-with-text/edit-format-text/move-or-flip-text-on-paths.html"
+        },
+        {
+          "title": "调整路径上的文本对齐方式和间距",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/design-with-text/edit-format-text/adjust-text-alignment-and-spacing-on-paths.html"
+        }
+      ],
+      "path": "skills/design/illustrator/zh-CN/circular-type/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/zh-CN/circular-type/SKILL.md",
+      "webPath": "skills/design/illustrator/zh-CN/circular-type/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/zh-CN/circular-type/",
+      "assets": [
+        "skills/design/illustrator/zh-CN/circular-type/assets/setup.svg",
+        "skills/design/illustrator/zh-CN/circular-type/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/zh-CN/combo-graph",
+      "slug": "combo-graph",
+      "name": "illustrator-combo-graph",
+      "title": "用可更新的柱线组合图对比实绩与目标",
+      "description": "通过图例单独选中一个数据系列，把目标值改成折线并保留数据编辑能力。",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "柱形图",
+        "折线图",
+        "编组选择",
+        "图形数据"
+      ],
+      "sources": [
+        {
+          "title": "创建图形",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/automate-visualize-data/visualize-data/create-graphs.html"
+        },
+        {
+          "title": "添加图形标签和数据集",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/automate-visualize-data/visualize-data/add-graph-labels-and-data-sets.html"
+        },
+        {
+          "title": "选择图形部分",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/automate-visualize-data/visualize-data/select-parts-of-a-graph.html"
+        },
+        {
+          "title": "组合不同的图形类型",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/automate-visualize-data/visualize-data/combine-different-graph-types.html"
+        },
+        {
+          "title": "添加图形数据",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/automate-visualize-data/visualize-data/add-graph-data.html"
+        }
+      ],
+      "path": "skills/design/illustrator/zh-CN/combo-graph/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/zh-CN/combo-graph/SKILL.md",
+      "webPath": "skills/design/illustrator/zh-CN/combo-graph/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/zh-CN/combo-graph/",
+      "assets": [
+        "skills/design/illustrator/zh-CN/combo-graph/assets/setup.svg",
+        "skills/design/illustrator/zh-CN/combo-graph/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/zh-CN/compound-logo",
+      "slug": "compound-logo",
+      "name": "illustrator-compound-logo",
+      "title": "用形状生成器拼云朵，给标志留一个可调的孔",
+      "description": "用形状生成器合并云瓣，再用路径查找器保留可以移动的镂空形状。",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "形状生成器",
+        "路径查找器",
+        "复合形状",
+        "标志设计"
+      ],
+      "sources": [
+        {
+          "title": "使用形状生成器工具创建形状",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/manage-objects/reshape-transform-objects/create-shapes-using-the-shape-builder-tool.html"
+        },
+        {
+          "title": "使用路径查找器创建复合形状",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/manage-objects/reshape-transform-objects/create-compound-shapes-with-pathfinder.html"
+        },
+        {
+          "title": "路径查找器面板概述",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/manage-objects/reshape-transform-objects/pathfinder-panel-overview.html"
+        },
+        {
+          "title": "Design a Modern Gradient Logo Using Adobe Illustrator’s Shape Builder Tool",
+          "url": "https://blog.spoongraphics.co.uk/tutorials/videos/design-a-modern-gradient-logo-using-adobe-illustrators-shape-builder-tool"
+        }
+      ],
+      "path": "skills/design/illustrator/zh-CN/compound-logo/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/zh-CN/compound-logo/SKILL.md",
+      "webPath": "skills/design/illustrator/zh-CN/compound-logo/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/zh-CN/compound-logo/",
+      "assets": [
+        "skills/design/illustrator/zh-CN/compound-logo/assets/setup.svg",
+        "skills/design/illustrator/zh-CN/compound-logo/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/zh-CN/dimension-sheet",
+      "slug": "dimension-sheet",
+      "name": "illustrator-dimension-sheet",
+      "title": "给产品图标注边长、角度与孔径",
+      "description": "区分斜边实长和水平投影，按比例标出转角与圆孔直径。",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "尺寸工具",
+        "比例",
+        "直径",
+        "角度尺寸",
+        "工程制图"
+      ],
+      "sources": [
+        {
+          "title": "尺寸工具选项和设置",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/measure-and-align/plot-and-measure/dimension-tool-options-and-settings.html"
+        },
+        {
+          "title": "绘制对象的线性尺寸",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/measure-and-align/plot-and-measure/plot-linear-dimensions-of-objects.html"
+        },
+        {
+          "title": "绘制对象的角度尺寸",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/measure-and-align/plot-and-measure/plot-angular-dimensions-of-objects.html"
+        },
+        {
+          "title": "绘制对象的径向尺寸",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/measure-and-align/plot-and-measure/plot-radial-dimensions-of-objects.html"
+        }
+      ],
+      "path": "skills/design/illustrator/zh-CN/dimension-sheet/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/zh-CN/dimension-sheet/SKILL.md",
+      "webPath": "skills/design/illustrator/zh-CN/dimension-sheet/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/zh-CN/dimension-sheet/",
+      "assets": [
+        "skills/design/illustrator/zh-CN/dimension-sheet/assets/setup.svg",
+        "skills/design/illustrator/zh-CN/dimension-sheet/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/zh-CN/dynamic-symbols",
+      "slug": "dynamic-symbols",
+      "name": "illustrator-dynamic-symbols",
+      "title": "用动态符号管理一组不同配色的图标",
+      "description": "给每个实例单独换色，修改符号时同步更新整组图标的结构。",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "动态符号",
+        "实例",
+        "局部改色",
+        "图标"
+      ],
+      "sources": [
+        {
+          "title": "创建和放置符号",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/manage-objects/traces-mockups-symbols/create-and-place-symbols.html"
+        },
+        {
+          "title": "“符号”面板选项",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/manage-objects/traces-mockups-symbols/symbols-panel-options.html"
+        },
+        {
+          "title": "编辑符号",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/manage-objects/traces-mockups-symbols/edit-symbols.html"
+        }
+      ],
+      "path": "skills/design/illustrator/zh-CN/dynamic-symbols/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/zh-CN/dynamic-symbols/SKILL.md",
+      "webPath": "skills/design/illustrator/zh-CN/dynamic-symbols/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/zh-CN/dynamic-symbols/",
+      "assets": [
+        "skills/design/illustrator/zh-CN/dynamic-symbols/assets/setup.svg",
+        "skills/design/illustrator/zh-CN/dynamic-symbols/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/zh-CN/envelope-lettering",
+      "slug": "envelope-lettering",
+      "name": "illustrator-envelope-lettering",
+      "title": "用封套扭曲把标题贴合旗面",
+      "description": "用顶层轮廓建立封套，分别调整文字和旗面，再用网格控制局部弯曲。",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "封套扭曲",
+        "用顶层对象建立",
+        "变形文字",
+        "网格"
+      ],
+      "sources": [
+        {
+          "title": "使用封套扭曲对象",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/manage-objects/reshape-transform-objects/distort-objects-with-envelopes.html"
+        },
+        {
+          "title": "编辑封套内容",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/manage-objects/reshape-transform-objects/edit-the-contents-of-envelopes.html"
+        }
+      ],
+      "path": "skills/design/illustrator/zh-CN/envelope-lettering/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/zh-CN/envelope-lettering/SKILL.md",
+      "webPath": "skills/design/illustrator/zh-CN/envelope-lettering/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/zh-CN/envelope-lettering/",
+      "assets": [
+        "skills/design/illustrator/zh-CN/envelope-lettering/assets/setup.svg",
+        "skills/design/illustrator/zh-CN/envelope-lettering/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/zh-CN/freeform-gradient",
+      "slug": "freeform-gradient",
+      "name": "illustrator-freeform-gradient",
+      "title": "用自由形状渐变绘制流动色带",
+      "description": "混合独立色标和弧线色标，分别控制色块的扩展范围和色带走向。",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "自由形状渐变",
+        "点",
+        "线",
+        "扩展"
+      ],
+      "sources": [
+        {
+          "title": "应用自由形状渐变",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/paint-and-fill/create-and-edit-gradients/create-and-apply-freeform-gradients.html"
+        },
+        {
+          "title": "重新着色图稿",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/manage-colors/modify-colors/recolor-artwork.html"
+        }
+      ],
+      "path": "skills/design/illustrator/zh-CN/freeform-gradient/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/zh-CN/freeform-gradient/SKILL.md",
+      "webPath": "skills/design/illustrator/zh-CN/freeform-gradient/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/zh-CN/freeform-gradient/",
+      "assets": [
+        "skills/design/illustrator/zh-CN/freeform-gradient/assets/setup.svg",
+        "skills/design/illustrator/zh-CN/freeform-gradient/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/zh-CN/gradient-mesh",
+      "slug": "gradient-mesh",
+      "name": "illustrator-gradient-mesh",
+      "title": "用渐变网格表现珠子的高光和反光",
+      "description": "用网格手柄塑造高光，把背光面的反光带和暗部分开控制。",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "渐变网格",
+        "网格点",
+        "明暗",
+        "高光"
+      ],
+      "sources": [
+        {
+          "title": "创建网格对象",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/paint-and-fill/create-and-edit-meshes/create-mesh-objects.html"
+        },
+        {
+          "title": "编辑网格对象",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/paint-and-fill/create-and-edit-meshes/edit-mesh-objects.html"
+        }
+      ],
+      "path": "skills/design/illustrator/zh-CN/gradient-mesh/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/zh-CN/gradient-mesh/SKILL.md",
+      "webPath": "skills/design/illustrator/zh-CN/gradient-mesh/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/zh-CN/gradient-mesh/",
+      "assets": [
+        "skills/design/illustrator/zh-CN/gradient-mesh/assets/setup.svg",
+        "skills/design/illustrator/zh-CN/gradient-mesh/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/zh-CN/icon-export",
+      "slug": "icon-export",
+      "name": "illustrator-icon-export",
+      "title": "用资源导出批量生成 SVG 和多倍图标",
+      "description": "按图标收集独立资源，保留指定留白，批量导出带后缀的单倍、双倍和矢量文件。",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "资源导出",
+        "SVG",
+        "PNG",
+        "多倍图",
+        "像素预览"
+      ],
+      "sources": [
+        {
+          "title": "从“资源导出”面板收集和导出资源",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/save-and-export/export-files-to-different-formats/collect-and-export-assets-from-asset-export-panel.html"
+        },
+        {
+          "title": "针对屏幕导出画板和资源",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/save-and-export/export-files-to-different-formats/export-artboards-and-assets-for-screens.html"
+        },
+        {
+          "title": "绘制像素级优化的图稿",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/measure-and-align/grids-and-guides/draw-pixel-perfect-art.html"
+        }
+      ],
+      "path": "skills/design/illustrator/zh-CN/icon-export/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/zh-CN/icon-export/SKILL.md",
+      "webPath": "skills/design/illustrator/zh-CN/icon-export/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/zh-CN/icon-export/",
+      "assets": [
+        "skills/design/illustrator/zh-CN/icon-export/assets/setup.svg",
+        "skills/design/illustrator/zh-CN/icon-export/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/zh-CN/inflated-icon",
+      "slug": "inflated-icon",
+      "name": "illustrator-inflated-icon",
+      "title": "给膨胀式 3D 图标布光并渲染",
+      "description": "对比膨胀与凸出的轮廓，调节高光和环境光，再用光线追踪输出。",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "3D 和素材",
+        "膨胀",
+        "凸出",
+        "光照",
+        "光线追踪"
+      ],
+      "sources": [
+        {
+          "title": "创建 3D 矢量图稿",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/special-effects-styles/create-3d-graphics/create-3d-vector-artwork.html"
+        },
+        {
+          "title": "“3D 和素材”面板选项",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/special-effects-styles/create-3d-graphics/3d-materials-panel-options.html"
+        },
+        {
+          "title": "渲染 3D 矢量图稿",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/special-effects-styles/create-3d-graphics/render-3d-vector-artwork.html"
+        }
+      ],
+      "path": "skills/design/illustrator/zh-CN/inflated-icon/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/zh-CN/inflated-icon/SKILL.md",
+      "webPath": "skills/design/illustrator/zh-CN/inflated-icon/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/zh-CN/inflated-icon/",
+      "assets": [
+        "skills/design/illustrator/zh-CN/inflated-icon/assets/setup.svg",
+        "skills/design/illustrator/zh-CN/inflated-icon/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/zh-CN/intertwine-rings",
+      "slug": "intertwine-rings",
+      "name": "illustrator-intertwine-rings",
+      "title": "用交织制作双环穿插标志",
+      "description": "只在一个交点交换前后关系，保留两条完整环形路径，方便调整穿插效果。",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "交织",
+        "标志",
+        "穿插",
+        "堆叠顺序"
+      ],
+      "sources": [
+        {
+          "title": "交织对象",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/manage-objects/reshape-transform-objects/create-intertwined-objects.html"
+        }
+      ],
+      "path": "skills/design/illustrator/zh-CN/intertwine-rings/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/zh-CN/intertwine-rings/SKILL.md",
+      "webPath": "skills/design/illustrator/zh-CN/intertwine-rings/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/zh-CN/intertwine-rings/",
+      "assets": [
+        "skills/design/illustrator/zh-CN/intertwine-rings/assets/setup.svg",
+        "skills/design/illustrator/zh-CN/intertwine-rings/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/zh-CN/isometric-ssr",
+      "slug": "isometric-ssr",
+      "name": "illustrator-isometric-ssr",
+      "title": "用 SSR 缩放、倾斜和旋转制作等距三视面",
+      "description": "用精确的纵向比例和三组正负角度，把平面图稿投到 30° 等距网格上。",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "等距网格",
+        "等轴测",
+        "SSR",
+        "缩放",
+        "倾斜",
+        "旋转"
+      ],
+      "sources": [
+        {
+          "title": "缩放对象",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/manage-objects/reshape-transform-objects/scale-objects.html"
+        },
+        {
+          "title": "倾斜对象",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/manage-objects/reshape-transform-objects/shear-objects.html"
+        },
+        {
+          "title": "使用参考线对齐图形对象",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/measure-and-align/grids-and-guides/align-graphic-objects-with-guides.html"
+        },
+        {
+          "title": "How to Create Advanced Isometric Illustrations Using the SSR Method | Envato Tuts+",
+          "url": "https://design.tutsplus.com/tutorials/how-to-create-advanced-isometric-illustrations-using-the-ssr-method--vector-1058"
+        }
+      ],
+      "path": "skills/design/illustrator/zh-CN/isometric-ssr/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/zh-CN/isometric-ssr/SKILL.md",
+      "webPath": "skills/design/illustrator/zh-CN/isometric-ssr/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/zh-CN/isometric-ssr/",
+      "assets": [
+        "skills/design/illustrator/zh-CN/isometric-ssr/assets/setup.svg",
+        "skills/design/illustrator/zh-CN/isometric-ssr/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/zh-CN/live-paint-gaps",
+      "slug": "live-paint-gaps",
+      "name": "illustrator-live-paint-gaps",
+      "title": "用实时上色封住线稿缺口",
+      "description": "识别微小断口，分区上色，并把临时封口转成实际路径。",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "实时上色",
+        "间隙选项",
+        "实时上色工具",
+        "线稿"
+      ],
+      "sources": [
+        {
+          "title": "创建实时上色组",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/paint-and-fill/learn-painting-basics/create-live-paint-groups.html"
+        },
+        {
+          "title": "使用实时上色桶工具上色",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/paint-and-fill/learn-painting-basics/paint-with-the-live-paint-bucket-tool.html"
+        },
+        {
+          "title": "查找并关闭实时上色组中的间隙",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/paint-and-fill/learn-painting-basics/find-and-close-gaps-in-live-paint-groups.html"
+        }
+      ],
+      "path": "skills/design/illustrator/zh-CN/live-paint-gaps/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/zh-CN/live-paint-gaps/SKILL.md",
+      "webPath": "skills/design/illustrator/zh-CN/live-paint-gaps/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/zh-CN/live-paint-gaps/",
+      "assets": [
+        "skills/design/illustrator/zh-CN/live-paint-gaps/assets/setup.svg",
+        "skills/design/illustrator/zh-CN/live-paint-gaps/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/zh-CN/map-packaging",
+      "slug": "map-packaging",
+      "name": "illustrator-map-packaging",
+      "title": "将成组标签映射到 3D 纸盒表面",
+      "description": "从正面轮廓凸出盒体，把整套标贴作为单个图形添加并定位到指定表面。",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "3D 和素材",
+        "图稿映射",
+        "贴图",
+        "包装设计"
+      ],
+      "sources": [
+        {
+          "title": "“3D 和素材”面板选项",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/special-effects-styles/create-3d-graphics/3d-materials-panel-options.html"
+        },
+        {
+          "title": "将图稿映射到 3D 对象",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/special-effects-styles/create-3d-graphics/map-artwork-on-3d-objects.html"
+        },
+        {
+          "title": "将图稿添加到 3D 面板",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/special-effects-styles/create-3d-graphics/add-artwork-to-the-3d-panel.html"
+        }
+      ],
+      "path": "skills/design/illustrator/zh-CN/map-packaging/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/zh-CN/map-packaging/SKILL.md",
+      "webPath": "skills/design/illustrator/zh-CN/map-packaging/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/zh-CN/map-packaging/",
+      "assets": [
+        "skills/design/illustrator/zh-CN/map-packaging/assets/setup.svg",
+        "skills/design/illustrator/zh-CN/map-packaging/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/zh-CN/mask-fade",
+      "slug": "mask-fade",
+      "name": "illustrator-mask-fade",
+      "title": "用剪贴蒙版裁圆，再用不透明度蒙版淡出",
+      "description": "把矢量硬边裁切嵌入灰度渐隐蒙版，分别移动照片、圆框与渐变。",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "剪贴蒙版",
+        "不透明度蒙版",
+        "透明度",
+        "渐隐"
+      ],
+      "sources": [
+        {
+          "title": "使用剪贴蒙版隐藏对象的某些部分",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/manage-objects/edit-objects/hide-parts-of-objects-with-clipping-masks.html"
+        },
+        {
+          "title": "使用不透明度蒙版调整透明度",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/manage-colors/apply-transparency-and-blending/create-transparency-using-opacity-masks.html"
+        },
+        {
+          "title": "剪贴和反转不透明度蒙版",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/manage-colors/apply-transparency-and-blending/invert-or-clip-opacity-masks.html"
+        }
+      ],
+      "path": "skills/design/illustrator/zh-CN/mask-fade/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/zh-CN/mask-fade/SKILL.md",
+      "webPath": "skills/design/illustrator/zh-CN/mask-fade/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/zh-CN/mask-fade/",
+      "assets": [
+        "skills/design/illustrator/zh-CN/mask-fade/assets/setup.svg",
+        "skills/design/illustrator/zh-CN/mask-fade/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/zh-CN/pattern-brush",
+      "slug": "pattern-brush",
+      "name": "illustrator-pattern-brush",
+      "title": "用图案画笔制作能转角的装饰边框",
+      "description": "分别定义边线和转角图形，让装饰单元沿画框完整重复。",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "图案画笔",
+        "边线图块",
+        "外角",
+        "装饰边框"
+      ],
+      "sources": [
+        {
+          "title": "创建画笔",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/paint-and-fill/apply-and-edit-strokes/create-brushes.html"
+        },
+        {
+          "title": "画笔面板概述",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/paint-and-fill/apply-and-edit-strokes/brushes-panel-overview.html"
+        },
+        {
+          "title": "修改画笔",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/paint-and-fill/apply-and-edit-strokes/modify-brushes.html"
+        }
+      ],
+      "path": "skills/design/illustrator/zh-CN/pattern-brush/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/zh-CN/pattern-brush/SKILL.md",
+      "webPath": "skills/design/illustrator/zh-CN/pattern-brush/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/zh-CN/pattern-brush/",
+      "assets": [
+        "skills/design/illustrator/zh-CN/pattern-brush/assets/setup.svg",
+        "skills/design/illustrator/zh-CN/pattern-brush/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/zh-CN/pdfx-bleed",
+      "slug": "pdfx-bleed",
+      "name": "illustrator-pdfx-bleed",
+      "title": "按成品尺寸和出血导出 PDF/X-4 名片",
+      "description": "区分成品线与出血线，设置裁切标记偏移并指定印厂认可的 PDF/X 输出意图。",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "PDF/X-4",
+        "出血",
+        "裁切标记",
+        "输出意图",
+        "印前"
+      ],
+      "sources": [
+        {
+          "title": "保存并导出 Adobe PDF 文件",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/save-and-export/export-files-to-different-formats/save-and-export-adobe-pdf-files.html"
+        },
+        {
+          "title": "Adobe PDF 预设",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/save-and-export/export-files-to-different-formats/adobe-pdf-presets.html"
+        },
+        {
+          "title": "PDF 标记、出血和颜色输出选项",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/save-and-export/export-files-to-different-formats/pdf-marks-bleeds-and-color-output-options.html"
+        },
+        {
+          "title": "How To Prepare a Business Card Design for Print",
+          "url": "https://blog.spoongraphics.co.uk/tutorials/how-to-prepare-a-business-card-design-for-print"
+        }
+      ],
+      "path": "skills/design/illustrator/zh-CN/pdfx-bleed/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/zh-CN/pdfx-bleed/SKILL.md",
+      "webPath": "skills/design/illustrator/zh-CN/pdfx-bleed/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/zh-CN/pdfx-bleed/",
+      "assets": [
+        "skills/design/illustrator/zh-CN/pdfx-bleed/assets/setup.svg",
+        "skills/design/illustrator/zh-CN/pdfx-bleed/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/zh-CN/pen-curvature",
+      "slug": "pen-curvature",
+      "name": "illustrator-pen-curvature",
+      "title": "用钢笔和曲率工具画出圆肩尖叶",
+      "description": "在最宽处控制贝塞尔曲线的切线，在叶尖拆分手柄，让两段弧线转折分明。",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "钢笔工具",
+        "曲率工具",
+        "贝塞尔曲线",
+        "锚点",
+        "方向手柄"
+      ],
+      "sources": [
+        {
+          "title": "用钢笔工具绘制曲线",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/draw-shapes-and-paths/draw-shapes/draw-curves-with-the-pen-tool.html"
+        },
+        {
+          "title": "使用曲率工具绘制形状",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/draw-shapes-and-paths/draw-shapes/draw-shapes-with-the-curvature-tool.html"
+        },
+        {
+          "title": "转换路径上的锚点",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/draw-shapes-and-paths/modify-paths/convert-anchor-points-on-a-path.html"
+        }
+      ],
+      "path": "skills/design/illustrator/zh-CN/pen-curvature/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/zh-CN/pen-curvature/SKILL.md",
+      "webPath": "skills/design/illustrator/zh-CN/pen-curvature/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/zh-CN/pen-curvature/",
+      "assets": [
+        "skills/design/illustrator/zh-CN/pen-curvature/assets/setup.svg",
+        "skills/design/illustrator/zh-CN/pen-curvature/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/zh-CN/perspective-signage",
+      "slug": "perspective-signage",
+      "name": "illustrator-perspective-signage",
+      "title": "在双点透视的两面墙上放置招牌",
+      "description": "把平面招牌分别贴合左右透视平面，移动时保持边缘指向消失点。",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "透视网格",
+        "透视选择工具",
+        "双点透视",
+        "消失点"
+      ],
+      "sources": [
+        {
+          "title": "在透视中绘制对象",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/manage-objects/reshape-transform-objects/draw-objects-in-perspective.html"
+        },
+        {
+          "title": "在透视网格上绘制和修改对象",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/manage-objects/reshape-transform-objects/draw-and-modify-objects-on-perspective-grid.html"
+        },
+        {
+          "title": "Illustrator 默认键盘快捷键",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/get-started/preferences-and-settings/default-keyboard-shortcuts-for-illustrator.html"
+        }
+      ],
+      "path": "skills/design/illustrator/zh-CN/perspective-signage/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/zh-CN/perspective-signage/SKILL.md",
+      "webPath": "skills/design/illustrator/zh-CN/perspective-signage/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/zh-CN/perspective-signage/",
+      "assets": [
+        "skills/design/illustrator/zh-CN/perspective-signage/assets/setup.svg",
+        "skills/design/illustrator/zh-CN/perspective-signage/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/zh-CN/photo-mockup",
+      "slug": "photo-mockup",
+      "name": "illustrator-photo-mockup",
+      "title": "用模型面板把品牌标识贴到产品照片上",
+      "description": "让矢量标识顺着照片中的曲面贴合，分别修改位置和符号内容。",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "模型",
+        "样机",
+        "品牌设计",
+        "包装",
+        "符号"
+      ],
+      "sources": [
+        {
+          "title": "创建图像模型",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/manage-objects/traces-mockups-symbols/create-mockups-for-images.html"
+        },
+        {
+          "title": "编辑模型",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/manage-objects/traces-mockups-symbols/edit-mockups.html"
+        }
+      ],
+      "path": "skills/design/illustrator/zh-CN/photo-mockup/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/zh-CN/photo-mockup/SKILL.md",
+      "webPath": "skills/design/illustrator/zh-CN/photo-mockup/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/zh-CN/photo-mockup/",
+      "assets": [
+        "skills/design/illustrator/zh-CN/photo-mockup/assets/setup.svg",
+        "skills/design/illustrator/zh-CN/photo-mockup/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/zh-CN/radial-repeat",
+      "slug": "radial-repeat",
+      "name": "illustrator-radial-repeat",
+      "title": "用径向重复构造十二瓣花标",
+      "description": "用实例数确定分度，再用半径和拆分手柄控制花瓣交叠与开口。",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "径向重复",
+        "花标",
+        "实例数",
+        "对称"
+      ],
+      "sources": [
+        {
+          "title": "创建径向重复",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/paint-and-fill/create-and-edit-patterns/create-radial-repeats.html"
+        },
+        {
+          "title": "设置径向重复选项",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/paint-and-fill/create-and-edit-patterns/set-radial-repeat-options.html"
+        }
+      ],
+      "path": "skills/design/illustrator/zh-CN/radial-repeat/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/zh-CN/radial-repeat/SKILL.md",
+      "webPath": "skills/design/illustrator/zh-CN/radial-repeat/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/zh-CN/radial-repeat/",
+      "assets": [
+        "skills/design/illustrator/zh-CN/radial-repeat/assets/setup.svg",
+        "skills/design/illustrator/zh-CN/radial-repeat/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/zh-CN/scatter-texture",
+      "slug": "scatter-texture",
+      "name": "illustrator-scatter-texture",
+      "title": "用散点画笔沿曲线铺颗粒",
+      "description": "随机改变大小、间距与横向散布，让颗粒顺着可编辑路径排列。",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "散点画笔",
+        "颗粒",
+        "随机",
+        "纹理"
+      ],
+      "sources": [
+        {
+          "title": "创建画笔",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/paint-and-fill/apply-and-edit-strokes/create-brushes.html"
+        },
+        {
+          "title": "画笔面板概述",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/paint-and-fill/apply-and-edit-strokes/brushes-panel-overview.html"
+        },
+        {
+          "title": "修改画笔",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/paint-and-fill/apply-and-edit-strokes/modify-brushes.html"
+        }
+      ],
+      "path": "skills/design/illustrator/zh-CN/scatter-texture/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/zh-CN/scatter-texture/SKILL.md",
+      "webPath": "skills/design/illustrator/zh-CN/scatter-texture/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/zh-CN/scatter-texture/",
+      "assets": [
+        "skills/design/illustrator/zh-CN/scatter-texture/assets/setup.svg",
+        "skills/design/illustrator/zh-CN/scatter-texture/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/zh-CN/spot-dieline",
+      "slug": "spot-dieline",
+      "name": "illustrator-spot-dieline",
+      "title": "给模切线设专色并用分色预览查版",
+      "description": "让闭合刀线独占一块专色版，按印厂要求设叠印，检查刀线下方的印刷色。",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "模切线",
+        "刀版",
+        "专色",
+        "叠印预览",
+        "分色预览"
+      ],
+      "sources": [
+        {
+          "title": "创建专色色板",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/manage-colors/use-swatches/create-spot-color-swatches.html"
+        },
+        {
+          "title": "设置和管理叠印",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/manage-colors/apply-transparency-and-blending/set-up-and-manage-overprinting.html"
+        },
+        {
+          "title": "预览分色",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/manage-colors/learn-color-basics/preview-color-separations.html"
+        },
+        {
+          "title": "Illustrator 默认键盘快捷键",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/get-started/preferences-and-settings/default-keyboard-shortcuts-for-illustrator.html"
+        }
+      ],
+      "path": "skills/design/illustrator/zh-CN/spot-dieline/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/zh-CN/spot-dieline/SKILL.md",
+      "webPath": "skills/design/illustrator/zh-CN/spot-dieline/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/zh-CN/spot-dieline/",
+      "assets": [
+        "skills/design/illustrator/zh-CN/spot-dieline/assets/setup.svg",
+        "skills/design/illustrator/zh-CN/spot-dieline/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/zh-CN/threaded-panels",
+      "slug": "threaded-panels",
+      "name": "illustrator-threaded-panels",
+      "title": "让包装文案跨栏、跨面自动续排",
+      "description": "扣除内间距和栏间距算出栏宽，再将溢出文案串接到包装侧面。",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "区域文字",
+        "串接文本",
+        "分栏",
+        "包装排版"
+      ],
+      "sources": [
+        {
+          "title": "向文本添加行和列",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/design-with-text/add-manage-text/add-rows-and-columns-to-text.html"
+        },
+        {
+          "title": "为文本添加边距并调整首行基线",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/design-with-text/add-manage-text/add-margins-to-text-and-adjust-the-first-baseline.html"
+        },
+        {
+          "title": "在对象之间创建文本串接",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/design-with-text/add-manage-text/create-text-threads-between-objects.html"
+        }
+      ],
+      "path": "skills/design/illustrator/zh-CN/threaded-panels/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/zh-CN/threaded-panels/SKILL.md",
+      "webPath": "skills/design/illustrator/zh-CN/threaded-panels/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/zh-CN/threaded-panels/",
+      "assets": [
+        "skills/design/illustrator/zh-CN/threaded-panels/assets/setup.svg",
+        "skills/design/illustrator/zh-CN/threaded-panels/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/zh-CN/touch-type",
+      "slug": "touch-type",
+      "name": "illustrator-touch-type",
+      "title": "用可变字体和修饰文字工具精调字标",
+      "description": "用宽度轴适配版面，单独旋转一个字符，再修正两侧字距。",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "修饰文字工具",
+        "可变字体",
+        "字距微调",
+        "字标"
+      ],
+      "sources": [
+        {
+          "title": "查找、应用和调整可变字体",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/design-with-text/fonts-and-scripts/find-apply-and-adjust-variable-fonts.html"
+        },
+        {
+          "title": "在 Illustrator 中使用文字工具、区域文字工具和修饰文字工具添加文字",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/design-with-text/add-manage-text/add-text-illustrator-text-tools.html"
+        },
+        {
+          "title": "调整字距微调和字距调整",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/design-with-text/edit-format-text/adjust-kerning-and-tracking.html"
+        },
+        {
+          "title": "Illustrator 默认键盘快捷键",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/get-started/preferences-and-settings/default-keyboard-shortcuts-for-illustrator.html"
+        }
+      ],
+      "path": "skills/design/illustrator/zh-CN/touch-type/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/zh-CN/touch-type/SKILL.md",
+      "webPath": "skills/design/illustrator/zh-CN/touch-type/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/zh-CN/touch-type/",
+      "assets": [
+        "skills/design/illustrator/zh-CN/touch-type/assets/setup.svg",
+        "skills/design/illustrator/zh-CN/touch-type/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/zh-CN/trace-cleanup",
+      "slug": "trace-cleanup",
+      "name": "illustrator-trace-cleanup",
+      "title": "把扫描墨稿描摹成干净的矢量标志",
+      "description": "扩展前平衡阈值与杂色，扩展后只简化抖动轮廓，保住字腔和细小留白。",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "图像描摹",
+        "阈值",
+        "杂色",
+        "扩展",
+        "简化"
+      ],
+      "sources": [
+        {
+          "title": "将图像转换为矢量图形",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/manage-objects/traces-mockups-symbols/trace-images-to-convert-raster-into-vector-artwork.html"
+        },
+        {
+          "title": "“图像描摹”面板选项",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/manage-objects/traces-mockups-symbols/image-trace-panel-options.html"
+        },
+        {
+          "title": "编辑图像描摹结果",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/manage-objects/traces-mockups-symbols/edit-image-trace-results.html"
+        },
+        {
+          "title": "手动简化路径",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/draw-shapes-and-paths/modify-paths/manually-simplify-paths.html"
+        }
+      ],
+      "path": "skills/design/illustrator/zh-CN/trace-cleanup/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/zh-CN/trace-cleanup/SKILL.md",
+      "webPath": "skills/design/illustrator/zh-CN/trace-cleanup/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/zh-CN/trace-cleanup/",
+      "assets": [
+        "skills/design/illustrator/zh-CN/trace-cleanup/assets/setup.svg",
+        "skills/design/illustrator/zh-CN/trace-cleanup/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/zh-CN/variable-badges",
+      "slug": "variable-badges",
+      "name": "illustrator-variable-badges",
+      "title": "用 CSV 变量批量生成活动胸牌",
+      "description": "把姓名和链接照片绑定到变量，再用动作将各行数据导出为独立编号文件。",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "变量",
+        "数据集",
+        "CSV",
+        "动作",
+        "批处理"
+      ],
+      "sources": [
+        {
+          "title": "设置数据源文件",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/automate-visualize-data/automate-actions/set-up-data-source-files.html"
+        },
+        {
+          "title": "导入数据源文件",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/automate-visualize-data/automate-actions/import-data-source-files.html"
+        },
+        {
+          "title": "使用变量",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/automate-visualize-data/automate-actions/work-with-variables.html"
+        },
+        {
+          "title": "创建新的动作",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/automate-visualize-data/automate-actions/record-actions.html"
+        },
+        {
+          "title": "批处理选项",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/automate-visualize-data/automate-actions/batch-options.html"
+        }
+      ],
+      "path": "skills/design/illustrator/zh-CN/variable-badges/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/zh-CN/variable-badges/SKILL.md",
+      "webPath": "skills/design/illustrator/zh-CN/variable-badges/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/zh-CN/variable-badges/",
+      "assets": [
+        "skills/design/illustrator/zh-CN/variable-badges/assets/setup.svg",
+        "skills/design/illustrator/zh-CN/variable-badges/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/zh-CN/vertical-cjk",
+      "slug": "vertical-cjk",
+      "name": "illustrator-vertical-cjk",
+      "title": "用纵中横和割注排好竖排标签",
+      "description": "将两位数日期横排在竖行内，再插入随正文流动的双行小注。",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "纵中横",
+        "割注",
+        "竖排文字",
+        "东亚排版"
+      ],
+      "sources": [
+        {
+          "title": "设置东亚文字选项",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/design-with-text/fonts-and-scripts/set-up-east-asian-type-options.html"
+        },
+        {
+          "title": "在垂直文本中设置东亚字符格式",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/design-with-text/edit-format-text/format-east-asian-characters-in-vertical-text.html"
+        }
+      ],
+      "path": "skills/design/illustrator/zh-CN/vertical-cjk/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/zh-CN/vertical-cjk/SKILL.md",
+      "webPath": "skills/design/illustrator/zh-CN/vertical-cjk/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/zh-CN/vertical-cjk/",
+      "assets": [
+        "skills/design/illustrator/zh-CN/vertical-cjk/assets/setup.svg",
+        "skills/design/illustrator/zh-CN/vertical-cjk/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "illustrator/zh-CN/width-profile",
+      "slug": "width-profile",
+      "name": "illustrator-width-profile",
+      "title": "用宽度工具制作可复用的书法收笔",
+      "description": "给下行笔画分配不对称宽度，两端收尖，再把粗细节奏套到另一条曲线。",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "宽度工具",
+        "书法",
+        "可变宽度",
+        "宽度配置文件"
+      ],
+      "sources": [
+        {
+          "title": "创建可变宽度笔划",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/paint-and-fill/apply-and-edit-strokes/create-variable-width-strokes.html"
+        },
+        {
+          "title": "编辑外观属性",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/special-effects-styles/apply-graphic-styles/edit-appearance-attributes.html"
+        }
+      ],
+      "path": "skills/design/illustrator/zh-CN/width-profile/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/zh-CN/width-profile/SKILL.md",
+      "webPath": "skills/design/illustrator/zh-CN/width-profile/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/zh-CN/width-profile/",
+      "assets": [
+        "skills/design/illustrator/zh-CN/width-profile/assets/setup.svg",
+        "skills/design/illustrator/zh-CN/width-profile/assets/result.svg"
       ],
       "imageCount": 2
     },

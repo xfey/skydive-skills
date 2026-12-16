@@ -32,6 +32,43 @@
 - **[用智能动画实现列表左滑露出操作按钮](./skills/design/figma/zh-CN/swipe-reveal/SKILL.md)** — 利用同名图层、裁剪内容和拖拽触发器，让消息行滑开并露出固定的归档按钮。
 - **[用变量别名切换浅色与深色主题](./skills/design/figma/zh-CN/variable-themes/SKILL.md)** — 把语义化设计令牌映射到基础色板，让卡片内的文字和链接继承画框的明暗模式。
 
+### [Adobe Illustrator](./skills/design/illustrator/zh-CN/INDEX.md)
+
+- **[用外观面板给徽章叠双边框和立体投影](./skills/design/illustrator/zh-CN/appearance-depth/SKILL.md)** — 在外观面板排列多重填充与描边，只给底层填充添加变换副本。
+- **[用艺术画笔拉长藤蔓并保护两端](./skills/design/illustrator/zh-CN/art-brush/SKILL.md)** — 让拉伸只发生在藤茎中段，用描边颜色为黑色笔刷原稿着色。
+- **[用替换混合轴制作渐变节奏带](./skills/design/illustrator/zh-CN/blend-spine/SKILL.md)** — 让十根色条沿曲线改变长短和颜色，再切换朝向和排列方向。
+- **[用重新着色图稿和全局色色板管理品牌色](./skills/design/illustrator/zh-CN/brand-recolor/SKILL.md)** — 联动旋转色相，从参考图提取配色，再把定稿颜色绑定到全局色色板。
+- **[用半砖错位图案制作无缝包装纸](./skills/design/illustrator/zh-CN/brick-pattern/SKILL.md)** — 固定图块周期，控制交叠顺序，单独缩放包装上的图案。
+- **[让圆形徽章的上下弧文字都正向可读](./skills/design/illustrator/zh-CN/circular-type/SKILL.md)** — 用两条同心文字路径、中间括号和基线偏移平衡徽章上下两行字。
+- **[用可更新的柱线组合图对比实绩与目标](./skills/design/illustrator/zh-CN/combo-graph/SKILL.md)** — 通过图例单独选中一个数据系列，把目标值改成折线并保留数据编辑能力。
+- **[用形状生成器拼云朵，给标志留一个可调的孔](./skills/design/illustrator/zh-CN/compound-logo/SKILL.md)** — 用形状生成器合并云瓣，再用路径查找器保留可以移动的镂空形状。
+- **[给产品图标注边长、角度与孔径](./skills/design/illustrator/zh-CN/dimension-sheet/SKILL.md)** — 区分斜边实长和水平投影，按比例标出转角与圆孔直径。
+- **[用动态符号管理一组不同配色的图标](./skills/design/illustrator/zh-CN/dynamic-symbols/SKILL.md)** — 给每个实例单独换色，修改符号时同步更新整组图标的结构。
+- **[用封套扭曲把标题贴合旗面](./skills/design/illustrator/zh-CN/envelope-lettering/SKILL.md)** — 用顶层轮廓建立封套，分别调整文字和旗面，再用网格控制局部弯曲。
+- **[用自由形状渐变绘制流动色带](./skills/design/illustrator/zh-CN/freeform-gradient/SKILL.md)** — 混合独立色标和弧线色标，分别控制色块的扩展范围和色带走向。
+- **[用渐变网格表现珠子的高光和反光](./skills/design/illustrator/zh-CN/gradient-mesh/SKILL.md)** — 用网格手柄塑造高光，把背光面的反光带和暗部分开控制。
+- **[用资源导出批量生成 SVG 和多倍图标](./skills/design/illustrator/zh-CN/icon-export/SKILL.md)** — 按图标收集独立资源，保留指定留白，批量导出带后缀的单倍、双倍和矢量文件。
+- **[给膨胀式 3D 图标布光并渲染](./skills/design/illustrator/zh-CN/inflated-icon/SKILL.md)** — 对比膨胀与凸出的轮廓，调节高光和环境光，再用光线追踪输出。
+- **[用交织制作双环穿插标志](./skills/design/illustrator/zh-CN/intertwine-rings/SKILL.md)** — 只在一个交点交换前后关系，保留两条完整环形路径，方便调整穿插效果。
+- **[用 SSR 缩放、倾斜和旋转制作等距三视面](./skills/design/illustrator/zh-CN/isometric-ssr/SKILL.md)** — 用精确的纵向比例和三组正负角度，把平面图稿投到 30° 等距网格上。
+- **[用实时上色封住线稿缺口](./skills/design/illustrator/zh-CN/live-paint-gaps/SKILL.md)** — 识别微小断口，分区上色，并把临时封口转成实际路径。
+- **[将成组标签映射到 3D 纸盒表面](./skills/design/illustrator/zh-CN/map-packaging/SKILL.md)** — 从正面轮廓凸出盒体，把整套标贴作为单个图形添加并定位到指定表面。
+- **[用剪贴蒙版裁圆，再用不透明度蒙版淡出](./skills/design/illustrator/zh-CN/mask-fade/SKILL.md)** — 把矢量硬边裁切嵌入灰度渐隐蒙版，分别移动照片、圆框与渐变。
+- **[用图案画笔制作能转角的装饰边框](./skills/design/illustrator/zh-CN/pattern-brush/SKILL.md)** — 分别定义边线和转角图形，让装饰单元沿画框完整重复。
+- **[按成品尺寸和出血导出 PDF/X-4 名片](./skills/design/illustrator/zh-CN/pdfx-bleed/SKILL.md)** — 区分成品线与出血线，设置裁切标记偏移并指定印厂认可的 PDF/X 输出意图。
+- **[用钢笔和曲率工具画出圆肩尖叶](./skills/design/illustrator/zh-CN/pen-curvature/SKILL.md)** — 在最宽处控制贝塞尔曲线的切线，在叶尖拆分手柄，让两段弧线转折分明。
+- **[在双点透视的两面墙上放置招牌](./skills/design/illustrator/zh-CN/perspective-signage/SKILL.md)** — 把平面招牌分别贴合左右透视平面，移动时保持边缘指向消失点。
+- **[用模型面板把品牌标识贴到产品照片上](./skills/design/illustrator/zh-CN/photo-mockup/SKILL.md)** — 让矢量标识顺着照片中的曲面贴合，分别修改位置和符号内容。
+- **[用径向重复构造十二瓣花标](./skills/design/illustrator/zh-CN/radial-repeat/SKILL.md)** — 用实例数确定分度，再用半径和拆分手柄控制花瓣交叠与开口。
+- **[用散点画笔沿曲线铺颗粒](./skills/design/illustrator/zh-CN/scatter-texture/SKILL.md)** — 随机改变大小、间距与横向散布，让颗粒顺着可编辑路径排列。
+- **[给模切线设专色并用分色预览查版](./skills/design/illustrator/zh-CN/spot-dieline/SKILL.md)** — 让闭合刀线独占一块专色版，按印厂要求设叠印，检查刀线下方的印刷色。
+- **[让包装文案跨栏、跨面自动续排](./skills/design/illustrator/zh-CN/threaded-panels/SKILL.md)** — 扣除内间距和栏间距算出栏宽，再将溢出文案串接到包装侧面。
+- **[用可变字体和修饰文字工具精调字标](./skills/design/illustrator/zh-CN/touch-type/SKILL.md)** — 用宽度轴适配版面，单独旋转一个字符，再修正两侧字距。
+- **[把扫描墨稿描摹成干净的矢量标志](./skills/design/illustrator/zh-CN/trace-cleanup/SKILL.md)** — 扩展前平衡阈值与杂色，扩展后只简化抖动轮廓，保住字腔和细小留白。
+- **[用 CSV 变量批量生成活动胸牌](./skills/design/illustrator/zh-CN/variable-badges/SKILL.md)** — 把姓名和链接照片绑定到变量，再用动作将各行数据导出为独立编号文件。
+- **[用纵中横和割注排好竖排标签](./skills/design/illustrator/zh-CN/vertical-cjk/SKILL.md)** — 将两位数日期横排在竖行内，再插入随正文流动的双行小注。
+- **[用宽度工具制作可复用的书法收笔](./skills/design/illustrator/zh-CN/width-profile/SKILL.md)** — 给下行笔画分配不对称宽度，两端收尖，再把粗细节奏套到另一条曲线。
+
 ## 视频剪辑与后期 (`video`)
 
 ### [Adobe After Effects](./skills/video/after-effects/zh-CN/INDEX.md)

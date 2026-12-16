@@ -32,6 +32,43 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 - **[Swipe to reveal a row action with Smart animate](./skills/design/figma/en/swipe-reveal/SKILL.md)** — Slide a message row over a stationary archive action using matched layers, clipping and On drag.
 - **[Light and dark themes with variable aliases](./skills/design/figma/en/variable-themes/SKILL.md)** — Map semantic design tokens to palette colors and switch a frame between Light and Dark while its children inherit the mode.
 
+### [Adobe Illustrator](./skills/design/illustrator/en/INDEX.md)
+
+- **[Stack two borders and a live shadow on one badge](./skills/design/illustrator/en/appearance-depth/SKILL.md)** — Order fills and strokes in Appearance, then target Transform copies to the shadow fill alone.
+- **[Stretch a vine brush while protecting its tips](./skills/design/illustrator/en/art-brush/SKILL.md)** — Constrain stretching to the stem and recolor a black brush drawing through its stroke.
+- **[Space a tapered ribbon along a curved blend spine](./skills/design/illustrator/en/blend-spine/SKILL.md)** — Interpolate size and color across ten bars, then control their orientation and direction on a curve.
+- **[Explore brand palettes and link approved colors](./skills/design/illustrator/en/brand-recolor/SKILL.md)** — Rotate linked hues, sample a reference palette and turn final colors into reusable global swatches.
+- **[Build a half-brick repeat for wrapping paper](./skills/design/illustrator/en/brick-pattern/SKILL.md)** — Set a fixed repeat, control edge overlap and resize the pattern independently of the package.
+- **[Set upright type on both arcs of a seal](./skills/design/illustrator/en/circular-type/SKILL.md)** — Use two concentric type paths, center brackets and baseline offsets to balance a circular lockup.
+- **[Combine actuals and targets in a live graph](./skills/design/illustrator/en/combo-graph/SKILL.md)** — Use the legend to change one data series to a line and preserve the editable graph data.
+- **[Build a cloud logo with a movable cutout](./skills/design/illustrator/en/compound-logo/SKILL.md)** — Merge overlapping lobes with Shape Builder and keep the negative space editable in Pathfinder.
+- **[Annotate a product drawing with dimensions](./skills/design/illustrator/en/dimension-sheet/SKILL.md)** — Distinguish aligned and projected lengths, then dimension a corner and a circular hole at scale.
+- **[Build a family of color variants with Dynamic Symbols](./skills/design/illustrator/en/dynamic-symbols/SKILL.md)** — Override colors on individual instances while sharing geometry across an icon family.
+- **[Bend editable lettering into a pennant](./skills/design/illustrator/en/envelope-lettering/SKILL.md)** — Use a top object as an envelope, switch between content and contour edits and add a mesh when needed.
+- **[Shape a flowing color field with Freeform Gradient](./skills/design/illustrator/en/freeform-gradient/SKILL.md)** — Combine independent points with a curved line of stops and tune the spread of each color pool.
+- **[Model a glossy bead with Gradient Mesh](./skills/design/illustrator/en/gradient-mesh/SKILL.md)** — Shape a highlight with mesh handles and keep reflected light separate from the core shadow.
+- **[Export an icon family as SVG and scaled PNGs](./skills/design/illustrator/en/icon-export/SKILL.md)** — Collect grouped icons separately, preserve intended padding and export named 1×, 2× and vector files.
+- **[Light and render an inflated 3D icon](./skills/design/illustrator/en/inflated-icon/SKILL.md)** — Compare Inflate and Extrude on a flat emblem, then balance highlights, ambient light and ray tracing.
+- **[Weave two rings into an editable monogram](./skills/design/illustrator/en/intertwine-rings/SKILL.md)** — Reverse one crossing locally, then refine the weave without cutting the ring paths.
+- **[Project three isometric faces with scale, shear and rotate](./skills/design/illustrator/en/isometric-ssr/SKILL.md)** — Project flat artwork onto a 30° isometric grid with exact scale and signed angles for each face.
+- **[Color open linework without leaking across gaps](./skills/design/illustrator/en/live-paint-gaps/SKILL.md)** — Detect tiny gaps, isolate paintable faces and convert temporary gap closures into real paths.
+- **[Map grouped label artwork onto a 3D carton](./skills/design/illustrator/en/map-packaging/SKILL.md)** — Extrude a front panel, add one graphic to Materials and position it on the correct face.
+- **[Clip a photo to a circle and fade one edge](./skills/design/illustrator/en/mask-fade/SKILL.md)** — Nest a hard vector crop inside a grayscale opacity mask and reposition each independently.
+- **[Wrap a Pattern Brush around frame corners](./skills/design/illustrator/en/pattern-brush/SKILL.md)** — Define side and corner artwork, then distribute complete repeats along a frame.
+- **[Export a full-bleed business card as PDF/X-4](./skills/design/illustrator/en/pdfx-bleed/SKILL.md)** — Separate trim from bleed, set mark offsets and preserve a printer-approved PDF/X output intent.
+- **[Draw a leaf with smooth shoulders and pointed tips](./skills/design/illustrator/en/pen-curvature/SKILL.md)** — Control Bézier tangents at the widest points and split handles where two curves meet at a tip.
+- **[Put matching signs on two perspective planes](./skills/design/illustrator/en/perspective-signage/SKILL.md)** — Transfer flat graphics onto left and right grid planes and move them without losing convergence.
+- **[Wrap a brand mark around a product photo](./skills/design/illustrator/en/photo-mockup/SKILL.md)** — Fit a vector mark to a photographed surface, reposition the artwork and revise the embedded symbol.
+- **[Construct a live twelve-petal rosette](./skills/design/illustrator/en/radial-repeat/SKILL.md)** — Set angular spacing by instance count and tune overlap with the radius and split handles.
+- **[Brush a controlled spray of grain along a curve](./skills/design/illustrator/en/scatter-texture/SKILL.md)** — Randomize size, spacing and perpendicular offset while keeping a directional texture editable.
+- **[Separate a spot-color cut contour from print artwork](./skills/design/illustrator/en/spot-dieline/SKILL.md)** — Put a closed die line on its own plate, apply overprint when requested and inspect the inks underneath.
+- **[Flow package copy through columns and panels](./skills/design/illustrator/en/threaded-panels/SKILL.md)** — Calculate the column width after insets, then thread excess copy into a second package panel.
+- **[Fit a variable-font wordmark and tune one letter](./skills/design/illustrator/en/touch-type/SKILL.md)** — Fit a headline with the width axis, rotate one character and repair spacing on either side.
+- **[Trace a scanned ink mark into clean paths](./skills/design/illustrator/en/trace-cleanup/SKILL.md)** — Tune threshold and noise before expanding, then simplify selected contours without closing small counters.
+- **[Generate event badges from CSV data sets](./skills/design/illustrator/en/variable-badges/SKILL.md)** — Bind text and linked portraits to Variables and export one numbered file for each row with Actions.
+- **[Keep dates upright in vertical CJK labels](./skills/design/illustrator/en/vertical-cjk/SKILL.md)** — Fit a two-digit date and a compact two-line note into live vertical East Asian type.
+- **[Draw a tapered flourish and save its width profile](./skills/design/illustrator/en/width-profile/SKILL.md)** — Build an asymmetric downstroke, taper both ends and transfer the weight pattern to another curve.
+
 ## Video & VFX (`video`)
 
 ### [Adobe After Effects](./skills/video/after-effects/en/INDEX.md)

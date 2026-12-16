@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 378" role="img" aria-labelledby="title desc" lang="zh-CN" font-family="Inter, Arial, PingFang SC, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">亮度决定可见程度</title>
+<desc id="desc">白到黑的不透明度蒙版 · 右边缘逐渐透明</desc>
+<rect x="0" y="0" width="960" height="378" rx="20" fill="#101b2b" stroke="none" stroke-width="2"/>
+<rect x="30" y="27" width="6" height="29" rx="3" fill="#ffad45" stroke="none" stroke-width="2"/>
+<text x="54" y="51" font-size="27" fill="#f1f6ff" text-anchor="start" font-weight="700">亮度决定可见程度</text>
+<text x="926" y="50" font-size="19" fill="#ffad45" text-anchor="end" font-weight="650">02 / 02</text>
+<path d="M30 78L930 78" fill="none" stroke="#37506c" stroke-width="1.5"/>
+<rect x="30" y="97" width="440" height="256" rx="14" fill="#19293e" stroke="none" stroke-width="2"/>
+<g transform="translate(250 202) rotate(0) scale(1)" class="scene">
+<defs><linearGradient id="ramp" ><stop offset="0%" stop-color="#f1f6ff"/><stop offset="100%" stop-color="#000"/></linearGradient></defs>
+<rect x="-134" y="-75" width="268" height="150" rx="7" fill="url(#ramp)" stroke="#b7cfe7" stroke-width="2"/>
+</g>
+<path d="M55 303L445 303" fill="none" stroke="#37506c" stroke-width="1.5"/>
+<text x="250" y="335" font-size="20" fill="#fff0cf" text-anchor="middle" font-weight="650">白到黑的不透明度蒙版</text>
+<rect x="490" y="97" width="440" height="256" rx="14" fill="#19293e" stroke="none" stroke-width="2"/>
+<g transform="translate(710 202) rotate(0) scale(1)" class="scene">
+<defs><linearGradient id="fade" ><stop offset="0%" stop-color="#f1f6ff"/><stop offset="100%" stop-color="#000"/></linearGradient></defs>
+<defs><mask id="m"><rect x="-86" y="-86" width="172" height="172" fill="url(#fade)"/></mask></defs><g mask="url(#m)">
+<defs><clipPath id="clip19"><circle r="85"/></clipPath></defs><g clip-path="url(#clip19)">
+<rect x="-146" y="-87" width="292" height="174" rx="8" fill="#76beff" stroke="none" stroke-width="2"/>
+<circle cx="34" cy="-35" r="23" fill="#fff0cf" stroke="none" stroke-width="2"/>
+<path d="M-146 49L-42 -53L51 38L106 -20L146 26V77H-146Z" fill="#275492" stroke="none" stroke-width="2"/>
+<path d="M-120 75L4 0L146 64V87H-120Z" fill="#55e6c3" stroke="none" stroke-width="2"/>
+</g>
+</g>
+</g>
+<path d="M515 303L905 303" fill="none" stroke="#37506c" stroke-width="1.5"/>
+<text x="710" y="335" font-size="20" fill="#55e6c3" text-anchor="middle" font-weight="650">右边缘逐渐透明</text>
+</svg>

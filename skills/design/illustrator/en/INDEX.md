@@ -1,0 +1,106 @@
+# Adobe Illustrator Skills Index (English)
+
+Vector illustration and brand design with editable paths, typography, patterns, color separations and production exports.
+
+- **[Stack two borders and a live shadow on one badge](./appearance-depth/SKILL.md)**
+  - Order fills and strokes in Appearance, then target Transform copies to the shadow fill alone.
+  - `Appearance` · `Transform` · `multiple strokes` · `graphic styles`
+- **[Stretch a vine brush while protecting its tips](./art-brush/SKILL.md)**
+  - Constrain stretching to the stem and recolor a black brush drawing through its stroke.
+  - `Art Brush` · `stretch guides` · `Tints` · `botanical`
+- **[Space a tapered ribbon along a curved blend spine](./blend-spine/SKILL.md)**
+  - Interpolate size and color across ten bars, then control their orientation and direction on a curve.
+  - `Blend` · `Replace Spine` · `Specified Steps` · `orientation`
+- **[Explore brand palettes and link approved colors](./brand-recolor/SKILL.md)**
+  - Rotate linked hues, sample a reference palette and turn final colors into reusable global swatches.
+  - `Recolor Artwork` · `global swatches` · `harmony` · `brand`
+- **[Build a half-brick repeat for wrapping paper](./brick-pattern/SKILL.md)**
+  - Set a fixed repeat, control edge overlap and resize the pattern independently of the package.
+  - `Pattern Options` · `Brick by Row` · `seamless` · `swatches`
+- **[Set upright type on both arcs of a seal](./circular-type/SKILL.md)**
+  - Use two concentric type paths, center brackets and baseline offsets to balance a circular lockup.
+  - `Type on a Path` · `badge` · `baseline` · `typography`
+- **[Combine actuals and targets in a live graph](./combo-graph/SKILL.md)**
+  - Use the legend to change one data series to a line and preserve the editable graph data.
+  - `Column Graph` · `Line Graph` · `Group Selection` · `data`
+- **[Build a cloud logo with a movable cutout](./compound-logo/SKILL.md)**
+  - Merge overlapping lobes with Shape Builder and keep the negative space editable in Pathfinder.
+  - `Shape Builder` · `Pathfinder` · `compound shape` · `logo`
+- **[Annotate a product drawing with dimensions](./dimension-sheet/SKILL.md)**
+  - Distinguish aligned and projected lengths, then dimension a corner and a circular hole at scale.
+  - `Dimension` · `scale` · `diameter` · `technical drawing`
+- **[Build a family of color variants with Dynamic Symbols](./dynamic-symbols/SKILL.md)**
+  - Override colors on individual instances while sharing geometry across an icon family.
+  - `Dynamic Symbols` · `instances` · `overrides` · `icons`
+- **[Bend editable lettering into a pennant](./envelope-lettering/SKILL.md)**
+  - Use a top object as an envelope, switch between content and contour edits and add a mesh when needed.
+  - `Envelope Distort` · `warp` · `lettering` · `mesh`
+- **[Shape a flowing color field with Freeform Gradient](./freeform-gradient/SKILL.md)**
+  - Combine independent points with a curved line of stops and tune the spread of each color pool.
+  - `Freeform Gradient` · `Points` · `Lines` · `Spread`
+- **[Model a glossy bead with Gradient Mesh](./gradient-mesh/SKILL.md)**
+  - Shape a highlight with mesh handles and keep reflected light separate from the core shadow.
+  - `Gradient Mesh` · `mesh points` · `shading` · `highlights`
+- **[Export an icon family as SVG and scaled PNGs](./icon-export/SKILL.md)**
+  - Collect grouped icons separately, preserve intended padding and export named 1×, 2× and vector files.
+  - `Asset Export` · `SVG` · `PNG` · `Export for Screens` · `pixel preview`
+- **[Light and render an inflated 3D icon](./inflated-icon/SKILL.md)**
+  - Compare Inflate and Extrude on a flat emblem, then balance highlights, ambient light and ray tracing.
+  - `3D and Materials` · `Inflate` · `Extrude` · `lighting` · `ray tracing`
+- **[Weave two rings into an editable monogram](./intertwine-rings/SKILL.md)**
+  - Reverse one crossing locally, then refine the weave without cutting the ring paths.
+  - `Intertwine` · `logo` · `overlap` · `stacking order`
+- **[Project three isometric faces with scale, shear and rotate](./isometric-ssr/SKILL.md)**
+  - Project flat artwork onto a 30° isometric grid with exact scale and signed angles for each face.
+  - `isometric` · `SSR` · `Scale` · `Shear` · `Rotate`
+- **[Color open linework without leaking across gaps](./live-paint-gaps/SKILL.md)**
+  - Detect tiny gaps, isolate paintable faces and convert temporary gap closures into real paths.
+  - `Live Paint` · `Gap Options` · `faces` · `illustration`
+- **[Map grouped label artwork onto a 3D carton](./map-packaging/SKILL.md)**
+  - Extrude a front panel, add one graphic to Materials and position it on the correct face.
+  - `3D and Materials` · `map artwork` · `packaging` · `graphics`
+- **[Clip a photo to a circle and fade one edge](./mask-fade/SKILL.md)**
+  - Nest a hard vector crop inside a grayscale opacity mask and reposition each independently.
+  - `clipping mask` · `opacity mask` · `Transparency` · `gradient`
+- **[Wrap a Pattern Brush around frame corners](./pattern-brush/SKILL.md)**
+  - Define side and corner artwork, then distribute complete repeats along a frame.
+  - `Pattern Brush` · `corner tiles` · `border` · `spacing`
+- **[Export a full-bleed business card as PDF/X-4](./pdfx-bleed/SKILL.md)**
+  - Separate trim from bleed, set mark offsets and preserve a printer-approved PDF/X output intent.
+  - `PDF/X-4` · `bleed` · `trim marks` · `output intent` · `prepress`
+- **[Draw a leaf with smooth shoulders and pointed tips](./pen-curvature/SKILL.md)**
+  - Control Bézier tangents at the widest points and split handles where two curves meet at a tip.
+  - `Pen` · `Curvature` · `Bézier` · `anchors` · `handles`
+- **[Put matching signs on two perspective planes](./perspective-signage/SKILL.md)**
+  - Transfer flat graphics onto left and right grid planes and move them without losing convergence.
+  - `Perspective Grid` · `Perspective Selection` · `vanishing point`
+- **[Wrap a brand mark around a product photo](./photo-mockup/SKILL.md)**
+  - Fit a vector mark to a photographed surface, reposition the artwork and revise the embedded symbol.
+  - `Mockup` · `branding` · `packaging` · `symbols`
+- **[Construct a live twelve-petal rosette](./radial-repeat/SKILL.md)**
+  - Set angular spacing by instance count and tune overlap with the radius and split handles.
+  - `Radial Repeat` · `rosette` · `instances` · `symmetry`
+- **[Brush a controlled spray of grain along a curve](./scatter-texture/SKILL.md)**
+  - Randomize size, spacing and perpendicular offset while keeping a directional texture editable.
+  - `Scatter Brush` · `grain` · `random` · `texture`
+- **[Separate a spot-color cut contour from print artwork](./spot-dieline/SKILL.md)**
+  - Put a closed die line on its own plate, apply overprint when requested and inspect the inks underneath.
+  - `dieline` · `spot color` · `Overprint Stroke` · `Separations Preview`
+- **[Flow package copy through columns and panels](./threaded-panels/SKILL.md)**
+  - Calculate the column width after insets, then thread excess copy into a second package panel.
+  - `Area Type` · `threaded text` · `columns` · `packaging`
+- **[Fit a variable-font wordmark and tune one letter](./touch-type/SKILL.md)**
+  - Fit a headline with the width axis, rotate one character and repair spacing on either side.
+  - `Touch Type` · `variable font` · `kerning` · `wordmark`
+- **[Trace a scanned ink mark into clean paths](./trace-cleanup/SKILL.md)**
+  - Tune threshold and noise before expanding, then simplify selected contours without closing small counters.
+  - `Image Trace` · `Threshold` · `Noise` · `Expand` · `Simplify`
+- **[Generate event badges from CSV data sets](./variable-badges/SKILL.md)**
+  - Bind text and linked portraits to Variables and export one numbered file for each row with Actions.
+  - `Variables` · `CSV` · `data sets` · `Actions` · `batch export`
+- **[Keep dates upright in vertical CJK labels](./vertical-cjk/SKILL.md)**
+  - Fit a two-digit date and a compact two-line note into live vertical East Asian type.
+  - `Tate-chu-yoko` · `Warichu` · `vertical type` · `East Asian`
+- **[Draw a tapered flourish and save its width profile](./width-profile/SKILL.md)**
+  - Build an asymmetric downstroke, taper both ends and transfer the weight pattern to another curve.
+  - `Width tool` · `calligraphy` · `variable stroke` · `width profile`
