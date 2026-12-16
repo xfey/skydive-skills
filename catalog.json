@@ -4618,6 +4618,177 @@
       ]
     },
     {
+      "id": "minecraft",
+      "name": "Minecraft",
+      "shortName": "Minecraft",
+      "category": "games",
+      "aliases": [
+        "我的世界",
+        "Minecraft Java Edition",
+        "Minecraft: Java Edition",
+        "MC"
+      ],
+      "description": {
+        "en": "Use Java Edition controls, manage survival and crafting, navigate dimensions, build redstone circuits and run commands.",
+        "zh-CN": "掌握 Java 版界面操作、生存与合成机制、跨维度导航、红石电路和命令。"
+      },
+      "website": "https://www.minecraft.net/",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "brandColor": "#599A36",
+      "icon": "skills/games/minecraft/icon.svg",
+      "languages": [
+        "en",
+        "zh-CN"
+      ],
+      "skillCounts": {
+        "en": 63,
+        "zh-CN": 63
+      },
+      "uniqueSkillCount": 63,
+      "indexPath": "skills/games/minecraft/INDEX.md",
+      "sections": [
+        {
+          "id": "worlds",
+          "title": {
+            "en": "Worlds",
+            "zh-CN": "世界"
+          },
+          "skills": [
+            "world-creation",
+            "world-saves",
+            "resource-packs",
+            "data-packs",
+            "lan-game"
+          ]
+        },
+        {
+          "id": "items",
+          "title": {
+            "en": "Items",
+            "zh-CN": "物品"
+          },
+          "skills": [
+            "key-binds",
+            "stack-splitting",
+            "container-transfer",
+            "hotbar-swaps",
+            "creative-inventory",
+            "bundle-storage",
+            "portable-storage"
+          ]
+        },
+        {
+          "id": "survival",
+          "title": {
+            "en": "Survival",
+            "zh-CN": "生存"
+          },
+          "skills": [
+            "hud",
+            "locator-bar",
+            "armor-toughness",
+            "hunger-saturation",
+            "air-supply",
+            "status-effects",
+            "sleep-phantoms",
+            "respawn-points"
+          ]
+        },
+        {
+          "id": "stations",
+          "title": {
+            "en": "Crafting",
+            "zh-CN": "合成"
+          },
+          "skills": [
+            "recipe-book",
+            "crafter",
+            "furnace",
+            "fast-smelting",
+            "brewing-stand",
+            "stonecutter",
+            "loom"
+          ]
+        },
+        {
+          "id": "gear",
+          "title": {
+            "en": "Gear",
+            "zh-CN": "装备"
+          },
+          "skills": [
+            "bookshelf-layout",
+            "enchantment-offers",
+            "anvil-costs",
+            "anvil-order",
+            "tool-durability",
+            "grindstone",
+            "smithing-table",
+            "villager-jobs",
+            "trading-prices"
+          ]
+        },
+        {
+          "id": "travel",
+          "title": {
+            "en": "Travel",
+            "zh-CN": "导航"
+          },
+          "skills": [
+            "debug-screen",
+            "debug-shortcuts",
+            "spectator-menu",
+            "portal-linking",
+            "map-markers",
+            "cartography-table",
+            "lodestone-compass"
+          ]
+        },
+        {
+          "id": "redstone",
+          "title": {
+            "en": "Redstone",
+            "zh-CN": "红石"
+          },
+          "skills": [
+            "redstone-power",
+            "redstone-torch",
+            "repeater",
+            "comparator-modes",
+            "container-signals",
+            "observer",
+            "hopper-transfer",
+            "hopper-filter",
+            "piston-movement",
+            "quasi-connectivity"
+          ]
+        },
+        {
+          "id": "commands",
+          "title": {
+            "en": "Commands",
+            "zh-CN": "命令"
+          },
+          "skills": [
+            "chat-completion",
+            "target-selectors",
+            "command-coordinates",
+            "locate-teleport",
+            "game-rules",
+            "give-items",
+            "fill-regions",
+            "command-blocks",
+            "structure-save",
+            "structure-load"
+          ]
+        }
+      ]
+    },
+    {
       "id": "slay-the-spire",
       "name": "Slay the Spire",
       "shortName": "Slay the Spire",
@@ -157742,6 +157913,5498 @@
       ],
       "imageCount": 1,
       "section": "lanes"
+    },
+    {
+      "id": "minecraft/en/air-supply",
+      "slug": "air-supply",
+      "name": "minecraft-air-supply",
+      "title": "Air bubbles and recovery",
+      "description": "Time submersion and distinguish air recovery from extended breathing.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Drowning",
+        "Respiration",
+        "Water Breathing",
+        "Oxygen"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Drowning",
+          "url": "https://minecraft.wiki/w/Drowning"
+        },
+        {
+          "title": "Minecraft Wiki · Respiration",
+          "url": "https://minecraft.wiki/w/Respiration"
+        },
+        {
+          "title": "Minecraft Wiki · Water Breathing",
+          "url": "https://minecraft.wiki/w/Water_Breathing"
+        }
+      ],
+      "path": "skills/games/minecraft/en/air-supply/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/air-supply/SKILL.md",
+      "webPath": "skills/games/minecraft/en/air-supply/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/air-supply/",
+      "assets": [
+        "skills/games/minecraft/en/air-supply/assets/air-supply.svg"
+      ],
+      "imageCount": 1,
+      "section": "survival"
+    },
+    {
+      "id": "minecraft/en/anvil-costs",
+      "slug": "anvil-costs",
+      "name": "minecraft-anvil-costs",
+      "title": "Anvil repairs, names and level cap",
+      "description": "Read the preview cost, choose repair inputs and handle the 40-level limit.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Anvil",
+        "Anvil mechanics",
+        "Gear",
+        "Too Expensive!"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Anvil",
+          "url": "https://minecraft.wiki/w/Anvil"
+        },
+        {
+          "title": "Minecraft Wiki · Anvil mechanics",
+          "url": "https://minecraft.wiki/w/Anvil_mechanics"
+        }
+      ],
+      "path": "skills/games/minecraft/en/anvil-costs/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/anvil-costs/SKILL.md",
+      "webPath": "skills/games/minecraft/en/anvil-costs/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/anvil-costs/",
+      "assets": [
+        "skills/games/minecraft/en/anvil-costs/assets/anvil-costs.svg"
+      ],
+      "imageCount": 1,
+      "section": "gear"
+    },
+    {
+      "id": "minecraft/en/anvil-order",
+      "slug": "anvil-order",
+      "name": "minecraft-anvil-order",
+      "title": "Anvil order and prior work",
+      "description": "Compare merge directions and calculate the next prior work penalty.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Anvil mechanics",
+        "Enchanted Book",
+        "Gear",
+        "Prior work penalty"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Anvil mechanics",
+          "url": "https://minecraft.wiki/w/Anvil_mechanics"
+        },
+        {
+          "title": "Minecraft Wiki · Enchanted Book",
+          "url": "https://minecraft.wiki/w/Enchanted_Book"
+        }
+      ],
+      "path": "skills/games/minecraft/en/anvil-order/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/anvil-order/SKILL.md",
+      "webPath": "skills/games/minecraft/en/anvil-order/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/anvil-order/",
+      "assets": [
+        "skills/games/minecraft/en/anvil-order/assets/anvil-order.svg"
+      ],
+      "imageCount": 1,
+      "section": "gear"
+    },
+    {
+      "id": "minecraft/en/armor-toughness",
+      "slug": "armor-toughness",
+      "name": "minecraft-armor-toughness",
+      "title": "Armor and toughness calculation",
+      "description": "Interpret armor icons and calculate the reduction for a single hit.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Armor",
+        "Damage",
+        "Survival",
+        "Armor Toughness"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Armor",
+          "url": "https://minecraft.wiki/w/Armor"
+        },
+        {
+          "title": "Minecraft Wiki · Damage",
+          "url": "https://minecraft.wiki/w/Damage"
+        }
+      ],
+      "path": "skills/games/minecraft/en/armor-toughness/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/armor-toughness/SKILL.md",
+      "webPath": "skills/games/minecraft/en/armor-toughness/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/armor-toughness/",
+      "assets": [
+        "skills/games/minecraft/en/armor-toughness/assets/armor-toughness.svg"
+      ],
+      "imageCount": 1,
+      "section": "survival"
+    },
+    {
+      "id": "minecraft/en/bookshelf-layout",
+      "slug": "bookshelf-layout",
+      "name": "minecraft-bookshelf-layout",
+      "title": "Bookshelf reach and blockers",
+      "description": "Place fifteen working shelves in the two eligible height layers.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Enchanting Table",
+        "Enchanting mechanics",
+        "Bookshelf",
+        "Level 30"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Enchanting Table",
+          "url": "https://minecraft.wiki/w/Enchanting_Table"
+        },
+        {
+          "title": "Minecraft Wiki · Enchanting mechanics",
+          "url": "https://minecraft.wiki/w/Enchanting_mechanics"
+        },
+        {
+          "title": "Minecraft Wiki · Bookshelf",
+          "url": "https://minecraft.wiki/w/Bookshelf"
+        }
+      ],
+      "path": "skills/games/minecraft/en/bookshelf-layout/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/bookshelf-layout/SKILL.md",
+      "webPath": "skills/games/minecraft/en/bookshelf-layout/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/bookshelf-layout/",
+      "assets": [
+        "skills/games/minecraft/en/bookshelf-layout/assets/bookshelf-layout.svg"
+      ],
+      "imageCount": 1,
+      "section": "gear"
+    },
+    {
+      "id": "minecraft/en/brewing-stand",
+      "slug": "brewing-stand",
+      "name": "minecraft-brewing-stand",
+      "title": "Brewing stand and potion stages",
+      "description": "Read the fuel gauge and sequence base, effect and modifier ingredients.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Brewing Stand",
+        "Brewing",
+        "Crafting",
+        "Blaze Powder"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Brewing Stand",
+          "url": "https://minecraft.wiki/w/Brewing_Stand"
+        },
+        {
+          "title": "Minecraft Wiki · Brewing",
+          "url": "https://minecraft.wiki/w/Brewing"
+        }
+      ],
+      "path": "skills/games/minecraft/en/brewing-stand/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/brewing-stand/SKILL.md",
+      "webPath": "skills/games/minecraft/en/brewing-stand/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/brewing-stand/",
+      "assets": [
+        "skills/games/minecraft/en/brewing-stand/assets/brewing-stand.svg"
+      ],
+      "imageCount": 1,
+      "section": "stations"
+    },
+    {
+      "id": "minecraft/en/bundle-storage",
+      "slug": "bundle-storage",
+      "name": "minecraft-bundle-storage",
+      "title": "Bundle capacity and selection",
+      "description": "Calculate mixed capacity and choose which stored stack comes out.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Bundle",
+        "Inventory",
+        "Items",
+        "Stack limits"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Bundle",
+          "url": "https://minecraft.wiki/w/Bundle"
+        },
+        {
+          "title": "Minecraft Wiki · Inventory",
+          "url": "https://minecraft.wiki/w/Inventory"
+        }
+      ],
+      "path": "skills/games/minecraft/en/bundle-storage/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/bundle-storage/SKILL.md",
+      "webPath": "skills/games/minecraft/en/bundle-storage/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/bundle-storage/",
+      "assets": [
+        "skills/games/minecraft/en/bundle-storage/assets/bundle-storage.svg"
+      ],
+      "imageCount": 1,
+      "section": "items"
+    },
+    {
+      "id": "minecraft/en/cartography-table",
+      "slug": "cartography-table",
+      "name": "minecraft-cartography-table",
+      "title": "Cartography table operations",
+      "description": "Choose the lower input for scaling, copying or freezing map data.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Cartography Table",
+        "Map",
+        "Travel",
+        "Locked map"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Cartography Table",
+          "url": "https://minecraft.wiki/w/Cartography_Table"
+        },
+        {
+          "title": "Minecraft Wiki · Map",
+          "url": "https://minecraft.wiki/w/Map"
+        }
+      ],
+      "path": "skills/games/minecraft/en/cartography-table/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/cartography-table/SKILL.md",
+      "webPath": "skills/games/minecraft/en/cartography-table/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/cartography-table/",
+      "assets": [
+        "skills/games/minecraft/en/cartography-table/assets/cartography-table.svg"
+      ],
+      "imageCount": 1,
+      "section": "travel"
+    },
+    {
+      "id": "minecraft/en/chat-completion",
+      "slug": "chat-completion",
+      "name": "minecraft-chat-completion",
+      "title": "Chat command suggestions",
+      "description": "Complete arguments, reuse command history and interpret syntax feedback.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Chat",
+        "Commands",
+        "Controls",
+        "Tab"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Chat",
+          "url": "https://minecraft.wiki/w/Chat"
+        },
+        {
+          "title": "Minecraft Wiki · Commands",
+          "url": "https://minecraft.wiki/w/Commands"
+        },
+        {
+          "title": "Minecraft Wiki · Controls",
+          "url": "https://minecraft.wiki/w/Controls"
+        }
+      ],
+      "path": "skills/games/minecraft/en/chat-completion/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/chat-completion/SKILL.md",
+      "webPath": "skills/games/minecraft/en/chat-completion/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/chat-completion/",
+      "assets": [
+        "skills/games/minecraft/en/chat-completion/assets/chat-completion.svg"
+      ],
+      "imageCount": 1,
+      "section": "commands"
+    },
+    {
+      "id": "minecraft/en/command-blocks",
+      "slug": "command-blocks",
+      "name": "minecraft-command-blocks",
+      "title": "Command block modes and chains",
+      "description": "Set activation, direction and success conditions for chained commands.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Command Block",
+        "Commands/execute",
+        "Commands",
+        "Conditional"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Command Block",
+          "url": "https://minecraft.wiki/w/Command_Block"
+        },
+        {
+          "title": "Minecraft Wiki · Commands/execute",
+          "url": "https://minecraft.wiki/w/Commands/execute"
+        }
+      ],
+      "path": "skills/games/minecraft/en/command-blocks/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/command-blocks/SKILL.md",
+      "webPath": "skills/games/minecraft/en/command-blocks/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/command-blocks/",
+      "assets": [
+        "skills/games/minecraft/en/command-blocks/assets/command-blocks.svg"
+      ],
+      "imageCount": 1,
+      "section": "commands"
+    },
+    {
+      "id": "minecraft/en/command-coordinates",
+      "slug": "command-coordinates",
+      "name": "minecraft-command-coordinates",
+      "title": "Absolute, relative and local axes",
+      "description": "Choose a fixed location, world-axis offset or view-relative displacement.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Coordinates",
+        "Commands/execute",
+        "Commands",
+        "Local coordinates"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Coordinates",
+          "url": "https://minecraft.wiki/w/Coordinates"
+        },
+        {
+          "title": "Minecraft Wiki · Commands/execute",
+          "url": "https://minecraft.wiki/w/Commands/execute"
+        }
+      ],
+      "path": "skills/games/minecraft/en/command-coordinates/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/command-coordinates/SKILL.md",
+      "webPath": "skills/games/minecraft/en/command-coordinates/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/command-coordinates/",
+      "assets": [
+        "skills/games/minecraft/en/command-coordinates/assets/command-coordinates.svg"
+      ],
+      "imageCount": 1,
+      "section": "commands"
+    },
+    {
+      "id": "minecraft/en/comparator-modes",
+      "slug": "comparator-modes",
+      "name": "minecraft-comparator-modes",
+      "title": "Comparator compare and subtract",
+      "description": "Calculate output from the rear signal and the stronger side input.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Redstone Comparator",
+        "Redstone circuits",
+        "Redstone",
+        "Subtract"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Redstone Comparator",
+          "url": "https://minecraft.wiki/w/Redstone_Comparator"
+        },
+        {
+          "title": "Minecraft Wiki · Redstone circuits",
+          "url": "https://minecraft.wiki/w/Redstone_circuits"
+        }
+      ],
+      "path": "skills/games/minecraft/en/comparator-modes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/comparator-modes/SKILL.md",
+      "webPath": "skills/games/minecraft/en/comparator-modes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/comparator-modes/",
+      "assets": [
+        "skills/games/minecraft/en/comparator-modes/assets/comparator-modes.svg"
+      ],
+      "imageCount": 1,
+      "section": "redstone"
+    },
+    {
+      "id": "minecraft/en/container-signals",
+      "slug": "container-signals",
+      "name": "minecraft-container-signals",
+      "title": "Comparator fullness calculation",
+      "description": "Convert mixed stack sizes to signal values and identify special readers.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Redstone Comparator",
+        "Hopper",
+        "Redstone",
+        "Container fullness"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Redstone Comparator",
+          "url": "https://minecraft.wiki/w/Redstone_Comparator"
+        },
+        {
+          "title": "Minecraft Wiki · Hopper",
+          "url": "https://minecraft.wiki/w/Hopper"
+        }
+      ],
+      "path": "skills/games/minecraft/en/container-signals/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/container-signals/SKILL.md",
+      "webPath": "skills/games/minecraft/en/container-signals/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/container-signals/",
+      "assets": [
+        "skills/games/minecraft/en/container-signals/assets/container-signals.svg"
+      ],
+      "imageCount": 1,
+      "section": "redstone"
+    },
+    {
+      "id": "minecraft/en/container-transfer",
+      "slug": "container-transfer",
+      "name": "minecraft-container-transfer",
+      "title": "Quick moves and matching stacks",
+      "description": "Route stacks between storage, equipment and station slots.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Inventory",
+        "Chest",
+        "Controls",
+        "Shift+Click"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Inventory",
+          "url": "https://minecraft.wiki/w/Inventory"
+        },
+        {
+          "title": "Minecraft Wiki · Chest",
+          "url": "https://minecraft.wiki/w/Chest"
+        },
+        {
+          "title": "Minecraft Wiki · Controls",
+          "url": "https://minecraft.wiki/w/Controls"
+        }
+      ],
+      "path": "skills/games/minecraft/en/container-transfer/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/container-transfer/SKILL.md",
+      "webPath": "skills/games/minecraft/en/container-transfer/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/container-transfer/",
+      "assets": [
+        "skills/games/minecraft/en/container-transfer/assets/container-transfer.svg"
+      ],
+      "imageCount": 1,
+      "section": "items"
+    },
+    {
+      "id": "minecraft/en/crafter",
+      "slug": "crafter",
+      "name": "minecraft-crafter",
+      "title": "Crafter slots and pulses",
+      "description": "Reserve empty recipe cells and trigger one automated craft per pulse.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Crafter",
+        "Redstone Comparator",
+        "Crafting",
+        "Disabled slots"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Crafter",
+          "url": "https://minecraft.wiki/w/Crafter"
+        },
+        {
+          "title": "Minecraft Wiki · Redstone Comparator",
+          "url": "https://minecraft.wiki/w/Redstone_Comparator"
+        }
+      ],
+      "path": "skills/games/minecraft/en/crafter/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/crafter/SKILL.md",
+      "webPath": "skills/games/minecraft/en/crafter/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/crafter/",
+      "assets": [
+        "skills/games/minecraft/en/crafter/assets/crafter.svg"
+      ],
+      "imageCount": 1,
+      "section": "stations"
+    },
+    {
+      "id": "minecraft/en/creative-inventory",
+      "slug": "creative-inventory",
+      "name": "minecraft-creative-inventory",
+      "title": "Creative search and saved hotbars",
+      "description": "Pick blocks, duplicate stacks and recall nine local hotbar layouts.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Creative",
+        "Inventory",
+        "Controls",
+        "Saved Hotbars"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Creative",
+          "url": "https://minecraft.wiki/w/Creative"
+        },
+        {
+          "title": "Minecraft Wiki · Inventory",
+          "url": "https://minecraft.wiki/w/Inventory"
+        },
+        {
+          "title": "Minecraft Wiki · Controls",
+          "url": "https://minecraft.wiki/w/Controls"
+        }
+      ],
+      "path": "skills/games/minecraft/en/creative-inventory/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/creative-inventory/SKILL.md",
+      "webPath": "skills/games/minecraft/en/creative-inventory/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/creative-inventory/",
+      "assets": [
+        "skills/games/minecraft/en/creative-inventory/assets/creative-inventory.svg"
+      ],
+      "imageCount": 1,
+      "section": "items"
+    },
+    {
+      "id": "minecraft/en/data-packs",
+      "slug": "data-packs",
+      "name": "minecraft-data-packs",
+      "title": "Data pack selection and reload",
+      "description": "Enable world data, inspect pack order and refresh functions or recipes.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Data pack",
+        "Commands/datapack",
+        "Commands/reload",
+        "/reload"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Data pack",
+          "url": "https://minecraft.wiki/w/Data_pack"
+        },
+        {
+          "title": "Minecraft Wiki · Commands/datapack",
+          "url": "https://minecraft.wiki/w/Commands/datapack"
+        },
+        {
+          "title": "Minecraft Wiki · Commands/reload",
+          "url": "https://minecraft.wiki/w/Commands/reload"
+        }
+      ],
+      "path": "skills/games/minecraft/en/data-packs/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/data-packs/SKILL.md",
+      "webPath": "skills/games/minecraft/en/data-packs/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/data-packs/",
+      "assets": [
+        "skills/games/minecraft/en/data-packs/assets/data-packs.svg"
+      ],
+      "imageCount": 1,
+      "section": "worlds"
+    },
+    {
+      "id": "minecraft/en/debug-screen",
+      "slug": "debug-screen",
+      "name": "minecraft-debug-screen",
+      "title": "F3 coordinates, biome and light",
+      "description": "Read position, direction and light at the player’s feet.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Debug screen",
+        "Coordinates",
+        "Light",
+        "F3"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Debug screen",
+          "url": "https://minecraft.wiki/w/Debug_screen"
+        },
+        {
+          "title": "Minecraft Wiki · Coordinates",
+          "url": "https://minecraft.wiki/w/Coordinates"
+        },
+        {
+          "title": "Minecraft Wiki · Light",
+          "url": "https://minecraft.wiki/w/Light"
+        }
+      ],
+      "path": "skills/games/minecraft/en/debug-screen/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/debug-screen/SKILL.md",
+      "webPath": "skills/games/minecraft/en/debug-screen/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/debug-screen/",
+      "assets": [
+        "skills/games/minecraft/en/debug-screen/assets/debug-screen.svg"
+      ],
+      "imageCount": 1,
+      "section": "travel"
+    },
+    {
+      "id": "minecraft/en/debug-shortcuts",
+      "slug": "debug-shortcuts",
+      "name": "minecraft-debug-shortcuts",
+      "title": "Chunk borders, hitboxes and reloads",
+      "description": "Distinguish overlay toggles from client reloads and the mode switcher.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Debug screen",
+        "Chunk",
+        "Hitbox",
+        "F3+G"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Debug screen",
+          "url": "https://minecraft.wiki/w/Debug_screen"
+        },
+        {
+          "title": "Minecraft Wiki · Chunk",
+          "url": "https://minecraft.wiki/w/Chunk"
+        },
+        {
+          "title": "Minecraft Wiki · Hitbox",
+          "url": "https://minecraft.wiki/w/Hitbox"
+        }
+      ],
+      "path": "skills/games/minecraft/en/debug-shortcuts/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/debug-shortcuts/SKILL.md",
+      "webPath": "skills/games/minecraft/en/debug-shortcuts/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/debug-shortcuts/",
+      "assets": [
+        "skills/games/minecraft/en/debug-shortcuts/assets/debug-shortcuts.svg"
+      ],
+      "imageCount": 1,
+      "section": "travel"
+    },
+    {
+      "id": "minecraft/en/enchantment-offers",
+      "slug": "enchantment-offers",
+      "name": "minecraft-enchantment-offers",
+      "title": "Enchanting tiers and seed refresh",
+      "description": "Separate required level from the levels and lapis actually spent.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Enchanting",
+        "Enchanting mechanics",
+        "Gear",
+        "Lapis Lazuli"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Enchanting",
+          "url": "https://minecraft.wiki/w/Enchanting"
+        },
+        {
+          "title": "Minecraft Wiki · Enchanting mechanics",
+          "url": "https://minecraft.wiki/w/Enchanting_mechanics"
+        }
+      ],
+      "path": "skills/games/minecraft/en/enchantment-offers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/enchantment-offers/SKILL.md",
+      "webPath": "skills/games/minecraft/en/enchantment-offers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/enchantment-offers/",
+      "assets": [
+        "skills/games/minecraft/en/enchantment-offers/assets/enchantment-offers.svg"
+      ],
+      "imageCount": 1,
+      "section": "gear"
+    },
+    {
+      "id": "minecraft/en/fast-smelting",
+      "slug": "fast-smelting",
+      "name": "minecraft-fast-smelting",
+      "title": "Blast furnace and smoker filters",
+      "description": "Choose the fast station by ingredient and compare fuel efficiency.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Blast Furnace",
+        "Smoker",
+        "Smelting",
+        "Fuel efficiency"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Blast Furnace",
+          "url": "https://minecraft.wiki/w/Blast_Furnace"
+        },
+        {
+          "title": "Minecraft Wiki · Smoker",
+          "url": "https://minecraft.wiki/w/Smoker"
+        },
+        {
+          "title": "Minecraft Wiki · Smelting",
+          "url": "https://minecraft.wiki/w/Smelting"
+        }
+      ],
+      "path": "skills/games/minecraft/en/fast-smelting/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/fast-smelting/SKILL.md",
+      "webPath": "skills/games/minecraft/en/fast-smelting/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/fast-smelting/",
+      "assets": [
+        "skills/games/minecraft/en/fast-smelting/assets/fast-smelting.svg"
+      ],
+      "imageCount": 1,
+      "section": "stations"
+    },
+    {
+      "id": "minecraft/en/fill-regions",
+      "slug": "fill-regions",
+      "name": "minecraft-fill-regions",
+      "title": "Fill corners, filters and shells",
+      "description": "Compute inclusive volume and choose which existing blocks to replace.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Commands/fill",
+        "Block states",
+        "Commands",
+        "/fill"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Commands/fill",
+          "url": "https://minecraft.wiki/w/Commands/fill"
+        },
+        {
+          "title": "Minecraft Wiki · Block states",
+          "url": "https://minecraft.wiki/w/Block_states"
+        }
+      ],
+      "path": "skills/games/minecraft/en/fill-regions/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/fill-regions/SKILL.md",
+      "webPath": "skills/games/minecraft/en/fill-regions/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/fill-regions/",
+      "assets": [
+        "skills/games/minecraft/en/fill-regions/assets/fill-regions.svg"
+      ],
+      "imageCount": 1,
+      "section": "commands"
+    },
+    {
+      "id": "minecraft/en/furnace",
+      "slug": "furnace",
+      "name": "minecraft-furnace",
+      "title": "Furnace slots and fuel budget",
+      "description": "Match burn time to batches and route automated input and output.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Furnace",
+        "Smelting",
+        "Hopper",
+        "Fuel"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Furnace",
+          "url": "https://minecraft.wiki/w/Furnace"
+        },
+        {
+          "title": "Minecraft Wiki · Smelting",
+          "url": "https://minecraft.wiki/w/Smelting"
+        },
+        {
+          "title": "Minecraft Wiki · Hopper",
+          "url": "https://minecraft.wiki/w/Hopper"
+        }
+      ],
+      "path": "skills/games/minecraft/en/furnace/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/furnace/SKILL.md",
+      "webPath": "skills/games/minecraft/en/furnace/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/furnace/",
+      "assets": [
+        "skills/games/minecraft/en/furnace/assets/furnace.svg"
+      ],
+      "imageCount": 1,
+      "section": "stations"
+    },
+    {
+      "id": "minecraft/en/game-rules",
+      "slug": "game-rules",
+      "name": "minecraft-game-rules",
+      "title": "Game rule queries and changes",
+      "description": "Inspect current values and distinguish switches from numeric limits.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Game rule",
+        "Commands/gamerule",
+        "Commands",
+        "keepInventory"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Game rule",
+          "url": "https://minecraft.wiki/w/Game_rule"
+        },
+        {
+          "title": "Minecraft Wiki · Commands/gamerule",
+          "url": "https://minecraft.wiki/w/Commands/gamerule"
+        }
+      ],
+      "path": "skills/games/minecraft/en/game-rules/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/game-rules/SKILL.md",
+      "webPath": "skills/games/minecraft/en/game-rules/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/game-rules/",
+      "assets": [
+        "skills/games/minecraft/en/game-rules/assets/game-rules.svg"
+      ],
+      "imageCount": 1,
+      "section": "commands"
+    },
+    {
+      "id": "minecraft/en/give-items",
+      "slug": "give-items",
+      "name": "minecraft-give-items",
+      "title": "Give counts and item components",
+      "description": "Specify an item ID, quantity and component values in Java syntax.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Commands/give",
+        "Data component format",
+        "Commands",
+        "/give"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Commands/give",
+          "url": "https://minecraft.wiki/w/Commands/give"
+        },
+        {
+          "title": "Minecraft Wiki · Data component format",
+          "url": "https://minecraft.wiki/w/Data_component_format"
+        }
+      ],
+      "path": "skills/games/minecraft/en/give-items/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/give-items/SKILL.md",
+      "webPath": "skills/games/minecraft/en/give-items/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/give-items/",
+      "assets": [
+        "skills/games/minecraft/en/give-items/assets/give-items.svg"
+      ],
+      "imageCount": 1,
+      "section": "commands"
+    },
+    {
+      "id": "minecraft/en/grindstone",
+      "slug": "grindstone",
+      "name": "minecraft-grindstone",
+      "title": "Grindstone repair and disenchanting",
+      "description": "Remove ordinary enchantments, recover experience and reset anvil history.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Grindstone",
+        "Item repair",
+        "Gear",
+        "Curses"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Grindstone",
+          "url": "https://minecraft.wiki/w/Grindstone"
+        },
+        {
+          "title": "Minecraft Wiki · Item repair",
+          "url": "https://minecraft.wiki/w/Item_repair"
+        }
+      ],
+      "path": "skills/games/minecraft/en/grindstone/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/grindstone/SKILL.md",
+      "webPath": "skills/games/minecraft/en/grindstone/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/grindstone/",
+      "assets": [
+        "skills/games/minecraft/en/grindstone/assets/grindstone.svg"
+      ],
+      "imageCount": 1,
+      "section": "gear"
+    },
+    {
+      "id": "minecraft/en/hopper-filter",
+      "slug": "hopper-filter",
+      "name": "minecraft-hopper-filter",
+      "title": "Hopper sorter threshold",
+      "description": "Build a five-slot filter whose output rises from two to three.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Hopper",
+        "Redstone Comparator",
+        "Tutorials/Hopper",
+        "Item sorter"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Hopper",
+          "url": "https://minecraft.wiki/w/Hopper"
+        },
+        {
+          "title": "Minecraft Wiki · Redstone Comparator",
+          "url": "https://minecraft.wiki/w/Redstone_Comparator"
+        },
+        {
+          "title": "Minecraft Wiki · Tutorials/Hopper",
+          "url": "https://minecraft.wiki/w/Tutorials/Hopper"
+        }
+      ],
+      "path": "skills/games/minecraft/en/hopper-filter/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/hopper-filter/SKILL.md",
+      "webPath": "skills/games/minecraft/en/hopper-filter/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/hopper-filter/",
+      "assets": [
+        "skills/games/minecraft/en/hopper-filter/assets/hopper-filter.svg"
+      ],
+      "imageCount": 1,
+      "section": "redstone"
+    },
+    {
+      "id": "minecraft/en/hopper-transfer",
+      "slug": "hopper-transfer",
+      "name": "minecraft-hopper-transfer",
+      "title": "Hopper direction and locking",
+      "description": "Separate the hopper’s own transfers from neighboring pushes and pulls.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Hopper",
+        "Redstone circuits",
+        "Redstone",
+        "Locking"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Hopper",
+          "url": "https://minecraft.wiki/w/Hopper"
+        },
+        {
+          "title": "Minecraft Wiki · Redstone circuits",
+          "url": "https://minecraft.wiki/w/Redstone_circuits"
+        }
+      ],
+      "path": "skills/games/minecraft/en/hopper-transfer/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/hopper-transfer/SKILL.md",
+      "webPath": "skills/games/minecraft/en/hopper-transfer/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/hopper-transfer/",
+      "assets": [
+        "skills/games/minecraft/en/hopper-transfer/assets/hopper-transfer.svg"
+      ],
+      "imageCount": 1,
+      "section": "redstone"
+    },
+    {
+      "id": "minecraft/en/hotbar-swaps",
+      "slug": "hotbar-swaps",
+      "name": "minecraft-hotbar-swaps",
+      "title": "Hotbar, offhand and drop keys",
+      "description": "Swap hovered items directly and distinguish single drops from stack drops.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Controls",
+        "Inventory",
+        "Dual wielding",
+        "Ctrl+Q"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Controls",
+          "url": "https://minecraft.wiki/w/Controls"
+        },
+        {
+          "title": "Minecraft Wiki · Inventory",
+          "url": "https://minecraft.wiki/w/Inventory"
+        },
+        {
+          "title": "Minecraft Wiki · Dual wielding",
+          "url": "https://minecraft.wiki/w/Dual_wielding"
+        }
+      ],
+      "path": "skills/games/minecraft/en/hotbar-swaps/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/hotbar-swaps/SKILL.md",
+      "webPath": "skills/games/minecraft/en/hotbar-swaps/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/hotbar-swaps/",
+      "assets": [
+        "skills/games/minecraft/en/hotbar-swaps/assets/hotbar-swaps.svg"
+      ],
+      "imageCount": 1,
+      "section": "items"
+    },
+    {
+      "id": "minecraft/en/hud",
+      "slug": "hud",
+      "name": "minecraft-hud",
+      "title": "HUD rows and experience",
+      "description": "Read health, armor, food and level progress around the hotbar.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Heads-up display",
+        "Experience",
+        "Health",
+        "HUD"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Heads-up display",
+          "url": "https://minecraft.wiki/w/Heads-up_display"
+        },
+        {
+          "title": "Minecraft Wiki · Experience",
+          "url": "https://minecraft.wiki/w/Experience"
+        },
+        {
+          "title": "Minecraft Wiki · Health",
+          "url": "https://minecraft.wiki/w/Health"
+        }
+      ],
+      "path": "skills/games/minecraft/en/hud/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/hud/SKILL.md",
+      "webPath": "skills/games/minecraft/en/hud/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/hud/",
+      "assets": [
+        "skills/games/minecraft/en/hud/assets/hud.svg"
+      ],
+      "imageCount": 1,
+      "section": "survival"
+    },
+    {
+      "id": "minecraft/en/hunger-saturation",
+      "slug": "hunger-saturation",
+      "name": "minecraft-hunger-saturation",
+      "title": "Hunger and saturation thresholds",
+      "description": "Relate hidden saturation to sprinting, healing and starvation.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Hunger",
+        "Food",
+        "Survival",
+        "Saturation"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Hunger",
+          "url": "https://minecraft.wiki/w/Hunger"
+        },
+        {
+          "title": "Minecraft Wiki · Food",
+          "url": "https://minecraft.wiki/w/Food"
+        }
+      ],
+      "path": "skills/games/minecraft/en/hunger-saturation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/hunger-saturation/SKILL.md",
+      "webPath": "skills/games/minecraft/en/hunger-saturation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/hunger-saturation/",
+      "assets": [
+        "skills/games/minecraft/en/hunger-saturation/assets/hunger-saturation.svg"
+      ],
+      "imageCount": 1,
+      "section": "survival"
+    },
+    {
+      "id": "minecraft/en/key-binds",
+      "slug": "key-binds",
+      "name": "minecraft-key-binds",
+      "title": "Key binds and held actions",
+      "description": "Resolve duplicate bindings and distinguish toggles from held keys.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Controls",
+        "Options",
+        "Items",
+        "Key Binds"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Controls",
+          "url": "https://minecraft.wiki/w/Controls"
+        },
+        {
+          "title": "Minecraft Wiki · Options",
+          "url": "https://minecraft.wiki/w/Options"
+        }
+      ],
+      "path": "skills/games/minecraft/en/key-binds/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/key-binds/SKILL.md",
+      "webPath": "skills/games/minecraft/en/key-binds/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/key-binds/",
+      "assets": [
+        "skills/games/minecraft/en/key-binds/assets/key-binds.svg"
+      ],
+      "imageCount": 1,
+      "section": "items"
+    },
+    {
+      "id": "minecraft/en/lan-game",
+      "slug": "lan-game",
+      "name": "minecraft-lan-game",
+      "title": "LAN hosting and permissions",
+      "description": "Set the guest mode, port and command access for a shared session.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Multiplayer",
+        "LAN world",
+        "Worlds",
+        "Open to LAN"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Multiplayer",
+          "url": "https://minecraft.wiki/w/Multiplayer"
+        },
+        {
+          "title": "Minecraft Wiki · LAN world",
+          "url": "https://minecraft.wiki/w/LAN_world"
+        }
+      ],
+      "path": "skills/games/minecraft/en/lan-game/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/lan-game/SKILL.md",
+      "webPath": "skills/games/minecraft/en/lan-game/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/lan-game/",
+      "assets": [
+        "skills/games/minecraft/en/lan-game/assets/lan-game.svg"
+      ],
+      "imageCount": 1,
+      "section": "worlds"
+    },
+    {
+      "id": "minecraft/en/locate-teleport",
+      "slug": "locate-teleport",
+      "name": "minecraft-locate-teleport",
+      "title": "Locate results and teleport targets",
+      "description": "Interpret returned coordinates and choose an explicit teleport destination.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Commands/locate",
+        "Commands/teleport",
+        "Commands",
+        "/tp"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Commands/locate",
+          "url": "https://minecraft.wiki/w/Commands/locate"
+        },
+        {
+          "title": "Minecraft Wiki · Commands/teleport",
+          "url": "https://minecraft.wiki/w/Commands/teleport"
+        }
+      ],
+      "path": "skills/games/minecraft/en/locate-teleport/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/locate-teleport/SKILL.md",
+      "webPath": "skills/games/minecraft/en/locate-teleport/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/locate-teleport/",
+      "assets": [
+        "skills/games/minecraft/en/locate-teleport/assets/locate-teleport.svg"
+      ],
+      "imageCount": 1,
+      "section": "commands"
+    },
+    {
+      "id": "minecraft/en/locator-bar",
+      "slug": "locator-bar",
+      "name": "minecraft-locator-bar",
+      "title": "Locator Bar and player markers",
+      "description": "Read direction and height cues where the experience bar normally appears.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Locator Bar",
+        "Heads-up display",
+        "Game rule",
+        "Player markers"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Locator Bar",
+          "url": "https://minecraft.wiki/w/Locator_Bar"
+        },
+        {
+          "title": "Minecraft Wiki · Heads-up display",
+          "url": "https://minecraft.wiki/w/Heads-up_display"
+        },
+        {
+          "title": "Minecraft Wiki · Game rule",
+          "url": "https://minecraft.wiki/w/Game_rule"
+        }
+      ],
+      "path": "skills/games/minecraft/en/locator-bar/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/locator-bar/SKILL.md",
+      "webPath": "skills/games/minecraft/en/locator-bar/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/locator-bar/",
+      "assets": [
+        "skills/games/minecraft/en/locator-bar/assets/locator-bar.svg"
+      ],
+      "imageCount": 1,
+      "section": "survival"
+    },
+    {
+      "id": "minecraft/en/lodestone-compass",
+      "slug": "lodestone-compass",
+      "name": "minecraft-lodestone-compass",
+      "title": "Compass targets and dimensions",
+      "description": "Distinguish world spawn, a bound lodestone and the last death position.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Compass",
+        "Lodestone",
+        "Recovery Compass",
+        "World spawn"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Compass",
+          "url": "https://minecraft.wiki/w/Compass"
+        },
+        {
+          "title": "Minecraft Wiki · Lodestone",
+          "url": "https://minecraft.wiki/w/Lodestone"
+        },
+        {
+          "title": "Minecraft Wiki · Recovery Compass",
+          "url": "https://minecraft.wiki/w/Recovery_Compass"
+        }
+      ],
+      "path": "skills/games/minecraft/en/lodestone-compass/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/lodestone-compass/SKILL.md",
+      "webPath": "skills/games/minecraft/en/lodestone-compass/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/lodestone-compass/",
+      "assets": [
+        "skills/games/minecraft/en/lodestone-compass/assets/lodestone-compass.svg"
+      ],
+      "imageCount": 1,
+      "section": "travel"
+    },
+    {
+      "id": "minecraft/en/loom",
+      "slug": "loom",
+      "name": "minecraft-loom",
+      "title": "Loom layers and pattern items",
+      "description": "Arrange the three inputs and preview the next banner layer.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Loom",
+        "Banner",
+        "Banner Pattern",
+        "Dye"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Loom",
+          "url": "https://minecraft.wiki/w/Loom"
+        },
+        {
+          "title": "Minecraft Wiki · Banner",
+          "url": "https://minecraft.wiki/w/Banner"
+        },
+        {
+          "title": "Minecraft Wiki · Banner Pattern",
+          "url": "https://minecraft.wiki/w/Banner_Pattern"
+        }
+      ],
+      "path": "skills/games/minecraft/en/loom/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/loom/SKILL.md",
+      "webPath": "skills/games/minecraft/en/loom/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/loom/",
+      "assets": [
+        "skills/games/minecraft/en/loom/assets/loom.svg"
+      ],
+      "imageCount": 1,
+      "section": "stations"
+    },
+    {
+      "id": "minecraft/en/map-markers",
+      "slug": "map-markers",
+      "name": "minecraft-map-markers",
+      "title": "Map scale and banner markers",
+      "description": "Read map coverage and place named Java waypoints.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Map",
+        "Banner",
+        "Travel",
+        "Scale"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Map",
+          "url": "https://minecraft.wiki/w/Map"
+        },
+        {
+          "title": "Minecraft Wiki · Banner",
+          "url": "https://minecraft.wiki/w/Banner"
+        }
+      ],
+      "path": "skills/games/minecraft/en/map-markers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/map-markers/SKILL.md",
+      "webPath": "skills/games/minecraft/en/map-markers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/map-markers/",
+      "assets": [
+        "skills/games/minecraft/en/map-markers/assets/map-markers.svg"
+      ],
+      "imageCount": 1,
+      "section": "travel"
+    },
+    {
+      "id": "minecraft/en/observer",
+      "slug": "observer",
+      "name": "minecraft-observer",
+      "title": "Observer faces and pulse timing",
+      "description": "Orient the sensing face and trace a two-tick Java output pulse.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Observer",
+        "Redstone circuits",
+        "Redstone",
+        "Pulse"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Observer",
+          "url": "https://minecraft.wiki/w/Observer"
+        },
+        {
+          "title": "Minecraft Wiki · Redstone circuits",
+          "url": "https://minecraft.wiki/w/Redstone_circuits"
+        }
+      ],
+      "path": "skills/games/minecraft/en/observer/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/observer/SKILL.md",
+      "webPath": "skills/games/minecraft/en/observer/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/observer/",
+      "assets": [
+        "skills/games/minecraft/en/observer/assets/observer.svg"
+      ],
+      "imageCount": 1,
+      "section": "redstone"
+    },
+    {
+      "id": "minecraft/en/piston-movement",
+      "slug": "piston-movement",
+      "name": "minecraft-piston-movement",
+      "title": "Piston limits and sticky movement",
+      "description": "Count moved blocks and predict what returns on retraction.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Piston",
+        "Slime Block",
+        "Honey Block",
+        "Sticky Piston"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Piston",
+          "url": "https://minecraft.wiki/w/Piston"
+        },
+        {
+          "title": "Minecraft Wiki · Slime Block",
+          "url": "https://minecraft.wiki/w/Slime_Block"
+        },
+        {
+          "title": "Minecraft Wiki · Honey Block",
+          "url": "https://minecraft.wiki/w/Honey_Block"
+        }
+      ],
+      "path": "skills/games/minecraft/en/piston-movement/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/piston-movement/SKILL.md",
+      "webPath": "skills/games/minecraft/en/piston-movement/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/piston-movement/",
+      "assets": [
+        "skills/games/minecraft/en/piston-movement/assets/piston-movement.svg"
+      ],
+      "imageCount": 1,
+      "section": "redstone"
+    },
+    {
+      "id": "minecraft/en/portable-storage",
+      "slug": "portable-storage",
+      "name": "minecraft-portable-storage",
+      "title": "Ender chests and shulker boxes",
+      "description": "Distinguish shared access points from portable stored contents.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Ender Chest",
+        "Shulker Box",
+        "Items",
+        "Silk Touch"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Ender Chest",
+          "url": "https://minecraft.wiki/w/Ender_Chest"
+        },
+        {
+          "title": "Minecraft Wiki · Shulker Box",
+          "url": "https://minecraft.wiki/w/Shulker_Box"
+        }
+      ],
+      "path": "skills/games/minecraft/en/portable-storage/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/portable-storage/SKILL.md",
+      "webPath": "skills/games/minecraft/en/portable-storage/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/portable-storage/",
+      "assets": [
+        "skills/games/minecraft/en/portable-storage/assets/portable-storage.svg"
+      ],
+      "imageCount": 1,
+      "section": "items"
+    },
+    {
+      "id": "minecraft/en/portal-linking",
+      "slug": "portal-linking",
+      "name": "minecraft-portal-linking",
+      "title": "Nether portal search and scale",
+      "description": "Convert horizontal coordinates and compare competing portal destinations.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Nether Portal",
+        "Coordinates",
+        "Travel",
+        "8:1"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Nether Portal",
+          "url": "https://minecraft.wiki/w/Nether_Portal"
+        },
+        {
+          "title": "Minecraft Wiki · Coordinates",
+          "url": "https://minecraft.wiki/w/Coordinates"
+        }
+      ],
+      "path": "skills/games/minecraft/en/portal-linking/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/portal-linking/SKILL.md",
+      "webPath": "skills/games/minecraft/en/portal-linking/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/portal-linking/",
+      "assets": [
+        "skills/games/minecraft/en/portal-linking/assets/portal-linking.svg"
+      ],
+      "imageCount": 1,
+      "section": "travel"
+    },
+    {
+      "id": "minecraft/en/quasi-connectivity",
+      "slug": "quasi-connectivity",
+      "name": "minecraft-quasi-connectivity",
+      "title": "Quasi-connectivity and updates",
+      "description": "Diagnose a Java piston that changes state only after a neighboring update.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Quasi-connectivity",
+        "Piston",
+        "Redstone",
+        "Block update"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Quasi-connectivity",
+          "url": "https://minecraft.wiki/w/Quasi-connectivity"
+        },
+        {
+          "title": "Minecraft Wiki · Piston",
+          "url": "https://minecraft.wiki/w/Piston"
+        }
+      ],
+      "path": "skills/games/minecraft/en/quasi-connectivity/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/quasi-connectivity/SKILL.md",
+      "webPath": "skills/games/minecraft/en/quasi-connectivity/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/quasi-connectivity/",
+      "assets": [
+        "skills/games/minecraft/en/quasi-connectivity/assets/quasi-connectivity.svg"
+      ],
+      "imageCount": 1,
+      "section": "redstone"
+    },
+    {
+      "id": "minecraft/en/recipe-book",
+      "slug": "recipe-book",
+      "name": "minecraft-recipe-book",
+      "title": "Recipe book and crafting grids",
+      "description": "Filter recipes, select variants and control batch size.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Recipe book",
+        "Crafting Table",
+        "Crafting",
+        "Showing Craftable"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Recipe book",
+          "url": "https://minecraft.wiki/w/Recipe_book"
+        },
+        {
+          "title": "Minecraft Wiki · Crafting Table",
+          "url": "https://minecraft.wiki/w/Crafting_Table"
+        },
+        {
+          "title": "Minecraft Wiki · Crafting",
+          "url": "https://minecraft.wiki/w/Crafting"
+        }
+      ],
+      "path": "skills/games/minecraft/en/recipe-book/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/recipe-book/SKILL.md",
+      "webPath": "skills/games/minecraft/en/recipe-book/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/recipe-book/",
+      "assets": [
+        "skills/games/minecraft/en/recipe-book/assets/recipe-book.svg"
+      ],
+      "imageCount": 1,
+      "section": "stations"
+    },
+    {
+      "id": "minecraft/en/redstone-power",
+      "slug": "redstone-power",
+      "name": "minecraft-redstone-power",
+      "title": "Dust strength and block power",
+      "description": "Trace signal decay and distinguish strong and weak block power.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Redstone circuits",
+        "Redstone Dust",
+        "Redstone",
+        "Strong power"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Redstone circuits",
+          "url": "https://minecraft.wiki/w/Redstone_circuits"
+        },
+        {
+          "title": "Minecraft Wiki · Redstone Dust",
+          "url": "https://minecraft.wiki/w/Redstone_Dust"
+        }
+      ],
+      "path": "skills/games/minecraft/en/redstone-power/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/redstone-power/SKILL.md",
+      "webPath": "skills/games/minecraft/en/redstone-power/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/redstone-power/",
+      "assets": [
+        "skills/games/minecraft/en/redstone-power/assets/redstone-power.svg"
+      ],
+      "imageCount": 1,
+      "section": "redstone"
+    },
+    {
+      "id": "minecraft/en/redstone-torch",
+      "slug": "redstone-torch",
+      "name": "minecraft-redstone-torch",
+      "title": "Torch inversion and burnout",
+      "description": "Identify the attachment block and diagnose rapid toggling.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Redstone Torch",
+        "Redstone circuits",
+        "Redstone",
+        "Inversion"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Redstone Torch",
+          "url": "https://minecraft.wiki/w/Redstone_Torch"
+        },
+        {
+          "title": "Minecraft Wiki · Redstone circuits",
+          "url": "https://minecraft.wiki/w/Redstone_circuits"
+        }
+      ],
+      "path": "skills/games/minecraft/en/redstone-torch/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/redstone-torch/SKILL.md",
+      "webPath": "skills/games/minecraft/en/redstone-torch/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/redstone-torch/",
+      "assets": [
+        "skills/games/minecraft/en/redstone-torch/assets/redstone-torch.svg"
+      ],
+      "imageCount": 1,
+      "section": "redstone"
+    },
+    {
+      "id": "minecraft/en/repeater",
+      "slug": "repeater",
+      "name": "minecraft-repeater",
+      "title": "Repeater delay and side locking",
+      "description": "Set one-way delay, restore signal strength and freeze the current output.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Redstone Repeater",
+        "Redstone circuits",
+        "Redstone",
+        "Locking"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Redstone Repeater",
+          "url": "https://minecraft.wiki/w/Redstone_Repeater"
+        },
+        {
+          "title": "Minecraft Wiki · Redstone circuits",
+          "url": "https://minecraft.wiki/w/Redstone_circuits"
+        }
+      ],
+      "path": "skills/games/minecraft/en/repeater/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/repeater/SKILL.md",
+      "webPath": "skills/games/minecraft/en/repeater/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/repeater/",
+      "assets": [
+        "skills/games/minecraft/en/repeater/assets/repeater.svg"
+      ],
+      "imageCount": 1,
+      "section": "redstone"
+    },
+    {
+      "id": "minecraft/en/resource-packs",
+      "slug": "resource-packs",
+      "name": "minecraft-resource-packs",
+      "title": "Resource pack priority",
+      "description": "Load local assets, resolve file conflicts and reload the client.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Resource pack",
+        "Options",
+        "Worlds",
+        "F3+T"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Resource pack",
+          "url": "https://minecraft.wiki/w/Resource_pack"
+        },
+        {
+          "title": "Minecraft Wiki · Options",
+          "url": "https://minecraft.wiki/w/Options"
+        }
+      ],
+      "path": "skills/games/minecraft/en/resource-packs/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/resource-packs/SKILL.md",
+      "webPath": "skills/games/minecraft/en/resource-packs/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/resource-packs/",
+      "assets": [
+        "skills/games/minecraft/en/resource-packs/assets/resource-packs.svg"
+      ],
+      "imageCount": 1,
+      "section": "worlds"
+    },
+    {
+      "id": "minecraft/en/respawn-points",
+      "slug": "respawn-points",
+      "name": "minecraft-respawn-points",
+      "title": "Beds and respawn anchor charges",
+      "description": "Set a personal respawn point and diagnose obstruction or missing charge.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Respawn Anchor",
+        "Bed",
+        "Spawn",
+        "Glowstone"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Respawn Anchor",
+          "url": "https://minecraft.wiki/w/Respawn_Anchor"
+        },
+        {
+          "title": "Minecraft Wiki · Bed",
+          "url": "https://minecraft.wiki/w/Bed"
+        },
+        {
+          "title": "Minecraft Wiki · Spawn",
+          "url": "https://minecraft.wiki/w/Spawn"
+        }
+      ],
+      "path": "skills/games/minecraft/en/respawn-points/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/respawn-points/SKILL.md",
+      "webPath": "skills/games/minecraft/en/respawn-points/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/respawn-points/",
+      "assets": [
+        "skills/games/minecraft/en/respawn-points/assets/respawn-points.svg"
+      ],
+      "imageCount": 1,
+      "section": "survival"
+    },
+    {
+      "id": "minecraft/en/sleep-phantoms",
+      "slug": "sleep-phantoms",
+      "name": "minecraft-sleep-phantoms",
+      "title": "Sleep votes and phantom timer",
+      "description": "Separate a successful rest from changing spawn or advancing the night.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Bed",
+        "Phantom",
+        "Statistics",
+        "Time Since Last Rest"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Bed",
+          "url": "https://minecraft.wiki/w/Bed"
+        },
+        {
+          "title": "Minecraft Wiki · Phantom",
+          "url": "https://minecraft.wiki/w/Phantom"
+        },
+        {
+          "title": "Minecraft Wiki · Statistics",
+          "url": "https://minecraft.wiki/w/Statistics"
+        }
+      ],
+      "path": "skills/games/minecraft/en/sleep-phantoms/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/sleep-phantoms/SKILL.md",
+      "webPath": "skills/games/minecraft/en/sleep-phantoms/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/sleep-phantoms/",
+      "assets": [
+        "skills/games/minecraft/en/sleep-phantoms/assets/sleep-phantoms.svg"
+      ],
+      "imageCount": 1,
+      "section": "survival"
+    },
+    {
+      "id": "minecraft/en/smithing-table",
+      "slug": "smithing-table",
+      "name": "minecraft-smithing-table",
+      "title": "Netherite upgrades and armor trims",
+      "description": "Match template, base and material for functional or cosmetic changes.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Smithing Table",
+        "Smithing Template",
+        "Armor trim",
+        "Netherite Upgrade"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Smithing Table",
+          "url": "https://minecraft.wiki/w/Smithing_Table"
+        },
+        {
+          "title": "Minecraft Wiki · Smithing Template",
+          "url": "https://minecraft.wiki/w/Smithing_Template"
+        },
+        {
+          "title": "Minecraft Wiki · Armor trim",
+          "url": "https://minecraft.wiki/w/Armor_trim"
+        }
+      ],
+      "path": "skills/games/minecraft/en/smithing-table/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/smithing-table/SKILL.md",
+      "webPath": "skills/games/minecraft/en/smithing-table/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/smithing-table/",
+      "assets": [
+        "skills/games/minecraft/en/smithing-table/assets/smithing-table.svg"
+      ],
+      "imageCount": 1,
+      "section": "gear"
+    },
+    {
+      "id": "minecraft/en/spectator-menu",
+      "slug": "spectator-menu",
+      "name": "minecraft-spectator-menu",
+      "title": "Spectator hotbar and camera",
+      "description": "Use the spectator menu to switch viewpoints and adjust flight speed.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Spectator",
+        "Controls",
+        "Game mode",
+        "F3+F4"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Spectator",
+          "url": "https://minecraft.wiki/w/Spectator"
+        },
+        {
+          "title": "Minecraft Wiki · Controls",
+          "url": "https://minecraft.wiki/w/Controls"
+        },
+        {
+          "title": "Minecraft Wiki · Game mode",
+          "url": "https://minecraft.wiki/w/Game_mode"
+        }
+      ],
+      "path": "skills/games/minecraft/en/spectator-menu/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/spectator-menu/SKILL.md",
+      "webPath": "skills/games/minecraft/en/spectator-menu/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/spectator-menu/",
+      "assets": [
+        "skills/games/minecraft/en/spectator-menu/assets/spectator-menu.svg"
+      ],
+      "imageCount": 1,
+      "section": "travel"
+    },
+    {
+      "id": "minecraft/en/stack-splitting",
+      "slug": "stack-splitting",
+      "name": "minecraft-stack-splitting",
+      "title": "Split, drag and collect stacks",
+      "description": "Predict how many items land in each slot and what remains on the cursor.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Inventory",
+        "Controls",
+        "Items",
+        "Drag and split"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Inventory",
+          "url": "https://minecraft.wiki/w/Inventory"
+        },
+        {
+          "title": "Minecraft Wiki · Controls",
+          "url": "https://minecraft.wiki/w/Controls"
+        }
+      ],
+      "path": "skills/games/minecraft/en/stack-splitting/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/stack-splitting/SKILL.md",
+      "webPath": "skills/games/minecraft/en/stack-splitting/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/stack-splitting/",
+      "assets": [
+        "skills/games/minecraft/en/stack-splitting/assets/stack-splitting.svg"
+      ],
+      "imageCount": 1,
+      "section": "items"
+    },
+    {
+      "id": "minecraft/en/status-effects",
+      "slug": "status-effects",
+      "name": "minecraft-status-effects",
+      "title": "Effect icons, levels and timers",
+      "description": "Read active effects and predict which duration survives a replacement.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Effect",
+        "Milk Bucket",
+        "Survival",
+        "Duration"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Effect",
+          "url": "https://minecraft.wiki/w/Effect"
+        },
+        {
+          "title": "Minecraft Wiki · Milk Bucket",
+          "url": "https://minecraft.wiki/w/Milk_Bucket"
+        }
+      ],
+      "path": "skills/games/minecraft/en/status-effects/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/status-effects/SKILL.md",
+      "webPath": "skills/games/minecraft/en/status-effects/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/status-effects/",
+      "assets": [
+        "skills/games/minecraft/en/status-effects/assets/status-effects.svg"
+      ],
+      "imageCount": 1,
+      "section": "survival"
+    },
+    {
+      "id": "minecraft/en/stonecutter",
+      "slug": "stonecutter",
+      "name": "minecraft-stonecutter",
+      "title": "Stonecutter output ratios",
+      "description": "Compare single-block cuts with crafting table batch yields.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Stonecutter",
+        "Stairs",
+        "Crafting",
+        "Slabs"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Stonecutter",
+          "url": "https://minecraft.wiki/w/Stonecutter"
+        },
+        {
+          "title": "Minecraft Wiki · Stairs",
+          "url": "https://minecraft.wiki/w/Stairs"
+        }
+      ],
+      "path": "skills/games/minecraft/en/stonecutter/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/stonecutter/SKILL.md",
+      "webPath": "skills/games/minecraft/en/stonecutter/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/stonecutter/",
+      "assets": [
+        "skills/games/minecraft/en/stonecutter/assets/stonecutter.svg"
+      ],
+      "imageCount": 1,
+      "section": "stations"
+    },
+    {
+      "id": "minecraft/en/structure-load",
+      "slug": "structure-load",
+      "name": "minecraft-structure-load",
+      "title": "Structure preview and transforms",
+      "description": "Preview placement, adjust rotation and control partial placement.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Structure Block",
+        "Structure Void",
+        "Commands",
+        "Structure Integrity"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Structure Block",
+          "url": "https://minecraft.wiki/w/Structure_Block"
+        },
+        {
+          "title": "Minecraft Wiki · Structure Void",
+          "url": "https://minecraft.wiki/w/Structure_Void"
+        }
+      ],
+      "path": "skills/games/minecraft/en/structure-load/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/structure-load/SKILL.md",
+      "webPath": "skills/games/minecraft/en/structure-load/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/structure-load/",
+      "assets": [
+        "skills/games/minecraft/en/structure-load/assets/structure-load.svg"
+      ],
+      "imageCount": 1,
+      "section": "commands"
+    },
+    {
+      "id": "minecraft/en/structure-save",
+      "slug": "structure-save",
+      "name": "minecraft-structure-save",
+      "title": "Structure bounds and saving",
+      "description": "Set a relative origin, measure an inclusive box and save a named structure.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Structure Block",
+        "Structure file format",
+        "Commands",
+        "Corner"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Structure Block",
+          "url": "https://minecraft.wiki/w/Structure_Block"
+        },
+        {
+          "title": "Minecraft Wiki · Structure file format",
+          "url": "https://minecraft.wiki/w/Structure_file_format"
+        }
+      ],
+      "path": "skills/games/minecraft/en/structure-save/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/structure-save/SKILL.md",
+      "webPath": "skills/games/minecraft/en/structure-save/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/structure-save/",
+      "assets": [
+        "skills/games/minecraft/en/structure-save/assets/structure-save.svg"
+      ],
+      "imageCount": 1,
+      "section": "commands"
+    },
+    {
+      "id": "minecraft/en/target-selectors",
+      "slug": "target-selectors",
+      "name": "minecraft-target-selectors",
+      "title": "Selector scope and execution context",
+      "description": "Filter players and entities while keeping executor and position distinct.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Target selectors",
+        "Commands/execute",
+        "Commands",
+        "@s"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Target selectors",
+          "url": "https://minecraft.wiki/w/Target_selectors"
+        },
+        {
+          "title": "Minecraft Wiki · Commands/execute",
+          "url": "https://minecraft.wiki/w/Commands/execute"
+        }
+      ],
+      "path": "skills/games/minecraft/en/target-selectors/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/target-selectors/SKILL.md",
+      "webPath": "skills/games/minecraft/en/target-selectors/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/target-selectors/",
+      "assets": [
+        "skills/games/minecraft/en/target-selectors/assets/target-selectors.svg"
+      ],
+      "imageCount": 1,
+      "section": "commands"
+    },
+    {
+      "id": "minecraft/en/tool-durability",
+      "slug": "tool-durability",
+      "name": "minecraft-tool-durability",
+      "title": "Durability tooltips and Mending",
+      "description": "Read remaining uses and understand which damaged item receives experience.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Durability",
+        "Mending",
+        "Unbreaking",
+        "F3+H"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Durability",
+          "url": "https://minecraft.wiki/w/Durability"
+        },
+        {
+          "title": "Minecraft Wiki · Mending",
+          "url": "https://minecraft.wiki/w/Mending"
+        },
+        {
+          "title": "Minecraft Wiki · Unbreaking",
+          "url": "https://minecraft.wiki/w/Unbreaking"
+        }
+      ],
+      "path": "skills/games/minecraft/en/tool-durability/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/tool-durability/SKILL.md",
+      "webPath": "skills/games/minecraft/en/tool-durability/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/tool-durability/",
+      "assets": [
+        "skills/games/minecraft/en/tool-durability/assets/tool-durability.svg"
+      ],
+      "imageCount": 1,
+      "section": "gear"
+    },
+    {
+      "id": "minecraft/en/trading-prices",
+      "slug": "trading-prices",
+      "name": "minecraft-trading-prices",
+      "title": "Trade stock, ranks and discounts",
+      "description": "Read sold-out offers, restock timing and player-specific prices.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Trading",
+        "Villager",
+        "Hero of the Village",
+        "Restocking"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Trading",
+          "url": "https://minecraft.wiki/w/Trading"
+        },
+        {
+          "title": "Minecraft Wiki · Villager",
+          "url": "https://minecraft.wiki/w/Villager"
+        },
+        {
+          "title": "Minecraft Wiki · Hero of the Village",
+          "url": "https://minecraft.wiki/w/Hero_of_the_Village"
+        }
+      ],
+      "path": "skills/games/minecraft/en/trading-prices/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/trading-prices/SKILL.md",
+      "webPath": "skills/games/minecraft/en/trading-prices/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/trading-prices/",
+      "assets": [
+        "skills/games/minecraft/en/trading-prices/assets/trading-prices.svg"
+      ],
+      "imageCount": 1,
+      "section": "gear"
+    },
+    {
+      "id": "minecraft/en/villager-jobs",
+      "slug": "villager-jobs",
+      "name": "minecraft-villager-jobs",
+      "title": "Job sites and trade locking",
+      "description": "Identify which workstation owns a profession and when offers become permanent.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Villager",
+        "Trading",
+        "Job site block",
+        "Trade locking"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Villager",
+          "url": "https://minecraft.wiki/w/Villager"
+        },
+        {
+          "title": "Minecraft Wiki · Trading",
+          "url": "https://minecraft.wiki/w/Trading"
+        },
+        {
+          "title": "Minecraft Wiki · Job site block",
+          "url": "https://minecraft.wiki/w/Job_site_block"
+        }
+      ],
+      "path": "skills/games/minecraft/en/villager-jobs/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/villager-jobs/SKILL.md",
+      "webPath": "skills/games/minecraft/en/villager-jobs/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/villager-jobs/",
+      "assets": [
+        "skills/games/minecraft/en/villager-jobs/assets/villager-jobs.svg"
+      ],
+      "imageCount": 1,
+      "section": "gear"
+    },
+    {
+      "id": "minecraft/en/world-creation",
+      "slug": "world-creation",
+      "name": "minecraft-world-creation",
+      "title": "Create New World tabs",
+      "description": "Choose generation settings separately from player permissions and rules.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Create New World",
+        "World type",
+        "Worlds",
+        "World seed"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · Create New World",
+          "url": "https://minecraft.wiki/w/Create_New_World"
+        },
+        {
+          "title": "Minecraft Wiki · World type",
+          "url": "https://minecraft.wiki/w/World_type"
+        }
+      ],
+      "path": "skills/games/minecraft/en/world-creation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/world-creation/SKILL.md",
+      "webPath": "skills/games/minecraft/en/world-creation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/world-creation/",
+      "assets": [
+        "skills/games/minecraft/en/world-creation/assets/world-creation.svg"
+      ],
+      "imageCount": 1,
+      "section": "worlds"
+    },
+    {
+      "id": "minecraft/en/world-saves",
+      "slug": "world-saves",
+      "name": "minecraft-world-saves",
+      "title": "Backups and re-creation",
+      "description": "Distinguish a save archive from a new world based on the same seed.",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "World",
+        "Singleplayer",
+        "Worlds",
+        "Backup"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · World",
+          "url": "https://minecraft.wiki/w/World"
+        },
+        {
+          "title": "Minecraft Wiki · Singleplayer",
+          "url": "https://minecraft.wiki/w/Singleplayer"
+        }
+      ],
+      "path": "skills/games/minecraft/en/world-saves/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/en/world-saves/SKILL.md",
+      "webPath": "skills/games/minecraft/en/world-saves/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/en/world-saves/",
+      "assets": [
+        "skills/games/minecraft/en/world-saves/assets/world-saves.svg"
+      ],
+      "imageCount": 1,
+      "section": "worlds"
+    },
+    {
+      "id": "minecraft/zh-CN/air-supply",
+      "slug": "air-supply",
+      "name": "minecraft-air-supply",
+      "title": "氧气泡与换气",
+      "description": "判断潜水时长，区分补气与延长呼吸时间。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "溺水",
+        "水下呼吸（魔咒）",
+        "水下呼吸（状态效果）",
+        "氧气"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 溺水",
+          "url": "https://zh.minecraft.wiki/w/%E6%BA%BA%E6%B0%B4"
+        },
+        {
+          "title": "Minecraft Wiki · 水下呼吸（魔咒）",
+          "url": "https://zh.minecraft.wiki/w/%E6%B0%B4%E4%B8%8B%E5%91%BC%E5%90%B8%EF%BC%88%E9%AD%94%E5%92%92%EF%BC%89"
+        },
+        {
+          "title": "Minecraft Wiki · 水下呼吸（状态效果）",
+          "url": "https://zh.minecraft.wiki/w/%E6%B0%B4%E4%B8%8B%E5%91%BC%E5%90%B8%EF%BC%88%E7%8A%B6%E6%80%81%E6%95%88%E6%9E%9C%EF%BC%89"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/air-supply/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/air-supply/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/air-supply/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/air-supply/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/air-supply/assets/air-supply.svg"
+      ],
+      "imageCount": 1,
+      "section": "survival"
+    },
+    {
+      "id": "minecraft/zh-CN/anvil-costs",
+      "slug": "anvil-costs",
+      "name": "minecraft-anvil-costs",
+      "title": "铁砧修复、命名与等级上限",
+      "description": "读取预览花费，选择修复材料并判断 40 级限制。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "铁砧",
+        "铁砧机制",
+        "装备",
+        "过于昂贵！"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 铁砧",
+          "url": "https://zh.minecraft.wiki/w/%E9%93%81%E7%A0%A7"
+        },
+        {
+          "title": "Minecraft Wiki · 铁砧机制",
+          "url": "https://zh.minecraft.wiki/w/%E9%93%81%E7%A0%A7%E6%9C%BA%E5%88%B6"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/anvil-costs/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/anvil-costs/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/anvil-costs/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/anvil-costs/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/anvil-costs/assets/anvil-costs.svg"
+      ],
+      "imageCount": 1,
+      "section": "gear"
+    },
+    {
+      "id": "minecraft/zh-CN/anvil-order",
+      "slug": "anvil-order",
+      "name": "minecraft-anvil-order",
+      "title": "铁砧合并顺序与累积惩罚",
+      "description": "比较合并方向并计算下一次操作的累积惩罚。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "铁砧机制",
+        "附魔书",
+        "装备",
+        "累积惩罚"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 铁砧机制",
+          "url": "https://zh.minecraft.wiki/w/%E9%93%81%E7%A0%A7%E6%9C%BA%E5%88%B6"
+        },
+        {
+          "title": "Minecraft Wiki · 附魔书",
+          "url": "https://zh.minecraft.wiki/w/%E9%99%84%E9%AD%94%E4%B9%A6"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/anvil-order/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/anvil-order/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/anvil-order/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/anvil-order/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/anvil-order/assets/anvil-order.svg"
+      ],
+      "imageCount": 1,
+      "section": "gear"
+    },
+    {
+      "id": "minecraft/zh-CN/armor-toughness",
+      "slug": "armor-toughness",
+      "name": "minecraft-armor-toughness",
+      "title": "护甲值与盔甲韧性计算",
+      "description": "读取护甲图标，计算单次受伤时的减伤比例。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "盔甲",
+        "伤害",
+        "生存",
+        "盔甲韧性"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 盔甲",
+          "url": "https://zh.minecraft.wiki/w/%E7%9B%94%E7%94%B2"
+        },
+        {
+          "title": "Minecraft Wiki · 伤害",
+          "url": "https://zh.minecraft.wiki/w/%E4%BC%A4%E5%AE%B3"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/armor-toughness/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/armor-toughness/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/armor-toughness/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/armor-toughness/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/armor-toughness/assets/armor-toughness.svg"
+      ],
+      "imageCount": 1,
+      "section": "survival"
+    },
+    {
+      "id": "minecraft/zh-CN/bookshelf-layout",
+      "slug": "bookshelf-layout",
+      "name": "minecraft-bookshelf-layout",
+      "title": "书架范围与遮挡",
+      "description": "在两个有效高度层放置十五个能生效的书架。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "附魔台",
+        "附魔机制",
+        "书架",
+        "30 级"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 附魔台",
+          "url": "https://zh.minecraft.wiki/w/%E9%99%84%E9%AD%94%E5%8F%B0"
+        },
+        {
+          "title": "Minecraft Wiki · 附魔机制",
+          "url": "https://zh.minecraft.wiki/w/%E9%99%84%E9%AD%94%E6%9C%BA%E5%88%B6"
+        },
+        {
+          "title": "Minecraft Wiki · 书架",
+          "url": "https://zh.minecraft.wiki/w/%E4%B9%A6%E6%9E%B6"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/bookshelf-layout/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/bookshelf-layout/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/bookshelf-layout/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/bookshelf-layout/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/bookshelf-layout/assets/bookshelf-layout.svg"
+      ],
+      "imageCount": 1,
+      "section": "gear"
+    },
+    {
+      "id": "minecraft/zh-CN/brewing-stand",
+      "slug": "brewing-stand",
+      "name": "minecraft-brewing-stand",
+      "title": "酿造台与药水阶段",
+      "description": "读取燃料条，安排基础材料、效果材料和改性材料的顺序。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "酿造台",
+        "酿造",
+        "合成",
+        "烈焰粉"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 酿造台",
+          "url": "https://zh.minecraft.wiki/w/%E9%85%BF%E9%80%A0%E5%8F%B0"
+        },
+        {
+          "title": "Minecraft Wiki · 酿造",
+          "url": "https://zh.minecraft.wiki/w/%E9%85%BF%E9%80%A0"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/brewing-stand/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/brewing-stand/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/brewing-stand/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/brewing-stand/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/brewing-stand/assets/brewing-stand.svg"
+      ],
+      "imageCount": 1,
+      "section": "stations"
+    },
+    {
+      "id": "minecraft/zh-CN/bundle-storage",
+      "slug": "bundle-storage",
+      "name": "minecraft-bundle-storage",
+      "title": "收纳袋容量与选取",
+      "description": "计算混装容量并选取要取出的物品堆。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "收纳袋",
+        "物品栏",
+        "物品",
+        "堆叠上限"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 收纳袋",
+          "url": "https://zh.minecraft.wiki/w/%E6%94%B6%E7%BA%B3%E8%A2%8B"
+        },
+        {
+          "title": "Minecraft Wiki · 物品栏",
+          "url": "https://zh.minecraft.wiki/w/%E7%89%A9%E5%93%81%E6%A0%8F"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/bundle-storage/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/bundle-storage/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/bundle-storage/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/bundle-storage/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/bundle-storage/assets/bundle-storage.svg"
+      ],
+      "imageCount": 1,
+      "section": "items"
+    },
+    {
+      "id": "minecraft/zh-CN/cartography-table",
+      "slug": "cartography-table",
+      "name": "minecraft-cartography-table",
+      "title": "制图台操作",
+      "description": "选择下方材料以缩小比例尺、复制或锁定地图。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "制图台",
+        "地图",
+        "导航",
+        "锁定地图"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 制图台",
+          "url": "https://zh.minecraft.wiki/w/%E5%88%B6%E5%9B%BE%E5%8F%B0"
+        },
+        {
+          "title": "Minecraft Wiki · 地图",
+          "url": "https://zh.minecraft.wiki/w/%E5%9C%B0%E5%9B%BE"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/cartography-table/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/cartography-table/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/cartography-table/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/cartography-table/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/cartography-table/assets/cartography-table.svg"
+      ],
+      "imageCount": 1,
+      "section": "travel"
+    },
+    {
+      "id": "minecraft/zh-CN/chat-completion",
+      "slug": "chat-completion",
+      "name": "minecraft-chat-completion",
+      "title": "聊天栏命令补全",
+      "description": "补全参数、调用历史命令并判读语法提示。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "聊天",
+        "命令",
+        "控制",
+        "Tab"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 聊天",
+          "url": "https://zh.minecraft.wiki/w/%E8%81%8A%E5%A4%A9"
+        },
+        {
+          "title": "Minecraft Wiki · 命令",
+          "url": "https://zh.minecraft.wiki/w/%E5%91%BD%E4%BB%A4"
+        },
+        {
+          "title": "Minecraft Wiki · 控制",
+          "url": "https://zh.minecraft.wiki/w/%E6%8E%A7%E5%88%B6"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/chat-completion/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/chat-completion/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/chat-completion/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/chat-completion/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/chat-completion/assets/chat-completion.svg"
+      ],
+      "imageCount": 1,
+      "section": "commands"
+    },
+    {
+      "id": "minecraft/zh-CN/command-blocks",
+      "slug": "command-blocks",
+      "name": "minecraft-command-blocks",
+      "title": "命令方块模式与连锁",
+      "description": "设置连锁命令的激活方式、执行方向与成功条件。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "命令方块",
+        "命令/execute",
+        "命令",
+        "条件制约"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 命令方块",
+          "url": "https://zh.minecraft.wiki/w/%E5%91%BD%E4%BB%A4%E6%96%B9%E5%9D%97"
+        },
+        {
+          "title": "Minecraft Wiki · 命令/execute",
+          "url": "https://zh.minecraft.wiki/w/%E5%91%BD%E4%BB%A4/execute"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/command-blocks/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/command-blocks/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/command-blocks/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/command-blocks/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/command-blocks/assets/command-blocks.svg"
+      ],
+      "imageCount": 1,
+      "section": "commands"
+    },
+    {
+      "id": "minecraft/zh-CN/command-coordinates",
+      "slug": "command-coordinates",
+      "name": "minecraft-command-coordinates",
+      "title": "绝对、相对与局部坐标",
+      "description": "选择固定位置、世界轴偏移或随视角变化的位移。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "坐标",
+        "命令/execute",
+        "命令",
+        "局部坐标"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 坐标",
+          "url": "https://zh.minecraft.wiki/w/%E5%9D%90%E6%A0%87"
+        },
+        {
+          "title": "Minecraft Wiki · 命令/execute",
+          "url": "https://zh.minecraft.wiki/w/%E5%91%BD%E4%BB%A4/execute"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/command-coordinates/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/command-coordinates/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/command-coordinates/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/command-coordinates/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/command-coordinates/assets/command-coordinates.svg"
+      ],
+      "imageCount": 1,
+      "section": "commands"
+    },
+    {
+      "id": "minecraft/zh-CN/comparator-modes",
+      "slug": "comparator-modes",
+      "name": "minecraft-comparator-modes",
+      "title": "红石比较与减法模式",
+      "description": "根据后端信号和较强的侧面信号计算输出。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "红石比较器",
+        "红石电路",
+        "红石",
+        "减法模式"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 红石比较器",
+          "url": "https://zh.minecraft.wiki/w/%E7%BA%A2%E7%9F%B3%E6%AF%94%E8%BE%83%E5%99%A8"
+        },
+        {
+          "title": "Minecraft Wiki · 红石电路",
+          "url": "https://zh.minecraft.wiki/w/%E7%BA%A2%E7%9F%B3%E7%94%B5%E8%B7%AF"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/comparator-modes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/comparator-modes/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/comparator-modes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/comparator-modes/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/comparator-modes/assets/comparator-modes.svg"
+      ],
+      "imageCount": 1,
+      "section": "redstone"
+    },
+    {
+      "id": "minecraft/zh-CN/container-signals",
+      "slug": "container-signals",
+      "name": "minecraft-container-signals",
+      "title": "比较器容器信号计算",
+      "description": "把混合堆叠数量折算为信号，识别特殊读取规则。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "红石比较器",
+        "漏斗",
+        "红石",
+        "容器占用率"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 红石比较器",
+          "url": "https://zh.minecraft.wiki/w/%E7%BA%A2%E7%9F%B3%E6%AF%94%E8%BE%83%E5%99%A8"
+        },
+        {
+          "title": "Minecraft Wiki · 漏斗",
+          "url": "https://zh.minecraft.wiki/w/%E6%BC%8F%E6%96%97"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/container-signals/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/container-signals/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/container-signals/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/container-signals/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/container-signals/assets/container-signals.svg"
+      ],
+      "imageCount": 1,
+      "section": "redstone"
+    },
+    {
+      "id": "minecraft/zh-CN/container-transfer",
+      "slug": "container-transfer",
+      "name": "minecraft-container-transfer",
+      "title": "快速移动与同类转移",
+      "description": "在容器、装备栏和工作方块槽位间转移整组物品。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "物品栏",
+        "箱子",
+        "控制",
+        "Shift+单击"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 物品栏",
+          "url": "https://zh.minecraft.wiki/w/%E7%89%A9%E5%93%81%E6%A0%8F"
+        },
+        {
+          "title": "Minecraft Wiki · 箱子",
+          "url": "https://zh.minecraft.wiki/w/%E7%AE%B1%E5%AD%90"
+        },
+        {
+          "title": "Minecraft Wiki · 控制",
+          "url": "https://zh.minecraft.wiki/w/%E6%8E%A7%E5%88%B6"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/container-transfer/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/container-transfer/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/container-transfer/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/container-transfer/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/container-transfer/assets/container-transfer.svg"
+      ],
+      "imageCount": 1,
+      "section": "items"
+    },
+    {
+      "id": "minecraft/zh-CN/crafter",
+      "slug": "crafter",
+      "name": "minecraft-crafter",
+      "title": "合成器槽位与脉冲",
+      "description": "保留配方空位，用一次脉冲触发一次自动合成。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "合成器",
+        "红石比较器",
+        "合成",
+        "禁用槽位"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 合成器",
+          "url": "https://zh.minecraft.wiki/w/%E5%90%88%E6%88%90%E5%99%A8"
+        },
+        {
+          "title": "Minecraft Wiki · 红石比较器",
+          "url": "https://zh.minecraft.wiki/w/%E7%BA%A2%E7%9F%B3%E6%AF%94%E8%BE%83%E5%99%A8"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/crafter/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/crafter/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/crafter/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/crafter/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/crafter/assets/crafter.svg"
+      ],
+      "imageCount": 1,
+      "section": "stations"
+    },
+    {
+      "id": "minecraft/zh-CN/creative-inventory",
+      "slug": "creative-inventory",
+      "name": "minecraft-creative-inventory",
+      "title": "创造模式搜索与快捷栏存取",
+      "description": "选取方块、复制物品堆并调用九套本地快捷栏。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "创造模式",
+        "物品栏",
+        "控制",
+        "已保存的快捷栏"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 创造模式",
+          "url": "https://zh.minecraft.wiki/w/%E5%88%9B%E9%80%A0%E6%A8%A1%E5%BC%8F"
+        },
+        {
+          "title": "Minecraft Wiki · 物品栏",
+          "url": "https://zh.minecraft.wiki/w/%E7%89%A9%E5%93%81%E6%A0%8F"
+        },
+        {
+          "title": "Minecraft Wiki · 控制",
+          "url": "https://zh.minecraft.wiki/w/%E6%8E%A7%E5%88%B6"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/creative-inventory/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/creative-inventory/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/creative-inventory/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/creative-inventory/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/creative-inventory/assets/creative-inventory.svg"
+      ],
+      "imageCount": 1,
+      "section": "items"
+    },
+    {
+      "id": "minecraft/zh-CN/data-packs",
+      "slug": "data-packs",
+      "name": "minecraft-data-packs",
+      "title": "数据包选择与重载",
+      "description": "启用世界数据，查看包顺序并刷新函数或配方。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "数据包",
+        "命令/datapack",
+        "命令/reload",
+        "/reload"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 数据包",
+          "url": "https://zh.minecraft.wiki/w/%E6%95%B0%E6%8D%AE%E5%8C%85"
+        },
+        {
+          "title": "Minecraft Wiki · 命令/datapack",
+          "url": "https://zh.minecraft.wiki/w/%E5%91%BD%E4%BB%A4/datapack"
+        },
+        {
+          "title": "Minecraft Wiki · 命令/reload",
+          "url": "https://zh.minecraft.wiki/w/%E5%91%BD%E4%BB%A4/reload"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/data-packs/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/data-packs/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/data-packs/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/data-packs/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/data-packs/assets/data-packs.svg"
+      ],
+      "imageCount": 1,
+      "section": "worlds"
+    },
+    {
+      "id": "minecraft/zh-CN/debug-screen",
+      "slug": "debug-screen",
+      "name": "minecraft-debug-screen",
+      "title": "F3 坐标、生物群系与亮度",
+      "description": "读取玩家脚下的位置、朝向与亮度。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "调试屏幕",
+        "坐标",
+        "亮度",
+        "F3"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 调试屏幕",
+          "url": "https://zh.minecraft.wiki/w/%E8%B0%83%E8%AF%95%E5%B1%8F%E5%B9%95"
+        },
+        {
+          "title": "Minecraft Wiki · 坐标",
+          "url": "https://zh.minecraft.wiki/w/%E5%9D%90%E6%A0%87"
+        },
+        {
+          "title": "Minecraft Wiki · 亮度",
+          "url": "https://zh.minecraft.wiki/w/%E4%BA%AE%E5%BA%A6"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/debug-screen/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/debug-screen/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/debug-screen/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/debug-screen/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/debug-screen/assets/debug-screen.svg"
+      ],
+      "imageCount": 1,
+      "section": "travel"
+    },
+    {
+      "id": "minecraft/zh-CN/debug-shortcuts",
+      "slug": "debug-shortcuts",
+      "name": "minecraft-debug-shortcuts",
+      "title": "区块边界、判定箱与重载",
+      "description": "区分叠加显示、客户端重载与游戏模式切换器。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "调试屏幕",
+        "区块",
+        "判定箱",
+        "F3+G"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 调试屏幕",
+          "url": "https://zh.minecraft.wiki/w/%E8%B0%83%E8%AF%95%E5%B1%8F%E5%B9%95"
+        },
+        {
+          "title": "Minecraft Wiki · 区块",
+          "url": "https://zh.minecraft.wiki/w/%E5%8C%BA%E5%9D%97"
+        },
+        {
+          "title": "Minecraft Wiki · 判定箱",
+          "url": "https://zh.minecraft.wiki/w/%E5%88%A4%E5%AE%9A%E7%AE%B1"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/debug-shortcuts/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/debug-shortcuts/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/debug-shortcuts/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/debug-shortcuts/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/debug-shortcuts/assets/debug-shortcuts.svg"
+      ],
+      "imageCount": 1,
+      "section": "travel"
+    },
+    {
+      "id": "minecraft/zh-CN/enchantment-offers",
+      "slug": "enchantment-offers",
+      "name": "minecraft-enchantment-offers",
+      "title": "附魔档位与种子刷新",
+      "description": "区分附魔等级要求与实际消耗的等级和青金石。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "附魔",
+        "附魔机制",
+        "装备",
+        "青金石"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 附魔",
+          "url": "https://zh.minecraft.wiki/w/%E9%99%84%E9%AD%94"
+        },
+        {
+          "title": "Minecraft Wiki · 附魔机制",
+          "url": "https://zh.minecraft.wiki/w/%E9%99%84%E9%AD%94%E6%9C%BA%E5%88%B6"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/enchantment-offers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/enchantment-offers/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/enchantment-offers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/enchantment-offers/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/enchantment-offers/assets/enchantment-offers.svg"
+      ],
+      "imageCount": 1,
+      "section": "gear"
+    },
+    {
+      "id": "minecraft/zh-CN/fast-smelting",
+      "slug": "fast-smelting",
+      "name": "minecraft-fast-smelting",
+      "title": "高炉与烟熏炉配方筛选",
+      "description": "按材料选择快速烧炼设备并比较燃料效率。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "高炉",
+        "烟熏炉",
+        "烧炼",
+        "燃料效率"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 高炉",
+          "url": "https://zh.minecraft.wiki/w/%E9%AB%98%E7%82%89"
+        },
+        {
+          "title": "Minecraft Wiki · 烟熏炉",
+          "url": "https://zh.minecraft.wiki/w/%E7%83%9F%E7%86%8F%E7%82%89"
+        },
+        {
+          "title": "Minecraft Wiki · 烧炼",
+          "url": "https://zh.minecraft.wiki/w/%E7%83%A7%E7%82%BC"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/fast-smelting/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/fast-smelting/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/fast-smelting/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/fast-smelting/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/fast-smelting/assets/fast-smelting.svg"
+      ],
+      "imageCount": 1,
+      "section": "stations"
+    },
+    {
+      "id": "minecraft/zh-CN/fill-regions",
+      "slug": "fill-regions",
+      "name": "minecraft-fill-regions",
+      "title": "填充范围、筛选与外壳",
+      "description": "计算含边界的体积，选择需要替换的已有方块。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "命令/fill",
+        "方块状态",
+        "命令",
+        "/fill"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 命令/fill",
+          "url": "https://zh.minecraft.wiki/w/%E5%91%BD%E4%BB%A4/fill"
+        },
+        {
+          "title": "Minecraft Wiki · 方块状态",
+          "url": "https://zh.minecraft.wiki/w/%E6%96%B9%E5%9D%97%E7%8A%B6%E6%80%81"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/fill-regions/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/fill-regions/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/fill-regions/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/fill-regions/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/fill-regions/assets/fill-regions.svg"
+      ],
+      "imageCount": 1,
+      "section": "commands"
+    },
+    {
+      "id": "minecraft/zh-CN/furnace",
+      "slug": "furnace",
+      "name": "minecraft-furnace",
+      "title": "熔炉槽位与燃料用量",
+      "description": "按燃烧时长计算批次，分配自动输入和输出方向。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "熔炉",
+        "烧炼",
+        "漏斗",
+        "燃料"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 熔炉",
+          "url": "https://zh.minecraft.wiki/w/%E7%86%94%E7%82%89"
+        },
+        {
+          "title": "Minecraft Wiki · 烧炼",
+          "url": "https://zh.minecraft.wiki/w/%E7%83%A7%E7%82%BC"
+        },
+        {
+          "title": "Minecraft Wiki · 漏斗",
+          "url": "https://zh.minecraft.wiki/w/%E6%BC%8F%E6%96%97"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/furnace/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/furnace/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/furnace/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/furnace/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/furnace/assets/furnace.svg"
+      ],
+      "imageCount": 1,
+      "section": "stations"
+    },
+    {
+      "id": "minecraft/zh-CN/game-rules",
+      "slug": "game-rules",
+      "name": "minecraft-game-rules",
+      "title": "游戏规则查询与修改",
+      "description": "查询现值并区分布尔开关与数值限制。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "游戏规则",
+        "命令/gamerule",
+        "命令",
+        "keepInventory"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 游戏规则",
+          "url": "https://zh.minecraft.wiki/w/%E6%B8%B8%E6%88%8F%E8%A7%84%E5%88%99"
+        },
+        {
+          "title": "Minecraft Wiki · 命令/gamerule",
+          "url": "https://zh.minecraft.wiki/w/%E5%91%BD%E4%BB%A4/gamerule"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/game-rules/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/game-rules/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/game-rules/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/game-rules/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/game-rules/assets/game-rules.svg"
+      ],
+      "imageCount": 1,
+      "section": "commands"
+    },
+    {
+      "id": "minecraft/zh-CN/give-items",
+      "slug": "give-items",
+      "name": "minecraft-give-items",
+      "title": "给予物品数量与组件",
+      "description": "用 Java 版语法指定物品 ID、数量与组件值。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "命令/give",
+        "数据组件",
+        "命令",
+        "/give"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 命令/give",
+          "url": "https://zh.minecraft.wiki/w/%E5%91%BD%E4%BB%A4/give"
+        },
+        {
+          "title": "Minecraft Wiki · 数据组件",
+          "url": "https://zh.minecraft.wiki/w/%E6%95%B0%E6%8D%AE%E7%BB%84%E4%BB%B6"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/give-items/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/give-items/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/give-items/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/give-items/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/give-items/assets/give-items.svg"
+      ],
+      "imageCount": 1,
+      "section": "commands"
+    },
+    {
+      "id": "minecraft/zh-CN/grindstone",
+      "slug": "grindstone",
+      "name": "minecraft-grindstone",
+      "title": "砂轮修复与祛魔",
+      "description": "移除普通魔咒、回收经验并清除铁砧累积惩罚。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "砂轮",
+        "物品修复",
+        "装备",
+        "诅咒"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 砂轮",
+          "url": "https://zh.minecraft.wiki/w/%E7%A0%82%E8%BD%AE"
+        },
+        {
+          "title": "Minecraft Wiki · 物品修复",
+          "url": "https://zh.minecraft.wiki/w/%E7%89%A9%E5%93%81%E4%BF%AE%E5%A4%8D"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/grindstone/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/grindstone/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/grindstone/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/grindstone/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/grindstone/assets/grindstone.svg"
+      ],
+      "imageCount": 1,
+      "section": "gear"
+    },
+    {
+      "id": "minecraft/zh-CN/hopper-filter",
+      "slug": "hopper-filter",
+      "name": "minecraft-hopper-filter",
+      "title": "漏斗分类器阈值",
+      "description": "设置五格过滤漏斗，让信号从二级升至三级。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "漏斗",
+        "红石比较器",
+        "教程/漏斗",
+        "物品分类器"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 漏斗",
+          "url": "https://zh.minecraft.wiki/w/%E6%BC%8F%E6%96%97"
+        },
+        {
+          "title": "Minecraft Wiki · 红石比较器",
+          "url": "https://zh.minecraft.wiki/w/%E7%BA%A2%E7%9F%B3%E6%AF%94%E8%BE%83%E5%99%A8"
+        },
+        {
+          "title": "Minecraft Wiki · 教程/漏斗",
+          "url": "https://zh.minecraft.wiki/w/%E6%95%99%E7%A8%8B/%E6%BC%8F%E6%96%97"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/hopper-filter/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/hopper-filter/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/hopper-filter/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/hopper-filter/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/hopper-filter/assets/hopper-filter.svg"
+      ],
+      "imageCount": 1,
+      "section": "redstone"
+    },
+    {
+      "id": "minecraft/zh-CN/hopper-transfer",
+      "slug": "hopper-transfer",
+      "name": "minecraft-hopper-transfer",
+      "title": "漏斗朝向与锁定",
+      "description": "区分漏斗自身的传输与相邻漏斗的推入和抽取。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "漏斗",
+        "红石电路",
+        "红石",
+        "锁定"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 漏斗",
+          "url": "https://zh.minecraft.wiki/w/%E6%BC%8F%E6%96%97"
+        },
+        {
+          "title": "Minecraft Wiki · 红石电路",
+          "url": "https://zh.minecraft.wiki/w/%E7%BA%A2%E7%9F%B3%E7%94%B5%E8%B7%AF"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/hopper-transfer/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/hopper-transfer/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/hopper-transfer/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/hopper-transfer/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/hopper-transfer/assets/hopper-transfer.svg"
+      ],
+      "imageCount": 1,
+      "section": "redstone"
+    },
+    {
+      "id": "minecraft/zh-CN/hotbar-swaps",
+      "slug": "hotbar-swaps",
+      "name": "minecraft-hotbar-swaps",
+      "title": "快捷栏、副手与丢弃键",
+      "description": "直接交换悬停格物品，区分单件和整组丢弃。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "控制",
+        "物品栏",
+        "双持",
+        "Ctrl+Q"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 控制",
+          "url": "https://zh.minecraft.wiki/w/%E6%8E%A7%E5%88%B6"
+        },
+        {
+          "title": "Minecraft Wiki · 物品栏",
+          "url": "https://zh.minecraft.wiki/w/%E7%89%A9%E5%93%81%E6%A0%8F"
+        },
+        {
+          "title": "Minecraft Wiki · 双持",
+          "url": "https://zh.minecraft.wiki/w/%E5%8F%8C%E6%8C%81"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/hotbar-swaps/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/hotbar-swaps/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/hotbar-swaps/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/hotbar-swaps/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/hotbar-swaps/assets/hotbar-swaps.svg"
+      ],
+      "imageCount": 1,
+      "section": "items"
+    },
+    {
+      "id": "minecraft/zh-CN/hud",
+      "slug": "hud",
+      "name": "minecraft-hud",
+      "title": "游戏界面与经验条",
+      "description": "对照快捷栏周围的生命值、护甲值、饥饿值与经验进度。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "平视显示器",
+        "经验",
+        "生命值",
+        "HUD"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 平视显示器",
+          "url": "https://zh.minecraft.wiki/w/%E5%B9%B3%E8%A7%86%E6%98%BE%E7%A4%BA%E5%99%A8"
+        },
+        {
+          "title": "Minecraft Wiki · 经验",
+          "url": "https://zh.minecraft.wiki/w/%E7%BB%8F%E9%AA%8C"
+        },
+        {
+          "title": "Minecraft Wiki · 生命值",
+          "url": "https://zh.minecraft.wiki/w/%E7%94%9F%E5%91%BD%E5%80%BC"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/hud/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/hud/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/hud/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/hud/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/hud/assets/hud.svg"
+      ],
+      "imageCount": 1,
+      "section": "survival"
+    },
+    {
+      "id": "minecraft/zh-CN/hunger-saturation",
+      "slug": "hunger-saturation",
+      "name": "minecraft-hunger-saturation",
+      "title": "饥饿值与饱和度阈值",
+      "description": "根据隐藏的饱和度判断疾跑、回血和饥饿伤害。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "饥饿",
+        "食物",
+        "生存",
+        "饱和度"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 饥饿",
+          "url": "https://zh.minecraft.wiki/w/%E9%A5%A5%E9%A5%BF"
+        },
+        {
+          "title": "Minecraft Wiki · 食物",
+          "url": "https://zh.minecraft.wiki/w/%E9%A3%9F%E7%89%A9"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/hunger-saturation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/hunger-saturation/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/hunger-saturation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/hunger-saturation/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/hunger-saturation/assets/hunger-saturation.svg"
+      ],
+      "imageCount": 1,
+      "section": "survival"
+    },
+    {
+      "id": "minecraft/zh-CN/key-binds",
+      "slug": "key-binds",
+      "name": "minecraft-key-binds",
+      "title": "按键绑定与持续动作",
+      "description": "排查重复绑定，区分切换和按住两种输入方式。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "控制",
+        "选项",
+        "物品",
+        "按键绑定"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 控制",
+          "url": "https://zh.minecraft.wiki/w/%E6%8E%A7%E5%88%B6"
+        },
+        {
+          "title": "Minecraft Wiki · 选项",
+          "url": "https://zh.minecraft.wiki/w/%E9%80%89%E9%A1%B9"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/key-binds/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/key-binds/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/key-binds/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/key-binds/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/key-binds/assets/key-binds.svg"
+      ],
+      "imageCount": 1,
+      "section": "items"
+    },
+    {
+      "id": "minecraft/zh-CN/lan-game",
+      "slug": "lan-game",
+      "name": "minecraft-lan-game",
+      "title": "局域网联机与权限",
+      "description": "设置访客模式、端口和当次联机的命令权限。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "多人游戏",
+        "联机",
+        "世界",
+        "对局域网开放"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 多人游戏",
+          "url": "https://zh.minecraft.wiki/w/%E5%A4%9A%E4%BA%BA%E6%B8%B8%E6%88%8F"
+        },
+        {
+          "title": "Minecraft Wiki · 联机",
+          "url": "https://zh.minecraft.wiki/w/%E8%81%94%E6%9C%BA"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/lan-game/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/lan-game/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/lan-game/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/lan-game/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/lan-game/assets/lan-game.svg"
+      ],
+      "imageCount": 1,
+      "section": "worlds"
+    },
+    {
+      "id": "minecraft/zh-CN/locate-teleport",
+      "slug": "locate-teleport",
+      "name": "minecraft-locate-teleport",
+      "title": "定位结果与传送目标",
+      "description": "解读定位结果并指定明确的传送目的地。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "命令/locate",
+        "命令/teleport",
+        "命令",
+        "/tp"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 命令/locate",
+          "url": "https://zh.minecraft.wiki/w/%E5%91%BD%E4%BB%A4/locate"
+        },
+        {
+          "title": "Minecraft Wiki · 命令/teleport",
+          "url": "https://zh.minecraft.wiki/w/%E5%91%BD%E4%BB%A4/teleport"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/locate-teleport/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/locate-teleport/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/locate-teleport/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/locate-teleport/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/locate-teleport/assets/locate-teleport.svg"
+      ],
+      "imageCount": 1,
+      "section": "commands"
+    },
+    {
+      "id": "minecraft/zh-CN/locator-bar",
+      "slug": "locator-bar",
+      "name": "minecraft-locator-bar",
+      "title": "定位栏与玩家标记",
+      "description": "在经验条所在位置识别方向和相对高度提示。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "定位栏",
+        "平视显示器",
+        "游戏规则",
+        "玩家标记"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 定位栏",
+          "url": "https://zh.minecraft.wiki/w/%E5%AE%9A%E4%BD%8D%E6%A0%8F"
+        },
+        {
+          "title": "Minecraft Wiki · 平视显示器",
+          "url": "https://zh.minecraft.wiki/w/%E5%B9%B3%E8%A7%86%E6%98%BE%E7%A4%BA%E5%99%A8"
+        },
+        {
+          "title": "Minecraft Wiki · 游戏规则",
+          "url": "https://zh.minecraft.wiki/w/%E6%B8%B8%E6%88%8F%E8%A7%84%E5%88%99"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/locator-bar/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/locator-bar/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/locator-bar/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/locator-bar/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/locator-bar/assets/locator-bar.svg"
+      ],
+      "imageCount": 1,
+      "section": "survival"
+    },
+    {
+      "id": "minecraft/zh-CN/lodestone-compass",
+      "slug": "lodestone-compass",
+      "name": "minecraft-lodestone-compass",
+      "title": "指南针目标与维度",
+      "description": "区分世界出生点、绑定磁石与上次死亡位置。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "指南针",
+        "磁石",
+        "追溯指针",
+        "世界出生点"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 指南针",
+          "url": "https://zh.minecraft.wiki/w/%E6%8C%87%E5%8D%97%E9%92%88"
+        },
+        {
+          "title": "Minecraft Wiki · 磁石",
+          "url": "https://zh.minecraft.wiki/w/%E7%A3%81%E7%9F%B3"
+        },
+        {
+          "title": "Minecraft Wiki · 追溯指针",
+          "url": "https://zh.minecraft.wiki/w/%E8%BF%BD%E6%BA%AF%E6%8C%87%E9%92%88"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/lodestone-compass/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/lodestone-compass/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/lodestone-compass/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/lodestone-compass/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/lodestone-compass/assets/lodestone-compass.svg"
+      ],
+      "imageCount": 1,
+      "section": "travel"
+    },
+    {
+      "id": "minecraft/zh-CN/loom",
+      "slug": "loom",
+      "name": "minecraft-loom",
+      "title": "织布机图层与旗帜图案",
+      "description": "安排三个输入槽位并预览旗帜的下一层图案。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "织布机",
+        "旗帜",
+        "旗帜图案",
+        "染料"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 织布机",
+          "url": "https://zh.minecraft.wiki/w/%E7%BB%87%E5%B8%83%E6%9C%BA"
+        },
+        {
+          "title": "Minecraft Wiki · 旗帜",
+          "url": "https://zh.minecraft.wiki/w/%E6%97%97%E5%B8%9C"
+        },
+        {
+          "title": "Minecraft Wiki · 旗帜图案",
+          "url": "https://zh.minecraft.wiki/w/%E6%97%97%E5%B8%9C%E5%9B%BE%E6%A1%88"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/loom/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/loom/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/loom/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/loom/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/loom/assets/loom.svg"
+      ],
+      "imageCount": 1,
+      "section": "stations"
+    },
+    {
+      "id": "minecraft/zh-CN/map-markers",
+      "slug": "map-markers",
+      "name": "minecraft-map-markers",
+      "title": "地图比例与旗帜标记",
+      "description": "读取地图覆盖范围并设置带名称的 Java 版标记。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "地图",
+        "旗帜",
+        "导航",
+        "比例尺"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 地图",
+          "url": "https://zh.minecraft.wiki/w/%E5%9C%B0%E5%9B%BE"
+        },
+        {
+          "title": "Minecraft Wiki · 旗帜",
+          "url": "https://zh.minecraft.wiki/w/%E6%97%97%E5%B8%9C"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/map-markers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/map-markers/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/map-markers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/map-markers/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/map-markers/assets/map-markers.svg"
+      ],
+      "imageCount": 1,
+      "section": "travel"
+    },
+    {
+      "id": "minecraft/zh-CN/observer",
+      "slug": "observer",
+      "name": "minecraft-observer",
+      "title": "侦测器朝向与脉冲时序",
+      "description": "确定侦测面朝向并追踪 Java 版两游戏刻的输出脉冲。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "侦测器",
+        "红石电路",
+        "红石",
+        "脉冲"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 侦测器",
+          "url": "https://zh.minecraft.wiki/w/%E4%BE%A6%E6%B5%8B%E5%99%A8"
+        },
+        {
+          "title": "Minecraft Wiki · 红石电路",
+          "url": "https://zh.minecraft.wiki/w/%E7%BA%A2%E7%9F%B3%E7%94%B5%E8%B7%AF"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/observer/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/observer/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/observer/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/observer/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/observer/assets/observer.svg"
+      ],
+      "imageCount": 1,
+      "section": "redstone"
+    },
+    {
+      "id": "minecraft/zh-CN/piston-movement",
+      "slug": "piston-movement",
+      "name": "minecraft-piston-movement",
+      "title": "活塞推动上限与黏性移动",
+      "description": "统计移动方块数并判断回缩时带回的方块。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "活塞",
+        "黏液块",
+        "蜂蜜块",
+        "黏性活塞"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 活塞",
+          "url": "https://zh.minecraft.wiki/w/%E6%B4%BB%E5%A1%9E"
+        },
+        {
+          "title": "Minecraft Wiki · 黏液块",
+          "url": "https://zh.minecraft.wiki/w/%E9%BB%8F%E6%B6%B2%E5%9D%97"
+        },
+        {
+          "title": "Minecraft Wiki · 蜂蜜块",
+          "url": "https://zh.minecraft.wiki/w/%E8%9C%82%E8%9C%9C%E5%9D%97"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/piston-movement/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/piston-movement/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/piston-movement/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/piston-movement/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/piston-movement/assets/piston-movement.svg"
+      ],
+      "imageCount": 1,
+      "section": "redstone"
+    },
+    {
+      "id": "minecraft/zh-CN/portable-storage",
+      "slug": "portable-storage",
+      "name": "minecraft-portable-storage",
+      "title": "末影箱与潜影盒",
+      "description": "区分多地点访问的个人物品栏与可携带的独立容器。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "末影箱",
+        "潜影盒",
+        "物品",
+        "精准采集"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 末影箱",
+          "url": "https://zh.minecraft.wiki/w/%E6%9C%AB%E5%BD%B1%E7%AE%B1"
+        },
+        {
+          "title": "Minecraft Wiki · 潜影盒",
+          "url": "https://zh.minecraft.wiki/w/%E6%BD%9C%E5%BD%B1%E7%9B%92"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/portable-storage/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/portable-storage/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/portable-storage/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/portable-storage/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/portable-storage/assets/portable-storage.svg"
+      ],
+      "imageCount": 1,
+      "section": "items"
+    },
+    {
+      "id": "minecraft/zh-CN/portal-linking",
+      "slug": "portal-linking",
+      "name": "minecraft-portal-linking",
+      "title": "下界传送门搜索与坐标换算",
+      "description": "换算水平坐标并比较多个候选传送门。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "下界传送门",
+        "坐标",
+        "导航",
+        "8:1"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 下界传送门",
+          "url": "https://zh.minecraft.wiki/w/%E4%B8%8B%E7%95%8C%E4%BC%A0%E9%80%81%E9%97%A8"
+        },
+        {
+          "title": "Minecraft Wiki · 坐标",
+          "url": "https://zh.minecraft.wiki/w/%E5%9D%90%E6%A0%87"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/portal-linking/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/portal-linking/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/portal-linking/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/portal-linking/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/portal-linking/assets/portal-linking.svg"
+      ],
+      "imageCount": 1,
+      "section": "travel"
+    },
+    {
+      "id": "minecraft/zh-CN/quasi-connectivity",
+      "slug": "quasi-connectivity",
+      "name": "minecraft-quasi-connectivity",
+      "title": "半连接性与方块更新",
+      "description": "排查只在相邻方块更新后才动作的 Java 版活塞。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "半连接性",
+        "活塞",
+        "红石",
+        "方块更新"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 半连接性",
+          "url": "https://zh.minecraft.wiki/w/%E5%8D%8A%E8%BF%9E%E6%8E%A5%E6%80%A7"
+        },
+        {
+          "title": "Minecraft Wiki · 活塞",
+          "url": "https://zh.minecraft.wiki/w/%E6%B4%BB%E5%A1%9E"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/quasi-connectivity/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/quasi-connectivity/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/quasi-connectivity/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/quasi-connectivity/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/quasi-connectivity/assets/quasi-connectivity.svg"
+      ],
+      "imageCount": 1,
+      "section": "redstone"
+    },
+    {
+      "id": "minecraft/zh-CN/recipe-book",
+      "slug": "recipe-book",
+      "name": "minecraft-recipe-book",
+      "title": "配方书与合成方格",
+      "description": "筛选配方、切换材料变体并控制批量合成数量。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "配方书",
+        "工作台",
+        "合成",
+        "仅显示可合成"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 配方书",
+          "url": "https://zh.minecraft.wiki/w/%E9%85%8D%E6%96%B9%E4%B9%A6"
+        },
+        {
+          "title": "Minecraft Wiki · 工作台",
+          "url": "https://zh.minecraft.wiki/w/%E5%B7%A5%E4%BD%9C%E5%8F%B0"
+        },
+        {
+          "title": "Minecraft Wiki · 合成",
+          "url": "https://zh.minecraft.wiki/w/%E5%90%88%E6%88%90"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/recipe-book/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/recipe-book/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/recipe-book/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/recipe-book/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/recipe-book/assets/recipe-book.svg"
+      ],
+      "imageCount": 1,
+      "section": "stations"
+    },
+    {
+      "id": "minecraft/zh-CN/redstone-power",
+      "slug": "redstone-power",
+      "name": "minecraft-redstone-power",
+      "title": "红石线强度与方块充能",
+      "description": "追踪信号衰减，区分方块的强充能与弱充能。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "红石电路",
+        "红石粉",
+        "红石",
+        "强充能"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 红石电路",
+          "url": "https://zh.minecraft.wiki/w/%E7%BA%A2%E7%9F%B3%E7%94%B5%E8%B7%AF"
+        },
+        {
+          "title": "Minecraft Wiki · 红石粉",
+          "url": "https://zh.minecraft.wiki/w/%E7%BA%A2%E7%9F%B3%E7%B2%89"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/redstone-power/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/redstone-power/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/redstone-power/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/redstone-power/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/redstone-power/assets/redstone-power.svg"
+      ],
+      "imageCount": 1,
+      "section": "redstone"
+    },
+    {
+      "id": "minecraft/zh-CN/redstone-torch",
+      "slug": "redstone-torch",
+      "name": "minecraft-redstone-torch",
+      "title": "红石火把反相与熄灭",
+      "description": "辨认火把附着方块并排查快速切换导致的熄灭。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "红石火把",
+        "红石电路",
+        "红石",
+        "反相"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 红石火把",
+          "url": "https://zh.minecraft.wiki/w/%E7%BA%A2%E7%9F%B3%E7%81%AB%E6%8A%8A"
+        },
+        {
+          "title": "Minecraft Wiki · 红石电路",
+          "url": "https://zh.minecraft.wiki/w/%E7%BA%A2%E7%9F%B3%E7%94%B5%E8%B7%AF"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/redstone-torch/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/redstone-torch/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/redstone-torch/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/redstone-torch/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/redstone-torch/assets/redstone-torch.svg"
+      ],
+      "imageCount": 1,
+      "section": "redstone"
+    },
+    {
+      "id": "minecraft/zh-CN/repeater",
+      "slug": "repeater",
+      "name": "minecraft-repeater",
+      "title": "红石中继器延迟与侧向锁定",
+      "description": "设置单向延迟、恢复信号强度并锁存当前输出。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "红石中继器",
+        "红石电路",
+        "红石",
+        "锁定"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 红石中继器",
+          "url": "https://zh.minecraft.wiki/w/%E7%BA%A2%E7%9F%B3%E4%B8%AD%E7%BB%A7%E5%99%A8"
+        },
+        {
+          "title": "Minecraft Wiki · 红石电路",
+          "url": "https://zh.minecraft.wiki/w/%E7%BA%A2%E7%9F%B3%E7%94%B5%E8%B7%AF"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/repeater/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/repeater/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/repeater/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/repeater/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/repeater/assets/repeater.svg"
+      ],
+      "imageCount": 1,
+      "section": "redstone"
+    },
+    {
+      "id": "minecraft/zh-CN/resource-packs",
+      "slug": "resource-packs",
+      "name": "minecraft-resource-packs",
+      "title": "资源包优先级",
+      "description": "加载本地资源、处理同名文件冲突并重新加载客户端资源。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "资源包",
+        "选项",
+        "世界",
+        "F3+T"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 资源包",
+          "url": "https://zh.minecraft.wiki/w/%E8%B5%84%E6%BA%90%E5%8C%85"
+        },
+        {
+          "title": "Minecraft Wiki · 选项",
+          "url": "https://zh.minecraft.wiki/w/%E9%80%89%E9%A1%B9"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/resource-packs/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/resource-packs/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/resource-packs/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/resource-packs/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/resource-packs/assets/resource-packs.svg"
+      ],
+      "imageCount": 1,
+      "section": "worlds"
+    },
+    {
+      "id": "minecraft/zh-CN/respawn-points",
+      "slug": "respawn-points",
+      "name": "minecraft-respawn-points",
+      "title": "床与重生锚充能",
+      "description": "设置个人重生点，排查空间受阻或充能耗尽。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "重生锚",
+        "床",
+        "生成",
+        "荧石"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 重生锚",
+          "url": "https://zh.minecraft.wiki/w/%E9%87%8D%E7%94%9F%E9%94%9A"
+        },
+        {
+          "title": "Minecraft Wiki · 床",
+          "url": "https://zh.minecraft.wiki/w/%E5%BA%8A"
+        },
+        {
+          "title": "Minecraft Wiki · 生成",
+          "url": "https://zh.minecraft.wiki/w/%E7%94%9F%E6%88%90"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/respawn-points/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/respawn-points/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/respawn-points/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/respawn-points/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/respawn-points/assets/respawn-points.svg"
+      ],
+      "imageCount": 1,
+      "section": "survival"
+    },
+    {
+      "id": "minecraft/zh-CN/sleep-phantoms",
+      "slug": "sleep-phantoms",
+      "name": "minecraft-sleep-phantoms",
+      "title": "睡眠比例与幻翼计时",
+      "description": "区分成功入睡、设置重生点与跳过夜晚。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "床",
+        "幻翼",
+        "统计信息",
+        "自上次入眠"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 床",
+          "url": "https://zh.minecraft.wiki/w/%E5%BA%8A"
+        },
+        {
+          "title": "Minecraft Wiki · 幻翼",
+          "url": "https://zh.minecraft.wiki/w/%E5%B9%BB%E7%BF%BC"
+        },
+        {
+          "title": "Minecraft Wiki · 统计信息",
+          "url": "https://zh.minecraft.wiki/w/%E7%BB%9F%E8%AE%A1%E4%BF%A1%E6%81%AF"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/sleep-phantoms/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/sleep-phantoms/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/sleep-phantoms/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/sleep-phantoms/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/sleep-phantoms/assets/sleep-phantoms.svg"
+      ],
+      "imageCount": 1,
+      "section": "survival"
+    },
+    {
+      "id": "minecraft/zh-CN/smithing-table",
+      "slug": "smithing-table",
+      "name": "minecraft-smithing-table",
+      "title": "下界合金升级与盔甲纹饰",
+      "description": "匹配模板、装备和材料，区分属性升级与外观装饰。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "锻造台",
+        "锻造模板",
+        "盔甲纹饰",
+        "下界合金升级"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 锻造台",
+          "url": "https://zh.minecraft.wiki/w/%E9%94%BB%E9%80%A0%E5%8F%B0"
+        },
+        {
+          "title": "Minecraft Wiki · 锻造模板",
+          "url": "https://zh.minecraft.wiki/w/%E9%94%BB%E9%80%A0%E6%A8%A1%E6%9D%BF"
+        },
+        {
+          "title": "Minecraft Wiki · 盔甲纹饰",
+          "url": "https://zh.minecraft.wiki/w/%E7%9B%94%E7%94%B2%E7%BA%B9%E9%A5%B0"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/smithing-table/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/smithing-table/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/smithing-table/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/smithing-table/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/smithing-table/assets/smithing-table.svg"
+      ],
+      "imageCount": 1,
+      "section": "gear"
+    },
+    {
+      "id": "minecraft/zh-CN/spectator-menu",
+      "slug": "spectator-menu",
+      "name": "minecraft-spectator-menu",
+      "title": "旁观模式快捷栏与视角",
+      "description": "使用旁观菜单切换观察对象并调整飞行速度。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "旁观模式",
+        "控制",
+        "游戏模式",
+        "F3+F4"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 旁观模式",
+          "url": "https://zh.minecraft.wiki/w/%E6%97%81%E8%A7%82%E6%A8%A1%E5%BC%8F"
+        },
+        {
+          "title": "Minecraft Wiki · 控制",
+          "url": "https://zh.minecraft.wiki/w/%E6%8E%A7%E5%88%B6"
+        },
+        {
+          "title": "Minecraft Wiki · 游戏模式",
+          "url": "https://zh.minecraft.wiki/w/%E6%B8%B8%E6%88%8F%E6%A8%A1%E5%BC%8F"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/spectator-menu/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/spectator-menu/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/spectator-menu/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/spectator-menu/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/spectator-menu/assets/spectator-menu.svg"
+      ],
+      "imageCount": 1,
+      "section": "travel"
+    },
+    {
+      "id": "minecraft/zh-CN/stack-splitting",
+      "slug": "stack-splitting",
+      "name": "minecraft-stack-splitting",
+      "title": "拆分、拖放与收集物品",
+      "description": "判断每格分到的物品数及光标上的余量。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "物品栏",
+        "控制",
+        "物品",
+        "拖动拆分"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 物品栏",
+          "url": "https://zh.minecraft.wiki/w/%E7%89%A9%E5%93%81%E6%A0%8F"
+        },
+        {
+          "title": "Minecraft Wiki · 控制",
+          "url": "https://zh.minecraft.wiki/w/%E6%8E%A7%E5%88%B6"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/stack-splitting/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/stack-splitting/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/stack-splitting/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/stack-splitting/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/stack-splitting/assets/stack-splitting.svg"
+      ],
+      "imageCount": 1,
+      "section": "items"
+    },
+    {
+      "id": "minecraft/zh-CN/status-effects",
+      "slug": "status-effects",
+      "name": "minecraft-status-effects",
+      "title": "状态效果图标、等级与计时",
+      "description": "查看生效中的状态，判断效果替换后剩余的时间。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "状态效果",
+        "奶桶",
+        "生存",
+        "持续时间"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 状态效果",
+          "url": "https://zh.minecraft.wiki/w/%E7%8A%B6%E6%80%81%E6%95%88%E6%9E%9C"
+        },
+        {
+          "title": "Minecraft Wiki · 奶桶",
+          "url": "https://zh.minecraft.wiki/w/%E5%A5%B6%E6%A1%B6"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/status-effects/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/status-effects/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/status-effects/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/status-effects/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/status-effects/assets/status-effects.svg"
+      ],
+      "imageCount": 1,
+      "section": "survival"
+    },
+    {
+      "id": "minecraft/zh-CN/stonecutter",
+      "slug": "stonecutter",
+      "name": "minecraft-stonecutter",
+      "title": "切石机产出比例",
+      "description": "比较单块切制和工作台批量合成的产量。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "切石机",
+        "楼梯",
+        "合成",
+        "台阶"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 切石机",
+          "url": "https://zh.minecraft.wiki/w/%E5%88%87%E7%9F%B3%E6%9C%BA"
+        },
+        {
+          "title": "Minecraft Wiki · 楼梯",
+          "url": "https://zh.minecraft.wiki/w/%E6%A5%BC%E6%A2%AF"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/stonecutter/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/stonecutter/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/stonecutter/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/stonecutter/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/stonecutter/assets/stonecutter.svg"
+      ],
+      "imageCount": 1,
+      "section": "stations"
+    },
+    {
+      "id": "minecraft/zh-CN/structure-load",
+      "slug": "structure-load",
+      "name": "minecraft-structure-load",
+      "title": "结构加载预览与变换",
+      "description": "预览放置范围、调整旋转并控制部分放置。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "结构方块",
+        "结构空位",
+        "命令",
+        "结构完整性"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 结构方块",
+          "url": "https://zh.minecraft.wiki/w/%E7%BB%93%E6%9E%84%E6%96%B9%E5%9D%97"
+        },
+        {
+          "title": "Minecraft Wiki · 结构空位",
+          "url": "https://zh.minecraft.wiki/w/%E7%BB%93%E6%9E%84%E7%A9%BA%E4%BD%8D"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/structure-load/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/structure-load/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/structure-load/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/structure-load/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/structure-load/assets/structure-load.svg"
+      ],
+      "imageCount": 1,
+      "section": "commands"
+    },
+    {
+      "id": "minecraft/zh-CN/structure-save",
+      "slug": "structure-save",
+      "name": "minecraft-structure-save",
+      "title": "结构边界与保存",
+      "description": "设置相对原点、测量含边界的区域并保存命名结构。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "结构方块",
+        "结构文件格式",
+        "命令",
+        "角落模式"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 结构方块",
+          "url": "https://zh.minecraft.wiki/w/%E7%BB%93%E6%9E%84%E6%96%B9%E5%9D%97"
+        },
+        {
+          "title": "Minecraft Wiki · 结构文件格式",
+          "url": "https://zh.minecraft.wiki/w/%E7%BB%93%E6%9E%84%E6%96%87%E4%BB%B6%E6%A0%BC%E5%BC%8F"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/structure-save/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/structure-save/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/structure-save/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/structure-save/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/structure-save/assets/structure-save.svg"
+      ],
+      "imageCount": 1,
+      "section": "commands"
+    },
+    {
+      "id": "minecraft/zh-CN/target-selectors",
+      "slug": "target-selectors",
+      "name": "minecraft-target-selectors",
+      "title": "目标选择器与执行上下文",
+      "description": "筛选玩家与实体，区分执行者和执行位置。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "目标选择器",
+        "命令/execute",
+        "命令",
+        "@s"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 目标选择器",
+          "url": "https://zh.minecraft.wiki/w/%E7%9B%AE%E6%A0%87%E9%80%89%E6%8B%A9%E5%99%A8"
+        },
+        {
+          "title": "Minecraft Wiki · 命令/execute",
+          "url": "https://zh.minecraft.wiki/w/%E5%91%BD%E4%BB%A4/execute"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/target-selectors/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/target-selectors/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/target-selectors/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/target-selectors/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/target-selectors/assets/target-selectors.svg"
+      ],
+      "imageCount": 1,
+      "section": "commands"
+    },
+    {
+      "id": "minecraft/zh-CN/tool-durability",
+      "slug": "tool-durability",
+      "name": "minecraft-tool-durability",
+      "title": "耐久度提示与经验修补",
+      "description": "读取剩余耐久度，判断哪件受损物品获得经验修补。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "耐久度",
+        "经验修补",
+        "耐久",
+        "F3+H"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 耐久度",
+          "url": "https://zh.minecraft.wiki/w/%E8%80%90%E4%B9%85%E5%BA%A6"
+        },
+        {
+          "title": "Minecraft Wiki · 经验修补",
+          "url": "https://zh.minecraft.wiki/w/%E7%BB%8F%E9%AA%8C%E4%BF%AE%E8%A1%A5"
+        },
+        {
+          "title": "Minecraft Wiki · 耐久",
+          "url": "https://zh.minecraft.wiki/w/%E8%80%90%E4%B9%85"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/tool-durability/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/tool-durability/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/tool-durability/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/tool-durability/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/tool-durability/assets/tool-durability.svg"
+      ],
+      "imageCount": 1,
+      "section": "gear"
+    },
+    {
+      "id": "minecraft/zh-CN/trading-prices",
+      "slug": "trading-prices",
+      "name": "minecraft-trading-prices",
+      "title": "交易库存、等级与折扣",
+      "description": "判读售罄标记、补货时机和针对玩家的价格。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "交易",
+        "村民",
+        "村庄英雄",
+        "补货"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 交易",
+          "url": "https://zh.minecraft.wiki/w/%E4%BA%A4%E6%98%93"
+        },
+        {
+          "title": "Minecraft Wiki · 村民",
+          "url": "https://zh.minecraft.wiki/w/%E6%9D%91%E6%B0%91"
+        },
+        {
+          "title": "Minecraft Wiki · 村庄英雄",
+          "url": "https://zh.minecraft.wiki/w/%E6%9D%91%E5%BA%84%E8%8B%B1%E9%9B%84"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/trading-prices/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/trading-prices/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/trading-prices/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/trading-prices/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/trading-prices/assets/trading-prices.svg"
+      ],
+      "imageCount": 1,
+      "section": "gear"
+    },
+    {
+      "id": "minecraft/zh-CN/villager-jobs",
+      "slug": "villager-jobs",
+      "name": "minecraft-villager-jobs",
+      "title": "工作站点与交易锁定",
+      "description": "识别职业对应的工作站点，判断交易何时固定。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "村民",
+        "交易",
+        "工作站点方块",
+        "交易锁定"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 村民",
+          "url": "https://zh.minecraft.wiki/w/%E6%9D%91%E6%B0%91"
+        },
+        {
+          "title": "Minecraft Wiki · 交易",
+          "url": "https://zh.minecraft.wiki/w/%E4%BA%A4%E6%98%93"
+        },
+        {
+          "title": "Minecraft Wiki · 工作站点方块",
+          "url": "https://zh.minecraft.wiki/w/%E5%B7%A5%E4%BD%9C%E7%AB%99%E7%82%B9%E6%96%B9%E5%9D%97"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/villager-jobs/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/villager-jobs/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/villager-jobs/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/villager-jobs/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/villager-jobs/assets/villager-jobs.svg"
+      ],
+      "imageCount": 1,
+      "section": "gear"
+    },
+    {
+      "id": "minecraft/zh-CN/world-creation",
+      "slug": "world-creation",
+      "name": "minecraft-world-creation",
+      "title": "创建新世界的三个选项卡",
+      "description": "分别设置地形生成、玩家权限与游戏规则。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "创建新的世界",
+        "世界类型",
+        "世界",
+        "世界种子"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 创建新的世界",
+          "url": "https://zh.minecraft.wiki/w/%E5%88%9B%E5%BB%BA%E6%96%B0%E7%9A%84%E4%B8%96%E7%95%8C"
+        },
+        {
+          "title": "Minecraft Wiki · 世界类型",
+          "url": "https://zh.minecraft.wiki/w/%E4%B8%96%E7%95%8C%E7%B1%BB%E5%9E%8B"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/world-creation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/world-creation/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/world-creation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/world-creation/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/world-creation/assets/world-creation.svg"
+      ],
+      "imageCount": 1,
+      "section": "worlds"
+    },
+    {
+      "id": "minecraft/zh-CN/world-saves",
+      "slug": "world-saves",
+      "name": "minecraft-world-saves",
+      "title": "世界备份与重建",
+      "description": "区分保存世界进度的备份与沿用种子生成的新世界。",
+      "app": "minecraft",
+      "appName": "Minecraft",
+      "appVersion": "Java Edition 1.21.8",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "世界",
+        "单人游戏",
+        "Java版",
+        "备份"
+      ],
+      "sources": [
+        {
+          "title": "Minecraft Wiki · 世界",
+          "url": "https://zh.minecraft.wiki/w/%E4%B8%96%E7%95%8C"
+        },
+        {
+          "title": "Minecraft Wiki · 单人游戏",
+          "url": "https://zh.minecraft.wiki/w/%E5%8D%95%E4%BA%BA%E6%B8%B8%E6%88%8F"
+        }
+      ],
+      "path": "skills/games/minecraft/zh-CN/world-saves/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/minecraft/zh-CN/world-saves/SKILL.md",
+      "webPath": "skills/games/minecraft/zh-CN/world-saves/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/minecraft/zh-CN/world-saves/",
+      "assets": [
+        "skills/games/minecraft/zh-CN/world-saves/assets/world-saves.svg"
+      ],
+      "imageCount": 1,
+      "section": "worlds"
     },
     {
       "id": "slay-the-spire/en/act-one",

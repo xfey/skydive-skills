@@ -3888,6 +3888,72 @@
 - **[侦查守卫、控制守卫与布眼上限](./skills/games/league-of-legends/zh-CN/wards/SKILL.md)** — 分别管理可用充能、背包数量和场上眼位上限。
 - **[兵线刷新与炮车波次](./skills/games/league-of-legends/zh-CN/wave-clock/SKILL.md)** — 结合出兵时钟和兵种判断下一波支援。
 
+### [Minecraft](./skills/games/minecraft/zh-CN/INDEX.md)
+
+- **[氧气泡与换气](./skills/games/minecraft/zh-CN/air-supply/SKILL.md)** — 判断潜水时长，区分补气与延长呼吸时间。
+- **[铁砧修复、命名与等级上限](./skills/games/minecraft/zh-CN/anvil-costs/SKILL.md)** — 读取预览花费，选择修复材料并判断 40 级限制。
+- **[铁砧合并顺序与累积惩罚](./skills/games/minecraft/zh-CN/anvil-order/SKILL.md)** — 比较合并方向并计算下一次操作的累积惩罚。
+- **[护甲值与盔甲韧性计算](./skills/games/minecraft/zh-CN/armor-toughness/SKILL.md)** — 读取护甲图标，计算单次受伤时的减伤比例。
+- **[书架范围与遮挡](./skills/games/minecraft/zh-CN/bookshelf-layout/SKILL.md)** — 在两个有效高度层放置十五个能生效的书架。
+- **[酿造台与药水阶段](./skills/games/minecraft/zh-CN/brewing-stand/SKILL.md)** — 读取燃料条，安排基础材料、效果材料和改性材料的顺序。
+- **[收纳袋容量与选取](./skills/games/minecraft/zh-CN/bundle-storage/SKILL.md)** — 计算混装容量并选取要取出的物品堆。
+- **[制图台操作](./skills/games/minecraft/zh-CN/cartography-table/SKILL.md)** — 选择下方材料以缩小比例尺、复制或锁定地图。
+- **[聊天栏命令补全](./skills/games/minecraft/zh-CN/chat-completion/SKILL.md)** — 补全参数、调用历史命令并判读语法提示。
+- **[命令方块模式与连锁](./skills/games/minecraft/zh-CN/command-blocks/SKILL.md)** — 设置连锁命令的激活方式、执行方向与成功条件。
+- **[绝对、相对与局部坐标](./skills/games/minecraft/zh-CN/command-coordinates/SKILL.md)** — 选择固定位置、世界轴偏移或随视角变化的位移。
+- **[红石比较与减法模式](./skills/games/minecraft/zh-CN/comparator-modes/SKILL.md)** — 根据后端信号和较强的侧面信号计算输出。
+- **[比较器容器信号计算](./skills/games/minecraft/zh-CN/container-signals/SKILL.md)** — 把混合堆叠数量折算为信号，识别特殊读取规则。
+- **[快速移动与同类转移](./skills/games/minecraft/zh-CN/container-transfer/SKILL.md)** — 在容器、装备栏和工作方块槽位间转移整组物品。
+- **[合成器槽位与脉冲](./skills/games/minecraft/zh-CN/crafter/SKILL.md)** — 保留配方空位，用一次脉冲触发一次自动合成。
+- **[创造模式搜索与快捷栏存取](./skills/games/minecraft/zh-CN/creative-inventory/SKILL.md)** — 选取方块、复制物品堆并调用九套本地快捷栏。
+- **[数据包选择与重载](./skills/games/minecraft/zh-CN/data-packs/SKILL.md)** — 启用世界数据，查看包顺序并刷新函数或配方。
+- **[F3 坐标、生物群系与亮度](./skills/games/minecraft/zh-CN/debug-screen/SKILL.md)** — 读取玩家脚下的位置、朝向与亮度。
+- **[区块边界、判定箱与重载](./skills/games/minecraft/zh-CN/debug-shortcuts/SKILL.md)** — 区分叠加显示、客户端重载与游戏模式切换器。
+- **[附魔档位与种子刷新](./skills/games/minecraft/zh-CN/enchantment-offers/SKILL.md)** — 区分附魔等级要求与实际消耗的等级和青金石。
+- **[高炉与烟熏炉配方筛选](./skills/games/minecraft/zh-CN/fast-smelting/SKILL.md)** — 按材料选择快速烧炼设备并比较燃料效率。
+- **[填充范围、筛选与外壳](./skills/games/minecraft/zh-CN/fill-regions/SKILL.md)** — 计算含边界的体积，选择需要替换的已有方块。
+- **[熔炉槽位与燃料用量](./skills/games/minecraft/zh-CN/furnace/SKILL.md)** — 按燃烧时长计算批次，分配自动输入和输出方向。
+- **[游戏规则查询与修改](./skills/games/minecraft/zh-CN/game-rules/SKILL.md)** — 查询现值并区分布尔开关与数值限制。
+- **[给予物品数量与组件](./skills/games/minecraft/zh-CN/give-items/SKILL.md)** — 用 Java 版语法指定物品 ID、数量与组件值。
+- **[砂轮修复与祛魔](./skills/games/minecraft/zh-CN/grindstone/SKILL.md)** — 移除普通魔咒、回收经验并清除铁砧累积惩罚。
+- **[漏斗分类器阈值](./skills/games/minecraft/zh-CN/hopper-filter/SKILL.md)** — 设置五格过滤漏斗，让信号从二级升至三级。
+- **[漏斗朝向与锁定](./skills/games/minecraft/zh-CN/hopper-transfer/SKILL.md)** — 区分漏斗自身的传输与相邻漏斗的推入和抽取。
+- **[快捷栏、副手与丢弃键](./skills/games/minecraft/zh-CN/hotbar-swaps/SKILL.md)** — 直接交换悬停格物品，区分单件和整组丢弃。
+- **[游戏界面与经验条](./skills/games/minecraft/zh-CN/hud/SKILL.md)** — 对照快捷栏周围的生命值、护甲值、饥饿值与经验进度。
+- **[饥饿值与饱和度阈值](./skills/games/minecraft/zh-CN/hunger-saturation/SKILL.md)** — 根据隐藏的饱和度判断疾跑、回血和饥饿伤害。
+- **[按键绑定与持续动作](./skills/games/minecraft/zh-CN/key-binds/SKILL.md)** — 排查重复绑定，区分切换和按住两种输入方式。
+- **[局域网联机与权限](./skills/games/minecraft/zh-CN/lan-game/SKILL.md)** — 设置访客模式、端口和当次联机的命令权限。
+- **[定位结果与传送目标](./skills/games/minecraft/zh-CN/locate-teleport/SKILL.md)** — 解读定位结果并指定明确的传送目的地。
+- **[定位栏与玩家标记](./skills/games/minecraft/zh-CN/locator-bar/SKILL.md)** — 在经验条所在位置识别方向和相对高度提示。
+- **[指南针目标与维度](./skills/games/minecraft/zh-CN/lodestone-compass/SKILL.md)** — 区分世界出生点、绑定磁石与上次死亡位置。
+- **[织布机图层与旗帜图案](./skills/games/minecraft/zh-CN/loom/SKILL.md)** — 安排三个输入槽位并预览旗帜的下一层图案。
+- **[地图比例与旗帜标记](./skills/games/minecraft/zh-CN/map-markers/SKILL.md)** — 读取地图覆盖范围并设置带名称的 Java 版标记。
+- **[侦测器朝向与脉冲时序](./skills/games/minecraft/zh-CN/observer/SKILL.md)** — 确定侦测面朝向并追踪 Java 版两游戏刻的输出脉冲。
+- **[活塞推动上限与黏性移动](./skills/games/minecraft/zh-CN/piston-movement/SKILL.md)** — 统计移动方块数并判断回缩时带回的方块。
+- **[末影箱与潜影盒](./skills/games/minecraft/zh-CN/portable-storage/SKILL.md)** — 区分多地点访问的个人物品栏与可携带的独立容器。
+- **[下界传送门搜索与坐标换算](./skills/games/minecraft/zh-CN/portal-linking/SKILL.md)** — 换算水平坐标并比较多个候选传送门。
+- **[半连接性与方块更新](./skills/games/minecraft/zh-CN/quasi-connectivity/SKILL.md)** — 排查只在相邻方块更新后才动作的 Java 版活塞。
+- **[配方书与合成方格](./skills/games/minecraft/zh-CN/recipe-book/SKILL.md)** — 筛选配方、切换材料变体并控制批量合成数量。
+- **[红石线强度与方块充能](./skills/games/minecraft/zh-CN/redstone-power/SKILL.md)** — 追踪信号衰减，区分方块的强充能与弱充能。
+- **[红石火把反相与熄灭](./skills/games/minecraft/zh-CN/redstone-torch/SKILL.md)** — 辨认火把附着方块并排查快速切换导致的熄灭。
+- **[红石中继器延迟与侧向锁定](./skills/games/minecraft/zh-CN/repeater/SKILL.md)** — 设置单向延迟、恢复信号强度并锁存当前输出。
+- **[资源包优先级](./skills/games/minecraft/zh-CN/resource-packs/SKILL.md)** — 加载本地资源、处理同名文件冲突并重新加载客户端资源。
+- **[床与重生锚充能](./skills/games/minecraft/zh-CN/respawn-points/SKILL.md)** — 设置个人重生点，排查空间受阻或充能耗尽。
+- **[睡眠比例与幻翼计时](./skills/games/minecraft/zh-CN/sleep-phantoms/SKILL.md)** — 区分成功入睡、设置重生点与跳过夜晚。
+- **[下界合金升级与盔甲纹饰](./skills/games/minecraft/zh-CN/smithing-table/SKILL.md)** — 匹配模板、装备和材料，区分属性升级与外观装饰。
+- **[旁观模式快捷栏与视角](./skills/games/minecraft/zh-CN/spectator-menu/SKILL.md)** — 使用旁观菜单切换观察对象并调整飞行速度。
+- **[拆分、拖放与收集物品](./skills/games/minecraft/zh-CN/stack-splitting/SKILL.md)** — 判断每格分到的物品数及光标上的余量。
+- **[状态效果图标、等级与计时](./skills/games/minecraft/zh-CN/status-effects/SKILL.md)** — 查看生效中的状态，判断效果替换后剩余的时间。
+- **[切石机产出比例](./skills/games/minecraft/zh-CN/stonecutter/SKILL.md)** — 比较单块切制和工作台批量合成的产量。
+- **[结构加载预览与变换](./skills/games/minecraft/zh-CN/structure-load/SKILL.md)** — 预览放置范围、调整旋转并控制部分放置。
+- **[结构边界与保存](./skills/games/minecraft/zh-CN/structure-save/SKILL.md)** — 设置相对原点、测量含边界的区域并保存命名结构。
+- **[目标选择器与执行上下文](./skills/games/minecraft/zh-CN/target-selectors/SKILL.md)** — 筛选玩家与实体，区分执行者和执行位置。
+- **[耐久度提示与经验修补](./skills/games/minecraft/zh-CN/tool-durability/SKILL.md)** — 读取剩余耐久度，判断哪件受损物品获得经验修补。
+- **[交易库存、等级与折扣](./skills/games/minecraft/zh-CN/trading-prices/SKILL.md)** — 判读售罄标记、补货时机和针对玩家的价格。
+- **[工作站点与交易锁定](./skills/games/minecraft/zh-CN/villager-jobs/SKILL.md)** — 识别职业对应的工作站点，判断交易何时固定。
+- **[创建新世界的三个选项卡](./skills/games/minecraft/zh-CN/world-creation/SKILL.md)** — 分别设置地形生成、玩家权限与游戏规则。
+- **[世界备份与重建](./skills/games/minecraft/zh-CN/world-saves/SKILL.md)** — 区分保存世界进度的备份与沿用种子生成的新世界。
+
 ### [Slay the Spire](./skills/games/slay-the-spire/zh-CN/INDEX.md)
 
 - **[第一幕精英触发与首领阈值](./skills/games/slay-the-spire/zh-CN/act-one/SKILL.md)** — 识别激怒、睡眠、晕眩分布、分裂、六连击和形态转换。

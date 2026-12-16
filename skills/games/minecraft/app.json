@@ -1,0 +1,160 @@
+{
+  "id": "minecraft",
+  "name": "Minecraft",
+  "shortName": "Minecraft",
+  "category": "games",
+  "aliases": [
+    "我的世界",
+    "Minecraft Java Edition",
+    "Minecraft: Java Edition",
+    "MC"
+  ],
+  "description": {
+    "en": "Use Java Edition controls, manage survival and crafting, navigate dimensions, build redstone circuits and run commands.",
+    "zh-CN": "掌握 Java 版界面操作、生存与合成机制、跨维度导航、红石电路和命令。"
+  },
+  "website": "https://www.minecraft.net/",
+  "os": [
+    "macos",
+    "windows",
+    "linux"
+  ],
+  "brandColor": "#599A36",
+  "sections": [
+    {
+      "id": "worlds",
+      "title": {
+        "en": "Worlds",
+        "zh-CN": "世界"
+      },
+      "skills": [
+        "world-creation",
+        "world-saves",
+        "resource-packs",
+        "data-packs",
+        "lan-game"
+      ]
+    },
+    {
+      "id": "items",
+      "title": {
+        "en": "Items",
+        "zh-CN": "物品"
+      },
+      "skills": [
+        "key-binds",
+        "stack-splitting",
+        "container-transfer",
+        "hotbar-swaps",
+        "creative-inventory",
+        "bundle-storage",
+        "portable-storage"
+      ]
+    },
+    {
+      "id": "survival",
+      "title": {
+        "en": "Survival",
+        "zh-CN": "生存"
+      },
+      "skills": [
+        "hud",
+        "locator-bar",
+        "armor-toughness",
+        "hunger-saturation",
+        "air-supply",
+        "status-effects",
+        "sleep-phantoms",
+        "respawn-points"
+      ]
+    },
+    {
+      "id": "stations",
+      "title": {
+        "en": "Crafting",
+        "zh-CN": "合成"
+      },
+      "skills": [
+        "recipe-book",
+        "crafter",
+        "furnace",
+        "fast-smelting",
+        "brewing-stand",
+        "stonecutter",
+        "loom"
+      ]
+    },
+    {
+      "id": "gear",
+      "title": {
+        "en": "Gear",
+        "zh-CN": "装备"
+      },
+      "skills": [
+        "bookshelf-layout",
+        "enchantment-offers",
+        "anvil-costs",
+        "anvil-order",
+        "tool-durability",
+        "grindstone",
+        "smithing-table",
+        "villager-jobs",
+        "trading-prices"
+      ]
+    },
+    {
+      "id": "travel",
+      "title": {
+        "en": "Travel",
+        "zh-CN": "导航"
+      },
+      "skills": [
+        "debug-screen",
+        "debug-shortcuts",
+        "spectator-menu",
+        "portal-linking",
+        "map-markers",
+        "cartography-table",
+        "lodestone-compass"
+      ]
+    },
+    {
+      "id": "redstone",
+      "title": {
+        "en": "Redstone",
+        "zh-CN": "红石"
+      },
+      "skills": [
+        "redstone-power",
+        "redstone-torch",
+        "repeater",
+        "comparator-modes",
+        "container-signals",
+        "observer",
+        "hopper-transfer",
+        "hopper-filter",
+        "piston-movement",
+        "quasi-connectivity"
+      ]
+    },
+    {
+      "id": "commands",
+      "title": {
+        "en": "Commands",
+        "zh-CN": "命令"
+      },
+      "skills": [
+        "chat-completion",
+        "target-selectors",
+        "command-coordinates",
+        "locate-teleport",
+        "game-rules",
+        "give-items",
+        "fill-regions",
+        "command-blocks",
+        "structure-save",
+        "structure-load"
+      ]
+    }
+  ]
+}

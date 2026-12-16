@@ -3888,6 +3888,72 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 - **[Stealth Wards, Control Wards and limits](./skills/games/league-of-legends/en/wards/SKILL.md)** — Manage active ward limits separately from charges carried in inventory.
 - **[Wave clock and cannon identification](./skills/games/league-of-legends/en/wave-clock/SKILL.md)** — Predict reinforcements from the spawn clock and identify wave composition.
 
+### [Minecraft](./skills/games/minecraft/en/INDEX.md)
+
+- **[Air bubbles and recovery](./skills/games/minecraft/en/air-supply/SKILL.md)** — Time submersion and distinguish air recovery from extended breathing.
+- **[Anvil repairs, names and level cap](./skills/games/minecraft/en/anvil-costs/SKILL.md)** — Read the preview cost, choose repair inputs and handle the 40-level limit.
+- **[Anvil order and prior work](./skills/games/minecraft/en/anvil-order/SKILL.md)** — Compare merge directions and calculate the next prior work penalty.
+- **[Armor and toughness calculation](./skills/games/minecraft/en/armor-toughness/SKILL.md)** — Interpret armor icons and calculate the reduction for a single hit.
+- **[Bookshelf reach and blockers](./skills/games/minecraft/en/bookshelf-layout/SKILL.md)** — Place fifteen working shelves in the two eligible height layers.
+- **[Brewing stand and potion stages](./skills/games/minecraft/en/brewing-stand/SKILL.md)** — Read the fuel gauge and sequence base, effect and modifier ingredients.
+- **[Bundle capacity and selection](./skills/games/minecraft/en/bundle-storage/SKILL.md)** — Calculate mixed capacity and choose which stored stack comes out.
+- **[Cartography table operations](./skills/games/minecraft/en/cartography-table/SKILL.md)** — Choose the lower input for scaling, copying or freezing map data.
+- **[Chat command suggestions](./skills/games/minecraft/en/chat-completion/SKILL.md)** — Complete arguments, reuse command history and interpret syntax feedback.
+- **[Command block modes and chains](./skills/games/minecraft/en/command-blocks/SKILL.md)** — Set activation, direction and success conditions for chained commands.
+- **[Absolute, relative and local axes](./skills/games/minecraft/en/command-coordinates/SKILL.md)** — Choose a fixed location, world-axis offset or view-relative displacement.
+- **[Comparator compare and subtract](./skills/games/minecraft/en/comparator-modes/SKILL.md)** — Calculate output from the rear signal and the stronger side input.
+- **[Comparator fullness calculation](./skills/games/minecraft/en/container-signals/SKILL.md)** — Convert mixed stack sizes to signal values and identify special readers.
+- **[Quick moves and matching stacks](./skills/games/minecraft/en/container-transfer/SKILL.md)** — Route stacks between storage, equipment and station slots.
+- **[Crafter slots and pulses](./skills/games/minecraft/en/crafter/SKILL.md)** — Reserve empty recipe cells and trigger one automated craft per pulse.
+- **[Creative search and saved hotbars](./skills/games/minecraft/en/creative-inventory/SKILL.md)** — Pick blocks, duplicate stacks and recall nine local hotbar layouts.
+- **[Data pack selection and reload](./skills/games/minecraft/en/data-packs/SKILL.md)** — Enable world data, inspect pack order and refresh functions or recipes.
+- **[F3 coordinates, biome and light](./skills/games/minecraft/en/debug-screen/SKILL.md)** — Read position, direction and light at the player’s feet.
+- **[Chunk borders, hitboxes and reloads](./skills/games/minecraft/en/debug-shortcuts/SKILL.md)** — Distinguish overlay toggles from client reloads and the mode switcher.
+- **[Enchanting tiers and seed refresh](./skills/games/minecraft/en/enchantment-offers/SKILL.md)** — Separate required level from the levels and lapis actually spent.
+- **[Blast furnace and smoker filters](./skills/games/minecraft/en/fast-smelting/SKILL.md)** — Choose the fast station by ingredient and compare fuel efficiency.
+- **[Fill corners, filters and shells](./skills/games/minecraft/en/fill-regions/SKILL.md)** — Compute inclusive volume and choose which existing blocks to replace.
+- **[Furnace slots and fuel budget](./skills/games/minecraft/en/furnace/SKILL.md)** — Match burn time to batches and route automated input and output.
+- **[Game rule queries and changes](./skills/games/minecraft/en/game-rules/SKILL.md)** — Inspect current values and distinguish switches from numeric limits.
+- **[Give counts and item components](./skills/games/minecraft/en/give-items/SKILL.md)** — Specify an item ID, quantity and component values in Java syntax.
+- **[Grindstone repair and disenchanting](./skills/games/minecraft/en/grindstone/SKILL.md)** — Remove ordinary enchantments, recover experience and reset anvil history.
+- **[Hopper sorter threshold](./skills/games/minecraft/en/hopper-filter/SKILL.md)** — Build a five-slot filter whose output rises from two to three.
+- **[Hopper direction and locking](./skills/games/minecraft/en/hopper-transfer/SKILL.md)** — Separate the hopper’s own transfers from neighboring pushes and pulls.
+- **[Hotbar, offhand and drop keys](./skills/games/minecraft/en/hotbar-swaps/SKILL.md)** — Swap hovered items directly and distinguish single drops from stack drops.
+- **[HUD rows and experience](./skills/games/minecraft/en/hud/SKILL.md)** — Read health, armor, food and level progress around the hotbar.
+- **[Hunger and saturation thresholds](./skills/games/minecraft/en/hunger-saturation/SKILL.md)** — Relate hidden saturation to sprinting, healing and starvation.
+- **[Key binds and held actions](./skills/games/minecraft/en/key-binds/SKILL.md)** — Resolve duplicate bindings and distinguish toggles from held keys.
+- **[LAN hosting and permissions](./skills/games/minecraft/en/lan-game/SKILL.md)** — Set the guest mode, port and command access for a shared session.
+- **[Locate results and teleport targets](./skills/games/minecraft/en/locate-teleport/SKILL.md)** — Interpret returned coordinates and choose an explicit teleport destination.
+- **[Locator Bar and player markers](./skills/games/minecraft/en/locator-bar/SKILL.md)** — Read direction and height cues where the experience bar normally appears.
+- **[Compass targets and dimensions](./skills/games/minecraft/en/lodestone-compass/SKILL.md)** — Distinguish world spawn, a bound lodestone and the last death position.
+- **[Loom layers and pattern items](./skills/games/minecraft/en/loom/SKILL.md)** — Arrange the three inputs and preview the next banner layer.
+- **[Map scale and banner markers](./skills/games/minecraft/en/map-markers/SKILL.md)** — Read map coverage and place named Java waypoints.
+- **[Observer faces and pulse timing](./skills/games/minecraft/en/observer/SKILL.md)** — Orient the sensing face and trace a two-tick Java output pulse.
+- **[Piston limits and sticky movement](./skills/games/minecraft/en/piston-movement/SKILL.md)** — Count moved blocks and predict what returns on retraction.
+- **[Ender chests and shulker boxes](./skills/games/minecraft/en/portable-storage/SKILL.md)** — Distinguish shared access points from portable stored contents.
+- **[Nether portal search and scale](./skills/games/minecraft/en/portal-linking/SKILL.md)** — Convert horizontal coordinates and compare competing portal destinations.
+- **[Quasi-connectivity and updates](./skills/games/minecraft/en/quasi-connectivity/SKILL.md)** — Diagnose a Java piston that changes state only after a neighboring update.
+- **[Recipe book and crafting grids](./skills/games/minecraft/en/recipe-book/SKILL.md)** — Filter recipes, select variants and control batch size.
+- **[Dust strength and block power](./skills/games/minecraft/en/redstone-power/SKILL.md)** — Trace signal decay and distinguish strong and weak block power.
+- **[Torch inversion and burnout](./skills/games/minecraft/en/redstone-torch/SKILL.md)** — Identify the attachment block and diagnose rapid toggling.
+- **[Repeater delay and side locking](./skills/games/minecraft/en/repeater/SKILL.md)** — Set one-way delay, restore signal strength and freeze the current output.
+- **[Resource pack priority](./skills/games/minecraft/en/resource-packs/SKILL.md)** — Load local assets, resolve file conflicts and reload the client.
+- **[Beds and respawn anchor charges](./skills/games/minecraft/en/respawn-points/SKILL.md)** — Set a personal respawn point and diagnose obstruction or missing charge.
+- **[Sleep votes and phantom timer](./skills/games/minecraft/en/sleep-phantoms/SKILL.md)** — Separate a successful rest from changing spawn or advancing the night.
+- **[Netherite upgrades and armor trims](./skills/games/minecraft/en/smithing-table/SKILL.md)** — Match template, base and material for functional or cosmetic changes.
+- **[Spectator hotbar and camera](./skills/games/minecraft/en/spectator-menu/SKILL.md)** — Use the spectator menu to switch viewpoints and adjust flight speed.
+- **[Split, drag and collect stacks](./skills/games/minecraft/en/stack-splitting/SKILL.md)** — Predict how many items land in each slot and what remains on the cursor.
+- **[Effect icons, levels and timers](./skills/games/minecraft/en/status-effects/SKILL.md)** — Read active effects and predict which duration survives a replacement.
+- **[Stonecutter output ratios](./skills/games/minecraft/en/stonecutter/SKILL.md)** — Compare single-block cuts with crafting table batch yields.
+- **[Structure preview and transforms](./skills/games/minecraft/en/structure-load/SKILL.md)** — Preview placement, adjust rotation and control partial placement.
+- **[Structure bounds and saving](./skills/games/minecraft/en/structure-save/SKILL.md)** — Set a relative origin, measure an inclusive box and save a named structure.
+- **[Selector scope and execution context](./skills/games/minecraft/en/target-selectors/SKILL.md)** — Filter players and entities while keeping executor and position distinct.
+- **[Durability tooltips and Mending](./skills/games/minecraft/en/tool-durability/SKILL.md)** — Read remaining uses and understand which damaged item receives experience.
+- **[Trade stock, ranks and discounts](./skills/games/minecraft/en/trading-prices/SKILL.md)** — Read sold-out offers, restock timing and player-specific prices.
+- **[Job sites and trade locking](./skills/games/minecraft/en/villager-jobs/SKILL.md)** — Identify which workstation owns a profession and when offers become permanent.
+- **[Create New World tabs](./skills/games/minecraft/en/world-creation/SKILL.md)** — Choose generation settings separately from player permissions and rules.
+- **[Backups and re-creation](./skills/games/minecraft/en/world-saves/SKILL.md)** — Distinguish a save archive from a new world based on the same seed.
+
 ### [Slay the Spire](./skills/games/slay-the-spire/en/INDEX.md)
 
 - **[Act 1 elite triggers and boss thresholds](./skills/games/slay-the-spire/en/act-one/SKILL.md)** — Read Enrage, sleep, Dazed lanes, Split, Divider and Mode Shift.
