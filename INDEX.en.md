@@ -994,6 +994,62 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 
 ## Audio & Music (`audio`)
 
+### [Ableton Live](./skills/audio/ableton-live/en/INDEX.md)
+
+- **[Arrangement mixer and track controls](./skills/audio/ableton-live/en/arrangement-mixer/SKILL.md)** — Set up a bottom mixer independently of the controls beside Arrangement tracks.
+- **[Audio buffer size, sample rate and CPU load](./skills/audio/ableton-live/en/audio-buffer/SKILL.md)** — Calculate processing time per buffer and distinguish it from round-trip monitoring latency.
+- **[Harmony, melody and drum conversion](./skills/audio/ableton-live/en/audio-to-midi/SKILL.md)** — Choose a detection model, refine note onsets and distinguish transcription from slicing.
+- **[Auto Filter cutoff modulation](./skills/audio/ableton-live/en/auto-filter/SKILL.md)** — Combine resonant filtering, stereo LFO movement and level-driven envelope sweeps.
+- **[Arrangement automation and envelope locks](./skills/audio/ableton-live/en/automation/SKILL.md)** — Record parameter moves, bend breakpoint segments, insert shapes and restore overridden automation.
+- **[Browser filters, tags and Similarity Search](./skills/audio/ableton-live/en/browser-search/SKILL.md)** — Combine text and tag filters, save result sets and rank sounds against a reference.
+- **[Capture MIDI and overdub modes](./skills/audio/ableton-live/en/capture-midi/SKILL.md)** — Recover monitored playing, infer an initial tempo and layer notes over a running clip.
+- **[Clip modulation and unlinked envelopes](./skills/audio/ableton-live/en/clip-envelopes/SKILL.md)** — Combine relative modulation with absolute automation and give envelopes independent loop lengths.
+- **[Arrangement fades and crossfades](./skills/audio/ableton-live/en/clip-fades/SKILL.md)** — Set fade endpoints, bend gain curves and overlap adjacent audio clips across an edit.
+- **[Clip launch modes, quantization and Legato](./skills/audio/ableton-live/en/clip-launch/SKILL.md)** — Control press and release behavior, retrigger intervals and playback position at clip changes.
+- **[Collect All and Save with missing file repair](./skills/audio/ableton-live/en/collect-files/SKILL.md)** — Inspect Set references, relink missing media and copy external assets into a portable project.
+- **[Consolidate and Crop Clip Sample](./skills/audio/ableton-live/en/consolidate-crop/SKILL.md)** — Render a timeline selection per track or shorten the sample referenced by a single clip.
+- **[Delay time changes and stereo feedback](./skills/audio/ableton-live/en/delay/SKILL.md)** — Set synced repeats, alternate channels and choose how delay-time movements affect pitch.
+- **[Drum Rack pad routing, choke and returns](./skills/audio/ableton-live/en/drum-routing/SKILL.md)** — Map incoming notes to chains, enforce mutual exclusion and extract chains with or without MIDI.
+- **[EQ Eight stereo modes and band audition](./skills/audio/ableton-live/en/eq-eight/SKILL.md)** — Edit paired or independent curves, isolate a band and scale all gain-based filters.
+- **[PCM export, normalization and dither](./skills/audio/ableton-live/en/export-format/SKILL.md)** — Select delivery precision, avoid repeated dithering and control analysis sidecars and MP3 output.
+- **[Export Audio/Video and aligned stems](./skills/audio/ableton-live/en/export-stems/SKILL.md)** — Choose Main, individual or selected post-fader outputs and control shared processing in stem renders.
+- **[Follow Actions for clips and scenes](./skills/audio/ableton-live/en/follow-actions/SKILL.md)** — Set group boundaries, schedule transitions by loop or elapsed time and weight two actions.
+- **[Freeze, Flatten and Bounce Track in Place](./skills/audio/ableton-live/en/freeze-bounce/SKILL.md)** — Reduce CPU load reversibly or commit device processing to audio using the appropriate Live 12 command.
+- **[Groove Pool timing and Commit Groove](./skills/audio/ableton-live/en/groove-pool/SKILL.md)** — Balance straight quantization, timing offsets and velocity before writing groove changes to a clip.
+- **[Nested groups and submix routing](./skills/audio/ableton-live/en/group-tracks/SKILL.md)** — Build group buses, preserve custom outputs and distinguish folded membership from the audio path.
+- **[Hybrid Reverb engine routing](./skills/audio/ableton-live/en/hybrid-reverb/SKILL.md)** — Route convolution and algorithmic reverb in series or parallel and distinguish Blend from Dry/Wet.
+- **[Limiter ceiling, Maximize and channel linking](./skills/audio/ableton-live/en/limiter/SKILL.md)** — Set peak handling, link gain reduction across channels and balance lookahead against latency.
+- **[Linked-track edits for multi-mic recordings](./skills/audio/ableton-live/en/linked-editing/SKILL.md)** — Propagate cuts, take selections and fades across aligned tracks without summing their audio.
+- **[Arpeggiate, Connect and Ornament](./skills/audio/ableton-live/en/midi-articulation/SKILL.md)** — Turn chords into stepped patterns, fill gaps and place grace notes relative to the grid.
+- **[Quantize, Span and MIDI Time Warp](./skills/audio/ableton-live/en/midi-timing/SKILL.md)** — Move starts toward a grid, reshape note lengths and apply a speed curve inside a selection.
+- **[LFO, Envelope Follower and Shaper mappings](./skills/audio/ableton-live/en/modulators/SKILL.md)** — Drive mapped parameters with a periodic oscillator, tracked audio level or a drawn breakpoint curve.
+- **[Delay compensation and low-latency monitoring](./skills/audio/ableton-live/en/monitoring-latency/SKILL.md)** — Separate playback alignment, monitored input delay and the timing stored in recorded clips.
+- **[Per-note pitch bend, Slide and Pressure](./skills/audio/ableton-live/en/mpe-expression/SKILL.md)** — Edit MPE curves on individual notes and separate continuous expression from attack and release velocity.
+- **[Multiband Dynamics and OTT-style compression](./skills/audio/ableton-live/en/multiband-dynamics/SKILL.md)** — Shape quiet and loud regions independently in each band using Below and Above thresholds.
+- **[Velocity deviation and Chance groups](./skills/audio/ableton-live/en/note-probability/SKILL.md)** — Set per-note velocity ranges and make notes play together or as mutually exclusive choices.
+- **[Parallel Audio Effect Rack chains](./skills/audio/ableton-live/en/parallel-rack/SKILL.md)** — Blend dry and processed branches and crossfade their outputs with the Chain Selector.
+- **[Piano roll grid and scale-aware editing](./skills/audio/ableton-live/en/piano-roll/SKILL.md)** — Adjust grid resolution, limit visible pitches and fit selected notes to the clip scale.
+- **[Macro ranges, variations and randomization](./skills/audio/ableton-live/en/rack-macros/SKILL.md)** — Map several controls to one knob, reverse selected responses and recall or randomize snapshots.
+- **[Instrument and MIDI Effect Rack zones](./skills/audio/ableton-live/en/rack-zones/SKILL.md)** — Layer parallel chains or split note, velocity and selector ranges with independent fade edges.
+- **[Recombine properties and Strum timing](./skills/audio/ableton-live/en/recombine-strum/SKILL.md)** — Permute one note property or stagger chord attacks by pitch with a controllable curve.
+- **[Key and MIDI mapping ranges](./skills/audio/ableton-live/en/remote-mapping/SKILL.md)** — Assign keys, notes and continuous controllers and invert individual parameter ranges.
+- **[Resampling the Main output](./skills/audio/ableton-live/en/resampling/SKILL.md)** — Record the current mix internally or isolate one track at a specific routing point.
+- **[Return tracks, Pre/Post and Sends Only](./skills/audio/ableton-live/en/return-sends/SKILL.md)** — Share effects across tracks or build a fader-independent monitor mix using per-return tap settings.
+- **[Rhythm and Seed MIDI generators](./skills/audio/ableton-live/en/rhythm-seed/SKILL.md)** — Build repeating step patterns or random notes constrained by register, density and polyphony.
+- **[Roar shaper routing and modulation](./skills/audio/ableton-live/en/roar/SKILL.md)** — Split drive stages by path, frequency or stereo component and modulate their transfer curves.
+- **[Sampler layers and Simpler conversion](./skills/audio/ableton-live/en/sampler-zones/SKILL.md)** — Map multiple samples by key, velocity and selection position and cycle layers with Round Robin.
+- **[Set templates and default tracks](./skills/audio/ableton-live/en/set-templates/SKILL.md)** — Separate the startup Set, reusable configurations and defaults for newly inserted tracks.
+- **[Shape contours and Stacks chord voicings](./skills/audio/ableton-live/en/shape-stacks/SKILL.md)** — Draw a pitch contour or edit chord types, inversions and offsets within a generated progression.
+- **[Compressor and Glue Compressor sidechain ducking](./skills/audio/ableton-live/en/sidechain/SKILL.md)** — Filter an external detector signal and set the depth and recovery of gain reduction on another track.
+- **[Simpler Classic, 1-Shot and Slice playback](./skills/audio/ableton-live/en/simpler-playback/SKILL.md)** — Choose sustain, release and slice behavior and switch between automatic and manual markers.
+- **[Take lanes and comp selection](./skills/audio/ableton-live/en/take-lanes/SKILL.md)** — Audition recorded passes and promote time ranges into an independent main-lane composite.
+- **[Track I/O, monitor modes and signal taps](./skills/audio/ableton-live/en/track-routing/SKILL.md)** — Choose where audio leaves a source chain and when input replaces clip playback on the receiving track.
+- **[Scala tuning systems and track bypass](./skills/audio/ableton-live/en/tuning-systems/SKILL.md)** — Load microtonal pitch layouts, retune existing MIDI material and calibrate reference frequency.
+- **[Utility gain staging, width and Bass Mono](./skills/audio/ableton-live/en/utility/SKILL.md)** — Control level at a device boundary, isolate sides and collapse only the bass to mono.
+- **[Session launches and Back to Arrangement](./skills/audio/ableton-live/en/views/SKILL.md)** — Switch views, record launches and restore timeline playback on overridden tracks.
+- **[Warp Markers, segment tempo and Lead/Follow](./skills/audio/ableton-live/en/warp-markers/SKILL.md)** — Align downbeats, correct BPM estimates and derive Set tempo from an Arrangement clip.
+- **[Warp algorithms and Beats transient loops](./skills/audio/ableton-live/en/warp-modes/SKILL.md)** — Choose among six stretching modes and control grain tails, pitch coupling and formant preservation.
+
 ### [Audacity](./skills/audio/audacity/en/INDEX.md)
 
 - **[Auto Duck track order and fade timing](./skills/audio/audacity/en/auto-duck/SKILL.md)** — Use an unselected lower track to attenuate selected tracks above it and bridge short pauses.

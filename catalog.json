@@ -195,6 +195,40 @@
       "indexPath": "skills/3d/rhino/INDEX.md"
     },
     {
+      "id": "ableton-live",
+      "name": "Ableton Live",
+      "shortName": "Live",
+      "category": "audio",
+      "aliases": [
+        "Ableton",
+        "Live 12",
+        "Ableton Live 12",
+        "Live Suite",
+        "Ableton Live 编曲"
+      ],
+      "description": {
+        "en": "Launch clips, warp audio, transform MIDI and mix or perform with racks and real-time effects.",
+        "zh-CN": "触发 Clip，调整音频节奏，变换 MIDI，使用机架和实时效果器混音或现场演出。"
+      },
+      "website": "https://www.ableton.com/live/",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "brandColor": "#FF764D",
+      "icon": "skills/audio/ableton-live/icon.svg",
+      "languages": [
+        "en",
+        "zh-CN"
+      ],
+      "skillCounts": {
+        "en": 53,
+        "zh-CN": 53
+      },
+      "uniqueSkillCount": 53,
+      "indexPath": "skills/audio/ableton-live/INDEX.md"
+    },
+    {
       "id": "audacity",
       "name": "Audacity",
       "shortName": "Audacity",
@@ -18169,6 +18203,4057 @@
       "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/zh-CN/viewport-navigation/",
       "assets": [
         "skills/3d/rhino/zh-CN/viewport-navigation/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/en/arrangement-mixer",
+      "slug": "arrangement-mixer",
+      "name": "ableton-live-arrangement-mixer",
+      "title": "Arrangement mixer and track controls",
+      "description": "Set up a bottom mixer independently of the controls beside Arrangement tracks.",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Mixer",
+        "Arrangement Track Controls",
+        "Navigation"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Arrangement View",
+          "url": "https://www.ableton.com/en/live-manual/12/arrangement-view/#the-mixer-in-arrangement-view"
+        },
+        {
+          "title": "Ableton · Live 12 · Mixing",
+          "url": "https://www.ableton.com/en/live-manual/12/mixing/"
+        },
+        {
+          "title": "Ableton · Live 12 · Live Keyboard Shortcuts",
+          "url": "https://www.ableton.com/en/live-manual/12/live-keyboard-shortcuts/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/en/arrangement-mixer/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/en/arrangement-mixer/SKILL.md",
+      "webPath": "skills/audio/ableton-live/en/arrangement-mixer/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/en/arrangement-mixer/",
+      "assets": [
+        "skills/audio/ableton-live/en/arrangement-mixer/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/en/audio-buffer",
+      "slug": "audio-buffer",
+      "name": "ableton-live-audio-buffer",
+      "title": "Audio buffer size, sample rate and CPU load",
+      "description": "Calculate processing time per buffer and distinguish it from round-trip monitoring latency.",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Audio Settings",
+        "Buffer Size",
+        "Sample Rate",
+        "CPU"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · First Steps",
+          "url": "https://www.ableton.com/en/live-manual/12/first-steps/"
+        },
+        {
+          "title": "Ableton · Live 12 · Computer Audio Resources and Strategies",
+          "url": "https://www.ableton.com/en/live-manual/12/computer-audio-resources-and-strategies/"
+        },
+        {
+          "title": "Ableton · Live 12 · Live Keyboard Shortcuts",
+          "url": "https://www.ableton.com/en/live-manual/12/live-keyboard-shortcuts/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/en/audio-buffer/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/en/audio-buffer/SKILL.md",
+      "webPath": "skills/audio/ableton-live/en/audio-buffer/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/en/audio-buffer/",
+      "assets": [
+        "skills/audio/ableton-live/en/audio-buffer/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/en/audio-to-midi",
+      "slug": "audio-to-midi",
+      "name": "ableton-live-audio-to-midi",
+      "title": "Harmony, melody and drum conversion",
+      "description": "Choose a detection model, refine note onsets and distinguish transcription from slicing.",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Audio to MIDI",
+        "Harmony",
+        "Melody",
+        "Drums"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Converting Audio to MIDI",
+          "url": "https://www.ableton.com/en/live-manual/12/converting-audio-to-midi/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/en/audio-to-midi/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/en/audio-to-midi/SKILL.md",
+      "webPath": "skills/audio/ableton-live/en/audio-to-midi/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/en/audio-to-midi/",
+      "assets": [
+        "skills/audio/ableton-live/en/audio-to-midi/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/en/auto-filter",
+      "slug": "auto-filter",
+      "name": "ableton-live-auto-filter",
+      "title": "Auto Filter cutoff modulation",
+      "description": "Combine resonant filtering, stereo LFO movement and level-driven envelope sweeps.",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Auto Filter",
+        "LFO",
+        "Envelope"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Live Audio Effect Reference",
+          "url": "https://www.ableton.com/en/live-manual/12/live-audio-effect-reference/#auto-filter"
+        }
+      ],
+      "path": "skills/audio/ableton-live/en/auto-filter/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/en/auto-filter/SKILL.md",
+      "webPath": "skills/audio/ableton-live/en/auto-filter/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/en/auto-filter/",
+      "assets": [
+        "skills/audio/ableton-live/en/auto-filter/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/en/automation",
+      "slug": "automation",
+      "name": "ableton-live-automation",
+      "title": "Arrangement automation and envelope locks",
+      "description": "Record parameter moves, bend breakpoint segments, insert shapes and restore overridden automation.",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Automation Mode",
+        "Breakpoints",
+        "Lock Envelopes"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Automation",
+          "url": "https://www.ableton.com/en/live-manual/12/automation/"
+        },
+        {
+          "title": "Ableton · Live 12 · Live Keyboard Shortcuts",
+          "url": "https://www.ableton.com/en/live-manual/12/live-keyboard-shortcuts/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/en/automation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/en/automation/SKILL.md",
+      "webPath": "skills/audio/ableton-live/en/automation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/en/automation/",
+      "assets": [
+        "skills/audio/ableton-live/en/automation/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/en/browser-search",
+      "slug": "browser-search",
+      "name": "ableton-live-browser-search",
+      "title": "Browser filters, tags and Similarity Search",
+      "description": "Combine text and tag filters, save result sets and rank sounds against a reference.",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Browser",
+        "Tags",
+        "Similarity Search"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Working with the Browser",
+          "url": "https://www.ableton.com/en/live-manual/12/working-with-the-browser/#filters-and-tags"
+        },
+        {
+          "title": "Ableton · Live 12 · Live Concepts",
+          "url": "https://www.ableton.com/en/live-manual/12/live-concepts/#sound-similarity"
+        },
+        {
+          "title": "Ableton · Live 12 · Live Keyboard Shortcuts",
+          "url": "https://www.ableton.com/en/live-manual/12/live-keyboard-shortcuts/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/en/browser-search/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/en/browser-search/SKILL.md",
+      "webPath": "skills/audio/ableton-live/en/browser-search/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/en/browser-search/",
+      "assets": [
+        "skills/audio/ableton-live/en/browser-search/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/en/capture-midi",
+      "slug": "capture-midi",
+      "name": "ableton-live-capture-midi",
+      "title": "Capture MIDI and overdub modes",
+      "description": "Recover monitored playing, infer an initial tempo and layer notes over a running clip.",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Capture MIDI",
+        "Overdub",
+        "Session Record"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Recording New Clips",
+          "url": "https://www.ableton.com/en/live-manual/12/recording-new-clips/#capturing-midi"
+        },
+        {
+          "title": "Ableton · Live 12 · Live Keyboard Shortcuts",
+          "url": "https://www.ableton.com/en/live-manual/12/live-keyboard-shortcuts/"
+        },
+        {
+          "title": "Ableton · Live 12.4 release notes",
+          "url": "https://www.ableton.com/en/release-notes/live-12/#live-124"
+        }
+      ],
+      "path": "skills/audio/ableton-live/en/capture-midi/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/en/capture-midi/SKILL.md",
+      "webPath": "skills/audio/ableton-live/en/capture-midi/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/en/capture-midi/",
+      "assets": [
+        "skills/audio/ableton-live/en/capture-midi/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/en/clip-envelopes",
+      "slug": "clip-envelopes",
+      "name": "ableton-live-clip-envelopes",
+      "title": "Clip modulation and unlinked envelopes",
+      "description": "Combine relative modulation with absolute automation and give envelopes independent loop lengths.",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Clip Envelopes",
+        "Modulation",
+        "Unlinked"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Clip Envelopes",
+          "url": "https://www.ableton.com/en/live-manual/12/clip-envelopes/"
+        },
+        {
+          "title": "Ableton · Live 12 · Automation",
+          "url": "https://www.ableton.com/en/live-manual/12/automation/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/en/clip-envelopes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/en/clip-envelopes/SKILL.md",
+      "webPath": "skills/audio/ableton-live/en/clip-envelopes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/en/clip-envelopes/",
+      "assets": [
+        "skills/audio/ableton-live/en/clip-envelopes/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/en/clip-fades",
+      "slug": "clip-fades",
+      "name": "ableton-live-clip-fades",
+      "title": "Arrangement fades and crossfades",
+      "description": "Set fade endpoints, bend gain curves and overlap adjacent audio clips across an edit.",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Fades",
+        "Crossfades",
+        "Arrangement"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Arrangement View",
+          "url": "https://www.ableton.com/en/live-manual/12/arrangement-view/#audio-clip-fades-and-crossfades"
+        },
+        {
+          "title": "Ableton · Live 12 · Live Keyboard Shortcuts",
+          "url": "https://www.ableton.com/en/live-manual/12/live-keyboard-shortcuts/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/en/clip-fades/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/en/clip-fades/SKILL.md",
+      "webPath": "skills/audio/ableton-live/en/clip-fades/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/en/clip-fades/",
+      "assets": [
+        "skills/audio/ableton-live/en/clip-fades/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/en/clip-launch",
+      "slug": "clip-launch",
+      "name": "ableton-live-clip-launch",
+      "title": "Clip launch modes, quantization and Legato",
+      "description": "Control press and release behavior, retrigger intervals and playback position at clip changes.",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Launch Modes",
+        "Legato",
+        "Quantization"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Launching Clips",
+          "url": "https://www.ableton.com/en/live-manual/12/launching-clips/"
+        },
+        {
+          "title": "Ableton · Live 12 · Live Keyboard Shortcuts",
+          "url": "https://www.ableton.com/en/live-manual/12/live-keyboard-shortcuts/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/en/clip-launch/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/en/clip-launch/SKILL.md",
+      "webPath": "skills/audio/ableton-live/en/clip-launch/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/en/clip-launch/",
+      "assets": [
+        "skills/audio/ableton-live/en/clip-launch/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/en/collect-files",
+      "slug": "collect-files",
+      "name": "ableton-live-collect-files",
+      "title": "Collect All and Save with missing file repair",
+      "description": "Inspect Set references, relink missing media and copy external assets into a portable project.",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Collect All and Save",
+        "Manage Files",
+        "Missing Files"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Managing Files and Sets",
+          "url": "https://www.ableton.com/en/live-manual/12/managing-files-and-sets/#collecting-external-files"
+        },
+        {
+          "title": "Ableton · Live 12 · Computer Audio Resources and Strategies",
+          "url": "https://www.ableton.com/en/live-manual/12/computer-audio-resources-and-strategies/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/en/collect-files/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/en/collect-files/SKILL.md",
+      "webPath": "skills/audio/ableton-live/en/collect-files/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/en/collect-files/",
+      "assets": [
+        "skills/audio/ableton-live/en/collect-files/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/en/consolidate-crop",
+      "slug": "consolidate-crop",
+      "name": "ableton-live-consolidate-crop",
+      "title": "Consolidate and Crop Clip Sample",
+      "description": "Render a timeline selection per track or shorten the sample referenced by a single clip.",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Consolidate",
+        "Crop Clip Sample",
+        "Sample Editor"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Arrangement View",
+          "url": "https://www.ableton.com/en/live-manual/12/arrangement-view/"
+        },
+        {
+          "title": "Ableton · Live 12 · Clip View",
+          "url": "https://www.ableton.com/en/live-manual/12/clip-view/#cropping-clips"
+        }
+      ],
+      "path": "skills/audio/ableton-live/en/consolidate-crop/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/en/consolidate-crop/SKILL.md",
+      "webPath": "skills/audio/ableton-live/en/consolidate-crop/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/en/consolidate-crop/",
+      "assets": [
+        "skills/audio/ableton-live/en/consolidate-crop/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/en/delay",
+      "slug": "delay",
+      "name": "ableton-live-delay",
+      "title": "Delay time changes and stereo feedback",
+      "description": "Set synced repeats, alternate channels and choose how delay-time movements affect pitch.",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Delay",
+        "Feedback",
+        "Ping Pong"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Live Audio Effect Reference",
+          "url": "https://www.ableton.com/en/live-manual/12/live-audio-effect-reference/#delay"
+        }
+      ],
+      "path": "skills/audio/ableton-live/en/delay/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/en/delay/SKILL.md",
+      "webPath": "skills/audio/ableton-live/en/delay/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/en/delay/",
+      "assets": [
+        "skills/audio/ableton-live/en/delay/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/en/drum-routing",
+      "slug": "drum-routing",
+      "name": "ableton-live-drum-routing",
+      "title": "Drum Rack pad routing, choke and returns",
+      "description": "Map incoming notes to chains, enforce mutual exclusion and extract chains with or without MIDI.",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Drum Rack",
+        "Choke",
+        "Return Chains",
+        "Extract Chains"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Instrument, Drum and Effect Racks",
+          "url": "https://www.ableton.com/en/live-manual/12/instrument-drum-and-effect-racks/#drum-racks"
+        }
+      ],
+      "path": "skills/audio/ableton-live/en/drum-routing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/en/drum-routing/SKILL.md",
+      "webPath": "skills/audio/ableton-live/en/drum-routing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/en/drum-routing/",
+      "assets": [
+        "skills/audio/ableton-live/en/drum-routing/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/en/eq-eight",
+      "slug": "eq-eight",
+      "name": "ableton-live-eq-eight",
+      "title": "EQ Eight stereo modes and band audition",
+      "description": "Edit paired or independent curves, isolate a band and scale all gain-based filters.",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "EQ Eight",
+        "Mid/Side",
+        "Audition"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Live Audio Effect Reference",
+          "url": "https://www.ableton.com/en/live-manual/12/live-audio-effect-reference/#eq-eight"
+        }
+      ],
+      "path": "skills/audio/ableton-live/en/eq-eight/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/en/eq-eight/SKILL.md",
+      "webPath": "skills/audio/ableton-live/en/eq-eight/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/en/eq-eight/",
+      "assets": [
+        "skills/audio/ableton-live/en/eq-eight/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/en/export-format",
+      "slug": "export-format",
+      "name": "ableton-live-export-format",
+      "title": "PCM export, normalization and dither",
+      "description": "Select delivery precision, avoid repeated dithering and control analysis sidecars and MP3 output.",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "PCM",
+        "Dither",
+        "Normalize",
+        "Bit Depth"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Managing Files and Sets",
+          "url": "https://www.ableton.com/en/live-manual/12/managing-files-and-sets/#exporting-audio-and-video"
+        },
+        {
+          "title": "Ableton · Live 12 · Live Keyboard Shortcuts",
+          "url": "https://www.ableton.com/en/live-manual/12/live-keyboard-shortcuts/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/en/export-format/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/en/export-format/SKILL.md",
+      "webPath": "skills/audio/ableton-live/en/export-format/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/en/export-format/",
+      "assets": [
+        "skills/audio/ableton-live/en/export-format/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/en/export-stems",
+      "slug": "export-stems",
+      "name": "ableton-live-export-stems",
+      "title": "Export Audio/Video and aligned stems",
+      "description": "Choose Main, individual or selected post-fader outputs and control shared processing in stem renders.",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Export Audio/Video",
+        "Stems",
+        "Rendered Track"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Managing Files and Sets",
+          "url": "https://www.ableton.com/en/live-manual/12/managing-files-and-sets/#exporting-audio-and-video"
+        },
+        {
+          "title": "Ableton · Live 12 · Session View",
+          "url": "https://www.ableton.com/en/live-manual/12/session-view/"
+        },
+        {
+          "title": "Ableton · Live 12 · Live Keyboard Shortcuts",
+          "url": "https://www.ableton.com/en/live-manual/12/live-keyboard-shortcuts/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/en/export-stems/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/en/export-stems/SKILL.md",
+      "webPath": "skills/audio/ableton-live/en/export-stems/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/en/export-stems/",
+      "assets": [
+        "skills/audio/ableton-live/en/export-stems/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/en/follow-actions",
+      "slug": "follow-actions",
+      "name": "ableton-live-follow-actions",
+      "title": "Follow Actions for clips and scenes",
+      "description": "Set group boundaries, schedule transitions by loop or elapsed time and weight two actions.",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Follow Actions",
+        "Scenes",
+        "Probability"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Launching Clips",
+          "url": "https://www.ableton.com/en/live-manual/12/launching-clips/#follow-actions"
+        }
+      ],
+      "path": "skills/audio/ableton-live/en/follow-actions/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/en/follow-actions/SKILL.md",
+      "webPath": "skills/audio/ableton-live/en/follow-actions/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/en/follow-actions/",
+      "assets": [
+        "skills/audio/ableton-live/en/follow-actions/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/en/freeze-bounce",
+      "slug": "freeze-bounce",
+      "name": "ableton-live-freeze-bounce",
+      "title": "Freeze, Flatten and Bounce Track in Place",
+      "description": "Reduce CPU load reversibly or commit device processing to audio using the appropriate Live 12 command.",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Freeze Track",
+        "Flatten",
+        "Bounce Track in Place"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Computer Audio Resources and Strategies",
+          "url": "https://www.ableton.com/en/live-manual/12/computer-audio-resources-and-strategies/#track-freeze"
+        },
+        {
+          "title": "Ableton · Live 12 · Bounce to Audio",
+          "url": "https://www.ableton.com/en/live-manual/12/bounce-to-audio/"
+        },
+        {
+          "title": "Ableton · Live 12 · Live Keyboard Shortcuts",
+          "url": "https://www.ableton.com/en/live-manual/12/live-keyboard-shortcuts/"
+        },
+        {
+          "title": "Ableton · Live 12.2 release notes",
+          "url": "https://www.ableton.com/en/release-notes/live-12/#live-122"
+        }
+      ],
+      "path": "skills/audio/ableton-live/en/freeze-bounce/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/en/freeze-bounce/SKILL.md",
+      "webPath": "skills/audio/ableton-live/en/freeze-bounce/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/en/freeze-bounce/",
+      "assets": [
+        "skills/audio/ableton-live/en/freeze-bounce/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/en/groove-pool",
+      "slug": "groove-pool",
+      "name": "ableton-live-groove-pool",
+      "title": "Groove Pool timing and Commit Groove",
+      "description": "Balance straight quantization, timing offsets and velocity before writing groove changes to a clip.",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Groove Pool",
+        "Timing",
+        "Commit Groove"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Using Grooves",
+          "url": "https://www.ableton.com/en/live-manual/12/using-grooves/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/en/groove-pool/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/en/groove-pool/SKILL.md",
+      "webPath": "skills/audio/ableton-live/en/groove-pool/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/en/groove-pool/",
+      "assets": [
+        "skills/audio/ableton-live/en/groove-pool/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/en/group-tracks",
+      "slug": "group-tracks",
+      "name": "ableton-live-group-tracks",
+      "title": "Nested groups and submix routing",
+      "description": "Build group buses, preserve custom outputs and distinguish folded membership from the audio path.",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Group Tracks",
+        "Submix",
+        "Audio To"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Mixing",
+          "url": "https://www.ableton.com/en/live-manual/12/mixing/#group-tracks"
+        },
+        {
+          "title": "Ableton · Live 12 · Live Keyboard Shortcuts",
+          "url": "https://www.ableton.com/en/live-manual/12/live-keyboard-shortcuts/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/en/group-tracks/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/en/group-tracks/SKILL.md",
+      "webPath": "skills/audio/ableton-live/en/group-tracks/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/en/group-tracks/",
+      "assets": [
+        "skills/audio/ableton-live/en/group-tracks/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/en/hybrid-reverb",
+      "slug": "hybrid-reverb",
+      "name": "ableton-live-hybrid-reverb",
+      "title": "Hybrid Reverb engine routing",
+      "description": "Route convolution and algorithmic reverb in series or parallel and distinguish Blend from Dry/Wet.",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Hybrid Reverb",
+        "Convolution",
+        "Algorithm"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Live Audio Effect Reference",
+          "url": "https://www.ableton.com/en/live-manual/12/live-audio-effect-reference/#hybrid-reverb"
+        }
+      ],
+      "path": "skills/audio/ableton-live/en/hybrid-reverb/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/en/hybrid-reverb/SKILL.md",
+      "webPath": "skills/audio/ableton-live/en/hybrid-reverb/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/en/hybrid-reverb/",
+      "assets": [
+        "skills/audio/ableton-live/en/hybrid-reverb/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/en/limiter",
+      "slug": "limiter",
+      "name": "ableton-live-limiter",
+      "title": "Limiter ceiling, Maximize and channel linking",
+      "description": "Set peak handling, link gain reduction across channels and balance lookahead against latency.",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Limiter",
+        "True Peak",
+        "Maximize"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Live Audio Effect Reference",
+          "url": "https://www.ableton.com/en/live-manual/12/live-audio-effect-reference/#limiter"
+        }
+      ],
+      "path": "skills/audio/ableton-live/en/limiter/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/en/limiter/SKILL.md",
+      "webPath": "skills/audio/ableton-live/en/limiter/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/en/limiter/",
+      "assets": [
+        "skills/audio/ableton-live/en/limiter/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/en/linked-editing",
+      "slug": "linked-editing",
+      "name": "ableton-live-linked-editing",
+      "title": "Linked-track edits for multi-mic recordings",
+      "description": "Propagate cuts, take selections and fades across aligned tracks without summing their audio.",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Link Tracks",
+        "Comping",
+        "Phase"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Arrangement View",
+          "url": "https://www.ableton.com/en/live-manual/12/arrangement-view/#linked-track-editing"
+        },
+        {
+          "title": "Ableton · Live 12 · Comping",
+          "url": "https://www.ableton.com/en/live-manual/12/comping/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/en/linked-editing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/en/linked-editing/SKILL.md",
+      "webPath": "skills/audio/ableton-live/en/linked-editing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/en/linked-editing/",
+      "assets": [
+        "skills/audio/ableton-live/en/linked-editing/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/en/midi-articulation",
+      "slug": "midi-articulation",
+      "name": "ableton-live-midi-articulation",
+      "title": "Arpeggiate, Connect and Ornament",
+      "description": "Turn chords into stepped patterns, fill gaps and place grace notes relative to the grid.",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Transform",
+        "Arpeggiate",
+        "Connect",
+        "Ornament"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · MIDI Tools",
+          "url": "https://www.ableton.com/en/live-manual/12/midi-tools/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/en/midi-articulation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/en/midi-articulation/SKILL.md",
+      "webPath": "skills/audio/ableton-live/en/midi-articulation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/en/midi-articulation/",
+      "assets": [
+        "skills/audio/ableton-live/en/midi-articulation/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/en/midi-timing",
+      "slug": "midi-timing",
+      "name": "ableton-live-midi-timing",
+      "title": "Quantize, Span and MIDI Time Warp",
+      "description": "Move starts toward a grid, reshape note lengths and apply a speed curve inside a selection.",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Transform",
+        "Quantize",
+        "Span",
+        "Time Warp"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · MIDI Tools",
+          "url": "https://www.ableton.com/en/live-manual/12/midi-tools/"
+        },
+        {
+          "title": "Ableton · Live 12 · Live Keyboard Shortcuts",
+          "url": "https://www.ableton.com/en/live-manual/12/live-keyboard-shortcuts/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/en/midi-timing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/en/midi-timing/SKILL.md",
+      "webPath": "skills/audio/ableton-live/en/midi-timing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/en/midi-timing/",
+      "assets": [
+        "skills/audio/ableton-live/en/midi-timing/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/en/modulators",
+      "slug": "modulators",
+      "name": "ableton-live-modulators",
+      "title": "LFO, Envelope Follower and Shaper mappings",
+      "description": "Drive mapped parameters with a periodic oscillator, tracked audio level or a drawn breakpoint curve.",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Max for Live",
+        "LFO",
+        "Envelope Follower",
+        "Shaper"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Max for Live Devices",
+          "url": "https://www.ableton.com/en/live-manual/12/max-for-live-devices/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/en/modulators/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/en/modulators/SKILL.md",
+      "webPath": "skills/audio/ableton-live/en/modulators/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/en/modulators/",
+      "assets": [
+        "skills/audio/ableton-live/en/modulators/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/en/monitoring-latency",
+      "slug": "monitoring-latency",
+      "name": "ableton-live-monitoring-latency",
+      "title": "Delay compensation and low-latency monitoring",
+      "description": "Separate playback alignment, monitored input delay and the timing stored in recorded clips.",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Delay Compensation",
+        "Reduced Latency",
+        "Keep Latency"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Working with Instruments and Effects",
+          "url": "https://www.ableton.com/en/live-manual/12/working-with-instruments-and-effects/#device-delay-compensation"
+        },
+        {
+          "title": "Ableton · Live 12 · Routing and I/O",
+          "url": "https://www.ableton.com/en/live-manual/12/routing-and-i-o/"
+        },
+        {
+          "title": "Ableton · Live 12 · Mixing",
+          "url": "https://www.ableton.com/en/live-manual/12/mixing/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/en/monitoring-latency/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/en/monitoring-latency/SKILL.md",
+      "webPath": "skills/audio/ableton-live/en/monitoring-latency/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/en/monitoring-latency/",
+      "assets": [
+        "skills/audio/ableton-live/en/monitoring-latency/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/en/mpe-expression",
+      "slug": "mpe-expression",
+      "name": "ableton-live-mpe-expression",
+      "title": "Per-note pitch bend, Slide and Pressure",
+      "description": "Edit MPE curves on individual notes and separate continuous expression from attack and release velocity.",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "MPE",
+        "Pitch Bend",
+        "Slide",
+        "Pressure"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Editing MPE",
+          "url": "https://www.ableton.com/en/live-manual/12/editing-mpe/"
+        },
+        {
+          "title": "Ableton · Live 12 · MIDI Tools",
+          "url": "https://www.ableton.com/en/live-manual/12/midi-tools/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/en/mpe-expression/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/en/mpe-expression/SKILL.md",
+      "webPath": "skills/audio/ableton-live/en/mpe-expression/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/en/mpe-expression/",
+      "assets": [
+        "skills/audio/ableton-live/en/mpe-expression/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/en/multiband-dynamics",
+      "slug": "multiband-dynamics",
+      "name": "ableton-live-multiband-dynamics",
+      "title": "Multiband Dynamics and OTT-style compression",
+      "description": "Shape quiet and loud regions independently in each band using Below and Above thresholds.",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Multiband Dynamics",
+        "OTT",
+        "Upward Compression"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Live Audio Effect Reference",
+          "url": "https://www.ableton.com/en/live-manual/12/live-audio-effect-reference/#multiband-dynamics"
+        }
+      ],
+      "path": "skills/audio/ableton-live/en/multiband-dynamics/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/en/multiband-dynamics/SKILL.md",
+      "webPath": "skills/audio/ableton-live/en/multiband-dynamics/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/en/multiband-dynamics/",
+      "assets": [
+        "skills/audio/ableton-live/en/multiband-dynamics/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/en/note-probability",
+      "slug": "note-probability",
+      "name": "ableton-live-note-probability",
+      "title": "Velocity deviation and Chance groups",
+      "description": "Set per-note velocity ranges and make notes play together or as mutually exclusive choices.",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Velocity Deviation",
+        "Chance",
+        "Play One"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Editing MIDI",
+          "url": "https://www.ableton.com/en/live-manual/12/editing-midi/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/en/note-probability/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/en/note-probability/SKILL.md",
+      "webPath": "skills/audio/ableton-live/en/note-probability/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/en/note-probability/",
+      "assets": [
+        "skills/audio/ableton-live/en/note-probability/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/en/parallel-rack",
+      "slug": "parallel-rack",
+      "name": "ableton-live-parallel-rack",
+      "title": "Parallel Audio Effect Rack chains",
+      "description": "Blend dry and processed branches and crossfade their outputs with the Chain Selector.",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Audio Effect Rack",
+        "Parallel Processing",
+        "Chain Selector"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Instrument, Drum and Effect Racks",
+          "url": "https://www.ableton.com/en/live-manual/12/instrument-drum-and-effect-racks/"
+        },
+        {
+          "title": "Ableton · Live 12 · Live Keyboard Shortcuts",
+          "url": "https://www.ableton.com/en/live-manual/12/live-keyboard-shortcuts/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/en/parallel-rack/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/en/parallel-rack/SKILL.md",
+      "webPath": "skills/audio/ableton-live/en/parallel-rack/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/en/parallel-rack/",
+      "assets": [
+        "skills/audio/ableton-live/en/parallel-rack/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/en/piano-roll",
+      "slug": "piano-roll",
+      "name": "ableton-live-piano-roll",
+      "title": "Piano roll grid and scale-aware editing",
+      "description": "Adjust grid resolution, limit visible pitches and fit selected notes to the clip scale.",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Piano Roll",
+        "Fold to Scale",
+        "Fit to Scale"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Editing MIDI",
+          "url": "https://www.ableton.com/en/live-manual/12/editing-midi/#folding-and-scales"
+        },
+        {
+          "title": "Ableton · Live 12 · Live Keyboard Shortcuts",
+          "url": "https://www.ableton.com/en/live-manual/12/live-keyboard-shortcuts/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/en/piano-roll/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/en/piano-roll/SKILL.md",
+      "webPath": "skills/audio/ableton-live/en/piano-roll/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/en/piano-roll/",
+      "assets": [
+        "skills/audio/ableton-live/en/piano-roll/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/en/rack-macros",
+      "slug": "rack-macros",
+      "name": "ableton-live-rack-macros",
+      "title": "Macro ranges, variations and randomization",
+      "description": "Map several controls to one knob, reverse selected responses and recall or randomize snapshots.",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Macro Controls",
+        "Macro Variations",
+        "Randomization"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Instrument, Drum and Effect Racks",
+          "url": "https://www.ableton.com/en/live-manual/12/instrument-drum-and-effect-racks/#using-the-macro-controls"
+        }
+      ],
+      "path": "skills/audio/ableton-live/en/rack-macros/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/en/rack-macros/SKILL.md",
+      "webPath": "skills/audio/ableton-live/en/rack-macros/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/en/rack-macros/",
+      "assets": [
+        "skills/audio/ableton-live/en/rack-macros/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/en/rack-zones",
+      "slug": "rack-zones",
+      "name": "ableton-live-rack-zones",
+      "title": "Instrument and MIDI Effect Rack zones",
+      "description": "Layer parallel chains or split note, velocity and selector ranges with independent fade edges.",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Instrument Rack",
+        "MIDI Effect Rack",
+        "Chain Selector"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Instrument, Drum and Effect Racks",
+          "url": "https://www.ableton.com/en/live-manual/12/instrument-drum-and-effect-racks/#zones"
+        },
+        {
+          "title": "Ableton · Live 12 · Live Keyboard Shortcuts",
+          "url": "https://www.ableton.com/en/live-manual/12/live-keyboard-shortcuts/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/en/rack-zones/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/en/rack-zones/SKILL.md",
+      "webPath": "skills/audio/ableton-live/en/rack-zones/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/en/rack-zones/",
+      "assets": [
+        "skills/audio/ableton-live/en/rack-zones/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/en/recombine-strum",
+      "slug": "recombine-strum",
+      "name": "ableton-live-recombine-strum",
+      "title": "Recombine properties and Strum timing",
+      "description": "Permute one note property or stagger chord attacks by pitch with a controllable curve.",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Transform",
+        "Recombine",
+        "Strum"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · MIDI Tools",
+          "url": "https://www.ableton.com/en/live-manual/12/midi-tools/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/en/recombine-strum/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/en/recombine-strum/SKILL.md",
+      "webPath": "skills/audio/ableton-live/en/recombine-strum/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/en/recombine-strum/",
+      "assets": [
+        "skills/audio/ableton-live/en/recombine-strum/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/en/remote-mapping",
+      "slug": "remote-mapping",
+      "name": "ableton-live-remote-mapping",
+      "title": "Key and MIDI mapping ranges",
+      "description": "Assign keys, notes and continuous controllers and invert individual parameter ranges.",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Key Map Mode",
+        "MIDI Map Mode",
+        "Mapping Browser"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · MIDI and Key Remote Control",
+          "url": "https://www.ableton.com/en/live-manual/12/midi-and-key-remote-control/"
+        },
+        {
+          "title": "Ableton · Live 12 · Live Keyboard Shortcuts",
+          "url": "https://www.ableton.com/en/live-manual/12/live-keyboard-shortcuts/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/en/remote-mapping/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/en/remote-mapping/SKILL.md",
+      "webPath": "skills/audio/ableton-live/en/remote-mapping/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/en/remote-mapping/",
+      "assets": [
+        "skills/audio/ableton-live/en/remote-mapping/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/en/resampling",
+      "slug": "resampling",
+      "name": "ableton-live-resampling",
+      "title": "Resampling the Main output",
+      "description": "Record the current mix internally or isolate one track at a specific routing point.",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Resampling",
+        "Main",
+        "Audio From"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Routing and I/O",
+          "url": "https://www.ableton.com/en/live-manual/12/routing-and-i-o/#resampling"
+        },
+        {
+          "title": "Ableton · Live 12 · Recording New Clips",
+          "url": "https://www.ableton.com/en/live-manual/12/recording-new-clips/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/en/resampling/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/en/resampling/SKILL.md",
+      "webPath": "skills/audio/ableton-live/en/resampling/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/en/resampling/",
+      "assets": [
+        "skills/audio/ableton-live/en/resampling/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/en/return-sends",
+      "slug": "return-sends",
+      "name": "ableton-live-return-sends",
+      "title": "Return tracks, Pre/Post and Sends Only",
+      "description": "Share effects across tracks or build a fader-independent monitor mix using per-return tap settings.",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Return Tracks",
+        "Pre/Post",
+        "Sends Only"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Mixing",
+          "url": "https://www.ableton.com/en/live-manual/12/mixing/#return-tracks-and-the-main-track"
+        },
+        {
+          "title": "Ableton · Live 12 · Routing and I/O",
+          "url": "https://www.ableton.com/en/live-manual/12/routing-and-i-o/"
+        },
+        {
+          "title": "Ableton · Live 12 · Live Keyboard Shortcuts",
+          "url": "https://www.ableton.com/en/live-manual/12/live-keyboard-shortcuts/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/en/return-sends/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/en/return-sends/SKILL.md",
+      "webPath": "skills/audio/ableton-live/en/return-sends/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/en/return-sends/",
+      "assets": [
+        "skills/audio/ableton-live/en/return-sends/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/en/rhythm-seed",
+      "slug": "rhythm-seed",
+      "name": "ableton-live-rhythm-seed",
+      "title": "Rhythm and Seed MIDI generators",
+      "description": "Build repeating step patterns or random notes constrained by register, density and polyphony.",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Generate",
+        "Rhythm",
+        "Seed"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · MIDI Tools",
+          "url": "https://www.ableton.com/en/live-manual/12/midi-tools/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/en/rhythm-seed/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/en/rhythm-seed/SKILL.md",
+      "webPath": "skills/audio/ableton-live/en/rhythm-seed/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/en/rhythm-seed/",
+      "assets": [
+        "skills/audio/ableton-live/en/rhythm-seed/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/en/roar",
+      "slug": "roar",
+      "name": "ableton-live-roar",
+      "title": "Roar shaper routing and modulation",
+      "description": "Split drive stages by path, frequency or stereo component and modulate their transfer curves.",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Roar",
+        "Shaper",
+        "Routing"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Live Audio Effect Reference",
+          "url": "https://www.ableton.com/en/live-manual/12/live-audio-effect-reference/#roar"
+        }
+      ],
+      "path": "skills/audio/ableton-live/en/roar/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/en/roar/SKILL.md",
+      "webPath": "skills/audio/ableton-live/en/roar/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/en/roar/",
+      "assets": [
+        "skills/audio/ableton-live/en/roar/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/en/sampler-zones",
+      "slug": "sampler-zones",
+      "name": "ableton-live-sampler-zones",
+      "title": "Sampler layers and Simpler conversion",
+      "description": "Map multiple samples by key, velocity and selection position and cycle layers with Round Robin.",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Sampler",
+        "Zones",
+        "Round Robin",
+        "Simpler"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Live Instrument Reference",
+          "url": "https://www.ableton.com/en/live-manual/12/live-instrument-reference/#sampler"
+        }
+      ],
+      "path": "skills/audio/ableton-live/en/sampler-zones/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/en/sampler-zones/SKILL.md",
+      "webPath": "skills/audio/ableton-live/en/sampler-zones/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/en/sampler-zones/",
+      "assets": [
+        "skills/audio/ableton-live/en/sampler-zones/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/en/set-templates",
+      "slug": "set-templates",
+      "name": "ableton-live-set-templates",
+      "title": "Set templates and default tracks",
+      "description": "Separate the startup Set, reusable configurations and defaults for newly inserted tracks.",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Templates",
+        "Default Set",
+        "Track Defaults"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Managing Files and Sets",
+          "url": "https://www.ableton.com/en/live-manual/12/managing-files-and-sets/"
+        },
+        {
+          "title": "Ableton · Live 12 · Working with Instruments and Effects",
+          "url": "https://www.ableton.com/en/live-manual/12/working-with-instruments-and-effects/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/en/set-templates/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/en/set-templates/SKILL.md",
+      "webPath": "skills/audio/ableton-live/en/set-templates/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/en/set-templates/",
+      "assets": [
+        "skills/audio/ableton-live/en/set-templates/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/en/shape-stacks",
+      "slug": "shape-stacks",
+      "name": "ableton-live-shape-stacks",
+      "title": "Shape contours and Stacks chord voicings",
+      "description": "Draw a pitch contour or edit chord types, inversions and offsets within a generated progression.",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Generate",
+        "Shape",
+        "Stacks"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · MIDI Tools",
+          "url": "https://www.ableton.com/en/live-manual/12/midi-tools/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/en/shape-stacks/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/en/shape-stacks/SKILL.md",
+      "webPath": "skills/audio/ableton-live/en/shape-stacks/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/en/shape-stacks/",
+      "assets": [
+        "skills/audio/ableton-live/en/shape-stacks/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/en/sidechain",
+      "slug": "sidechain",
+      "name": "ableton-live-sidechain",
+      "title": "Compressor and Glue Compressor sidechain ducking",
+      "description": "Filter an external detector signal and set the depth and recovery of gain reduction on another track.",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Compressor",
+        "Glue Compressor",
+        "Sidechain EQ"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Live Audio Effect Reference",
+          "url": "https://www.ableton.com/en/live-manual/12/live-audio-effect-reference/"
+        },
+        {
+          "title": "Ableton · Live 12 · Routing and I/O",
+          "url": "https://www.ableton.com/en/live-manual/12/routing-and-i-o/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/en/sidechain/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/en/sidechain/SKILL.md",
+      "webPath": "skills/audio/ableton-live/en/sidechain/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/en/sidechain/",
+      "assets": [
+        "skills/audio/ableton-live/en/sidechain/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/en/simpler-playback",
+      "slug": "simpler-playback",
+      "name": "ableton-live-simpler-playback",
+      "title": "Simpler Classic, 1-Shot and Slice playback",
+      "description": "Choose sustain, release and slice behavior and switch between automatic and manual markers.",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Simpler",
+        "Classic",
+        "One-Shot",
+        "Slice"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Live Instrument Reference",
+          "url": "https://www.ableton.com/en/live-manual/12/live-instrument-reference/#simpler"
+        }
+      ],
+      "path": "skills/audio/ableton-live/en/simpler-playback/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/en/simpler-playback/SKILL.md",
+      "webPath": "skills/audio/ableton-live/en/simpler-playback/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/en/simpler-playback/",
+      "assets": [
+        "skills/audio/ableton-live/en/simpler-playback/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/en/take-lanes",
+      "slug": "take-lanes",
+      "name": "ableton-live-take-lanes",
+      "title": "Take lanes and comp selection",
+      "description": "Audition recorded passes and promote time ranges into an independent main-lane composite.",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Comping",
+        "Take Lanes",
+        "Draw Mode"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Comping",
+          "url": "https://www.ableton.com/en/live-manual/12/comping/"
+        },
+        {
+          "title": "Ableton · Live 12 · Live Keyboard Shortcuts",
+          "url": "https://www.ableton.com/en/live-manual/12/live-keyboard-shortcuts/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/en/take-lanes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/en/take-lanes/SKILL.md",
+      "webPath": "skills/audio/ableton-live/en/take-lanes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/en/take-lanes/",
+      "assets": [
+        "skills/audio/ableton-live/en/take-lanes/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/en/track-routing",
+      "slug": "track-routing",
+      "name": "ableton-live-track-routing",
+      "title": "Track I/O, monitor modes and signal taps",
+      "description": "Choose where audio leaves a source chain and when input replaces clip playback on the receiving track.",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Routing",
+        "Monitor",
+        "Pre FX",
+        "Post Mixer"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Routing and I/O",
+          "url": "https://www.ableton.com/en/live-manual/12/routing-and-i-o/"
+        },
+        {
+          "title": "Ableton · Live 12 · Live Keyboard Shortcuts",
+          "url": "https://www.ableton.com/en/live-manual/12/live-keyboard-shortcuts/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/en/track-routing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/en/track-routing/SKILL.md",
+      "webPath": "skills/audio/ableton-live/en/track-routing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/en/track-routing/",
+      "assets": [
+        "skills/audio/ableton-live/en/track-routing/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/en/tuning-systems",
+      "slug": "tuning-systems",
+      "name": "ableton-live-tuning-systems",
+      "title": "Scala tuning systems and track bypass",
+      "description": "Load microtonal pitch layouts, retune existing MIDI material and calibrate reference frequency.",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Tunings",
+        "Scala",
+        "MPE"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Using Tuning Systems",
+          "url": "https://www.ableton.com/en/live-manual/12/using-tuning-systems/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/en/tuning-systems/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/en/tuning-systems/SKILL.md",
+      "webPath": "skills/audio/ableton-live/en/tuning-systems/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/en/tuning-systems/",
+      "assets": [
+        "skills/audio/ableton-live/en/tuning-systems/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/en/utility",
+      "slug": "utility",
+      "name": "ableton-live-utility",
+      "title": "Utility gain staging, width and Bass Mono",
+      "description": "Control level at a device boundary, isolate sides and collapse only the bass to mono.",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Utility",
+        "Bass Mono",
+        "Width",
+        "DC"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Live Audio Effect Reference",
+          "url": "https://www.ableton.com/en/live-manual/12/live-audio-effect-reference/#utility"
+        }
+      ],
+      "path": "skills/audio/ableton-live/en/utility/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/en/utility/SKILL.md",
+      "webPath": "skills/audio/ableton-live/en/utility/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/en/utility/",
+      "assets": [
+        "skills/audio/ableton-live/en/utility/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/en/views",
+      "slug": "views",
+      "name": "ableton-live-views",
+      "title": "Session launches and Back to Arrangement",
+      "description": "Switch views, record launches and restore timeline playback on overridden tracks.",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Session View",
+        "Arrangement View",
+        "Back to Arrangement"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Session View",
+          "url": "https://www.ableton.com/en/live-manual/12/session-view/"
+        },
+        {
+          "title": "Ableton · Live 12 · Arrangement View",
+          "url": "https://www.ableton.com/en/live-manual/12/arrangement-view/"
+        },
+        {
+          "title": "Ableton · Live 12 · Live Keyboard Shortcuts",
+          "url": "https://www.ableton.com/en/live-manual/12/live-keyboard-shortcuts/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/en/views/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/en/views/SKILL.md",
+      "webPath": "skills/audio/ableton-live/en/views/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/en/views/",
+      "assets": [
+        "skills/audio/ableton-live/en/views/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/en/warp-markers",
+      "slug": "warp-markers",
+      "name": "ableton-live-warp-markers",
+      "title": "Warp Markers, segment tempo and Lead/Follow",
+      "description": "Align downbeats, correct BPM estimates and derive Set tempo from an Arrangement clip.",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Warp Markers",
+        "BPM",
+        "Lead/Follow"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Audio Clips, Tempo, and Warping",
+          "url": "https://www.ableton.com/en/live-manual/12/audio-clips-tempo-and-warping/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/en/warp-markers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/en/warp-markers/SKILL.md",
+      "webPath": "skills/audio/ableton-live/en/warp-markers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/en/warp-markers/",
+      "assets": [
+        "skills/audio/ableton-live/en/warp-markers/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/en/warp-modes",
+      "slug": "warp-modes",
+      "name": "ableton-live-warp-modes",
+      "title": "Warp algorithms and Beats transient loops",
+      "description": "Choose among six stretching modes and control grain tails, pitch coupling and formant preservation.",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Beats",
+        "Tones",
+        "Texture",
+        "Re-Pitch",
+        "Complex Pro"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Audio Clips, Tempo, and Warping",
+          "url": "https://www.ableton.com/en/live-manual/12/audio-clips-tempo-and-warping/#warp-modes"
+        }
+      ],
+      "path": "skills/audio/ableton-live/en/warp-modes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/en/warp-modes/SKILL.md",
+      "webPath": "skills/audio/ableton-live/en/warp-modes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/en/warp-modes/",
+      "assets": [
+        "skills/audio/ableton-live/en/warp-modes/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/zh-CN/arrangement-mixer",
+      "slug": "arrangement-mixer",
+      "name": "ableton-live-arrangement-mixer",
+      "title": "Arrangement 混音器与轨道控制",
+      "description": "分别配置底部混音器与 Arrangement 轨道右侧的控制区域。",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "混音器",
+        "Arrangement 轨道控制",
+        "导航"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Arrangement 界面",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/arrangement-view/#the-mixer-in-arrangement-view"
+        },
+        {
+          "title": "Ableton · Live 12 · 混音",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/mixing/"
+        },
+        {
+          "title": "Ableton · Live 12 · Live 键盘快捷键",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/live-keyboard-shortcuts/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/zh-CN/arrangement-mixer/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/zh-CN/arrangement-mixer/SKILL.md",
+      "webPath": "skills/audio/ableton-live/zh-CN/arrangement-mixer/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/zh-CN/arrangement-mixer/",
+      "assets": [
+        "skills/audio/ableton-live/zh-CN/arrangement-mixer/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/zh-CN/audio-buffer",
+      "slug": "audio-buffer",
+      "name": "ableton-live-audio-buffer",
+      "title": "音频缓冲区、采样率与 CPU 负载",
+      "description": "计算单个缓冲区的处理时限，区分缓冲时长与往返监听延迟。",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "音频设置",
+        "缓冲区",
+        "采样率",
+        "CPU"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · 第一步",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/first-steps/"
+        },
+        {
+          "title": "Ableton · Live 12 · 计算机音频资源与策略",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/computer-audio-resources-and-strategies/"
+        },
+        {
+          "title": "Ableton · Live 12 · Live 键盘快捷键",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/live-keyboard-shortcuts/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/zh-CN/audio-buffer/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/zh-CN/audio-buffer/SKILL.md",
+      "webPath": "skills/audio/ableton-live/zh-CN/audio-buffer/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/zh-CN/audio-buffer/",
+      "assets": [
+        "skills/audio/ableton-live/zh-CN/audio-buffer/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/zh-CN/audio-to-midi",
+      "slug": "audio-to-midi",
+      "name": "ableton-live-audio-to-midi",
+      "title": "和声、旋律与鼓的 MIDI 转换",
+      "description": "选择识别方式，修正音符起点，区分转写与采样切片。",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "音频转 MIDI",
+        "和声",
+        "旋律",
+        "鼓"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · 将音频转换为 MIDI",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/converting-audio-to-midi/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/zh-CN/audio-to-midi/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/zh-CN/audio-to-midi/SKILL.md",
+      "webPath": "skills/audio/ableton-live/zh-CN/audio-to-midi/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/zh-CN/audio-to-midi/",
+      "assets": [
+        "skills/audio/ableton-live/zh-CN/audio-to-midi/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/zh-CN/auto-filter",
+      "slug": "auto-filter",
+      "name": "ableton-live-auto-filter",
+      "title": "Auto Filter 截止频率调制",
+      "description": "结合谐振滤波、立体声 LFO 运动和输入电平驱动的包络扫频。",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Auto Filter",
+        "LFO",
+        "包络跟随器"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Live 音频效果器参考",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/live-audio-effect-reference/#auto-filter"
+        }
+      ],
+      "path": "skills/audio/ableton-live/zh-CN/auto-filter/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/zh-CN/auto-filter/SKILL.md",
+      "webPath": "skills/audio/ableton-live/zh-CN/auto-filter/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/zh-CN/auto-filter/",
+      "assets": [
+        "skills/audio/ableton-live/zh-CN/auto-filter/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/zh-CN/automation",
+      "slug": "automation",
+      "name": "ableton-live-automation",
+      "title": "Arrangement 自动化与包络锁定",
+      "description": "录制参数变化，弯曲折点线段，插入图形，恢复被覆盖的自动化。",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "自动化模式",
+        "折点",
+        "锁定包络"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · 自动化与包络编辑",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/automation-and-editing-envelopes/"
+        },
+        {
+          "title": "Ableton · Live 12 · Live 键盘快捷键",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/live-keyboard-shortcuts/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/zh-CN/automation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/zh-CN/automation/SKILL.md",
+      "webPath": "skills/audio/ableton-live/zh-CN/automation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/zh-CN/automation/",
+      "assets": [
+        "skills/audio/ableton-live/zh-CN/automation/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/zh-CN/browser-search",
+      "slug": "browser-search",
+      "name": "ableton-live-browser-search",
+      "title": "浏览器过滤器、标签与声音相似度搜索",
+      "description": "组合文字和标签筛选条件，保存搜索分类，按参考声音的相似度排序。",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "浏览器",
+        "标签",
+        "声音相似度搜索"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · 浏览器运用",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/working-with-the-browser/#filters-and-tags"
+        },
+        {
+          "title": "Ableton · Live 12 · Live 的概念",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/live-concepts/#sound-similarity"
+        },
+        {
+          "title": "Ableton · Live 12 · Live 键盘快捷键",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/live-keyboard-shortcuts/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/zh-CN/browser-search/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/zh-CN/browser-search/SKILL.md",
+      "webPath": "skills/audio/ableton-live/zh-CN/browser-search/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/zh-CN/browser-search/",
+      "assets": [
+        "skills/audio/ableton-live/zh-CN/browser-search/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/zh-CN/capture-midi",
+      "slug": "capture-midi",
+      "name": "ableton-live-capture-midi",
+      "title": "捕捉 MIDI 与叠录模式",
+      "description": "找回监听中的演奏，推算初始速度，向播放中的 Clip 叠加音符。",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "捕捉 MIDI",
+        "叠录",
+        "Session 录音"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · 录制新 Clip",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/recording-new-clips/#capturing-midi"
+        },
+        {
+          "title": "Ableton · Live 12 · Live 键盘快捷键",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/live-keyboard-shortcuts/"
+        },
+        {
+          "title": "Ableton · Live 12.4 版本说明",
+          "url": "https://www.ableton.com/en/release-notes/live-12/#live-124"
+        }
+      ],
+      "path": "skills/audio/ableton-live/zh-CN/capture-midi/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/zh-CN/capture-midi/SKILL.md",
+      "webPath": "skills/audio/ableton-live/zh-CN/capture-midi/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/zh-CN/capture-midi/",
+      "assets": [
+        "skills/audio/ableton-live/zh-CN/capture-midi/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/zh-CN/clip-envelopes",
+      "slug": "clip-envelopes",
+      "name": "ableton-live-clip-envelopes",
+      "title": "Clip 调制与独立循环包络",
+      "description": "叠加相对调制与绝对自动化，为包络设置独立循环长度。",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Clip 包络",
+        "调制",
+        "取消链接"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Clip 包络",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/clip-envelopes/"
+        },
+        {
+          "title": "Ableton · Live 12 · 自动化与包络编辑",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/automation-and-editing-envelopes/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/zh-CN/clip-envelopes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/zh-CN/clip-envelopes/SKILL.md",
+      "webPath": "skills/audio/ableton-live/zh-CN/clip-envelopes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/zh-CN/clip-envelopes/",
+      "assets": [
+        "skills/audio/ableton-live/zh-CN/clip-envelopes/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/zh-CN/clip-fades",
+      "slug": "clip-fades",
+      "name": "ableton-live-clip-fades",
+      "title": "Arrangement 淡化与交叉淡化",
+      "description": "设置淡化端点，改变增益曲线，在相邻音频 Clip 接缝处交叉淡化。",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "淡入淡出",
+        "交叉淡化",
+        "Arrangement"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Arrangement 界面",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/arrangement-view/#audio-clip-fades-and-crossfades"
+        },
+        {
+          "title": "Ableton · Live 12 · Live 键盘快捷键",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/live-keyboard-shortcuts/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/zh-CN/clip-fades/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/zh-CN/clip-fades/SKILL.md",
+      "webPath": "skills/audio/ableton-live/zh-CN/clip-fades/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/zh-CN/clip-fades/",
+      "assets": [
+        "skills/audio/ableton-live/zh-CN/clip-fades/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/zh-CN/clip-launch",
+      "slug": "clip-launch",
+      "name": "ableton-live-clip-launch",
+      "title": "Clip 触发模式、量化与 Legato",
+      "description": "设置按下和松开的行为、重复触发间隔以及切换 Clip 时的播放位置。",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "触发模式",
+        "Legato",
+        "触发量化"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · 触发 Clip",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/launching-clips/"
+        },
+        {
+          "title": "Ableton · Live 12 · Live 键盘快捷键",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/live-keyboard-shortcuts/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/zh-CN/clip-launch/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/zh-CN/clip-launch/SKILL.md",
+      "webPath": "skills/audio/ableton-live/zh-CN/clip-launch/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/zh-CN/clip-launch/",
+      "assets": [
+        "skills/audio/ableton-live/zh-CN/clip-launch/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/zh-CN/collect-files",
+      "slug": "collect-files",
+      "name": "ableton-live-collect-files",
+      "title": "全部收集并保存与丢失文件定位",
+      "description": "检查 Set 引用，重新定位丢失素材，把外部文件复制进可迁移的工程。",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "全部收集并保存",
+        "管理文件",
+        "丢失的文件"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · 管理文件和 Set",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/managing-files-and-sets/#collecting-external-files"
+        },
+        {
+          "title": "Ableton · Live 12 · 计算机音频资源与策略",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/computer-audio-resources-and-strategies/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/zh-CN/collect-files/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/zh-CN/collect-files/SKILL.md",
+      "webPath": "skills/audio/ableton-live/zh-CN/collect-files/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/zh-CN/collect-files/",
+      "assets": [
+        "skills/audio/ableton-live/zh-CN/collect-files/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/zh-CN/consolidate-crop",
+      "slug": "consolidate-crop",
+      "name": "ableton-live-consolidate-crop",
+      "title": "合并 Clip 与裁剪 Clip 采样",
+      "description": "按轨道渲染时间选区，或缩短单个 Clip 引用的采样。",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "合并",
+        "裁剪 Clip 采样",
+        "采样编辑器"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Arrangement 界面",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/arrangement-view/"
+        },
+        {
+          "title": "Ableton · Live 12 · Clip 视窗",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/clip-view/#cropping-clips"
+        }
+      ],
+      "path": "skills/audio/ableton-live/zh-CN/consolidate-crop/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/zh-CN/consolidate-crop/SKILL.md",
+      "webPath": "skills/audio/ableton-live/zh-CN/consolidate-crop/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/zh-CN/consolidate-crop/",
+      "assets": [
+        "skills/audio/ableton-live/zh-CN/consolidate-crop/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/zh-CN/delay",
+      "slug": "delay",
+      "name": "ableton-live-delay",
+      "title": "Delay 时间切换与立体声回授",
+      "description": "设置同步回声和左右交替，控制改变延迟时间时的音高行为。",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Delay",
+        "回授",
+        "Ping Pong"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Live 音频效果器参考",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/live-audio-effect-reference/#delay"
+        }
+      ],
+      "path": "skills/audio/ableton-live/zh-CN/delay/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/zh-CN/delay/SKILL.md",
+      "webPath": "skills/audio/ableton-live/zh-CN/delay/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/zh-CN/delay/",
+      "assets": [
+        "skills/audio/ableton-live/zh-CN/delay/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/zh-CN/drum-routing",
+      "slug": "drum-routing",
+      "name": "ableton-live-drum-routing",
+      "title": "鼓机架打击垫路由、阻断组和返送链",
+      "description": "分配输入音符，设置互斥发声与内部返送，按需连同 MIDI 一起提取信号链。",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "鼓机架",
+        "阻断组",
+        "返送链",
+        "提取信号链"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · 乐器机架、鼓机架与效果器机架",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/instrument-drum-and-effect-racks/#drum-racks"
+        }
+      ],
+      "path": "skills/audio/ableton-live/zh-CN/drum-routing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/zh-CN/drum-routing/SKILL.md",
+      "webPath": "skills/audio/ableton-live/zh-CN/drum-routing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/zh-CN/drum-routing/",
+      "assets": [
+        "skills/audio/ableton-live/zh-CN/drum-routing/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/zh-CN/eq-eight",
+      "slug": "eq-eight",
+      "name": "ableton-live-eq-eight",
+      "title": "EQ Eight 立体声模式与频段监听",
+      "description": "编辑共用或独立曲线，单听频段，整体缩放带增益的滤波器。",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "EQ Eight",
+        "中侧",
+        "监听"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Live 音频效果器参考",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/live-audio-effect-reference/#eq-eight"
+        }
+      ],
+      "path": "skills/audio/ableton-live/zh-CN/eq-eight/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/zh-CN/eq-eight/SKILL.md",
+      "webPath": "skills/audio/ableton-live/zh-CN/eq-eight/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/zh-CN/eq-eight/",
+      "assets": [
+        "skills/audio/ableton-live/zh-CN/eq-eight/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/zh-CN/export-format",
+      "slug": "export-format",
+      "name": "ableton-live-export-format",
+      "title": "PCM 导出、标准化与抖动",
+      "description": "选择交付精度，避免多次抖动，控制分析文件与 MP3 输出。",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "PCM",
+        "抖动",
+        "标准化",
+        "位深"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · 管理文件和 Set",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/managing-files-and-sets/#exporting-audio-and-video"
+        },
+        {
+          "title": "Ableton · Live 12 · Live 键盘快捷键",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/live-keyboard-shortcuts/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/zh-CN/export-format/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/zh-CN/export-format/SKILL.md",
+      "webPath": "skills/audio/ableton-live/zh-CN/export-format/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/zh-CN/export-format/",
+      "assets": [
+        "skills/audio/ableton-live/zh-CN/export-format/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/zh-CN/export-stems",
+      "slug": "export-stems",
+      "name": "ableton-live-export-stems",
+      "title": "导出音频/视频与对齐分轨",
+      "description": "选择总轨或各轨推子后输出，控制分轨是否包含返送与总轨效果。",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "导出音频/视频",
+        "分轨",
+        "渲染轨道"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · 管理文件和 Set",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/managing-files-and-sets/#exporting-audio-and-video"
+        },
+        {
+          "title": "Ableton · Live 12 · Session 界面",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/session-view/"
+        },
+        {
+          "title": "Ableton · Live 12 · Live 键盘快捷键",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/live-keyboard-shortcuts/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/zh-CN/export-stems/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/zh-CN/export-stems/SKILL.md",
+      "webPath": "skills/audio/ableton-live/zh-CN/export-stems/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/zh-CN/export-stems/",
+      "assets": [
+        "skills/audio/ableton-live/zh-CN/export-stems/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/zh-CN/follow-actions",
+      "slug": "follow-actions",
+      "name": "ableton-live-follow-actions",
+      "title": "Clip 和场景的跟随动作",
+      "description": "划定分组，按循环次数或经过的时间触发跳转，分配两种动作的几率。",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "跟随动作",
+        "场景",
+        "几率"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · 触发 Clip",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/launching-clips/#follow-actions"
+        }
+      ],
+      "path": "skills/audio/ableton-live/zh-CN/follow-actions/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/zh-CN/follow-actions/SKILL.md",
+      "webPath": "skills/audio/ableton-live/zh-CN/follow-actions/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/zh-CN/follow-actions/",
+      "assets": [
+        "skills/audio/ableton-live/zh-CN/follow-actions/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/zh-CN/freeze-bounce",
+      "slug": "freeze-bounce",
+      "name": "ableton-live-freeze-bounce",
+      "title": "轨道冻结、应用冻结与就地渲染",
+      "description": "可逆地降低 CPU 负载，或按 Live 12 版本选择命令，把装置处理固化为音频。",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "冻结轨道",
+        "应用冻结",
+        "就地渲染轨道"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · 计算机音频资源与策略",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/computer-audio-resources-and-strategies/#track-freeze"
+        },
+        {
+          "title": "Ableton · Live 12 · 渲染为音频",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/bounce-to-audio/"
+        },
+        {
+          "title": "Ableton · Live 12 · Live 键盘快捷键",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/live-keyboard-shortcuts/"
+        },
+        {
+          "title": "Ableton · Live 12.2 版本说明",
+          "url": "https://www.ableton.com/en/release-notes/live-12/#live-122"
+        }
+      ],
+      "path": "skills/audio/ableton-live/zh-CN/freeze-bounce/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/zh-CN/freeze-bounce/SKILL.md",
+      "webPath": "skills/audio/ableton-live/zh-CN/freeze-bounce/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/zh-CN/freeze-bounce/",
+      "assets": [
+        "skills/audio/ableton-live/zh-CN/freeze-bounce/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/zh-CN/groove-pool",
+      "slug": "groove-pool",
+      "name": "ableton-live-groove-pool",
+      "title": "律动池参数与应用律动",
+      "description": "平衡直拍量化、时序偏移与力度，再把律动写入 Clip。",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "律动池",
+        "律动",
+        "应用律动"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · 使用律动",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/using-grooves/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/zh-CN/groove-pool/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/zh-CN/groove-pool/SKILL.md",
+      "webPath": "skills/audio/ableton-live/zh-CN/groove-pool/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/zh-CN/groove-pool/",
+      "assets": [
+        "skills/audio/ableton-live/zh-CN/groove-pool/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/zh-CN/group-tracks",
+      "slug": "group-tracks",
+      "name": "ableton-live-group-tracks",
+      "title": "嵌套编组与子混音路由",
+      "description": "建立编组总线，保留自定义输出，区分轨道所属层级与实际音频路径。",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "编组轨道",
+        "子混音",
+        "Audio To"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · 混音",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/mixing/#group-tracks"
+        },
+        {
+          "title": "Ableton · Live 12 · Live 键盘快捷键",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/live-keyboard-shortcuts/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/zh-CN/group-tracks/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/zh-CN/group-tracks/SKILL.md",
+      "webPath": "skills/audio/ableton-live/zh-CN/group-tracks/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/zh-CN/group-tracks/",
+      "assets": [
+        "skills/audio/ableton-live/zh-CN/group-tracks/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/zh-CN/hybrid-reverb",
+      "slug": "hybrid-reverb",
+      "name": "ableton-live-hybrid-reverb",
+      "title": "Hybrid Reverb 双引擎路由",
+      "description": "串联或并联卷积与算法混响，区分引擎比例和干湿比例。",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Hybrid Reverb",
+        "卷积混响",
+        "算法混响"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Live 音频效果器参考",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/live-audio-effect-reference/#hybrid-reverb"
+        }
+      ],
+      "path": "skills/audio/ableton-live/zh-CN/hybrid-reverb/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/zh-CN/hybrid-reverb/SKILL.md",
+      "webPath": "skills/audio/ableton-live/zh-CN/hybrid-reverb/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/zh-CN/hybrid-reverb/",
+      "assets": [
+        "skills/audio/ableton-live/zh-CN/hybrid-reverb/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/zh-CN/limiter",
+      "slug": "limiter",
+      "name": "ableton-live-limiter",
+      "title": "Limiter 上限、Maximize 与声道联动",
+      "description": "设置峰值处理方式，联动两声道的衰减，权衡前瞻时间与延迟。",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Limiter",
+        "True Peak",
+        "Maximize"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Live 音频效果器参考",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/live-audio-effect-reference/#limiter"
+        }
+      ],
+      "path": "skills/audio/ableton-live/zh-CN/limiter/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/zh-CN/limiter/SKILL.md",
+      "webPath": "skills/audio/ableton-live/zh-CN/limiter/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/zh-CN/limiter/",
+      "assets": [
+        "skills/audio/ableton-live/zh-CN/limiter/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/zh-CN/linked-editing",
+      "slug": "linked-editing",
+      "name": "ableton-live-linked-editing",
+      "title": "多麦克风录音的链接轨道编辑",
+      "description": "同步剪切、选择 Take 和调整淡化，保留各路音频的独立输出。",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "链接轨道",
+        "Comping",
+        "相位"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Arrangement 界面",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/arrangement-view/#linked-track-editing"
+        },
+        {
+          "title": "Ableton · Live 12 · Comping",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/comping/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/zh-CN/linked-editing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/zh-CN/linked-editing/SKILL.md",
+      "webPath": "skills/audio/ableton-live/zh-CN/linked-editing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/zh-CN/linked-editing/",
+      "assets": [
+        "skills/audio/ableton-live/zh-CN/linked-editing/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/zh-CN/midi-articulation",
+      "slug": "midi-articulation",
+      "name": "ableton-live-midi-articulation",
+      "title": "Arpeggiate、Connect 与 Ornament",
+      "description": "把和弦拆成分步音型，在空隙填音，依网格放置装饰音。",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "变形工具",
+        "Arpeggiate",
+        "Connect",
+        "Ornament"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · MIDI 工具",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/midi-tools/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/zh-CN/midi-articulation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/zh-CN/midi-articulation/SKILL.md",
+      "webPath": "skills/audio/ableton-live/zh-CN/midi-articulation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/zh-CN/midi-articulation/",
+      "assets": [
+        "skills/audio/ableton-live/zh-CN/midi-articulation/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/zh-CN/midi-timing",
+      "slug": "midi-timing",
+      "name": "ableton-live-midi-timing",
+      "title": "Quantize、Span 与 MIDI 时间拉伸",
+      "description": "将起音移向网格，调整音长，用速度曲线改变选区内部的疏密。",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "变形工具",
+        "量化",
+        "Span",
+        "Time Warp"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · MIDI 工具",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/midi-tools/"
+        },
+        {
+          "title": "Ableton · Live 12 · Live 键盘快捷键",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/live-keyboard-shortcuts/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/zh-CN/midi-timing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/zh-CN/midi-timing/SKILL.md",
+      "webPath": "skills/audio/ableton-live/zh-CN/midi-timing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/zh-CN/midi-timing/",
+      "assets": [
+        "skills/audio/ableton-live/zh-CN/midi-timing/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/zh-CN/modulators",
+      "slug": "modulators",
+      "name": "ableton-live-modulators",
+      "title": "LFO、Envelope Follower 与 Shaper 映射",
+      "description": "用周期振荡、输入电平或手绘折点曲线驱动映射参数。",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Max for Live",
+        "LFO",
+        "Envelope Follower",
+        "Shaper"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Max for Live 装置",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/max-for-live-devices/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/zh-CN/modulators/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/zh-CN/modulators/SKILL.md",
+      "webPath": "skills/audio/ableton-live/zh-CN/modulators/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/zh-CN/modulators/",
+      "assets": [
+        "skills/audio/ableton-live/zh-CN/modulators/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/zh-CN/monitoring-latency",
+      "slug": "monitoring-latency",
+      "name": "ableton-live-monitoring-latency",
+      "title": "延迟补偿与低延迟监听",
+      "description": "区分播放同步、输入监听延迟与录制 Clip 中保留的时序。",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "延迟补偿",
+        "监听时减少延迟",
+        "Keep Latency"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · 使用乐器与效果器",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/working-with-instruments-and-effects/#device-delay-compensation"
+        },
+        {
+          "title": "Ableton · Live 12 · 路由和 I/O 接口",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/routing-and-i-o/"
+        },
+        {
+          "title": "Ableton · Live 12 · 混音",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/mixing/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/zh-CN/monitoring-latency/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/zh-CN/monitoring-latency/SKILL.md",
+      "webPath": "skills/audio/ableton-live/zh-CN/monitoring-latency/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/zh-CN/monitoring-latency/",
+      "assets": [
+        "skills/audio/ableton-live/zh-CN/monitoring-latency/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/zh-CN/mpe-expression",
+      "slug": "mpe-expression",
+      "name": "ableton-live-mpe-expression",
+      "title": "单音弯音、Slide 与 Pressure",
+      "description": "逐音编辑 MPE 曲线，区分连续表情、起音力度和释放力度。",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "MPE",
+        "弯音",
+        "纵轴",
+        "压力"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · 编辑 MPE",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/editing-mpe/"
+        },
+        {
+          "title": "Ableton · Live 12 · MIDI 工具",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/midi-tools/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/zh-CN/mpe-expression/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/zh-CN/mpe-expression/SKILL.md",
+      "webPath": "skills/audio/ableton-live/zh-CN/mpe-expression/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/zh-CN/mpe-expression/",
+      "assets": [
+        "skills/audio/ableton-live/zh-CN/mpe-expression/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/zh-CN/multiband-dynamics",
+      "slug": "multiband-dynamics",
+      "name": "ableton-live-multiband-dynamics",
+      "title": "Multiband Dynamics 与 OTT 式压缩",
+      "description": "用 Below 和 Above 阈值分别调整各频段的弱信号和强信号。",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Multiband Dynamics",
+        "OTT",
+        "向上压缩"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Live 音频效果器参考",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/live-audio-effect-reference/#multiband-dynamics"
+        }
+      ],
+      "path": "skills/audio/ableton-live/zh-CN/multiband-dynamics/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/zh-CN/multiband-dynamics/SKILL.md",
+      "webPath": "skills/audio/ableton-live/zh-CN/multiband-dynamics/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/zh-CN/multiband-dynamics/",
+      "assets": [
+        "skills/audio/ableton-live/zh-CN/multiband-dynamics/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/zh-CN/note-probability",
+      "slug": "note-probability",
+      "name": "ableton-live-note-probability",
+      "title": "力度偏移与音符几率编组",
+      "description": "指定单音力度变化范围，让一组音符同时播放或随机选一。",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "力度偏移",
+        "几率",
+        "Play One"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · 编辑 MIDI",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/editing-midi/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/zh-CN/note-probability/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/zh-CN/note-probability/SKILL.md",
+      "webPath": "skills/audio/ableton-live/zh-CN/note-probability/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/zh-CN/note-probability/",
+      "assets": [
+        "skills/audio/ableton-live/zh-CN/note-probability/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/zh-CN/parallel-rack",
+      "slug": "parallel-rack",
+      "name": "ableton-live-parallel-rack",
+      "title": "音频效果器机架的并行链",
+      "description": "混合干湿两路信号，用链选择器实现交叉淡化。",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "音频效果器机架",
+        "并行处理",
+        "链选择器"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · 乐器机架、鼓机架与效果器机架",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/instrument-drum-and-effect-racks/"
+        },
+        {
+          "title": "Ableton · Live 12 · Live 键盘快捷键",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/live-keyboard-shortcuts/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/zh-CN/parallel-rack/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/zh-CN/parallel-rack/SKILL.md",
+      "webPath": "skills/audio/ableton-live/zh-CN/parallel-rack/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/zh-CN/parallel-rack/",
+      "assets": [
+        "skills/audio/ableton-live/zh-CN/parallel-rack/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/zh-CN/piano-roll",
+      "slug": "piano-roll",
+      "name": "ableton-live-piano-roll",
+      "title": "钢琴卷帘网格与音阶感知编辑",
+      "description": "调整网格精度，限制显示的音高，把选中音符移入 Clip 音阶。",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "钢琴卷帘",
+        "折叠到音阶",
+        "Fit to Scale"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · 编辑 MIDI",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/editing-midi/#folding-and-scales"
+        },
+        {
+          "title": "Ableton · Live 12 · Live 键盘快捷键",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/live-keyboard-shortcuts/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/zh-CN/piano-roll/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/zh-CN/piano-roll/SKILL.md",
+      "webPath": "skills/audio/ableton-live/zh-CN/piano-roll/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/zh-CN/piano-roll/",
+      "assets": [
+        "skills/audio/ableton-live/zh-CN/piano-roll/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/zh-CN/rack-macros",
+      "slug": "rack-macros",
+      "name": "ableton-live-rack-macros",
+      "title": "宏控制范围、Variation 与随机化",
+      "description": "把多个参数映射到同一旋钮，反向联动部分参数，调用快照或随机调整。",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "宏控制",
+        "Variation",
+        "随机化"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · 乐器机架、鼓机架与效果器机架",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/instrument-drum-and-effect-racks/#using-the-macro-controls"
+        }
+      ],
+      "path": "skills/audio/ableton-live/zh-CN/rack-macros/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/zh-CN/rack-macros/SKILL.md",
+      "webPath": "skills/audio/ableton-live/zh-CN/rack-macros/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/zh-CN/rack-macros/",
+      "assets": [
+        "skills/audio/ableton-live/zh-CN/rack-macros/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/zh-CN/rack-zones",
+      "slug": "rack-zones",
+      "name": "ableton-live-rack-zones",
+      "title": "乐器机架与 MIDI 效果器机架的区域",
+      "description": "叠加并行链，按音高、力度和链选择器划分区域，分别设置淡化边界。",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "乐器机架",
+        "MIDI 效果器机架",
+        "链选择器"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · 乐器机架、鼓机架与效果器机架",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/instrument-drum-and-effect-racks/#zones"
+        },
+        {
+          "title": "Ableton · Live 12 · Live 键盘快捷键",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/live-keyboard-shortcuts/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/zh-CN/rack-zones/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/zh-CN/rack-zones/SKILL.md",
+      "webPath": "skills/audio/ableton-live/zh-CN/rack-zones/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/zh-CN/rack-zones/",
+      "assets": [
+        "skills/audio/ableton-live/zh-CN/rack-zones/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/zh-CN/recombine-strum",
+      "slug": "recombine-strum",
+      "name": "ableton-live-recombine-strum",
+      "title": "Recombine 属性重组与 Strum 扫弦",
+      "description": "重新排列一项音符属性，或用曲线让和弦内各音依音高错开起音。",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "变形工具",
+        "Recombine",
+        "Strum"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · MIDI 工具",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/midi-tools/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/zh-CN/recombine-strum/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/zh-CN/recombine-strum/SKILL.md",
+      "webPath": "skills/audio/ableton-live/zh-CN/recombine-strum/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/zh-CN/recombine-strum/",
+      "assets": [
+        "skills/audio/ableton-live/zh-CN/recombine-strum/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/zh-CN/remote-mapping",
+      "slug": "remote-mapping",
+      "name": "ableton-live-remote-mapping",
+      "title": "键盘和 MIDI 映射范围",
+      "description": "分配按键、音符与连续控制器，逐项反转参数范围。",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "键盘映射模式",
+        "MIDI 映射模式",
+        "映射浏览器"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · MIDI 和键盘外部控制",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/midi-and-key-remote-control/"
+        },
+        {
+          "title": "Ableton · Live 12 · Live 键盘快捷键",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/live-keyboard-shortcuts/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/zh-CN/remote-mapping/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/zh-CN/remote-mapping/SKILL.md",
+      "webPath": "skills/audio/ableton-live/zh-CN/remote-mapping/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/zh-CN/remote-mapping/",
+      "assets": [
+        "skills/audio/ableton-live/zh-CN/remote-mapping/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/zh-CN/resampling",
+      "slug": "resampling",
+      "name": "ableton-live-resampling",
+      "title": "重采样总轨道输出",
+      "description": "在内部录制当前混音，或单独录制某轨指定位置的信号。",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "重采样",
+        "总轨道",
+        "Audio From"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · 路由和 I/O 接口",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/routing-and-i-o/#resampling"
+        },
+        {
+          "title": "Ableton · Live 12 · 录制新 Clip",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/recording-new-clips/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/zh-CN/resampling/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/zh-CN/resampling/SKILL.md",
+      "webPath": "skills/audio/ableton-live/zh-CN/resampling/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/zh-CN/resampling/",
+      "assets": [
+        "skills/audio/ableton-live/zh-CN/resampling/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/zh-CN/return-sends",
+      "slug": "return-sends",
+      "name": "ableton-live-return-sends",
+      "title": "返送轨道、Pre/Post 与 Sends Only",
+      "description": "跨轨共享效果器，或按返送轨道选择取信号点，建立独立于推子的监听混音。",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "返送轨道",
+        "Pre/Post",
+        "Sends Only"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · 混音",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/mixing/#return-tracks-and-the-main-track"
+        },
+        {
+          "title": "Ableton · Live 12 · 路由和 I/O 接口",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/routing-and-i-o/"
+        },
+        {
+          "title": "Ableton · Live 12 · Live 键盘快捷键",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/live-keyboard-shortcuts/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/zh-CN/return-sends/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/zh-CN/return-sends/SKILL.md",
+      "webPath": "skills/audio/ableton-live/zh-CN/return-sends/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/zh-CN/return-sends/",
+      "assets": [
+        "skills/audio/ableton-live/zh-CN/return-sends/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/zh-CN/rhythm-seed",
+      "slug": "rhythm-seed",
+      "name": "ableton-live-rhythm-seed",
+      "title": "Rhythm 与 Seed 生成工具",
+      "description": "生成重复步进节奏，或用音区、密度与复音数限制随机音符。",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "生成工具",
+        "Rhythm",
+        "Seed"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · MIDI 工具",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/midi-tools/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/zh-CN/rhythm-seed/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/zh-CN/rhythm-seed/SKILL.md",
+      "webPath": "skills/audio/ableton-live/zh-CN/rhythm-seed/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/zh-CN/rhythm-seed/",
+      "assets": [
+        "skills/audio/ableton-live/zh-CN/rhythm-seed/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/zh-CN/roar",
+      "slug": "roar",
+      "name": "ableton-live-roar",
+      "title": "Roar 塑波器路由与调制",
+      "description": "按信号路径、频段或立体声分量分配失真级，并调制塑波曲线。",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Roar",
+        "塑波器",
+        "路由"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Live 音频效果器参考",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/live-audio-effect-reference/#roar"
+        }
+      ],
+      "path": "skills/audio/ableton-live/zh-CN/roar/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/zh-CN/roar/SKILL.md",
+      "webPath": "skills/audio/ableton-live/zh-CN/roar/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/zh-CN/roar/",
+      "assets": [
+        "skills/audio/ableton-live/zh-CN/roar/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/zh-CN/sampler-zones",
+      "slug": "sampler-zones",
+      "name": "ableton-live-sampler-zones",
+      "title": "Sampler 采样层与 Simpler 转换",
+      "description": "按键盘、力度和选择器位置分配多重采样，用 Round Robin 轮换采样层。",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Sampler",
+        "区域",
+        "Round Robin",
+        "Simpler"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Live 乐器参考",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/live-instrument-reference/#sampler"
+        }
+      ],
+      "path": "skills/audio/ableton-live/zh-CN/sampler-zones/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/zh-CN/sampler-zones/SKILL.md",
+      "webPath": "skills/audio/ableton-live/zh-CN/sampler-zones/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/zh-CN/sampler-zones/",
+      "assets": [
+        "skills/audio/ableton-live/zh-CN/sampler-zones/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/zh-CN/set-templates",
+      "slug": "set-templates",
+      "name": "ableton-live-set-templates",
+      "title": "Set 模版与默认轨道",
+      "description": "分别设定启动时的 Set、可选模版和新插入轨道的默认配置。",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "模版",
+        "默认 Set",
+        "轨道默认预设"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · 管理文件和 Set",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/managing-files-and-sets/"
+        },
+        {
+          "title": "Ableton · Live 12 · 使用乐器与效果器",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/working-with-instruments-and-effects/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/zh-CN/set-templates/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/zh-CN/set-templates/SKILL.md",
+      "webPath": "skills/audio/ableton-live/zh-CN/set-templates/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/zh-CN/set-templates/",
+      "assets": [
+        "skills/audio/ableton-live/zh-CN/set-templates/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/zh-CN/shape-stacks",
+      "slug": "shape-stacks",
+      "name": "ableton-live-shape-stacks",
+      "title": "Shape 旋律轮廓与 Stacks 和弦排列",
+      "description": "绘制音高轮廓，或逐个调整生成和弦的类型、转位和偏移。",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "生成工具",
+        "Shape",
+        "Stacks"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · MIDI 工具",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/midi-tools/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/zh-CN/shape-stacks/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/zh-CN/shape-stacks/SKILL.md",
+      "webPath": "skills/audio/ableton-live/zh-CN/shape-stacks/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/zh-CN/shape-stacks/",
+      "assets": [
+        "skills/audio/ableton-live/zh-CN/shape-stacks/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/zh-CN/sidechain",
+      "slug": "sidechain",
+      "name": "ableton-live-sidechain",
+      "title": "Compressor 与 Glue Compressor 侧链闪避",
+      "description": "过滤外部触发信号，控制另一轨道的衰减深度和恢复时间。",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Compressor",
+        "Glue Compressor",
+        "侧链均衡器"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Live 音频效果器参考",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/live-audio-effect-reference/"
+        },
+        {
+          "title": "Ableton · Live 12 · 路由和 I/O 接口",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/routing-and-i-o/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/zh-CN/sidechain/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/zh-CN/sidechain/SKILL.md",
+      "webPath": "skills/audio/ableton-live/zh-CN/sidechain/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/zh-CN/sidechain/",
+      "assets": [
+        "skills/audio/ableton-live/zh-CN/sidechain/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/zh-CN/simpler-playback",
+      "slug": "simpler-playback",
+      "name": "ableton-live-simpler-playback",
+      "title": "Simpler 经典、单次与切片播放",
+      "description": "选择持续、松键与切片播放方式，切换自动切点和手动切点。",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Simpler",
+        "经典播放",
+        "单次播放",
+        "切片"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Live 乐器参考",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/live-instrument-reference/#simpler"
+        }
+      ],
+      "path": "skills/audio/ableton-live/zh-CN/simpler-playback/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/zh-CN/simpler-playback/SKILL.md",
+      "webPath": "skills/audio/ableton-live/zh-CN/simpler-playback/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/zh-CN/simpler-playback/",
+      "assets": [
+        "skills/audio/ableton-live/zh-CN/simpler-playback/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/zh-CN/take-lanes",
+      "slug": "take-lanes",
+      "name": "ableton-live-take-lanes",
+      "title": "Take 轨监听与 Comp 选段",
+      "description": "监听多轮录音，将各段复制到主轨道，拼成可独立编辑的 Comp。",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Comping",
+        "Take 轨",
+        "绘制模式"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Comping",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/comping/"
+        },
+        {
+          "title": "Ableton · Live 12 · Live 键盘快捷键",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/live-keyboard-shortcuts/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/zh-CN/take-lanes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/zh-CN/take-lanes/SKILL.md",
+      "webPath": "skills/audio/ableton-live/zh-CN/take-lanes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/zh-CN/take-lanes/",
+      "assets": [
+        "skills/audio/ableton-live/zh-CN/take-lanes/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/zh-CN/track-routing",
+      "slug": "track-routing",
+      "name": "ableton-live-track-routing",
+      "title": "轨道输入输出、监听模式与取信号位置",
+      "description": "选择源轨道的取信号位置，并控制接收轨何时以输入替代 Clip 播放。",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "路由",
+        "监听",
+        "Pre FX",
+        "Post Mixer"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · 路由和 I/O 接口",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/routing-and-i-o/"
+        },
+        {
+          "title": "Ableton · Live 12 · Live 键盘快捷键",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/live-keyboard-shortcuts/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/zh-CN/track-routing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/zh-CN/track-routing/SKILL.md",
+      "webPath": "skills/audio/ableton-live/zh-CN/track-routing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/zh-CN/track-routing/",
+      "assets": [
+        "skills/audio/ableton-live/zh-CN/track-routing/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/zh-CN/tuning-systems",
+      "slug": "tuning-systems",
+      "name": "ableton-live-tuning-systems",
+      "title": "Scala 律制与逐轨绕过调律",
+      "description": "载入微分音律制，重排已有 MIDI 音符并校准参考频率。",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "调律",
+        "律制",
+        "Scala",
+        "MPE"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · 使用调律功能",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/using-tuning-systems/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/zh-CN/tuning-systems/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/zh-CN/tuning-systems/SKILL.md",
+      "webPath": "skills/audio/ableton-live/zh-CN/tuning-systems/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/zh-CN/tuning-systems/",
+      "assets": [
+        "skills/audio/ableton-live/zh-CN/tuning-systems/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/zh-CN/utility",
+      "slug": "utility",
+      "name": "ableton-live-utility",
+      "title": "Utility 增益分配、立体声宽度与低频单声道",
+      "description": "在装置链指定位置控制电平，单听两侧信号，仅将低频转为单声道。",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Utility",
+        "Bass Mono",
+        "立体声宽度",
+        "DC"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Live 音频效果器参考",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/live-audio-effect-reference/#utility"
+        }
+      ],
+      "path": "skills/audio/ableton-live/zh-CN/utility/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/zh-CN/utility/SKILL.md",
+      "webPath": "skills/audio/ableton-live/zh-CN/utility/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/zh-CN/utility/",
+      "assets": [
+        "skills/audio/ableton-live/zh-CN/utility/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/zh-CN/views",
+      "slug": "views",
+      "name": "ableton-live-views",
+      "title": "Session 触发与返回 Arrangement",
+      "description": "切换界面、录下触发动作，让被 Session 接管的轨道恢复时间线播放。",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Session 界面",
+        "Arrangement 界面",
+        "返回 Arrangement"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · Session 界面",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/session-view/"
+        },
+        {
+          "title": "Ableton · Live 12 · Arrangement 界面",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/arrangement-view/"
+        },
+        {
+          "title": "Ableton · Live 12 · Live 键盘快捷键",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/live-keyboard-shortcuts/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/zh-CN/views/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/zh-CN/views/SKILL.md",
+      "webPath": "skills/audio/ableton-live/zh-CN/views/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/zh-CN/views/",
+      "assets": [
+        "skills/audio/ableton-live/zh-CN/views/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/zh-CN/warp-markers",
+      "slug": "warp-markers",
+      "name": "ableton-live-warp-markers",
+      "title": "Warp 标记、分段速度与主导和跟随",
+      "description": "对齐强拍，校正估算速度，用 Arrangement Clip 控制 Set 速度。",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Warp 标记",
+        "BPM",
+        "速度主导"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · 音频 Clips，速度，Warping",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/audio-clips-tempo-and-warping/"
+        }
+      ],
+      "path": "skills/audio/ableton-live/zh-CN/warp-markers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/zh-CN/warp-markers/SKILL.md",
+      "webPath": "skills/audio/ableton-live/zh-CN/warp-markers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/zh-CN/warp-markers/",
+      "assets": [
+        "skills/audio/ableton-live/zh-CN/warp-markers/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "ableton-live/zh-CN/warp-modes",
+      "slug": "warp-modes",
+      "name": "ableton-live-warp-modes",
+      "title": "Warp 算法与 Beats 瞬态循环",
+      "description": "选择六种伸缩模式，控制粒子尾音、变速变调联动和共振峰保留量。",
+      "app": "ableton-live",
+      "appName": "Ableton Live",
+      "appVersion": "12.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Beats",
+        "Tones",
+        "Texture",
+        "Re-Pitch",
+        "Complex Pro"
+      ],
+      "sources": [
+        {
+          "title": "Ableton · Live 12 · 音频 Clips，速度，Warping",
+          "url": "https://www.ableton.com/zh-cn/live-manual/12/audio-clips-tempo-and-warping/#warp-modes"
+        }
+      ],
+      "path": "skills/audio/ableton-live/zh-CN/warp-modes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/ableton-live/zh-CN/warp-modes/SKILL.md",
+      "webPath": "skills/audio/ableton-live/zh-CN/warp-modes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/ableton-live/zh-CN/warp-modes/",
+      "assets": [
+        "skills/audio/ableton-live/zh-CN/warp-modes/assets/diagram.svg"
       ],
       "imageCount": 1
     },
