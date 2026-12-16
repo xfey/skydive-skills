@@ -596,6 +596,74 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 - **[View Layer exclusion, holdouts and indirect visibility](./skills/3d/blender/en/view-layer-holdout/SKILL.md)** — Separate collection visibility per layer and choose between removal, alpha cutouts and indirect contributions.
 - **[Volume Scatter density, phase direction and absorption](./skills/3d/blender/en/volume-scatter/SKILL.md)** — Bound a participating medium and tune optical thickness and forward scattering independently.
 
+## Audio & Music (`audio`)
+
+### [Logic Pro](./skills/audio/logic-pro/en/INDEX.md)
+
+- **[Track and region automation editing](./skills/audio/logic-pro/en/automation-lanes/SKILL.md)** — Choose where automation is stored, isolate a level change with boundary points and convert between scopes.
+- **[Read, Touch, Latch, Write and automation offsets](./skills/audio/logic-pro/en/automation-modes/SKILL.md)** — Predict what happens on release and choose Trim or Relative to offset existing rides.
+- **[Autopunch inside a longer cycle](./skills/audio/logic-pro/en/autopunch-recording/SKILL.md)** — Separate the repeated playback range from the shorter interval recorded on each pass.
+- **[Beat Breaker slice timing and repeats](./skills/audio/logic-pro/en/beat-breaker/SKILL.md)** — Remap the input beat of a slice, reverse its playback or repeat it inside a fixed pattern.
+- **[Beat Mapping from MIDI notes and audio transients](./skills/audio/logic-pro/en/beat-mapping/SKILL.md)** — Anchor ruler positions to a free performance and generate tempo events without quantizing the reference.
+- **[Bounce in Place sources, files and tails](./skills/audio/logic-pro/en/bounce-in-place/SKILL.md)** — Render regions at their original positions and control source muting, automation and visible tail length.
+- **[Project or Section bounce formats and cycle tails](./skills/audio/logic-pro/en/bounce-project/SKILL.md)** — Set the render range, select offline or realtime processing and handle effect tails for loops and final masters.
+- **[Channel EQ bands, analyzer and mid-side processing](./skills/audio/logic-pro/en/channel-eq/SKILL.md)** — Shape bell and cut filters, compare pre/post spectra and restrict EQ to stereo components.
+- **[Chord ID detection and global chord groups](./skills/audio/logic-pro/en/chord-id/SKILL.md)** — Analyze audio or MIDI for harmony and decide when to publish the result to the Chord track.
+- **[Chord track entry and local chord overrides](./skills/audio/logic-pro/en/chord-track/SKILL.md)** — Enter a harmonic grid and choose global or region chords independently for each Session Player region.
+- **[ChromaGlow drive, bypass band and filter order](./skills/audio/logic-pro/en/chromaglow/SKILL.md)** — Choose a saturation model and control which frequencies enter it or bypass it unchanged.
+- **[Compressor threshold, ratio and envelope](./skills/audio/logic-pro/en/compressor-dynamics/SKILL.md)** — Estimate gain reduction from threshold and ratio, then tune attack, release and parallel mix.
+- **[Dolby Atmos beds, objects and ADM export](./skills/audio/logic-pro/en/dolby-atmos/SKILL.md)** — Route surround beds and independent 3D objects, monitor the render and export a spatial master.
+- **[Drum Machine Designer pad routing and choke groups](./skills/audio/logic-pro/en/drum-machine-designer/SKILL.md)** — Layer pad sounds, remap trigger notes, mute overlapping decays and split patterns by kit piece.
+- **[Drum replacement and MIDI doubling](./skills/audio/logic-pro/en/drum-replacement/SKILL.md)** — Detect drum transients, select a trigger note and offset the new instrument against the source.
+- **[Complete Features and key assignments](./skills/audio/logic-pro/en/features-key-commands/SKILL.md)** — Find advanced controls across versions and resolve conflicting shortcuts by editing their assignments.
+- **[Flashback Capture buffers for MIDI and audio](./skills/audio/logic-pro/en/flashback-capture/SKILL.md)** — Recover a recent performance with Shift-R and distinguish stopped MIDI capture from playback-only audio capture.
+- **[Flex Pitch note handles and MIDI extraction](./skills/audio/logic-pro/en/flex-pitch/SKILL.md)** — Reshape pitch drift, tuning, vibrato, gain and formants, then derive editable MIDI notes.
+- **[Flex Time algorithms and marker anchors](./skills/audio/logic-pro/en/flex-time/SKILL.md)** — Choose a stretching method and confine a timing correction with one or three flex markers.
+- **[Global tracks and arrangement marker edits](./skills/audio/logic-pro/en/global-arrangement/SKILL.md)** — Move, copy, swap or replace complete sections by dragging arrangement markers above the tracks.
+- **[Groove tracks and region quantize ranges](./skills/audio/logic-pro/en/groove-quantization/SKILL.md)** — Derive timing from another performance and restrict correction by distance from the grid.
+- **[Live Loops launch timing and performance recording](./skills/audio/logic-pro/en/live-loops/SKILL.md)** — Quantize cell and scene launches, hand tracks back to the timeline and capture a performance as regions.
+- **[Loudness Meter and true-peak limiting](./skills/audio/logic-pro/en/loudness-targeting/SKILL.md)** — Measure integrated LUFS over a whole program and estimate the gain change under a true-peak constraint.
+- **[Low Latency Monitoring and buffer size](./skills/audio/logic-pro/en/low-latency-monitoring/SKILL.md)** — Control interface buffering and identify plug-ins and sends bypassed during recording.
+- **[Marquee ranges across tracks](./skills/audio/logic-pro/en/marquee-selections/SKILL.md)** — Isolate a time range across lanes, omit individual tracks and split regions at both selection edges.
+- **[Mastering Assistant analysis and level matching](./skills/audio/logic-pro/en/mastering-assistant/SKILL.md)** — Control the analysis range, scale automatic EQ and compare mastering changes at compensated loudness.
+- **[Match EQ learning and correction depth](./skills/audio/logic-pro/en/match-eq/SKILL.md)** — Learn two spectra, derive their difference and scale or invert the resulting curve.
+- **[MIDI controller lanes and Event List values](./skills/audio/logic-pro/en/midi-controller-events/SKILL.md)** — Edit continuous controller data graphically and isolate individual pedal or modulation events by number.
+- **[MIDI FX order and recording the processed output](./skills/audio/logic-pro/en/midi-fx-routing/SKILL.md)** — Place a MIDI recording point after selected plug-ins and route generated notes to another instrument track.
+- **[MIDI Transform conditions and preset operations](./skills/audio/logic-pro/en/midi-transform/SKILL.md)** — Humanize note events, cap velocities or scale both event positions and lengths for half or double speed.
+- **[Multi-output instruments and mixer returns](./skills/audio/logic-pro/en/multi-output-instruments/SKILL.md)** — Expose secondary plug-in outputs as aux strips for separate processing, automation and export.
+- **[Export All Tracks and multi-output files](./skills/audio/logic-pro/en/multitrack-export/SKILL.md)** — Render aligned tracks, separate instrument returns and control the processing printed into each file.
+- **[Parallel compression on a shared aux](./skills/audio/logic-pro/en/parallel-compression/SKILL.md)** — Blend a compressed bus return with dry tracks and distinguish send level from return gain.
+- **[Phase-locked multitrack quantization](./skills/audio/logic-pro/en/phase-locked-editing/SKILL.md)** — Choose timing references and move related microphone tracks together during Flex edits.
+- **[Brush patterns, legato trims and velocity](./skills/audio/logic-pro/en/piano-roll-brush/SKILL.md)** — Paint repeated MIDI figures, trim ends against following notes and preserve velocity differences.
+- **[Piano Roll timing and scale quantization](./skills/audio/logic-pro/en/piano-roll-quantize/SKILL.md)** — Correct selected note starts by a percentage and constrain pitches to a root and scale.
+- **[Project alternatives and saved backups](./skills/audio/logic-pro/en/project-alternatives/SKILL.md)** — Branch a complete arrangement or mix and recover an earlier save within the chosen alternative.
+- **[Project asset consolidation and cleanup](./skills/audio/logic-pro/en/project-consolidation/SKILL.md)** — Copy referenced assets into a portable project and distinguish unused audio, unreferenced files and saved backups.
+- **[Quick Sampler slicing and MIDI reconstruction](./skills/audio/logic-pro/en/quick-sampler-slicing/SKILL.md)** — Set slice boundaries, assign them to keys and copy the source rhythm to a MIDI region.
+- **[Take folders and Quick Swipe Comping](./skills/audio/logic-pro/en/quick-swipe-comping/SKILL.md)** — Assemble a comp from overlapping takes, revise its boundaries and choose between flattening and merging.
+- **[Fade curves, crossfades and speed ramps](./skills/audio/logic-pro/en/region-fades/SKILL.md)** — Shape region transitions with the Fade tool and switch level ramps to tape-style speed changes.
+- **[Sampler key ranges and velocity layers](./skills/audio/logic-pro/en/sampler-key-mapping/SKILL.md)** — Map multiple samples by pitch and velocity and control how overlapping zones respond.
+- **[Screenset recall, duplication and locking](./skills/audio/logic-pro/en/screensets/SKILL.md)** — Store window placement and zoom in numbered layouts and keep a locked recall point.
+- **[Selection-Based Processing and alternate takes](./skills/audio/logic-pro/en/selection-processing/SKILL.md)** — Render effects on a marquee range using two plug-in chains and keep the unprocessed take available.
+- **[Mixer send positions and independent pan](./skills/audio/logic-pro/en/send-modes/SKILL.md)** — Tap a channel before or after its fader and build an independent cue mix with Sends on Faders.
+- **[Session Player performance and rhythm following](./skills/audio/logic-pro/en/session-players/SKILL.md)** — Control density, dynamics and timing, borrow a rhythmic reference and convert a performance to MIDI.
+- **[Compressor sidechain ducking with a trigger bus](./skills/audio/logic-pro/en/sidechain-ducking/SKILL.md)** — Route an external key signal to the detector and time gain reduction independently of the audible path.
+- **[Smart Controls with multiple parameter mappings](./skills/audio/logic-pro/en/smart-controls/SKILL.md)** — Assign several plug-in parameters to one knob, scale their ranges and learn a hardware control.
+- **[Smart Tempo project modes and region following](./skills/audio/logic-pro/en/smart-tempo/SKILL.md)** — Select Keep, Adapt or Auto and decide how closely individual recordings follow the project grid.
+- **[Smart Tempo Editor hints and downbeat repair](./skills/audio/logic-pro/en/smart-tempo-hints/SKILL.md)** — Correct bar placement and ambiguous tempo detection using downbeat, beat and meter hints.
+- **[Snap offsets and region drag modes](./skills/audio/logic-pro/en/snap-drag-modes/SKILL.md)** — Preserve timing offsets, trim overlaps or move adjacent regions as a block when closing gaps.
+- **[Space Designer impulse response and return timing](./skills/audio/logic-pro/en/space-designer/SKILL.md)** — Load a sampled space, separate predelay from IR offset and shape the tail on a wet return.
+- **[Subgroup stems and shared effect returns](./skills/audio/logic-pro/en/stem-bounces/SKILL.md)** — Print group processing and shared ambience in separate aligned passes while retaining sidechain triggers.
+- **[Stem Splitter extraction and custom submixes](./skills/audio/logic-pro/en/stem-splitter/SKILL.md)** — Separate one mixed recording into editable audio regions and combine remaining parts in a submix.
+- **[Step Sequencer pattern length and subrows](./skills/audio/logic-pro/en/step-sequencer/SKILL.md)** — Edit step values in parallel lanes and run independent row loops inside a pattern region.
+- **[Remove Silence thresholds and region edges](./skills/audio/logic-pro/en/strip-silence/SKILL.md)** — Split audio at sustained gaps and retain soft attacks and decay tails with adjustable margins.
+- **[Tempo points and curved ramps](./skills/audio/logic-pro/en/tempo-curves/SKILL.md)** — Shape accelerations and decelerations between tempo events and remove a curve without losing endpoints.
+- **[Track Alternatives and inactive lanes](./skills/audio/logic-pro/en/track-alternatives/SKILL.md)** — Audition alternate region layouts on one channel strip and promote material without copying mixer settings.
+- **[Track Freeze render points and editable inserts](./skills/audio/logic-pro/en/track-freeze/SKILL.md)** — Cache the instrument or the full pre-fader signal and identify which processing remains live.
+- **[Track Import columns and bus remapping](./skills/audio/logic-pro/en/track-import/SKILL.md)** — Transfer a mix setup, selected regions or automation between projects while resolving bus number conflicts.
+- **[Folder and summing Track Stacks](./skills/audio/logic-pro/en/track-stacks/SKILL.md)** — Choose between VCA control and a shared audio path, then layer software instruments from the main track.
+- **[Varispeed modes and resulting tempo](./skills/audio/logic-pro/en/varispeed/SKILL.md)** — Scale project speed with pitch compensation, tape-style pitch change or external MIDI transposition.
+- **[VCA faders and audio subgroups](./skills/audio/logic-pro/en/vca-faders/SKILL.md)** — Move levels across different outputs and predict how grouped post-fader sends respond.
+
 ## Office & Docs (`office`)
 
 ### [Microsoft Excel](./skills/office/excel/en/INDEX.md)

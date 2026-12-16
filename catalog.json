@@ -33,6 +33,13 @@
       }
     },
     {
+      "id": "audio",
+      "labels": {
+        "en": "Audio & Music",
+        "zh-CN": "音频与音乐制作"
+      }
+    },
+    {
       "id": "office",
       "labels": {
         "en": "Office & Docs",
@@ -95,6 +102,41 @@
       },
       "uniqueSkillCount": 72,
       "indexPath": "skills/3d/blender/INDEX.md"
+    },
+    {
+      "id": "logic-pro",
+      "name": "Logic Pro",
+      "shortName": "Logic Pro",
+      "category": "audio",
+      "aliases": [
+        "Logic",
+        "Logic Pro X",
+        "Apple Logic Pro",
+        "Logic Pro for Mac",
+        "LPX",
+        "Logic 编曲",
+        "逻辑音频"
+      ],
+      "description": {
+        "en": "Record and comp audio, sequence MIDI, map tempo and mix stereo or spatial masters on Mac.",
+        "zh-CN": "在 Mac 上录音、合成分段、编排 MIDI、映射速度，制作立体声或空间音频母带。"
+      },
+      "website": "https://www.apple.com/logic-pro/",
+      "os": [
+        "macos"
+      ],
+      "brandColor": "#607DA3",
+      "icon": "skills/audio/logic-pro/icon.svg",
+      "languages": [
+        "en",
+        "zh-CN"
+      ],
+      "skillCounts": {
+        "en": 63,
+        "zh-CN": 63
+      },
+      "uniqueSkillCount": 63,
+      "indexPath": "skills/audio/logic-pro/INDEX.md"
     },
     {
       "id": "figma",
@@ -7117,6 +7159,5079 @@
       "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/zh-CN/volume-scatter/",
       "assets": [
         "skills/3d/blender/zh-CN/volume-scatter/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/automation-lanes",
+      "slug": "automation-lanes",
+      "name": "logic-pro-automation-lanes",
+      "title": "Track and region automation editing",
+      "description": "Choose where automation is stored, isolate a level change with boundary points and convert between scopes.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Track Automation",
+        "Region Automation",
+        "Marquee"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Track automation vs. region automation",
+          "url": "https://support.apple.com/guide/logicpro/track-automation-vs-region-automation-lgcp967649d0/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Add automation points",
+          "url": "https://support.apple.com/guide/logicpro/add-automation-points-lgcpb1a3327b/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Adjust a range of automation points",
+          "url": "https://support.apple.com/guide/logicpro/adjust-a-range-of-automation-points-lgcpb1a31d82/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/automation-lanes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/automation-lanes/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/automation-lanes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/automation-lanes/",
+      "assets": [
+        "skills/audio/logic-pro/en/automation-lanes/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/automation-modes",
+      "slug": "automation-modes",
+      "name": "logic-pro-automation-modes",
+      "title": "Read, Touch, Latch, Write and automation offsets",
+      "description": "Predict what happens on release and choose Trim or Relative to offset existing rides.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Touch",
+        "Latch",
+        "Write",
+        "Trim",
+        "Relative"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Choose automation modes",
+          "url": "https://support.apple.com/guide/logicpro/choose-automation-modes-lgcpb1a6ab26/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Record live automation",
+          "url": "https://support.apple.com/guide/logicpro/record-live-automation-lgcpb1a6c15d/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/automation-modes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/automation-modes/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/automation-modes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/automation-modes/",
+      "assets": [
+        "skills/audio/logic-pro/en/automation-modes/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/autopunch-recording",
+      "slug": "autopunch-recording",
+      "name": "logic-pro-autopunch-recording",
+      "title": "Autopunch inside a longer cycle",
+      "description": "Separate the repeated playback range from the shorter interval recorded on each pass.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Autopunch",
+        "Cycle",
+        "Locators"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Punch in and out of audio recordings",
+          "url": "https://support.apple.com/guide/logicpro/punch-in-and-out-of-audio-recordings-lgcpb19bfd0d/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Record multiple audio takes",
+          "url": "https://support.apple.com/guide/logicpro/record-multiple-audio-takes-lgcpb19806af/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/autopunch-recording/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/autopunch-recording/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/autopunch-recording/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/autopunch-recording/",
+      "assets": [
+        "skills/audio/logic-pro/en/autopunch-recording/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/beat-breaker",
+      "slug": "beat-breaker",
+      "name": "logic-pro-beat-breaker",
+      "title": "Beat Breaker slice timing and repeats",
+      "description": "Remap the input beat of a slice, reverse its playback or repeat it inside a fixed pattern.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11.2–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Beat Breaker",
+        "Input Beat",
+        "Repeat",
+        "Speed"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Beat Breaker overview",
+          "url": "https://support.apple.com/guide/logicpro/beat-breaker-overview-lgcpd8d5d067/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Time mode",
+          "url": "https://support.apple.com/guide/logicpro/time-mode-lgcp1e1f7c86/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Work with slices",
+          "url": "https://support.apple.com/guide/logicpro/work-with-slices-lgcpae2704b6/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · What’s new in Logic Pro 12",
+          "url": "https://support.apple.com/guide/logicpro/whats-new-in-logic-pro-12-lgcp022a8b80/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/beat-breaker/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/beat-breaker/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/beat-breaker/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/beat-breaker/",
+      "assets": [
+        "skills/audio/logic-pro/en/beat-breaker/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/beat-mapping",
+      "slug": "beat-mapping",
+      "name": "logic-pro-beat-mapping",
+      "title": "Beat Mapping from MIDI notes and audio transients",
+      "description": "Anchor ruler positions to a free performance and generate tempo events without quantizing the reference.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Beat Mapping",
+        "Analyze Transients",
+        "Tempo"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · On MIDI regions",
+          "url": "https://support.apple.com/guide/logicpro/on-midi-regions-lgcp46a73246/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · On audio regions",
+          "url": "https://support.apple.com/guide/logicpro/on-audio-regions-lgcp6338b8d1/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Automatic beat mapping",
+          "url": "https://support.apple.com/guide/logicpro/automatic-beat-mapping-lgcp85d272f0/mac"
+        },
+        {
+          "title": "Midifan · 将自由录制的 MIDI 对齐到小节与节拍",
+          "url": "https://www.midifan.com/modulearticle-detailview-7910.htm"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/beat-mapping/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/beat-mapping/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/beat-mapping/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/beat-mapping/",
+      "assets": [
+        "skills/audio/logic-pro/en/beat-mapping/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/bounce-in-place",
+      "slug": "bounce-in-place",
+      "name": "logic-pro-bounce-in-place",
+      "title": "Bounce in Place sources, files and tails",
+      "description": "Render regions at their original positions and control source muting, automation and visible tail length.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Bounce in Place",
+        "Regions",
+        "Effects Tail"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Bounce regions in place",
+          "url": "https://support.apple.com/guide/logicpro/bounce-regions-in-place-lgcp8ae5826e/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Bounce a track in place",
+          "url": "https://support.apple.com/guide/logicpro/bounce-a-track-in-place-lgcp8aa3b784/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/bounce-in-place/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/bounce-in-place/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/bounce-in-place/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/bounce-in-place/",
+      "assets": [
+        "skills/audio/logic-pro/en/bounce-in-place/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/bounce-project",
+      "slug": "bounce-project",
+      "name": "logic-pro-bounce-project",
+      "title": "Project or Section bounce formats and cycle tails",
+      "description": "Set the render range, select offline or realtime processing and handle effect tails for loops and final masters.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Bounce",
+        "PCM",
+        "Dither",
+        "Realtime"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Bounce a project to an audio file",
+          "url": "https://support.apple.com/guide/logicpro/bounce-a-project-to-an-audio-file-lgcp785a41c3/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Uncompressed bounce options",
+          "url": "https://support.apple.com/guide/logicpro/uncompressed-bounce-options-lgcpb7e35135/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · About dithering algorithms",
+          "url": "https://support.apple.com/guide/logicpro/about-dithering-algorithms-lgcp44da971f/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/bounce-project/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/bounce-project/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/bounce-project/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/bounce-project/",
+      "assets": [
+        "skills/audio/logic-pro/en/bounce-project/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/channel-eq",
+      "slug": "channel-eq",
+      "name": "logic-pro-channel-eq",
+      "title": "Channel EQ bands, analyzer and mid-side processing",
+      "description": "Shape bell and cut filters, compare pre/post spectra and restrict EQ to stereo components.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Channel EQ",
+        "Analyzer",
+        "Mid Side",
+        "Q"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Channel EQ parameters",
+          "url": "https://support.apple.com/guide/logicpro/channel-eq-parameters-lgcef1edc1d7/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Use the Channel EQ Analyzer",
+          "url": "https://support.apple.com/guide/logicpro/use-the-channel-eq-analyzer-lgcef1edccd9/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/channel-eq/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/channel-eq/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/channel-eq/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/channel-eq/",
+      "assets": [
+        "skills/audio/logic-pro/en/channel-eq/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/chord-id",
+      "slug": "chord-id",
+      "name": "logic-pro-chord-id",
+      "title": "Chord ID detection and global chord groups",
+      "description": "Analyze audio or MIDI for harmony and decide when to publish the result to the Chord track.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "12–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Chord ID",
+        "Analyze Chords",
+        "Chord Groups"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Analyze the chords in audio or MIDI regions in Logic Pro for Mac",
+          "url": "https://support.apple.com/guide/logicpro/analyze-chords-audio-midi-regions-logic-pro-lgcp4993e80c/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Edit chords",
+          "url": "https://support.apple.com/guide/logicpro/edit-chords-lgcp5bdc8ead/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · What’s new in Logic Pro 12",
+          "url": "https://support.apple.com/guide/logicpro/whats-new-in-logic-pro-12-lgcp022a8b80/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/chord-id/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/chord-id/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/chord-id/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/chord-id/",
+      "assets": [
+        "skills/audio/logic-pro/en/chord-id/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/chord-track",
+      "slug": "chord-track",
+      "name": "logic-pro-chord-track",
+      "title": "Chord track entry and local chord overrides",
+      "description": "Enter a harmonic grid and choose global or region chords independently for each Session Player region.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Chord Track",
+        "Region Chords",
+        "Pitch Source"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Add and delete chords",
+          "url": "https://support.apple.com/guide/logicpro/add-and-delete-chords-lgcpae2172e3/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Choose which chords a Session Player region follows",
+          "url": "https://support.apple.com/guide/logicpro/choose-chords-a-session-player-region-lgcp87927044/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Edit chords",
+          "url": "https://support.apple.com/guide/logicpro/edit-chords-lgcp5bdc8ead/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/chord-track/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/chord-track/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/chord-track/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/chord-track/",
+      "assets": [
+        "skills/audio/logic-pro/en/chord-track/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/chromaglow",
+      "slug": "chromaglow",
+      "name": "logic-pro-chromaglow",
+      "title": "ChromaGlow drive, bypass band and filter order",
+      "description": "Choose a saturation model and control which frequencies enter it or bypass it unchanged.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "ChromaGlow",
+        "Drive",
+        "Bypass Below",
+        "Saturation"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · ChromaGlow controls",
+          "url": "https://support.apple.com/guide/logicpro/chromaglow-controls-lgcp0a30400b/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/chromaglow/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/chromaglow/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/chromaglow/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/chromaglow/",
+      "assets": [
+        "skills/audio/logic-pro/en/chromaglow/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/compressor-dynamics",
+      "slug": "compressor-dynamics",
+      "name": "logic-pro-compressor-dynamics",
+      "title": "Compressor threshold, ratio and envelope",
+      "description": "Estimate gain reduction from threshold and ratio, then tune attack, release and parallel mix.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Compressor",
+        "Ratio",
+        "Knee",
+        "Attack",
+        "Release"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Compressor main parameters",
+          "url": "https://support.apple.com/guide/logicpro/compressor-main-parameters-lgcead9636ef/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Compressor output parameters",
+          "url": "https://support.apple.com/guide/logicpro/compressor-output-parameters-lgcec5af48de/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/compressor-dynamics/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/compressor-dynamics/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/compressor-dynamics/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/compressor-dynamics/",
+      "assets": [
+        "skills/audio/logic-pro/en/compressor-dynamics/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/dolby-atmos",
+      "slug": "dolby-atmos",
+      "name": "logic-pro-dolby-atmos",
+      "title": "Dolby Atmos beds, objects and ADM export",
+      "description": "Route surround beds and independent 3D objects, monitor the render and export a spatial master.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Dolby Atmos",
+        "Spatial Audio",
+        "3D Object Panner",
+        "ADM BWF"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Create a Spatial Audio with Dolby Atmos project",
+          "url": "https://support.apple.com/guide/logicpro/create-a-spatial-audio-dolby-atmos-project-lgcp47c1ef2c/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Surround bed and 3D objects",
+          "url": "https://support.apple.com/guide/logicpro/surround-bed-and-3d-objects-lgcp401a83f1/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Export a Spatial Audio project to a Dolby Atmos ADM BWF master file",
+          "url": "https://support.apple.com/guide/logicpro/export-a-spatial-audio-project-dolby-atmos-lgcp258ed132/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/dolby-atmos/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/dolby-atmos/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/dolby-atmos/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/dolby-atmos/",
+      "assets": [
+        "skills/audio/logic-pro/en/dolby-atmos/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/drum-machine-designer",
+      "slug": "drum-machine-designer",
+      "name": "logic-pro-drum-machine-designer",
+      "title": "Drum Machine Designer pad routing and choke groups",
+      "description": "Layer pad sounds, remap trigger notes, mute overlapping decays and split patterns by kit piece.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Drum Machine Designer",
+        "Pad",
+        "Exclusive Group",
+        "DMD"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Use pad controls",
+          "url": "https://support.apple.com/guide/logicpro/use-pad-controls-lgcpdcdd1d7a/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Use Step Sequencer with Drum Machine Designer",
+          "url": "https://support.apple.com/guide/logicpro/use-step-sequencer-with-drum-machine-designer-lgcp38edb881/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/drum-machine-designer/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/drum-machine-designer/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/drum-machine-designer/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/drum-machine-designer/",
+      "assets": [
+        "skills/audio/logic-pro/en/drum-machine-designer/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/drum-replacement",
+      "slug": "drum-replacement",
+      "name": "logic-pro-drum-replacement",
+      "title": "Drum replacement and MIDI doubling",
+      "description": "Detect drum transients, select a trigger note and offset the new instrument against the source.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Drum Replacement",
+        "Doubling",
+        "Trigger Note"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Replace or double drum sounds",
+          "url": "https://support.apple.com/guide/logicpro/replace-or-double-drum-sounds-lgcpc6df7141/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/drum-replacement/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/drum-replacement/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/drum-replacement/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/drum-replacement/",
+      "assets": [
+        "skills/audio/logic-pro/en/drum-replacement/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/features-key-commands",
+      "slug": "features-key-commands",
+      "name": "logic-pro-features-key-commands",
+      "title": "Complete Features and key assignments",
+      "description": "Find advanced controls across versions and resolve conflicting shortcuts by editing their assignments.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Complete Features",
+        "Advanced",
+        "Key Commands"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · What’s new in Logic Pro 12",
+          "url": "https://support.apple.com/guide/logicpro/whats-new-in-logic-pro-12-lgcp022a8b80/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Assign key commands",
+          "url": "https://support.apple.com/guide/logicpro/assign-key-commands-lgcp41ff6979/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/features-key-commands/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/features-key-commands/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/features-key-commands/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/features-key-commands/",
+      "assets": [
+        "skills/audio/logic-pro/en/features-key-commands/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/flashback-capture",
+      "slug": "flashback-capture",
+      "name": "logic-pro-flashback-capture",
+      "title": "Flashback Capture buffers for MIDI and audio",
+      "description": "Recover a recent performance with Shift-R and distinguish stopped MIDI capture from playback-only audio capture.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11.2–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Flashback Capture",
+        "Capture Recording",
+        "MIDI"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Capture your most recent MIDI performance",
+          "url": "https://support.apple.com/guide/logicpro/capture-your-most-recent-midi-performance-lgcpdc0bf889/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Capture a recent audio performance",
+          "url": "https://support.apple.com/guide/logicpro/capture-a-recent-audio-performance-lgcpa5d2f9b8/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/flashback-capture/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/flashback-capture/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/flashback-capture/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/flashback-capture/",
+      "assets": [
+        "skills/audio/logic-pro/en/flashback-capture/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/flex-pitch",
+      "slug": "flex-pitch",
+      "name": "logic-pro-flex-pitch",
+      "title": "Flex Pitch note handles and MIDI extraction",
+      "description": "Reshape pitch drift, tuning, vibrato, gain and formants, then derive editable MIDI notes.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Flex Pitch",
+        "Fine Pitch",
+        "Vibrato",
+        "Formant Shift"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Edit pitch and timing with Flex Pitch",
+          "url": "https://support.apple.com/guide/logicpro/edit-pitch-and-timing-with-flex-pitch-lgcpc53e6bef/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Create MIDI from audio recordings",
+          "url": "https://support.apple.com/guide/logicpro/create-midi-from-audio-recordings-lgcpe2fd1b83/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/flex-pitch/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/flex-pitch/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/flex-pitch/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/flex-pitch/",
+      "assets": [
+        "skills/audio/logic-pro/en/flex-pitch/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/flex-time",
+      "slug": "flex-time",
+      "name": "logic-pro-flex-time",
+      "title": "Flex Time algorithms and marker anchors",
+      "description": "Choose a stretching method and confine a timing correction with one or three flex markers.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Flex Time",
+        "Slicing",
+        "Rhythmic",
+        "Polyphonic"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Flex Time algorithms and parameters",
+          "url": "https://support.apple.com/guide/logicpro/flex-time-algorithms-and-parameters-lgcpa77a4a3f/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Time stretch using flex markers",
+          "url": "https://support.apple.com/guide/logicpro/time-stretch-using-flex-markers-lgcpdca9f4c5/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Main Window Tracks",
+          "url": "https://support.apple.com/guide/logicpro/main-window-tracks-lgcpb99be9c5/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/flex-time/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/flex-time/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/flex-time/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/flex-time/",
+      "assets": [
+        "skills/audio/logic-pro/en/flex-time/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/global-arrangement",
+      "slug": "global-arrangement",
+      "name": "logic-pro-global-arrangement",
+      "title": "Global tracks and arrangement marker edits",
+      "description": "Move, copy, swap or replace complete sections by dragging arrangement markers above the tracks.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Global Tracks",
+        "Arrangement",
+        "Markers"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Show and hide global tracks",
+          "url": "https://support.apple.com/guide/logicpro/show-and-hide-global-tracks-lgcpd0e8ce94/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Edit arrangement markers",
+          "url": "https://support.apple.com/guide/logicpro/edit-arrangement-markers-lgcpf7c0a3d7/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/global-arrangement/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/global-arrangement/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/global-arrangement/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/global-arrangement/",
+      "assets": [
+        "skills/audio/logic-pro/en/global-arrangement/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/groove-quantization",
+      "slug": "groove-quantization",
+      "name": "logic-pro-groove-quantization",
+      "title": "Groove tracks and region quantize ranges",
+      "description": "Derive timing from another performance and restrict correction by distance from the grid.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Groove Track",
+        "Groove Template",
+        "Q-Range",
+        "Q-Flam"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Control timing with the groove track",
+          "url": "https://support.apple.com/guide/logicpro/control-timing-with-the-groove-track-lgcp9a69ce11/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Create groove templates",
+          "url": "https://support.apple.com/guide/logicpro/create-groove-templates-lgcp3fe6a76e/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Advanced quantization parameters",
+          "url": "https://support.apple.com/guide/logicpro/advanced-quantization-parameters-lgcp35029a2b/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/groove-quantization/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/groove-quantization/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/groove-quantization/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/groove-quantization/",
+      "assets": [
+        "skills/audio/logic-pro/en/groove-quantization/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/live-loops",
+      "slug": "live-loops",
+      "name": "logic-pro-live-loops",
+      "title": "Live Loops launch timing and performance recording",
+      "description": "Quantize cell and scene launches, hand tracks back to the timeline and capture a performance as regions.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Live Loops",
+        "Quantize Start",
+        "Cells",
+        "Scenes"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Start and stop cells",
+          "url": "https://support.apple.com/guide/logicpro/start-and-stop-cells-lgcpb461e752/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · How the Live Loops grid and Tracks area interact",
+          "url": "https://support.apple.com/guide/logicpro/live-loops-grid-tracks-area-interact-lgcp0952ea48/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Record a Live Loops performance",
+          "url": "https://support.apple.com/guide/logicpro/record-a-live-loops-performance-lgcp1bc339cf/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/live-loops/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/live-loops/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/live-loops/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/live-loops/",
+      "assets": [
+        "skills/audio/logic-pro/en/live-loops/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/loudness-targeting",
+      "slug": "loudness-targeting",
+      "name": "logic-pro-loudness-targeting",
+      "title": "Loudness Meter and true-peak limiting",
+      "description": "Measure integrated LUFS over a whole program and estimate the gain change under a true-peak constraint.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Loudness Meter",
+        "LUFS",
+        "True Peak",
+        "Limiter"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Loudness Meter",
+          "url": "https://support.apple.com/guide/logicpro/loudness-meter-lgce12d9d256/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Limiter controls",
+          "url": "https://support.apple.com/guide/logicpro/limiter-controls-lgcef1becd08/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Level Meter",
+          "url": "https://support.apple.com/guide/logicpro/level-meter-lgcef24f3e79/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/loudness-targeting/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/loudness-targeting/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/loudness-targeting/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/loudness-targeting/",
+      "assets": [
+        "skills/audio/logic-pro/en/loudness-targeting/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/low-latency-monitoring",
+      "slug": "low-latency-monitoring",
+      "name": "logic-pro-low-latency-monitoring",
+      "title": "Low Latency Monitoring and buffer size",
+      "description": "Control interface buffering and identify plug-ins and sends bypassed during recording.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Low Latency Monitoring Mode",
+        "I/O Buffer Size",
+        "Low Latency Safe"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Work with plug-in latencies",
+          "url": "https://support.apple.com/guide/logicpro/work-with-plug-in-latencies-lgcpe11997ba/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Audio Devices settings",
+          "url": "https://support.apple.com/guide/logicpro/audio-devices-settings-lgcpbb81aca5/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/low-latency-monitoring/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/low-latency-monitoring/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/low-latency-monitoring/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/low-latency-monitoring/",
+      "assets": [
+        "skills/audio/logic-pro/en/low-latency-monitoring/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/marquee-selections",
+      "slug": "marquee-selections",
+      "name": "logic-pro-marquee-selections",
+      "title": "Marquee ranges across tracks",
+      "description": "Isolate a time range across lanes, omit individual tracks and split regions at both selection edges.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Marquee Tool",
+        "Marquee Ruler",
+        "Split"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Select parts of regions",
+          "url": "https://support.apple.com/guide/logicpro/select-parts-of-regions-lgcpf7c0ae21/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Assign tools",
+          "url": "https://support.apple.com/guide/logicpro/assign-tools-lgcp5b365bf4/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/marquee-selections/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/marquee-selections/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/marquee-selections/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/marquee-selections/",
+      "assets": [
+        "skills/audio/logic-pro/en/marquee-selections/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/mastering-assistant",
+      "slug": "mastering-assistant",
+      "name": "logic-pro-mastering-assistant",
+      "title": "Mastering Assistant analysis and level matching",
+      "description": "Control the analysis range, scale automatic EQ and compare mastering changes at compensated loudness.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Mastering Assistant",
+        "Auto EQ",
+        "Loudness Compensation"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Add Mastering Assistant to a project",
+          "url": "https://support.apple.com/guide/logicpro/add-mastering-assistant-to-a-project-lgcpcdadb295/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Mastering Assistant parameters",
+          "url": "https://support.apple.com/guide/logicpro/mastering-assistant-parameters-lgcpa4b810ba/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/mastering-assistant/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/mastering-assistant/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/mastering-assistant/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/mastering-assistant/",
+      "assets": [
+        "skills/audio/logic-pro/en/mastering-assistant/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/match-eq",
+      "slug": "match-eq",
+      "name": "logic-pro-match-eq",
+      "title": "Match EQ learning and correction depth",
+      "description": "Learn two spectra, derive their difference and scale or invert the resulting curve.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Match EQ",
+        "Reference Learn",
+        "Current Learn",
+        "Smoothing"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Match EQ parameters",
+          "url": "https://support.apple.com/guide/logicpro/match-eq-parameters-lgcef1edbd51/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Use Match EQ",
+          "url": "https://support.apple.com/guide/logicpro/use-match-eq-lgcef1edc5c5/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/match-eq/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/match-eq/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/match-eq/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/match-eq/",
+      "assets": [
+        "skills/audio/logic-pro/en/match-eq/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/midi-controller-events",
+      "slug": "midi-controller-events",
+      "name": "logic-pro-midi-controller-events",
+      "title": "MIDI controller lanes and Event List values",
+      "description": "Edit continuous controller data graphically and isolate individual pedal or modulation events by number.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "MIDI CC",
+        "Event List",
+        "Sustain",
+        "Modulation"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Automation/MIDI area in the Piano Roll Editor",
+          "url": "https://support.apple.com/guide/logicpro/automationmidi-area-in-the-piano-roll-editor-lgcpa90a61bf/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Control change events",
+          "url": "https://support.apple.com/guide/logicpro/control-change-events-lgcp2158ecea/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Filter event types",
+          "url": "https://support.apple.com/guide/logicpro/filter-event-types-lgcp21590343/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/midi-controller-events/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/midi-controller-events/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/midi-controller-events/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/midi-controller-events/",
+      "assets": [
+        "skills/audio/logic-pro/en/midi-controller-events/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/midi-fx-routing",
+      "slug": "midi-fx-routing",
+      "name": "logic-pro-midi-fx-routing",
+      "title": "MIDI FX order and recording the processed output",
+      "description": "Place a MIDI recording point after selected plug-ins and route generated notes to another instrument track.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "MIDI FX",
+        "Record MIDI to Track Here",
+        "Internal MIDI In"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Use MIDI plug-ins",
+          "url": "https://support.apple.com/guide/logicpro/use-midi-plug-ins-lgcef1c11e8f/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Route MIDI internally to software instrument tracks",
+          "url": "https://support.apple.com/guide/logicpro/route-midi-internally-software-instrument-lgcp1efa7c4d/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/midi-fx-routing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/midi-fx-routing/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/midi-fx-routing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/midi-fx-routing/",
+      "assets": [
+        "skills/audio/logic-pro/en/midi-fx-routing/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/midi-transform",
+      "slug": "midi-transform",
+      "name": "logic-pro-midi-transform",
+      "title": "MIDI Transform conditions and preset operations",
+      "description": "Humanize note events, cap velocities or scale both event positions and lengths for half or double speed.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "MIDI Transform",
+        "Humanize",
+        "Velocity Limiter",
+        "Double Speed"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Use MIDI transform sets",
+          "url": "https://support.apple.com/guide/logicpro/use-midi-transform-sets-lgcp215821c0/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · MIDI Transform window presets",
+          "url": "https://support.apple.com/guide/logicpro/midi-transform-window-presets-lgcp215831be/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/midi-transform/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/midi-transform/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/midi-transform/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/midi-transform/",
+      "assets": [
+        "skills/audio/logic-pro/en/midi-transform/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/multi-output-instruments",
+      "slug": "multi-output-instruments",
+      "name": "logic-pro-multi-output-instruments",
+      "title": "Multi-output instruments and mixer returns",
+      "description": "Expose secondary plug-in outputs as aux strips for separate processing, automation and export.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Multi Output",
+        "Aux",
+        "Instrument"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Use multi-output instruments",
+          "url": "https://support.apple.com/guide/logicpro/use-multi-output-instruments-lgcp8e887f45/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Use multi-output instruments",
+          "url": "https://support.apple.com/guide/logicpro/use-multi-output-instruments-lgcp4ff5d47e/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/multi-output-instruments/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/multi-output-instruments/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/multi-output-instruments/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/multi-output-instruments/",
+      "assets": [
+        "skills/audio/logic-pro/en/multi-output-instruments/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/multitrack-export",
+      "slug": "multitrack-export",
+      "name": "logic-pro-multitrack-export",
+      "title": "Export All Tracks and multi-output files",
+      "description": "Render aligned tracks, separate instrument returns and control the processing printed into each file.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Export All Tracks as Audio Files",
+        "Stems",
+        "Multi Output"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Export tracks as audio files",
+          "url": "https://support.apple.com/guide/logicpro/export-tracks-as-audio-files-lgcpb27f70f9/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Create tracks for signal flow channel strips",
+          "url": "https://support.apple.com/guide/logicpro/create-tracks-for-signal-flow-channel-strips-lgcp15757aa8/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/multitrack-export/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/multitrack-export/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/multitrack-export/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/multitrack-export/",
+      "assets": [
+        "skills/audio/logic-pro/en/multitrack-export/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/parallel-compression",
+      "slug": "parallel-compression",
+      "name": "logic-pro-parallel-compression",
+      "title": "Parallel compression on a shared aux",
+      "description": "Blend a compressed bus return with dry tracks and distinguish send level from return gain.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Parallel Compression",
+        "Aux",
+        "Bus",
+        "Compressor"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Route audio via send effects",
+          "url": "https://support.apple.com/guide/logicpro/route-audio-via-send-effects-lgcp8ea0091c/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Create mix subgroups",
+          "url": "https://support.apple.com/guide/logicpro/create-mix-subgroups-lgcp8e8310ed/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Compressor output parameters",
+          "url": "https://support.apple.com/guide/logicpro/compressor-output-parameters-lgcec5af48de/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/parallel-compression/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/parallel-compression/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/parallel-compression/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/parallel-compression/",
+      "assets": [
+        "skills/audio/logic-pro/en/parallel-compression/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/phase-locked-editing",
+      "slug": "phase-locked-editing",
+      "name": "logic-pro-phase-locked-editing",
+      "title": "Phase-locked multitrack quantization",
+      "description": "Choose timing references and move related microphone tracks together during Flex edits.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Quantize-Locked",
+        "Q-Reference",
+        "Groups",
+        "Flex Time"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Quantize Flex Time activated tracks",
+          "url": "https://support.apple.com/guide/logicpro/quantize-flex-time-activated-tracks-lgcp7e16b361/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Group Settings window",
+          "url": "https://support.apple.com/guide/logicpro/group-settings-window-lgcp8e9b8705/mac"
+        },
+        {
+          "title": "Why Logic Pro Rules · Editing multiple tracks with groups",
+          "url": "https://whylogicprorules.com/groups/"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/phase-locked-editing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/phase-locked-editing/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/phase-locked-editing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/phase-locked-editing/",
+      "assets": [
+        "skills/audio/logic-pro/en/phase-locked-editing/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/piano-roll-brush",
+      "slug": "piano-roll-brush",
+      "name": "logic-pro-piano-roll-brush",
+      "title": "Brush patterns, legato trims and velocity",
+      "description": "Paint repeated MIDI figures, trim ends against following notes and preserve velocity differences.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Brush Tool",
+        "Legato",
+        "Velocity",
+        "Piano Roll"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Add notes",
+          "url": "https://support.apple.com/guide/logicpro/add-notes-lgcpa904cb3a/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Resize notes",
+          "url": "https://support.apple.com/guide/logicpro/resize-notes-lgcpa90a4474/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Edit note velocity",
+          "url": "https://support.apple.com/guide/logicpro/edit-note-velocity-lgcpa8fee137/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/piano-roll-brush/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/piano-roll-brush/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/piano-roll-brush/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/piano-roll-brush/",
+      "assets": [
+        "skills/audio/logic-pro/en/piano-roll-brush/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/piano-roll-quantize",
+      "slug": "piano-roll-quantize",
+      "name": "logic-pro-piano-roll-quantize",
+      "title": "Piano Roll timing and scale quantization",
+      "description": "Correct selected note starts by a percentage and constrain pitches to a root and scale.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Piano Roll",
+        "Time Quantize",
+        "Scale Quantize",
+        "Swing"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Quantize the timing of notes",
+          "url": "https://support.apple.com/guide/logicpro/quantize-the-timing-of-notes-lgcpfa6e7f80/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Quantize the pitch of notes",
+          "url": "https://support.apple.com/guide/logicpro/quantize-the-pitch-of-notes-lgcpf4f544d2/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/piano-roll-quantize/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/piano-roll-quantize/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/piano-roll-quantize/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/piano-roll-quantize/",
+      "assets": [
+        "skills/audio/logic-pro/en/piano-roll-quantize/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/project-alternatives",
+      "slug": "project-alternatives",
+      "name": "logic-pro-project-alternatives",
+      "title": "Project alternatives and saved backups",
+      "description": "Branch a complete arrangement or mix and recover an earlier save within the chosen alternative.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Project Alternatives",
+        "Revert To",
+        "Backups"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Use project alternatives and backups",
+          "url": "https://support.apple.com/guide/logicpro/use-project-alternatives-and-backups-lgcpa158ef77/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Manage project assets",
+          "url": "https://support.apple.com/guide/logicpro/manage-project-assets-lgcpce0d70e7/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/project-alternatives/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/project-alternatives/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/project-alternatives/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/project-alternatives/",
+      "assets": [
+        "skills/audio/logic-pro/en/project-alternatives/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/project-consolidation",
+      "slug": "project-consolidation",
+      "name": "logic-pro-project-consolidation",
+      "title": "Project asset consolidation and cleanup",
+      "description": "Copy referenced assets into a portable project and distinguish unused audio, unreferenced files and saved backups.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Consolidate",
+        "Clean Up",
+        "Assets",
+        "Backups"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Manage project assets",
+          "url": "https://support.apple.com/guide/logicpro/manage-project-assets-lgcpce0d70e7/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Consolidate assets in a project",
+          "url": "https://support.apple.com/guide/logicpro/consolidate-assets-in-a-project-lgcpce09b9d8/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Clean up projects",
+          "url": "https://support.apple.com/guide/logicpro/clean-up-projects-lgcpce0efc05/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/project-consolidation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/project-consolidation/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/project-consolidation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/project-consolidation/",
+      "assets": [
+        "skills/audio/logic-pro/en/project-consolidation/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/quick-sampler-slicing",
+      "slug": "quick-sampler-slicing",
+      "name": "logic-pro-quick-sampler-slicing",
+      "title": "Quick Sampler slicing and MIDI reconstruction",
+      "description": "Set slice boundaries, assign them to keys and copy the source rhythm to a MIDI region.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Quick Sampler",
+        "Slice",
+        "Transient",
+        "Copy MIDI Pattern"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Add audio to Quick Sampler",
+          "url": "https://support.apple.com/guide/logicpro/add-audio-to-quick-sampler-lgcpc1e3525a/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Slice mode",
+          "url": "https://support.apple.com/guide/logicpro/slice-mode-lgcp18515788/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/quick-sampler-slicing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/quick-sampler-slicing/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/quick-sampler-slicing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/quick-sampler-slicing/",
+      "assets": [
+        "skills/audio/logic-pro/en/quick-sampler-slicing/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/quick-swipe-comping",
+      "slug": "quick-swipe-comping",
+      "name": "logic-pro-quick-swipe-comping",
+      "title": "Take folders and Quick Swipe Comping",
+      "description": "Assemble a comp from overlapping takes, revise its boundaries and choose between flattening and merging.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Take Folder",
+        "Quick Swipe Comping",
+        "Flatten"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Create and save comps",
+          "url": "https://support.apple.com/guide/logicpro/create-and-save-comps-lgcpb193382e/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Edit comps",
+          "url": "https://support.apple.com/guide/logicpro/edit-comps-lgcpb19217b1/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Flatten and merge take folders",
+          "url": "https://support.apple.com/guide/logicpro/flatten-and-merge-take-folders-lgcpb1998a98/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/quick-swipe-comping/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/quick-swipe-comping/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/quick-swipe-comping/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/quick-swipe-comping/",
+      "assets": [
+        "skills/audio/logic-pro/en/quick-swipe-comping/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/region-fades",
+      "slug": "region-fades",
+      "name": "logic-pro-region-fades",
+      "title": "Fade curves, crossfades and speed ramps",
+      "description": "Shape region transitions with the Fade tool and switch level ramps to tape-style speed changes.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Fade Tool",
+        "Speed Up",
+        "Slow Down",
+        "Crossfade"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Create fades on audio regions",
+          "url": "https://support.apple.com/guide/logicpro/create-fades-on-audio-regions-lgcpf7c0ee6c/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Edit fades",
+          "url": "https://support.apple.com/guide/logicpro/edit-fades-lgcpf7c0cd53/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/region-fades/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/region-fades/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/region-fades/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/region-fades/",
+      "assets": [
+        "skills/audio/logic-pro/en/region-fades/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/sampler-key-mapping",
+      "slug": "sampler-key-mapping",
+      "name": "logic-pro-sampler-key-mapping",
+      "title": "Sampler key ranges and velocity layers",
+      "description": "Map multiple samples by pitch and velocity and control how overlapping zones respond.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Sampler",
+        "Mapping",
+        "Zone",
+        "Root Key"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Use the Key Mapping Editor",
+          "url": "https://support.apple.com/guide/logicpro/use-the-key-mapping-editor-lgsifc861598/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Create zones with drag and drop",
+          "url": "https://support.apple.com/guide/logicpro/create-zones-with-drag-and-drop-lgsifc8654f8/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Graphically edit zones and groups",
+          "url": "https://support.apple.com/guide/logicpro/graphically-edit-zones-and-groups-lgsifc862585/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/sampler-key-mapping/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/sampler-key-mapping/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/sampler-key-mapping/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/sampler-key-mapping/",
+      "assets": [
+        "skills/audio/logic-pro/en/sampler-key-mapping/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/screensets",
+      "slug": "screensets",
+      "name": "logic-pro-screensets",
+      "title": "Screenset recall, duplication and locking",
+      "description": "Store window placement and zoom in numbered layouts and keep a locked recall point.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Screensets",
+        "Lock",
+        "Window layouts"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Create, recall, and switch screensets",
+          "url": "https://support.apple.com/guide/logicpro/create-recall-and-switch-screensets-lgcp9bbbcb23/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Protect, copy, rename, and delete screensets",
+          "url": "https://support.apple.com/guide/logicpro/protect-copy-rename-and-delete-screensets-lgcpa0ac0fcf/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/screensets/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/screensets/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/screensets/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/screensets/",
+      "assets": [
+        "skills/audio/logic-pro/en/screensets/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/selection-processing",
+      "slug": "selection-processing",
+      "name": "logic-pro-selection-processing",
+      "title": "Selection-Based Processing and alternate takes",
+      "description": "Render effects on a marquee range using two plug-in chains and keep the unprocessed take available.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Selection-Based Processing",
+        "Marquee",
+        "Audio FX"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Use selection-based processing",
+          "url": "https://support.apple.com/guide/logicpro/use-selection-based-processing-lgcp58245be1/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Select parts of regions",
+          "url": "https://support.apple.com/guide/logicpro/select-parts-of-regions-lgcpf7c0ae21/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/selection-processing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/selection-processing/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/selection-processing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/selection-processing/",
+      "assets": [
+        "skills/audio/logic-pro/en/selection-processing/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/send-modes",
+      "slug": "send-modes",
+      "name": "logic-pro-send-modes",
+      "title": "Mixer send positions and independent pan",
+      "description": "Tap a channel before or after its fader and build an independent cue mix with Sends on Faders.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Sends",
+        "Pre Fader",
+        "Post Pan",
+        "Sends on Faders"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Route audio via send effects",
+          "url": "https://support.apple.com/guide/logicpro/route-audio-via-send-effects-lgcp8ea0091c/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Adjust panning for sends independently",
+          "url": "https://support.apple.com/guide/logicpro/adjust-panning-for-sends-independently-lgcp434ffa19/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/send-modes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/send-modes/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/send-modes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/send-modes/",
+      "assets": [
+        "skills/audio/logic-pro/en/send-modes/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/session-players",
+      "slug": "session-players",
+      "name": "logic-pro-session-players",
+      "title": "Session Player performance and rhythm following",
+      "description": "Control density, dynamics and timing, borrow a rhythmic reference and convert a performance to MIDI.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Session Players",
+        "Drummer",
+        "Bass Player",
+        "Keyboard Player"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Edit a Session Player performance",
+          "url": "https://support.apple.com/guide/logicpro/edit-a-session-player-performance-lgcp74b34026/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Follow rhythm of chords and other tracks",
+          "url": "https://support.apple.com/guide/logicpro/follow-rhythm-of-chords-and-other-tracks-lgcpca8dca3d/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Convert Session Player regions into MIDI or pattern regions",
+          "url": "https://support.apple.com/guide/logicpro/convert-session-player-regions-midi-pattern-lgcpcde743bf/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/session-players/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/session-players/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/session-players/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/session-players/",
+      "assets": [
+        "skills/audio/logic-pro/en/session-players/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/sidechain-ducking",
+      "slug": "sidechain-ducking",
+      "name": "logic-pro-sidechain-ducking",
+      "title": "Compressor sidechain ducking with a trigger bus",
+      "description": "Route an external key signal to the detector and time gain reduction independently of the audible path.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Side Chain",
+        "Ducking",
+        "Compressor",
+        "Bus"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Compressor side chain parameters",
+          "url": "https://support.apple.com/guide/logicpro/compressor-side-chain-parameters-lgce0b2501de/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Route audio via send effects",
+          "url": "https://support.apple.com/guide/logicpro/route-audio-via-send-effects-lgcp8ea0091c/mac"
+        },
+        {
+          "title": "Why Logic Pro Rules · External and internal sidechaining",
+          "url": "https://whylogicprorules.com/external-vs-internal-sidechaining/"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/sidechain-ducking/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/sidechain-ducking/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/sidechain-ducking/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/sidechain-ducking/",
+      "assets": [
+        "skills/audio/logic-pro/en/sidechain-ducking/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/smart-controls",
+      "slug": "smart-controls",
+      "name": "logic-pro-smart-controls",
+      "title": "Smart Controls with multiple parameter mappings",
+      "description": "Assign several plug-in parameters to one knob, scale their ranges and learn a hardware control.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Smart Controls",
+        "Parameter Mapping",
+        "Learn"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Map screen controls",
+          "url": "https://support.apple.com/guide/logicpro/map-screen-controls-lgcp076273cd/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Edit mapping parameters",
+          "url": "https://support.apple.com/guide/logicpro/edit-mapping-parameters-lgcpc1eebede/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Assign hardware controls to screen controls",
+          "url": "https://support.apple.com/guide/logicpro/assign-hardware-controls-to-screen-controls-lgcp0155c51f/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Global Commands",
+          "url": "https://support.apple.com/guide/logicpro/global-commands-lgcp02bf31b6/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/smart-controls/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/smart-controls/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/smart-controls/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/smart-controls/",
+      "assets": [
+        "skills/audio/logic-pro/en/smart-controls/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/smart-tempo",
+      "slug": "smart-tempo",
+      "name": "logic-pro-smart-tempo",
+      "title": "Smart Tempo project modes and region following",
+      "description": "Select Keep, Adapt or Auto and decide how closely individual recordings follow the project grid.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Smart Tempo",
+        "Keep",
+        "Adapt",
+        "Auto",
+        "Flex & Follow"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Choose the Project Tempo mode",
+          "url": "https://support.apple.com/guide/logicpro/choose-the-project-tempo-mode-lgcpca199cf6/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Choose the Smart Tempo setting",
+          "url": "https://support.apple.com/guide/logicpro/choose-the-smart-tempo-setting-lgcpb7abb9cc/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · What’s new in Logic Pro 12",
+          "url": "https://support.apple.com/guide/logicpro/whats-new-in-logic-pro-12-lgcp022a8b80/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/smart-tempo/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/smart-tempo/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/smart-tempo/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/smart-tempo/",
+      "assets": [
+        "skills/audio/logic-pro/en/smart-tempo/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/smart-tempo-hints",
+      "slug": "smart-tempo-hints",
+      "name": "logic-pro-smart-tempo-hints",
+      "title": "Smart Tempo Editor hints and downbeat repair",
+      "description": "Correct bar placement and ambiguous tempo detection using downbeat, beat and meter hints.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Smart Tempo Editor",
+        "Hint Mode",
+        "Downbeat"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Improve the tempo analysis using hints",
+          "url": "https://support.apple.com/guide/logicpro/improve-the-tempo-analysis-using-hints-lgcpb99c36d7/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Correct tempo analysis results using beat markers",
+          "url": "https://support.apple.com/guide/logicpro/correct-tempo-analysis-results-beat-markers-lgcp644481aa/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/smart-tempo-hints/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/smart-tempo-hints/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/smart-tempo-hints/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/smart-tempo-hints/",
+      "assets": [
+        "skills/audio/logic-pro/en/smart-tempo-hints/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/snap-drag-modes",
+      "slug": "snap-drag-modes",
+      "name": "logic-pro-snap-drag-modes",
+      "title": "Snap offsets and region drag modes",
+      "description": "Preserve timing offsets, trim overlaps or move adjacent regions as a block when closing gaps.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Snap",
+        "Drag",
+        "Shuffle",
+        "X-Fade"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Snap items to the grid",
+          "url": "https://support.apple.com/guide/logicpro/snap-items-to-the-grid-lgcpf7c0f66a/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Control positioning with drag modes",
+          "url": "https://support.apple.com/guide/logicpro/control-positioning-with-drag-modes-lgcpf7c0a2ec/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/snap-drag-modes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/snap-drag-modes/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/snap-drag-modes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/snap-drag-modes/",
+      "assets": [
+        "skills/audio/logic-pro/en/snap-drag-modes/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/space-designer",
+      "slug": "space-designer",
+      "name": "logic-pro-space-designer",
+      "title": "Space Designer impulse response and return timing",
+      "description": "Load a sampled space, separate predelay from IR offset and shape the tail on a wet return.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Space Designer",
+        "Impulse Response",
+        "Predelay",
+        "Aux"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Use impulse responses",
+          "url": "https://support.apple.com/guide/logicpro/use-impulse-responses-lgcef2af4d05/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Use global controls",
+          "url": "https://support.apple.com/guide/logicpro/use-global-controls-lgcee0be400c/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Use output controls",
+          "url": "https://support.apple.com/guide/logicpro/use-output-controls-lgcece95b995/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/space-designer/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/space-designer/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/space-designer/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/space-designer/",
+      "assets": [
+        "skills/audio/logic-pro/en/space-designer/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/stem-bounces",
+      "slug": "stem-bounces",
+      "name": "logic-pro-stem-bounces",
+      "title": "Subgroup stems and shared effect returns",
+      "description": "Print group processing and shared ambience in separate aligned passes while retaining sidechain triggers.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Stems",
+        "Aux",
+        "Bus",
+        "Solo",
+        "Bounce"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Create mix subgroups",
+          "url": "https://support.apple.com/guide/logicpro/create-mix-subgroups-lgcp8e8310ed/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Bounce a project to an audio file",
+          "url": "https://support.apple.com/guide/logicpro/bounce-a-project-to-an-audio-file-lgcp785a41c3/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Create tracks for signal flow channel strips",
+          "url": "https://support.apple.com/guide/logicpro/create-tracks-for-signal-flow-channel-strips-lgcp15757aa8/mac"
+        },
+        {
+          "title": "Why Logic Pro Rules · Exporting send effects",
+          "url": "https://whylogicprorules.com/export-send-auxiliary-effects/"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/stem-bounces/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/stem-bounces/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/stem-bounces/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/stem-bounces/",
+      "assets": [
+        "skills/audio/logic-pro/en/stem-bounces/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/stem-splitter",
+      "slug": "stem-splitter",
+      "name": "logic-pro-stem-splitter",
+      "title": "Stem Splitter extraction and custom submixes",
+      "description": "Separate one mixed recording into editable audio regions and combine remaining parts in a submix.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Stem Splitter",
+        "Submix",
+        "Summing Stack"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Extract vocal and instrumental stems with Stem Splitter",
+          "url": "https://support.apple.com/guide/logicpro/extract-vocal-instrumental-stems-stem-lgcp61bae908/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · What’s new in Logic Pro 13",
+          "url": "https://support.apple.com/guide/logicpro/whats-new-in-logic-pro-13-lgcp4a62a494/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/stem-splitter/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/stem-splitter/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/stem-splitter/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/stem-splitter/",
+      "assets": [
+        "skills/audio/logic-pro/en/stem-splitter/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/step-sequencer",
+      "slug": "step-sequencer",
+      "name": "logic-pro-step-sequencer",
+      "title": "Step Sequencer pattern length and subrows",
+      "description": "Edit step values in parallel lanes and run independent row loops inside a pattern region.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Step Sequencer",
+        "Pattern Region",
+        "Subrows",
+        "Chance"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Pattern creation basics",
+          "url": "https://support.apple.com/guide/logicpro/pattern-creation-basics-lgcp29221958/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Use edit modes",
+          "url": "https://support.apple.com/guide/logicpro/use-edit-modes-lgcpf8b9a06c/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Edit rows",
+          "url": "https://support.apple.com/guide/logicpro/edit-rows-lgcpdccf3f37/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/step-sequencer/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/step-sequencer/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/step-sequencer/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/step-sequencer/",
+      "assets": [
+        "skills/audio/logic-pro/en/step-sequencer/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/strip-silence",
+      "slug": "strip-silence",
+      "name": "logic-pro-strip-silence",
+      "title": "Remove Silence thresholds and region edges",
+      "description": "Split audio at sustained gaps and retain soft attacks and decay tails with adjustable margins.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Remove Silence",
+        "Strip Silence",
+        "Threshold"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Remove silent passages",
+          "url": "https://support.apple.com/guide/logicpro/remove-silent-passages-lgcp86ee7672/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Uses for Remove Silence",
+          "url": "https://support.apple.com/guide/logicpro/uses-for-remove-silence-lgcp5e08f225/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/strip-silence/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/strip-silence/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/strip-silence/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/strip-silence/",
+      "assets": [
+        "skills/audio/logic-pro/en/strip-silence/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/tempo-curves",
+      "slug": "tempo-curves",
+      "name": "logic-pro-tempo-curves",
+      "title": "Tempo points and curved ramps",
+      "description": "Shape accelerations and decelerations between tempo events and remove a curve without losing endpoints.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Tempo Track",
+        "Tempo Curve",
+        "Tempo List"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Add and edit tempo points",
+          "url": "https://support.apple.com/guide/logicpro/add-and-edit-tempo-points-lgcpd20f7149/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Create tempo curves",
+          "url": "https://support.apple.com/guide/logicpro/create-tempo-curves-lgcpf7cb8542/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/tempo-curves/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/tempo-curves/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/tempo-curves/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/tempo-curves/",
+      "assets": [
+        "skills/audio/logic-pro/en/tempo-curves/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/track-alternatives",
+      "slug": "track-alternatives",
+      "name": "logic-pro-track-alternatives",
+      "title": "Track Alternatives and inactive lanes",
+      "description": "Audition alternate region layouts on one channel strip and promote material without copying mixer settings.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Track Alternatives",
+        "Show Inactive",
+        "Duplicate"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Use track alternatives",
+          "url": "https://support.apple.com/guide/logicpro/use-track-alternatives-lgcp002c4e63/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/track-alternatives/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/track-alternatives/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/track-alternatives/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/track-alternatives/",
+      "assets": [
+        "skills/audio/logic-pro/en/track-alternatives/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/track-freeze",
+      "slug": "track-freeze",
+      "name": "logic-pro-track-freeze",
+      "title": "Track Freeze render points and editable inserts",
+      "description": "Cache the instrument or the full pre-fader signal and identify which processing remains live.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Freeze",
+        "Source Only",
+        "Pre Fader"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Freeze tracks",
+          "url": "https://support.apple.com/guide/logicpro/freeze-tracks-lgcpf1cbfd51/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Edit track parameters",
+          "url": "https://support.apple.com/guide/logicpro/edit-track-parameters-lgcpfe5986f5/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/track-freeze/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/track-freeze/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/track-freeze/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/track-freeze/",
+      "assets": [
+        "skills/audio/logic-pro/en/track-freeze/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/track-import",
+      "slug": "track-import",
+      "name": "logic-pro-track-import",
+      "title": "Track Import columns and bus remapping",
+      "description": "Transfer a mix setup, selected regions or automation between projects while resolving bus number conflicts.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Track Import",
+        "Keep Bus Number",
+        "Routing"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Import data and settings from other projects",
+          "url": "https://support.apple.com/guide/logicpro/import-data-and-settings-from-other-projects-lgcpce085447/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Manage project assets",
+          "url": "https://support.apple.com/guide/logicpro/manage-project-assets-lgcpce0d70e7/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/track-import/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/track-import/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/track-import/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/track-import/",
+      "assets": [
+        "skills/audio/logic-pro/en/track-import/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/track-stacks",
+      "slug": "track-stacks",
+      "name": "logic-pro-track-stacks",
+      "title": "Folder and summing Track Stacks",
+      "description": "Choose between VCA control and a shared audio path, then layer software instruments from the main track.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Track Stack",
+        "Folder Stack",
+        "Summing Stack",
+        "VCA"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Track stacks overview",
+          "url": "https://support.apple.com/guide/logicpro/track-stacks-overview-lgcp9bc4b63d/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Create and edit track stacks",
+          "url": "https://support.apple.com/guide/logicpro/create-and-edit-track-stacks-lgcp5bafa811/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/track-stacks/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/track-stacks/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/track-stacks/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/track-stacks/",
+      "assets": [
+        "skills/audio/logic-pro/en/track-stacks/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/varispeed",
+      "slug": "varispeed",
+      "name": "logic-pro-varispeed",
+      "title": "Varispeed modes and resulting tempo",
+      "description": "Scale project speed with pitch compensation, tape-style pitch change or external MIDI transposition.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Varispeed",
+        "Speed Only",
+        "Detune"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Use Varispeed to alter the speed and pitch of audio",
+          "url": "https://support.apple.com/guide/logicpro/varispeed-alter-speed-pitch-audio-lgcp1cc678a7/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Customize the control bar",
+          "url": "https://support.apple.com/guide/logicpro/customize-the-control-bar-lgcp5bdd6d9d/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/varispeed/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/varispeed/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/varispeed/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/varispeed/",
+      "assets": [
+        "skills/audio/logic-pro/en/varispeed/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/en/vca-faders",
+      "slug": "vca-faders",
+      "name": "logic-pro-vca-faders",
+      "title": "VCA faders and audio subgroups",
+      "description": "Move levels across different outputs and predict how grouped post-fader sends respond.",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "VCA Fader",
+        "Subgroup",
+        "Post Fader"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Use VCA groups",
+          "url": "https://support.apple.com/guide/logicpro/use-vca-groups-lgcp4d50f425/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Create mix subgroups",
+          "url": "https://support.apple.com/guide/logicpro/create-mix-subgroups-lgcp8e8310ed/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/en/vca-faders/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/en/vca-faders/SKILL.md",
+      "webPath": "skills/audio/logic-pro/en/vca-faders/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/en/vca-faders/",
+      "assets": [
+        "skills/audio/logic-pro/en/vca-faders/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/automation-lanes",
+      "slug": "automation-lanes",
+      "name": "logic-pro-automation-lanes",
+      "title": "轨道与片段自动化编辑",
+      "description": "选择自动化存储位置，用边界点限制电平变化并转换自动化的归属。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "轨道自动化",
+        "片段自动化",
+        "选取框"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 轨道自动化 vs. 片段自动化",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp967649d0/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 添加自动化点",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpb1a3327b/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 调整一组自动化点",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpb1a31d82/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/automation-lanes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/automation-lanes/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/automation-lanes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/automation-lanes/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/automation-lanes/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/automation-modes",
+      "slug": "automation-modes",
+      "name": "logic-pro-automation-modes",
+      "title": "自动化的读取、触摸、锁定、写入与偏移",
+      "description": "判断松开控制后的写入行为，用修剪或相对模式偏移已有自动化。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "触摸",
+        "锁定",
+        "写入",
+        "修剪",
+        "相对"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 选取自动化模式",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpb1a6ab26/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 录制现场自动化",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpb1a6c15d/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/automation-modes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/automation-modes/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/automation-modes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/automation-modes/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/automation-modes/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/autopunch-recording",
+      "slug": "autopunch-recording",
+      "name": "logic-pro-autopunch-recording",
+      "title": "在较长循环内自动插入录音",
+      "description": "分开设置反复播放的范围与每轮实际录入的较短区间。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "自动插入",
+        "循环",
+        "定位符"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 插入音频录音的入点和出点",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpb19bfd0d/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 录制多个音频分段",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpb19806af/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/autopunch-recording/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/autopunch-recording/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/autopunch-recording/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/autopunch-recording/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/autopunch-recording/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/beat-breaker",
+      "slug": "beat-breaker",
+      "name": "logic-pro-beat-breaker",
+      "title": "Beat Breaker 切片时序与重复",
+      "description": "映射切片的输入拍位，在固定样式内倒放或重复切片。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11.2–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Beat Breaker",
+        "输入节拍",
+        "重复",
+        "速度"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Beat Breaker 概览",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpd8d5d067/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 时间模式",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp1e1f7c86/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 使用切片",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpae2704b6/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Logic Pro 12 新功能",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp022a8b80/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/beat-breaker/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/beat-breaker/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/beat-breaker/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/beat-breaker/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/beat-breaker/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/beat-mapping",
+      "slug": "beat-mapping",
+      "name": "logic-pro-beat-mapping",
+      "title": "根据 MIDI 音符和音频瞬变映射节拍",
+      "description": "将标尺位置对应到自由演奏，生成速度事件并保留参考演奏的时序。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "节拍映射",
+        "分析瞬变",
+        "速度"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 在 MIDI 片段上",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp46a73246/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 在音频片段上",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp6338b8d1/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 自动节拍映射",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp85d272f0/mac"
+        },
+        {
+          "title": "Midifan · 将自由录制的 MIDI 对齐到小节与节拍",
+          "url": "https://www.midifan.com/modulearticle-detailview-7910.htm"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/beat-mapping/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/beat-mapping/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/beat-mapping/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/beat-mapping/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/beat-mapping/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/bounce-in-place",
+      "slug": "bounce-in-place",
+      "name": "logic-pro-bounce-in-place",
+      "title": "原位并轨的源片段、文件与尾音",
+      "description": "在原位置渲染片段，控制源片段静音、自动化与可见的尾音长度。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "原位并轨",
+        "片段",
+        "效果尾音"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 原位并轨片段",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp8ae5826e/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 原位并轨一个轨道",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp8aa3b784/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/bounce-in-place/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/bounce-in-place/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/bounce-in-place/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/bounce-in-place/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/bounce-in-place/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/bounce-project",
+      "slug": "bounce-project",
+      "name": "logic-pro-bounce-project",
+      "title": "项目或部分并轨的格式与循环尾音",
+      "description": "设定渲染范围，选择离线或实时处理，并分别处理循环素材和母带尾音。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "并轨",
+        "PCM",
+        "假噪声",
+        "实时"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 将项目并轨到音频文件",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp785a41c3/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · “未压缩”并轨选项",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpb7e35135/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 关于添加假噪声算法",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp44da971f/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/bounce-project/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/bounce-project/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/bounce-project/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/bounce-project/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/bounce-project/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/channel-eq",
+      "slug": "channel-eq",
+      "name": "logic-pro-channel-eq",
+      "title": "通道均衡器的频段、分析器与中侧处理",
+      "description": "调节钟形与切除滤波器，对照均衡前后频谱并单独处理立体声分量。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "通道均衡器",
+        "分析器",
+        "中侧处理",
+        "Q 值"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 通道均衡器参数",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcef1edc1d7/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 使用通道均衡器分析器",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcef1edccd9/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/channel-eq/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/channel-eq/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/channel-eq/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/channel-eq/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/channel-eq/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/chord-id",
+      "slug": "chord-id",
+      "name": "logic-pro-chord-id",
+      "title": "Chord ID 和弦识别与全局和弦组",
+      "description": "分析音频或 MIDI 中的和声，选择何时将结果应用到和弦轨道。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "12–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Chord ID",
+        "分析和弦",
+        "和弦组"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 在 Mac 版 Logic Pro 中分析音频或 MIDI 片段中的和弦",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp4993e80c/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 编辑和弦",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp5bdc8ead/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Logic Pro 12 新功能",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp022a8b80/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/chord-id/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/chord-id/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/chord-id/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/chord-id/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/chord-id/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/chord-track",
+      "slug": "chord-track",
+      "name": "logic-pro-chord-track",
+      "title": "和弦轨道输入与片段和弦覆盖",
+      "description": "输入和弦网格，并为各伴奏乐手片段分别选择全局或片段和弦。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "和弦轨道",
+        "片段和弦",
+        "音高源"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 添加和删除和弦",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpae2172e3/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 选取伴奏乐手片段跟随的和弦",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp87927044/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 编辑和弦",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp5bdc8ead/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/chord-track/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/chord-track/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/chord-track/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/chord-track/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/chord-track/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/chromaglow",
+      "slug": "chromaglow",
+      "name": "logic-pro-chromaglow",
+      "title": "ChromaGlow 驱动、低频旁通与滤波顺序",
+      "description": "选择饱和模型，控制哪些频率进入饱和级或保持原样旁通。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "ChromaGlow",
+        "驱动",
+        "低频旁通",
+        "饱和"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · ChromaGlow 控制",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp0a30400b/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/chromaglow/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/chromaglow/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/chromaglow/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/chromaglow/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/chromaglow/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/compressor-dynamics",
+      "slug": "compressor-dynamics",
+      "name": "logic-pro-compressor-dynamics",
+      "title": "压缩器阈值、比率与包络",
+      "description": "根据阈值和比率估算增益衰减，再调节起音、释音和并行混合。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "压缩器",
+        "比率",
+        "拐点",
+        "起音",
+        "释音"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 压缩器主参数",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcead9636ef/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 压缩器输出参数",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcec5af48de/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/compressor-dynamics/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/compressor-dynamics/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/compressor-dynamics/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/compressor-dynamics/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/compressor-dynamics/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/dolby-atmos",
+      "slug": "dolby-atmos",
+      "name": "logic-pro-dolby-atmos",
+      "title": "杜比全景声底层、对象与 ADM 导出",
+      "description": "设置环绕声底层与独立 3D 对象的路由，监听渲染并导出空间音频母带。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "杜比全景声",
+        "空间音频",
+        "3D 对象声像器",
+        "ADM BWF"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 创建杜比全景声空间音频项目",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp47c1ef2c/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 环绕声底层和 3D 对象",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp401a83f1/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 将空间音频项目导出为杜比全景声 ADM BWF 主文件",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp258ed132/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/dolby-atmos/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/dolby-atmos/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/dolby-atmos/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/dolby-atmos/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/dolby-atmos/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/drum-machine-designer",
+      "slug": "drum-machine-designer",
+      "name": "logic-pro-drum-machine-designer",
+      "title": "Drum Machine Designer 鼓垫路由与互斥组",
+      "description": "叠加鼓垫音色、重映射触发音符、截断重叠尾音，按鼓件拆分样式。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Drum Machine Designer",
+        "鼓垫",
+        "互斥组",
+        "鼓件"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 使用鼓垫控制",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpdcdd1d7a/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 配合 Drum Machine Designer 使用步进音序器",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp38edb881/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/drum-machine-designer/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/drum-machine-designer/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/drum-machine-designer/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/drum-machine-designer/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/drum-machine-designer/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/drum-replacement",
+      "slug": "drum-replacement",
+      "name": "logic-pro-drum-replacement",
+      "title": "鼓音替换与 MIDI 叠加",
+      "description": "检测鼓声瞬变、选择触发音符并调整新乐器与原录音的时间差。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "鼓音替换",
+        "叠加",
+        "触发音符"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 替换或叠加鼓音",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpc6df7141/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/drum-replacement/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/drum-replacement/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/drum-replacement/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/drum-replacement/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/drum-replacement/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/features-key-commands",
+      "slug": "features-key-commands",
+      "name": "logic-pro-features-key-commands",
+      "title": "完整功能与键盘命令分配",
+      "description": "按版本查找高级控制，并在键盘命令窗口中处理快捷键冲突。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "完整功能",
+        "高级",
+        "键盘命令"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Logic Pro 12 新功能",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp022a8b80/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 分配键盘命令",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp41ff6979/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/features-key-commands/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/features-key-commands/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/features-key-commands/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/features-key-commands/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/features-key-commands/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/flashback-capture",
+      "slug": "flashback-capture",
+      "name": "logic-pro-flashback-capture",
+      "title": "MIDI 与音频的闪回采集缓存",
+      "description": "用 Shift-R 找回最近的演奏，区分停止时的 MIDI 采集与播放期间的音频采集。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11.2–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "闪回采集",
+        "采集录音",
+        "MIDI"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 采集最近的 MIDI 演奏",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpdc0bf889/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 采集最近的音频演奏",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpa5d2f9b8/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/flashback-capture/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/flashback-capture/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/flashback-capture/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/flashback-capture/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/flashback-capture/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/flex-pitch",
+      "slug": "flex-pitch",
+      "name": "logic-pro-flex-pitch",
+      "title": "Flex 音高控制点与 MIDI 提取",
+      "description": "调整音高漂移、微调、颤音、增益和共振峰，再提取可编辑的 MIDI 音符。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Flex Pitch",
+        "Flex 音高",
+        "颤音",
+        "共振峰偏移"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 使用 Flex Pitch 编辑音高和时序",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpc53e6bef/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 根据音频录音创建 MIDI",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpe2fd1b83/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/flex-pitch/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/flex-pitch/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/flex-pitch/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/flex-pitch/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/flex-pitch/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/flex-time",
+      "slug": "flex-time",
+      "name": "logic-pro-flex-time",
+      "title": "Flex Time 算法与伸缩锚点",
+      "description": "选择时间伸展方式，用一个或三个 Flex 标记控制时序修正范围。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Flex Time",
+        "切片",
+        "节奏",
+        "复音"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Flex Time 算法和参数",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpa77a4a3f/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 使用 Flex 标记伸展时间",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpdca9f4c5/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 主窗口轨道",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpb99be9c5/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/flex-time/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/flex-time/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/flex-time/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/flex-time/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/flex-time/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/global-arrangement",
+      "slug": "global-arrangement",
+      "name": "logic-pro-global-arrangement",
+      "title": "全局轨道与编配标记编辑",
+      "description": "在轨道上方拖移编配标记，整段移动、拷贝、交换或替换编配。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "全局轨道",
+        "编配标记",
+        "标记"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 显示和隐藏全局轨道",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpd0e8ce94/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 编辑编配标记",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpf7c0a3d7/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/global-arrangement/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/global-arrangement/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/global-arrangement/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/global-arrangement/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/global-arrangement/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/groove-quantization",
+      "slug": "groove-quantization",
+      "name": "logic-pro-groove-quantization",
+      "title": "音乐律动轨道与片段量化范围",
+      "description": "提取其他演奏的时序，并根据音符到网格的距离限制校正范围。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "音乐律动轨道",
+        "音乐律动模板",
+        "Q-范围",
+        "Q-琶音"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 使用音乐律动轨道控制时序",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp9a69ce11/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 创建音乐律动模板",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp3fe6a76e/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 高级量化参数",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp35029a2b/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/groove-quantization/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/groove-quantization/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/groove-quantization/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/groove-quantization/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/groove-quantization/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/live-loops",
+      "slug": "live-loops",
+      "name": "logic-pro-live-loops",
+      "title": "实时循环乐段的触发时机与演奏录音",
+      "description": "量化单元格与场景的启动时机，切回时间轴并将演奏录成片段。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "实时循环乐段",
+        "量化开始",
+        "单元格",
+        "场景"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 开始和停止播放单元格",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpb461e752/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 实时循环乐段网格与轨道区域的交互方式",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp0952ea48/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 录制实时循环乐段演奏",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp1bc339cf/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/live-loops/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/live-loops/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/live-loops/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/live-loops/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/live-loops/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/loudness-targeting",
+      "slug": "loudness-targeting",
+      "name": "logic-pro-loudness-targeting",
+      "title": "响度指示器与真峰值限制",
+      "description": "测量完整节目的综合 LUFS，在真峰值限制下估算可用增益。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "响度指示器",
+        "LUFS",
+        "真峰值",
+        "限制器"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 响度指示器",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgce12d9d256/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 限制器控制",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcef1becd08/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 电平指示",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcef24f3e79/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/loudness-targeting/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/loudness-targeting/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/loudness-targeting/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/loudness-targeting/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/loudness-targeting/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/low-latency-monitoring",
+      "slug": "low-latency-monitoring",
+      "name": "logic-pro-low-latency-monitoring",
+      "title": "低延迟监听模式与缓冲区大小",
+      "description": "控制音频接口缓冲，辨认录音时被旁通的插件与发送。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "低延迟监听模式",
+        "I/O 缓冲区大小",
+        "低延迟安全"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 处理插件延迟",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpe11997ba/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · “音频设备”设置",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpbb81aca5/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/low-latency-monitoring/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/low-latency-monitoring/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/low-latency-monitoring/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/low-latency-monitoring/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/low-latency-monitoring/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/marquee-selections",
+      "slug": "marquee-selections",
+      "name": "logic-pro-marquee-selections",
+      "title": "跨轨道选取框与局部编辑",
+      "description": "跨轨道框选时间范围，排除个别轨道并沿选区两端拆分片段。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "选取框工具",
+        "选取框标尺",
+        "拆分"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 选择片段的某些部分",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpf7c0ae21/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 分配工具",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp5b365bf4/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/marquee-selections/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/marquee-selections/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/marquee-selections/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/marquee-selections/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/marquee-selections/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/mastering-assistant",
+      "slug": "mastering-assistant",
+      "name": "logic-pro-mastering-assistant",
+      "title": "母带处理助理的分析与电平匹配",
+      "description": "控制分析范围、缩放自动均衡量，并在响度补偿下比较母带处理结果。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Mastering Assistant",
+        "母带处理助理",
+        "自动均衡",
+        "响度补偿"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 将 Mastering Assistant 添加到项目",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpcdadb295/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Mastering Assistant 参数",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpa4b810ba/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/mastering-assistant/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/mastering-assistant/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/mastering-assistant/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/mastering-assistant/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/mastering-assistant/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/match-eq",
+      "slug": "match-eq",
+      "name": "logic-pro-match-eq",
+      "title": "匹配均衡器的频谱学习与校正深度",
+      "description": "学习两条频谱，计算差值并缩放或反转校正曲线。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "匹配均衡器",
+        "参考学习",
+        "当前学习",
+        "平滑"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 匹配均衡器参数",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcef1edbd51/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 使用匹配均衡器",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcef1edc5c5/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/match-eq/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/match-eq/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/match-eq/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/match-eq/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/match-eq/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/midi-controller-events",
+      "slug": "midi-controller-events",
+      "name": "logic-pro-midi-controller-events",
+      "title": "MIDI 控制器区域与事件列表数值",
+      "description": "图形化编辑连续控制器数据，按编号单独处理踏板或调制事件。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "MIDI CC",
+        "事件列表",
+        "延音踏板",
+        "调制"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 钢琴卷帘编辑器中的自动化/MIDI 区域",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpa90a61bf/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 控制更改事件",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp2158ecea/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 过滤事件类型",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp21590343/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/midi-controller-events/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/midi-controller-events/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/midi-controller-events/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/midi-controller-events/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/midi-controller-events/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/midi-fx-routing",
+      "slug": "midi-fx-routing",
+      "name": "logic-pro-midi-fx-routing",
+      "title": "MIDI 效果顺序与处理结果录制",
+      "description": "在选定插件后设置 MIDI 录制点，并将生成的音符送到另一软件乐器轨道。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "MIDI 效果",
+        "在此将 MIDI 录制到轨道",
+        "内部 MIDI 输入"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 使用 MIDI 插件",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcef1c11e8f/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 将 MIDI 通过内部发送到软件乐器轨道",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp1efa7c4d/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/midi-fx-routing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/midi-fx-routing/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/midi-fx-routing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/midi-fx-routing/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/midi-fx-routing/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/midi-transform",
+      "slug": "midi-transform",
+      "name": "logic-pro-midi-transform",
+      "title": "MIDI 变换的筛选条件与预置操作",
+      "description": "将音符事件人性化、限制力度，或同步缩放位置与长度实现半速或倍速。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "MIDI 变换",
+        "人性化",
+        "力度限制",
+        "倍速"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 使用 MIDI 变换设置",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp215821c0/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · MIDI 变换窗口预置",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp215831be/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/midi-transform/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/midi-transform/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/midi-transform/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/midi-transform/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/midi-transform/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/multi-output-instruments",
+      "slug": "multi-output-instruments",
+      "name": "logic-pro-multi-output-instruments",
+      "title": "多输出乐器与混音器返回通道",
+      "description": "将插件次级输出接至辅助通道，分别处理、自动化和导出。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "多输出",
+        "辅助通道",
+        "软件乐器"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 使用多输出乐器",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp8e887f45/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 使用多输出乐器",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp4ff5d47e/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/multi-output-instruments/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/multi-output-instruments/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/multi-output-instruments/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/multi-output-instruments/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/multi-output-instruments/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/multitrack-export",
+      "slug": "multitrack-export",
+      "name": "logic-pro-multitrack-export",
+      "title": "导出所有轨道与多输出文件",
+      "description": "导出对齐的轨道，分开乐器返回通道并控制每个文件写入的处理。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "将所有轨道导出为音频文件",
+        "分轨",
+        "多输出"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 将轨道导出为音频文件",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpb27f70f9/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 为信号流通道条创建轨道",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp15757aa8/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/multitrack-export/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/multitrack-export/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/multitrack-export/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/multitrack-export/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/multitrack-export/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/parallel-compression",
+      "slug": "parallel-compression",
+      "name": "logic-pro-parallel-compression",
+      "title": "共用辅助通道的并行压缩",
+      "description": "将压缩总线返回混入干声，区分发送量与返回增益对压缩的影响。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "并行压缩",
+        "辅助通道",
+        "总线",
+        "压缩器"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 通过发送效果发送音频",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp8ea0091c/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 创建混音子组",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp8e8310ed/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 压缩器输出参数",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcec5af48de/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/parallel-compression/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/parallel-compression/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/parallel-compression/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/parallel-compression/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/parallel-compression/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/phase-locked-editing",
+      "slug": "phase-locked-editing",
+      "name": "logic-pro-phase-locked-editing",
+      "title": "多话筒录音的相位锁定量化",
+      "description": "选定量化时序参考，在 Flex 编辑中同步移动多个话筒轨道。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "量化已锁定",
+        "Q-引用",
+        "相位锁定",
+        "Flex Time"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 量化已激活 Flex Time 的轨道",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp7e16b361/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · “组设置”窗口",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp8e9b8705/mac"
+        },
+        {
+          "title": "Why Logic Pro Rules · Editing multiple tracks with groups",
+          "url": "https://whylogicprorules.com/groups/"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/phase-locked-editing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/phase-locked-editing/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/phase-locked-editing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/phase-locked-editing/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/phase-locked-editing/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/piano-roll-brush",
+      "slug": "piano-roll-brush",
+      "name": "logic-pro-piano-roll-brush",
+      "title": "笔刷样式、连奏修剪与音符力度",
+      "description": "绘制重复 MIDI 音型，按后续音符修剪终点并保留力度差异。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "笔刷工具",
+        "连奏",
+        "力度",
+        "钢琴卷帘"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 添加音符",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpa904cb3a/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 调整音符大小",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpa90a4474/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 编辑音符力度",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpa8fee137/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/piano-roll-brush/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/piano-roll-brush/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/piano-roll-brush/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/piano-roll-brush/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/piano-roll-brush/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/piano-roll-quantize",
+      "slug": "piano-roll-quantize",
+      "name": "logic-pro-piano-roll-quantize",
+      "title": "钢琴卷帘的时间量化与音阶量化",
+      "description": "按比例校正所选音符起点，并将音高限制到指定根音与音阶。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "钢琴卷帘",
+        "时间量化",
+        "音阶量化",
+        "摇摆"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 量化音符的时序",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpfa6e7f80/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 量化音符的音高",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpf4f544d2/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/piano-roll-quantize/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/piano-roll-quantize/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/piano-roll-quantize/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/piano-roll-quantize/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/piano-roll-quantize/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/project-alternatives",
+      "slug": "project-alternatives",
+      "name": "logic-pro-project-alternatives",
+      "title": "项目备选与存储时的备份",
+      "description": "为整套编配或混音建立项目备选，并恢复指定备选之前存储的版本。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "项目备选",
+        "复原到",
+        "备份"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 使用项目备选和备份",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpa158ef77/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 管理项目资源",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpce0d70e7/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/project-alternatives/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/project-alternatives/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/project-alternatives/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/project-alternatives/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/project-alternatives/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/project-consolidation",
+      "slug": "project-consolidation",
+      "name": "logic-pro-project-consolidation",
+      "title": "项目资源整合与清理",
+      "description": "将引用的资源拷入便携项目，区分未使用音频、未引用文件和已存备份。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "整合",
+        "整理项目",
+        "资源",
+        "备份"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 管理项目资源",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpce0d70e7/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 整合项目中的资源",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpce09b9d8/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 整理项目",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpce0efc05/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/project-consolidation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/project-consolidation/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/project-consolidation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/project-consolidation/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/project-consolidation/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/quick-sampler-slicing",
+      "slug": "quick-sampler-slicing",
+      "name": "logic-pro-quick-sampler-slicing",
+      "title": "Quick Sampler 切片与 MIDI 重组",
+      "description": "设置切片边界与键位，将原节奏拷贝为 MIDI 片段。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Quick Sampler",
+        "切片",
+        "瞬变",
+        "拷贝 MIDI 样式"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 将音频添加到 Quick Sampler",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpc1e3525a/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 切片模式",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp18515788/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/quick-sampler-slicing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/quick-sampler-slicing/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/quick-sampler-slicing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/quick-sampler-slicing/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/quick-sampler-slicing/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/quick-swipe-comping",
+      "slug": "quick-swipe-comping",
+      "name": "logic-pro-quick-swipe-comping",
+      "title": "分段文件夹与快速扫动合成",
+      "description": "扫选重叠分段来组装合成，调整接缝并选择展平或合并。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "分段文件夹",
+        "片段文件夹",
+        "快速扫动合成",
+        "展平"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 创建并保存合成",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpb193382e/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 编辑合成",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpb19217b1/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 展平和合并分段文件夹",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpb1998a98/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/quick-swipe-comping/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/quick-swipe-comping/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/quick-swipe-comping/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/quick-swipe-comping/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/quick-swipe-comping/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/region-fades",
+      "slug": "region-fades",
+      "name": "logic-pro-region-fades",
+      "title": "渐变曲线、交叉渐变与加减速",
+      "description": "使用渐变工具塑造片段过渡，将电平渐变改为磁带式速度变化。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "渐变工具",
+        "加速",
+        "减速",
+        "交叉渐变"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 在音频片段上创建渐变",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpf7c0ee6c/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 编辑渐变",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpf7c0cd53/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/region-fades/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/region-fades/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/region-fades/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/region-fades/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/region-fades/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/sampler-key-mapping",
+      "slug": "sampler-key-mapping",
+      "name": "logic-pro-sampler-key-mapping",
+      "title": "Sampler 键范围与力度分层",
+      "description": "按音高与力度映射多个采样，控制区域重叠时的触发方式。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "采样器",
+        "映射",
+        "区域",
+        "根音键"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 使用键映射编辑器",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgsifc861598/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 通过拖放创建区域",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgsifc8654f8/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 以图形方式编辑区域和组",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgsifc862585/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/sampler-key-mapping/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/sampler-key-mapping/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/sampler-key-mapping/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/sampler-key-mapping/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/sampler-key-mapping/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/screensets",
+      "slug": "screensets",
+      "name": "logic-pro-screensets",
+      "title": "屏幕设置的切换、复制与锁定",
+      "description": "用编号保存窗口位置和缩放比例，锁定常用布局以便随时恢复。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "屏幕设置",
+        "锁定",
+        "窗口"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 创建、恢复和切换屏幕设置",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp9bbbcb23/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 保护、拷贝、重新命名和删除屏幕设置",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpa0ac0fcf/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/screensets/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/screensets/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/screensets/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/screensets/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/screensets/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/selection-processing",
+      "slug": "selection-processing",
+      "name": "logic-pro-selection-processing",
+      "title": "基于所选部分的处理与新分段",
+      "description": "用两套插件链对框选范围渲染效果，并保留未处理的分段。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "基于所选部分的处理",
+        "选取框",
+        "音频效果"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 使用基于所选部分的处理",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp58245be1/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 选择片段的某些部分",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpf7c0ae21/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/selection-processing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/selection-processing/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/selection-processing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/selection-processing/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/selection-processing/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/send-modes",
+      "slug": "send-modes",
+      "name": "logic-pro-send-modes",
+      "title": "混音器发送位置与独立声像",
+      "description": "在推子前后取出信号，用推子控制发送并制作独立监听混音。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "发送",
+        "推子前",
+        "推子后",
+        "声像后"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 通过发送效果发送音频",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp8ea0091c/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 单独调整发送的声像",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp434ffa19/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/send-modes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/send-modes/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/send-modes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/send-modes/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/send-modes/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/session-players",
+      "slug": "session-players",
+      "name": "logic-pro-session-players",
+      "title": "伴奏乐手演奏控制与节奏跟随",
+      "description": "控制演奏密度、强弱与时序，指定节奏参考并将演奏转换为 MIDI。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "伴奏乐手",
+        "鼓手",
+        "贝斯手",
+        "键盘手"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 编辑伴奏乐手演奏",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp74b34026/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 跟随和弦及其他轨道的节奏",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpca8dca3d/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 将伴奏乐手片段转换为 MIDI 或样式片段",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpcde743bf/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/session-players/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/session-players/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/session-players/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/session-players/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/session-players/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/sidechain-ducking",
+      "slug": "sidechain-ducking",
+      "name": "logic-pro-sidechain-ducking",
+      "title": "用触发总线进行压缩器侧链闪避",
+      "description": "把外部触发信号送至检测器，独立调整被压低信号的衰减与恢复时间。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "侧链",
+        "闪避",
+        "压缩器",
+        "总线"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 压缩器侧链参数",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgce0b2501de/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 通过发送效果发送音频",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp8ea0091c/mac"
+        },
+        {
+          "title": "Why Logic Pro Rules · External and internal sidechaining",
+          "url": "https://whylogicprorules.com/external-vs-internal-sidechaining/"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/sidechain-ducking/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/sidechain-ducking/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/sidechain-ducking/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/sidechain-ducking/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/sidechain-ducking/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/smart-controls",
+      "slug": "smart-controls",
+      "name": "logic-pro-smart-controls",
+      "title": "智能控制的多参数映射",
+      "description": "把多个插件参数映射到同一旋钮，分别设定范围并学习硬件控制器。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "智能控制",
+        "参数映射",
+        "学习"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 映射屏幕控制",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp076273cd/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 编辑映射参数",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpc1eebede/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 将硬件控制分配给屏幕控制",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp0155c51f/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 全局命令",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp02bf31b6/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/smart-controls/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/smart-controls/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/smart-controls/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/smart-controls/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/smart-controls/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/smart-tempo",
+      "slug": "smart-tempo",
+      "name": "logic-pro-smart-tempo",
+      "title": "智能速度的项目模式与片段跟随",
+      "description": "选择保留、调整或自动模式，并控制每段录音跟随项目网格的程度。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "智能速度",
+        "保留",
+        "调整",
+        "自动",
+        "Flex 与跟随"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 选取项目速度模式",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpca199cf6/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 选取智能速度设置",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpb7abb9cc/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Logic Pro 12 新功能",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp022a8b80/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/smart-tempo/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/smart-tempo/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/smart-tempo/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/smart-tempo/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/smart-tempo/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/smart-tempo-hints",
+      "slug": "smart-tempo-hints",
+      "name": "logic-pro-smart-tempo-hints",
+      "title": "智能速度编辑器中的提示与强拍校正",
+      "description": "用强拍、节拍和拍号提示修正小节错位或速度误判。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "智能速度编辑器",
+        "提示模式",
+        "强拍"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 使用提示改进速度分析",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpb99c36d7/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 使用节拍标记修正速度分析结果",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp644481aa/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/smart-tempo-hints/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/smart-tempo-hints/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/smart-tempo-hints/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/smart-tempo-hints/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/smart-tempo-hints/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/snap-drag-modes",
+      "slug": "snap-drag-modes",
+      "name": "logic-pro-snap-drag-modes",
+      "title": "吸附偏移与片段拖移模式",
+      "description": "保留时序偏移、修剪重叠部分，或在消除间隙时联动相邻片段。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "吸附",
+        "拖移",
+        "靠齐",
+        "交叉渐变"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 将项目吸附到网格",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpf7c0f66a/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 使用拖移模式控制定位",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpf7c0a2ec/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/snap-drag-modes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/snap-drag-modes/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/snap-drag-modes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/snap-drag-modes/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/snap-drag-modes/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/space-designer",
+      "slug": "space-designer",
+      "name": "logic-pro-space-designer",
+      "title": "Space Designer 脉冲响应与混响返回时序",
+      "description": "载入空间采样，区分预延迟与脉冲响应偏移，在湿声返回上塑造尾音。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Space Designer",
+        "脉冲响应",
+        "预延迟",
+        "辅助通道"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 使用脉冲响应",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcef2af4d05/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 使用全局控制",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcee0be400c/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 使用输出控制",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcece95b995/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/space-designer/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/space-designer/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/space-designer/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/space-designer/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/space-designer/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/stem-bounces",
+      "slug": "stem-bounces",
+      "name": "logic-pro-stem-bounces",
+      "title": "子组大分轨与共用效果返回",
+      "description": "分次并轨子组处理和共用空间效果，保持文件对齐并保留侧链触发。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "大分轨",
+        "辅助通道",
+        "总线",
+        "独奏",
+        "并轨"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 创建混音子组",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp8e8310ed/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 将项目并轨到音频文件",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp785a41c3/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 为信号流通道条创建轨道",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp15757aa8/mac"
+        },
+        {
+          "title": "Why Logic Pro Rules · Exporting send effects",
+          "url": "https://whylogicprorules.com/export-send-auxiliary-effects/"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/stem-bounces/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/stem-bounces/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/stem-bounces/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/stem-bounces/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/stem-bounces/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/stem-splitter",
+      "slug": "stem-splitter",
+      "name": "logic-pro-stem-splitter",
+      "title": "大分轨拆分器的分离与自定义子混音",
+      "description": "从一段混合录音中分离可编辑的音频片段，并把其余声部组合成子混音。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "大分轨拆分器",
+        "音轨分离器",
+        "子混音",
+        "总和堆栈"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 通过大分轨拆分器提取人声和乐器大分轨",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp61bae908/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · Logic Pro 13 新功能",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp4a62a494/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/stem-splitter/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/stem-splitter/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/stem-splitter/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/stem-splitter/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/stem-splitter/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/step-sequencer",
+      "slug": "step-sequencer",
+      "name": "logic-pro-step-sequencer",
+      "title": "步进音序器的样式长度与子行",
+      "description": "在子行并列编辑步进参数，并在样式片段中设置独立的行循环。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "步进音序器",
+        "样式片段",
+        "子行",
+        "概率"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 样式创建基础知识",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp29221958/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 使用编辑模式",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpf8b9a06c/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 编辑行",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpdccf3f37/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/step-sequencer/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/step-sequencer/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/step-sequencer/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/step-sequencer/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/step-sequencer/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/strip-silence",
+      "slug": "strip-silence",
+      "name": "logic-pro-strip-silence",
+      "title": "移除无声段落的阈值与片段边界",
+      "description": "按持续静音拆分音频，通过前后余量保留轻柔起音和衰减尾音。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "移除无声段落",
+        "去除静音",
+        "阈值"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 移除无声段落",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp86ee7672/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 移除无声片段的用途",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp5e08f225/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/strip-silence/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/strip-silence/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/strip-silence/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/strip-silence/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/strip-silence/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/tempo-curves",
+      "slug": "tempo-curves",
+      "name": "logic-pro-tempo-curves",
+      "title": "速度点与曲线变速",
+      "description": "在速度事件之间设置加速或减速曲线，移除曲线时保留端点。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "速度轨道",
+        "速度曲线",
+        "速度列表"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 添加和编辑速度点",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpd20f7149/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 创建速度曲线",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpf7cb8542/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/tempo-curves/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/tempo-curves/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/tempo-curves/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/tempo-curves/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/tempo-curves/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/track-alternatives",
+      "slug": "track-alternatives",
+      "name": "logic-pro-track-alternatives",
+      "title": "备选轨道与不活跃轨道的切换",
+      "description": "在同一通道条试听不同片段编排，从备选中提取素材并沿用混音设置。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "备选轨道",
+        "轨道备选",
+        "显示不活跃轨道"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 使用备选轨道",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp002c4e63/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/track-alternatives/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/track-alternatives/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/track-alternatives/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/track-alternatives/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/track-alternatives/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/track-freeze",
+      "slug": "track-freeze",
+      "name": "logic-pro-track-freeze",
+      "title": "轨道冻结位置与可编辑的插入效果",
+      "description": "缓存乐器或完整推子前信号，并判断哪些处理仍可实时调整。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "冻结",
+        "仅来源",
+        "推子前"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 冻结轨道",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpf1cbfd51/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 编辑轨道参数",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpfe5986f5/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/track-freeze/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/track-freeze/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/track-freeze/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/track-freeze/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/track-freeze/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/track-import",
+      "slug": "track-import",
+      "name": "logic-pro-track-import",
+      "title": "轨道导入栏与总线重新分配",
+      "description": "在项目间迁移混音设置、片段或自动化并处理总线编号冲突。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "轨道导入",
+        "保留总线编号",
+        "路由"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 从其他项目中导入数据和设置",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpce085447/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 管理项目资源",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcpce0d70e7/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/track-import/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/track-import/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/track-import/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/track-import/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/track-import/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/track-stacks",
+      "slug": "track-stacks",
+      "name": "logic-pro-track-stacks",
+      "title": "轨道堆栈中的文件夹堆栈与总和堆栈",
+      "description": "区分 VCA 联动和共用音频通路，并从主轨道叠奏多个软件乐器。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Track Stack",
+        "轨道堆栈",
+        "文件夹堆栈",
+        "总和堆栈"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · Track Stack 概览",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp9bc4b63d/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 创建和编辑 Track Stack",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp5bafa811/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/track-stacks/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/track-stacks/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/track-stacks/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/track-stacks/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/track-stacks/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/varispeed",
+      "slug": "varispeed",
+      "name": "logic-pro-varispeed",
+      "title": "变速模式与结果速度",
+      "description": "按比例改变项目速度，选择补偿音高、磁带式变调或同步移调外部 MIDI。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "变速",
+        "仅速度",
+        "失谐"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 使用变速修改音频的速度和音高",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp1cc678a7/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 自定义控制条",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp5bdd6d9d/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/varispeed/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/varispeed/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/varispeed/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/varispeed/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/varispeed/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "logic-pro/zh-CN/vca-faders",
+      "slug": "vca-faders",
+      "name": "logic-pro-vca-faders",
+      "title": "VCA 推子与音频子组",
+      "description": "跨不同输出联动电平，判断组内推子后发送如何跟随。",
+      "app": "logic-pro",
+      "appName": "Logic Pro",
+      "appVersion": "11–13",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "VCA 推子",
+        "子组",
+        "推子后"
+      ],
+      "sources": [
+        {
+          "title": "Apple · Logic Pro · 使用 VCA 组",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp4d50f425/mac"
+        },
+        {
+          "title": "Apple · Logic Pro · 创建混音子组",
+          "url": "https://support.apple.com/zh-cn/guide/logicpro/lgcp8e8310ed/mac"
+        }
+      ],
+      "path": "skills/audio/logic-pro/zh-CN/vca-faders/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/logic-pro/zh-CN/vca-faders/SKILL.md",
+      "webPath": "skills/audio/logic-pro/zh-CN/vca-faders/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/vca-faders/",
+      "assets": [
+        "skills/audio/logic-pro/zh-CN/vca-faders/assets/diagram.svg"
       ],
       "imageCount": 1
     },
