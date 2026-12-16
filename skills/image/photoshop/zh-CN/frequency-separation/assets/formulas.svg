@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 376" font-family="Inter, Arial, PingFang SC, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title">
+<title id="title">应用图像</title>
+<rect x="0" y="0" width="960" height="376" rx="18" fill="#101b2b" />
+<rect x="32" y="28" width="6" height="30" rx="3" fill="#55e6c3" />
+<text x="54" y="52" fill="#f2f7ff" text-anchor="start" font-size="29" font-weight="700">应用图像</text>
+<text x="924" y="51" fill="#55e6c3" text-anchor="end" font-size="20" font-weight="600">高频  ←  低频   /   RGB</text>
+<path d="M32 79 L928 79" fill="none" stroke="#33465c" stroke-width="2" />
+<rect x="32" y="101" width="437" height="244" rx="10" fill="#1d2c40" />
+<text x="56" y="146" fill="#ffb574" text-anchor="start" font-size="25" font-weight="700">8 位/通道</text>
+<text x="56" y="196" fill="#f2f7ff" text-anchor="start" font-size="23" font-weight="500">减去   /   不勾选反相</text>
+<text x="56" y="239" fill="#bccee4" text-anchor="start" font-size="22" font-weight="500">缩放 2     位移 128</text>
+<path d="M56 266 L445 266" fill="none" stroke="#455970" stroke-width="2" />
+<text x="56" y="311" fill="#ffb574" text-anchor="start" font-size="22" font-weight="500">(原图 − 低频) ÷ 2 + 128</text>
+<rect x="491" y="101" width="437" height="244" rx="10" fill="#1d2c40" />
+<text x="515" y="146" fill="#55e6c3" text-anchor="start" font-size="25" font-weight="700">16 位/通道</text>
+<text x="515" y="196" fill="#f2f7ff" text-anchor="start" font-size="23" font-weight="500">相加   /   勾选反相</text>
+<text x="515" y="239" fill="#bccee4" text-anchor="start" font-size="22" font-weight="500">缩放 2     位移 0</text>
+<path d="M515 266 L904 266" fill="none" stroke="#455970" stroke-width="2" />
+<text x="515" y="311" fill="#55e6c3" text-anchor="start" font-size="22" font-weight="500">(原图 + 反相后的低频) ÷ 2</text>
+</svg>

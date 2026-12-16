@@ -3,8 +3,1063 @@
   "repo": "xfey/skydive-skills",
   "siteBaseUrl": "https://xfey.github.io/skydive-skills",
   "rawBaseUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main",
-  "categories": [],
-  "languages": [],
-  "apps": [],
-  "skills": []
+  "categories": [
+    {
+      "id": "image",
+      "labels": {
+        "en": "Image Editing",
+        "zh-CN": "图像处理"
+      }
+    }
+  ],
+  "languages": [
+    {
+      "id": "en",
+      "label": "English"
+    },
+    {
+      "id": "zh-CN",
+      "label": "简体中文"
+    }
+  ],
+  "apps": [
+    {
+      "id": "photoshop",
+      "name": "Adobe Photoshop",
+      "shortName": "Photoshop",
+      "category": "image",
+      "aliases": [
+        "ps",
+        "PS",
+        "photoshop",
+        "Adobe Photoshop",
+        "Photoshop CC",
+        "修图",
+        "调色",
+        "抠图"
+      ],
+      "description": {
+        "en": "Layer-based image editing for portrait retouching, color grading, masking and compositing.",
+        "zh-CN": "利用图层、蒙版和通道进行人像精修、照片调色、抠图与合成。"
+      },
+      "website": "https://www.adobe.com/products/photoshop.html",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "brandColor": "#31A8FF",
+      "icon": "skills/image/photoshop/icon.svg",
+      "languages": [
+        "en",
+        "zh-CN"
+      ],
+      "skillCounts": {
+        "en": 10,
+        "zh-CN": 10
+      },
+      "uniqueSkillCount": 10,
+      "indexPath": "skills/image/photoshop/INDEX.md"
+    }
+  ],
+  "skills": [
+    {
+      "id": "photoshop/en/blend-if-compositing",
+      "slug": "blend-if-compositing",
+      "name": "photoshop-blend-if-compositing",
+      "title": "Blend If for texture, shadows and specular highlights",
+      "description": "Split the black and white handles to hide a texture in deep creases and let reflections shine through.",
+      "app": "photoshop",
+      "appName": "Adobe Photoshop",
+      "appVersion": "2025+",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Blend If",
+        "Blending Options",
+        "texture",
+        "compositing",
+        "split sliders"
+      ],
+      "sources": [
+        {
+          "title": "Use advanced blending options in Photoshop",
+          "url": "https://helpx.adobe.com/photoshop/desktop/create-manage-layers/apply-layer-effects/use-advanced-blending-options.html"
+        },
+        {
+          "title": "Working with Layer Blend If Sliders in Adobe Photoshop - Retouching Academy",
+          "url": "https://retouchingacademy.com/working-with-layer-blend-if-sliders-in-adobe-photoshop/"
+        }
+      ],
+      "path": "skills/image/photoshop/en/blend-if-compositing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/photoshop/en/blend-if-compositing/SKILL.md",
+      "webPath": "#/skill/image/photoshop/en/blend-if-compositing",
+      "webUrl": "https://xfey.github.io/skydive-skills/#/skill/image/photoshop/en/blend-if-compositing",
+      "assets": [
+        "skills/image/photoshop/en/blend-if-compositing/assets/paper.svg",
+        "skills/image/photoshop/en/blend-if-compositing/assets/surface.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "photoshop/en/cinematic-film-look",
+      "slug": "cinematic-film-look",
+      "name": "photoshop-cinematic-film-look",
+      "title": "Film curve, red halation and fine grain",
+      "description": "Lift the black point, roll off whites and build a red fringe from a blurred copy of the brightest pixels.",
+      "app": "photoshop",
+      "appName": "Adobe Photoshop",
+      "appVersion": "2025+",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "film look",
+        "halation",
+        "Curves",
+        "grain",
+        "Screen"
+      ],
+      "sources": [
+        {
+          "title": "Adjust color and tone with Curves adjustment",
+          "url": "https://helpx.adobe.com/photoshop/using/curves-adjustment.html"
+        },
+        {
+          "title": "Use advanced blending options in Photoshop",
+          "url": "https://helpx.adobe.com/photoshop/desktop/create-manage-layers/apply-layer-effects/use-advanced-blending-options.html"
+        },
+        {
+          "title": "3 ways to Crush/Lift the Blacks in Photoshop (Easy film look) - Shutter...Evolve",
+          "url": "https://www.shutterevolve.com/3-ways-crushlift-blacks-photoshop-easy-film-look/"
+        },
+        {
+          "title": "Film Effects in Photoshop and Lightroom: 10 Epic Looks",
+          "url": "https://phlearn.com/tutorial/advanced-cinematic-and-film-effects-in-photoshop/"
+        },
+        {
+          "title": "Dehancer | Halation",
+          "url": "https://www.dehancer.com/learn/article/halation"
+        }
+      ],
+      "path": "skills/image/photoshop/en/cinematic-film-look/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/photoshop/en/cinematic-film-look/SKILL.md",
+      "webPath": "#/skill/image/photoshop/en/cinematic-film-look",
+      "webUrl": "https://xfey.github.io/skydive-skills/#/skill/image/photoshop/en/cinematic-film-look",
+      "assets": [
+        "skills/image/photoshop/en/cinematic-film-look/assets/stack.svg",
+        "skills/image/photoshop/en/cinematic-film-look/assets/curve.svg",
+        "skills/image/photoshop/en/cinematic-film-look/assets/before-after.png"
+      ],
+      "imageCount": 3
+    },
+    {
+      "id": "photoshop/en/composite-lighting-and-shadows",
+      "slug": "composite-lighting-and-shadows",
+      "name": "photoshop-composite-lighting-and-shadows",
+      "title": "Match composite lighting and build contact shadows",
+      "description": "Match a cutout to its surroundings with clipped Curves, then separate contact, ambient and cast shadows.",
+      "app": "photoshop",
+      "appName": "Adobe Photoshop",
+      "appVersion": "2025+",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "compositing",
+        "light matching",
+        "contact shadow",
+        "color matching",
+        "clipping mask"
+      ],
+      "sources": [
+        {
+          "title": "Create and manage clipping masks in Photoshop on desktop",
+          "url": "https://helpx.adobe.com/photoshop/desktop/create-masks/layer-masks/create-and-manage-clipping-masks.html"
+        },
+        {
+          "title": "Adjust color and tone with Curves adjustment",
+          "url": "https://helpx.adobe.com/photoshop/using/curves-adjustment.html"
+        },
+        {
+          "title": "Color Match Images in Photoshop: 4 Easy Steps",
+          "url": "https://phlearn.com/tutorial/how-to-color-match-images-in-photoshop/"
+        },
+        {
+          "title": "Create Shadows in Photoshop from Scratch: 6 Epic Techniques",
+          "url": "https://phlearn.com/tutorial/create-shadows-photoshop/"
+        }
+      ],
+      "path": "skills/image/photoshop/en/composite-lighting-and-shadows/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/photoshop/en/composite-lighting-and-shadows/SKILL.md",
+      "webPath": "#/skill/image/photoshop/en/composite-lighting-and-shadows",
+      "webUrl": "https://xfey.github.io/skydive-skills/#/skill/image/photoshop/en/composite-lighting-and-shadows",
+      "assets": [
+        "skills/image/photoshop/en/composite-lighting-and-shadows/assets/stack.svg",
+        "skills/image/photoshop/en/composite-lighting-and-shadows/assets/shadows.svg",
+        "skills/image/photoshop/en/composite-lighting-and-shadows/assets/before-after.png"
+      ],
+      "imageCount": 3
+    },
+    {
+      "id": "photoshop/en/dodge-and-burn-curves",
+      "slug": "dodge-and-burn-curves",
+      "name": "photoshop-dodge-and-burn-curves",
+      "title": "Dodge and burn with two Curves and a check layer",
+      "description": "Even small skin transitions with opposing Curves, inverted masks and a temporary monochrome contrast check.",
+      "app": "photoshop",
+      "appName": "Adobe Photoshop",
+      "appVersion": "2025+",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "dodge and burn",
+        "Curves",
+        "masks",
+        "skin",
+        "retouching"
+      ],
+      "sources": [
+        {
+          "title": "Adjust color and tone with Curves adjustment",
+          "url": "https://helpx.adobe.com/photoshop/using/curves-adjustment.html"
+        },
+        {
+          "title": "Retouching Skin with Dodging and Burning - Retouching Academy",
+          "url": "https://retouchingacademy.com/retouching-skin-with-dodging-and-burning/"
+        },
+        {
+          "title": "人物磨皮，用高低频给人物进行磨皮 - 磨皮教程 - PS教程自学网",
+          "url": "https://www.16xx8.com/photoshop/jiaocheng/2023/150420.html"
+        }
+      ],
+      "path": "skills/image/photoshop/en/dodge-and-burn-curves/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/photoshop/en/dodge-and-burn-curves/SKILL.md",
+      "webPath": "#/skill/image/photoshop/en/dodge-and-burn-curves",
+      "webUrl": "https://xfey.github.io/skydive-skills/#/skill/image/photoshop/en/dodge-and-burn-curves",
+      "assets": [
+        "skills/image/photoshop/en/dodge-and-burn-curves/assets/curve.svg",
+        "skills/image/photoshop/en/dodge-and-burn-curves/assets/stack.svg",
+        "skills/image/photoshop/en/dodge-and-burn-curves/assets/before-after.png"
+      ],
+      "imageCount": 3
+    },
+    {
+      "id": "photoshop/en/frequency-separation",
+      "slug": "frequency-separation",
+      "name": "photoshop-frequency-separation",
+      "title": "Frequency separation for 8-bit and 16-bit portraits",
+      "description": "Reconstruct a portrait with Apply Image and Linear Light so tone and pore texture can be retouched independently.",
+      "app": "photoshop",
+      "appName": "Adobe Photoshop",
+      "appVersion": "2025+",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "frequency separation",
+        "Apply Image",
+        "Linear Light",
+        "skin",
+        "retouching"
+      ],
+      "sources": [
+        {
+          "title": "Blend channels in Photoshop on desktop",
+          "url": "https://helpx.adobe.com/photoshop/using/channel-calculations.html"
+        },
+        {
+          "title": "Blending mode descriptions in Photoshop",
+          "url": "https://helpx.adobe.com/photoshop/using/blending-modes.html"
+        },
+        {
+          "title": "The Ultimate Guide To The Frequency Separation Technique | Fstoppers",
+          "url": "https://fstoppers.com/post-production/ultimate-guide-frequency-separation-technique-8699"
+        },
+        {
+          "title": "人物磨皮，用高低频给人物进行磨皮 - 磨皮教程 - PS教程自学网",
+          "url": "https://www.16xx8.com/photoshop/jiaocheng/2023/150420.html"
+        }
+      ],
+      "path": "skills/image/photoshop/en/frequency-separation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/photoshop/en/frequency-separation/SKILL.md",
+      "webPath": "#/skill/image/photoshop/en/frequency-separation",
+      "webUrl": "https://xfey.github.io/skydive-skills/#/skill/image/photoshop/en/frequency-separation",
+      "assets": [
+        "skills/image/photoshop/en/frequency-separation/assets/formulas.svg",
+        "skills/image/photoshop/en/frequency-separation/assets/stack.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "photoshop/en/japanese-airy-tone",
+      "slug": "japanese-airy-tone",
+      "name": "photoshop-japanese-airy-tone",
+      "title": "Japanese airy pastel portraits",
+      "description": "Lift the shadows, keep orange skin luminous and turn yellow-green foliage mint with Camera Raw and Curves.",
+      "app": "photoshop",
+      "appName": "Adobe Photoshop",
+      "appVersion": "2025+",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Japanese airy tone",
+        "pastel",
+        "high key",
+        "Camera Raw",
+        "portrait",
+        "日系小清新"
+      ],
+      "sources": [
+        {
+          "title": "Make color and tonal adjustments in Adobe Camera Raw",
+          "url": "https://helpx.adobe.com/camera-raw/desktop/using/make-color-tonal-adjustments-camera.html"
+        },
+        {
+          "title": "小清新，调出日系小清新色调照片 - 调色效果 - PS教程自学网",
+          "url": "https://www.16xx8.com/photoshop/jiaocheng/2022/149978.html"
+        },
+        {
+          "title": "Adjust color and tone with Curves adjustment",
+          "url": "https://helpx.adobe.com/photoshop/using/curves-adjustment.html"
+        },
+        {
+          "title": "Apply and manage Smart Filters in Photoshop",
+          "url": "https://helpx.adobe.com/photoshop/desktop/effects-filters/smart-filters/apply-and-manage-smart-filters.html"
+        }
+      ],
+      "path": "skills/image/photoshop/en/japanese-airy-tone/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/photoshop/en/japanese-airy-tone/SKILL.md",
+      "webPath": "#/skill/image/photoshop/en/japanese-airy-tone",
+      "webUrl": "https://xfey.github.io/skydive-skills/#/skill/image/photoshop/en/japanese-airy-tone",
+      "assets": [
+        "skills/image/photoshop/en/japanese-airy-tone/assets/mixer.svg",
+        "skills/image/photoshop/en/japanese-airy-tone/assets/curve.svg",
+        "skills/image/photoshop/en/japanese-airy-tone/assets/before-after.png"
+      ],
+      "imageCount": 3
+    },
+    {
+      "id": "photoshop/en/luminosity-masks",
+      "slug": "luminosity-masks",
+      "name": "photoshop-luminosity-masks",
+      "title": "Build Lights, Darks and Midtones masks in Channels",
+      "description": "Intersect grayscale selections to isolate highlights and shadows, then subtract both from the full frame for midtones.",
+      "app": "photoshop",
+      "appName": "Adobe Photoshop",
+      "appVersion": "2025+",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "luminosity masks",
+        "Channels",
+        "alpha channels",
+        "intersection",
+        "Curves"
+      ],
+      "sources": [
+        {
+          "title": "Create and save alpha channel masks in Photoshop on desktop",
+          "url": "https://helpx.adobe.com/photoshop/using/saving-selections-alpha-channel-masks.html"
+        },
+        {
+          "title": "Luminosity Masks—Different Masks for Different Tones",
+          "url": "https://goodlight.us/writing/luminositymasks/luminositymasks-5.html"
+        },
+        {
+          "title": "How To Create Your Own Luminosity Masks - Shutter...Evolve",
+          "url": "https://www.shutterevolve.com/create-luminosity-masks/"
+        }
+      ],
+      "path": "skills/image/photoshop/en/luminosity-masks/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/photoshop/en/luminosity-masks/SKILL.md",
+      "webPath": "#/skill/image/photoshop/en/luminosity-masks",
+      "webUrl": "https://xfey.github.io/skydive-skills/#/skill/image/photoshop/en/luminosity-masks",
+      "assets": [
+        "skills/image/photoshop/en/luminosity-masks/assets/intersections.svg",
+        "skills/image/photoshop/en/luminosity-masks/assets/midtones.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "photoshop/en/orton-effect-glow",
+      "slug": "orton-effect-glow",
+      "name": "photoshop-orton-effect-glow",
+      "title": "Orton glow with Gaussian Blur and clipped Levels",
+      "description": "Blend a softly focused, high-contrast copy into a sharp landscape and mask the glow away from fine detail.",
+      "app": "photoshop",
+      "appName": "Adobe Photoshop",
+      "appVersion": "2025+",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Orton effect",
+        "glow",
+        "landscape",
+        "Gaussian Blur",
+        "Levels"
+      ],
+      "sources": [
+        {
+          "title": "Create and manage clipping masks in Photoshop on desktop",
+          "url": "https://helpx.adobe.com/photoshop/desktop/create-masks/layer-masks/create-and-manage-clipping-masks.html"
+        },
+        {
+          "title": "Apply and manage Smart Filters in Photoshop",
+          "url": "https://helpx.adobe.com/photoshop/desktop/effects-filters/smart-filters/apply-and-manage-smart-filters.html"
+        },
+        {
+          "title": "Give Your Photo A Dreamy Look Using The Orton Effect - Shutter...Evolve",
+          "url": "https://www.shutterevolve.com/give-your-photo-a-dreamy-look-using-the-orton-effect/"
+        },
+        {
+          "title": "Photoshop Secret How to Create a Dreamy Orton Effect - Shutter...Evolve",
+          "url": "https://www.shutterevolve.com/photoshop-secrets-create-an-orton-effect/"
+        }
+      ],
+      "path": "skills/image/photoshop/en/orton-effect-glow/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/photoshop/en/orton-effect-glow/SKILL.md",
+      "webPath": "#/skill/image/photoshop/en/orton-effect-glow",
+      "webUrl": "https://xfey.github.io/skydive-skills/#/skill/image/photoshop/en/orton-effect-glow",
+      "assets": [
+        "skills/image/photoshop/en/orton-effect-glow/assets/stack.svg",
+        "skills/image/photoshop/en/orton-effect-glow/assets/levels.svg",
+        "skills/image/photoshop/en/orton-effect-glow/assets/before-after.png"
+      ],
+      "imageCount": 3
+    },
+    {
+      "id": "photoshop/en/select-and-mask-hair",
+      "slug": "select-and-mask-hair",
+      "name": "photoshop-select-and-mask-hair",
+      "title": "Mask fine hair with Select and Mask and a channel patch",
+      "description": "Refine the main silhouette, then replace a difficult fringe with grayscale detail from a single channel.",
+      "app": "photoshop",
+      "appName": "Adobe Photoshop",
+      "appVersion": "2025+",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "hair masking",
+        "Select and Mask",
+        "channels",
+        "translucent edges",
+        "Refine Hair"
+      ],
+      "sources": [
+        {
+          "title": "Refine hair selections in Photoshop",
+          "url": "https://helpx.adobe.com/photoshop/desktop/make-selections/automatic-color-based-selections/make-improved-hair-selections.html"
+        },
+        {
+          "title": "Refine selections in Photoshop",
+          "url": "https://helpx.adobe.com/photoshop/using/select-mask.html"
+        },
+        {
+          "title": "Create and save alpha channel masks in Photoshop on desktop",
+          "url": "https://helpx.adobe.com/photoshop/using/saving-selections-alpha-channel-masks.html"
+        },
+        {
+          "title": "Blend channels in Photoshop on desktop",
+          "url": "https://helpx.adobe.com/photoshop/using/channel-calculations.html"
+        },
+        {
+          "title": "ps通道抠出复杂的头发教程 - 通道抠图 - PS教程自学网",
+          "url": "https://www.16xx8.com/photoshop/jiaocheng/108109.html"
+        }
+      ],
+      "path": "skills/image/photoshop/en/select-and-mask-hair/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/photoshop/en/select-and-mask-hair/SKILL.md",
+      "webPath": "#/skill/image/photoshop/en/select-and-mask-hair",
+      "webUrl": "https://xfey.github.io/skydive-skills/#/skill/image/photoshop/en/select-and-mask-hair",
+      "assets": [
+        "skills/image/photoshop/en/select-and-mask-hair/assets/edge.svg",
+        "skills/image/photoshop/en/select-and-mask-hair/assets/channel.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "photoshop/en/teal-orange-grading",
+      "slug": "teal-orange-grading",
+      "name": "photoshop-teal-orange-grading",
+      "title": "Teal and orange cinema grade in Camera Raw",
+      "description": "Separate cool shadows from warm skin with three color wheels, then balance the grade around the face.",
+      "app": "photoshop",
+      "appName": "Adobe Photoshop",
+      "appVersion": "2025+",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "color grading",
+        "teal and orange",
+        "Camera Raw",
+        "split toning",
+        "portrait"
+      ],
+      "sources": [
+        {
+          "title": "New and enhanced features | October 2020 release of Adobe Camera Raw",
+          "url": "https://helpx.adobe.com/camera-raw/using/whats-new/2021.html"
+        },
+        {
+          "title": "Split Toning Effect in Photoshop Tutorial - Shutter...Evolve",
+          "url": "https://www.shutterevolve.com/split-toning-effect-in-photoshop/"
+        },
+        {
+          "title": "电影色调，调电影常见的青黄色调教程 - 人物调色 - PS教程自学网",
+          "url": "https://www.16xx8.com/photoshop/jiaocheng/2016/143003.html"
+        },
+        {
+          "title": "Access Discover panel in Photoshop",
+          "url": "https://helpx.adobe.com/photoshop/using/photoshop-discover.html"
+        }
+      ],
+      "path": "skills/image/photoshop/en/teal-orange-grading/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/photoshop/en/teal-orange-grading/SKILL.md",
+      "webPath": "#/skill/image/photoshop/en/teal-orange-grading",
+      "webUrl": "https://xfey.github.io/skydive-skills/#/skill/image/photoshop/en/teal-orange-grading",
+      "assets": [
+        "skills/image/photoshop/en/teal-orange-grading/assets/wheels.svg",
+        "skills/image/photoshop/en/teal-orange-grading/assets/balance.svg",
+        "skills/image/photoshop/en/teal-orange-grading/assets/before-after.png"
+      ],
+      "imageCount": 3
+    },
+    {
+      "id": "photoshop/zh-CN/blend-if-compositing",
+      "slug": "blend-if-compositing",
+      "name": "photoshop-blend-if-compositing",
+      "title": "混合颜色带分离滑块合成纹理",
+      "description": "拆分黑白滑块，让印花避开深色褶皱，并透出底材上的反光。",
+      "app": "photoshop",
+      "appName": "Adobe Photoshop",
+      "appVersion": "2025+",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "混合颜色带",
+        "混合选项",
+        "分离滑块",
+        "纹理合成",
+        "去白底"
+      ],
+      "sources": [
+        {
+          "title": "使用 Photoshop 中的高级混合选项",
+          "url": "https://helpx.adobe.com/cn/photoshop/desktop/create-manage-layers/apply-layer-effects/use-advanced-blending-options.html"
+        },
+        {
+          "title": "Working with Layer Blend If Sliders in Adobe Photoshop - Retouching Academy",
+          "url": "https://retouchingacademy.com/working-with-layer-blend-if-sliders-in-adobe-photoshop/"
+        }
+      ],
+      "path": "skills/image/photoshop/zh-CN/blend-if-compositing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/photoshop/zh-CN/blend-if-compositing/SKILL.md",
+      "webPath": "#/skill/image/photoshop/zh-CN/blend-if-compositing",
+      "webUrl": "https://xfey.github.io/skydive-skills/#/skill/image/photoshop/zh-CN/blend-if-compositing",
+      "assets": [
+        "skills/image/photoshop/zh-CN/blend-if-compositing/assets/paper.svg",
+        "skills/image/photoshop/zh-CN/blend-if-compositing/assets/surface.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "photoshop/zh-CN/cinematic-film-look",
+      "slug": "cinematic-film-look",
+      "name": "photoshop-cinematic-film-look",
+      "title": "胶片电影感与红色光晕",
+      "description": "用曲线抬黑压白，从亮部提取红色光晕，再叠加细颗粒。",
+      "app": "photoshop",
+      "appName": "Adobe Photoshop",
+      "appVersion": "2025+",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "胶片感",
+        "卤光",
+        "红色光晕",
+        "曲线",
+        "颗粒",
+        "滤色"
+      ],
+      "sources": [
+        {
+          "title": "在 Photoshop 中使用“曲线调整”",
+          "url": "https://helpx.adobe.com/cn/photoshop/using/curves-adjustment.html"
+        },
+        {
+          "title": "使用 Photoshop 中的高级混合选项",
+          "url": "https://helpx.adobe.com/cn/photoshop/desktop/create-manage-layers/apply-layer-effects/use-advanced-blending-options.html"
+        },
+        {
+          "title": "3 ways to Crush/Lift the Blacks in Photoshop (Easy film look) - Shutter...Evolve",
+          "url": "https://www.shutterevolve.com/3-ways-crushlift-blacks-photoshop-easy-film-look/"
+        },
+        {
+          "title": "Film Effects in Photoshop and Lightroom: 10 Epic Looks",
+          "url": "https://phlearn.com/tutorial/advanced-cinematic-and-film-effects-in-photoshop/"
+        },
+        {
+          "title": "Dehancer | Halation",
+          "url": "https://www.dehancer.com/learn/article/halation"
+        }
+      ],
+      "path": "skills/image/photoshop/zh-CN/cinematic-film-look/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/photoshop/zh-CN/cinematic-film-look/SKILL.md",
+      "webPath": "#/skill/image/photoshop/zh-CN/cinematic-film-look",
+      "webUrl": "https://xfey.github.io/skydive-skills/#/skill/image/photoshop/zh-CN/cinematic-film-look",
+      "assets": [
+        "skills/image/photoshop/zh-CN/cinematic-film-look/assets/stack.svg",
+        "skills/image/photoshop/zh-CN/cinematic-film-look/assets/curve.svg",
+        "skills/image/photoshop/zh-CN/cinematic-film-look/assets/before-after.png"
+      ],
+      "imageCount": 3
+    },
+    {
+      "id": "photoshop/zh-CN/composite-lighting-and-shadows",
+      "slug": "composite-lighting-and-shadows",
+      "name": "photoshop-composite-lighting-and-shadows",
+      "title": "合成光色匹配与三层接触阴影",
+      "description": "用剪贴曲线统一主体和环境的明暗与色温，再分层绘制接触阴影、环境暗部和投影。",
+      "app": "photoshop",
+      "appName": "Adobe Photoshop",
+      "appVersion": "2025+",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "合成",
+        "光影匹配",
+        "接触阴影",
+        "投影",
+        "剪贴蒙版"
+      ],
+      "sources": [
+        {
+          "title": "在桌面版 Photoshop 中创建和管理剪贴蒙版",
+          "url": "https://helpx.adobe.com/cn/photoshop/desktop/create-masks/layer-masks/create-and-manage-clipping-masks.html"
+        },
+        {
+          "title": "在 Photoshop 中使用“曲线调整”",
+          "url": "https://helpx.adobe.com/cn/photoshop/using/curves-adjustment.html"
+        },
+        {
+          "title": "Color Match Images in Photoshop: 4 Easy Steps",
+          "url": "https://phlearn.com/tutorial/how-to-color-match-images-in-photoshop/"
+        },
+        {
+          "title": "Create Shadows in Photoshop from Scratch: 6 Epic Techniques",
+          "url": "https://phlearn.com/tutorial/create-shadows-photoshop/"
+        }
+      ],
+      "path": "skills/image/photoshop/zh-CN/composite-lighting-and-shadows/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/photoshop/zh-CN/composite-lighting-and-shadows/SKILL.md",
+      "webPath": "#/skill/image/photoshop/zh-CN/composite-lighting-and-shadows",
+      "webUrl": "https://xfey.github.io/skydive-skills/#/skill/image/photoshop/zh-CN/composite-lighting-and-shadows",
+      "assets": [
+        "skills/image/photoshop/zh-CN/composite-lighting-and-shadows/assets/stack.svg",
+        "skills/image/photoshop/zh-CN/composite-lighting-and-shadows/assets/shadows.svg",
+        "skills/image/photoshop/zh-CN/composite-lighting-and-shadows/assets/before-after.png"
+      ],
+      "imageCount": 3
+    },
+    {
+      "id": "photoshop/zh-CN/dodge-and-burn-curves",
+      "slug": "dodge-and-burn-curves",
+      "name": "photoshop-dodge-and-burn-curves",
+      "title": "双曲线磨皮与黑白观察层",
+      "description": "用两条曲线和黑色蒙版分开提亮、压暗，借助黑白观察层修匀皮肤明暗过渡。",
+      "app": "photoshop",
+      "appName": "Adobe Photoshop",
+      "appVersion": "2025+",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "双曲线磨皮",
+        "加深减淡",
+        "黑白观察层",
+        "蒙版",
+        "人像精修"
+      ],
+      "sources": [
+        {
+          "title": "在 Photoshop 中使用“曲线调整”",
+          "url": "https://helpx.adobe.com/cn/photoshop/using/curves-adjustment.html"
+        },
+        {
+          "title": "Retouching Skin with Dodging and Burning - Retouching Academy",
+          "url": "https://retouchingacademy.com/retouching-skin-with-dodging-and-burning/"
+        },
+        {
+          "title": "人物磨皮，用高低频给人物进行磨皮 - 磨皮教程 - PS教程自学网",
+          "url": "https://www.16xx8.com/photoshop/jiaocheng/2023/150420.html"
+        }
+      ],
+      "path": "skills/image/photoshop/zh-CN/dodge-and-burn-curves/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/photoshop/zh-CN/dodge-and-burn-curves/SKILL.md",
+      "webPath": "#/skill/image/photoshop/zh-CN/dodge-and-burn-curves",
+      "webUrl": "https://xfey.github.io/skydive-skills/#/skill/image/photoshop/zh-CN/dodge-and-burn-curves",
+      "assets": [
+        "skills/image/photoshop/zh-CN/dodge-and-burn-curves/assets/curve.svg",
+        "skills/image/photoshop/zh-CN/dodge-and-burn-curves/assets/stack.svg",
+        "skills/image/photoshop/zh-CN/dodge-and-burn-curves/assets/before-after.png"
+      ],
+      "imageCount": 3
+    },
+    {
+      "id": "photoshop/zh-CN/frequency-separation",
+      "slug": "frequency-separation",
+      "name": "photoshop-frequency-separation",
+      "title": "高低频磨皮的 8 位与 16 位算法",
+      "description": "用应用图像与线性光重建人像，分开处理肤色斑块和毛孔纹理。",
+      "app": "photoshop",
+      "appName": "Adobe Photoshop",
+      "appVersion": "2025+",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "高低频磨皮",
+        "应用图像",
+        "线性光",
+        "人像精修",
+        "频率分离"
+      ],
+      "sources": [
+        {
+          "title": "Photoshop 中的通道计算",
+          "url": "https://helpx.adobe.com/cn/photoshop/using/channel-calculations.html"
+        },
+        {
+          "title": "Photoshop 中的混合模式说明",
+          "url": "https://helpx.adobe.com/cn/photoshop/using/blending-modes.html"
+        },
+        {
+          "title": "The Ultimate Guide To The Frequency Separation Technique | Fstoppers",
+          "url": "https://fstoppers.com/post-production/ultimate-guide-frequency-separation-technique-8699"
+        },
+        {
+          "title": "人物磨皮，用高低频给人物进行磨皮 - 磨皮教程 - PS教程自学网",
+          "url": "https://www.16xx8.com/photoshop/jiaocheng/2023/150420.html"
+        }
+      ],
+      "path": "skills/image/photoshop/zh-CN/frequency-separation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/photoshop/zh-CN/frequency-separation/SKILL.md",
+      "webPath": "#/skill/image/photoshop/zh-CN/frequency-separation",
+      "webUrl": "https://xfey.github.io/skydive-skills/#/skill/image/photoshop/zh-CN/frequency-separation",
+      "assets": [
+        "skills/image/photoshop/zh-CN/frequency-separation/assets/formulas.svg",
+        "skills/image/photoshop/zh-CN/frequency-separation/assets/stack.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "photoshop/zh-CN/japanese-airy-tone",
+      "slug": "japanese-airy-tone",
+      "name": "photoshop-japanese-airy-tone",
+      "title": "日系小清新人像调色",
+      "description": "用 Camera Raw 提亮暗部和橙色肤色，配合曲线把黄绿色背景调成清透的薄荷绿。",
+      "app": "photoshop",
+      "appName": "Adobe Photoshop",
+      "appVersion": "2025+",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "日系小清新",
+        "人像调色",
+        "空气感",
+        "Camera Raw",
+        "曲线"
+      ],
+      "sources": [
+        {
+          "title": "Make color and tonal adjustments in Adobe Camera Raw",
+          "url": "https://helpx.adobe.com/camera-raw/desktop/using/make-color-tonal-adjustments-camera.html"
+        },
+        {
+          "title": "小清新，调出日系小清新色调照片 - 调色效果 - PS教程自学网",
+          "url": "https://www.16xx8.com/photoshop/jiaocheng/2022/149978.html"
+        },
+        {
+          "title": "在 Photoshop 中使用“曲线调整”",
+          "url": "https://helpx.adobe.com/cn/photoshop/using/curves-adjustment.html"
+        },
+        {
+          "title": "在 Photoshop 中应用和管理智能滤镜",
+          "url": "https://helpx.adobe.com/cn/photoshop/desktop/effects-filters/smart-filters/apply-and-manage-smart-filters.html"
+        }
+      ],
+      "path": "skills/image/photoshop/zh-CN/japanese-airy-tone/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/photoshop/zh-CN/japanese-airy-tone/SKILL.md",
+      "webPath": "#/skill/image/photoshop/zh-CN/japanese-airy-tone",
+      "webUrl": "https://xfey.github.io/skydive-skills/#/skill/image/photoshop/zh-CN/japanese-airy-tone",
+      "assets": [
+        "skills/image/photoshop/zh-CN/japanese-airy-tone/assets/mixer.svg",
+        "skills/image/photoshop/zh-CN/japanese-airy-tone/assets/curve.svg",
+        "skills/image/photoshop/zh-CN/japanese-airy-tone/assets/before-after.png"
+      ],
+      "imageCount": 3
+    },
+    {
+      "id": "photoshop/zh-CN/luminosity-masks",
+      "slug": "luminosity-masks",
+      "name": "photoshop-luminosity-masks",
+      "title": "用通道建立亮部、暗部和中间调亮度蒙版",
+      "description": "交叉载入选区收窄亮部与暗部，再从全选范围减去两端得到中间调。",
+      "app": "photoshop",
+      "appName": "Adobe Photoshop",
+      "appVersion": "2025+",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "亮度蒙版",
+        "通道",
+        "交叉选区",
+        "中间调",
+        "曲线"
+      ],
+      "sources": [
+        {
+          "title": "在 Adobe Photoshop 中存储选区和 Alpha 通道模板",
+          "url": "https://helpx.adobe.com/cn/photoshop/using/saving-selections-alpha-channel-masks.html"
+        },
+        {
+          "title": "Luminosity Masks—Different Masks for Different Tones",
+          "url": "https://goodlight.us/writing/luminositymasks/luminositymasks-5.html"
+        },
+        {
+          "title": "How To Create Your Own Luminosity Masks - Shutter...Evolve",
+          "url": "https://www.shutterevolve.com/create-luminosity-masks/"
+        }
+      ],
+      "path": "skills/image/photoshop/zh-CN/luminosity-masks/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/photoshop/zh-CN/luminosity-masks/SKILL.md",
+      "webPath": "#/skill/image/photoshop/zh-CN/luminosity-masks",
+      "webUrl": "https://xfey.github.io/skydive-skills/#/skill/image/photoshop/zh-CN/luminosity-masks",
+      "assets": [
+        "skills/image/photoshop/zh-CN/luminosity-masks/assets/intersections.svg",
+        "skills/image/photoshop/zh-CN/luminosity-masks/assets/midtones.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "photoshop/zh-CN/orton-effect-glow",
+      "slug": "orton-effect-glow",
+      "name": "photoshop-orton-effect-glow",
+      "title": "奥顿效果与风光柔光",
+      "description": "用高斯模糊和剪贴色阶制作柔焦副本，以低不透明度叠回清晰原片并局部保留细节。",
+      "app": "photoshop",
+      "appName": "Adobe Photoshop",
+      "appVersion": "2025+",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "奥顿效果",
+        "柔焦",
+        "梦幻光晕",
+        "高斯模糊",
+        "色阶",
+        "Orton"
+      ],
+      "sources": [
+        {
+          "title": "在桌面版 Photoshop 中创建和管理剪贴蒙版",
+          "url": "https://helpx.adobe.com/cn/photoshop/desktop/create-masks/layer-masks/create-and-manage-clipping-masks.html"
+        },
+        {
+          "title": "在 Photoshop 中应用和管理智能滤镜",
+          "url": "https://helpx.adobe.com/cn/photoshop/desktop/effects-filters/smart-filters/apply-and-manage-smart-filters.html"
+        },
+        {
+          "title": "Give Your Photo A Dreamy Look Using The Orton Effect - Shutter...Evolve",
+          "url": "https://www.shutterevolve.com/give-your-photo-a-dreamy-look-using-the-orton-effect/"
+        },
+        {
+          "title": "Photoshop Secret How to Create a Dreamy Orton Effect - Shutter...Evolve",
+          "url": "https://www.shutterevolve.com/photoshop-secrets-create-an-orton-effect/"
+        }
+      ],
+      "path": "skills/image/photoshop/zh-CN/orton-effect-glow/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/photoshop/zh-CN/orton-effect-glow/SKILL.md",
+      "webPath": "#/skill/image/photoshop/zh-CN/orton-effect-glow",
+      "webUrl": "https://xfey.github.io/skydive-skills/#/skill/image/photoshop/zh-CN/orton-effect-glow",
+      "assets": [
+        "skills/image/photoshop/zh-CN/orton-effect-glow/assets/stack.svg",
+        "skills/image/photoshop/zh-CN/orton-effect-glow/assets/levels.svg",
+        "skills/image/photoshop/zh-CN/orton-effect-glow/assets/before-after.png"
+      ],
+      "imageCount": 3
+    },
+    {
+      "id": "photoshop/zh-CN/select-and-mask-hair",
+      "slug": "select-and-mask-hair",
+      "name": "photoshop-select-and-mask-hair",
+      "title": "选择并遮住与通道抠发丝",
+      "description": "先细化主体轮廓，再用单色通道的灰度局部补回发丝和半透明边缘。",
+      "app": "photoshop",
+      "appName": "Adobe Photoshop",
+      "appVersion": "2025+",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "选择并遮住",
+        "通道抠图",
+        "抠发丝",
+        "半透明",
+        "图层蒙版"
+      ],
+      "sources": [
+        {
+          "title": "在 Photoshop 中细化头发选区",
+          "url": "https://helpx.adobe.com/cn/photoshop/desktop/make-selections/automatic-color-based-selections/make-improved-hair-selections.html"
+        },
+        {
+          "title": "在 Photoshop 中优化选区",
+          "url": "https://helpx.adobe.com/cn/photoshop/using/select-mask.html"
+        },
+        {
+          "title": "在 Adobe Photoshop 中存储选区和 Alpha 通道模板",
+          "url": "https://helpx.adobe.com/cn/photoshop/using/saving-selections-alpha-channel-masks.html"
+        },
+        {
+          "title": "Photoshop 中的通道计算",
+          "url": "https://helpx.adobe.com/cn/photoshop/using/channel-calculations.html"
+        },
+        {
+          "title": "ps通道抠出复杂的头发教程 - 通道抠图 - PS教程自学网",
+          "url": "https://www.16xx8.com/photoshop/jiaocheng/108109.html"
+        }
+      ],
+      "path": "skills/image/photoshop/zh-CN/select-and-mask-hair/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/photoshop/zh-CN/select-and-mask-hair/SKILL.md",
+      "webPath": "#/skill/image/photoshop/zh-CN/select-and-mask-hair",
+      "webUrl": "https://xfey.github.io/skydive-skills/#/skill/image/photoshop/zh-CN/select-and-mask-hair",
+      "assets": [
+        "skills/image/photoshop/zh-CN/select-and-mask-hair/assets/edge.svg",
+        "skills/image/photoshop/zh-CN/select-and-mask-hair/assets/channel.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "photoshop/zh-CN/teal-orange-grading",
+      "slug": "teal-orange-grading",
+      "name": "photoshop-teal-orange-grading",
+      "title": "Camera Raw 青橙电影调色",
+      "description": "用三个色轮分开青色暗部与暖色肤色，再用平衡控制冷暖交界。",
+      "app": "photoshop",
+      "appName": "Adobe Photoshop",
+      "appVersion": "2025+",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "青橙色",
+        "电影感",
+        "Camera Raw",
+        "颜色分级",
+        "人像调色"
+      ],
+      "sources": [
+        {
+          "title": "新增和增强功能 | Adobe Camera Raw 2020 年 10 月版",
+          "url": "https://helpx.adobe.com/cn/camera-raw/using/whats-new/2021.html"
+        },
+        {
+          "title": "Split Toning Effect in Photoshop Tutorial - Shutter...Evolve",
+          "url": "https://www.shutterevolve.com/split-toning-effect-in-photoshop/"
+        },
+        {
+          "title": "电影色调，调电影常见的青黄色调教程 - 人物调色 - PS教程自学网",
+          "url": "https://www.16xx8.com/photoshop/jiaocheng/2016/143003.html"
+        },
+        {
+          "title": "在 Photoshop 中访问“发现”面板",
+          "url": "https://helpx.adobe.com/cn/photoshop/using/photoshop-discover.html"
+        }
+      ],
+      "path": "skills/image/photoshop/zh-CN/teal-orange-grading/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/photoshop/zh-CN/teal-orange-grading/SKILL.md",
+      "webPath": "#/skill/image/photoshop/zh-CN/teal-orange-grading",
+      "webUrl": "https://xfey.github.io/skydive-skills/#/skill/image/photoshop/zh-CN/teal-orange-grading",
+      "assets": [
+        "skills/image/photoshop/zh-CN/teal-orange-grading/assets/wheels.svg",
+        "skills/image/photoshop/zh-CN/teal-orange-grading/assets/balance.svg",
+        "skills/image/photoshop/zh-CN/teal-orange-grading/assets/before-after.png"
+      ],
+      "imageCount": 3
+    }
+  ]
 }

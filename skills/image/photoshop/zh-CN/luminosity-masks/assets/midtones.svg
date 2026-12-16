@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 346" font-family="Inter, Arial, PingFang SC, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title">
+<title id="title">从全选范围减去</title>
+<rect x="0" y="0" width="960" height="346" rx="18" fill="#101b2b" />
+<rect x="32" y="28" width="6" height="30" rx="3" fill="#55e6c3" />
+<text x="54" y="52" fill="#f2f7ff" text-anchor="start" font-size="29" font-weight="700">从全选范围减去</text>
+<text x="924" y="51" fill="#55e6c3" text-anchor="end" font-size="20" font-weight="600">通道</text>
+<path d="M32 79 L928 79" fill="none" stroke="#33465c" stroke-width="2" />
+<text x="40" y="140" fill="#f2f7ff" text-anchor="start" font-size="23" font-weight="600">中间调 1</text>
+<defs><linearGradient id="r0"><stop offset="0.0000" stop-color="#000000"/><stop offset="0.0417" stop-color="#0a0a0a"/><stop offset="0.0833" stop-color="#131313"/><stop offset="0.1250" stop-color="#1c1c1c"/><stop offset="0.1667" stop-color="#232323"/><stop offset="0.2083" stop-color="#2a2a2a"/><stop offset="0.2500" stop-color="#303030"/><stop offset="0.2917" stop-color="#353535"/><stop offset="0.3333" stop-color="#393939"/><stop offset="0.3750" stop-color="#3c3c3c"/><stop offset="0.4167" stop-color="#3e3e3e"/><stop offset="0.4583" stop-color="#3f3f3f"/><stop offset="0.5000" stop-color="#404040"/><stop offset="0.5417" stop-color="#3f3f3f"/><stop offset="0.5833" stop-color="#3e3e3e"/><stop offset="0.6250" stop-color="#3c3c3c"/><stop offset="0.6667" stop-color="#393939"/><stop offset="0.7083" stop-color="#353535"/><stop offset="0.7500" stop-color="#303030"/><stop offset="0.7917" stop-color="#2a2a2a"/><stop offset="0.8333" stop-color="#232323"/><stop offset="0.8750" stop-color="#1c1c1c"/><stop offset="0.9167" stop-color="#131313"/><stop offset="0.9583" stop-color="#0a0a0a"/><stop offset="1.0000" stop-color="#000000"/></linearGradient></defs>
+<rect x="233" y="115" width="550" height="36" rx="4" fill="url(#r0)" stroke="#455970"/>
+<text x="911" y="140" fill="#55e6c3" text-anchor="end" font-size="23" font-weight="600">25%</text>
+<text x="233" y="184" fill="#bccee4" text-anchor="start" font-size="20" font-weight="500">全选 − 亮部 1 − 暗部 1</text>
+<text x="40" y="243" fill="#f2f7ff" text-anchor="start" font-size="23" font-weight="600">中间调 2</text>
+<defs><linearGradient id="r1"><stop offset="0.0000" stop-color="#000000"/><stop offset="0.0417" stop-color="#151515"/><stop offset="0.0833" stop-color="#282828"/><stop offset="0.1250" stop-color="#3b3b3b"/><stop offset="0.1667" stop-color="#4c4c4c"/><stop offset="0.2083" stop-color="#5b5b5b"/><stop offset="0.2500" stop-color="#696969"/><stop offset="0.2917" stop-color="#747474"/><stop offset="0.3333" stop-color="#7e7e7e"/><stop offset="0.3750" stop-color="#868686"/><stop offset="0.4167" stop-color="#8b8b8b"/><stop offset="0.4583" stop-color="#8e8e8e"/><stop offset="0.5000" stop-color="#8f8f8f"/><stop offset="0.5417" stop-color="#8e8e8e"/><stop offset="0.5833" stop-color="#8b8b8b"/><stop offset="0.6250" stop-color="#868686"/><stop offset="0.6667" stop-color="#7e7e7e"/><stop offset="0.7083" stop-color="#747474"/><stop offset="0.7500" stop-color="#696969"/><stop offset="0.7917" stop-color="#5b5b5b"/><stop offset="0.8333" stop-color="#4c4c4c"/><stop offset="0.8750" stop-color="#3b3b3b"/><stop offset="0.9167" stop-color="#282828"/><stop offset="0.9583" stop-color="#151515"/><stop offset="1.0000" stop-color="#000000"/></linearGradient></defs>
+<rect x="233" y="218" width="550" height="36" rx="4" fill="url(#r1)" stroke="#455970"/>
+<text x="911" y="243" fill="#55e6c3" text-anchor="end" font-size="23" font-weight="600">56.25%</text>
+<text x="233" y="287" fill="#bccee4" text-anchor="start" font-size="20" font-weight="500">全选 − 亮部 2 − 暗部 2</text>
+<text x="40" y="320" fill="#bccee4" text-anchor="start" font-size="20" font-weight="500">暗 → 亮</text>
+<text x="911" y="320" fill="#55e6c3" text-anchor="end" font-size="20" font-weight="500">50% 灰处的选中比例</text>
+</svg>
