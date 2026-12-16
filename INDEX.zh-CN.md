@@ -2122,6 +2122,59 @@
 - **[网页浏览器标签页、阅读与本地保存](./skills/productivity/obsidian/zh-CN/web-viewer/SKILL.md)** — 在桌面分屏中打开外部链接，简化网页显示，并将页面内容保存到仓库。
 - **[保存与切换工作区布局](./skills/productivity/obsidian/zh-CN/workspace-layouts/SKILL.md)** — 保存打开的文件、标签页组和侧边栏尺寸，按名称更新或加载布局。
 
+### [Zotero](./skills/productivity/zotero/zh-CN/INDEX.md)
+
+- **[按颜色、标签和文本筛选注释](./skills/productivity/zotero/zh-CN/annotation-filters/SKILL.md)** — 筛选标记，修正提取的文字，并把选段送入已打开的笔记。
+- **[提取注释并回到原文位置](./skills/productivity/zotero/zh-CN/annotation-notes/SKILL.md)** — 生成子笔记或多来源笔记，分别跳回原文位置和文库记录。
+- **[在 Zotero 8 文库中跨文献检索注释](./skills/productivity/zotero/zh-CN/annotation-search/SKILL.md)** — 按摘录或评论筛选附件下的注释，批量添加标签并汇集到笔记。
+- **[注释摘录与笔记标题的 HTML 模板](./skills/productivity/zotero/zh-CN/annotation-templates/SKILL.md)** — 用三项模板设置控制摘录排版、条件评论与自动生成的笔记标题。
+- **[高亮、下划线、笔迹与区域注释](./skills/productivity/zotero/zh-CN/annotation-tools/SKILL.md)** — 切换单次与连续标注，截取图表，并在页面指定位置添加评论。
+- **[文件副本、文件链接与相对路径](./skills/productivity/zotero/zh-CN/attachment-storage/SKILL.md)** — 选择由谁管理附件，在各台电脑映射链接目录，并把链接转为存储副本。
+- **[完整备份与迁移数据目录](./skills/productivity/zotero/zh-CN/backup-migration/SKILL.md)** — 关闭文库后复制数据库与存储附件，并在新电脑上重新映射外部文件。
+- **[在 Word 和 LibreOffice 中添加与编辑引注](./skills/productivity/zotero/zh-CN/citation-dialog/SKILL.md)** — 用快速格式化检索文献，切换引注对话框模式，在光标处重新编辑动态引注。
+- **[页码定位符、前后缀与省略作者](./skills/productivity/zotero/zh-CN/citation-locators/SKILL.md)** — 单独设定一次引用的页码和措辞，保留原出版页码及其他引注。
+- **[从分类或所选条目生成静态参考文献表](./skills/productivity/zotero/zh-CN/collection-bibliography/SKILL.md)** — 选择文献范围、CSL 样式、语言和输出方式，生成独立于稿件的参考文献表。
+- **[分类归属与子分类显示](./skills/productivity/zotero/zh-CN/collection-membership/SKILL.md)** — 把同一条目归入多个分类，移动归属并高亮显示所在分类。
+- **[彩色标签、数字快捷键与批量整理](./skills/productivity/zotero/zh-CN/colored-tags/SKILL.md)** — 把标签映射到数字 1–9，按交集筛选，并在整个文库拆分、合并或删除标签。
+- **[设置编辑器的值类型与阅读器选项还原](./skills/productivity/zotero/zh-CN/config-editor/SKILL.md)** — 按完整键名查找隐藏设置，修改工具连续使用行为并单独恢复默认值。
+- **[Connector 转换器、多选保存与快照](./skills/productivity/zotero/zh-CN/connector-capture/SKILL.md)** — 切换网站转换器，勾选检索结果，区分网页快照和出版商 PDF。
+- **[Connector 的机构代理规则](./skills/productivity/zotero/zh-CN/connector-proxies/SKILL.md)** — 将出版商域名关联至机构代理，停用或删除过期重定向。
+- **[作者角色、机构名称与标题大小写](./skills/productivity/zotero/zh-CN/creators-fields/SKILL.md)** — 修正姓名拆分，保留机构全称，为 CSL 提供可转换大小写的标题。
+- **[安装 CSL 样式与选择 GB/T 7714 版本](./skills/productivity/zotero/zh-CN/csl-installation/SKILL.md)** — 按标准、年份和引注体例查找样式，并把已安装的样式应用到文档。
+- **[比较样式预览与编辑 CSL 副本](./skills/productivity/zotero/zh-CN/csl-preview-editor/SKILL.md)** — 用所选条目比较样式输出，为自定义 CSL 文件设置独立标识。
+- **[文档样式、自动更新与引注存储](./skills/productivity/zotero/zh-CN/document-preferences/SKILL.md)** — 切换单篇文档的 CSL 样式，延后耗时刷新，区分域、引用标记与书签。
+- **[重复条目、主记录与逐字段合并](./skills/productivity/zotero/zh-CN/duplicate-merge/SKILL.md)** — 调整候选集合，逐字段选取要保留的版本，维持已有引用。
+- **[导入内嵌注释与导出带标记的 PDF](./skills/productivity/zotero/zh-CN/embedded-annotations/SKILL.md)** — 将只读标记转入 Zotero 管理，或导出嵌入数据库注释的 PDF 副本。
+- **[EPUB 注释与快照阅读模式](./skills/productivity/zotero/zh-CN/epub-snapshots/SKILL.md)** — 阅读可重排电子书，导入外部电子书标记，在 Zotero 8 中精简已保存的网页。
+- **[在“其他”中补充 CSL 变量与引用关键词](./skills/productivity/zotero/zh-CN/extra-csl/SKILL.md)** — 补充 DOI 和原出版日期，掌握字段优先级，区分引用关键词和排版后的引文。
+- **[自动重命名与文件名模板](./skills/productivity/zotero/zh-CN/filename-templates/SKILL.md)** — 用作者、年份和标题生成文件名，按字段是否有值添加分隔符并限制长度。
+- **[查找全文与配置 OpenURL 解析器](./skills/productivity/zotero/zh-CN/full-text-lookup/SKILL.md)** — 为记录补抓全文，打开出版商页面，或通过机构馆藏目录查询可用版本。
+- **[快速搜索模式与全文索引](./skills/productivity/zotero/zh-CN/full-text-search/SKILL.md)** — 切换元数据、笔记或附件全文的搜索范围，排查文件检索遗漏。
+- **[Google 文档授权与引注链接](./skills/productivity/zotero/zh-CN/google-docs/SKILL.md)** — 通过 Connector 菜单插入引注，在协作中识别并重新链接断开的引用。
+- **[群组成员、角色与文件权限](./skills/productivity/zotero/zh-CN/group-libraries/SKILL.md)** — 选择群组可见性，分别设置文献与文件权限，明确存储配额归属。
+- **[通过标识符批量添加条目](./skills/productivity/zotero/zh-CN/identifier-lookup/SKILL.md)** — 批量解析 DOI、ISBN、PMID 和 arXiv ID，给已有记录挂接 PDF，避免重复建条目。
+- **[用 RSS 和 Atom 跟踪期刊](./skills/productivity/zotero/zh-CN/journal-feeds/SKILL.md)** — 设置刷新和保留期限，筛读未读条目，并将文献保存到指定文库。
+- **[自定义列、二次排序与固定栏](./skills/productivity/zotero/zh-CN/library-layout/SKILL.md)** — 调整条目列表列序，为同值条目设置二次排序，切换记录时定位到固定栏。
+- **[动态参考文献表与取消链接的提交副本](./skills/productivity/zotero/zh-CN/live-bibliography/SKILL.md)** — 添加未引用文献，刷新文库改动，仅在提交副本中解除引注链接。
+- **[含笔记的元数据报告与排序控制](./skills/productivity/zotero/zh-CN/metadata-reports/SKILL.md)** — 从所选条目生成 HTML 清单，或沿用分类的列排序输出报告。
+- **[多重来源、排序与经典视图](./skills/productivity/zotero/zh-CN/multiple-sources/SKILL.md)** — 在一处引注合并多篇文献，逐项设置定位符并控制 CSL 排序。
+- **[独立笔记、条目笔记与独立窗口](./skills/productivity/zotero/zh-CN/note-placement/SKILL.md)** — 选择笔记归属，独立归档笔记，或在阅读器旁保留编辑窗口。
+- **[将 Zotero 笔记插入 Word 或 LibreOffice](./skills/productivity/zotero/zh-CN/note-transfer/SKILL.md)** — 用“添加笔记”插入动态引注，或通过拖放传递排版后的文本。
+- **[PDF 大纲、缩略图、页码与元数据](./skills/productivity/zotero/zh-CN/pdf-navigation/SKILL.md)** — 按书签定位，校正印刷页码，并区分附件信息与引文使用的元数据。
+- **[检索 PDF 元数据与修正上级条目](./skills/productivity/zotero/zh-CN/pdf-parent-items/SKILL.md)** — 将独立附件变为可引用的文献，撤消错误匹配并重新归入上级条目。
+- **[安装 XPI 插件与排查兼容性问题](./skills/productivity/zotero/zh-CN/plugin-manager/SKILL.md)** — 区分原生功能和可选扩展，安装兼容版本并单独停用排查。
+- **[快速复制快捷键与网站专属格式](./skills/productivity/zotero/zh-CN/quick-copy/SKILL.md)** — 复制引注、排版后的参考文献或 BibTeX，并为笔记单独设置 Markdown 格式。
+- **[深色文档、PDF 平铺与 EPUB 外观](./skills/productivity/zotero/zh-CN/reader-appearance/SKILL.md)** — 分别调整界面与文档配色，掌握固定页面和可重排文档的显示选项。
+- **[导出 RIS、BibLaTeX、CSL JSON 与 Zotero RDF](./skills/productivity/zotero/zh-CN/reference-export/SKILL.md)** — 按接收工具选取格式，并在支持时打包笔记、存储文件或带注释的 PDF。
+- **[导入文献文件、剪贴板数据与 PDF 文件夹](./skills/productivity/zotero/zh-CN/reference-import/SKILL.md)** — 导入结构化书目，重建文件夹层级，并选择复制文件或链接原件。
+- **[条目之间的双向关联](./skills/productivity/zotero/zh-CN/related-items/SKILL.md)** — 关联不同版本、章节或独立笔记，保留各自的元数据与引用身份。
+- **[富文本笔记、LaTeX、代码块与引注](./skills/productivity/zotero/zh-CN/rich-note-editor/SKILL.md)** — 用输入语法设置结构与公式，插入可追溯的引注，并在当前笔记内查找。
+- **[保存搜索与嵌套布尔条件](./skills/productivity/zotero/zh-CN/saved-searches/SKILL.md)** — 嵌套“全部”和“任意”条件，控制跨上级条目与附件的匹配。
+- **[未分类条目与“我的出版物”主页](./skills/productivity/zotero/zh-CN/special-collections/SKILL.md)** — 整理未分类视图，选择个人主页公开展示的作品、笔记与存储文件。
+- **[阅读标签页、拆分视图与独立滚动](./skills/productivity/zotero/zh-CN/split-reading/SKILL.md)** — 对照同一附件的不同页面，或将另一份文献移至独立窗口。
+- **[数据同步、附件下载与存储范围](./skills/productivity/zotero/zh-CN/sync-storage/SKILL.md)** — 启用账号同步，选择文库，并控制附件随同步下载或按需获取。
+- **[WebDAV 验证与个人附件同步](./skills/productivity/zotero/zh-CN/webdav-files/SKILL.md)** — 配置 WebDAV 地址，避免重复目录，同时保留群组的 Zotero 云存储。
+
 ## 数据分析与可视化 (`data`)
 
 ### [Microsoft Power BI Desktop](./skills/data/power-bi/zh-CN/INDEX.md)

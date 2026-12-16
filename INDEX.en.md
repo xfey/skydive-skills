@@ -2122,6 +2122,59 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 - **[Web viewer tabs, reading and saved pages](./skills/productivity/obsidian/en/web-viewer/SKILL.md)** — Route web links to desktop panes, simplify a page and save its content into a vault folder.
 - **[Saving and switching workspace layouts](./skills/productivity/obsidian/en/workspace-layouts/SKILL.md)** — Capture open files, tab groups and sidebar dimensions, then update or load named arrangements.
 
+### [Zotero](./skills/productivity/zotero/en/INDEX.md)
+
+- **[Filter annotations by color, tag and text](./skills/productivity/zotero/en/annotation-filters/SKILL.md)** — Find a subset of marks, correct extracted text and send selected passages to an open note.
+- **[Extract annotations and follow source links](./skills/productivity/zotero/en/annotation-notes/SKILL.md)** — Build a child note or a multi-source note and navigate separately to the passage and library record.
+- **[Search annotation rows across a library in Zotero 8](./skills/productivity/zotero/en/annotation-search/SKILL.md)** — Filter attachment children by quotation or comment, batch-tag matches and collect them into a note.
+- **[HTML templates for annotations and note titles](./skills/productivity/zotero/en/annotation-templates/SKILL.md)** — Customize quotation layout, conditional comments and generated titles with Zotero’s three template preferences.
+- **[Highlight, underline, ink and area annotations](./skills/productivity/zotero/en/annotation-tools/SKILL.md)** — Switch between one-off and repeated markup, capture a figure and anchor a comment to a page.
+- **[Stored copies, file links and relative paths](./skills/productivity/zotero/en/attachment-storage/SKILL.md)** — Choose who manages the file, map a linked directory on each computer and convert links to stored copies.
+- **[Clean data directory backups and migration](./skills/productivity/zotero/en/backup-migration/SKILL.md)** — Copy a closed library with its database and stored attachments and reconnect external files on a new computer.
+- **[Add and edit citations in Word and LibreOffice](./skills/productivity/zotero/en/citation-dialog/SKILL.md)** — Search with Quick Format, switch dialog modes and reopen a live citation at the cursor.
+- **[Page locators, prefixes, suffixes and Omit Author](./skills/productivity/zotero/en/citation-locators/SKILL.md)** — Customize one occurrence of a source without changing the item’s publication pages or other citations.
+- **[Static bibliographies from collections and selections](./skills/productivity/zotero/en/collection-bibliography/SKILL.md)** — Set scope, CSL style, language and delivery method for a bibliography independent of a manuscript.
+- **[Collection membership and subcollection visibility](./skills/productivity/zotero/en/collection-membership/SKILL.md)** — File one item in several places, move its membership and reveal every containing collection.
+- **[Colored tags, number keys and bulk cleanup](./skills/productivity/zotero/en/colored-tags/SKILL.md)** — Map positions 1–9 to tags, filter by intersection and split, merge or remove library-wide labels.
+- **[Config Editor values and reversible Reader tweaks](./skills/productivity/zotero/en/config-editor/SKILL.md)** — Find hidden preferences by full key, change tool persistence and restore a default without resetting the profile.
+- **[Connector translators, multiple results and snapshots](./skills/productivity/zotero/en/connector-capture/SKILL.md)** — Choose a site translator, capture selected results and distinguish a web snapshot from a publisher PDF.
+- **[Institutional proxy rules in Zotero Connector](./skills/productivity/zotero/en/connector-proxies/SKILL.md)** — Associate publisher hosts with an institutional proxy and remove outdated redirects.
+- **[Creator roles, institutional names and title case](./skills/productivity/zotero/en/creators-fields/SKILL.md)** — Correct name parsing, preserve institutional authors and supply titles that CSL can format.
+- **[Install CSL styles and select GB/T 7714 variants](./skills/productivity/zotero/en/csl-installation/SKILL.md)** — Find styles by standard, edition and citation system, then apply an installed style to a document.
+- **[Compare Style Preview output and edit CSL safely](./skills/productivity/zotero/en/csl-preview-editor/SKILL.md)** — Preview selected records across styles and give a customized CSL file its own persistent identity.
+- **[Document styles, live updates and field storage](./skills/productivity/zotero/en/document-preferences/SKILL.md)** — Change CSL style for one document, defer costly refreshes and distinguish fields, reference marks and bookmarks.
+- **[Duplicate sets, master records and field choices](./skills/productivity/zotero/en/duplicate-merge/SKILL.md)** — Adjust a candidate set and keep the best version of each conflicting field without breaking citations.
+- **[Import embedded annotations and export marked PDFs](./skills/productivity/zotero/en/embedded-annotations/SKILL.md)** — Move locked marks into Zotero or share a PDF copy with database annotations embedded.
+- **[EPUB annotations and snapshot Reading Mode](./skills/productivity/zotero/en/epub-snapshots/SKILL.md)** — Read reflowable books, import external ebook marks and simplify a saved web page in Zotero 8.
+- **[CSL variables and citation keys in Extra](./skills/productivity/zotero/en/extra-csl/SKILL.md)** — Supply missing DOI and original dates, handle field precedence and separate citation keys from formatted citations.
+- **[Automatic file renaming and filename templates](./skills/productivity/zotero/en/filename-templates/SKILL.md)** — Build filenames from creators, year and title with conditional separators and length limits.
+- **[Find full text and configure an OpenURL resolver](./skills/productivity/zotero/en/full-text-lookup/SKILL.md)** — Retrieve missing files, open a publisher page or query an institutional catalog with the selected record.
+- **[Quick Search modes and full-text indexing](./skills/productivity/zotero/en/full-text-search/SKILL.md)** — Scope a search to metadata, notes or attachment text and diagnose missing matches in an indexed file.
+- **[Google Docs authorization and linked citations](./skills/productivity/zotero/en/google-docs/SKILL.md)** — Use the Connector menu, resolve disconnected links and preserve live citations during collaboration.
+- **[Group membership, roles and file permissions](./skills/productivity/zotero/en/group-libraries/SKILL.md)** — Select group visibility, separate library editing from file access and identify whose quota is used.
+- **[Add items by identifier in batches](./skills/productivity/zotero/en/identifier-lookup/SKILL.md)** — Resolve DOI, ISBN, PMID and arXiv IDs into records and attach existing PDFs without duplicating entries.
+- **[RSS and Atom subscriptions for journal monitoring](./skills/productivity/zotero/en/journal-feeds/SKILL.md)** — Set refresh and retention intervals, triage unread entries and save papers into a chosen library.
+- **[Columns, secondary sorting and pinned sections](./skills/productivity/zotero/en/library-layout/SKILL.md)** — Order the item list, break sort ties and keep one section visible as the selection changes.
+- **[Live bibliographies and unlinked submission copies](./skills/productivity/zotero/en/live-bibliography/SKILL.md)** — Include uncited works, refresh library changes and freeze only the copy intended for delivery.
+- **[Metadata reports with notes and custom ordering](./skills/productivity/zotero/en/metadata-reports/SKILL.md)** — Generate an HTML inventory from a selection or preserve a collection’s column order when printing.
+- **[Multiple sources, sort order and Classic View](./skills/productivity/zotero/en/multiple-sources/SKILL.md)** — Combine several works in one citation, set independent locators and control CSL sorting.
+- **[Standalone notes, item notes and separate windows](./skills/productivity/zotero/en/note-placement/SKILL.md)** — Choose a parent, file a note independently or keep an editor open beside the reader.
+- **[Insert Zotero notes into Word or LibreOffice](./skills/productivity/zotero/en/note-transfer/SKILL.md)** — Choose between live citation fields through Add Note and formatted text through drag-and-drop.
+- **[PDF outline, thumbnails, page labels and metadata](./skills/productivity/zotero/en/pdf-navigation/SKILL.md)** — Navigate embedded bookmarks, correct printed locators and distinguish attachment details from citable metadata.
+- **[Retrieve PDF metadata and repair parent items](./skills/productivity/zotero/en/pdf-parent-items/SKILL.md)** — Turn standalone attachments into citable records and reverse an incorrect automatic match.
+- **[Install XPI plugins and isolate compatibility problems](./skills/productivity/zotero/en/plugin-manager/SKILL.md)** — Distinguish native tools from optional extensions, install a compatible release and disable it independently.
+- **[Quick Copy shortcuts and site-specific formats](./skills/productivity/zotero/en/quick-copy/SKILL.md)** — Copy citations, formatted references or BibTeX and set a separate Markdown format for notes.
+- **[Dark content, PDF spreads and EPUB appearance](./skills/productivity/zotero/en/reader-appearance/SKILL.md)** — Separate interface colors from page colors and select fixed-page or reflowable reading controls.
+- **[Export RIS, BibLaTeX, CSL JSON and Zotero RDF](./skills/productivity/zotero/en/reference-export/SKILL.md)** — Match a receiving application’s format and package notes, stored files or annotated PDFs when supported.
+- **[Import reference files, clipboard data and PDF folders](./skills/productivity/zotero/en/reference-import/SKILL.md)** — Bring in structured references, reconstruct folder hierarchies and choose whether to copy or link originals.
+- **[Bidirectional links between related items](./skills/productivity/zotero/en/related-items/SKILL.md)** — Link versions, chapters or standalone notes while retaining separate metadata and citation identities.
+- **[Rich notes, LaTeX, code blocks and citations](./skills/productivity/zotero/en/rich-note-editor/SKILL.md)** — Use typed shortcuts for structure and math, insert citable records and search within one note.
+- **[Saved searches and nested Boolean conditions](./skills/productivity/zotero/en/saved-searches/SKILL.md)** — Combine all and any across saved searches and control matches that span parent items and attachments.
+- **[Unfiled Items and the My Publications profile](./skills/productivity/zotero/en/special-collections/SKILL.md)** — Clear the unfiled view and choose which personal works, notes and stored files appear publicly.
+- **[Reader tabs, split panes and independent scrolling](./skills/productivity/zotero/en/split-reading/SKILL.md)** — Compare distant pages in one attachment and move a second document to its own window.
+- **[Data sync, file downloads and storage scope](./skills/productivity/zotero/en/sync-storage/SKILL.md)** — Set up an account, choose libraries and control whether files arrive at sync time or on first use.
+- **[WebDAV verification and personal file sync](./skills/productivity/zotero/en/webdav-files/SKILL.md)** — Configure a WebDAV endpoint, avoid a doubled directory and keep group files on Zotero Storage.
+
 ## Data & Analytics (`data`)
 
 ### [Microsoft Power BI Desktop](./skills/data/power-bi/en/INDEX.md)

@@ -1,0 +1,142 @@
+{
+  "id": "zotero",
+  "name": "Zotero",
+  "shortName": "Zotero",
+  "category": "productivity",
+  "aliases": [
+    "Zotero",
+    "Zotero Desktop",
+    "Zotero Connector",
+    "Reference Manager",
+    "CSL",
+    "文献管理",
+    "参考文献",
+    "引文管理"
+  ],
+  "description": {
+    "en": "Collect and organize references, annotate full texts and cite sources in Word, LibreOffice and Google Docs.",
+    "zh-CN": "采集和整理文献，标注全文，在 Word、LibreOffice 和 Google 文档中管理引注及参考文献。"
+  },
+  "website": "https://www.zotero.org/",
+  "os": [
+    "macos",
+    "windows",
+    "linux"
+  ],
+  "brandColor": "#CC2936",
+  "sections": [
+    {
+      "id": "capture",
+      "title": {
+        "en": "Capture",
+        "zh-CN": "采集"
+      },
+      "skills": [
+        "identifier-lookup",
+        "connector-capture",
+        "connector-proxies",
+        "pdf-parent-items",
+        "full-text-lookup",
+        "attachment-storage",
+        "filename-templates",
+        "creators-fields",
+        "extra-csl"
+      ]
+    },
+    {
+      "id": "library",
+      "title": {
+        "en": "Library",
+        "zh-CN": "文库"
+      },
+      "skills": [
+        "library-layout",
+        "collection-membership",
+        "colored-tags",
+        "full-text-search",
+        "saved-searches",
+        "related-items",
+        "duplicate-merge",
+        "special-collections",
+        "journal-feeds"
+      ]
+    },
+    {
+      "id": "reader",
+      "title": {
+        "en": "Reader",
+        "zh-CN": "阅读器"
+      },
+      "skills": [
+        "annotation-tools",
+        "annotation-search",
+        "annotation-filters",
+        "split-reading",
+        "pdf-navigation",
+        "reader-appearance",
+        "epub-snapshots",
+        "embedded-annotations"
+      ]
+    },
+    {
+      "id": "notes",
+      "title": {
+        "en": "Notes",
+        "zh-CN": "笔记"
+      },
+      "skills": [
+        "note-placement",
+        "rich-note-editor",
+        "annotation-notes",
+        "annotation-templates",
+        "note-transfer"
+      ]
+    },
+    {
+      "id": "citations",
+      "title": {
+        "en": "Citations",
+        "zh-CN": "引注"
+      },
+      "skills": [
+        "citation-dialog",
+        "citation-locators",
+        "multiple-sources",
+        "document-preferences",
+        "google-docs",
+        "live-bibliography"
+      ]
+    },
+    {
+      "id": "output",
+      "title": {
+        "en": "Output",
+        "zh-CN": "输出"
+      },
+      "skills": [
+        "quick-copy",
+        "csl-installation",
+        "csl-preview-editor",
+        "collection-bibliography",
+        "metadata-reports"
+      ]
+    },
+    {
+      "id": "data",
+      "title": {
+        "en": "Data",
+        "zh-CN": "数据"
+      },
+      "skills": [
+        "sync-storage",
+        "webdav-files",
+        "group-libraries",
+        "backup-migration",
+        "reference-import",
+        "reference-export",
+        "config-editor",
+        "plugin-manager"
+      ]
+    }
+  ]
+}

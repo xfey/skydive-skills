@@ -4965,6 +4965,159 @@
       ]
     },
     {
+      "id": "zotero",
+      "name": "Zotero",
+      "shortName": "Zotero",
+      "category": "productivity",
+      "aliases": [
+        "Zotero",
+        "Zotero Desktop",
+        "Zotero Connector",
+        "Reference Manager",
+        "CSL",
+        "文献管理",
+        "参考文献",
+        "引文管理"
+      ],
+      "description": {
+        "en": "Collect and organize references, annotate full texts and cite sources in Word, LibreOffice and Google Docs.",
+        "zh-CN": "采集和整理文献，标注全文，在 Word、LibreOffice 和 Google 文档中管理引注及参考文献。"
+      },
+      "website": "https://www.zotero.org/",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "brandColor": "#CC2936",
+      "icon": "skills/productivity/zotero/icon.svg",
+      "languages": [
+        "en",
+        "zh-CN"
+      ],
+      "skillCounts": {
+        "en": 50,
+        "zh-CN": 50
+      },
+      "uniqueSkillCount": 50,
+      "indexPath": "skills/productivity/zotero/INDEX.md",
+      "sections": [
+        {
+          "id": "capture",
+          "title": {
+            "en": "Capture",
+            "zh-CN": "采集"
+          },
+          "skills": [
+            "identifier-lookup",
+            "connector-capture",
+            "connector-proxies",
+            "pdf-parent-items",
+            "full-text-lookup",
+            "attachment-storage",
+            "filename-templates",
+            "creators-fields",
+            "extra-csl"
+          ]
+        },
+        {
+          "id": "library",
+          "title": {
+            "en": "Library",
+            "zh-CN": "文库"
+          },
+          "skills": [
+            "library-layout",
+            "collection-membership",
+            "colored-tags",
+            "full-text-search",
+            "saved-searches",
+            "related-items",
+            "duplicate-merge",
+            "special-collections",
+            "journal-feeds"
+          ]
+        },
+        {
+          "id": "reader",
+          "title": {
+            "en": "Reader",
+            "zh-CN": "阅读器"
+          },
+          "skills": [
+            "annotation-tools",
+            "annotation-search",
+            "annotation-filters",
+            "split-reading",
+            "pdf-navigation",
+            "reader-appearance",
+            "epub-snapshots",
+            "embedded-annotations"
+          ]
+        },
+        {
+          "id": "notes",
+          "title": {
+            "en": "Notes",
+            "zh-CN": "笔记"
+          },
+          "skills": [
+            "note-placement",
+            "rich-note-editor",
+            "annotation-notes",
+            "annotation-templates",
+            "note-transfer"
+          ]
+        },
+        {
+          "id": "citations",
+          "title": {
+            "en": "Citations",
+            "zh-CN": "引注"
+          },
+          "skills": [
+            "citation-dialog",
+            "citation-locators",
+            "multiple-sources",
+            "document-preferences",
+            "google-docs",
+            "live-bibliography"
+          ]
+        },
+        {
+          "id": "output",
+          "title": {
+            "en": "Output",
+            "zh-CN": "输出"
+          },
+          "skills": [
+            "quick-copy",
+            "csl-installation",
+            "csl-preview-editor",
+            "collection-bibliography",
+            "metadata-reports"
+          ]
+        },
+        {
+          "id": "data",
+          "title": {
+            "en": "Data",
+            "zh-CN": "数据"
+          },
+          "skills": [
+            "sync-storage",
+            "webdav-files",
+            "group-libraries",
+            "backup-migration",
+            "reference-import",
+            "reference-export",
+            "config-editor",
+            "plugin-manager"
+          ]
+        }
+      ]
+    },
+    {
       "id": "macos-preview",
       "name": "Apple Preview",
       "shortName": "Preview",
@@ -167661,6 +167814,4690 @@
       ],
       "imageCount": 1,
       "section": "workspace"
+    },
+    {
+      "id": "zotero/en/annotation-filters",
+      "slug": "annotation-filters",
+      "name": "zotero-annotation-filters",
+      "title": "Filter annotations by color, tag and text",
+      "description": "Find a subset of marks, correct extracted text and send selected passages to an open note.",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Show Annotations",
+        "Search Annotations",
+        "Add tags"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Zotero PDF Reader and Note Editor",
+          "url": "https://www.zotero.org/support/pdf_reader"
+        },
+        {
+          "title": "Zotero 8 · en-US · reader.ftl",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/en-US/zotero/reader.ftl"
+        }
+      ],
+      "path": "skills/productivity/zotero/en/annotation-filters/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/en/annotation-filters/SKILL.md",
+      "webPath": "skills/productivity/zotero/en/annotation-filters/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/en/annotation-filters/",
+      "assets": [
+        "skills/productivity/zotero/en/annotation-filters/assets/annotation-filters.svg"
+      ],
+      "imageCount": 1,
+      "section": "reader"
+    },
+    {
+      "id": "zotero/en/annotation-notes",
+      "slug": "annotation-notes",
+      "name": "zotero-annotation-notes",
+      "title": "Extract annotations and follow source links",
+      "description": "Build a child note or a multi-source note and navigate separately to the passage and library record.",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Add Note from Annotations",
+        "Show on Page",
+        "Show Item"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Zotero PDF Reader and Note Editor",
+          "url": "https://www.zotero.org/support/pdf_reader"
+        },
+        {
+          "title": "Zotero · Notes",
+          "url": "https://www.zotero.org/support/notes"
+        },
+        {
+          "title": "Zotero 8 · en-US · zotero.properties",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/en-US/zotero/zotero.properties"
+        }
+      ],
+      "path": "skills/productivity/zotero/en/annotation-notes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/en/annotation-notes/SKILL.md",
+      "webPath": "skills/productivity/zotero/en/annotation-notes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/en/annotation-notes/",
+      "assets": [
+        "skills/productivity/zotero/en/annotation-notes/assets/annotation-notes.svg"
+      ],
+      "imageCount": 1,
+      "section": "notes"
+    },
+    {
+      "id": "zotero/en/annotation-search",
+      "slug": "annotation-search",
+      "name": "zotero-annotation-search",
+      "title": "Search annotation rows across a library in Zotero 8",
+      "description": "Filter attachment children by quotation or comment, batch-tag matches and collect them into a note.",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "8",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Annotation Text",
+        "Annotation Comment",
+        "Hide Non-Matching Annotations"
+      ],
+      "sources": [
+        {
+          "title": "Zotero 8 · Release overview",
+          "url": "https://www.zotero.org/blog/zotero-8/"
+        },
+        {
+          "title": "Zotero · Searching",
+          "url": "https://www.zotero.org/support/searching"
+        },
+        {
+          "title": "Zotero 8 · en-US · zotero.ftl",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/en-US/zotero/zotero.ftl"
+        }
+      ],
+      "path": "skills/productivity/zotero/en/annotation-search/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/en/annotation-search/SKILL.md",
+      "webPath": "skills/productivity/zotero/en/annotation-search/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/en/annotation-search/",
+      "assets": [
+        "skills/productivity/zotero/en/annotation-search/assets/annotation-search.svg"
+      ],
+      "imageCount": 1,
+      "section": "reader"
+    },
+    {
+      "id": "zotero/en/annotation-templates",
+      "slug": "annotation-templates",
+      "name": "zotero-annotation-templates",
+      "title": "HTML templates for annotations and note titles",
+      "description": "Customize quotation layout, conditional comments and generated titles with Zotero’s three template preferences.",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Config Editor",
+        "noteTemplates",
+        "highlight",
+        "comment"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Note Templates",
+          "url": "https://www.zotero.org/support/note_templates"
+        },
+        {
+          "title": "Zotero · Hidden Preferences",
+          "url": "https://www.zotero.org/support/preferences/hidden_preferences"
+        },
+        {
+          "title": "Zotero 8 · Default preferences",
+          "url": "https://github.com/zotero/zotero/blob/8.0/defaults/preferences/zotero.js"
+        }
+      ],
+      "path": "skills/productivity/zotero/en/annotation-templates/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/en/annotation-templates/SKILL.md",
+      "webPath": "skills/productivity/zotero/en/annotation-templates/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/en/annotation-templates/",
+      "assets": [
+        "skills/productivity/zotero/en/annotation-templates/assets/annotation-templates.svg"
+      ],
+      "imageCount": 1,
+      "section": "notes"
+    },
+    {
+      "id": "zotero/en/annotation-tools",
+      "slug": "annotation-tools",
+      "name": "zotero-annotation-tools",
+      "title": "Highlight, underline, ink and area annotations",
+      "description": "Switch between one-off and repeated markup, capture a figure and anchor a comment to a page.",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Highlight Text",
+        "Underline Text",
+        "Select Area",
+        "Draw"
+      ],
+      "sources": [
+        {
+          "title": "Zotero 7 · Release overview",
+          "url": "https://www.zotero.org/blog/zotero-7/"
+        },
+        {
+          "title": "Zotero · Zotero PDF Reader and Note Editor",
+          "url": "https://www.zotero.org/support/pdf_reader"
+        },
+        {
+          "title": "Zotero 8 · en-US · reader.ftl",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/en-US/zotero/reader.ftl"
+        }
+      ],
+      "path": "skills/productivity/zotero/en/annotation-tools/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/en/annotation-tools/SKILL.md",
+      "webPath": "skills/productivity/zotero/en/annotation-tools/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/en/annotation-tools/",
+      "assets": [
+        "skills/productivity/zotero/en/annotation-tools/assets/annotation-tools.svg"
+      ],
+      "imageCount": 1,
+      "section": "reader"
+    },
+    {
+      "id": "zotero/en/attachment-storage",
+      "slug": "attachment-storage",
+      "name": "zotero-attachment-storage",
+      "title": "Stored copies, file links and relative paths",
+      "description": "Choose who manages the file, map a linked directory on each computer and convert links to stored copies.",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Attach Link to File",
+        "Linked Attachment Base Directory",
+        "storage"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Adding Files to your Zotero Library",
+          "url": "https://www.zotero.org/support/attaching_files"
+        },
+        {
+          "title": "Zotero · Advanced",
+          "url": "https://www.zotero.org/support/preferences/advanced"
+        },
+        {
+          "title": "Zotero 8 · en-US · standalone.dtd",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/en-US/zotero/standalone.dtd"
+        }
+      ],
+      "path": "skills/productivity/zotero/en/attachment-storage/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/en/attachment-storage/SKILL.md",
+      "webPath": "skills/productivity/zotero/en/attachment-storage/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/en/attachment-storage/",
+      "assets": [
+        "skills/productivity/zotero/en/attachment-storage/assets/attachment-storage.svg"
+      ],
+      "imageCount": 1,
+      "section": "capture"
+    },
+    {
+      "id": "zotero/en/backup-migration",
+      "slug": "backup-migration",
+      "name": "zotero-backup-migration",
+      "title": "Clean data directory backups and migration",
+      "description": "Copy a closed library with its database and stored attachments and reconnect external files on a new computer.",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Data Directory Location",
+        "zotero.sqlite",
+        "storage"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · The Zotero Data Directory",
+          "url": "https://www.zotero.org/support/zotero_data"
+        },
+        {
+          "title": "Zotero · How can I move my Zotero library to a different computer?",
+          "url": "https://www.zotero.org/support/kb/transferring_a_library"
+        },
+        {
+          "title": "Zotero 8 · en-US · preferences.dtd",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/en-US/zotero/preferences.dtd"
+        }
+      ],
+      "path": "skills/productivity/zotero/en/backup-migration/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/en/backup-migration/SKILL.md",
+      "webPath": "skills/productivity/zotero/en/backup-migration/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/en/backup-migration/",
+      "assets": [
+        "skills/productivity/zotero/en/backup-migration/assets/backup-migration.svg"
+      ],
+      "imageCount": 1,
+      "section": "data"
+    },
+    {
+      "id": "zotero/en/citation-dialog",
+      "slug": "citation-dialog",
+      "name": "zotero-citation-dialog",
+      "title": "Add and edit citations in Word and LibreOffice",
+      "description": "Search with Quick Format, switch dialog modes and reopen a live citation at the cursor.",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Add/Edit Citation",
+        "Quick Format Citation",
+        "Library Mode"
+      ],
+      "sources": [
+        {
+          "title": "Zotero 8 · Release overview",
+          "url": "https://www.zotero.org/blog/zotero-8/"
+        },
+        {
+          "title": "Zotero · Using the Zotero Word Plugin",
+          "url": "https://www.zotero.org/support/word_processor_plugin_usage"
+        },
+        {
+          "title": "Zotero · Using the Zotero LibreOffice Plugin",
+          "url": "https://www.zotero.org/support/libreoffice_writer_plugin_usage"
+        },
+        {
+          "title": "Zotero 8 · en-US · integration.ftl",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/en-US/zotero/integration.ftl"
+        }
+      ],
+      "path": "skills/productivity/zotero/en/citation-dialog/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/en/citation-dialog/SKILL.md",
+      "webPath": "skills/productivity/zotero/en/citation-dialog/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/en/citation-dialog/",
+      "assets": [
+        "skills/productivity/zotero/en/citation-dialog/assets/citation-dialog.svg"
+      ],
+      "imageCount": 1,
+      "section": "citations"
+    },
+    {
+      "id": "zotero/en/citation-locators",
+      "slug": "citation-locators",
+      "name": "zotero-citation-locators",
+      "title": "Page locators, prefixes, suffixes and Omit Author",
+      "description": "Customize one occurrence of a source without changing the item’s publication pages or other citations.",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Locator",
+        "Prefix",
+        "Suffix",
+        "Omit Author"
+      ],
+      "sources": [
+        {
+          "title": "Zotero 8 · Release overview",
+          "url": "https://www.zotero.org/blog/zotero-8/"
+        },
+        {
+          "title": "Zotero · Using the Zotero Word Plugin",
+          "url": "https://www.zotero.org/support/word_processor_plugin_usage"
+        },
+        {
+          "title": "Zotero · Using Zotero with Google Docs",
+          "url": "https://www.zotero.org/support/google_docs"
+        },
+        {
+          "title": "Zotero 8 · en-US · integration.ftl",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/en-US/zotero/integration.ftl"
+        }
+      ],
+      "path": "skills/productivity/zotero/en/citation-locators/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/en/citation-locators/SKILL.md",
+      "webPath": "skills/productivity/zotero/en/citation-locators/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/en/citation-locators/",
+      "assets": [
+        "skills/productivity/zotero/en/citation-locators/assets/citation-locators.svg"
+      ],
+      "imageCount": 1,
+      "section": "citations"
+    },
+    {
+      "id": "zotero/en/collection-bibliography",
+      "slug": "collection-bibliography",
+      "name": "zotero-collection-bibliography",
+      "title": "Static bibliographies from collections and selections",
+      "description": "Set scope, CSL style, language and delivery method for a bibliography independent of a manuscript.",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Create Bibliography from Collection",
+        "Output Mode",
+        "RTF",
+        "HTML"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Creating Bibliographies",
+          "url": "https://www.zotero.org/support/creating_bibliographies"
+        },
+        {
+          "title": "Zotero · Citation Styles",
+          "url": "https://www.zotero.org/support/styles"
+        },
+        {
+          "title": "Zotero 8 · en-US · zotero.ftl",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/en-US/zotero/zotero.ftl"
+        }
+      ],
+      "path": "skills/productivity/zotero/en/collection-bibliography/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/en/collection-bibliography/SKILL.md",
+      "webPath": "skills/productivity/zotero/en/collection-bibliography/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/en/collection-bibliography/",
+      "assets": [
+        "skills/productivity/zotero/en/collection-bibliography/assets/collection-bibliography.svg"
+      ],
+      "imageCount": 1,
+      "section": "output"
+    },
+    {
+      "id": "zotero/en/collection-membership",
+      "slug": "collection-membership",
+      "name": "zotero-collection-membership",
+      "title": "Collection membership and subcollection visibility",
+      "description": "File one item in several places, move its membership and reveal every containing collection.",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "New Subcollection",
+        "Show Items from Subcollections",
+        "Libraries and Collections"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Collections and Tags",
+          "url": "https://www.zotero.org/support/collections_and_tags"
+        },
+        {
+          "title": "Zotero · How can I see what collections my item is in?",
+          "url": "https://www.zotero.org/support/kb/collections_containing_an_item"
+        },
+        {
+          "title": "Zotero 8 · en-US · standalone.dtd",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/en-US/zotero/standalone.dtd"
+        }
+      ],
+      "path": "skills/productivity/zotero/en/collection-membership/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/en/collection-membership/SKILL.md",
+      "webPath": "skills/productivity/zotero/en/collection-membership/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/en/collection-membership/",
+      "assets": [
+        "skills/productivity/zotero/en/collection-membership/assets/collection-membership.svg"
+      ],
+      "imageCount": 1,
+      "section": "library"
+    },
+    {
+      "id": "zotero/en/colored-tags",
+      "slug": "colored-tags",
+      "name": "zotero-colored-tags",
+      "title": "Colored tags, number keys and bulk cleanup",
+      "description": "Map positions 1–9 to tags, filter by intersection and split, merge or remove library-wide labels.",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Assign Color",
+        "Split Tags",
+        "Rename Tag"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Collections and Tags",
+          "url": "https://www.zotero.org/support/collections_and_tags"
+        },
+        {
+          "title": "Zotero 8 · en-US · zotero.dtd",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/en-US/zotero/zotero.dtd"
+        }
+      ],
+      "path": "skills/productivity/zotero/en/colored-tags/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/en/colored-tags/SKILL.md",
+      "webPath": "skills/productivity/zotero/en/colored-tags/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/en/colored-tags/",
+      "assets": [
+        "skills/productivity/zotero/en/colored-tags/assets/colored-tags.svg"
+      ],
+      "imageCount": 1,
+      "section": "library"
+    },
+    {
+      "id": "zotero/en/config-editor",
+      "slug": "config-editor",
+      "name": "zotero-config-editor",
+      "title": "Config Editor values and reversible Reader tweaks",
+      "description": "Find hidden preferences by full key, change tool persistence and restore a default without resetting the profile.",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Config Editor",
+        "autoDisableTool",
+        "Preferences"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Zotero Settings",
+          "url": "https://www.zotero.org/support/preferences"
+        },
+        {
+          "title": "Zotero · Hidden Preferences",
+          "url": "https://www.zotero.org/support/preferences/hidden_preferences"
+        },
+        {
+          "title": "Zotero · Advanced",
+          "url": "https://www.zotero.org/support/preferences/advanced"
+        },
+        {
+          "title": "Zotero 8 · Default preferences",
+          "url": "https://github.com/zotero/zotero/blob/8.0/defaults/preferences/zotero.js"
+        }
+      ],
+      "path": "skills/productivity/zotero/en/config-editor/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/en/config-editor/SKILL.md",
+      "webPath": "skills/productivity/zotero/en/config-editor/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/en/config-editor/",
+      "assets": [
+        "skills/productivity/zotero/en/config-editor/assets/config-editor.svg"
+      ],
+      "imageCount": 1,
+      "section": "data"
+    },
+    {
+      "id": "zotero/en/connector-capture",
+      "slug": "connector-capture",
+      "name": "zotero-connector-capture",
+      "title": "Connector translators, multiple results and snapshots",
+      "description": "Choose a site translator, capture selected results and distinguish a web snapshot from a publisher PDF.",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Zotero Connector",
+        "Translator",
+        "Web Page",
+        "Snapshot"
+      ],
+      "sources": [
+        {
+          "title": "Zotero 8 · Release overview",
+          "url": "https://www.zotero.org/blog/zotero-8/"
+        },
+        {
+          "title": "Zotero · Adding Items to Zotero",
+          "url": "https://www.zotero.org/support/adding_items_to_zotero"
+        },
+        {
+          "title": "Zotero · Adding Files to your Zotero Library",
+          "url": "https://www.zotero.org/support/attaching_files"
+        },
+        {
+          "title": "Zotero 8 · en-US · connector.json",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/en-US/zotero/connector.json"
+        }
+      ],
+      "path": "skills/productivity/zotero/en/connector-capture/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/en/connector-capture/SKILL.md",
+      "webPath": "skills/productivity/zotero/en/connector-capture/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/en/connector-capture/",
+      "assets": [
+        "skills/productivity/zotero/en/connector-capture/assets/connector-capture.svg"
+      ],
+      "imageCount": 1,
+      "section": "capture"
+    },
+    {
+      "id": "zotero/en/connector-proxies",
+      "slug": "connector-proxies",
+      "name": "zotero-connector-proxies",
+      "title": "Institutional proxy rules in Zotero Connector",
+      "description": "Associate publisher hosts with an institutional proxy and remove outdated redirects.",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Proxies",
+        "Configured Proxies",
+        "Hostname"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Zotero Connector Preferences",
+          "url": "https://www.zotero.org/support/connector_preferences"
+        },
+        {
+          "title": "Zotero · Why can’t I access a proxied site when the Zotero Connector is enabled?",
+          "url": "https://www.zotero.org/support/kb/proxy_troubleshooting"
+        },
+        {
+          "title": "Zotero 8 · en-US · preferences.dtd",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/en-US/zotero/preferences.dtd"
+        }
+      ],
+      "path": "skills/productivity/zotero/en/connector-proxies/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/en/connector-proxies/SKILL.md",
+      "webPath": "skills/productivity/zotero/en/connector-proxies/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/en/connector-proxies/",
+      "assets": [
+        "skills/productivity/zotero/en/connector-proxies/assets/connector-proxies.svg"
+      ],
+      "imageCount": 1,
+      "section": "capture"
+    },
+    {
+      "id": "zotero/en/creators-fields",
+      "slug": "creators-fields",
+      "name": "zotero-creators-fields",
+      "title": "Creator roles, institutional names and title case",
+      "description": "Correct name parsing, preserve institutional authors and supply titles that CSL can format.",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Info",
+        "Author",
+        "Editor",
+        "Sentence case"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Adding Items to Zotero",
+          "url": "https://www.zotero.org/support/adding_items_to_zotero"
+        },
+        {
+          "title": "Zotero · Zotero Item Types and Fields",
+          "url": "https://www.zotero.org/support/kb/item_types_and_fields"
+        },
+        {
+          "title": "Zotero 8 · en-US · zotero.properties",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/en-US/zotero/zotero.properties"
+        }
+      ],
+      "path": "skills/productivity/zotero/en/creators-fields/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/en/creators-fields/SKILL.md",
+      "webPath": "skills/productivity/zotero/en/creators-fields/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/en/creators-fields/",
+      "assets": [
+        "skills/productivity/zotero/en/creators-fields/assets/creators-fields.svg"
+      ],
+      "imageCount": 1,
+      "section": "capture"
+    },
+    {
+      "id": "zotero/en/csl-installation",
+      "slug": "csl-installation",
+      "name": "zotero-csl-installation",
+      "title": "Install CSL styles and select GB/T 7714 variants",
+      "description": "Find styles by standard, edition and citation system, then apply an installed style to a document.",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Style Manager",
+        "GB/T 7714",
+        "CSL",
+        "Zotero Style Repository"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Citation Styles",
+          "url": "https://www.zotero.org/support/styles"
+        },
+        {
+          "title": "Zotero · Cite",
+          "url": "https://www.zotero.org/support/preferences/cite"
+        },
+        {
+          "title": "Zotero Style Repository",
+          "url": "https://www.zotero.org/styles"
+        }
+      ],
+      "path": "skills/productivity/zotero/en/csl-installation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/en/csl-installation/SKILL.md",
+      "webPath": "skills/productivity/zotero/en/csl-installation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/en/csl-installation/",
+      "assets": [
+        "skills/productivity/zotero/en/csl-installation/assets/csl-installation.svg"
+      ],
+      "imageCount": 1,
+      "section": "output"
+    },
+    {
+      "id": "zotero/en/csl-preview-editor",
+      "slug": "csl-preview-editor",
+      "name": "zotero-csl-preview-editor",
+      "title": "Compare Style Preview output and edit CSL safely",
+      "description": "Preview selected records across styles and give a customized CSL file its own persistent identity.",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Style Preview",
+        "Style Editor",
+        "CSL",
+        "Locator"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Zotero Style Preview",
+          "url": "https://www.zotero.org/support/dev/citation_styles/preview_pane"
+        },
+        {
+          "title": "Zotero · Editing CSL Styles - Step-by-Step Guide",
+          "url": "https://www.zotero.org/support/dev/citation_styles/style_editing_step-by-step"
+        },
+        {
+          "title": "Zotero 8 · en-US · preferences.dtd",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/en-US/zotero/preferences.dtd"
+        }
+      ],
+      "path": "skills/productivity/zotero/en/csl-preview-editor/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/en/csl-preview-editor/SKILL.md",
+      "webPath": "skills/productivity/zotero/en/csl-preview-editor/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/en/csl-preview-editor/",
+      "assets": [
+        "skills/productivity/zotero/en/csl-preview-editor/assets/csl-preview-editor.svg"
+      ],
+      "imageCount": 1,
+      "section": "output"
+    },
+    {
+      "id": "zotero/en/document-preferences",
+      "slug": "document-preferences",
+      "name": "zotero-document-preferences",
+      "title": "Document styles, live updates and field storage",
+      "description": "Change CSL style for one document, defer costly refreshes and distinguish fields, reference marks and bookmarks.",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Document Preferences",
+        "Automatically update citations",
+        "Bookmarks"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Using the Zotero Word Plugin",
+          "url": "https://www.zotero.org/support/word_processor_plugin_usage"
+        },
+        {
+          "title": "Zotero · Using the Zotero LibreOffice Plugin",
+          "url": "https://www.zotero.org/support/libreoffice_writer_plugin_usage"
+        },
+        {
+          "title": "Zotero 8 · en-US · integration.ftl",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/en-US/zotero/integration.ftl"
+        }
+      ],
+      "path": "skills/productivity/zotero/en/document-preferences/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/en/document-preferences/SKILL.md",
+      "webPath": "skills/productivity/zotero/en/document-preferences/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/en/document-preferences/",
+      "assets": [
+        "skills/productivity/zotero/en/document-preferences/assets/document-preferences.svg"
+      ],
+      "imageCount": 1,
+      "section": "citations"
+    },
+    {
+      "id": "zotero/en/duplicate-merge",
+      "slug": "duplicate-merge",
+      "name": "zotero-duplicate-merge",
+      "title": "Duplicate sets, master records and field choices",
+      "description": "Adjust a candidate set and keep the best version of each conflicting field without breaking citations.",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Duplicate Items",
+        "Merge Items",
+        "DOI",
+        "ISBN"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Duplicate Detection",
+          "url": "https://www.zotero.org/support/duplicate_detection"
+        },
+        {
+          "title": "Zotero 8 · en-US · zotero.ftl",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/en-US/zotero/zotero.ftl"
+        }
+      ],
+      "path": "skills/productivity/zotero/en/duplicate-merge/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/en/duplicate-merge/SKILL.md",
+      "webPath": "skills/productivity/zotero/en/duplicate-merge/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/en/duplicate-merge/",
+      "assets": [
+        "skills/productivity/zotero/en/duplicate-merge/assets/duplicate-merge.svg"
+      ],
+      "imageCount": 1,
+      "section": "library"
+    },
+    {
+      "id": "zotero/en/embedded-annotations",
+      "slug": "embedded-annotations",
+      "name": "zotero-embedded-annotations",
+      "title": "Import embedded annotations and export marked PDFs",
+      "description": "Move locked marks into Zotero or share a PDF copy with database annotations embedded.",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Import Annotations",
+        "Export PDF",
+        "Show File"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Why does Zotero store PDF annotations in its database instead of in the PDF file?",
+          "url": "https://www.zotero.org/support/kb/annotations_in_database"
+        },
+        {
+          "title": "Zotero · Zotero PDF Reader and Note Editor",
+          "url": "https://www.zotero.org/support/pdf_reader"
+        },
+        {
+          "title": "Zotero 8 · en-US · zotero.properties",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/en-US/zotero/zotero.properties"
+        }
+      ],
+      "path": "skills/productivity/zotero/en/embedded-annotations/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/en/embedded-annotations/SKILL.md",
+      "webPath": "skills/productivity/zotero/en/embedded-annotations/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/en/embedded-annotations/",
+      "assets": [
+        "skills/productivity/zotero/en/embedded-annotations/assets/embedded-annotations.svg"
+      ],
+      "imageCount": 1,
+      "section": "reader"
+    },
+    {
+      "id": "zotero/en/epub-snapshots",
+      "slug": "epub-snapshots",
+      "name": "zotero-epub-snapshots",
+      "title": "EPUB annotations and snapshot Reading Mode",
+      "description": "Read reflowable books, import external ebook marks and simplify a saved web page in Zotero 8.",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "EPUB",
+        "Import Ebook Annotations",
+        "Reading Mode",
+        "Snapshot"
+      ],
+      "sources": [
+        {
+          "title": "Zotero 7 · Release overview",
+          "url": "https://www.zotero.org/blog/zotero-7/"
+        },
+        {
+          "title": "Zotero 8 · Release overview",
+          "url": "https://www.zotero.org/blog/zotero-8/"
+        },
+        {
+          "title": "Zotero 8 · en-US · reader.ftl",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/en-US/zotero/reader.ftl"
+        }
+      ],
+      "path": "skills/productivity/zotero/en/epub-snapshots/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/en/epub-snapshots/SKILL.md",
+      "webPath": "skills/productivity/zotero/en/epub-snapshots/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/en/epub-snapshots/",
+      "assets": [
+        "skills/productivity/zotero/en/epub-snapshots/assets/epub-snapshots.svg"
+      ],
+      "imageCount": 1,
+      "section": "reader"
+    },
+    {
+      "id": "zotero/en/extra-csl",
+      "slug": "extra-csl",
+      "name": "zotero-extra-csl",
+      "title": "CSL variables and citation keys in Extra",
+      "description": "Supply missing DOI and original dates, handle field precedence and separate citation keys from formatted citations.",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Extra",
+        "Original Date",
+        "Citation Key",
+        "CSL"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Zotero Item Types and Fields",
+          "url": "https://www.zotero.org/support/kb/item_types_and_fields"
+        },
+        {
+          "title": "Zotero · Citation Styles",
+          "url": "https://www.zotero.org/support/styles"
+        },
+        {
+          "title": "Zotero 8 · en-US · zotero.properties",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/en-US/zotero/zotero.properties"
+        }
+      ],
+      "path": "skills/productivity/zotero/en/extra-csl/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/en/extra-csl/SKILL.md",
+      "webPath": "skills/productivity/zotero/en/extra-csl/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/en/extra-csl/",
+      "assets": [
+        "skills/productivity/zotero/en/extra-csl/assets/extra-csl.svg"
+      ],
+      "imageCount": 1,
+      "section": "capture"
+    },
+    {
+      "id": "zotero/en/filename-templates",
+      "slug": "filename-templates",
+      "name": "zotero-filename-templates",
+      "title": "Automatic file renaming and filename templates",
+      "description": "Build filenames from creators, year and title with conditional separators and length limits.",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Filename Template",
+        "firstCreator",
+        "truncate"
+      ],
+      "sources": [
+        {
+          "title": "Zotero 8 · Release overview",
+          "url": "https://www.zotero.org/blog/zotero-8/"
+        },
+        {
+          "title": "Zotero · File Renaming",
+          "url": "https://www.zotero.org/support/file_renaming"
+        },
+        {
+          "title": "Zotero · Why do attachments have names like “PDF” or “Accepted Version” instead of their filenames in the items list?",
+          "url": "https://www.zotero.org/support/kb/attachment_title_vs_filename"
+        },
+        {
+          "title": "Zotero 8 · en-US · preferences.ftl",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/en-US/zotero/preferences.ftl"
+        }
+      ],
+      "path": "skills/productivity/zotero/en/filename-templates/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/en/filename-templates/SKILL.md",
+      "webPath": "skills/productivity/zotero/en/filename-templates/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/en/filename-templates/",
+      "assets": [
+        "skills/productivity/zotero/en/filename-templates/assets/filename-templates.svg"
+      ],
+      "imageCount": 1,
+      "section": "capture"
+    },
+    {
+      "id": "zotero/en/full-text-lookup",
+      "slug": "full-text-lookup",
+      "name": "zotero-full-text-lookup",
+      "title": "Find full text and configure an OpenURL resolver",
+      "description": "Retrieve missing files, open a publisher page or query an institutional catalog with the selected record.",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Find Full Text",
+        "Library Lookup",
+        "OpenURL",
+        "Locate"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Locate Menu",
+          "url": "https://www.zotero.org/support/locate"
+        },
+        {
+          "title": "Zotero · File Renaming",
+          "url": "https://www.zotero.org/support/file_renaming"
+        },
+        {
+          "title": "Zotero 8 · en-US · zotero.properties",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/en-US/zotero/zotero.properties"
+        }
+      ],
+      "path": "skills/productivity/zotero/en/full-text-lookup/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/en/full-text-lookup/SKILL.md",
+      "webPath": "skills/productivity/zotero/en/full-text-lookup/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/en/full-text-lookup/",
+      "assets": [
+        "skills/productivity/zotero/en/full-text-lookup/assets/full-text-lookup.svg"
+      ],
+      "imageCount": 1,
+      "section": "capture"
+    },
+    {
+      "id": "zotero/en/full-text-search",
+      "slug": "full-text-search",
+      "name": "zotero-full-text-search",
+      "title": "Quick Search modes and full-text indexing",
+      "description": "Scope a search to metadata, notes or attachment text and diagnose missing matches in an indexed file.",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Quick Search",
+        "Everything",
+        "Attachment Content",
+        "Reindex Item"
+      ],
+      "sources": [
+        {
+          "title": "Zotero 8 · Default preferences",
+          "url": "https://github.com/zotero/zotero/blob/8.0/defaults/preferences/zotero.js"
+        },
+        {
+          "title": "Zotero · Searching",
+          "url": "https://www.zotero.org/support/searching"
+        },
+        {
+          "title": "Zotero · Search",
+          "url": "https://www.zotero.org/support/preferences/search"
+        },
+        {
+          "title": "Zotero 8 · en-US · zotero.properties",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/en-US/zotero/zotero.properties"
+        }
+      ],
+      "path": "skills/productivity/zotero/en/full-text-search/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/en/full-text-search/SKILL.md",
+      "webPath": "skills/productivity/zotero/en/full-text-search/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/en/full-text-search/",
+      "assets": [
+        "skills/productivity/zotero/en/full-text-search/assets/full-text-search.svg"
+      ],
+      "imageCount": 1,
+      "section": "library"
+    },
+    {
+      "id": "zotero/en/google-docs",
+      "slug": "google-docs",
+      "name": "zotero-google-docs",
+      "title": "Google Docs authorization and linked citations",
+      "description": "Use the Connector menu, resolve disconnected links and preserve live citations during collaboration.",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Google Docs",
+        "Zotero Connector",
+        "Relink Citation"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Using Zotero with Google Docs",
+          "url": "https://www.zotero.org/support/google_docs"
+        },
+        {
+          "title": "Zotero · Word Processor Plugins",
+          "url": "https://www.zotero.org/support/word_processor_integration"
+        },
+        {
+          "title": "Zotero 8 · en-US · connector.json",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/en-US/zotero/connector.json"
+        }
+      ],
+      "path": "skills/productivity/zotero/en/google-docs/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/en/google-docs/SKILL.md",
+      "webPath": "skills/productivity/zotero/en/google-docs/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/en/google-docs/",
+      "assets": [
+        "skills/productivity/zotero/en/google-docs/assets/google-docs.svg"
+      ],
+      "imageCount": 1,
+      "section": "citations"
+    },
+    {
+      "id": "zotero/en/group-libraries",
+      "slug": "group-libraries",
+      "name": "zotero-group-libraries",
+      "title": "Group membership, roles and file permissions",
+      "description": "Select group visibility, separate library editing from file access and identify whose quota is used.",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "New Group",
+        "Library Editing",
+        "File Editing"
+      ],
+      "sources": [
+        {
+          "title": "Zotero 7.0.30 · Desktop menus",
+          "url": "https://github.com/zotero/zotero/blob/7.0.30/chrome/content/zotero/zoteroPane.xhtml"
+        },
+        {
+          "title": "Zotero 8.0 · Desktop menus",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/content/zotero/zoteroPane.xhtml"
+        },
+        {
+          "title": "Zotero · Zotero Groups",
+          "url": "https://www.zotero.org/support/groups"
+        },
+        {
+          "title": "Zotero · Syncing",
+          "url": "https://www.zotero.org/support/sync"
+        },
+        {
+          "title": "Zotero 8 · en-US · zotero.dtd",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/en-US/zotero/zotero.dtd"
+        }
+      ],
+      "path": "skills/productivity/zotero/en/group-libraries/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/en/group-libraries/SKILL.md",
+      "webPath": "skills/productivity/zotero/en/group-libraries/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/en/group-libraries/",
+      "assets": [
+        "skills/productivity/zotero/en/group-libraries/assets/group-libraries.svg"
+      ],
+      "imageCount": 1,
+      "section": "data"
+    },
+    {
+      "id": "zotero/en/identifier-lookup",
+      "slug": "identifier-lookup",
+      "name": "zotero-identifier-lookup",
+      "title": "Add items by identifier in batches",
+      "description": "Resolve DOI, ISBN, PMID and arXiv IDs into records and attach existing PDFs without duplicating entries.",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Add Item(s) by Identifier",
+        "DOI",
+        "ISBN",
+        "PMID",
+        "arXiv"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Adding Items to Zotero",
+          "url": "https://www.zotero.org/support/adding_items_to_zotero"
+        },
+        {
+          "title": "Zotero 8 · en-US · zotero.dtd",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/en-US/zotero/zotero.dtd"
+        }
+      ],
+      "path": "skills/productivity/zotero/en/identifier-lookup/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/en/identifier-lookup/SKILL.md",
+      "webPath": "skills/productivity/zotero/en/identifier-lookup/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/en/identifier-lookup/",
+      "assets": [
+        "skills/productivity/zotero/en/identifier-lookup/assets/identifier-lookup.svg"
+      ],
+      "imageCount": 1,
+      "section": "capture"
+    },
+    {
+      "id": "zotero/en/journal-feeds",
+      "slug": "journal-feeds",
+      "name": "zotero-journal-feeds",
+      "title": "RSS and Atom subscriptions for journal monitoring",
+      "description": "Set refresh and retention intervals, triage unread entries and save papers into a chosen library.",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "New Feed",
+        "RSS",
+        "Atom",
+        "OPML"
+      ],
+      "sources": [
+        {
+          "title": "Zotero 7.0.30 · Desktop menus",
+          "url": "https://github.com/zotero/zotero/blob/7.0.30/chrome/content/zotero/zoteroPane.xhtml"
+        },
+        {
+          "title": "Zotero 8.0 · Desktop menus",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/content/zotero/zoteroPane.xhtml"
+        },
+        {
+          "title": "Zotero 8 · Default preferences",
+          "url": "https://github.com/zotero/zotero/blob/8.0/defaults/preferences/zotero.js"
+        },
+        {
+          "title": "Zotero · Feeds",
+          "url": "https://www.zotero.org/support/feeds"
+        },
+        {
+          "title": "Zotero · Advanced",
+          "url": "https://www.zotero.org/support/preferences/advanced"
+        },
+        {
+          "title": "Zotero 8 · en-US · zotero.dtd",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/en-US/zotero/zotero.dtd"
+        }
+      ],
+      "path": "skills/productivity/zotero/en/journal-feeds/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/en/journal-feeds/SKILL.md",
+      "webPath": "skills/productivity/zotero/en/journal-feeds/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/en/journal-feeds/",
+      "assets": [
+        "skills/productivity/zotero/en/journal-feeds/assets/journal-feeds.svg"
+      ],
+      "imageCount": 1,
+      "section": "library"
+    },
+    {
+      "id": "zotero/en/library-layout",
+      "slug": "library-layout",
+      "name": "zotero-library-layout",
+      "title": "Columns, secondary sorting and pinned sections",
+      "description": "Order the item list, break sort ties and keep one section visible as the selection changes.",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "More Columns",
+        "Secondary Sort",
+        "Pin Section"
+      ],
+      "sources": [
+        {
+          "title": "Zotero 7 · Release overview",
+          "url": "https://www.zotero.org/blog/zotero-7/"
+        },
+        {
+          "title": "Zotero · Sorting",
+          "url": "https://www.zotero.org/support/sorting"
+        },
+        {
+          "title": "Zotero · General",
+          "url": "https://www.zotero.org/support/preferences/general"
+        },
+        {
+          "title": "Zotero 8 · en-US · zotero.ftl",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/en-US/zotero/zotero.ftl"
+        }
+      ],
+      "path": "skills/productivity/zotero/en/library-layout/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/en/library-layout/SKILL.md",
+      "webPath": "skills/productivity/zotero/en/library-layout/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/en/library-layout/",
+      "assets": [
+        "skills/productivity/zotero/en/library-layout/assets/library-layout.svg"
+      ],
+      "imageCount": 1,
+      "section": "library"
+    },
+    {
+      "id": "zotero/en/live-bibliography",
+      "slug": "live-bibliography",
+      "name": "zotero-live-bibliography",
+      "title": "Live bibliographies and unlinked submission copies",
+      "description": "Include uncited works, refresh library changes and freeze only the copy intended for delivery.",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Add/Edit Bibliography",
+        "Refresh",
+        "Unlink Citations"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Using the Zotero Word Plugin",
+          "url": "https://www.zotero.org/support/word_processor_plugin_usage"
+        },
+        {
+          "title": "Zotero · Using Zotero with Google Docs",
+          "url": "https://www.zotero.org/support/google_docs"
+        },
+        {
+          "title": "Zotero 8 · en-US · integration.ftl",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/en-US/zotero/integration.ftl"
+        }
+      ],
+      "path": "skills/productivity/zotero/en/live-bibliography/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/en/live-bibliography/SKILL.md",
+      "webPath": "skills/productivity/zotero/en/live-bibliography/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/en/live-bibliography/",
+      "assets": [
+        "skills/productivity/zotero/en/live-bibliography/assets/live-bibliography.svg"
+      ],
+      "imageCount": 1,
+      "section": "citations"
+    },
+    {
+      "id": "zotero/en/metadata-reports",
+      "slug": "metadata-reports",
+      "name": "zotero-metadata-reports",
+      "title": "Metadata reports with notes and custom ordering",
+      "description": "Generate an HTML inventory from a selection or preserve a collection’s column order when printing.",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Generate Report from Collection",
+        "HTML",
+        "Notes"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Reports",
+          "url": "https://www.zotero.org/support/reports"
+        },
+        {
+          "title": "Zotero · Sorting",
+          "url": "https://www.zotero.org/support/sorting"
+        },
+        {
+          "title": "Zotero 8 · en-US · zotero.properties",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/en-US/zotero/zotero.properties"
+        }
+      ],
+      "path": "skills/productivity/zotero/en/metadata-reports/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/en/metadata-reports/SKILL.md",
+      "webPath": "skills/productivity/zotero/en/metadata-reports/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/en/metadata-reports/",
+      "assets": [
+        "skills/productivity/zotero/en/metadata-reports/assets/metadata-reports.svg"
+      ],
+      "imageCount": 1,
+      "section": "output"
+    },
+    {
+      "id": "zotero/en/multiple-sources",
+      "slug": "multiple-sources",
+      "name": "zotero-multiple-sources",
+      "title": "Multiple sources, sort order and Classic View",
+      "description": "Combine several works in one citation, set independent locators and control CSL sorting.",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Multiple Sources",
+        "Keep Sources Sorted",
+        "Classic View"
+      ],
+      "sources": [
+        {
+          "title": "Zotero 7 · en-US · zotero.dtd",
+          "url": "https://github.com/zotero/zotero/blob/7.0.30/chrome/locale/en-US/zotero/zotero.dtd"
+        },
+        {
+          "title": "Zotero 8 · Release overview",
+          "url": "https://www.zotero.org/blog/zotero-8/"
+        },
+        {
+          "title": "Zotero · Using the Zotero Word Plugin",
+          "url": "https://www.zotero.org/support/word_processor_plugin_usage"
+        },
+        {
+          "title": "Zotero · Using The Zotero Word Plugin",
+          "url": "https://www.zotero.org/support/word_processor_plugin_usage_classic"
+        },
+        {
+          "title": "Zotero 8 · en-US · zotero.dtd",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/en-US/zotero/zotero.dtd"
+        }
+      ],
+      "path": "skills/productivity/zotero/en/multiple-sources/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/en/multiple-sources/SKILL.md",
+      "webPath": "skills/productivity/zotero/en/multiple-sources/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/en/multiple-sources/",
+      "assets": [
+        "skills/productivity/zotero/en/multiple-sources/assets/multiple-sources.svg"
+      ],
+      "imageCount": 1,
+      "section": "citations"
+    },
+    {
+      "id": "zotero/en/note-placement",
+      "slug": "note-placement",
+      "name": "zotero-note-placement",
+      "title": "Standalone notes, item notes and separate windows",
+      "description": "Choose a parent, file a note independently or keep an editor open beside the reader.",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "New Standalone Note",
+        "New Item Note",
+        "Related"
+      ],
+      "sources": [
+        {
+          "title": "Zotero 8 · Release overview",
+          "url": "https://www.zotero.org/blog/zotero-8/"
+        },
+        {
+          "title": "Zotero · Notes",
+          "url": "https://www.zotero.org/support/notes"
+        },
+        {
+          "title": "Zotero · Related Items",
+          "url": "https://www.zotero.org/support/related"
+        },
+        {
+          "title": "Zotero 8 · en-US · zotero.ftl",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/en-US/zotero/zotero.ftl"
+        }
+      ],
+      "path": "skills/productivity/zotero/en/note-placement/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/en/note-placement/SKILL.md",
+      "webPath": "skills/productivity/zotero/en/note-placement/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/en/note-placement/",
+      "assets": [
+        "skills/productivity/zotero/en/note-placement/assets/note-placement.svg"
+      ],
+      "imageCount": 1,
+      "section": "notes"
+    },
+    {
+      "id": "zotero/en/note-transfer",
+      "slug": "note-transfer",
+      "name": "zotero-note-transfer",
+      "title": "Insert Zotero notes into Word or LibreOffice",
+      "description": "Choose between live citation fields through Add Note and formatted text through drag-and-drop.",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Add Note",
+        "Note Format",
+        "Word",
+        "LibreOffice"
+      ],
+      "sources": [
+        {
+          "title": "Zotero 8 · Release overview",
+          "url": "https://www.zotero.org/blog/zotero-8/"
+        },
+        {
+          "title": "Zotero · Zotero PDF Reader and Note Editor",
+          "url": "https://www.zotero.org/support/pdf_reader"
+        },
+        {
+          "title": "Zotero · Export",
+          "url": "https://www.zotero.org/support/preferences/export"
+        },
+        {
+          "title": "Zotero 8 · en-US · integration.ftl",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/en-US/zotero/integration.ftl"
+        }
+      ],
+      "path": "skills/productivity/zotero/en/note-transfer/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/en/note-transfer/SKILL.md",
+      "webPath": "skills/productivity/zotero/en/note-transfer/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/en/note-transfer/",
+      "assets": [
+        "skills/productivity/zotero/en/note-transfer/assets/note-transfer.svg"
+      ],
+      "imageCount": 1,
+      "section": "notes"
+    },
+    {
+      "id": "zotero/en/pdf-navigation",
+      "slug": "pdf-navigation",
+      "name": "zotero-pdf-navigation",
+      "title": "PDF outline, thumbnails, page labels and metadata",
+      "description": "Navigate embedded bookmarks, correct printed locators and distinguish attachment details from citable metadata.",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Show Outline",
+        "Thumbnails",
+        "Edit Page Number",
+        "Attachment Info"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Zotero PDF Reader and Note Editor",
+          "url": "https://www.zotero.org/support/pdf_reader"
+        },
+        {
+          "title": "Zotero · Zotero Item Types and Fields",
+          "url": "https://www.zotero.org/support/kb/item_types_and_fields"
+        },
+        {
+          "title": "Zotero 8 · en-US · reader.ftl",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/en-US/zotero/reader.ftl"
+        }
+      ],
+      "path": "skills/productivity/zotero/en/pdf-navigation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/en/pdf-navigation/SKILL.md",
+      "webPath": "skills/productivity/zotero/en/pdf-navigation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/en/pdf-navigation/",
+      "assets": [
+        "skills/productivity/zotero/en/pdf-navigation/assets/pdf-navigation.svg"
+      ],
+      "imageCount": 1,
+      "section": "reader"
+    },
+    {
+      "id": "zotero/en/pdf-parent-items",
+      "slug": "pdf-parent-items",
+      "name": "zotero-pdf-parent-items",
+      "title": "Retrieve PDF metadata and repair parent items",
+      "description": "Turn standalone attachments into citable records and reverse an incorrect automatic match.",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Retrieve Metadata",
+        "Create Parent Item",
+        "PDF"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Retrieve PDF Metadata",
+          "url": "https://www.zotero.org/support/retrieve_pdf_metadata"
+        },
+        {
+          "title": "Zotero · Adding Items to Zotero",
+          "url": "https://www.zotero.org/support/adding_items_to_zotero"
+        },
+        {
+          "title": "Zotero 8 · en-US · zotero.properties",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/en-US/zotero/zotero.properties"
+        }
+      ],
+      "path": "skills/productivity/zotero/en/pdf-parent-items/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/en/pdf-parent-items/SKILL.md",
+      "webPath": "skills/productivity/zotero/en/pdf-parent-items/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/en/pdf-parent-items/",
+      "assets": [
+        "skills/productivity/zotero/en/pdf-parent-items/assets/pdf-parent-items.svg"
+      ],
+      "imageCount": 1,
+      "section": "capture"
+    },
+    {
+      "id": "zotero/en/plugin-manager",
+      "slug": "plugin-manager",
+      "name": "zotero-plugin-manager",
+      "title": "Install XPI plugins and isolate compatibility problems",
+      "description": "Distinguish native tools from optional extensions, install a compatible release and disable it independently.",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Plugins",
+        "XPI",
+        "Better BibTeX"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Plugins for Zotero",
+          "url": "https://www.zotero.org/support/plugins"
+        },
+        {
+          "title": "Zotero · Word Processor Plugins",
+          "url": "https://www.zotero.org/support/word_processor_integration"
+        },
+        {
+          "title": "Zotero 8 · en-US · zotero.ftl",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/en-US/zotero/zotero.ftl"
+        }
+      ],
+      "path": "skills/productivity/zotero/en/plugin-manager/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/en/plugin-manager/SKILL.md",
+      "webPath": "skills/productivity/zotero/en/plugin-manager/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/en/plugin-manager/",
+      "assets": [
+        "skills/productivity/zotero/en/plugin-manager/assets/plugin-manager.svg"
+      ],
+      "imageCount": 1,
+      "section": "data"
+    },
+    {
+      "id": "zotero/en/quick-copy",
+      "slug": "quick-copy",
+      "name": "zotero-quick-copy",
+      "title": "Quick Copy shortcuts and site-specific formats",
+      "description": "Copy citations, formatted references or BibTeX and set a separate Markdown format for notes.",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Quick Copy",
+        "Item Format",
+        "Note Format",
+        "Site-Specific Settings"
+      ],
+      "sources": [
+        {
+          "title": "Zotero 8 · Default preferences",
+          "url": "https://github.com/zotero/zotero/blob/8.0/defaults/preferences/zotero.js"
+        },
+        {
+          "title": "Zotero · Export",
+          "url": "https://www.zotero.org/support/preferences/export"
+        },
+        {
+          "title": "Zotero · Creating Bibliographies",
+          "url": "https://www.zotero.org/support/creating_bibliographies"
+        },
+        {
+          "title": "Zotero 8 · en-US · preferences.dtd",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/en-US/zotero/preferences.dtd"
+        }
+      ],
+      "path": "skills/productivity/zotero/en/quick-copy/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/en/quick-copy/SKILL.md",
+      "webPath": "skills/productivity/zotero/en/quick-copy/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/en/quick-copy/",
+      "assets": [
+        "skills/productivity/zotero/en/quick-copy/assets/quick-copy.svg"
+      ],
+      "imageCount": 1,
+      "section": "output"
+    },
+    {
+      "id": "zotero/en/reader-appearance",
+      "slug": "reader-appearance",
+      "name": "zotero-reader-appearance",
+      "title": "Dark content, PDF spreads and EPUB appearance",
+      "description": "Separate interface colors from page colors and select fixed-page or reflowable reading controls.",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Appearance",
+        "Color Scheme",
+        "Spreads",
+        "EPUB"
+      ],
+      "sources": [
+        {
+          "title": "Zotero 7 · Release overview",
+          "url": "https://www.zotero.org/blog/zotero-7/"
+        },
+        {
+          "title": "Zotero 8 · Release overview",
+          "url": "https://www.zotero.org/blog/zotero-8/"
+        },
+        {
+          "title": "Zotero · General",
+          "url": "https://www.zotero.org/support/preferences/general"
+        },
+        {
+          "title": "Zotero · Zotero PDF Reader and Note Editor",
+          "url": "https://www.zotero.org/support/pdf_reader"
+        },
+        {
+          "title": "Zotero 8 · en-US · reader.ftl",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/en-US/zotero/reader.ftl"
+        }
+      ],
+      "path": "skills/productivity/zotero/en/reader-appearance/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/en/reader-appearance/SKILL.md",
+      "webPath": "skills/productivity/zotero/en/reader-appearance/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/en/reader-appearance/",
+      "assets": [
+        "skills/productivity/zotero/en/reader-appearance/assets/reader-appearance.svg"
+      ],
+      "imageCount": 1,
+      "section": "reader"
+    },
+    {
+      "id": "zotero/en/reference-export",
+      "slug": "reference-export",
+      "name": "zotero-reference-export",
+      "title": "Export RIS, BibLaTeX, CSL JSON and Zotero RDF",
+      "description": "Match a receiving application’s format and package notes, stored files or annotated PDFs when supported.",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Export Collection",
+        "Zotero RDF",
+        "Export Notes",
+        "Export Files"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · How do I import BibTeX or other standardized formats?",
+          "url": "https://www.zotero.org/support/kb/importing_standardized_formats"
+        },
+        {
+          "title": "Zotero · Why does Zotero store PDF annotations in its database instead of in the PDF file?",
+          "url": "https://www.zotero.org/support/kb/annotations_in_database"
+        },
+        {
+          "title": "Zotero 8 · en-US · zotero.properties",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/en-US/zotero/zotero.properties"
+        }
+      ],
+      "path": "skills/productivity/zotero/en/reference-export/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/en/reference-export/SKILL.md",
+      "webPath": "skills/productivity/zotero/en/reference-export/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/en/reference-export/",
+      "assets": [
+        "skills/productivity/zotero/en/reference-export/assets/reference-export.svg"
+      ],
+      "imageCount": 1,
+      "section": "data"
+    },
+    {
+      "id": "zotero/en/reference-import",
+      "slug": "reference-import",
+      "name": "zotero-reference-import",
+      "title": "Import reference files, clipboard data and PDF folders",
+      "description": "Bring in structured references, reconstruct folder hierarchies and choose whether to copy or link originals.",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Import from Clipboard",
+        "RIS",
+        "BibLaTeX",
+        "CSL JSON"
+      ],
+      "sources": [
+        {
+          "title": "Zotero 8.0 · Desktop menus",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/content/zotero/zoteroPane.xhtml"
+        },
+        {
+          "title": "Zotero · How do I import BibTeX or other standardized formats?",
+          "url": "https://www.zotero.org/support/kb/importing_standardized_formats"
+        },
+        {
+          "title": "Zotero · Importing from Other Reference Managers",
+          "url": "https://www.zotero.org/support/moving_to_zotero"
+        },
+        {
+          "title": "Zotero 8 · en-US · zotero.ftl",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/en-US/zotero/zotero.ftl"
+        }
+      ],
+      "path": "skills/productivity/zotero/en/reference-import/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/en/reference-import/SKILL.md",
+      "webPath": "skills/productivity/zotero/en/reference-import/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/en/reference-import/",
+      "assets": [
+        "skills/productivity/zotero/en/reference-import/assets/reference-import.svg"
+      ],
+      "imageCount": 1,
+      "section": "data"
+    },
+    {
+      "id": "zotero/en/related-items",
+      "slug": "related-items",
+      "name": "zotero-related-items",
+      "title": "Bidirectional links between related items",
+      "description": "Link versions, chapters or standalone notes while retaining separate metadata and citation identities.",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Related",
+        "Standalone Note",
+        "Libraries and Collections"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Related Items",
+          "url": "https://www.zotero.org/support/related"
+        },
+        {
+          "title": "Zotero · Notes",
+          "url": "https://www.zotero.org/support/notes"
+        },
+        {
+          "title": "Zotero 8 · en-US · zotero.ftl",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/en-US/zotero/zotero.ftl"
+        }
+      ],
+      "path": "skills/productivity/zotero/en/related-items/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/en/related-items/SKILL.md",
+      "webPath": "skills/productivity/zotero/en/related-items/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/en/related-items/",
+      "assets": [
+        "skills/productivity/zotero/en/related-items/assets/related-items.svg"
+      ],
+      "imageCount": 1,
+      "section": "library"
+    },
+    {
+      "id": "zotero/en/rich-note-editor",
+      "slug": "rich-note-editor",
+      "name": "zotero-rich-note-editor",
+      "title": "Rich notes, LaTeX, code blocks and citations",
+      "description": "Use typed shortcuts for structure and math, insert citable records and search within one note.",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Format Text",
+        "Math Block",
+        "Insert Citation",
+        "LaTeX"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Notes",
+          "url": "https://www.zotero.org/support/notes"
+        },
+        {
+          "title": "Zotero 8 · en-US · note-editor.ftl",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/en-US/zotero/note-editor.ftl"
+        },
+        {
+          "title": "Zotero note editor · Input rules",
+          "url": "https://github.com/zotero/note-editor/blob/master/src/core/input-rules.js"
+        }
+      ],
+      "path": "skills/productivity/zotero/en/rich-note-editor/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/en/rich-note-editor/SKILL.md",
+      "webPath": "skills/productivity/zotero/en/rich-note-editor/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/en/rich-note-editor/",
+      "assets": [
+        "skills/productivity/zotero/en/rich-note-editor/assets/rich-note-editor.svg"
+      ],
+      "imageCount": 1,
+      "section": "notes"
+    },
+    {
+      "id": "zotero/en/saved-searches",
+      "slug": "saved-searches",
+      "name": "zotero-saved-searches",
+      "title": "Saved searches and nested Boolean conditions",
+      "description": "Combine all and any across saved searches and control matches that span parent items and attachments.",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Advanced Search",
+        "Match",
+        "Saved Search",
+        "Collection"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Searching",
+          "url": "https://www.zotero.org/support/searching"
+        },
+        {
+          "title": "Zotero · Collections and Tags",
+          "url": "https://www.zotero.org/support/collections_and_tags"
+        },
+        {
+          "title": "Zotero 8 · en-US · searchbox.dtd",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/en-US/zotero/searchbox.dtd"
+        }
+      ],
+      "path": "skills/productivity/zotero/en/saved-searches/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/en/saved-searches/SKILL.md",
+      "webPath": "skills/productivity/zotero/en/saved-searches/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/en/saved-searches/",
+      "assets": [
+        "skills/productivity/zotero/en/saved-searches/assets/saved-searches.svg"
+      ],
+      "imageCount": 1,
+      "section": "library"
+    },
+    {
+      "id": "zotero/en/special-collections",
+      "slug": "special-collections",
+      "name": "zotero-special-collections",
+      "title": "Unfiled Items and the My Publications profile",
+      "description": "Clear the unfiled view and choose which personal works, notes and stored files appear publicly.",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Unfiled Items",
+        "My Publications",
+        "Include files"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Collections and Tags",
+          "url": "https://www.zotero.org/support/collections_and_tags"
+        },
+        {
+          "title": "Zotero · My Publications",
+          "url": "https://www.zotero.org/support/my_publications"
+        },
+        {
+          "title": "Zotero 8 · en-US · publications.dtd",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/en-US/zotero/publications.dtd"
+        }
+      ],
+      "path": "skills/productivity/zotero/en/special-collections/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/en/special-collections/SKILL.md",
+      "webPath": "skills/productivity/zotero/en/special-collections/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/en/special-collections/",
+      "assets": [
+        "skills/productivity/zotero/en/special-collections/assets/special-collections.svg"
+      ],
+      "imageCount": 1,
+      "section": "library"
+    },
+    {
+      "id": "zotero/en/split-reading",
+      "slug": "split-reading",
+      "name": "zotero-split-reading",
+      "title": "Reader tabs, split panes and independent scrolling",
+      "description": "Compare distant pages in one attachment and move a second document to its own window.",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Split Vertically",
+        "Split Horizontally",
+        "Move to New Window"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Zotero PDF Reader and Note Editor",
+          "url": "https://www.zotero.org/support/pdf_reader"
+        },
+        {
+          "title": "Zotero 8 · en-US · zotero.dtd",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/en-US/zotero/zotero.dtd"
+        }
+      ],
+      "path": "skills/productivity/zotero/en/split-reading/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/en/split-reading/SKILL.md",
+      "webPath": "skills/productivity/zotero/en/split-reading/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/en/split-reading/",
+      "assets": [
+        "skills/productivity/zotero/en/split-reading/assets/split-reading.svg"
+      ],
+      "imageCount": 1,
+      "section": "reader"
+    },
+    {
+      "id": "zotero/en/sync-storage",
+      "slug": "sync-storage",
+      "name": "zotero-sync-storage",
+      "title": "Data sync, file downloads and storage scope",
+      "description": "Set up an account, choose libraries and control whether files arrive at sync time or on first use.",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Set Up Syncing",
+        "File Syncing",
+        "Zotero Storage"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Zotero Settings",
+          "url": "https://www.zotero.org/support/preferences"
+        },
+        {
+          "title": "Zotero 8 · Default preferences",
+          "url": "https://github.com/zotero/zotero/blob/8.0/defaults/preferences/zotero.js"
+        },
+        {
+          "title": "Zotero · Syncing",
+          "url": "https://www.zotero.org/support/sync"
+        },
+        {
+          "title": "Zotero · Sync",
+          "url": "https://www.zotero.org/support/preferences/sync"
+        },
+        {
+          "title": "Zotero 8 · en-US · preferences.dtd",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/en-US/zotero/preferences.dtd"
+        }
+      ],
+      "path": "skills/productivity/zotero/en/sync-storage/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/en/sync-storage/SKILL.md",
+      "webPath": "skills/productivity/zotero/en/sync-storage/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/en/sync-storage/",
+      "assets": [
+        "skills/productivity/zotero/en/sync-storage/assets/sync-storage.svg"
+      ],
+      "imageCount": 1,
+      "section": "data"
+    },
+    {
+      "id": "zotero/en/webdav-files",
+      "slug": "webdav-files",
+      "name": "zotero-webdav-files",
+      "title": "WebDAV verification and personal file sync",
+      "description": "Configure a WebDAV endpoint, avoid a doubled directory and keep group files on Zotero Storage.",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "WebDAV",
+        "Verify Server",
+        "File Syncing"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Sync",
+          "url": "https://www.zotero.org/support/preferences/sync"
+        },
+        {
+          "title": "Zotero · Syncing",
+          "url": "https://www.zotero.org/support/sync"
+        },
+        {
+          "title": "Zotero 8 · en-US · preferences.dtd",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/en-US/zotero/preferences.dtd"
+        }
+      ],
+      "path": "skills/productivity/zotero/en/webdav-files/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/en/webdav-files/SKILL.md",
+      "webPath": "skills/productivity/zotero/en/webdav-files/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/en/webdav-files/",
+      "assets": [
+        "skills/productivity/zotero/en/webdav-files/assets/webdav-files.svg"
+      ],
+      "imageCount": 1,
+      "section": "data"
+    },
+    {
+      "id": "zotero/zh-CN/annotation-filters",
+      "slug": "annotation-filters",
+      "name": "zotero-annotation-filters",
+      "title": "按颜色、标签和文本筛选注释",
+      "description": "筛选标记，修正提取的文字，并把选段送入已打开的笔记。",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "显示注释",
+        "搜索注释",
+        "添加标签"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Zotero PDF Reader and Note Editor",
+          "url": "https://www.zotero.org/support/pdf_reader"
+        },
+        {
+          "title": "Zotero 8 · zh-CN · reader.ftl",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/zh-CN/zotero/reader.ftl"
+        }
+      ],
+      "path": "skills/productivity/zotero/zh-CN/annotation-filters/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/zh-CN/annotation-filters/SKILL.md",
+      "webPath": "skills/productivity/zotero/zh-CN/annotation-filters/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/zh-CN/annotation-filters/",
+      "assets": [
+        "skills/productivity/zotero/zh-CN/annotation-filters/assets/annotation-filters.svg"
+      ],
+      "imageCount": 1,
+      "section": "reader"
+    },
+    {
+      "id": "zotero/zh-CN/annotation-notes",
+      "slug": "annotation-notes",
+      "name": "zotero-annotation-notes",
+      "title": "提取注释并回到原文位置",
+      "description": "生成子笔记或多来源笔记，分别跳回原文位置和文库记录。",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "通过注释添加笔记",
+        "在页面显示",
+        "显示条目"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Zotero PDF Reader and Note Editor",
+          "url": "https://www.zotero.org/support/pdf_reader"
+        },
+        {
+          "title": "Zotero · Notes",
+          "url": "https://www.zotero.org/support/notes"
+        },
+        {
+          "title": "Zotero 8 · zh-CN · zotero.properties",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/zh-CN/zotero/zotero.properties"
+        }
+      ],
+      "path": "skills/productivity/zotero/zh-CN/annotation-notes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/zh-CN/annotation-notes/SKILL.md",
+      "webPath": "skills/productivity/zotero/zh-CN/annotation-notes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/zh-CN/annotation-notes/",
+      "assets": [
+        "skills/productivity/zotero/zh-CN/annotation-notes/assets/annotation-notes.svg"
+      ],
+      "imageCount": 1,
+      "section": "notes"
+    },
+    {
+      "id": "zotero/zh-CN/annotation-search",
+      "slug": "annotation-search",
+      "name": "zotero-annotation-search",
+      "title": "在 Zotero 8 文库中跨文献检索注释",
+      "description": "按摘录或评论筛选附件下的注释，批量添加标签并汇集到笔记。",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "8",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "文本注释",
+        "注释评论",
+        "隐藏不匹配的注释"
+      ],
+      "sources": [
+        {
+          "title": "Zotero 8 · Release overview",
+          "url": "https://www.zotero.org/blog/zotero-8/"
+        },
+        {
+          "title": "Zotero · Searching",
+          "url": "https://www.zotero.org/support/searching"
+        },
+        {
+          "title": "Zotero 8 · zh-CN · zotero.ftl",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/zh-CN/zotero/zotero.ftl"
+        }
+      ],
+      "path": "skills/productivity/zotero/zh-CN/annotation-search/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/zh-CN/annotation-search/SKILL.md",
+      "webPath": "skills/productivity/zotero/zh-CN/annotation-search/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/zh-CN/annotation-search/",
+      "assets": [
+        "skills/productivity/zotero/zh-CN/annotation-search/assets/annotation-search.svg"
+      ],
+      "imageCount": 1,
+      "section": "reader"
+    },
+    {
+      "id": "zotero/zh-CN/annotation-templates",
+      "slug": "annotation-templates",
+      "name": "zotero-annotation-templates",
+      "title": "注释摘录与笔记标题的 HTML 模板",
+      "description": "用三项模板设置控制摘录排版、条件评论与自动生成的笔记标题。",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "设置编辑器",
+        "noteTemplates",
+        "highlight",
+        "comment"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Note Templates",
+          "url": "https://www.zotero.org/support/note_templates"
+        },
+        {
+          "title": "Zotero · Hidden Preferences",
+          "url": "https://www.zotero.org/support/preferences/hidden_preferences"
+        },
+        {
+          "title": "Zotero 8 · Default preferences",
+          "url": "https://github.com/zotero/zotero/blob/8.0/defaults/preferences/zotero.js"
+        }
+      ],
+      "path": "skills/productivity/zotero/zh-CN/annotation-templates/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/zh-CN/annotation-templates/SKILL.md",
+      "webPath": "skills/productivity/zotero/zh-CN/annotation-templates/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/zh-CN/annotation-templates/",
+      "assets": [
+        "skills/productivity/zotero/zh-CN/annotation-templates/assets/annotation-templates.svg"
+      ],
+      "imageCount": 1,
+      "section": "notes"
+    },
+    {
+      "id": "zotero/zh-CN/annotation-tools",
+      "slug": "annotation-tools",
+      "name": "zotero-annotation-tools",
+      "title": "高亮、下划线、笔迹与区域注释",
+      "description": "切换单次与连续标注，截取图表，并在页面指定位置添加评论。",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "高亮文本",
+        "下划线文本",
+        "选择区域",
+        "绘图"
+      ],
+      "sources": [
+        {
+          "title": "Zotero 7 · Release overview",
+          "url": "https://www.zotero.org/blog/zotero-7/"
+        },
+        {
+          "title": "Zotero · Zotero PDF Reader and Note Editor",
+          "url": "https://www.zotero.org/support/pdf_reader"
+        },
+        {
+          "title": "Zotero 8 · zh-CN · reader.ftl",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/zh-CN/zotero/reader.ftl"
+        }
+      ],
+      "path": "skills/productivity/zotero/zh-CN/annotation-tools/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/zh-CN/annotation-tools/SKILL.md",
+      "webPath": "skills/productivity/zotero/zh-CN/annotation-tools/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/zh-CN/annotation-tools/",
+      "assets": [
+        "skills/productivity/zotero/zh-CN/annotation-tools/assets/annotation-tools.svg"
+      ],
+      "imageCount": 1,
+      "section": "reader"
+    },
+    {
+      "id": "zotero/zh-CN/attachment-storage",
+      "slug": "attachment-storage",
+      "name": "zotero-attachment-storage",
+      "title": "文件副本、文件链接与相对路径",
+      "description": "选择由谁管理附件，在各台电脑映射链接目录，并把链接转为存储副本。",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "附加文件链接",
+        "已链接附件的根目录",
+        "storage"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Adding Files to your Zotero Library",
+          "url": "https://www.zotero.org/support/attaching_files"
+        },
+        {
+          "title": "Zotero · Advanced",
+          "url": "https://www.zotero.org/support/preferences/advanced"
+        },
+        {
+          "title": "Zotero 8 · zh-CN · standalone.dtd",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/zh-CN/zotero/standalone.dtd"
+        }
+      ],
+      "path": "skills/productivity/zotero/zh-CN/attachment-storage/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/zh-CN/attachment-storage/SKILL.md",
+      "webPath": "skills/productivity/zotero/zh-CN/attachment-storage/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/zh-CN/attachment-storage/",
+      "assets": [
+        "skills/productivity/zotero/zh-CN/attachment-storage/assets/attachment-storage.svg"
+      ],
+      "imageCount": 1,
+      "section": "capture"
+    },
+    {
+      "id": "zotero/zh-CN/backup-migration",
+      "slug": "backup-migration",
+      "name": "zotero-backup-migration",
+      "title": "完整备份与迁移数据目录",
+      "description": "关闭文库后复制数据库与存储附件，并在新电脑上重新映射外部文件。",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "数据存储位置",
+        "zotero.sqlite",
+        "storage"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · The Zotero Data Directory",
+          "url": "https://www.zotero.org/support/zotero_data"
+        },
+        {
+          "title": "Zotero · How can I move my Zotero library to a different computer?",
+          "url": "https://www.zotero.org/support/kb/transferring_a_library"
+        },
+        {
+          "title": "Zotero 8 · zh-CN · preferences.dtd",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/zh-CN/zotero/preferences.dtd"
+        }
+      ],
+      "path": "skills/productivity/zotero/zh-CN/backup-migration/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/zh-CN/backup-migration/SKILL.md",
+      "webPath": "skills/productivity/zotero/zh-CN/backup-migration/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/zh-CN/backup-migration/",
+      "assets": [
+        "skills/productivity/zotero/zh-CN/backup-migration/assets/backup-migration.svg"
+      ],
+      "imageCount": 1,
+      "section": "data"
+    },
+    {
+      "id": "zotero/zh-CN/citation-dialog",
+      "slug": "citation-dialog",
+      "name": "zotero-citation-dialog",
+      "title": "在 Word 和 LibreOffice 中添加与编辑引注",
+      "description": "用快速格式化检索文献，切换引注对话框模式，在光标处重新编辑动态引注。",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "添加/编辑引注",
+        "快速格式化引注",
+        "文库模式"
+      ],
+      "sources": [
+        {
+          "title": "Zotero 8 · Release overview",
+          "url": "https://www.zotero.org/blog/zotero-8/"
+        },
+        {
+          "title": "Zotero · Using the Zotero Word Plugin",
+          "url": "https://www.zotero.org/support/word_processor_plugin_usage"
+        },
+        {
+          "title": "Zotero · Using the Zotero LibreOffice Plugin",
+          "url": "https://www.zotero.org/support/libreoffice_writer_plugin_usage"
+        },
+        {
+          "title": "Zotero 8 · zh-CN · integration.ftl",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/zh-CN/zotero/integration.ftl"
+        }
+      ],
+      "path": "skills/productivity/zotero/zh-CN/citation-dialog/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/zh-CN/citation-dialog/SKILL.md",
+      "webPath": "skills/productivity/zotero/zh-CN/citation-dialog/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/zh-CN/citation-dialog/",
+      "assets": [
+        "skills/productivity/zotero/zh-CN/citation-dialog/assets/citation-dialog.svg"
+      ],
+      "imageCount": 1,
+      "section": "citations"
+    },
+    {
+      "id": "zotero/zh-CN/citation-locators",
+      "slug": "citation-locators",
+      "name": "zotero-citation-locators",
+      "title": "页码定位符、前后缀与省略作者",
+      "description": "单独设定一次引用的页码和措辞，保留原出版页码及其他引注。",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "定位符",
+        "前缀",
+        "后缀",
+        "省略作者"
+      ],
+      "sources": [
+        {
+          "title": "Zotero 8 · Release overview",
+          "url": "https://www.zotero.org/blog/zotero-8/"
+        },
+        {
+          "title": "Zotero · Using the Zotero Word Plugin",
+          "url": "https://www.zotero.org/support/word_processor_plugin_usage"
+        },
+        {
+          "title": "Zotero · Using Zotero with Google Docs",
+          "url": "https://www.zotero.org/support/google_docs"
+        },
+        {
+          "title": "Zotero 8 · zh-CN · integration.ftl",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/zh-CN/zotero/integration.ftl"
+        }
+      ],
+      "path": "skills/productivity/zotero/zh-CN/citation-locators/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/zh-CN/citation-locators/SKILL.md",
+      "webPath": "skills/productivity/zotero/zh-CN/citation-locators/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/zh-CN/citation-locators/",
+      "assets": [
+        "skills/productivity/zotero/zh-CN/citation-locators/assets/citation-locators.svg"
+      ],
+      "imageCount": 1,
+      "section": "citations"
+    },
+    {
+      "id": "zotero/zh-CN/collection-bibliography",
+      "slug": "collection-bibliography",
+      "name": "zotero-collection-bibliography",
+      "title": "从分类或所选条目生成静态参考文献表",
+      "description": "选择文献范围、CSL 样式、语言和输出方式，生成独立于稿件的参考文献表。",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "用分类创建参考文献表",
+        "输出模式",
+        "RTF",
+        "HTML"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Creating Bibliographies",
+          "url": "https://www.zotero.org/support/creating_bibliographies"
+        },
+        {
+          "title": "Zotero · Citation Styles",
+          "url": "https://www.zotero.org/support/styles"
+        },
+        {
+          "title": "Zotero 8 · zh-CN · zotero.ftl",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/zh-CN/zotero/zotero.ftl"
+        }
+      ],
+      "path": "skills/productivity/zotero/zh-CN/collection-bibliography/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/zh-CN/collection-bibliography/SKILL.md",
+      "webPath": "skills/productivity/zotero/zh-CN/collection-bibliography/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/zh-CN/collection-bibliography/",
+      "assets": [
+        "skills/productivity/zotero/zh-CN/collection-bibliography/assets/collection-bibliography.svg"
+      ],
+      "imageCount": 1,
+      "section": "output"
+    },
+    {
+      "id": "zotero/zh-CN/collection-membership",
+      "slug": "collection-membership",
+      "name": "zotero-collection-membership",
+      "title": "分类归属与子分类显示",
+      "description": "把同一条目归入多个分类，移动归属并高亮显示所在分类。",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "新建子分类",
+        "显示子分类中的条目",
+        "文库和分类"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Collections and Tags",
+          "url": "https://www.zotero.org/support/collections_and_tags"
+        },
+        {
+          "title": "Zotero · How can I see what collections my item is in?",
+          "url": "https://www.zotero.org/support/kb/collections_containing_an_item"
+        },
+        {
+          "title": "Zotero 8 · zh-CN · standalone.dtd",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/zh-CN/zotero/standalone.dtd"
+        }
+      ],
+      "path": "skills/productivity/zotero/zh-CN/collection-membership/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/zh-CN/collection-membership/SKILL.md",
+      "webPath": "skills/productivity/zotero/zh-CN/collection-membership/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/zh-CN/collection-membership/",
+      "assets": [
+        "skills/productivity/zotero/zh-CN/collection-membership/assets/collection-membership.svg"
+      ],
+      "imageCount": 1,
+      "section": "library"
+    },
+    {
+      "id": "zotero/zh-CN/colored-tags",
+      "slug": "colored-tags",
+      "name": "zotero-colored-tags",
+      "title": "彩色标签、数字快捷键与批量整理",
+      "description": "把标签映射到数字 1–9，按交集筛选，并在整个文库拆分、合并或删除标签。",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "分配颜色",
+        "拆分标签",
+        "重命名标签"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Collections and Tags",
+          "url": "https://www.zotero.org/support/collections_and_tags"
+        },
+        {
+          "title": "Zotero 8 · zh-CN · zotero.dtd",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/zh-CN/zotero/zotero.dtd"
+        }
+      ],
+      "path": "skills/productivity/zotero/zh-CN/colored-tags/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/zh-CN/colored-tags/SKILL.md",
+      "webPath": "skills/productivity/zotero/zh-CN/colored-tags/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/zh-CN/colored-tags/",
+      "assets": [
+        "skills/productivity/zotero/zh-CN/colored-tags/assets/colored-tags.svg"
+      ],
+      "imageCount": 1,
+      "section": "library"
+    },
+    {
+      "id": "zotero/zh-CN/config-editor",
+      "slug": "config-editor",
+      "name": "zotero-config-editor",
+      "title": "设置编辑器的值类型与阅读器选项还原",
+      "description": "按完整键名查找隐藏设置，修改工具连续使用行为并单独恢复默认值。",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "设置编辑器",
+        "autoDisableTool",
+        "隐藏设置"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Zotero Settings",
+          "url": "https://www.zotero.org/support/preferences"
+        },
+        {
+          "title": "Zotero · Hidden Preferences",
+          "url": "https://www.zotero.org/support/preferences/hidden_preferences"
+        },
+        {
+          "title": "Zotero · Advanced",
+          "url": "https://www.zotero.org/support/preferences/advanced"
+        },
+        {
+          "title": "Zotero 8 · Default preferences",
+          "url": "https://github.com/zotero/zotero/blob/8.0/defaults/preferences/zotero.js"
+        }
+      ],
+      "path": "skills/productivity/zotero/zh-CN/config-editor/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/zh-CN/config-editor/SKILL.md",
+      "webPath": "skills/productivity/zotero/zh-CN/config-editor/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/zh-CN/config-editor/",
+      "assets": [
+        "skills/productivity/zotero/zh-CN/config-editor/assets/config-editor.svg"
+      ],
+      "imageCount": 1,
+      "section": "data"
+    },
+    {
+      "id": "zotero/zh-CN/connector-capture",
+      "slug": "connector-capture",
+      "name": "zotero-connector-capture",
+      "title": "Connector 转换器、多选保存与快照",
+      "description": "切换网站转换器，勾选检索结果，区分网页快照和出版商 PDF。",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Zotero Connector",
+        "转换器",
+        "网页",
+        "快照"
+      ],
+      "sources": [
+        {
+          "title": "Zotero 8 · Release overview",
+          "url": "https://www.zotero.org/blog/zotero-8/"
+        },
+        {
+          "title": "Zotero · Adding Items to Zotero",
+          "url": "https://www.zotero.org/support/adding_items_to_zotero"
+        },
+        {
+          "title": "Zotero · Adding Files to your Zotero Library",
+          "url": "https://www.zotero.org/support/attaching_files"
+        },
+        {
+          "title": "Zotero 8 · zh-CN · connector.json",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/zh-CN/zotero/connector.json"
+        }
+      ],
+      "path": "skills/productivity/zotero/zh-CN/connector-capture/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/zh-CN/connector-capture/SKILL.md",
+      "webPath": "skills/productivity/zotero/zh-CN/connector-capture/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/zh-CN/connector-capture/",
+      "assets": [
+        "skills/productivity/zotero/zh-CN/connector-capture/assets/connector-capture.svg"
+      ],
+      "imageCount": 1,
+      "section": "capture"
+    },
+    {
+      "id": "zotero/zh-CN/connector-proxies",
+      "slug": "connector-proxies",
+      "name": "zotero-connector-proxies",
+      "title": "Connector 的机构代理规则",
+      "description": "将出版商域名关联至机构代理，停用或删除过期重定向。",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "代理",
+        "代理配置",
+        "域名"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Zotero Connector Preferences",
+          "url": "https://www.zotero.org/support/connector_preferences"
+        },
+        {
+          "title": "Zotero · Why can’t I access a proxied site when the Zotero Connector is enabled?",
+          "url": "https://www.zotero.org/support/kb/proxy_troubleshooting"
+        },
+        {
+          "title": "Zotero 8 · zh-CN · preferences.dtd",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/zh-CN/zotero/preferences.dtd"
+        }
+      ],
+      "path": "skills/productivity/zotero/zh-CN/connector-proxies/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/zh-CN/connector-proxies/SKILL.md",
+      "webPath": "skills/productivity/zotero/zh-CN/connector-proxies/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/zh-CN/connector-proxies/",
+      "assets": [
+        "skills/productivity/zotero/zh-CN/connector-proxies/assets/connector-proxies.svg"
+      ],
+      "imageCount": 1,
+      "section": "capture"
+    },
+    {
+      "id": "zotero/zh-CN/creators-fields",
+      "slug": "creators-fields",
+      "name": "zotero-creators-fields",
+      "title": "作者角色、机构名称与标题大小写",
+      "description": "修正姓名拆分，保留机构全称，为 CSL 提供可转换大小写的标题。",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "信息",
+        "作者",
+        "编辑",
+        "句首大写"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Adding Items to Zotero",
+          "url": "https://www.zotero.org/support/adding_items_to_zotero"
+        },
+        {
+          "title": "Zotero · Zotero Item Types and Fields",
+          "url": "https://www.zotero.org/support/kb/item_types_and_fields"
+        },
+        {
+          "title": "Zotero 8 · zh-CN · zotero.properties",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/zh-CN/zotero/zotero.properties"
+        }
+      ],
+      "path": "skills/productivity/zotero/zh-CN/creators-fields/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/zh-CN/creators-fields/SKILL.md",
+      "webPath": "skills/productivity/zotero/zh-CN/creators-fields/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/zh-CN/creators-fields/",
+      "assets": [
+        "skills/productivity/zotero/zh-CN/creators-fields/assets/creators-fields.svg"
+      ],
+      "imageCount": 1,
+      "section": "capture"
+    },
+    {
+      "id": "zotero/zh-CN/csl-installation",
+      "slug": "csl-installation",
+      "name": "zotero-csl-installation",
+      "title": "安装 CSL 样式与选择 GB/T 7714 版本",
+      "description": "按标准、年份和引注体例查找样式，并把已安装的样式应用到文档。",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "样式管理器",
+        "GB/T 7714",
+        "CSL",
+        "Zotero 样式库"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Citation Styles",
+          "url": "https://www.zotero.org/support/styles"
+        },
+        {
+          "title": "Zotero · Cite",
+          "url": "https://www.zotero.org/support/preferences/cite"
+        },
+        {
+          "title": "Zotero Style Repository",
+          "url": "https://www.zotero.org/styles"
+        }
+      ],
+      "path": "skills/productivity/zotero/zh-CN/csl-installation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/zh-CN/csl-installation/SKILL.md",
+      "webPath": "skills/productivity/zotero/zh-CN/csl-installation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/zh-CN/csl-installation/",
+      "assets": [
+        "skills/productivity/zotero/zh-CN/csl-installation/assets/csl-installation.svg"
+      ],
+      "imageCount": 1,
+      "section": "output"
+    },
+    {
+      "id": "zotero/zh-CN/csl-preview-editor",
+      "slug": "csl-preview-editor",
+      "name": "zotero-csl-preview-editor",
+      "title": "比较样式预览与编辑 CSL 副本",
+      "description": "用所选条目比较样式输出，为自定义 CSL 文件设置独立标识。",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "样式预览",
+        "样式编辑器",
+        "CSL",
+        "定位符"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Zotero Style Preview",
+          "url": "https://www.zotero.org/support/dev/citation_styles/preview_pane"
+        },
+        {
+          "title": "Zotero · Editing CSL Styles - Step-by-Step Guide",
+          "url": "https://www.zotero.org/support/dev/citation_styles/style_editing_step-by-step"
+        },
+        {
+          "title": "Zotero 8 · zh-CN · preferences.dtd",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/zh-CN/zotero/preferences.dtd"
+        }
+      ],
+      "path": "skills/productivity/zotero/zh-CN/csl-preview-editor/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/zh-CN/csl-preview-editor/SKILL.md",
+      "webPath": "skills/productivity/zotero/zh-CN/csl-preview-editor/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/zh-CN/csl-preview-editor/",
+      "assets": [
+        "skills/productivity/zotero/zh-CN/csl-preview-editor/assets/csl-preview-editor.svg"
+      ],
+      "imageCount": 1,
+      "section": "output"
+    },
+    {
+      "id": "zotero/zh-CN/document-preferences",
+      "slug": "document-preferences",
+      "name": "zotero-document-preferences",
+      "title": "文档样式、自动更新与引注存储",
+      "description": "切换单篇文档的 CSL 样式，延后耗时刷新，区分域、引用标记与书签。",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "文档首选项",
+        "自动更新引注",
+        "书签"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Using the Zotero Word Plugin",
+          "url": "https://www.zotero.org/support/word_processor_plugin_usage"
+        },
+        {
+          "title": "Zotero · Using the Zotero LibreOffice Plugin",
+          "url": "https://www.zotero.org/support/libreoffice_writer_plugin_usage"
+        },
+        {
+          "title": "Zotero 8 · zh-CN · integration.ftl",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/zh-CN/zotero/integration.ftl"
+        }
+      ],
+      "path": "skills/productivity/zotero/zh-CN/document-preferences/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/zh-CN/document-preferences/SKILL.md",
+      "webPath": "skills/productivity/zotero/zh-CN/document-preferences/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/zh-CN/document-preferences/",
+      "assets": [
+        "skills/productivity/zotero/zh-CN/document-preferences/assets/document-preferences.svg"
+      ],
+      "imageCount": 1,
+      "section": "citations"
+    },
+    {
+      "id": "zotero/zh-CN/duplicate-merge",
+      "slug": "duplicate-merge",
+      "name": "zotero-duplicate-merge",
+      "title": "重复条目、主记录与逐字段合并",
+      "description": "调整候选集合，逐字段选取要保留的版本，维持已有引用。",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "重复条目",
+        "合并条目",
+        "DOI",
+        "ISBN"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Duplicate Detection",
+          "url": "https://www.zotero.org/support/duplicate_detection"
+        },
+        {
+          "title": "Zotero 8 · zh-CN · zotero.ftl",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/zh-CN/zotero/zotero.ftl"
+        }
+      ],
+      "path": "skills/productivity/zotero/zh-CN/duplicate-merge/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/zh-CN/duplicate-merge/SKILL.md",
+      "webPath": "skills/productivity/zotero/zh-CN/duplicate-merge/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/zh-CN/duplicate-merge/",
+      "assets": [
+        "skills/productivity/zotero/zh-CN/duplicate-merge/assets/duplicate-merge.svg"
+      ],
+      "imageCount": 1,
+      "section": "library"
+    },
+    {
+      "id": "zotero/zh-CN/embedded-annotations",
+      "slug": "embedded-annotations",
+      "name": "zotero-embedded-annotations",
+      "title": "导入内嵌注释与导出带标记的 PDF",
+      "description": "将只读标记转入 Zotero 管理，或导出嵌入数据库注释的 PDF 副本。",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "导入注释",
+        "导出 PDF",
+        "打开文件目录"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Why does Zotero store PDF annotations in its database instead of in the PDF file?",
+          "url": "https://www.zotero.org/support/kb/annotations_in_database"
+        },
+        {
+          "title": "Zotero · Zotero PDF Reader and Note Editor",
+          "url": "https://www.zotero.org/support/pdf_reader"
+        },
+        {
+          "title": "Zotero 8 · zh-CN · zotero.properties",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/zh-CN/zotero/zotero.properties"
+        }
+      ],
+      "path": "skills/productivity/zotero/zh-CN/embedded-annotations/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/zh-CN/embedded-annotations/SKILL.md",
+      "webPath": "skills/productivity/zotero/zh-CN/embedded-annotations/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/zh-CN/embedded-annotations/",
+      "assets": [
+        "skills/productivity/zotero/zh-CN/embedded-annotations/assets/embedded-annotations.svg"
+      ],
+      "imageCount": 1,
+      "section": "reader"
+    },
+    {
+      "id": "zotero/zh-CN/epub-snapshots",
+      "slug": "epub-snapshots",
+      "name": "zotero-epub-snapshots",
+      "title": "EPUB 注释与快照阅读模式",
+      "description": "阅读可重排电子书，导入外部电子书标记，在 Zotero 8 中精简已保存的网页。",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "EPUB",
+        "导入电子书注释",
+        "阅读模式",
+        "快照"
+      ],
+      "sources": [
+        {
+          "title": "Zotero 7 · Release overview",
+          "url": "https://www.zotero.org/blog/zotero-7/"
+        },
+        {
+          "title": "Zotero 8 · Release overview",
+          "url": "https://www.zotero.org/blog/zotero-8/"
+        },
+        {
+          "title": "Zotero 8 · zh-CN · reader.ftl",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/zh-CN/zotero/reader.ftl"
+        }
+      ],
+      "path": "skills/productivity/zotero/zh-CN/epub-snapshots/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/zh-CN/epub-snapshots/SKILL.md",
+      "webPath": "skills/productivity/zotero/zh-CN/epub-snapshots/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/zh-CN/epub-snapshots/",
+      "assets": [
+        "skills/productivity/zotero/zh-CN/epub-snapshots/assets/epub-snapshots.svg"
+      ],
+      "imageCount": 1,
+      "section": "reader"
+    },
+    {
+      "id": "zotero/zh-CN/extra-csl",
+      "slug": "extra-csl",
+      "name": "zotero-extra-csl",
+      "title": "在“其他”中补充 CSL 变量与引用关键词",
+      "description": "补充 DOI 和原出版日期，掌握字段优先级，区分引用关键词和排版后的引文。",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "其他",
+        "原出版日期",
+        "引用关键词",
+        "CSL"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Zotero Item Types and Fields",
+          "url": "https://www.zotero.org/support/kb/item_types_and_fields"
+        },
+        {
+          "title": "Zotero · Citation Styles",
+          "url": "https://www.zotero.org/support/styles"
+        },
+        {
+          "title": "Zotero 8 · zh-CN · zotero.properties",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/zh-CN/zotero/zotero.properties"
+        }
+      ],
+      "path": "skills/productivity/zotero/zh-CN/extra-csl/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/zh-CN/extra-csl/SKILL.md",
+      "webPath": "skills/productivity/zotero/zh-CN/extra-csl/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/zh-CN/extra-csl/",
+      "assets": [
+        "skills/productivity/zotero/zh-CN/extra-csl/assets/extra-csl.svg"
+      ],
+      "imageCount": 1,
+      "section": "capture"
+    },
+    {
+      "id": "zotero/zh-CN/filename-templates",
+      "slug": "filename-templates",
+      "name": "zotero-filename-templates",
+      "title": "自动重命名与文件名模板",
+      "description": "用作者、年份和标题生成文件名，按字段是否有值添加分隔符并限制长度。",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "文件名模板",
+        "firstCreator",
+        "truncate"
+      ],
+      "sources": [
+        {
+          "title": "Zotero 8 · Release overview",
+          "url": "https://www.zotero.org/blog/zotero-8/"
+        },
+        {
+          "title": "Zotero · File Renaming",
+          "url": "https://www.zotero.org/support/file_renaming"
+        },
+        {
+          "title": "Zotero · Why do attachments have names like “PDF” or “Accepted Version” instead of their filenames in the items list?",
+          "url": "https://www.zotero.org/support/kb/attachment_title_vs_filename"
+        },
+        {
+          "title": "Zotero 8 · zh-CN · preferences.ftl",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/zh-CN/zotero/preferences.ftl"
+        }
+      ],
+      "path": "skills/productivity/zotero/zh-CN/filename-templates/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/zh-CN/filename-templates/SKILL.md",
+      "webPath": "skills/productivity/zotero/zh-CN/filename-templates/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/zh-CN/filename-templates/",
+      "assets": [
+        "skills/productivity/zotero/zh-CN/filename-templates/assets/filename-templates.svg"
+      ],
+      "imageCount": 1,
+      "section": "capture"
+    },
+    {
+      "id": "zotero/zh-CN/full-text-lookup",
+      "slug": "full-text-lookup",
+      "name": "zotero-full-text-lookup",
+      "title": "查找全文与配置 OpenURL 解析器",
+      "description": "为记录补抓全文，打开出版商页面，或通过机构馆藏目录查询可用版本。",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "查找全文",
+        "文库检索",
+        "OpenURL",
+        "检索"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Locate Menu",
+          "url": "https://www.zotero.org/support/locate"
+        },
+        {
+          "title": "Zotero · File Renaming",
+          "url": "https://www.zotero.org/support/file_renaming"
+        },
+        {
+          "title": "Zotero 8 · zh-CN · zotero.properties",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/zh-CN/zotero/zotero.properties"
+        }
+      ],
+      "path": "skills/productivity/zotero/zh-CN/full-text-lookup/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/zh-CN/full-text-lookup/SKILL.md",
+      "webPath": "skills/productivity/zotero/zh-CN/full-text-lookup/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/zh-CN/full-text-lookup/",
+      "assets": [
+        "skills/productivity/zotero/zh-CN/full-text-lookup/assets/full-text-lookup.svg"
+      ],
+      "imageCount": 1,
+      "section": "capture"
+    },
+    {
+      "id": "zotero/zh-CN/full-text-search",
+      "slug": "full-text-search",
+      "name": "zotero-full-text-search",
+      "title": "快速搜索模式与全文索引",
+      "description": "切换元数据、笔记或附件全文的搜索范围，排查文件检索遗漏。",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "快速搜索",
+        "所有内容",
+        "附件内容",
+        "重建条目索引"
+      ],
+      "sources": [
+        {
+          "title": "Zotero 8 · Default preferences",
+          "url": "https://github.com/zotero/zotero/blob/8.0/defaults/preferences/zotero.js"
+        },
+        {
+          "title": "Zotero · Searching",
+          "url": "https://www.zotero.org/support/searching"
+        },
+        {
+          "title": "Zotero · Search",
+          "url": "https://www.zotero.org/support/preferences/search"
+        },
+        {
+          "title": "Zotero 8 · zh-CN · zotero.properties",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/zh-CN/zotero/zotero.properties"
+        }
+      ],
+      "path": "skills/productivity/zotero/zh-CN/full-text-search/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/zh-CN/full-text-search/SKILL.md",
+      "webPath": "skills/productivity/zotero/zh-CN/full-text-search/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/zh-CN/full-text-search/",
+      "assets": [
+        "skills/productivity/zotero/zh-CN/full-text-search/assets/full-text-search.svg"
+      ],
+      "imageCount": 1,
+      "section": "library"
+    },
+    {
+      "id": "zotero/zh-CN/google-docs",
+      "slug": "google-docs",
+      "name": "zotero-google-docs",
+      "title": "Google 文档授权与引注链接",
+      "description": "通过 Connector 菜单插入引注，在协作中识别并重新链接断开的引用。",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Google 文档",
+        "Zotero Connector",
+        "重新链接引注"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Using Zotero with Google Docs",
+          "url": "https://www.zotero.org/support/google_docs"
+        },
+        {
+          "title": "Zotero · Word Processor Plugins",
+          "url": "https://www.zotero.org/support/word_processor_integration"
+        },
+        {
+          "title": "Zotero 8 · zh-CN · connector.json",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/zh-CN/zotero/connector.json"
+        }
+      ],
+      "path": "skills/productivity/zotero/zh-CN/google-docs/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/zh-CN/google-docs/SKILL.md",
+      "webPath": "skills/productivity/zotero/zh-CN/google-docs/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/zh-CN/google-docs/",
+      "assets": [
+        "skills/productivity/zotero/zh-CN/google-docs/assets/google-docs.svg"
+      ],
+      "imageCount": 1,
+      "section": "citations"
+    },
+    {
+      "id": "zotero/zh-CN/group-libraries",
+      "slug": "group-libraries",
+      "name": "zotero-group-libraries",
+      "title": "群组成员、角色与文件权限",
+      "description": "选择群组可见性，分别设置文献与文件权限，明确存储配额归属。",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "新建群组",
+        "文库编辑权限",
+        "文件编辑权限"
+      ],
+      "sources": [
+        {
+          "title": "Zotero 7.0.30 · Desktop menus",
+          "url": "https://github.com/zotero/zotero/blob/7.0.30/chrome/content/zotero/zoteroPane.xhtml"
+        },
+        {
+          "title": "Zotero 8.0 · Desktop menus",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/content/zotero/zoteroPane.xhtml"
+        },
+        {
+          "title": "Zotero · Zotero Groups",
+          "url": "https://www.zotero.org/support/groups"
+        },
+        {
+          "title": "Zotero · Syncing",
+          "url": "https://www.zotero.org/support/sync"
+        },
+        {
+          "title": "Zotero 8 · zh-CN · zotero.dtd",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/zh-CN/zotero/zotero.dtd"
+        }
+      ],
+      "path": "skills/productivity/zotero/zh-CN/group-libraries/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/zh-CN/group-libraries/SKILL.md",
+      "webPath": "skills/productivity/zotero/zh-CN/group-libraries/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/zh-CN/group-libraries/",
+      "assets": [
+        "skills/productivity/zotero/zh-CN/group-libraries/assets/group-libraries.svg"
+      ],
+      "imageCount": 1,
+      "section": "data"
+    },
+    {
+      "id": "zotero/zh-CN/identifier-lookup",
+      "slug": "identifier-lookup",
+      "name": "zotero-identifier-lookup",
+      "title": "通过标识符批量添加条目",
+      "description": "批量解析 DOI、ISBN、PMID 和 arXiv ID，给已有记录挂接 PDF，避免重复建条目。",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "通过标识符添加条目",
+        "DOI",
+        "ISBN",
+        "PMID",
+        "arXiv"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Adding Items to Zotero",
+          "url": "https://www.zotero.org/support/adding_items_to_zotero"
+        },
+        {
+          "title": "Zotero 8 · zh-CN · zotero.dtd",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/zh-CN/zotero/zotero.dtd"
+        }
+      ],
+      "path": "skills/productivity/zotero/zh-CN/identifier-lookup/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/zh-CN/identifier-lookup/SKILL.md",
+      "webPath": "skills/productivity/zotero/zh-CN/identifier-lookup/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/zh-CN/identifier-lookup/",
+      "assets": [
+        "skills/productivity/zotero/zh-CN/identifier-lookup/assets/identifier-lookup.svg"
+      ],
+      "imageCount": 1,
+      "section": "capture"
+    },
+    {
+      "id": "zotero/zh-CN/journal-feeds",
+      "slug": "journal-feeds",
+      "name": "zotero-journal-feeds",
+      "title": "用 RSS 和 Atom 跟踪期刊",
+      "description": "设置刷新和保留期限，筛读未读条目，并将文献保存到指定文库。",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "新建订阅",
+        "RSS",
+        "Atom",
+        "OPML"
+      ],
+      "sources": [
+        {
+          "title": "Zotero 7.0.30 · Desktop menus",
+          "url": "https://github.com/zotero/zotero/blob/7.0.30/chrome/content/zotero/zoteroPane.xhtml"
+        },
+        {
+          "title": "Zotero 8.0 · Desktop menus",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/content/zotero/zoteroPane.xhtml"
+        },
+        {
+          "title": "Zotero 8 · Default preferences",
+          "url": "https://github.com/zotero/zotero/blob/8.0/defaults/preferences/zotero.js"
+        },
+        {
+          "title": "Zotero · Feeds",
+          "url": "https://www.zotero.org/support/feeds"
+        },
+        {
+          "title": "Zotero · Advanced",
+          "url": "https://www.zotero.org/support/preferences/advanced"
+        },
+        {
+          "title": "Zotero 8 · zh-CN · zotero.dtd",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/zh-CN/zotero/zotero.dtd"
+        }
+      ],
+      "path": "skills/productivity/zotero/zh-CN/journal-feeds/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/zh-CN/journal-feeds/SKILL.md",
+      "webPath": "skills/productivity/zotero/zh-CN/journal-feeds/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/zh-CN/journal-feeds/",
+      "assets": [
+        "skills/productivity/zotero/zh-CN/journal-feeds/assets/journal-feeds.svg"
+      ],
+      "imageCount": 1,
+      "section": "library"
+    },
+    {
+      "id": "zotero/zh-CN/library-layout",
+      "slug": "library-layout",
+      "name": "zotero-library-layout",
+      "title": "自定义列、二次排序与固定栏",
+      "description": "调整条目列表列序，为同值条目设置二次排序，切换记录时定位到固定栏。",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "更多列",
+        "二次排序",
+        "固定此栏"
+      ],
+      "sources": [
+        {
+          "title": "Zotero 7 · Release overview",
+          "url": "https://www.zotero.org/blog/zotero-7/"
+        },
+        {
+          "title": "Zotero · Sorting",
+          "url": "https://www.zotero.org/support/sorting"
+        },
+        {
+          "title": "Zotero · General",
+          "url": "https://www.zotero.org/support/preferences/general"
+        },
+        {
+          "title": "Zotero 8 · zh-CN · zotero.ftl",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/zh-CN/zotero/zotero.ftl"
+        }
+      ],
+      "path": "skills/productivity/zotero/zh-CN/library-layout/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/zh-CN/library-layout/SKILL.md",
+      "webPath": "skills/productivity/zotero/zh-CN/library-layout/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/zh-CN/library-layout/",
+      "assets": [
+        "skills/productivity/zotero/zh-CN/library-layout/assets/library-layout.svg"
+      ],
+      "imageCount": 1,
+      "section": "library"
+    },
+    {
+      "id": "zotero/zh-CN/live-bibliography",
+      "slug": "live-bibliography",
+      "name": "zotero-live-bibliography",
+      "title": "动态参考文献表与取消链接的提交副本",
+      "description": "添加未引用文献，刷新文库改动，仅在提交副本中解除引注链接。",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "添加/编辑参考文献表",
+        "刷新",
+        "取消链接引注"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Using the Zotero Word Plugin",
+          "url": "https://www.zotero.org/support/word_processor_plugin_usage"
+        },
+        {
+          "title": "Zotero · Using Zotero with Google Docs",
+          "url": "https://www.zotero.org/support/google_docs"
+        },
+        {
+          "title": "Zotero 8 · zh-CN · integration.ftl",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/zh-CN/zotero/integration.ftl"
+        }
+      ],
+      "path": "skills/productivity/zotero/zh-CN/live-bibliography/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/zh-CN/live-bibliography/SKILL.md",
+      "webPath": "skills/productivity/zotero/zh-CN/live-bibliography/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/zh-CN/live-bibliography/",
+      "assets": [
+        "skills/productivity/zotero/zh-CN/live-bibliography/assets/live-bibliography.svg"
+      ],
+      "imageCount": 1,
+      "section": "citations"
+    },
+    {
+      "id": "zotero/zh-CN/metadata-reports",
+      "slug": "metadata-reports",
+      "name": "zotero-metadata-reports",
+      "title": "含笔记的元数据报告与排序控制",
+      "description": "从所选条目生成 HTML 清单，或沿用分类的列排序输出报告。",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "生成分类报告",
+        "HTML",
+        "笔记"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Reports",
+          "url": "https://www.zotero.org/support/reports"
+        },
+        {
+          "title": "Zotero · Sorting",
+          "url": "https://www.zotero.org/support/sorting"
+        },
+        {
+          "title": "Zotero 8 · zh-CN · zotero.properties",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/zh-CN/zotero/zotero.properties"
+        }
+      ],
+      "path": "skills/productivity/zotero/zh-CN/metadata-reports/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/zh-CN/metadata-reports/SKILL.md",
+      "webPath": "skills/productivity/zotero/zh-CN/metadata-reports/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/zh-CN/metadata-reports/",
+      "assets": [
+        "skills/productivity/zotero/zh-CN/metadata-reports/assets/metadata-reports.svg"
+      ],
+      "imageCount": 1,
+      "section": "output"
+    },
+    {
+      "id": "zotero/zh-CN/multiple-sources",
+      "slug": "multiple-sources",
+      "name": "zotero-multiple-sources",
+      "title": "多重来源、排序与经典视图",
+      "description": "在一处引注合并多篇文献，逐项设置定位符并控制 CSL 排序。",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "多重来源",
+        "保持文献自动排序",
+        "经典视图"
+      ],
+      "sources": [
+        {
+          "title": "Zotero 7 · zh-CN · zotero.dtd",
+          "url": "https://github.com/zotero/zotero/blob/7.0.30/chrome/locale/zh-CN/zotero/zotero.dtd"
+        },
+        {
+          "title": "Zotero 8 · Release overview",
+          "url": "https://www.zotero.org/blog/zotero-8/"
+        },
+        {
+          "title": "Zotero · Using the Zotero Word Plugin",
+          "url": "https://www.zotero.org/support/word_processor_plugin_usage"
+        },
+        {
+          "title": "Zotero · Using The Zotero Word Plugin",
+          "url": "https://www.zotero.org/support/word_processor_plugin_usage_classic"
+        },
+        {
+          "title": "Zotero 8 · zh-CN · zotero.dtd",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/zh-CN/zotero/zotero.dtd"
+        }
+      ],
+      "path": "skills/productivity/zotero/zh-CN/multiple-sources/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/zh-CN/multiple-sources/SKILL.md",
+      "webPath": "skills/productivity/zotero/zh-CN/multiple-sources/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/zh-CN/multiple-sources/",
+      "assets": [
+        "skills/productivity/zotero/zh-CN/multiple-sources/assets/multiple-sources.svg"
+      ],
+      "imageCount": 1,
+      "section": "citations"
+    },
+    {
+      "id": "zotero/zh-CN/note-placement",
+      "slug": "note-placement",
+      "name": "zotero-note-placement",
+      "title": "独立笔记、条目笔记与独立窗口",
+      "description": "选择笔记归属，独立归档笔记，或在阅读器旁保留编辑窗口。",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "新建独立笔记",
+        "新建条目笔记",
+        "相关"
+      ],
+      "sources": [
+        {
+          "title": "Zotero 8 · Release overview",
+          "url": "https://www.zotero.org/blog/zotero-8/"
+        },
+        {
+          "title": "Zotero · Notes",
+          "url": "https://www.zotero.org/support/notes"
+        },
+        {
+          "title": "Zotero · Related Items",
+          "url": "https://www.zotero.org/support/related"
+        },
+        {
+          "title": "Zotero 8 · zh-CN · zotero.ftl",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/zh-CN/zotero/zotero.ftl"
+        }
+      ],
+      "path": "skills/productivity/zotero/zh-CN/note-placement/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/zh-CN/note-placement/SKILL.md",
+      "webPath": "skills/productivity/zotero/zh-CN/note-placement/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/zh-CN/note-placement/",
+      "assets": [
+        "skills/productivity/zotero/zh-CN/note-placement/assets/note-placement.svg"
+      ],
+      "imageCount": 1,
+      "section": "notes"
+    },
+    {
+      "id": "zotero/zh-CN/note-transfer",
+      "slug": "note-transfer",
+      "name": "zotero-note-transfer",
+      "title": "将 Zotero 笔记插入 Word 或 LibreOffice",
+      "description": "用“添加笔记”插入动态引注，或通过拖放传递排版后的文本。",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "添加笔记",
+        "笔记格式",
+        "Word",
+        "LibreOffice"
+      ],
+      "sources": [
+        {
+          "title": "Zotero 8 · Release overview",
+          "url": "https://www.zotero.org/blog/zotero-8/"
+        },
+        {
+          "title": "Zotero · Zotero PDF Reader and Note Editor",
+          "url": "https://www.zotero.org/support/pdf_reader"
+        },
+        {
+          "title": "Zotero · Export",
+          "url": "https://www.zotero.org/support/preferences/export"
+        },
+        {
+          "title": "Zotero 8 · zh-CN · integration.ftl",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/zh-CN/zotero/integration.ftl"
+        }
+      ],
+      "path": "skills/productivity/zotero/zh-CN/note-transfer/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/zh-CN/note-transfer/SKILL.md",
+      "webPath": "skills/productivity/zotero/zh-CN/note-transfer/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/zh-CN/note-transfer/",
+      "assets": [
+        "skills/productivity/zotero/zh-CN/note-transfer/assets/note-transfer.svg"
+      ],
+      "imageCount": 1,
+      "section": "notes"
+    },
+    {
+      "id": "zotero/zh-CN/pdf-navigation",
+      "slug": "pdf-navigation",
+      "name": "zotero-pdf-navigation",
+      "title": "PDF 大纲、缩略图、页码与元数据",
+      "description": "按书签定位，校正印刷页码，并区分附件信息与引文使用的元数据。",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "显示大纲",
+        "缩略图",
+        "编辑页码",
+        "附件信息"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Zotero PDF Reader and Note Editor",
+          "url": "https://www.zotero.org/support/pdf_reader"
+        },
+        {
+          "title": "Zotero · Zotero Item Types and Fields",
+          "url": "https://www.zotero.org/support/kb/item_types_and_fields"
+        },
+        {
+          "title": "Zotero 8 · zh-CN · reader.ftl",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/zh-CN/zotero/reader.ftl"
+        }
+      ],
+      "path": "skills/productivity/zotero/zh-CN/pdf-navigation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/zh-CN/pdf-navigation/SKILL.md",
+      "webPath": "skills/productivity/zotero/zh-CN/pdf-navigation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/zh-CN/pdf-navigation/",
+      "assets": [
+        "skills/productivity/zotero/zh-CN/pdf-navigation/assets/pdf-navigation.svg"
+      ],
+      "imageCount": 1,
+      "section": "reader"
+    },
+    {
+      "id": "zotero/zh-CN/pdf-parent-items",
+      "slug": "pdf-parent-items",
+      "name": "zotero-pdf-parent-items",
+      "title": "检索 PDF 元数据与修正上级条目",
+      "description": "将独立附件变为可引用的文献，撤消错误匹配并重新归入上级条目。",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "检索元数据",
+        "创建上级条目",
+        "PDF"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Retrieve PDF Metadata",
+          "url": "https://www.zotero.org/support/retrieve_pdf_metadata"
+        },
+        {
+          "title": "Zotero · Adding Items to Zotero",
+          "url": "https://www.zotero.org/support/adding_items_to_zotero"
+        },
+        {
+          "title": "Zotero 8 · zh-CN · zotero.properties",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/zh-CN/zotero/zotero.properties"
+        }
+      ],
+      "path": "skills/productivity/zotero/zh-CN/pdf-parent-items/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/zh-CN/pdf-parent-items/SKILL.md",
+      "webPath": "skills/productivity/zotero/zh-CN/pdf-parent-items/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/zh-CN/pdf-parent-items/",
+      "assets": [
+        "skills/productivity/zotero/zh-CN/pdf-parent-items/assets/pdf-parent-items.svg"
+      ],
+      "imageCount": 1,
+      "section": "capture"
+    },
+    {
+      "id": "zotero/zh-CN/plugin-manager",
+      "slug": "plugin-manager",
+      "name": "zotero-plugin-manager",
+      "title": "安装 XPI 插件与排查兼容性问题",
+      "description": "区分原生功能和可选扩展，安装兼容版本并单独停用排查。",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "插件",
+        "XPI",
+        "Better BibTeX"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Plugins for Zotero",
+          "url": "https://www.zotero.org/support/plugins"
+        },
+        {
+          "title": "Zotero · Word Processor Plugins",
+          "url": "https://www.zotero.org/support/word_processor_integration"
+        },
+        {
+          "title": "Zotero 8 · zh-CN · zotero.ftl",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/zh-CN/zotero/zotero.ftl"
+        }
+      ],
+      "path": "skills/productivity/zotero/zh-CN/plugin-manager/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/zh-CN/plugin-manager/SKILL.md",
+      "webPath": "skills/productivity/zotero/zh-CN/plugin-manager/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/zh-CN/plugin-manager/",
+      "assets": [
+        "skills/productivity/zotero/zh-CN/plugin-manager/assets/plugin-manager.svg"
+      ],
+      "imageCount": 1,
+      "section": "data"
+    },
+    {
+      "id": "zotero/zh-CN/quick-copy",
+      "slug": "quick-copy",
+      "name": "zotero-quick-copy",
+      "title": "快速复制快捷键与网站专属格式",
+      "description": "复制引注、排版后的参考文献或 BibTeX，并为笔记单独设置 Markdown 格式。",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "快速复制",
+        "条目格式",
+        "笔记格式",
+        "网站专属设置"
+      ],
+      "sources": [
+        {
+          "title": "Zotero 8 · Default preferences",
+          "url": "https://github.com/zotero/zotero/blob/8.0/defaults/preferences/zotero.js"
+        },
+        {
+          "title": "Zotero · Export",
+          "url": "https://www.zotero.org/support/preferences/export"
+        },
+        {
+          "title": "Zotero · Creating Bibliographies",
+          "url": "https://www.zotero.org/support/creating_bibliographies"
+        },
+        {
+          "title": "Zotero 8 · zh-CN · preferences.dtd",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/zh-CN/zotero/preferences.dtd"
+        }
+      ],
+      "path": "skills/productivity/zotero/zh-CN/quick-copy/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/zh-CN/quick-copy/SKILL.md",
+      "webPath": "skills/productivity/zotero/zh-CN/quick-copy/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/zh-CN/quick-copy/",
+      "assets": [
+        "skills/productivity/zotero/zh-CN/quick-copy/assets/quick-copy.svg"
+      ],
+      "imageCount": 1,
+      "section": "output"
+    },
+    {
+      "id": "zotero/zh-CN/reader-appearance",
+      "slug": "reader-appearance",
+      "name": "zotero-reader-appearance",
+      "title": "深色文档、PDF 平铺与 EPUB 外观",
+      "description": "分别调整界面与文档配色，掌握固定页面和可重排文档的显示选项。",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "外观",
+        "配色方案",
+        "平铺",
+        "EPUB"
+      ],
+      "sources": [
+        {
+          "title": "Zotero 7 · Release overview",
+          "url": "https://www.zotero.org/blog/zotero-7/"
+        },
+        {
+          "title": "Zotero 8 · Release overview",
+          "url": "https://www.zotero.org/blog/zotero-8/"
+        },
+        {
+          "title": "Zotero · General",
+          "url": "https://www.zotero.org/support/preferences/general"
+        },
+        {
+          "title": "Zotero · Zotero PDF Reader and Note Editor",
+          "url": "https://www.zotero.org/support/pdf_reader"
+        },
+        {
+          "title": "Zotero 8 · zh-CN · reader.ftl",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/zh-CN/zotero/reader.ftl"
+        }
+      ],
+      "path": "skills/productivity/zotero/zh-CN/reader-appearance/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/zh-CN/reader-appearance/SKILL.md",
+      "webPath": "skills/productivity/zotero/zh-CN/reader-appearance/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/zh-CN/reader-appearance/",
+      "assets": [
+        "skills/productivity/zotero/zh-CN/reader-appearance/assets/reader-appearance.svg"
+      ],
+      "imageCount": 1,
+      "section": "reader"
+    },
+    {
+      "id": "zotero/zh-CN/reference-export",
+      "slug": "reference-export",
+      "name": "zotero-reference-export",
+      "title": "导出 RIS、BibLaTeX、CSL JSON 与 Zotero RDF",
+      "description": "按接收工具选取格式，并在支持时打包笔记、存储文件或带注释的 PDF。",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "导出分类",
+        "Zotero RDF",
+        "导出笔记",
+        "导出文件"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · How do I import BibTeX or other standardized formats?",
+          "url": "https://www.zotero.org/support/kb/importing_standardized_formats"
+        },
+        {
+          "title": "Zotero · Why does Zotero store PDF annotations in its database instead of in the PDF file?",
+          "url": "https://www.zotero.org/support/kb/annotations_in_database"
+        },
+        {
+          "title": "Zotero 8 · zh-CN · zotero.properties",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/zh-CN/zotero/zotero.properties"
+        }
+      ],
+      "path": "skills/productivity/zotero/zh-CN/reference-export/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/zh-CN/reference-export/SKILL.md",
+      "webPath": "skills/productivity/zotero/zh-CN/reference-export/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/zh-CN/reference-export/",
+      "assets": [
+        "skills/productivity/zotero/zh-CN/reference-export/assets/reference-export.svg"
+      ],
+      "imageCount": 1,
+      "section": "data"
+    },
+    {
+      "id": "zotero/zh-CN/reference-import",
+      "slug": "reference-import",
+      "name": "zotero-reference-import",
+      "title": "导入文献文件、剪贴板数据与 PDF 文件夹",
+      "description": "导入结构化书目，重建文件夹层级，并选择复制文件或链接原件。",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "从剪贴板导入",
+        "RIS",
+        "BibLaTeX",
+        "CSL JSON"
+      ],
+      "sources": [
+        {
+          "title": "Zotero 8.0 · Desktop menus",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/content/zotero/zoteroPane.xhtml"
+        },
+        {
+          "title": "Zotero · How do I import BibTeX or other standardized formats?",
+          "url": "https://www.zotero.org/support/kb/importing_standardized_formats"
+        },
+        {
+          "title": "Zotero · Importing from Other Reference Managers",
+          "url": "https://www.zotero.org/support/moving_to_zotero"
+        },
+        {
+          "title": "Zotero 8 · zh-CN · zotero.ftl",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/zh-CN/zotero/zotero.ftl"
+        }
+      ],
+      "path": "skills/productivity/zotero/zh-CN/reference-import/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/zh-CN/reference-import/SKILL.md",
+      "webPath": "skills/productivity/zotero/zh-CN/reference-import/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/zh-CN/reference-import/",
+      "assets": [
+        "skills/productivity/zotero/zh-CN/reference-import/assets/reference-import.svg"
+      ],
+      "imageCount": 1,
+      "section": "data"
+    },
+    {
+      "id": "zotero/zh-CN/related-items",
+      "slug": "related-items",
+      "name": "zotero-related-items",
+      "title": "条目之间的双向关联",
+      "description": "关联不同版本、章节或独立笔记，保留各自的元数据与引用身份。",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "相关",
+        "独立笔记",
+        "文库和分类"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Related Items",
+          "url": "https://www.zotero.org/support/related"
+        },
+        {
+          "title": "Zotero · Notes",
+          "url": "https://www.zotero.org/support/notes"
+        },
+        {
+          "title": "Zotero 8 · zh-CN · zotero.ftl",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/zh-CN/zotero/zotero.ftl"
+        }
+      ],
+      "path": "skills/productivity/zotero/zh-CN/related-items/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/zh-CN/related-items/SKILL.md",
+      "webPath": "skills/productivity/zotero/zh-CN/related-items/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/zh-CN/related-items/",
+      "assets": [
+        "skills/productivity/zotero/zh-CN/related-items/assets/related-items.svg"
+      ],
+      "imageCount": 1,
+      "section": "library"
+    },
+    {
+      "id": "zotero/zh-CN/rich-note-editor",
+      "slug": "rich-note-editor",
+      "name": "zotero-rich-note-editor",
+      "title": "富文本笔记、LaTeX、代码块与引注",
+      "description": "用输入语法设置结构与公式，插入可追溯的引注，并在当前笔记内查找。",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "格式化文本",
+        "数学公式块",
+        "插入引注",
+        "LaTeX"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Notes",
+          "url": "https://www.zotero.org/support/notes"
+        },
+        {
+          "title": "Zotero 8 · zh-CN · note-editor.ftl",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/zh-CN/zotero/note-editor.ftl"
+        },
+        {
+          "title": "Zotero note editor · Input rules",
+          "url": "https://github.com/zotero/note-editor/blob/master/src/core/input-rules.js"
+        }
+      ],
+      "path": "skills/productivity/zotero/zh-CN/rich-note-editor/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/zh-CN/rich-note-editor/SKILL.md",
+      "webPath": "skills/productivity/zotero/zh-CN/rich-note-editor/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/zh-CN/rich-note-editor/",
+      "assets": [
+        "skills/productivity/zotero/zh-CN/rich-note-editor/assets/rich-note-editor.svg"
+      ],
+      "imageCount": 1,
+      "section": "notes"
+    },
+    {
+      "id": "zotero/zh-CN/saved-searches",
+      "slug": "saved-searches",
+      "name": "zotero-saved-searches",
+      "title": "保存搜索与嵌套布尔条件",
+      "description": "嵌套“全部”和“任意”条件，控制跨上级条目与附件的匹配。",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "高级搜索",
+        "匹配",
+        "保存的搜索",
+        "分类"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Searching",
+          "url": "https://www.zotero.org/support/searching"
+        },
+        {
+          "title": "Zotero · Collections and Tags",
+          "url": "https://www.zotero.org/support/collections_and_tags"
+        },
+        {
+          "title": "Zotero 8 · zh-CN · searchbox.dtd",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/zh-CN/zotero/searchbox.dtd"
+        }
+      ],
+      "path": "skills/productivity/zotero/zh-CN/saved-searches/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/zh-CN/saved-searches/SKILL.md",
+      "webPath": "skills/productivity/zotero/zh-CN/saved-searches/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/zh-CN/saved-searches/",
+      "assets": [
+        "skills/productivity/zotero/zh-CN/saved-searches/assets/saved-searches.svg"
+      ],
+      "imageCount": 1,
+      "section": "library"
+    },
+    {
+      "id": "zotero/zh-CN/special-collections",
+      "slug": "special-collections",
+      "name": "zotero-special-collections",
+      "title": "未分类条目与“我的出版物”主页",
+      "description": "整理未分类视图，选择个人主页公开展示的作品、笔记与存储文件。",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "未分类条目",
+        "我的出版物",
+        "包括文件"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Collections and Tags",
+          "url": "https://www.zotero.org/support/collections_and_tags"
+        },
+        {
+          "title": "Zotero · My Publications",
+          "url": "https://www.zotero.org/support/my_publications"
+        },
+        {
+          "title": "Zotero 8 · zh-CN · publications.dtd",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/zh-CN/zotero/publications.dtd"
+        }
+      ],
+      "path": "skills/productivity/zotero/zh-CN/special-collections/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/zh-CN/special-collections/SKILL.md",
+      "webPath": "skills/productivity/zotero/zh-CN/special-collections/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/zh-CN/special-collections/",
+      "assets": [
+        "skills/productivity/zotero/zh-CN/special-collections/assets/special-collections.svg"
+      ],
+      "imageCount": 1,
+      "section": "library"
+    },
+    {
+      "id": "zotero/zh-CN/split-reading",
+      "slug": "split-reading",
+      "name": "zotero-split-reading",
+      "title": "阅读标签页、拆分视图与独立滚动",
+      "description": "对照同一附件的不同页面，或将另一份文献移至独立窗口。",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "竖向分割",
+        "横向分割",
+        "移动到新窗口"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Zotero PDF Reader and Note Editor",
+          "url": "https://www.zotero.org/support/pdf_reader"
+        },
+        {
+          "title": "Zotero 8 · zh-CN · zotero.dtd",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/zh-CN/zotero/zotero.dtd"
+        }
+      ],
+      "path": "skills/productivity/zotero/zh-CN/split-reading/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/zh-CN/split-reading/SKILL.md",
+      "webPath": "skills/productivity/zotero/zh-CN/split-reading/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/zh-CN/split-reading/",
+      "assets": [
+        "skills/productivity/zotero/zh-CN/split-reading/assets/split-reading.svg"
+      ],
+      "imageCount": 1,
+      "section": "reader"
+    },
+    {
+      "id": "zotero/zh-CN/sync-storage",
+      "slug": "sync-storage",
+      "name": "zotero-sync-storage",
+      "title": "数据同步、附件下载与存储范围",
+      "description": "启用账号同步，选择文库，并控制附件随同步下载或按需获取。",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "启用同步",
+        "文件同步",
+        "Zotero 云存储"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Zotero Settings",
+          "url": "https://www.zotero.org/support/preferences"
+        },
+        {
+          "title": "Zotero 8 · Default preferences",
+          "url": "https://github.com/zotero/zotero/blob/8.0/defaults/preferences/zotero.js"
+        },
+        {
+          "title": "Zotero · Syncing",
+          "url": "https://www.zotero.org/support/sync"
+        },
+        {
+          "title": "Zotero · Sync",
+          "url": "https://www.zotero.org/support/preferences/sync"
+        },
+        {
+          "title": "Zotero 8 · zh-CN · preferences.dtd",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/zh-CN/zotero/preferences.dtd"
+        }
+      ],
+      "path": "skills/productivity/zotero/zh-CN/sync-storage/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/zh-CN/sync-storage/SKILL.md",
+      "webPath": "skills/productivity/zotero/zh-CN/sync-storage/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/zh-CN/sync-storage/",
+      "assets": [
+        "skills/productivity/zotero/zh-CN/sync-storage/assets/sync-storage.svg"
+      ],
+      "imageCount": 1,
+      "section": "data"
+    },
+    {
+      "id": "zotero/zh-CN/webdav-files",
+      "slug": "webdav-files",
+      "name": "zotero-webdav-files",
+      "title": "WebDAV 验证与个人附件同步",
+      "description": "配置 WebDAV 地址，避免重复目录，同时保留群组的 Zotero 云存储。",
+      "app": "zotero",
+      "appName": "Zotero",
+      "appVersion": "7–8",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "WebDAV",
+        "验证服务器",
+        "文件同步"
+      ],
+      "sources": [
+        {
+          "title": "Zotero · Sync",
+          "url": "https://www.zotero.org/support/preferences/sync"
+        },
+        {
+          "title": "Zotero · Syncing",
+          "url": "https://www.zotero.org/support/sync"
+        },
+        {
+          "title": "Zotero 8 · zh-CN · preferences.dtd",
+          "url": "https://github.com/zotero/zotero/blob/8.0/chrome/locale/zh-CN/zotero/preferences.dtd"
+        }
+      ],
+      "path": "skills/productivity/zotero/zh-CN/webdav-files/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/zotero/zh-CN/webdav-files/SKILL.md",
+      "webPath": "skills/productivity/zotero/zh-CN/webdav-files/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/zotero/zh-CN/webdav-files/",
+      "assets": [
+        "skills/productivity/zotero/zh-CN/webdav-files/assets/webdav-files.svg"
+      ],
+      "imageCount": 1,
+      "section": "data"
     },
     {
       "id": "macos-preview/en/adjust-color",
