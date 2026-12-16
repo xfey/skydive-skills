@@ -1,7 +1,7 @@
 ---
 name: figma-responsive-columns
-title: "Responsive columns with layout guides and constraints"
-description: "Anchor a panel to eight stretch columns, then adapt it to a four-column mobile frame."
+title: "Layout guide columns and resize constraints"
+description: "Calculate column spans from margins and gutters and anchor child edges to stretch columns."
 app: figma
 app_name: "Figma"
 app_version: "2025+"
@@ -20,17 +20,20 @@ sources:
     url: "https://www.figma.com/blog/grid-systems-for-screen-design/"
 ---
 
-# Responsive columns with layout guides and constraints
+# Layout guide columns and resize constraints
 
-Use a regular frame for the viewport. Figma renamed Layout grid to **Layout guide** in 2025. Its columns guide resizing, while changing the column count for a breakpoint is a manual edit.
+**Layout guide** (formerly Layout grid) divides a regular frame into alignment references. Child positioning still depends on **Constraints**.
 
-1. Select a **1440 px** frame. In `Design > Layout guide` click **+**, open the grid settings icon and change `Grid` to `Columns`. Choose **Stretch**, **Count 12**, **Margin 72**, **Gutter 24**.
-2. Snap a direct child panel to columns **1–8**. Each column is **86 px** wide. Set **X 72, W 856** (8 × 86 + 7 × 24). Under `Position > Constraints` choose **Left and right** and **Top**. Give the rail the same constraints across columns **9–12** at **X 952, W 416**.
+- **Design → Layout guide → +** adds a guide. Open its settings and switch **Grid** to **Columns**. **Stretch** distributes the available width across **Count** columns.
 
-![Twelve stretch columns with an eight-column panel and four-column rail](./assets/desktop.svg)
+- **Column width** equals (frame width − 2 × Margin − (Count − 1) × Gutter) ÷ Count. A span of N columns includes N − 1 internal gutters.
 
-3. Resize the parent to **1200 px** with the Move tool (**V**). The panel should become **696 px** wide. Stretch guides anchor edges to the nearest columns. Fixed guides anchor constraints to the frame.
-4. Duplicate the frame with **Cmd+D** (Windows **Ctrl+D**). Set width **390**, then edit the guide to **4** columns, **16** margin and **16** gutter. Realign the panel across all four columns at **X 16, W 358**. Move the side rail below it.
-5. Toggle guides with **Shift+G** (Windows **Shift+G**) or search `Show or hide layout guide` in Quick Actions **Cmd+K** (Windows **Ctrl+K**).
+![A stretch guide with two different column spans](./assets/desktop.svg)
 
-![At the mobile breakpoint both blocks span four columns with 16 px margins](./assets/mobile.svg)
+- **Position → Constraints → Left and right** anchors a direct child’s edges to the nearest stretch columns. With fixed guides, constraints reference the frame edges.
+
+- Resize with **V**. For another breakpoint, change **Count**, **Margin** and **Gutter** and realign affected children. Resizing alone keeps the column count.
+
+- Toggle guides with **Shift+G** or search Quick Actions **Cmd+K** (Windows **Ctrl+K**) for **Show or hide layout guide**.
+
+![Changing Count recalculates column widths and may require new spans](./assets/mobile.svg)

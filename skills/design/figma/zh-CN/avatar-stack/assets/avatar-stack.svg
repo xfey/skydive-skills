@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 344" font-family="Inter, Arial, PingFang SC, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title" lang="zh-CN">
+<title id="title">图层顺序相同，画布遮挡顺序相反</title>
+<rect x="0" y="0" width="960" height="344" rx="18" fill="#101b2b" stroke="none" stroke-width="2" />
+<rect x="32" y="27" width="6" height="30" rx="3" fill="#55e6c3" stroke="none" stroke-width="2" />
+<text x="54" y="52" text-anchor="start" font-size="28" font-weight="600" fill="#f2f7ff" >画布堆叠顺序</text>
+<text x="928" y="50" text-anchor="end" font-size="20" font-weight="600" fill="#55e6c3" >Gap   −12 px</text>
+<path d="M32 79H928" stroke="#394e66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<circle cx="355" cy="178" r="50" fill="#ff997e" stroke="#101b2b" stroke-width="5"/>
+<text x="355" y="186" text-anchor="middle" font-size="26" font-weight="600" fill="#101b2b" >D</text>
+<circle cx="285" cy="178" r="50" fill="#78b5ff" stroke="#101b2b" stroke-width="5"/>
+<text x="285" y="186" text-anchor="middle" font-size="26" font-weight="600" fill="#101b2b" >C</text>
+<circle cx="215" cy="178" r="50" fill="#c1a3ff" stroke="#101b2b" stroke-width="5"/>
+<text x="215" y="186" text-anchor="middle" font-size="26" font-weight="600" fill="#101b2b" >B</text>
+<circle cx="145" cy="178" r="50" fill="#55e6c3" stroke="#101b2b" stroke-width="5"/>
+<text x="145" y="186" text-anchor="middle" font-size="26" font-weight="600" fill="#101b2b" >A</text>
+<path d="M95 244v9h310v-9" stroke="#b6cbe3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="250" y="278" text-anchor="middle" font-size="18" font-weight="600" fill="#b6cbe3" >124 px</text>
+<circle cx="605" cy="178" r="50" fill="#55e6c3" stroke="#101b2b" stroke-width="5"/>
+<text x="605" y="186" text-anchor="middle" font-size="26" font-weight="600" fill="#101b2b" >A</text>
+<circle cx="675" cy="178" r="50" fill="#c1a3ff" stroke="#101b2b" stroke-width="5"/>
+<text x="675" y="186" text-anchor="middle" font-size="26" font-weight="600" fill="#101b2b" >B</text>
+<circle cx="745" cy="178" r="50" fill="#78b5ff" stroke="#101b2b" stroke-width="5"/>
+<text x="745" y="186" text-anchor="middle" font-size="26" font-weight="600" fill="#101b2b" >C</text>
+<circle cx="815" cy="178" r="50" fill="#ff997e" stroke="#101b2b" stroke-width="5"/>
+<text x="815" y="186" text-anchor="middle" font-size="26" font-weight="600" fill="#101b2b" >D</text>
+<path d="M555 244v9h310v-9" stroke="#b6cbe3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="710" y="278" text-anchor="middle" font-size="18" font-weight="600" fill="#b6cbe3" >124 px</text>
+<text x="250" y="314" text-anchor="middle" font-size="21" font-weight="600" fill="#b6cbe3" >首个在上  ·  A</text>
+<text x="710" y="314" text-anchor="middle" font-size="21" font-weight="600" fill="#55e6c3" >末个在上  ·  D</text>
+</svg>

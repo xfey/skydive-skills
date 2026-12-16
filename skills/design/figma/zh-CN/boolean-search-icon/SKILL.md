@@ -1,14 +1,14 @@
 ---
 name: figma-boolean-search-icon
-title: "用布尔运算制作像素对齐的搜索图标"
-description: "用同心圆减去顶层，轮廓化圆头手柄，再把副本拼合为可导出的矢量路径。"
+title: "布尔运算、描边轮廓化与路径拼合"
+description: "按重叠区域和层级选择布尔操作，区分描边轮廓化与合并矢量路径的作用。"
 app: figma
 app_name: "Figma"
 app_version: "2025+"
 category: design
 lang: zh-CN
 os: [macos, windows]
-tags: [布尔运算, 减去顶层, 描边轮廓化, 拼合, SVG, 图标设计]
+tags: [布尔运算, 减去顶层, 描边轮廓化, 拼合, SVG, 矢量编辑]
 sources:
   - title: "Boolean operations"
     url: "https://help.figma.com/hc/en-us/articles/360039957534-Boolean-operations"
@@ -20,17 +20,20 @@ sources:
     url: "https://help.figma.com/hc/en-us/articles/23570416033943-Use-the-actions-menu-in-Figma-Design"
 ---
 
-# 用布尔运算制作像素对齐的搜索图标
+# 布尔运算、描边轮廓化与路径拼合
 
-用两个实心圆做出等厚的 2 px 镜框。保留 **24 × 24** 的外层画框作为导出边界。
+布尔组保留源图层。展开 **Layers** 中的组，可以修改轮廓或调整叠放顺序。
 
-1. 在画框 **X 2、Y 2** 放一个 **16 × 16** 的实心圆，在它上方 **X 4、Y 4** 放一个 **12 × 12** 的实心圆。去掉两者描边。选中两圆，在 `Boolean operations` 中选 `Subtract selection`，或按 **Option+Shift+S**（Windows **Alt+Shift+S**）。
-2. 上层圆从下层圆中挖空。展开 `Layers` 中的布尔组可继续调整内圆，两圆的圆心都应在 **10, 10**。
+- **Boolean operations → Subtract selection** 用上层形状从底层扣除区域。按 **Option+Shift+S**（Windows **Alt+Shift+S**）或在快捷操作 **Cmd+K**（Windows **Ctrl+K**）搜 **Subtract selection**。
 
-![两个同心圆相减，得到中间透明、厚度为两像素的圆环](./assets/subtract.svg)
+- **Intersect selection** 只保留公共交集。两个形状用 **Exclude selection** 则去掉交集，保留各自外侧区域。
 
-3. 用钢笔工具 **P** 从 **(15, 15)** 连到 **(21, 21)**。描边 **Stroke 2**，居中，两端选圆头 **Round**。右击手柄选 `Outline stroke` 将描边轮廓化，或按 **Option+Cmd+O**（Windows **Ctrl+Alt+O**）。
-4. 选中轮廓化的手柄和圆环，按 **Option+Shift+U**（Windows **Alt+Shift+U**）执行并集 `Union selection`。手柄起点落在环壁内，两条路径有重叠。
-5. 按 **Cmd+D**（Windows **Ctrl+D**）复制画框。在副本中只选并集，右击选拼合 `Flatten`，或按 **Option+Shift+F**（Windows **Alt+Shift+F**）。选外层画框以保留留白，设 `Export > + > SVG`。按 **Cmd+K**（Windows **Ctrl+K**）在快捷操作中搜 `Export` 导出。
+![同心形状相减后，环宽等于直径差的一半](./assets/subtract.svg)
 
-![手柄轮廓与镜框合并，在导出副本上拼合路径](./assets/union.svg)
+- **Outline stroke** 将描边的宽度、端点和连接转为填充轮廓。与填充形状运算前，右击描边层选择该命令，或按 **Option+Cmd+O**（Windows **Ctrl+Alt+O**）。
+
+- **Union selection** 合并覆盖区域。选中轮廓与形状，按 **Option+Shift+U**（Windows **Alt+Shift+U**），仍可展开编辑子层。
+
+- **Flatten** 将选中结果拼合为矢量层。先用 **Cmd+D**（Windows **Ctrl+D**）保留可编辑副本，再按 **Option+Shift+F**（Windows **Alt+Shift+F**）。一个矢量层内仍可有多条轮廓。
+
+![开放描边先转轮廓，再与闭合形状取并集并拼合](./assets/union.svg)

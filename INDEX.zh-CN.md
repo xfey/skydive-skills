@@ -77,16 +77,64 @@
 
 ### [Figma](./skills/design/figma/zh-CN/INDEX.md)
 
-- **[批量重命名与多重编辑组件变体](./skills/design/figma/zh-CN/batch-edit-variants/SKILL.md)** — 统一嵌套图层名称，用多重编辑同步各状态的图标尺寸，再单独给导出画框编号。
-- **[用布尔运算制作像素对齐的搜索图标](./skills/design/figma/zh-CN/boolean-search-icon/SKILL.md)** — 用同心圆减去顶层，轮廓化圆头手柄，再把副本拼合为可导出的矢量路径。
-- **[按钮变体与文本、布尔、实例交换属性](./skills/design/figma/zh-CN/button-properties/SKILL.md)** — 用四个变体管理按钮尺寸和状态，在实例上直接改文案、显隐图标和切换首选图标。
-- **[用原型变量和条件判断制作购物车步进器](./skills/design/figma/zh-CN/cart-conditionals/SKILL.md)** — 用同一数值驱动数量与角标，限制最小值为零，并按实时件数分流结算页面。
-- **[可交互开关组件与跨屏状态保留](./skills/design/figma/zh-CN/interactive-switch/SKILL.md)** — 用 Change to 串联开关变体，在页面跳转时选择沿用当前状态或恢复画布初始值。
-- **[发布文字样式更新并用开发模式交付](./skills/design/figma/zh-CN/library-handoff/SKILL.md)** — 在团队库发布排版调整，在业务文件中单独接受该样式更新，再标记页面可供开发。
-- **[嵌套自动布局制作自适应卡片](./skills/design/figma/zh-CN/responsive-card/SKILL.md)** — 用固定头像、填充容器的文案列和脱离排版的状态角标，让卡片随文字换行增高。
-- **[用布局网格和约束适配桌面与手机断点](./skills/design/figma/zh-CN/responsive-columns/SKILL.md)** — 让内容区随十二栏栅格伸缩，再把桌面双栏改排为手机四栏通栏布局。
-- **[用智能动画实现列表左滑露出操作按钮](./skills/design/figma/zh-CN/swipe-reveal/SKILL.md)** — 利用同名图层、裁剪内容和拖拽触发器，让消息行滑开并露出固定的归档按钮。
-- **[用变量别名切换浅色与深色主题](./skills/design/figma/zh-CN/variable-themes/SKILL.md)** — 把语义化设计令牌映射到基础色板，让卡片内的文字和链接继承画框的明暗模式。
+- **[蒙版类型、图层顺序与透明度渐变](./skills/design/figma/zh-CN/alpha-mask/SKILL.md)** — 控制蒙版作用范围与渐隐位置，独立调整图片裁剪。
+- **[椭圆弧段的起始角、扫过比例与内径](./skills/design/figma/zh-CN/arc-donut/SKILL.md)** — 用 Start、Sweep、Ratio 计算弧段覆盖范围、环宽及相邻弧段的起始位置。
+- **[自动布局负间距与画布堆叠顺序](./skills/design/figma/zh-CN/avatar-stack/SKILL.md)** — 用明确的负间距控制重叠量，在画布上切换首项或末项置顶。
+- **[批量重命名与变体多重编辑](./skills/design/figma/zh-CN/batch-edit-variants/SKILL.md)** — 统一图层路径，联动编辑变体中的匹配层，为独立选区批量编号。
+- **[混合模式与父组隔离（Pass through / Normal）](./skills/design/figma/zh-CN/blend-isolation/SKILL.md)** — 分别设置图层、单项填充与效果的混合模式，通过父级限制混合范围。
+- **[布尔运算、描边轮廓化与路径拼合](./skills/design/figma/zh-CN/boolean-search-icon/SKILL.md)** — 按重叠区域和层级选择布尔操作，区分描边轮廓化与合并矢量路径的作用。
+- **[分支同步、冲突处理与合并评审](./skills/design/figma/zh-CN/branch-review/SKILL.md)** — 同步主文件更新，逐项解决冲突，区分分支评审、合并与组件库发布。
+- **[间距、圆角与响应式排版的数值变量](./skills/design/figma/zh-CN/breakpoint-modes/SKILL.md)** — 把布局与排版字段绑定到数值变量，按父画框模式切换断点参数。
+- **[组件属性与变体集（Text / Boolean / Instance swap）](./skills/design/figma/zh-CN/button-properties/SKILL.md)** — 定义变体维度，分别绑定文字、图层显隐与嵌套实例替换属性。
+- **[横向与纵向滚动嵌套（Overflow）](./skills/design/figma/zh-CN/carousel-overflow/SKILL.md)** — 为嵌套视口分别指定滚动轴与裁剪范围，用 Scroll to 定位子层。
+- **[原型变量与条件表达式（Set variable / If-Else）](./skills/design/figma/zh-CN/cart-conditionals/SKILL.md)** — 让多层共享变量，用表达式更新数值，并通过 Conditional 分支控制动作执行。
+- **[色彩配置的指定、转换与导出覆盖](./skills/design/figma/zh-CN/color-profiles/SKILL.md)** — 区分文件级色值与外观转换，单独控制 sRGB 和 Display P3 导出配置。
+- **[开发模式的版本对比与代码差异](./skills/design/figma/zh-CN/compare-changes/SKILL.md)** — 通过 Compare changes、Overlay 与 Compare code 查看图层增删和代码变化。
+- **[插槽属性与实例内容限制（Slot）](./skills/design/figma/zh-CN/component-slots/SKILL.md)** — 把嵌套画框转为插槽，配置首选实例、尺寸规则与图层数量提示。
+- **[路径文字与基线定位](./skills/design/figma/zh-CN/curved-label/SKILL.md)** — 把可编辑文字附着到矢量轮廓，调整沿线位置及与原形状之间的距离。
+- **[PNG、SVG 与 PDF 的批量导出配置](./skills/design/figma/zh-CN/export-presets/SKILL.md)** — 组合导出倍率、文件后缀、矢量选项与画框边界，复用多规格导出配置。
+- **[在父实例中显示嵌套实例属性（Expose properties）](./skills/design/figma/zh-CN/expose-nested/SKILL.md)** — 在父级集中显示子实例的变体与文字控件，并与布尔显隐属性联动。
+- **[FigJam 的 Mermaid 导入与连接线路由](./skills/design/figma/zh-CN/figjam-flow/SKILL.md)** — 将 Mermaid 语法转为可编辑节点，调整连接线转折、标签和端点吸附。
+- **[FigJam 表格导入、便签转换与投票设置](./skills/design/figma/zh-CN/figjam-voting/SKILL.md)** — 将单元格转换为分组便签，控制每人票数、投票可见性与结果查看。
+- **[开发模式聚焦视图与交互检查](./skills/design/figma/zh-CN/focus-inspection/SKILL.md)** — 在本地预览画框尺寸和变量模式，追踪 Inspect 中的解析值。
+- **[背景模糊、图层模糊与玻璃折射](./skills/design/figma/zh-CN/glass-panel/SKILL.md)** — 区分前景与背景的模糊范围，调整磨砂透明度和玻璃边缘折射。
+- **[自动布局网格的轨道、比例与跨格](./skills/design/figma/zh-CN/grid-dashboard/SKILL.md)** — 混用固定与比例轨道，设置子层跨行、跨列及单元格填充方式。
+- **[间距标注、属性注释与开发资源链接](./skills/design/figma/zh-CN/handoff-annotations/SKILL.md)** — 保存尺寸标注、引用实时图层属性，按组件或实例范围关联实现链接。
+- **[交互变体、Change to 与跨画框状态保留](./skills/design/figma/zh-CN/interactive-switch/SKILL.md)** — 连接同一组件集内的变体，控制跨画框跳转时沿用或重置实例状态。
+- **[团队库发布与选择性更新](./skills/design/figma/zh-CN/library-handoff/SKILL.md)** — 发布样式变更，在引用文件启用团队库，按资源接受更新并查看生效属性。
+- **[原型字符串绑定与模式切换（Set variable mode）](./skills/design/figma/zh-CN/locale-prototype/SKILL.md)** — 通过独立语言集合批量切换文本，排查页面模式与局部覆盖的优先级。
+- **[Figma Motion 路径修剪与描边关键帧](./skills/design/figma/zh-CN/motion-stroke/SKILL.md)** — 为描边起点和终点分别设置关键帧，控制路径可见区间并导出动画。
+- **[已发布组件的跨库迁移与关联保留](./skills/design/figma/zh-CN/move-library-components/SKILL.md)** — 通过 Move to this file 保留已有实例关联，区分迁移与发布独立副本。
+- **[矢量路径简化、删除并修复与轮廓偏移](./skills/design/figma/zh-CN/offset-sticker/SKILL.md)** — 局部或整体减少节点，让路径按固定距离外扩或内缩。
+- **[原型浮层的打开、替换与关闭](./skills/design/figma/zh-CN/overlay-dialogs/SKILL.md)** — 设置浮层过渡、背景遮罩与关闭方式，保持底层画框不变。
+- **[图案填充与共享源图层](./skills/design/figma/zh-CN/pattern-source/SKILL.md)** — 让多个填充或描边引用同一图案源，各层独立控制平铺与缩放。
+- **[三维变换、深度与父画框透视](./skills/design/figma/zh-CN/perspective-cards/SKILL.md)** — 在共用三维空间旋转可编辑图层，独立设置透视距离与图层深度。
+- **[水平等距分布与像素吸附](./skills/design/figma/zh-CN/pixel-distribution/SKILL.md)** — 计算小数间距，控制像素吸附，并在等距分布时保留两端边界。
+- **[浮层手动定位与弹出区域边界](./skills/design/figma/zh-CN/popover-menu/SKILL.md)** — 对齐浮层与触发控件，保持替换位置，并确定外部点击的判定范围。
+- **[原型流程起点、直达链接与键盘触发](./skills/design/figma/zh-CN/prototype-flows/SKILL.md)** — 设置多个流程入口，录入 Keyboard/Gamepad 触发键，分别复制起点链接。
+- **[径向重复与可编辑变换组](./skills/design/figma/zh-CN/radial-repeat/SKILL.md)** — 在 Figma Draw 调整重复数量与间距，将实时变换展开为独立图层。
+- **[版本历史、版本复制与局部恢复](./skills/design/figma/zh-CN/recover-layer/SKILL.md)** — 命名版本节点、浏览自动保存记录，从历史副本取回指定图层且保留最新改动。
+- **[嵌套自动布局的 Fill、Hug、Fixed 与忽略自动布局](./skills/design/figma/zh-CN/responsive-card/SKILL.md)** — 逐层设置宽高的填充、适应与固定规则，用约束定位脱离自动布局的图层。
+- **[布局参考线的分栏与缩放约束（Layout guide）](./skills/design/figma/zh-CN/responsive-columns/SKILL.md)** — 按边距、栏间距计算跨栏宽度，并将子层边缘约束到拉伸分栏。
+- **[虚线描边、端点与可变宽度](./skills/design/figma/zh-CN/route-strokes/SKILL.md)** — 设置虚线节奏与端点形状，通过宽度节点控制实线的渐细变化。
+- **[原型无障碍语义与屏幕阅读顺序](./skills/design/figma/zh-CN/screen-reader/SKILL.md)** — 将图层名称与交互动作映射为无障碍语义，控制键盘遍历顺序。
+- **[原型分区导航与滚动状态记忆](./skills/design/figma/zh-CN/section-returns/SKILL.md)** — 用分区作为跳转目标，返回上次访问的画框，并独立控制滚动位置恢复。
+- **[选区颜色与批量变量绑定](./skills/design/figma/zh-CN/selection-recolor/SKILL.md)** — 按颜色筛选图层，批量替换原始填充与描边，区分样式和变量引用。
+- **[形状生成器的区域提取、减去与合并](./skills/design/figma/zh-CN/shape-builder/SKILL.md)** — 通过单击、修饰键单击及拖动，分别处理相交路径形成的区域。
+- **[吸顶、固定定位与 Scroll to 锚点跳转](./skills/design/figma/zh-CN/sticky-anchors/SKILL.md)** — 设置滚动行为与吸顶遮挡顺序，为页内跳转目标预留顶部空间。
+- **[自动布局推断与嵌套画框修正（Suggest auto layout）](./skills/design/figma/zh-CN/suggest-layout/SKILL.md)** — 从自由排版推断自动布局分组，逐层修正排列方向、嵌套与尺寸规则。
+- **[组件库替换、同名匹配与样式覆盖](./skills/design/figma/zh-CN/swap-libraries/SKILL.md)** — 按名称匹配已发布库的资源，处理失效引用与实例样式覆盖。
+- **[智能动画与拖拽交互（Smart animate / On drag）](./skills/design/figma/zh-CN/swipe-reveal/SKILL.md)** — 按名称和层级跨画框匹配图层，插值位置并控制拖拽松手后的过渡。
+- **[OpenType 等宽数字与文字样式复用](./skills/design/figma/zh-CN/tabular-prices/SKILL.md)** — 设置数字字宽和对齐方式，保存可复用的排版属性，单独控制文本框尺寸。
+- **[Tokens Studio 变量导入与 JSON 视图](./skills/design/figma/zh-CN/token-json/SKILL.md)** — 将 Figma 集合与模式映射为插件令牌集，按集提取 JSON 并保留引用关系。
+- **[文字截断、最大行数与文本框缩放](./skills/design/figma/zh-CN/truncate-titles/SKILL.md)** — 结合 Truncate text、限宽与自动高度，控制多行文字溢出与省略号。
+- **[混合类型变量绑定与局部模式覆盖](./skills/design/figma/zh-CN/validation-modes/SKILL.md)** — 用同一集合模式联动颜色、文字与显隐，同时让同级实例保持独立。
+- **[变量作用域与各平台代码语法](./skills/design/figma/zh-CN/variable-code-syntax/SKILL.md)** — 用 Scope 限定可绑定的属性，在 Dev Mode 显示对应平台的变量引用。
+- **[颜色变量别名与模式继承](./skills/design/figma/zh-CN/variable-themes/SKILL.md)** — 用语义变量引用基础色，按图层层级解析显式模式与继承模式。
+- **[可变字体的字重、字宽轴与文字样式复用](./skills/design/figma/zh-CN/variable-type/SKILL.md)** — 按字体支持的轴调整字宽、字重与光学字号，并将轴参数保存为文字样式。
+- **[矢量网络的分支节点、Bend 手柄与分区填色](./skills/design/figma/zh-CN/vector-junctions/SKILL.md)** — 在共享节点上连接多段路径，调整贝塞尔曲线连续性，对闭合区域分别填色。
+- **[视频填充交互与播放状态](./skills/design/figma/zh-CN/video-player/SKILL.md)** — 设置视频自动播放、循环与时间跳转，控制跨画框的进度保留。
+- **[自动布局换行与最小、最大尺寸](./skills/design/figma/zh-CN/wrap-cards/SKILL.md)** — 用 Wrap 控制换行，用最小值与最大值限制填充子层的宽度。
 
 ### [Adobe Illustrator](./skills/design/illustrator/zh-CN/INDEX.md)
 

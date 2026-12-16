@@ -77,16 +77,64 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 
 ### [Figma](./skills/design/figma/en/INDEX.md)
 
-- **[Batch rename and multi-edit matching variant layers](./skills/design/figma/en/batch-edit-variants/SKILL.md)** — Normalize inconsistent child names, synchronize icon sizing with multi-edit, and number exported frames without breaking matches.
-- **[A pixel-aligned search icon from boolean shapes](./skills/design/figma/en/boolean-search-icon/SKILL.md)** — Cut a concentric ring, outline a round handle, and flatten a copy to a single SVG-ready path.
-- **[Button variants with text, visibility and icon swaps](./skills/design/figma/en/button-properties/SKILL.md)** — Build a four-variant button and expose its label, optional icon and preferred replacements on the instance.
-- **[A cart stepper with variables and conditional checkout](./skills/design/figma/en/cart-conditionals/SKILL.md)** — Bind a number to two text layers, prevent negative quantities, and branch checkout on the live count.
-- **[Interactive switch components that retain state](./skills/design/figma/en/interactive-switch/SKILL.md)** — Connect two switch variants with Change to and control whether the selection persists between prototype screens.
-- **[Publish a text style update and hand off in Dev Mode](./skills/design/figma/en/library-handoff/SKILL.md)** — Release a typography change, accept just that asset in a product file, and mark the updated screen ready for development.
-- **[Responsive cards with nested Auto Layout](./skills/design/figma/en/responsive-card/SKILL.md)** — Keep an avatar fixed, let copy wrap, and pin a status badge outside the Auto Layout flow.
-- **[Responsive columns with layout guides and constraints](./skills/design/figma/en/responsive-columns/SKILL.md)** — Anchor a panel to eight stretch columns, then adapt it to a four-column mobile frame.
-- **[Swipe to reveal a row action with Smart animate](./skills/design/figma/en/swipe-reveal/SKILL.md)** — Slide a message row over a stationary archive action using matched layers, clipping and On drag.
-- **[Light and dark themes with variable aliases](./skills/design/figma/en/variable-themes/SKILL.md)** — Map semantic design tokens to palette colors and switch a frame between Light and Dark while its children inherit the mode.
+- **[Mask types, layer order and alpha gradients](./skills/design/figma/en/alpha-mask/SKILL.md)** — Control mask boundaries and opacity falloff while editing the image crop independently.
+- **[Ellipse Arc controls and segment geometry](./skills/design/figma/en/arc-donut/SKILL.md)** — Use Start, Sweep and Ratio to calculate arc coverage, ring thickness and adjacent segment offsets.
+- **[Negative gaps and Canvas stacking order](./skills/design/figma/en/avatar-stack/SKILL.md)** — Set an explicit overlap and choose which end of an Auto Layout stack draws on top.
+- **[Batch renaming and Multi-edit variants](./skills/design/figma/en/batch-edit-variants/SKILL.md)** — Normalize layer paths, edit matching layers across variants and number independent selections.
+- **[Blend modes and group isolation](./skills/design/figma/en/blend-isolation/SKILL.md)** — Choose the compositing scope for layers, individual paints and effects through the parent blend mode.
+- **[Boolean operations, Outline stroke and Flatten](./skills/design/figma/en/boolean-search-icon/SKILL.md)** — Control how overlapping geometry combines and decide when to convert editable operands into vector paths.
+- **[Branch updates, conflict resolution and merge review](./skills/design/figma/en/branch-review/SKILL.md)** — Apply updates from main, resolve conflicting edits and distinguish review, merge and library publication.
+- **[Number variables for spacing, radius and responsive typography](./skills/design/figma/en/breakpoint-modes/SKILL.md)** — Bind layout and typography fields to number variables and switch their values through a parent frame’s mode.
+- **[Component properties and variant sets](./skills/design/figma/en/button-properties/SKILL.md)** — Configure variant axes and bind text, layer visibility and nested instance swaps to independent controls.
+- **[Nested horizontal and vertical scroll overflow](./skills/design/figma/en/carousel-overflow/SKILL.md)** — Configure independent scroll axes, clipped viewports and programmatic scrolling to child layers.
+- **[Prototype variables, Set variable and If/Else expressions](./skills/design/figma/en/cart-conditionals/SKILL.md)** — Bind a variable to multiple layers, calculate new values and route actions through Conditional branches.
+- **[Color profile assignment, conversion and export overrides](./skills/design/figma/en/color-profiles/SKILL.md)** — Control sRGB and Display P3 output separately from file-wide changes to color values or appearance.
+- **[Dev Mode version comparison and code differences](./skills/design/figma/en/compare-changes/SKILL.md)** — Inspect added, edited and deleted layers with Compare changes, Overlay and Compare code.
+- **[Slot properties and instance content limits](./skills/design/figma/en/component-slots/SKILL.md)** — Convert nested frames into slots and configure preferred instances, sizing and layer-count guidance.
+- **[Text on a path and baseline placement](./skills/design/figma/en/curved-label/SKILL.md)** — Attach editable text to a vector contour and control its position and distance from the original shape.
+- **[Batch export configurations for PNG, SVG and PDF](./skills/design/figma/en/export-presets/SKILL.md)** — Combine output scales, suffixes, vector options and frame bounds in reusable export settings.
+- **[Expose nested instance properties](./skills/design/figma/en/expose-nested/SKILL.md)** — Surface a child’s variant and text controls on the parent and coordinate them with Boolean visibility.
+- **[FigJam Mermaid import and connector routing](./skills/design/figma/en/figjam-flow/SKILL.md)** — Convert Mermaid syntax into editable nodes and control connector bends, labels and endpoint snapping.
+- **[FigJam CSV import, sticky conversion and voting](./skills/design/figma/en/figjam-voting/SKILL.md)** — Convert cell data into grouped stickies and control vote allocation, visibility and results.
+- **[Dev Mode focus view and interactive inspection](./skills/design/figma/en/focus-inspection/SKILL.md)** — Preview frame dimensions and variable modes locally and trace resolved values in Inspect.
+- **[Background blur, Layer blur and Glass effects](./skills/design/figma/en/glass-panel/SKILL.md)** — Separate foreground and background blur, adjust frosted transparency and control edge refraction.
+- **[Grid Auto Layout tracks, fractions and spans](./skills/design/figma/en/grid-dashboard/SKILL.md)** — Combine fixed and fractional tracks and span a child across multiple rows or columns.
+- **[Measurements, annotations and Dev resource links](./skills/design/figma/en/handoff-annotations/SKILL.md)** — Save measurements, reference live layer properties and attach implementation links at component or instance scope.
+- **[Interactive variants, Change to and state retention](./skills/design/figma/en/interactive-switch/SKILL.md)** — Connect variants inside a component set and control when navigation preserves or resets instance state.
+- **[Library publishing and selective asset updates](./skills/design/figma/en/library-handoff/SKILL.md)** — Publish style changes, enable a library in another file and inspect the values accepted by that file.
+- **[String bindings and Set variable mode in prototypes](./skills/design/figma/en/locale-prototype/SKILL.md)** — Use a language collection to switch multiple text bindings and resolve page-level overrides.
+- **[Figma Motion path trim and stroke keyframes](./skills/design/figma/en/motion-stroke/SKILL.md)** — Animate the visible interval of a stroke with independent start and end keyframes and export its timeline.
+- **[Moving published components between libraries](./skills/design/figma/en/move-library-components/SKILL.md)** — Preserve instance connections with Move to this file and distinguish a move from publishing a copy.
+- **[Simplify vector, Delete and heal, and Offset vector](./skills/design/figma/en/offset-sticker/SKILL.md)** — Reduce point count locally or globally and expand or contract a contour by a constant distance.
+- **[Open overlay, Swap overlay and Close overlay](./skills/design/figma/en/overlay-dialogs/SKILL.md)** — Control overlay transitions, backdrop opacity and dismissal without replacing the underlying frame.
+- **[Pattern fills and shared source layers](./skills/design/figma/en/pattern-source/SKILL.md)** — Reference one source from multiple fills or strokes while controlling tiling and scale per layer.
+- **[3D transform, depth and parent perspective](./skills/design/figma/en/perspective-cards/SKILL.md)** — Rotate editable layers in a shared 3D space and control perspective distance independently of layer depth.
+- **[Distribute horizontal spacing and pixel snapping](./skills/design/figma/en/pixel-distribution/SKILL.md)** — Calculate fractional gaps, control pixel snapping and preserve outer bounds during distribution.
+- **[Manual overlay positioning and popover bounds](./skills/design/figma/en/popover-menu/SKILL.md)** — Align a popover to its trigger, preserve offsets on swaps and control the area that receives outside clicks.
+- **[Prototype flow starting points and keyboard triggers](./skills/design/figma/en/prototype-flows/SKILL.md)** — Define separate entry frames, record Keyboard/Gamepad triggers and copy flow-specific links.
+- **[Radial repeat and editable transform groups](./skills/design/figma/en/radial-repeat/SKILL.md)** — Adjust repetition count and spacing in Figma Draw and expand a live transform into independent layers.
+- **[Version history, duplication and selective recovery](./skills/design/figma/en/recover-layer/SKILL.md)** — Name a checkpoint, browse autosaves and recover selected layers without reverting the whole file.
+- **[Nested Auto Layout sizing and Ignore auto layout](./skills/design/figma/en/responsive-card/SKILL.md)** — Resolve width and height across nested frames and position independent layers with constraints.
+- **[Layout guide columns and resize constraints](./skills/design/figma/en/responsive-columns/SKILL.md)** — Calculate column spans from margins and gutters and anchor child edges to stretch columns.
+- **[Dashed strokes, caps and Variable width](./skills/design/figma/en/route-strokes/SKILL.md)** — Set dash rhythm, adjust cap geometry and taper a solid stroke with width points.
+- **[Prototype accessibility and screen reader order](./skills/design/figma/en/screen-reader/SKILL.md)** — Map layer names and actions to accessible roles and control the order of keyboard navigation.
+- **[Section navigation and scroll state in prototypes](./skills/design/figma/en/section-returns/SKILL.md)** — Target a section to resume its last visited frame and control scroll restoration separately.
+- **[Selection colors and bulk variable binding](./skills/design/figma/en/selection-recolor/SKILL.md)** — Isolate layers by paint, replace raw fills and strokes and distinguish style and variable references.
+- **[Shape builder region extraction, subtraction and merging](./skills/design/figma/en/shape-builder/SKILL.md)** — Operate directly on intersection regions with click, modifier-click and drag gestures.
+- **[Sticky and Fixed positioning with Scroll to](./skills/design/figma/en/sticky-anchors/SKILL.md)** — Choose scroll behavior, control sticky stacking and reserve space above anchor targets.
+- **[Suggest auto layout and nested frame correction](./skills/design/figma/en/suggest-layout/SKILL.md)** — Infer layout groups from freeform layers and correct flow, nesting and sizing at each level.
+- **[Swap library matching and style overrides](./skills/design/figma/en/swap-libraries/SKILL.md)** — Match assets across published libraries, handle missing references and control overrides during replacement.
+- **[Smart animate layer matching and On drag interactions](./skills/design/figma/en/swipe-reveal/SKILL.md)** — Match nested layers across frames, interpolate position and control the end of a drag transition.
+- **[OpenType tabular figures and reusable text styles](./skills/design/figma/en/tabular-prices/SKILL.md)** — Set figure width and alignment, then save typography settings without tying them to a text box size.
+- **[Tokens Studio variable import and JSON view](./skills/design/figma/en/token-json/SKILL.md)** — Map Figma collections and modes to plugin token sets and extract their JSON with aliases intact.
+- **[Text truncation, Max lines and resizing](./skills/design/figma/en/truncate-titles/SKILL.md)** — Combine Truncate text with constrained width and automatic height to control multiline overflow.
+- **[Mixed variable types and local mode overrides](./skills/design/figma/en/validation-modes/SKILL.md)** — Synchronize color, text and visibility with one collection mode while keeping sibling instances independent.
+- **[Variable scope and platform code syntax](./skills/design/figma/en/variable-code-syntax/SKILL.md)** — Filter eligible properties with Scope and expose platform-specific variable references in Dev Mode.
+- **[Color variable aliases and mode inheritance](./skills/design/figma/en/variable-themes/SKILL.md)** — Reference base colors from semantic variables and resolve explicit and inherited modes through the layer hierarchy.
+- **[Variable font axes and text style reuse](./skills/design/figma/en/variable-type/SKILL.md)** — Adjust width, weight and optical size through the font’s supported axes and reuse the settings in a text style.
+- **[Vector networks, Bend handles and regional fills](./skills/design/figma/en/vector-junctions/SKILL.md)** — Join multiple segments at shared vertices, adjust Bézier continuity and fill enclosed regions independently.
+- **[Video fill interactions and playback state](./skills/design/figma/en/video-player/SKILL.md)** — Control autoplay, looping, seeking and playback continuity across prototype frames.
+- **[Auto Layout Wrap and min/max sizing](./skills/design/figma/en/wrap-cards/SKILL.md)** — Control line breaks with Wrap and bound the width of flexible children with min and max values.
 
 ### [Adobe Illustrator](./skills/design/illustrator/en/INDEX.md)
 

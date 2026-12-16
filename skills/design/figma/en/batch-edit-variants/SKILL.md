@@ -1,7 +1,7 @@
 ---
 name: figma-batch-edit-variants
-title: "Batch rename and multi-edit matching variant layers"
-description: "Normalize inconsistent child names, synchronize icon sizing with multi-edit, and number exported frames without breaking matches."
+title: "Batch renaming and Multi-edit variants"
+description: "Normalize layer paths, edit matching layers across variants and number independent selections."
 app: figma
 app_name: "Figma"
 app_version: "2025+"
@@ -22,17 +22,20 @@ sources:
     url: "https://www.figma.cool/official-docs/Use-shortcuts-and-quick-actions"
 ---
 
-# Batch rename and multi-edit matching variant layers
+# Batch renaming and Multi-edit variants
 
-A button set has three states. Each state contains a 16 px icon frame under **Content**, but the icon frames have different names. Normalize just that level.
+**Rename selection** changes names in the selection. **Multi-edit variants** uses those names and the nesting structure to find corresponding layers.
 
-1. Expand the three variants in `Layers`. Hold **Cmd** (Windows **Ctrl**) and click the icon frames **Plus**, **Glyph** and **Icon 2**. Keep the variant roots out of the selection.
-2. Press **Cmd+R** (Windows **Ctrl+R**) or open Quick Actions **Cmd+K** (Windows **Ctrl+K**) and find `Rename selection`. Enter `Icon` in `Rename to`. Confirm three identical names in `Preview`, then click `Rename`.
+- Expand the component set in **Layers**. Hold **Cmd** (Windows **Ctrl**) to select the corresponding children without selecting their variant roots.
 
-![Three inconsistent child names become the same Content/Icon path](./assets/paths.svg)
+- Open **Rename selection** with **Cmd+R** (Windows **Ctrl+R**) or Quick Actions **Cmd+K** (Windows **Ctrl+K**). Enter one shared name in **Rename to**, check **Preview**, then click **Rename**.
 
-3. Select one renamed frame. Press **Q** or click `Multi-edit variants` at the top of the right sidebar. If a match is missing, check that the frame sits directly inside **Content** in every state.
-4. Set **W 20, H 20** together. Press **Q** to exit before adjusting the disabled state alone. Pressing **Enter** with multiple text layers selected would replace their copy together.
-5. To number separate export frames, select those frames and reopen `Rename`. In `Rename to` enter `Preview-`, click `Number ↑`, set `Start ascending from` to **1** and check the order. Use `Number ↓` to reverse it. Keep matching children unnumbered.
+![Matching child names under the same parent produce a common path](./assets/paths.svg)
 
-![Multi-edit changes all icon frames while export numbering applies only to outer frames](./assets/scope.svg)
+- **Multi-edit variants** — Select one child and press **Q**. If a match is missing, compare each ancestor name and the child’s depth within the variants.
+
+- Edit shared fields such as **W** and **H** once. Press **Q** again before editing a single variant. **Enter** on selected text layers edits their content together.
+
+- **Number ↑ / Number ↓** inserts a sequence in **Rename to**. Set **Start ascending from** and check the preview order. Keep corresponding child names identical.
+
+![Shared property changes and independent numbering have different selection scopes](./assets/scope.svg)

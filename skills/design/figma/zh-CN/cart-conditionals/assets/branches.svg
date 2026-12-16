@@ -1,21 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 362" font-family="Inter, Arial, PingFang SC, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title" lang="zh-CN">
-<title id="title">按当前数量分流</title>
+<title id="title">同一条件可限制赋值，也可选择跳转目标</title>
 <rect x="0" y="0" width="960" height="362" rx="18" fill="#101b2b" stroke="none" stroke-width="2" />
 <rect x="32" y="27" width="6" height="30" rx="3" fill="#55e6c3" stroke="none" stroke-width="2" />
-<text x="54" y="52" text-anchor="start" font-size="28" font-weight="700" fill="#f2f7ff">按当前数量分流</text>
+<text x="54" y="52" text-anchor="start" font-size="28" font-weight="700" fill="#f2f7ff">条件分支</text>
 <text x="928" y="50" text-anchor="end" font-size="20" font-weight="600" fill="#55e6c3">If   /   Else</text>
 <path d="M32 79L928 79" fill="none" stroke="#394e66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
 <rect x="32" y="100" width="434" height="234" rx="12" fill="#1d2c40" stroke="none" stroke-width="2" />
-<text x="249" y="136" text-anchor="middle" font-size="21" font-weight="600" fill="#f2f7ff">减号</text>
+<text x="249" y="136" text-anchor="middle" font-size="21" font-weight="600" fill="#f2f7ff">Set variable</text>
 <rect x="165" y="152" width="168" height="49" rx="10" fill="#152338" stroke="none" stroke-width="2" />
-<text x="249.0" y="183.64" text-anchor="middle" font-size="21" font-weight="600" fill="#76beff">qty &gt; 0</text>
+<text x="249.0" y="183.64" text-anchor="middle" font-size="21" font-weight="600" fill="#76beff">n &gt; 0</text>
 <path d="M249 201V222H144V251" fill="none" stroke="#55e6c3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
 <path d="M144 240L144 257" fill="none" stroke="#55e6c3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
 <path d="M144 257L138.0 247.8" fill="none" stroke="#55e6c3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
 <path d="M144 257L150.0 247.8" fill="none" stroke="#55e6c3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
 <text x="192" y="248" text-anchor="middle" font-size="18" font-weight="600" fill="#55e6c3">是</text>
 <rect x="51" y="266" width="186" height="48" rx="10" fill="#152338" stroke="none" stroke-width="2" />
-<text x="144.0" y="296.8" text-anchor="middle" font-size="20" font-weight="600" fill="#55e6c3">qty − 1</text>
+<text x="144.0" y="296.8" text-anchor="middle" font-size="20" font-weight="600" fill="#55e6c3">n − 1</text>
 <path d="M249 201V222H354V251" fill="none" stroke="#ffca77" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
 <path d="M354 240L354 257" fill="none" stroke="#ffca77" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
 <path d="M354 257L348.0 247.8" fill="none" stroke="#ffca77" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
@@ -24,21 +24,21 @@
 <rect x="261" y="266" width="186" height="48" rx="10" fill="#152338" stroke="none" stroke-width="2" />
 <text x="354.0" y="296.8" text-anchor="middle" font-size="20" font-weight="600" fill="#ffca77">保持不变</text>
 <rect x="494" y="100" width="434" height="234" rx="12" fill="#1d2c40" stroke="none" stroke-width="2" />
-<text x="711" y="136" text-anchor="middle" font-size="21" font-weight="600" fill="#f2f7ff">结算</text>
+<text x="711" y="136" text-anchor="middle" font-size="21" font-weight="600" fill="#f2f7ff">Navigate to</text>
 <rect x="627" y="152" width="168" height="49" rx="10" fill="#152338" stroke="none" stroke-width="2" />
-<text x="711.0" y="183.64" text-anchor="middle" font-size="21" font-weight="600" fill="#76beff">qty &gt; 0</text>
+<text x="711.0" y="183.64" text-anchor="middle" font-size="21" font-weight="600" fill="#76beff">n &gt; 0</text>
 <path d="M711 201V222H606V251" fill="none" stroke="#55e6c3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
 <path d="M606 240L606 257" fill="none" stroke="#55e6c3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
 <path d="M606 257L600.0 247.8" fill="none" stroke="#55e6c3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
 <path d="M606 257L612.0 247.8" fill="none" stroke="#55e6c3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
 <text x="654" y="248" text-anchor="middle" font-size="18" font-weight="600" fill="#55e6c3">是</text>
 <rect x="513" y="266" width="186" height="48" rx="10" fill="#152338" stroke="none" stroke-width="2" />
-<text x="606.0" y="296.8" text-anchor="middle" font-size="20" font-weight="600" fill="#55e6c3">确认订单</text>
+<text x="606.0" y="296.8" text-anchor="middle" font-size="20" font-weight="600" fill="#55e6c3">画框 A</text>
 <path d="M711 201V222H816V251" fill="none" stroke="#ffca77" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
 <path d="M816 240L816 257" fill="none" stroke="#ffca77" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
 <path d="M816 257L810.0 247.8" fill="none" stroke="#ffca77" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
 <path d="M816 257L822.0 247.8" fill="none" stroke="#ffca77" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
 <text x="864" y="248" text-anchor="middle" font-size="18" font-weight="600" fill="#ffca77">否</text>
 <rect x="723" y="266" width="186" height="48" rx="10" fill="#152338" stroke="none" stroke-width="2" />
-<text x="816.0" y="296.8" text-anchor="middle" font-size="20" font-weight="600" fill="#ffca77">空购物车</text>
+<text x="816.0" y="296.8" text-anchor="middle" font-size="20" font-weight="600" fill="#ffca77">画框 B</text>
 </svg>

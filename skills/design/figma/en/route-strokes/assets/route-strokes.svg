@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 344" font-family="Inter, Arial, PingFang SC, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title" lang="en">
+<title id="title">Three treatments for the same curve with a wider midpoint on the last</title>
+<rect x="0" y="0" width="960" height="344" rx="18" fill="#101b2b" stroke="none" stroke-width="2" />
+<rect x="32" y="27" width="6" height="30" rx="3" fill="#55e6c3" stroke="none" stroke-width="2" />
+<text x="54" y="52" text-anchor="start" font-size="28" font-weight="600" fill="#f2f7ff" >Dash caps and variable width</text>
+<text x="928" y="50" text-anchor="end" font-size="20" font-weight="600" fill="#55e6c3" >Stroke</text>
+<path d="M32 79H928" stroke="#394e66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="67" y="133" text-anchor="start" font-size="21" font-weight="600" fill="#78b5ff" >12 + 8   /   None</text>
+<text x="67" y="198" text-anchor="start" font-size="21" font-weight="600" fill="#c1a3ff" >1 + 12   /   Round</text>
+<text x="67" y="263" text-anchor="start" font-size="21" font-weight="600" fill="#55e6c3" >2 → 14 → 2</text>
+<path d="M344 135Q480 81 611 126T879 121" stroke="#78b5ff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="18 12" style="stroke-linecap:butt"/>
+<path d="M344 200Q480 146 611 191T879 186" stroke="#c1a3ff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-dasharray="1 19"/>
+<path d="M344 265Q480 202 611 244T879 251Q744 315 611 266T344 268Z" stroke="#55e6c3" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="#55e6c3" />
+<path d="M611 234V276" stroke="#f2f7ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<circle cx="611" cy="234" r="4" fill="#f2f7ff" stroke="none" stroke-width="2"/>
+<circle cx="611" cy="276" r="4" fill="#f2f7ff" stroke="none" stroke-width="2"/>
+<text x="614" y="314" text-anchor="middle" font-size="21" font-weight="600" fill="#b6cbe3" >Midpoint width   /   14 px</text>
+</svg>

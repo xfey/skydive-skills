@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 344" font-family="Inter, Arial, PingFang SC, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title" lang="en">
+<title id="title">Soft background detail under sharp lettering and a refractive rim</title>
+<rect x="0" y="0" width="960" height="344" rx="18" fill="#101b2b" stroke="none" stroke-width="2" />
+<rect x="32" y="27" width="6" height="30" rx="3" fill="#55e6c3" stroke="none" stroke-width="2" />
+<text x="54" y="52" text-anchor="start" font-size="28" font-weight="600" fill="#f2f7ff" >Frosted surfaces</text>
+<text x="928" y="50" text-anchor="end" font-size="20" font-weight="600" fill="#55e6c3" >Background blur   /   Glass</text>
+<path d="M32 79H928" stroke="#394e66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<defs><filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="13"/></filter></defs>
+<clipPath id="clip250"><rect x="108" y="131" width="284" height="111" rx="25"/></clipPath>
+<circle cx="154" cy="159" r="62" fill="#2961ba" stroke="none" stroke-width="2"/>
+<circle cx="340" cy="194" r="78" fill="#553d82" stroke="none" stroke-width="2"/>
+<circle cx="352" cy="212" r="42" fill="#2961ba" stroke="none" stroke-width="2"/>
+<g clip-path="url(#clip250)"><rect x="85" y="90" width="340" height="190" fill="#101b2b"/><g filter="url(#soft)">
+<circle cx="154" cy="159" r="62" fill="#2961ba" stroke="none" stroke-width="2"/>
+<circle cx="340" cy="194" r="78" fill="#553d82" stroke="none" stroke-width="2"/>
+<circle cx="352" cy="212" r="42" fill="#2961ba" stroke="none" stroke-width="2"/>
+</g></g>
+<rect x="108" y="131" width="284" height="111" rx="25" fill="#f2f7ff" stroke="#f2f7ff" stroke-width="2" fill-opacity=".16" stroke-opacity=".6"/>
+<text x="250" y="195" text-anchor="middle" font-size="24" font-weight="600" fill="#f2f7ff" >Foreground</text>
+<clipPath id="clip710"><rect x="568" y="131" width="284" height="111" rx="25"/></clipPath>
+<circle cx="614" cy="159" r="62" fill="#2961ba" stroke="none" stroke-width="2"/>
+<circle cx="800" cy="194" r="78" fill="#553d82" stroke="none" stroke-width="2"/>
+<circle cx="812" cy="212" r="42" fill="#2961ba" stroke="none" stroke-width="2"/>
+<g clip-path="url(#clip710)"><rect x="545" y="90" width="340" height="190" fill="#101b2b"/><g filter="url(#soft)">
+<circle cx="614" cy="159" r="62" fill="#2961ba" stroke="none" stroke-width="2"/>
+<circle cx="800" cy="194" r="78" fill="#553d82" stroke="none" stroke-width="2"/>
+<circle cx="812" cy="212" r="42" fill="#2961ba" stroke="none" stroke-width="2"/>
+</g></g>
+<rect x="568" y="131" width="284" height="111" rx="25" fill="#f2f7ff" stroke="#f2f7ff" stroke-width="2" fill-opacity=".16" stroke-opacity=".6"/>
+<rect x="573" y="136" width="274" height="101" rx="22" fill="none" stroke="#78b5ff" stroke-width="2" />
+<path d="M609 140h186" stroke="#f2f7ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M609 233h186" stroke="#c1a3ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="710" y="195" text-anchor="middle" font-size="24" font-weight="600" fill="#f2f7ff" >Foreground</text>
+<text x="250" y="314" text-anchor="middle" font-size="21" font-weight="600" fill="#b6cbe3" >Uniform   /   24</text>
+<text x="710" y="314" text-anchor="middle" font-size="21" font-weight="600" fill="#55e6c3" >Glass   /   66°</text>
+</svg>

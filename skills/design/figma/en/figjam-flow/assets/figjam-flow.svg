@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 344" font-family="Inter, Arial, PingFang SC, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title" lang="en">
+<title id="title">A decision node branches to two paths that share an endpoint</title>
+<rect x="0" y="0" width="960" height="344" rx="18" fill="#101b2b" stroke="none" stroke-width="2" />
+<rect x="32" y="27" width="6" height="30" rx="3" fill="#55e6c3" stroke="none" stroke-width="2" />
+<text x="54" y="52" text-anchor="start" font-size="28" font-weight="600" fill="#f2f7ff" >Route a decision branch</text>
+<text x="928" y="50" text-anchor="end" font-size="20" font-weight="600" fill="#55e6c3" >FigJam   /   Mermaid</text>
+<path d="M32 79H928" stroke="#394e66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<rect x="48.0" y="136.0" width="180" height="64" rx="10" fill="#1d2c40" stroke="none" stroke-width="2" />
+<text x="138" y="175" text-anchor="middle" font-size="21" font-weight="600" fill="#f2f7ff" >Start</text>
+<path d="M236 168H280m-9 -7l9 7l-9 7" stroke="#55e6c3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M296 168L443 96L590 168L443 240Z" stroke="#c1a3ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="#553d82" />
+<text x="443" y="176" text-anchor="middle" font-size="22" font-weight="600" fill="#f2f7ff" >Condition</text>
+<path d="M599 168H719m-9 -7l9 7l-9 7" stroke="#55e6c3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="660" y="150" text-anchor="middle" font-size="19" font-weight="600" fill="#55e6c3" >Yes</text>
+<rect x="732.0" y="136.0" width="180" height="64" rx="10" fill="#155959" stroke="none" stroke-width="2" />
+<text x="822" y="175" text-anchor="middle" font-size="21" font-weight="600" fill="#f2f7ff" >End</text>
+<path d="M443 241V286H596l-9-7m9 7l-9 7" stroke="#78b5ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="510" y="273" text-anchor="middle" font-size="19" font-weight="600" fill="#78b5ff" >No</text>
+<rect x="609.0" y="257.0" width="174" height="58" rx="10" fill="#2961ba" stroke="none" stroke-width="2" />
+<text x="696" y="293" text-anchor="middle" font-size="21" font-weight="600" fill="#f2f7ff" >Action</text>
+<path d="M785 286H822V210l-7 9m7-9l7 9" stroke="#55e6c3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="872" y="259" text-anchor="middle" font-size="18" font-weight="600" fill="#55e6c3" >Next</text>
+</svg>

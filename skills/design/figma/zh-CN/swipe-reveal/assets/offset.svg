@@ -1,24 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" font-family="Inter, Arial, PingFang SC, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title" lang="zh-CN">
-<title id="title">左滑露出归档操作</title>
+<title id="title">视口保持固定，前景层改变 X 并被边界裁剪</title>
 <rect x="0" y="0" width="960" height="360" rx="18" fill="#101b2b" stroke="none" stroke-width="2" />
 <rect x="32" y="27" width="6" height="30" rx="3" fill="#55e6c3" stroke="none" stroke-width="2" />
-<text x="54" y="52" text-anchor="start" font-size="28" font-weight="700" fill="#f2f7ff">左滑露出归档操作</text>
+<text x="54" y="52" text-anchor="start" font-size="28" font-weight="700" fill="#f2f7ff">拖拽位移与裁剪</text>
 <text x="928" y="50" text-anchor="end" font-size="20" font-weight="600" fill="#55e6c3">Clip content</text>
 <path d="M32 79L928 79" fill="none" stroke="#394e66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-<text x="37" y="125" text-anchor="start" font-size="21" font-weight="600" fill="#b6cbe3">收起</text>
+<text x="37" y="125" text-anchor="start" font-size="21" font-weight="600" fill="#b6cbe3">起点</text>
 <rect x="32" y="153" width="432" height="86" rx="7" fill="#21695e" stroke="none" stroke-width="2" />
 <rect x="32" y="153" width="432.0" height="86" rx="5" fill="#1d2c40" stroke="none" stroke-width="2" />
 <circle cx="77" cy="195" r="27" fill="#355778" stroke="none" stroke-width="2"/>
-<circle cx="77" cy="188.25" r="8.37" fill="#76beff" stroke="none" stroke-width="2"/>
-<path d="M61.34 208.77q15.659999999999998 -18.63 31.319999999999997 0" fill="none" stroke="#76beff" stroke-width="6.4799999999999995" stroke-linecap="round" stroke-linejoin="round" />
 <circle cx="98.6" cy="216.6" r="6.21" fill="#55e6c3" stroke="#1d2c40" stroke-width="3"/>
 <rect x="123" y="175" width="178" height="10" rx="5.0" fill="#b6cbe3" stroke="none" stroke-width="2" />
 <rect x="123" y="203" width="300" height="10" rx="5.0" fill="#b6cbe3" stroke="none" stroke-width="2" />
 <rect x="32" y="153" width="432" height="86" rx="7" fill="none" stroke="#394e66" stroke-width="2" />
 <text x="248" y="287" text-anchor="middle" font-size="21" font-weight="600" fill="#f2f7ff">Front   /   X 0</text>
-<text x="501" y="125" text-anchor="start" font-size="21" font-weight="600" fill="#b6cbe3">展开</text>
+<text x="501" y="125" text-anchor="start" font-size="21" font-weight="600" fill="#b6cbe3">终点</text>
 <rect x="496" y="153" width="432" height="86" rx="7" fill="#21695e" stroke="none" stroke-width="2" />
-<text x="885" y="202" text-anchor="middle" font-size="17" font-weight="600" fill="#f2f7ff">归档</text>
+<text x="885" y="202" text-anchor="middle" font-size="17" font-weight="600" fill="#f2f7ff">后层</text>
 <rect x="496" y="153" width="345.6" height="86" rx="5" fill="#1d2c40" stroke="none" stroke-width="2" />
 <rect x="501" y="175" width="178" height="10" rx="5.0" fill="#b6cbe3" stroke="none" stroke-width="2" />
 <rect x="501" y="203" width="300" height="10" rx="5.0" fill="#b6cbe3" stroke="none" stroke-width="2" />

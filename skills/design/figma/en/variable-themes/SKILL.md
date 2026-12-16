@@ -1,7 +1,7 @@
 ---
 name: figma-variable-themes
-title: "Light and dark themes with variable aliases"
-description: "Map semantic design tokens to palette colors and switch a frame between Light and Dark while its children inherit the mode."
+title: "Color variable aliases and mode inheritance"
+description: "Reference base colors from semantic variables and resolve explicit and inherited modes through the layer hierarchy."
 app: figma
 app_name: "Figma"
 app_version: "2025+"
@@ -18,18 +18,20 @@ sources:
     url: "https://help.figma.com/hc/en-us/articles/15343107263511-Apply-variables-to-designs"
 ---
 
-# Light and dark themes with variable aliases
+# Color variable aliases and mode inheritance
 
-Keep raw colors in one collection and theme decisions in another. Multiple modes require a plan that supports them, such as Professional or Education.
+Aliases link values across variables. A mode selects a column within a collection. Multiple columns require a plan with multiple modes.
 
-1. Open `Variables` in the left navigation. Choose `+ Create variable > Color`. Use `More options > Rename collection` to name the first collection **Palette**. Add **paper #FFFFFF**, **ink #101828**, **blue #175CD3** and **sky #84CAFF**.
-2. Choose `More options > Create collection` and name it **Theme**. Create color variables **surface**, **text** and **link**. Rename the first value column **Light**. Click `New variable mode` beside the headers and name it **Dark**.
-3. Right-click each Theme value, choose `Create alias` and pick its Palette variable under `Libraries`. For **surface / text / link** use **paper / ink / blue** in Light and **ink / paper / sky** in Dark. Changing **ink** now updates both text in Light mode and surfaces in Dark mode.
+- **Variables → + Create variable → Color** stores a base color. Under **More options → Create collection**, create a separate collection for semantic roles such as surface and text.
 
-![Light and Dark aliases for surface, text and link](./assets/aliases.svg)
+- **New variable mode** adds a column initialized from the first mode. Name the columns, for example **Light** and **Dark**. The leftmost column supplies the default.
 
-4. Select the card, then use `Fill > Apply styles and variables` to bind **surface** from **Theme**. Repeat for the title and link with **text** and **link**. Choose the square variable swatches. For repeated cards, Quick Actions **Cmd+K** (Windows **Ctrl+K**) → `Select matching layers` lets you bind matching titles together.
-5. Duplicate the card with **Cmd+D** (Windows **Ctrl+D**). Select the copy and choose `Appearance > Apply variable mode > Theme > Dark`. Keep the original on **Light**.
-6. If a nested title stays dark, select it and set `Apply variable mode > Theme > Auto` to inherit the frame mode. A literal hex fill also needs a variable binding.
+- Right-click a semantic value and choose **Create alias**. Pick a base color from **Libraries** for each mode. Editing a base value updates all aliases referencing it.
 
-![One set of bindings shown on two cards with inherited modes](./assets/inheritance.svg)
+![Two modes resolve the same semantic roles to different base colors](./assets/aliases.svg)
+
+- **Fill → Apply styles and variables** binds a semantic color. Choose the square variable swatch. Use Quick Actions **Cmd+K** (Windows **Ctrl+K**) → **Select matching layers** to bind repeated layers together.
+
+- **Appearance → Apply variable mode** sets a collection’s mode on a frame. **Auto** inherits the nearest explicit ancestor mode, then the page mode or collection default. A child override applies to its descendants.
+
+![Identical bindings resolve differently through the parent’s mode](./assets/inheritance.svg)

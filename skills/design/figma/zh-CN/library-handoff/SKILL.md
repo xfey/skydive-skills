@@ -1,7 +1,7 @@
 ---
 name: figma-library-handoff
-title: "发布文字样式更新并用开发模式交付"
-description: "在团队库发布排版调整，在业务文件中单独接受该样式更新，再标记页面可供开发。"
+title: "团队库发布与选择性更新"
+description: "发布样式变更，在引用文件启用团队库，按资源接受更新并查看生效属性。"
 app: figma
 app_name: "Figma"
 app_version: "2025+"
@@ -26,17 +26,20 @@ sources:
     url: "https://www.woshipm.com/ucd/5564773.html"
 ---
 
-# 发布文字样式更新并用开发模式交付
+# 团队库发布与选择性更新
 
-在支持发布团队库的方案下，分别使用组件库文件和业务文件。用 Dev Mode 检查属性需要 Full 或 Dev 席位。
+发布后，引用文件可以分别选择接受哪些更新。发布团队库需要相应方案权限。
 
-1. 在库文件中选中字号 **16 px**、行高 **24 px** 的正文。打开 `Typography` 里的样式选择器，点 **+**，命名为 `Body/Regular`，点 `Create style`。
-2. 打开 `Assets > Libraries > This file > Publish`，选中文字样式，填写发布说明并点 `Publish`。在业务文件中打开 `Assets > Libraries`，选中该库，点 `Add to file`。在 Typography 的样式选择器中应用 `Body/Regular`。
-3. 回到库文件，在样式选择器中悬停于该样式，点编辑图标，把行高改为 **26 px**。再次发布，说明填 `Body/Regular 16/24 → 16/26`。
+- 打开 **Typography** 旁的样式选择器，点 **+** 命名并选 **Create style**。修改已有样式用编辑图标。
 
-![库文件发布与业务文件接受更新分两步进行](./assets/release.svg)
+- 在 **Assets → Libraries → This file → Publish** 查看待发布变更。选择资源、填写发布说明并点 **Publish**。源定义修改后需再次发布。
 
-4. 在业务文件点 `Review library updates > Updates`，只点 **Body/Regular** 旁的 `Update`。该样式会跨页面更新，三行自动高度的正文会增高 **6 px**。
-5. 选中更新后的页面画框。按 **Cmd+K**（Windows **Ctrl+K**）在快捷操作里选 `Mark as ready for dev` 标记可开发。按 **Shift+D**（Windows **Shift+D**）进入开发模式。选中正文，在 `Inspect` 面板从 `Code` 切换至 `List` 查看字号和行高。
+- 在引用文件打开 **Assets → Libraries**，点目标库的 **Add to file**，再从对应属性的样式选择器应用已发布样式。
 
-![正文增高六像素，开发模式的属性列表显示更新后的字号与行高](./assets/inspect.svg)
+![源文件发布，引用文件接受更新](./assets/release.svg)
+
+- **Review library updates → Updates** 列出待更新资源。开启 **Show updates for all pages** 查看全部页面。**Update** 对整个文件更新一项，**Update all** 接受列表全部更新。
+
+- 使用 Full 或 Dev 席位时按 **Shift+D**。选中引用层，将 **Inspect** 切到 **List**，查看实际行高等属性。编辑者可在设计模式下用快捷操作 **Cmd+K**（Windows **Ctrl+K**） → **Mark as ready for dev** 标记已更新的画框。
+
+![自动高度文字的总高度随行高更新](./assets/inspect.svg)

@@ -1,7 +1,7 @@
 ---
 name: figma-interactive-switch
-title: "Interactive switch components that retain state"
-description: "Connect two switch variants with Change to and control whether the selection persists between prototype screens."
+title: "Interactive variants, Change to and state retention"
+description: "Connect variants inside a component set and control when navigation preserves or resets instance state."
 app: figma
 app_name: "Figma"
 app_version: "2025+"
@@ -20,17 +20,20 @@ sources:
     url: "https://help.figma.com/hc/en-us/articles/14397859494295-State-management-for-prototypes"
 ---
 
-# Interactive switch components that retain state
+# Interactive variants, Change to and state retention
 
-Put the interaction on the main variants. Every instance then has its own clickable switch, including instances on a settings screen.
+Variant interactions belong to the main component set. Each placed instance responds independently during playback.
 
-1. In a regular **44 × 24** frame named **Switch**, place a **20 × 20** circle named **Thumb** at **X 2, Y 2**. Round the frame corners to **12**. Press **Option+Cmd+K** (Windows **Ctrl+Alt+K**) to create the component. Quick Actions **Cmd+K** (Windows **Ctrl+K**) also finds `Create component`.
-2. Click `Add variant`. Rename `Property 1` to **State** and set the values to **Off** and **On**. In On, recolor the track and move Thumb to **X 22**. Keep both Thumb layers at the same depth.
+- **Create component** with **Option+Cmd+K** (Windows **Ctrl+Alt+K**) or Quick Actions **Cmd+K** (Windows **Ctrl+K**). Click **Add variant**, rename **Property 1** to **State** and assign distinct values.
 
-![Switch geometry leaves a two-pixel inset at both ends](./assets/geometry.svg)
+- **Smart animate** matches nested names and paths. Change position or fill in the target variant without renaming its children.
 
-3. In `Prototype` drag the **Off** variant’s connection handle to **On**. Set `On click > Change to`, **Smart animate**, **Ease out**, **150 ms**. Wire **On** back to **Off** with the same settings.
-4. Drag an instance from `Assets` into a screen. Duplicate the screen with **Cmd+D** (Windows **Ctrl+D**). Connect a separate Next button using `On click > Navigate to` and choose the duplicate.
-5. Click `Present`, turn the switch on and advance. Matching instance names and parent paths carry the state forward. For a fresh form, enable `Reset component state` on the navigation interaction to restore the destination’s canvas defaults.
+![Two variant states use the same layer at different X positions](./assets/geometry.svg)
 
-![Bidirectional switch connections and the two outcomes of screen navigation](./assets/connections.svg)
+- **Prototype → On click → Change to** targets another variant in the same set. Add a reverse connection for a two-way interaction. Choose **Instant** or set easing and duration for **Smart animate**.
+
+- **Navigate to** can carry state across frames. Use instances of the same component with matching names and parent paths. Check the match by hovering in **Prototype**.
+
+- **Reset component state** on the navigation interaction restores the destination’s authored state. Turn it off to allow matching instances to share state.
+
+![Change to controls local state while navigation sets the reset policy](./assets/connections.svg)

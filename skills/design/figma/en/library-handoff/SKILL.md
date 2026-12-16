@@ -1,7 +1,7 @@
 ---
 name: figma-library-handoff
-title: "Publish a text style update and hand off in Dev Mode"
-description: "Release a typography change, accept just that asset in a product file, and mark the updated screen ready for development."
+title: "Library publishing and selective asset updates"
+description: "Publish style changes, enable a library in another file and inspect the values accepted by that file."
 app: figma
 app_name: "Figma"
 app_version: "2025+"
@@ -26,17 +26,20 @@ sources:
     url: "https://www.woshipm.com/ucd/5564773.html"
 ---
 
-# Publish a text style update and hand off in Dev Mode
+# Library publishing and selective asset updates
 
-Use a team library file and a product file on a plan with library publishing. Dev Mode inspection requires a Full or Dev seat.
+Publishing makes a revision available to subscribed files. Each file chooses which updates to accept. Library publishing requires a supported plan.
 
-1. In the library file select **16 px** body text with **24 px** line height. Open the style picker in `Typography`, click **+**, name it `Body/Regular` and click `Create style`.
-2. Open `Assets > Libraries > This file > Publish`. Select the text style, add a release note and click `Publish`. In the product file open `Assets > Libraries`, choose the library and click `Add to file`. Apply `Body/Regular` through the Typography style picker.
-3. Back in the library file, hover over the style in the picker and click its edit icon. Set line height to **26 px**. Publish again with the note `Body/Regular 16/24 → 16/26`.
+- **Create style** — Open the style picker beside **Typography**, click **+**, name the style and select **Create style**. Use the edit icon to revise an existing definition.
 
-![Library release and product file adoption happen in separate files](./assets/release.svg)
+- **Assets → Libraries → This file → Publish** lists pending changes. Select assets, add release notes and click **Publish**. Repeat after changing a source definition.
 
-4. In the product file click `Review library updates > Updates`. Click `Update` beside **Body/Regular**. This applies the style change across pages. A three-line auto-height paragraph gains **6 px**.
-5. Select the updated screen frame. Open Quick Actions **Cmd+K** (Windows **Ctrl+K**) and choose `Mark as ready for dev`. Press **Shift+D** (Windows **Shift+D**) for Dev Mode. Select the paragraph and switch `Inspect` from `Code` to `List` to read the font size and line height.
+- In the consuming file, open **Assets → Libraries** and click **Add to file** beside the library. Apply a published style from the matching property picker.
 
-![The updated paragraph grows six pixels and Inspect lists its new metrics](./assets/inspect.svg)
+![Publication and acceptance occur in separate files](./assets/release.svg)
+
+- **Review library updates → Updates** shows pending assets. Turn on **Show updates for all pages** to widen the list. **Update** accepts one asset across the file, **Update all** accepts all listed assets.
+
+- With a Full or Dev seat, press **Shift+D**. Select a linked layer and switch **Inspect** to **List** to read resolved properties such as line height. Editors can mark the updated frame in Design with Quick Actions **Cmd+K** (Windows **Ctrl+K**) → **Mark as ready for dev**.
+
+![An updated line height changes the total height of auto-height text](./assets/inspect.svg)

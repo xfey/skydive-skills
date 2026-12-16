@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 344" font-family="Inter, Arial, PingFang SC, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title" lang="zh-CN">
+<title id="title">透明度渐变控制组内内容，组外图层保持原不透明度</title>
+<rect x="0" y="0" width="960" height="344" rx="18" fill="#101b2b" stroke="none" stroke-width="2" />
+<rect x="32" y="27" width="6" height="30" rx="3" fill="#55e6c3" stroke="none" stroke-width="2" />
+<text x="54" y="52" text-anchor="start" font-size="28" font-weight="600" fill="#f2f7ff" >透明度控制渐隐</text>
+<text x="928" y="50" text-anchor="end" font-size="20" font-weight="600" fill="#55e6c3" >Mask   /   Alpha</text>
+<path d="M32 79H928" stroke="#394e66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<defs><linearGradient id="fade"><stop stop-color="#101b2b"/><stop offset=".65" stop-color="#101b2b" stop-opacity="0"/></linearGradient></defs>
+<rect x="68" y="105" width="326" height="76" rx="8" fill="#2961ba" stroke="none" stroke-width="2" />
+<circle cx="305.98" cy="127.03999999999999" r="9" fill="#ffcf7e" stroke="none" stroke-width="2"/>
+<path d="M71 177l97.8 -44.08l78.24 25.840000000000003l48.9 -14.44L391 177Z" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" fill="#155959" />
+<rect x="68" y="196" width="326" height="76" rx="10" fill="#55e6c3" stroke="none" stroke-width="2" />
+<rect x="68" y="196" width="326" height="76" rx="0" fill="url(#fade)" stroke="none" stroke-width="2" />
+<text x="103" y="241" text-anchor="middle" font-size="20" font-weight="600" fill="#f2f7ff" >0%</text>
+<text x="343" y="241" text-anchor="middle" font-size="20" font-weight="600" fill="#101b2b" >100%</text>
+<path d="M430 188H497m-9 -7l9 7l-9 7" stroke="#55e6c3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<rect x="531" y="105" width="371" height="167" rx="8" fill="#2961ba" stroke="none" stroke-width="2" />
+<circle cx="801.8299999999999" cy="153.43" r="21" fill="#ffcf7e" stroke="none" stroke-width="2"/>
+<path d="M534 268l111.3 -96.86l89.03999999999999 56.78l55.65 -31.73L899 268Z" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" fill="#155959" />
+<rect x="531" y="105" width="371" height="167" rx="0" fill="url(#fade)" stroke="none" stroke-width="2" />
+<text x="556" y="201" text-anchor="start" font-size="26" font-weight="600" fill="#f2f7ff" >文字层</text>
+<text x="250" y="314" text-anchor="middle" font-size="21" font-weight="600" fill="#b6cbe3" >上层图片，下层蒙版</text>
+<text x="710" y="314" text-anchor="middle" font-size="21" font-weight="600" fill="#55e6c3" >文字层位于蒙版组外</text>
+</svg>

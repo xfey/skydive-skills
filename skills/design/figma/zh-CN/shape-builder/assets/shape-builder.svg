@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 344" font-family="Inter, Arial, PingFang SC, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title" lang="zh-CN">
+<title id="title">单击提取交集，按修饰键点击减去，拖过区域合并</title>
+<rect x="0" y="0" width="960" height="344" rx="18" fill="#101b2b" stroke="none" stroke-width="2" />
+<rect x="32" y="27" width="6" height="30" rx="3" fill="#55e6c3" stroke="none" stroke-width="2" />
+<text x="54" y="52" text-anchor="start" font-size="28" font-weight="600" fill="#f2f7ff" >按相交区域构形</text>
+<text x="928" y="50" text-anchor="end" font-size="20" font-weight="600" fill="#55e6c3" >Shape builder</text>
+<path d="M32 79H928" stroke="#394e66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<circle cx="138" cy="184" r="84" fill="none" stroke="#394e66" stroke-width="2"/>
+<circle cx="222" cy="184" r="84" fill="none" stroke="#394e66" stroke-width="2"/>
+<circle cx="438" cy="184" r="84" fill="none" stroke="#394e66" stroke-width="2"/>
+<circle cx="522" cy="184" r="84" fill="none" stroke="#394e66" stroke-width="2"/>
+<circle cx="738" cy="184" r="84" fill="none" stroke="#394e66" stroke-width="2"/>
+<circle cx="822" cy="184" r="84" fill="none" stroke="#394e66" stroke-width="2"/>
+<path d="M180 111.25a84 84 0 0 1 0 145.5a84 84 0 0 1 0-145.5Z" stroke="#55e6c3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="#155959" />
+<path d="M480 111.25a84 84 0 1 0 0 145.5a84 84 0 0 1 0-145.5Z" stroke="#c1a3ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="#553d82" />
+<path d="M780 111.25a84 84 0 1 0 0 145.5a84 84 0 1 0 0-145.5Z" stroke="#78b5ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="#2961ba" />
+<text x="180" y="314" text-anchor="middle" font-size="21" font-weight="600" fill="#55e6c3" >提取交集</text>
+<text x="480" y="314" text-anchor="middle" font-size="21" font-weight="600" fill="#c1a3ff" >减去交集</text>
+<text x="780" y="314" text-anchor="middle" font-size="21" font-weight="600" fill="#78b5ff" >合并区域</text>
+</svg>

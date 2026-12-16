@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 344" font-family="Inter, Arial, PingFang SC, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title" lang="zh-CN">
+<title id="title">减少节点后应用正向偏移与圆角连接</title>
+<rect x="0" y="0" width="960" height="344" rx="18" fill="#101b2b" stroke="none" stroke-width="2" />
+<rect x="32" y="27" width="6" height="30" rx="3" fill="#55e6c3" stroke="none" stroke-width="2" />
+<text x="54" y="52" text-anchor="start" font-size="28" font-weight="600" fill="#f2f7ff" >简化节点与偏移路径</text>
+<text x="928" y="50" text-anchor="end" font-size="20" font-weight="600" fill="#55e6c3" >Offset   +8 px</text>
+<path d="M32 79H928" stroke="#394e66" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<g transform="translate(180 190)">
+<path d="M-102 18L-60 -32L-23 -77L0 -51L18 -29L54 -58L99 1L83 20L55 60L0 71L-66 57Z" stroke="#78b5ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="#2961ba" />
+<circle cx="-102" cy="18" r="5" fill="#55e6c3" stroke="#101b2b" stroke-width="2"/>
+<circle cx="-60" cy="-32" r="5" fill="#55e6c3" stroke="#101b2b" stroke-width="2"/>
+<circle cx="-23" cy="-77" r="5" fill="#55e6c3" stroke="#101b2b" stroke-width="2"/>
+<circle cx="0" cy="-51" r="5" fill="#55e6c3" stroke="#101b2b" stroke-width="2"/>
+<circle cx="18" cy="-29" r="5" fill="#55e6c3" stroke="#101b2b" stroke-width="2"/>
+<circle cx="54" cy="-58" r="5" fill="#55e6c3" stroke="#101b2b" stroke-width="2"/>
+<circle cx="99" cy="1" r="5" fill="#55e6c3" stroke="#101b2b" stroke-width="2"/>
+<circle cx="83" cy="20" r="5" fill="#55e6c3" stroke="#101b2b" stroke-width="2"/>
+<circle cx="55" cy="60" r="5" fill="#55e6c3" stroke="#101b2b" stroke-width="2"/>
+<circle cx="0" cy="71" r="5" fill="#55e6c3" stroke="#101b2b" stroke-width="2"/>
+<circle cx="-66" cy="57" r="5" fill="#55e6c3" stroke="#101b2b" stroke-width="2"/>
+</g>
+<g transform="translate(480 190)">
+<path d="M-102 18L-23 -77L18 -29L54 -58L99 1L55 60L0 71L-66 57Z" stroke="#78b5ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="#2961ba" />
+<circle cx="-102" cy="18" r="5" fill="#55e6c3" stroke="#101b2b" stroke-width="2"/>
+<circle cx="-23" cy="-77" r="5" fill="#55e6c3" stroke="#101b2b" stroke-width="2"/>
+<circle cx="18" cy="-29" r="5" fill="#55e6c3" stroke="#101b2b" stroke-width="2"/>
+<circle cx="54" cy="-58" r="5" fill="#55e6c3" stroke="#101b2b" stroke-width="2"/>
+<circle cx="99" cy="1" r="5" fill="#55e6c3" stroke="#101b2b" stroke-width="2"/>
+<circle cx="55" cy="60" r="5" fill="#55e6c3" stroke="#101b2b" stroke-width="2"/>
+<circle cx="0" cy="71" r="5" fill="#55e6c3" stroke="#101b2b" stroke-width="2"/>
+<circle cx="-66" cy="57" r="5" fill="#55e6c3" stroke="#101b2b" stroke-width="2"/>
+</g>
+<g transform="translate(780 190)">
+<path d="M-102 18L-23 -77L18 -29L54 -58L99 1L55 60L0 71L-66 57Z" stroke="#f2f7ff" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" fill="#2961ba" />
+<path d="M-102 18L-23 -77L18 -29L54 -58L99 1L55 60L0 71L-66 57Z" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" fill="#2961ba" />
+</g>
+<path d="M312 187H347m-9 -7l9 7l-9 7" stroke="#55e6c3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<path d="M612 187H647m-9 -7l9 7l-9 7" stroke="#55e6c3" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+<text x="180" y="314" text-anchor="middle" font-size="21" font-weight="600" fill="#55e6c3" >原路径</text>
+<text x="480" y="314" text-anchor="middle" font-size="21" font-weight="600" fill="#c1a3ff" >简化节点</text>
+<text x="780" y="314" text-anchor="middle" font-size="21" font-weight="600" fill="#78b5ff" >圆角连接</text>
+</svg>

@@ -1,14 +1,14 @@
 ---
 name: figma-cart-conditionals
-title: "A cart stepper with variables and conditional checkout"
-description: "Bind a number to two text layers, prevent negative quantities, and branch checkout on the live count."
+title: "Prototype variables, Set variable and If/Else expressions"
+description: "Bind a variable to multiple layers, calculate new values and route actions through Conditional branches."
 app: figma
 app_name: "Figma"
 app_version: "2025+"
 category: design
 lang: en
 os: [macos, windows]
-tags: [prototype variables, Set variable, Conditional, expressions, cart]
+tags: [prototype variables, Set variable, Conditional, expressions, If Else]
 sources:
   - title: "Use variables in prototypes"
     url: "https://help.figma.com/hc/en-us/articles/14506587589399-Use-variables-in-prototypes"
@@ -20,17 +20,20 @@ sources:
     url: "https://help.figma.com/hc/en-us/articles/15253220891799-Multiple-actions-and-conditionals"
 ---
 
-# A cart stepper with variables and conditional checkout
+# Prototype variables, Set variable and If/Else expressions
 
-Use one number for the item row and cart badge. Prototype variables and conditionals require a supported plan such as Professional or Education.
+A binding reads a variable’s current value. A prototype action can change that value during playback on plans supporting advanced prototyping.
 
-1. Open `Variables > + Create variable > Number`. Name it **qty** and set its value to **0**. Select the quantity text and use `Text > Apply variable > qty`. Repeat on the badge. Both display the same number.
-2. For a separate plus sign and background, select both and run `Frame selection` in Quick Actions **Cmd+K** (Windows **Ctrl+K**). Select the whole plus control and click `Prototype > Interactions > +`. Set `On click > Set variable`, **Target** to **qty**, **Value** to `qty + 1`. Pick the variable from suggestions when building the expression.
+- **Variables → + Create variable → Number** creates a numeric target. Set its initial value. Use **Text → Apply variable** on each text layer that should display it.
 
-![A single number feeds the item quantity and cart badge](./assets/binding.svg)
+- **Prototype → Interactions → +** adds a trigger to the selection. To make several layers one hotspot, first run **Frame selection** from Quick Actions **Cmd+K** (Windows **Ctrl+K**).
 
-3. On minus, use `On click > Conditional`. In **If** enter `qty > 0` and add `Set variable` with **Target qty** and **Value** `qty - 1` inside that branch. Leave **Else** empty. An action outside the branch runs even at zero.
-4. Create two destination frames, **Review** and **Empty**. On the checkout button add `On click > Conditional`. For `qty > 0` choose `Navigate to > Review`. In **Else** choose `Navigate to > Empty`.
-5. Select the cart and press **Option+Cmd+Return** (Windows **Ctrl+Alt+Enter**) to present. Click **−, +, +, −** from zero. Both displays should read **0, 1, 2, 1** in sequence.
+- **On click → Set variable** writes to **Target**. In **Value**, pick the variable from suggestions and enter an expression such as `n + 1`. Match the result type to the target.
 
-![The minus and checkout buttons evaluate the same condition with different outcomes](./assets/branches.svg)
+![One numeric assignment updates both text bindings](./assets/binding.svg)
+
+- **Conditional → If** evaluates a Boolean expression. For a zero lower bound, put **Set variable** with `n - 1` inside `n > 0`. An empty **Else** leaves the value unchanged.
+
+- **If / Else** can each contain **Navigate to** with a different destination. Actions outside the condition are independent of its result. Use **Option+Cmd+Return** (Windows **Ctrl+Alt+Enter**) to test in **Present**.
+
+![The same predicate can guard an assignment or select a destination](./assets/branches.svg)
