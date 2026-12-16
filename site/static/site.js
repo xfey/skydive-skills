@@ -1,19 +1,10 @@
 const html = document.documentElement;
-const isReader = html.hasAttribute("data-reader");
 
-function setLanguage(lang) {
-  html.lang = lang;
+function saveLanguage(lang) {
   try {
     localStorage.setItem("skydive.language", lang);
   } catch { /* Browsing without storage still works. */ }
 }
-
-// Apply the preference before first paint. A reader's URL always wins.
-let preferred = navigator.language.startsWith("zh") ? "zh-CN" : "en";
-try {
-  preferred = localStorage.getItem("skydive.language") || preferred;
-} catch {}
-setLanguage(isReader ? html.lang : preferred === "zh-CN" ? "zh-CN" : "en");
 
 const find = selector => document.querySelector(selector);
 const all = selector => [...document.querySelectorAll(selector)];
@@ -23,7 +14,6 @@ const normalize = value => value.normalize("NFKC").trim().toLowerCase().replace(
 function setupSearch(input) {
   const grid = find(".apps");
   const apps = all(".app");
-  const features = all(".feature");
   const filters = all("[data-filter]");
   // Index translations together, then show only the active language.
   const topics = all(".topic").map(element => ({
@@ -56,20 +46,12 @@ function setupSearch(input) {
       find("#browse").hidden = !!query;
       find("#results").hidden = !query;
       find("#matches").hidden = !query;
-      features.forEach(card => card.hidden = !inCategory(card));
-      if (features.length) find("#featured").hidden = !!query || features.every(card => card.hidden);
     }
   }
 
-  function localizeInput() {
-    input.placeholder = localized(input.dataset.en, input.dataset.zh);
-    input.setAttribute("aria-label", input.placeholder);
-  }
-
   find("button.language").onclick = () => {
-    setLanguage(localized("zh-CN", "en"));
-    localizeInput();
-    update();
+    html.lang = localized("zh-CN", "en");
+    saveLanguage(html.lang);
   };
   filters.forEach(button => button.onclick = () => {
     category = button.dataset.filter;
@@ -85,14 +67,10 @@ function setupSearch(input) {
   });
   input.addEventListener("input", update);
   // The browser may restore the search text when navigating back from a reader.
-  window.addEventListener("pageshow", () => {
-    try {
-      html.lang = localStorage.getItem("skydive.language") || html.lang;
-    } catch {}
-    localizeInput();
+  window.addEventListener("pageshow", event => {
+    if (event.persisted) html.lang = preferredLanguage();
     update();
   });
-  localizeInput();
   update();
 }
 
@@ -131,8 +109,7 @@ async function copy(button) {
   toastTimer = setTimeout(() => toast.textContent = "", 2400);
 }
 
-document.addEventListener("DOMContentLoaded", () => {
-  if (find(".searchbox")) setupSearch(find(".searchbox input"));
-  if (find("dialog")) setupZoom(find("dialog"));
-  all("[data-copy]").forEach(button => button.onclick = () => copy(button));
-});
+if (find(".searchbox")) setupSearch(find(".searchbox input"));
+if (find("dialog")) setupZoom(find("dialog"));
+all("a.language").forEach(link => link.onclick = () => saveLanguage(link.hreflang));
+all("[data-copy]").forEach(button => button.onclick = () => copy(button));

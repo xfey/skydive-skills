@@ -20,11 +20,6 @@ TEMPLATES = Environment(
 )
 MARKDOWN = MarkdownIt("commonmark", {"html": False}).enable("table")
 SHORTCUT = re.compile(r"(?:Cmd|Ctrl|Shift|Alt|Option)(?:[+-]\w+)*")
-FEATURES = {
-    ("photoshop", "teal-orange-grading"): "teal-orange-grading.webp",
-    ("photoshop", "frequency-separation"): "frequency-separation.svg",
-    ("photoshop", "japanese-airy-tone"): "japanese-airy-tone.webp",
-}
 
 
 def render_article(body):
@@ -82,8 +77,7 @@ def main():
     for filename in ["llms.txt", "catalog.json", *indices]:
         shutil.copyfile(ROOT / filename, DIST / filename)
 
-    featured = [(topics[key], cover) for key, cover in FEATURES.items() if key in topics]
-    publish("", "home.html", topics=topics.values(), featured=featured)
+    publish("", "home.html", topics=topics.values())
     for app_id, app in apps.items():
         directory = Path(app["indexPath"]).parent
         (DIST / directory).mkdir(parents=True)

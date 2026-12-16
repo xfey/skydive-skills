@@ -52,6 +52,6 @@ python3 scripts/build_site.py
 python3 -m http.server 8000 --directory dist
 ```
 
-Open http://localhost:8000/. The build replaces `dist/` each time. Relative links support both the local root and the GitHub Pages project path. Edit templates in `site/` and styles, scripts, or artwork in `site/static/`. The `FEATURES` mapping in `scripts/build_site.py` pairs featured tutorials with their cover images.
+Open http://localhost:8000/. The build replaces `dist/` each time. Relative links support both the local root and the GitHub Pages project path. Edit templates in `site/` and styles, scripts, or artwork in `site/static/`.
 
 GitHub Pages should use **GitHub Actions** as its publishing source. The Pages workflow validates the checked-in indexes and deploys on pushes to `main` or a manual run.

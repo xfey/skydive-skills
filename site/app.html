@@ -8,10 +8,9 @@
     <a href="{{ root }}{{ app.indexPath }}">{{ tr('Raw INDEX.md', '查看 INDEX.md') }} {{ icon('external') }}</a>
   </div>
   <div class="app-hero">
-    <img src="{{ root }}{{ app.icon }}" alt="" width="84" height="84">
+    <img src="{{ root }}{{ app.icon }}" alt="" width="68" height="68">
     <div>
       <h1>{{ app.name }}</h1>
-      <p>{{ tr(app.description.get('en', ''), app.description.get('zh-CN', '')) }}</p>
       <div class="langs">{% for os in app.os %}<span class="badge">{{ platforms.get(os, os) }}</span>{% endfor %}</div>
     </div>
   </div>

@@ -11,8 +11,9 @@
 {% macro search(en, zh) %}
 <label class="searchbox">
   {{ icon('search') }}
-  <input type="search" autocomplete="off" spellcheck="false" placeholder="{{ en }}" aria-label="{{ en }}" data-en="{{ en }}" data-zh="{{ zh }}">
-  <kbd>/</kbd>
+  <input type="search" autocomplete="off" spellcheck="false" placeholder=" ">
+  <span class="prompt">{{ tr(en, zh) }}</span>
+  <kbd aria-hidden="true">/</kbd>
 </label>
 {% endmacro %}
 
@@ -43,7 +44,7 @@
   </div>
 {% endfor %}
 </div>
-<p class="empty" hidden>{{ tr('No matches. Try another keyword or category.', '未找到匹配结果，请尝试其他关键词或分类。') }}</p>
+<p class="empty" hidden>{{ tr('No matches', '未找到匹配结果') }}</p>
 {% endmacro %}
 
 {% macro copy_button(en, zh, target) %}
@@ -55,11 +56,25 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% if skill is not defined %}
+  <script>
+    // Reader URLs already specify their language. Only a manual choice is persisted.
+    function preferredLanguage() {
+      try {
+        const saved = localStorage.getItem("skydive.language");
+        if (saved === "zh-CN" || saved === "en") return saved;
+      } catch {}
+      const locales = navigator.languages?.length ? navigator.languages : [navigator.language];
+      return locales.some(locale => /^zh/i.test(locale)) ? "zh-CN" : "en";
+    }
+    document.documentElement.lang = preferredLanguage();
+  </script>
+  {% endif %}
   <title>{% block title %}{% endblock %}Skydive Skills</title>
   <meta name="description" content="{% block description %}Desktop app tutorials for Skydive and computer-use agents. Find exact menu paths, shortcuts and illustrated steps.{% endblock %}">
   <link rel="icon" href="{{ root }}static/mark.svg">
   <link rel="stylesheet" href="{{ root }}static/site.css">
-  <script src="{{ root }}static/site.js"></script>
+  <script defer src="{{ root }}static/site.js"></script>
 </head>
 <body>
 <header>
@@ -83,7 +98,7 @@
 <footer>
   <details>
     <summary>{{ icon('terminal') }}{{ tr('Use with Skydive', '在 Skydive 中使用') }}{{ icon('down') }}</summary>
-    <p>{{ tr('Give Skydive the', '让 Skydive 读取') }} <a href="{{ root }}llms.txt">llms.txt</a> {{ tr('index or paste this into Skydive → Custom Instructions.', '索引，或将以下内容粘贴到 Skydive → 自定义指令。') }}</p>
+    <p>{{ tr('Skydive → Custom Instructions', 'Skydive → 自定义指令') }}</p>
     <blockquote id="instructions">{{ tr('For complex desktop tasks, check ' ~ catalog.siteBaseUrl ~ '/llms.txt for a relevant tutorial and follow its SKILL.md for menu paths, shortcuts and settings.', '执行复杂的桌面操作时，请查阅 ' ~ catalog.siteBaseUrl ~ '/llms.txt，找到对应教程，参考 SKILL.md 中的菜单路径、快捷键和参数设置。') }}</blockquote>
     {{ copy_button('Copy instructions', '复制指令', 'instructions') }}
   </details>
