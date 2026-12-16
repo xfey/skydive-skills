@@ -935,6 +935,63 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 - **[ViewCube, orbit pivots and mouse presets](./skills/3d/fusion/en/viewcube-navigation/SKILL.md)** — Set a pivot, align standard views and change mouse behavior without rotating geometry.
 - **[Workspace shortcuts and the S toolbox](./skills/3d/fusion/en/workspace-shortcuts/SKILL.md)** — Find commands in context and distinguish identical keys across workspaces.
 
+### [Rhino 3D](./skills/3d/rhino/en/INDEX.md)
+
+- **[Annotation scales, dimensions and print weights](./skills/3d/rhino/en/annotation-print/SKILL.md)** — Keep text size consistent across detail scales and preview plotted linework.
+- **[Adjustable curve blends and end handles](./skills/3d/rhino/en/blend-curves/SKILL.md)** — Insert a transition with independent G0–G4 constraints at the two ends.
+- **[Block definitions, instances and external links](./skills/3d/rhino/en/block-definitions/SKILL.md)** — Control shared edits and decide where an inserted definition stores its geometry.
+- **[Boolean regions, operand order and failure diagnosis](./skills/3d/rhino/en/boolean-solids/SKILL.md)** — Read union, difference, intersection and split results by retained volume.
+- **[Boundary surfaces and revolved profiles](./skills/3d/rhino/en/boundary-surfaces/SKILL.md)** — Choose planar trimming, edge interpolation or an axis-driven surface.
+- **[3DM copies and STEP or IGES exchange](./skills/3d/rhino/en/cad-exchange/SKILL.md)** — Preserve native document data or configure CAD transfer units, trims and schema.
+- **[Clipping depth, section styles and drawings](./skills/3d/rhino/en/clipping-sections/SKILL.md)** — Scope clipping by view and object, style cut boundaries and extract section drawings.
+- **[Command prompts, aliases and portable macros](./skills/3d/rhino/en/command-aliases/SKILL.md)** — Bind a short alias to a sequence of English commands and options.
+- **[Manual and automatic construction planes](./skills/3d/rhino/en/construction-planes/SKILL.md)** — Set a local XY frame and control when Auto CPlane follows selection.
+- **[Curvature ranges and draft-angle thresholds](./skills/3d/rhino/en/curvature-draft/SKILL.md)** — Read principal bending and signed draft against a defined pull direction.
+- **[Control points, interpolation and curve degree](./skills/3d/rhino/en/curve-construction/SKILL.md)** — Choose whether picks define a control polygon or points the curve must pass through.
+- **[Match curve ends and read curvature combs](./skills/3d/rhino/en/curve-continuity/SKILL.md)** — Set G0, G1 or G2 continuity and inspect the join at a common graph scale.
+- **[Radius fillets, two-distance chamfers and extensions](./skills/3d/rhino/en/curve-corners/SKILL.md)** — Choose the connecting geometry and control what happens to the source ends.
+- **[Rebuilding curves by point count or tolerance](./skills/3d/rhino/en/curve-rebuild/SKILL.md)** — Balance curve simplicity against deviation using uniform or adaptive point placement.
+- **[Viewport display modes and visibility controls](./skills/3d/rhino/en/display-modes/SKILL.md)** — Switch between construction, material and illustration views and customize visible edges.
+- **[Naked edges, non-manifold junctions and closed solids](./skills/3d/rhino/en/edge-diagnostics/SKILL.md)** — Distinguish invalid geometry from open boundaries and choose a repair by edge incidence.
+- **[ExtrudeCrv profiles and PushPull regions](./skills/3d/rhino/en/extrude-pushpull/SKILL.md)** — Choose between a separate extrusion and an interactive face addition or recess.
+- **[FlowAlongSrf mapping and CageEdit falloff](./skills/3d/rhino/en/flow-cage/SKILL.md)** — Map geometry by surface coordinates or distribute deformation through a control cage.
+- **[Grasshopper references, preview modes and Bake](./skills/3d/rhino/en/grasshopper-geometry/SKILL.md)** — Separate live Rhino inputs, computed viewport previews and baked document objects.
+- **[Gumball transforms, extrusion and cut handles](./skills/3d/rhino/en/gumball-handles/SKILL.md)** — Read axis handles, duplicate during a drag and relocate the pivot independently.
+- **[Layer hierarchy, object attributes and locks](./skills/3d/rhino/en/layer-hierarchy/SKILL.md)** — Organize objects with sublayers and distinguish inherited states from local settings.
+- **[Layout detail scale, locking and layer overrides](./skills/3d/rhino/en/layout-detail-scale/SKILL.md)** — Set paper-to-model distances and isolate layer appearance per detail.
+- **[Loft seams, section styles and refitting](./skills/3d/rhino/en/loft-seams/SKILL.md)** — Align section directions and control interpolation and point structure across a loft.
+- **[Make2D projections, line classes and registration](./skills/3d/rhino/en/make2d-projection/SKILL.md)** — Create current-view or four-view vector drawings and organize visible, hidden and tangent edges.
+- **[STL and 3MF tessellation and OBJ attributes](./skills/3d/rhino/en/mesh-export/SKILL.md)** — Set mesh chord error and preserve the attributes needed by a printer or polygon editor.
+- **[Mesh repair, normals and mesh Booleans](./skills/3d/rhino/en/mesh-repair/SKILL.md)** — Resolve mesh defects by category and select a Boolean that returns mesh parts.
+- **[Curve networks and flexible Patch fitting](./skills/3d/rhino/en/network-patch/SKILL.md)** — Fit an ordered UV network or approximate unordered curves and point samples.
+- **[Persistent, one-shot and projected object snaps](./skills/3d/rhino/en/object-snaps/SKILL.md)** — Choose Osnap targets and control whether picks retain their elevation.
+- **[Offset corners and CurveBoolean regions](./skills/3d/rhino/en/offset-regions/SKILL.md)** — Control corner treatment and extract closed boundaries from overlaps.
+- **[OffsetSrf walls, Shell openings and planar caps](./skills/3d/rhino/en/offset-shell/SKILL.md)** — Build thickness from an open skin or hollow a closed polysurface by removing faces.
+- **[Project directions and Pull to surface normals](./skills/3d/rhino/en/project-pull/SKILL.md)** — Place curves on a target using parallel rays or local closest points.
+- **[QuadRemesh density, guides and SubD output](./skills/3d/rhino/en/quad-remesh/SKILL.md)** — Guide edge flow and distribute a target quad budget before converting to SubD.
+- **[Physically based materials, environments and rendering](./skills/3d/rhino/en/render-materials/SKILL.md)** — Assign materials by layer or object and control reflected lighting with environment settings.
+- **[Selection filters, sub-objects and saved sets](./skills/3d/rhino/en/selection-filters/SKILL.md)** — Limit picks to eligible types and recall a set independently of layers.
+- **[ShrinkWrap resolution, offset and watertight output](./skills/3d/rhino/en/shrinkwrap-mesh/SKILL.md)** — Wrap fragmented geometry into a printable mesh while controlling feature loss.
+- **[Solid grips, face movement and WireCut depth](./skills/3d/rhino/en/solid-face-editing/SKILL.md)** — Change a polysurface through edge endpoints, a whole face or a swept cutting profile.
+- **[Bridge strips and Stitch locations](./skills/3d/rhino/en/subd-bridge-stitch/SKILL.md)** — Connect equal-count boundaries with new faces or move paired components together.
+- **[Weighted soft creases and hard SubD edges](./skills/3d/rhino/en/subd-creases/SKILL.md)** — Vary sharpness along an edge chain while retaining a continuous soft transition.
+- **[InsertEdge, Slide and bevel support loops](./skills/3d/rhino/en/subd-edge-loops/SKILL.md)** — Place new loops and adjust edge spacing with proportional or absolute offsets.
+- **[SubD cages, MultiPipe junctions and reflection](./skills/3d/rhino/en/subd-form/SKILL.md)** — Set initial topology and maintain symmetry while editing the smooth limit form.
+- **[ToNURBS face packing and extraordinary vertices](./skills/3d/rhino/en/subd-to-nurbs/SKILL.md)** — Control patch count and smoothness near irregular SubD vertices during conversion.
+- **[BlendSrf continuity, bulge and section alignment](./skills/3d/rhino/en/surface-blends/SKILL.md)** — Bridge two surface edges with independent continuity and editable shape curves.
+- **[Intersection curves, boundaries and isocurves](./skills/3d/rhino/en/surface-curve-extraction/SKILL.md)** — Derive curves from shared geometry, trim boundaries, UV parameters or two views.
+- **[Surface fillets, edge handles and rail types](./skills/3d/rhino/en/surface-fillets/SKILL.md)** — Choose a fillet input and specify whether radius or rail spacing governs the blend.
+- **[Developable unrolling and compound flattening](./skills/3d/rhino/en/surface-flattening/SKILL.md)** — Choose a flattening method by Gaussian curvature and control allowed distortion.
+- **[MatchSrf edge correspondence and G2 continuity](./skills/3d/rhino/en/surface-matching/SKILL.md)** — Reshape an untrimmed edge while preserving the far edge and controlling isocurve flow.
+- **[Surface directions, zebra stripes and environment maps](./skills/3d/rhino/en/surface-reflections/SKILL.md)** — Inspect UV orientation and distinguish gaps, tangent breaks and curvature changes in reflections.
+- **[Sweep frames, two-rail scaling and slashes](./skills/3d/rhino/en/sweep-rails/SKILL.md)** — Select a rail strategy and prevent unintended rotation or height changes.
+- **[Mapping channels, projection widgets and UV islands](./skills/3d/rhino/en/texture-mapping/SKILL.md)** — Place textures with projection primitives or edit seams and islands in UV space.
+- **[SmartTrack, Ortho and Elevator mode](./skills/3d/rhino/en/tracking-constraints/SKILL.md)** — Combine temporary guides, angle constraints and an explicit height pick.
+- **[Trim boundaries, underlying surfaces and merging](./skills/3d/rhino/en/trimmed-surfaces/SKILL.md)** — Distinguish removing visible regions from reducing or merging the underlying surface.
+- **[Model units and joining tolerances](./skills/3d/rhino/en/units-tolerances/SKILL.md)** — Relate document precision to feature size, intersections and edge gaps.
+- **[DWG and DXF schemes, AI scale and SVG output](./skills/3d/rhino/en/vector-export/SKILL.md)** — Transfer planar CAD curves or scaled graphics without applying sheet scale twice.
+- **[Viewport targets, orbit and named views](./skills/3d/rhino/en/viewport-navigation/SKILL.md)** — Control the orbit center and recall a camera without moving geometry.
+
 ## Audio & Music (`audio`)
 
 ### [Audacity](./skills/audio/audacity/en/INDEX.md)

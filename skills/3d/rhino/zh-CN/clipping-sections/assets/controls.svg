@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 344" lang="zh-CN" role="img" aria-labelledby="title" font-family="Inter, Arial, PingFang SC, Noto Sans CJK SC, sans-serif" font-weight="600" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">截平面厚度、剖面类型与图纸 · 反转方向 / 自定义厚度 / 剖面类型</title>
+<rect width="960" height="344" rx="21" fill="#101c2c"/>
+<rect x="28" y="23" width="6" height="32" rx="3" fill="#ff7874"/>
+<text x="51" y="49" font-size="27" text-anchor="start" fill="#ecf4ff" data-max="733">截平面厚度、剖面类型与图纸</text>
+<text x="875" y="48" font-size="22" text-anchor="middle" fill="#ff7874" data-max="106">Rhino 8</text>
+<path d="M29,75H931" fill="none" stroke="#90aac6" stroke-width="1" opacity=".5"/>
+<rect x="29" y="95" width="290" height="225" rx="13" fill="#192c42" stroke="#405e79" stroke-width="1.5"/>
+<text x="174" y="131" font-size="23" text-anchor="middle" fill="#ecf4ff" data-max="270">反转方向</text>
+<g transform="translate(54 149)">
+<path d="M23,24H217V86H23Z" fill="none" stroke="#90aac6" stroke-width="2" stroke-dasharray="5 6"/>
+<path d="M106,24H217V86H106Z" fill="#254865" stroke="#71bdff" stroke-width="2"/>
+<path d="M106,8V102" fill="none" stroke="#ffc16d" stroke-width="3.6"/>
+<path d="M116,55H184l-10,-6M184,55l-10,6" fill="none" stroke="#56e3c3" stroke-width="3.6"/>
+</g>
+<text x="174" y="299" font-size="21" text-anchor="middle" fill="#71bdff" data-max="270">可见侧 →</text>
+<rect x="335" y="95" width="290" height="225" rx="13" fill="#192c42" stroke="#405e79" stroke-width="1.5"/>
+<text x="480" y="131" font-size="23" text-anchor="middle" fill="#ecf4ff" data-max="270">自定义厚度</text>
+<g transform="translate(360 149)">
+<path d="M23,24H217V86H23Z" fill="none" stroke="#90aac6" stroke-width="2" stroke-dasharray="5 6"/>
+<path d="M85,24H154V86H85Z" fill="#254865" stroke="#71bdff" stroke-width="2"/>
+<path d="M85,8V102M154,8V102" fill="none" stroke="#ffc16d" stroke-width="3.6"/>
+</g>
+<text x="480" y="299" font-size="21" text-anchor="middle" fill="#71bdff" data-max="270">有限厚度</text>
+<rect x="641" y="95" width="290" height="225" rx="13" fill="#192c42" stroke="#405e79" stroke-width="1.5"/>
+<text x="786" y="131" font-size="23" text-anchor="middle" fill="#ecf4ff" data-max="270">剖面类型</text>
+<g transform="translate(666 149)">
+<path d="M44,15H196V95H44Z" fill="#254865" stroke="#71bdff" stroke-width="2"/>
+<path d="M44,55L84,15M44,95L124,15M84,95L164,15M124,95L196,23M164,95L196,63" fill="none" stroke="#71bdff" stroke-width="3.6"/>
+<path d="M44,15H196V95H44Z" fill="none" stroke="#ffc16d" stroke-width="3.6"/>
+</g>
+<text x="786" y="299" font-size="21" text-anchor="middle" fill="#71bdff" data-max="270">剖面线与边界</text>
+</svg>

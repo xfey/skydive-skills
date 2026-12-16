@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 344" lang="en" role="img" aria-labelledby="title" font-family="Inter, Arial, PingFang SC, Noto Sans CJK SC, sans-serif" font-weight="600" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">Surface fillets, edge handles and rail types · RollingBall / DistBetweenRails / AddHandle</title>
+<rect width="960" height="344" rx="21" fill="#101c2c"/>
+<rect x="28" y="23" width="6" height="32" rx="3" fill="#ff7874"/>
+<text x="51" y="49" font-size="27" text-anchor="start" fill="#ecf4ff" data-max="733">Surface fillets, edge handles and rail types</text>
+<text x="875" y="48" font-size="22" text-anchor="middle" fill="#ff7874" data-max="106">Rhino 8</text>
+<path d="M29,75H931" fill="none" stroke="#90aac6" stroke-width="1" opacity=".5"/>
+<rect x="29" y="95" width="290" height="225" rx="13" fill="#192c42" stroke="#405e79" stroke-width="1.5"/>
+<text x="174" y="131" font-size="23" text-anchor="middle" fill="#ecf4ff" data-max="270">RollingBall</text>
+<g transform="translate(54 149)">
+<path d="M25,14H162V99" fill="none" stroke="#ecf4ff" stroke-width="3.6"/>
+<path d="M120,14a42,42,0,1,1,-.1,0" fill="none" stroke="#71bdff" stroke-width="3.6"/>
+<path d="M120,56V14" fill="none" stroke="#56e3c3" stroke-width="3.6"/>
+<circle cx="120" cy="56" r="5.2" fill="#ffc16d" stroke="#172b42" stroke-width="1.5"/>
+</g>
+<text x="174" y="299" font-size="21" text-anchor="middle" fill="#71bdff" data-max="270">Radius</text>
+<rect x="335" y="95" width="290" height="225" rx="13" fill="#192c42" stroke="#405e79" stroke-width="1.5"/>
+<text x="480" y="131" font-size="23" text-anchor="middle" fill="#ecf4ff" data-max="270">DistBetweenRails</text>
+<g transform="translate(360 149)">
+<path d="M25,14H162V99" fill="none" stroke="#90aac6" stroke-width="2" stroke-dasharray="5 6"/>
+<path d="M120,14A42,42,0,0,1,162,56" fill="none" stroke="#56e3c3" stroke-width="3.6"/>
+<path d="M120,14L162,56" fill="none" stroke="#ffc16d" stroke-width="3.6"/>
+<circle cx="120" cy="14" r="5.2" fill="#ecf4ff" stroke="#172b42" stroke-width="1.5"/>
+<circle cx="162" cy="56" r="5.2" fill="#ecf4ff" stroke="#172b42" stroke-width="1.5"/>
+</g>
+<text x="480" y="299" font-size="21" text-anchor="middle" fill="#71bdff" data-max="270">Contact to contact</text>
+<rect x="641" y="95" width="290" height="225" rx="13" fill="#192c42" stroke="#405e79" stroke-width="1.5"/>
+<text x="786" y="131" font-size="23" text-anchor="middle" fill="#ecf4ff" data-max="270">AddHandle</text>
+<g transform="translate(666 149)">
+<path d="M20,84H220" fill="none" stroke="#ecf4ff" stroke-width="3.6"/>
+<path d="M20,62Q110,-14,220,62" fill="none" stroke="#56e3c3" stroke-width="3.6"/>
+<path d="M20,84V62M120,84V24M220,84V62" fill="none" stroke="#ffc16d" stroke-width="3.6"/>
+<circle cx="20" cy="62" r="5.2" fill="#ffc16d" stroke="#172b42" stroke-width="1.5"/>
+<circle cx="120" cy="24" r="5.2" fill="#ffc16d" stroke="#172b42" stroke-width="1.5"/>
+<circle cx="220" cy="62" r="5.2" fill="#ffc16d" stroke="#172b42" stroke-width="1.5"/>
+</g>
+<text x="786" y="299" font-size="21" text-anchor="middle" fill="#71bdff" data-max="270">Local radius</text>
+</svg>

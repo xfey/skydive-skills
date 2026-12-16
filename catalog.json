@@ -156,6 +156,45 @@
       "indexPath": "skills/3d/fusion/INDEX.md"
     },
     {
+      "id": "rhino",
+      "name": "Rhino 3D",
+      "shortName": "Rhino",
+      "category": "3d",
+      "aliases": [
+        "Rhinoceros",
+        "Rhinoceros 8",
+        "Rhino 8",
+        "Rhino3D",
+        "犀牛",
+        "犀牛建模",
+        "NURBS",
+        "SubD",
+        "Grasshopper",
+        "McNeel"
+      ],
+      "description": {
+        "en": "NURBS, SubD and mesh modeling for precise CAD, parametric design, technical drawings and fabrication.",
+        "zh-CN": "结合 NURBS、细分曲面与网格的三维 CAD 软件，支持精确建模、参数化设计、工程制图与数字制造。"
+      },
+      "website": "https://www.rhino3d.com/",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "brandColor": "#C53E40",
+      "icon": "skills/3d/rhino/icon.svg",
+      "languages": [
+        "en",
+        "zh-CN"
+      ],
+      "skillCounts": {
+        "en": 54,
+        "zh-CN": 54
+      },
+      "uniqueSkillCount": 54,
+      "indexPath": "skills/3d/rhino/INDEX.md"
+    },
+    {
       "id": "audacity",
       "name": "Audacity",
       "shortName": "Audacity",
@@ -13229,6 +13268,4907 @@
       "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/fusion/zh-CN/workspace-shortcuts/",
       "assets": [
         "skills/3d/fusion/zh-CN/workspace-shortcuts/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/en/annotation-print",
+      "slug": "annotation-print",
+      "name": "rhino-annotation-print",
+      "title": "Annotation scales, dimensions and print weights",
+      "description": "Keep text size consistent across detail scales and preview plotted linework.",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "DocumentProperties",
+        "Dim",
+        "DimAligned",
+        "PrintDisplay",
+        "Print",
+        "Annotation Styles",
+        "Print Width",
+        "Scale"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · Annotation properties",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/documentproperties/annotation.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Dim",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/dimension_commands.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · PrintDisplay",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/printdisplay.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Print",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/print.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/en/annotation-print/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/en/annotation-print/SKILL.md",
+      "webPath": "skills/3d/rhino/en/annotation-print/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/en/annotation-print/",
+      "assets": [
+        "skills/3d/rhino/en/annotation-print/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/en/blend-curves",
+      "slug": "blend-curves",
+      "name": "rhino-blend-curves",
+      "title": "Adjustable curve blends and end handles",
+      "description": "Insert a transition with independent G0–G4 constraints at the two ends.",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "BlendCrv",
+        "CurvatureGraph",
+        "Tangency",
+        "Curvature",
+        "Continuity"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · BlendCrv",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/blendcrv.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Curvature",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/curvature.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/en/blend-curves/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/en/blend-curves/SKILL.md",
+      "webPath": "skills/3d/rhino/en/blend-curves/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/en/blend-curves/",
+      "assets": [
+        "skills/3d/rhino/en/blend-curves/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/en/block-definitions",
+      "slug": "block-definitions",
+      "name": "rhino-block-definitions",
+      "title": "Block definitions, instances and external links",
+      "description": "Control shared edits and decide where an inserted definition stores its geometry.",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Block",
+        "Insert",
+        "BlockManager",
+        "BlockEdit",
+        "CreateUniqueBlock",
+        "Embedded",
+        "Linked"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · Block",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/block.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Insert",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/insert.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/en/block-definitions/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/en/block-definitions/SKILL.md",
+      "webPath": "skills/3d/rhino/en/block-definitions/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/en/block-definitions/",
+      "assets": [
+        "skills/3d/rhino/en/block-definitions/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/en/boolean-solids",
+      "slug": "boolean-solids",
+      "name": "rhino-boolean-solids",
+      "title": "Boolean regions, operand order and failure diagnosis",
+      "description": "Read union, difference, intersection and split results by retained volume.",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "BooleanUnion",
+        "BooleanIntersection",
+        "BooleanDifference",
+        "BooleanSplit",
+        "Boolean2Objects",
+        "Intersect",
+        "Dir",
+        "Solids",
+        "Boolean operations"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · BooleanUnion",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/booleanunion.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Intersect",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/intersect.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Dir",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/dir.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/en/boolean-solids/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/en/boolean-solids/SKILL.md",
+      "webPath": "skills/3d/rhino/en/boolean-solids/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/en/boolean-solids/",
+      "assets": [
+        "skills/3d/rhino/en/boolean-solids/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/en/boundary-surfaces",
+      "slug": "boundary-surfaces",
+      "name": "rhino-boundary-surfaces",
+      "title": "Boundary surfaces and revolved profiles",
+      "description": "Choose planar trimming, edge interpolation or an axis-driven surface.",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "PlanarSrf",
+        "EdgeSrf",
+        "Revolve",
+        "RailRevolve"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · PlanarSrf",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/planarsrf.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · EdgeSrf",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/edgesrf.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Revolve",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/revolve.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · RailRevolve",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/railrevolve.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/en/boundary-surfaces/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/en/boundary-surfaces/SKILL.md",
+      "webPath": "skills/3d/rhino/en/boundary-surfaces/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/en/boundary-surfaces/",
+      "assets": [
+        "skills/3d/rhino/en/boundary-surfaces/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/en/cad-exchange",
+      "slug": "cad-exchange",
+      "name": "rhino-cad-exchange",
+      "title": "3DM copies and STEP or IGES exchange",
+      "description": "Preserve native document data or configure CAD transfer units, trims and schema.",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "SaveAs",
+        "SaveACopy",
+        "Export",
+        "StepUnitsAndTolerance",
+        "3DM",
+        "STEP",
+        "IGES"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · Save",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/save.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Export",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/export.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · STEP (.stp; .step) import/export",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/fileio/step_stp_import_export.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Initial Graphics Exchange Specifications (.iges) import/export",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/fileio/iges_iges_import_export.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/en/cad-exchange/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/en/cad-exchange/SKILL.md",
+      "webPath": "skills/3d/rhino/en/cad-exchange/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/en/cad-exchange/",
+      "assets": [
+        "skills/3d/rhino/en/cad-exchange/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/en/clipping-sections",
+      "slug": "clipping-sections",
+      "name": "rhino-clipping-sections",
+      "title": "Clipping depth, section styles and drawings",
+      "description": "Scope clipping by view and object, style cut boundaries and extract section drawings.",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "ClippingPlane",
+        "ClippingSections",
+        "Layer",
+        "ClippingDrawings",
+        "UpdateClippingDrawings",
+        "Section Style",
+        "Custom Depth"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · ClippingPlane",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/clippingplane.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Section Style",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/popup_moreinformation/sectionstyle.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Layer",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/layer.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/en/clipping-sections/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/en/clipping-sections/SKILL.md",
+      "webPath": "skills/3d/rhino/en/clipping-sections/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/en/clipping-sections/",
+      "assets": [
+        "skills/3d/rhino/en/clipping-sections/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/en/command-aliases",
+      "slug": "command-aliases",
+      "name": "rhino-command-aliases",
+      "title": "Command prompts, aliases and portable macros",
+      "description": "Bind a short alias to a sequence of English commands and options.",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Aliases",
+        "Command macro",
+        "Command line",
+        "Zoom"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · Aliases options",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/options/aliases.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Rhino scripting",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/information/rhinoscripting.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · The Rhino window",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/user_interface/rhino_window.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Zoom",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/zoom.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Grasshopper",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/grasshopper.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/en/command-aliases/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/en/command-aliases/SKILL.md",
+      "webPath": "skills/3d/rhino/en/command-aliases/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/en/command-aliases/",
+      "assets": [
+        "skills/3d/rhino/en/command-aliases/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/en/construction-planes",
+      "slug": "construction-planes",
+      "name": "rhino-construction-planes",
+      "title": "Manual and automatic construction planes",
+      "description": "Set a local XY frame and control when Auto CPlane follows selection.",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "CPlane",
+        "AutoAlignCPlane",
+        "NamedCPlane",
+        "3Point",
+        "Surface"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · CPlane",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/cplane.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · NamedCPlane",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/namedcplane.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/en/construction-planes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/en/construction-planes/SKILL.md",
+      "webPath": "skills/3d/rhino/en/construction-planes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/en/construction-planes/",
+      "assets": [
+        "skills/3d/rhino/en/construction-planes/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/en/curvature-draft",
+      "slug": "curvature-draft",
+      "name": "rhino-curvature-draft",
+      "title": "Curvature ranges and draft-angle thresholds",
+      "description": "Read principal bending and signed draft against a defined pull direction.",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "CurvatureAnalysis",
+        "DraftAngleAnalysis",
+        "Gaussian",
+        "Mean",
+        "Radius"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · Curvature",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/curvature.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · DraftAngleAnalysis",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/draftangleanalysis.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/en/curvature-draft/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/en/curvature-draft/SKILL.md",
+      "webPath": "skills/3d/rhino/en/curvature-draft/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/en/curvature-draft/",
+      "assets": [
+        "skills/3d/rhino/en/curvature-draft/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/en/curve-construction",
+      "slug": "curve-construction",
+      "name": "rhino-curve-construction",
+      "title": "Control points, interpolation and curve degree",
+      "description": "Choose whether picks define a control polygon or points the curve must pass through.",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Curve",
+        "InterpCrv",
+        "PointsOn",
+        "Control Points",
+        "Interpolate Points"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · Curve",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/curve.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · PointsOn",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/pointson.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/en/curve-construction/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/en/curve-construction/SKILL.md",
+      "webPath": "skills/3d/rhino/en/curve-construction/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/en/curve-construction/",
+      "assets": [
+        "skills/3d/rhino/en/curve-construction/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/en/curve-continuity",
+      "slug": "curve-continuity",
+      "name": "rhino-curve-continuity",
+      "title": "Match curve ends and read curvature combs",
+      "description": "Set G0, G1 or G2 continuity and inspect the join at a common graph scale.",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Match",
+        "CurvatureGraph",
+        "G0 · Position",
+        "G1 · Tangency",
+        "G2 · Curvature"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · Match",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/match.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Curvature",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/curvature.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/en/curve-continuity/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/en/curve-continuity/SKILL.md",
+      "webPath": "skills/3d/rhino/en/curve-continuity/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/en/curve-continuity/",
+      "assets": [
+        "skills/3d/rhino/en/curve-continuity/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/en/curve-corners",
+      "slug": "curve-corners",
+      "name": "rhino-curve-corners",
+      "title": "Radius fillets, two-distance chamfers and extensions",
+      "description": "Choose the connecting geometry and control what happens to the source ends.",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Fillet",
+        "Chamfer",
+        "Extend"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · Fillet",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/fillet.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Chamfer",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/chamfer.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Extend",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/extend.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/en/curve-corners/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/en/curve-corners/SKILL.md",
+      "webPath": "skills/3d/rhino/en/curve-corners/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/en/curve-corners/",
+      "assets": [
+        "skills/3d/rhino/en/curve-corners/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/en/curve-rebuild",
+      "slug": "curve-rebuild",
+      "name": "rhino-curve-rebuild",
+      "title": "Rebuilding curves by point count or tolerance",
+      "description": "Balance curve simplicity against deviation using uniform or adaptive point placement.",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Rebuild",
+        "RebuildCrvNonUniform",
+        "FitCrv"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · Rebuild",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/rebuild.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · FitCrv",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/fitcrv.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/en/curve-rebuild/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/en/curve-rebuild/SKILL.md",
+      "webPath": "skills/3d/rhino/en/curve-rebuild/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/en/curve-rebuild/",
+      "assets": [
+        "skills/3d/rhino/en/curve-rebuild/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/en/display-modes",
+      "slug": "display-modes",
+      "name": "rhino-display-modes",
+      "title": "Viewport display modes and visibility controls",
+      "description": "Switch between construction, material and illustration views and customize visible edges.",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "SetDisplayMode",
+        "Shaded",
+        "Rendered",
+        "Arctic",
+        "Technical",
+        "Monochrome",
+        "Pen"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · View display mode options",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/options/view_displaymode_options.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Arctic display mode options",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/options/view_displaymodes_arctic.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Technical display mode options",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/options/view_displaymodes_technical.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/en/display-modes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/en/display-modes/SKILL.md",
+      "webPath": "skills/3d/rhino/en/display-modes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/en/display-modes/",
+      "assets": [
+        "skills/3d/rhino/en/display-modes/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/en/edge-diagnostics",
+      "slug": "edge-diagnostics",
+      "name": "rhino-edge-diagnostics",
+      "title": "Naked edges, non-manifold junctions and closed solids",
+      "description": "Distinguish invalid geometry from open boundaries and choose a repair by edge incidence.",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Check",
+        "SelBadObjects",
+        "SelOpenPolysrf",
+        "ShowEdges",
+        "Cap",
+        "Join",
+        "JoinEdge",
+        "Naked edges",
+        "Non-manifold edges"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · ShowEdges",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/showedges.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · JoinEdge",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/joinedge.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Join",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/join.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Cap",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/cap.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Selection commands",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/selection_commands.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Check",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/check.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/en/edge-diagnostics/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/en/edge-diagnostics/SKILL.md",
+      "webPath": "skills/3d/rhino/en/edge-diagnostics/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/en/edge-diagnostics/",
+      "assets": [
+        "skills/3d/rhino/en/edge-diagnostics/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/en/extrude-pushpull",
+      "slug": "extrude-pushpull",
+      "name": "rhino-extrude-pushpull",
+      "title": "ExtrudeCrv profiles and PushPull regions",
+      "description": "Choose between a separate extrusion and an interactive face addition or recess.",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "ExtrudeCrv",
+        "PushPull",
+        "Extrusion",
+        "Extend",
+        "Solid"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · ExtrudeCrv",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/extrudecrv.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · PushPull",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/pushpull.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/en/extrude-pushpull/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/en/extrude-pushpull/SKILL.md",
+      "webPath": "skills/3d/rhino/en/extrude-pushpull/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/en/extrude-pushpull/",
+      "assets": [
+        "skills/3d/rhino/en/extrude-pushpull/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/en/flow-cage",
+      "slug": "flow-cage",
+      "name": "rhino-flow-cage",
+      "title": "FlowAlongSrf mapping and CageEdit falloff",
+      "description": "Map geometry by surface coordinates or distribute deformation through a control cage.",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "FlowAlongSrf",
+        "Dir",
+        "CageEdit",
+        "UDT",
+        "UV",
+        "Deformation"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · FlowAlongSrf",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/flowalongsrf.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · CageEdit",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/cageedit.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Dir",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/dir.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/en/flow-cage/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/en/flow-cage/SKILL.md",
+      "webPath": "skills/3d/rhino/en/flow-cage/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/en/flow-cage/",
+      "assets": [
+        "skills/3d/rhino/en/flow-cage/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/en/grasshopper-geometry",
+      "slug": "grasshopper-geometry",
+      "name": "rhino-grasshopper-geometry",
+      "title": "Grasshopper references, preview modes and Bake",
+      "description": "Separate live Rhino inputs, computed viewport previews and baked document objects.",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Grasshopper",
+        "Reference",
+        "Preview",
+        "Bake"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · Grasshopper",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/grasshopper.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/en/grasshopper-geometry/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/en/grasshopper-geometry/SKILL.md",
+      "webPath": "skills/3d/rhino/en/grasshopper-geometry/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/en/grasshopper-geometry/",
+      "assets": [
+        "skills/3d/rhino/en/grasshopper-geometry/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/en/gumball-handles",
+      "slug": "gumball-handles",
+      "name": "rhino-gumball-handles",
+      "title": "Gumball transforms, extrusion and cut handles",
+      "description": "Read axis handles, duplicate during a drag and relocate the pivot independently.",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Gumball",
+        "GumballRelocate",
+        "Extrude",
+        "Cut",
+        "Snappy Dragging"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · Gumball",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/gumball.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/en/gumball-handles/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/en/gumball-handles/SKILL.md",
+      "webPath": "skills/3d/rhino/en/gumball-handles/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/en/gumball-handles/",
+      "assets": [
+        "skills/3d/rhino/en/gumball-handles/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/en/layer-hierarchy",
+      "slug": "layer-hierarchy",
+      "name": "rhino-layer-hierarchy",
+      "title": "Layer hierarchy, object attributes and locks",
+      "description": "Organize objects with sublayers and distinguish inherited states from local settings.",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Layer",
+        "NamedSelections",
+        "Layers",
+        "Sublayers",
+        "Lock"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · Layer",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/layer.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · NamedSelections",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/namedselections.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/en/layer-hierarchy/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/en/layer-hierarchy/SKILL.md",
+      "webPath": "skills/3d/rhino/en/layer-hierarchy/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/en/layer-hierarchy/",
+      "assets": [
+        "skills/3d/rhino/en/layer-hierarchy/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/en/layout-detail-scale",
+      "slug": "layout-detail-scale",
+      "name": "rhino-layout-detail-scale",
+      "title": "Layout detail scale, locking and layer overrides",
+      "description": "Set paper-to-model distances and isolate layer appearance per detail.",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Layout",
+        "Detail",
+        "Layer",
+        "Detail Scale",
+        "Lock",
+        "Print Width"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · Layout",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/layout.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Detail",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/detail.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Layer",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/layer.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/en/layout-detail-scale/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/en/layout-detail-scale/SKILL.md",
+      "webPath": "skills/3d/rhino/en/layout-detail-scale/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/en/layout-detail-scale/",
+      "assets": [
+        "skills/3d/rhino/en/layout-detail-scale/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/en/loft-seams",
+      "slug": "loft-seams",
+      "name": "rhino-loft-seams",
+      "title": "Loft seams, section styles and refitting",
+      "description": "Align section directions and control interpolation and point structure across a loft.",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Loft",
+        "Seam",
+        "Rebuild",
+        "Refit"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · Loft",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/loft.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/en/loft-seams/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/en/loft-seams/SKILL.md",
+      "webPath": "skills/3d/rhino/en/loft-seams/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/en/loft-seams/",
+      "assets": [
+        "skills/3d/rhino/en/loft-seams/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/en/make2d-projection",
+      "slug": "make2d-projection",
+      "name": "rhino-make2d-projection",
+      "title": "Make2D projections, line classes and registration",
+      "description": "Create current-view or four-view vector drawings and organize visible, hidden and tangent edges.",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Make2D",
+        "Intersect",
+        "View",
+        "Third angle · USA",
+        "First angle · Europe"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · Make2D",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/make2d.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Intersect",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/intersect.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · ClippingPlane",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/clippingplane.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/en/make2d-projection/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/en/make2d-projection/SKILL.md",
+      "webPath": "skills/3d/rhino/en/make2d-projection/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/en/make2d-projection/",
+      "assets": [
+        "skills/3d/rhino/en/make2d-projection/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/en/mesh-export",
+      "slug": "mesh-export",
+      "name": "rhino-mesh-export",
+      "title": "STL and 3MF tessellation and OBJ attributes",
+      "description": "Set mesh chord error and preserve the attributes needed by a printer or polygon editor.",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Export",
+        "Mesh",
+        "STL",
+        "3MF",
+        "OBJ",
+        "Tessellation"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · Mesh",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/mesh.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Stereolithography (.stl) import/export",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/fileio/stereolithography_stl_import_export.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Windows Metafile (.3mf) export",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/fileio/3mf.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · OBJ (.obj) file form import/export",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/fileio/wavefront_obj_import_export.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Export",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/export.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/en/mesh-export/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/en/mesh-export/SKILL.md",
+      "webPath": "skills/3d/rhino/en/mesh-export/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/en/mesh-export/",
+      "assets": [
+        "skills/3d/rhino/en/mesh-export/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/en/mesh-repair",
+      "slug": "mesh-repair",
+      "name": "rhino-mesh-repair",
+      "title": "Mesh repair, normals and mesh Booleans",
+      "description": "Resolve mesh defects by category and select a Boolean that returns mesh parts.",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "MeshRepair",
+        "MeshBooleanUnion",
+        "MeshBooleanDifference",
+        "MeshBooleanIntersection",
+        "MeshBooleanSplit",
+        "ShowEdges",
+        "Mesh Booleans",
+        "Normals"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · MeshRepair",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/meshrepair.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · MeshBooleanUnion",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/meshboolean_commands.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · ShowEdges",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/showedges.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/en/mesh-repair/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/en/mesh-repair/SKILL.md",
+      "webPath": "skills/3d/rhino/en/mesh-repair/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/en/mesh-repair/",
+      "assets": [
+        "skills/3d/rhino/en/mesh-repair/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/en/network-patch",
+      "slug": "network-patch",
+      "name": "rhino-network-patch",
+      "title": "Curve networks and flexible Patch fitting",
+      "description": "Fit an ordered UV network or approximate unordered curves and point samples.",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "NetworkSrf",
+        "Patch",
+        "Curve Network",
+        "Stiffness",
+        "Tolerance"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · NetworkSrf",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/networksrf.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Patch",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/patch.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/en/network-patch/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/en/network-patch/SKILL.md",
+      "webPath": "skills/3d/rhino/en/network-patch/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/en/network-patch/",
+      "assets": [
+        "skills/3d/rhino/en/network-patch/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/en/object-snaps",
+      "slug": "object-snaps",
+      "name": "rhino-object-snaps",
+      "title": "Persistent, one-shot and projected object snaps",
+      "description": "Choose Osnap targets and control whether picks retain their elevation.",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "ShowOsnap",
+        "ProjectOsnap",
+        "Osnap",
+        "Object snaps",
+        "One-shot",
+        "Project"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · Object snaps",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/user_interface/object_snaps.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Accurate drawing",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/user_interface/accurate_modeling.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/en/object-snaps/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/en/object-snaps/SKILL.md",
+      "webPath": "skills/3d/rhino/en/object-snaps/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/en/object-snaps/",
+      "assets": [
+        "skills/3d/rhino/en/object-snaps/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/en/offset-regions",
+      "slug": "offset-regions",
+      "name": "rhino-offset-regions",
+      "title": "Offset corners and CurveBoolean regions",
+      "description": "Control corner treatment and extract closed boundaries from overlaps.",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Offset",
+        "CurveBoolean",
+        "Round",
+        "Pick region",
+        "CombineRegions"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · Offset",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/offset.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · CurveBoolean",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/curveboolean.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/en/offset-regions/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/en/offset-regions/SKILL.md",
+      "webPath": "skills/3d/rhino/en/offset-regions/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/en/offset-regions/",
+      "assets": [
+        "skills/3d/rhino/en/offset-regions/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/en/offset-shell",
+      "slug": "offset-shell",
+      "name": "rhino-offset-shell",
+      "title": "OffsetSrf walls, Shell openings and planar caps",
+      "description": "Build thickness from an open skin or hollow a closed polysurface by removing faces.",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "OffsetSrf",
+        "Shell",
+        "Cap",
+        "BothSides",
+        "Solid"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · OffsetSrf",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/offsetsrf.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Cap",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/cap.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/en/offset-shell/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/en/offset-shell/SKILL.md",
+      "webPath": "skills/3d/rhino/en/offset-shell/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/en/offset-shell/",
+      "assets": [
+        "skills/3d/rhino/en/offset-shell/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/en/project-pull",
+      "slug": "project-pull",
+      "name": "rhino-project-pull",
+      "title": "Project directions and Pull to surface normals",
+      "description": "Place curves on a target using parallel rays or local closest points.",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Project",
+        "Pull",
+        "CPlaneZ",
+        "Surface normal"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · Project",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/project.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Pull",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/pull.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/en/project-pull/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/en/project-pull/SKILL.md",
+      "webPath": "skills/3d/rhino/en/project-pull/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/en/project-pull/",
+      "assets": [
+        "skills/3d/rhino/en/project-pull/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/en/quad-remesh",
+      "slug": "quad-remesh",
+      "name": "rhino-quad-remesh",
+      "title": "QuadRemesh density, guides and SubD output",
+      "description": "Guide edge flow and distribute a target quad budget before converting to SubD.",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "QuadRemesh",
+        "Guide Curves",
+        "SubD",
+        "Symmetry",
+        "Adaptive Size"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · QuadReMesh",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/quadremesh.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · ToNURBS",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/tonurbs.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/en/quad-remesh/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/en/quad-remesh/SKILL.md",
+      "webPath": "skills/3d/rhino/en/quad-remesh/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/en/quad-remesh/",
+      "assets": [
+        "skills/3d/rhino/en/quad-remesh/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/en/render-materials",
+      "slug": "render-materials",
+      "name": "rhino-render-materials",
+      "title": "Physically based materials, environments and rendering",
+      "description": "Assign materials by layer or object and control reflected lighting with environment settings.",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Materials",
+        "Environments",
+        "Render",
+        "BatchRenderNamedViews",
+        "PBR",
+        "Roughness",
+        "Environment"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · Materials",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/materials.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Environments",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/environments.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Render",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/render.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · NamedView",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/namedview.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/en/render-materials/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/en/render-materials/SKILL.md",
+      "webPath": "skills/3d/rhino/en/render-materials/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/en/render-materials/",
+      "assets": [
+        "skills/3d/rhino/en/render-materials/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/en/selection-filters",
+      "slug": "selection-filters",
+      "name": "rhino-selection-filters",
+      "title": "Selection filters, sub-objects and saved sets",
+      "description": "Limit picks to eligible types and recall a set independently of layers.",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "SelectionFilter",
+        "SelectionFilterNone",
+        "NamedSelections",
+        "Sub-object selection",
+        "Window",
+        "Crossing"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · SelectionFilter",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/selectionfilter.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Shortcuts by function",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/user_interface/shortcuts.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · NamedSelections",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/namedselections.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/en/selection-filters/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/en/selection-filters/SKILL.md",
+      "webPath": "skills/3d/rhino/en/selection-filters/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/en/selection-filters/",
+      "assets": [
+        "skills/3d/rhino/en/selection-filters/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/en/shrinkwrap-mesh",
+      "slug": "shrinkwrap-mesh",
+      "name": "rhino-shrinkwrap-mesh",
+      "title": "ShrinkWrap resolution, offset and watertight output",
+      "description": "Wrap fragmented geometry into a printable mesh while controlling feature loss.",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "ShrinkWrap",
+        "ShowEdges",
+        "QuadRemesh",
+        "Watertight Mesh",
+        "3D printing"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · ShrinkWrap",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/shrinkwrap.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · ShowEdges",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/showedges.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · QuadReMesh",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/quadremesh.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/en/shrinkwrap-mesh/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/en/shrinkwrap-mesh/SKILL.md",
+      "webPath": "skills/3d/rhino/en/shrinkwrap-mesh/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/en/shrinkwrap-mesh/",
+      "assets": [
+        "skills/3d/rhino/en/shrinkwrap-mesh/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/en/solid-face-editing",
+      "slug": "solid-face-editing",
+      "name": "rhino-solid-face-editing",
+      "title": "Solid grips, face movement and WireCut depth",
+      "description": "Change a polysurface through edge endpoints, a whole face or a swept cutting profile.",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "SolidPtOn",
+        "MoveFace",
+        "WireCut"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · PointsOn",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/pointson.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · MoveFace",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/moveface.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · WireCut",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/wirecut.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/en/solid-face-editing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/en/solid-face-editing/SKILL.md",
+      "webPath": "skills/3d/rhino/en/solid-face-editing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/en/solid-face-editing/",
+      "assets": [
+        "skills/3d/rhino/en/solid-face-editing/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/en/subd-bridge-stitch",
+      "slug": "subd-bridge-stitch",
+      "name": "rhino-subd-bridge-stitch",
+      "title": "Bridge strips and Stitch locations",
+      "description": "Connect equal-count boundaries with new faces or move paired components together.",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Bridge",
+        "Stitch",
+        "SubD",
+        "Edge Loop",
+        "Alignment"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · Bridge",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/bridge.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Stitch",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/stitch.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/en/subd-bridge-stitch/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/en/subd-bridge-stitch/SKILL.md",
+      "webPath": "skills/3d/rhino/en/subd-bridge-stitch/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/en/subd-bridge-stitch/",
+      "assets": [
+        "skills/3d/rhino/en/subd-bridge-stitch/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/en/subd-creases",
+      "slug": "subd-creases",
+      "name": "rhino-subd-creases",
+      "title": "Weighted soft creases and hard SubD edges",
+      "description": "Vary sharpness along an edge chain while retaining a continuous soft transition.",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Crease",
+        "RemoveCrease",
+        "SubDCrease",
+        "SelSubDEdges",
+        "ShowEdges",
+        "SubD",
+        "Soft Crease",
+        "Weight"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · Crease",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/crease.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · SubDDisplayToggle",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/subddisplaytoggle.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · ShowEdges",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/showedges.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/en/subd-creases/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/en/subd-creases/SKILL.md",
+      "webPath": "skills/3d/rhino/en/subd-creases/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/en/subd-creases/",
+      "assets": [
+        "skills/3d/rhino/en/subd-creases/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/en/subd-edge-loops",
+      "slug": "subd-edge-loops",
+      "name": "rhino-subd-edge-loops",
+      "title": "InsertEdge, Slide and bevel support loops",
+      "description": "Place new loops and adjust edge spacing with proportional or absolute offsets.",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "InsertEdge",
+        "Slide",
+        "Bevel"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · InsertEdge",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/insertedge.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Slide",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/slide.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Bevel",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/bevel.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Crease",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/crease.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/en/subd-edge-loops/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/en/subd-edge-loops/SKILL.md",
+      "webPath": "skills/3d/rhino/en/subd-edge-loops/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/en/subd-edge-loops/",
+      "assets": [
+        "skills/3d/rhino/en/subd-edge-loops/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/en/subd-form",
+      "slug": "subd-form",
+      "name": "rhino-subd-form",
+      "title": "SubD cages, MultiPipe junctions and reflection",
+      "description": "Set initial topology and maintain symmetry while editing the smooth limit form.",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "SubDBox",
+        "SubDDisplayToggle",
+        "MultiPipe",
+        "Reflect",
+        "RemoveSymmetry",
+        "Box",
+        "Smooth"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · SubDBox",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/subdprimitives.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · SubDDisplayToggle",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/subddisplaytoggle.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · MultiPipe",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/multipipe.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Reflect",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/subd_symmetry_commands.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/en/subd-form/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/en/subd-form/SKILL.md",
+      "webPath": "skills/3d/rhino/en/subd-form/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/en/subd-form/",
+      "assets": [
+        "skills/3d/rhino/en/subd-form/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/en/subd-to-nurbs",
+      "slug": "subd-to-nurbs",
+      "name": "rhino-subd-to-nurbs",
+      "title": "ToNURBS face packing and extraordinary vertices",
+      "description": "Control patch count and smoothness near irregular SubD vertices during conversion.",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "ToNURBS",
+        "Zebra",
+        "SubD",
+        "Face packing",
+        "Extraordinary Vertex"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · ToNURBS",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/tonurbs.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Zebra",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/zebra.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/en/subd-to-nurbs/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/en/subd-to-nurbs/SKILL.md",
+      "webPath": "skills/3d/rhino/en/subd-to-nurbs/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/en/subd-to-nurbs/",
+      "assets": [
+        "skills/3d/rhino/en/subd-to-nurbs/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/en/surface-blends",
+      "slug": "surface-blends",
+      "name": "rhino-surface-blends",
+      "title": "BlendSrf continuity, bulge and section alignment",
+      "description": "Bridge two surface edges with independent continuity and editable shape curves.",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "BlendSrf",
+        "Zebra",
+        "End influence",
+        "Add Shapes"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · BlendSrf",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/blendsrf.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Zebra",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/zebra.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/en/surface-blends/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/en/surface-blends/SKILL.md",
+      "webPath": "skills/3d/rhino/en/surface-blends/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/en/surface-blends/",
+      "assets": [
+        "skills/3d/rhino/en/surface-blends/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/en/surface-curve-extraction",
+      "slug": "surface-curve-extraction",
+      "name": "rhino-surface-curve-extraction",
+      "title": "Intersection curves, boundaries and isocurves",
+      "description": "Derive curves from shared geometry, trim boundaries, UV parameters or two views.",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Intersect",
+        "IntersectTwoSets",
+        "DupEdge",
+        "DupBorder",
+        "ExtractIsocurve",
+        "Crv2View"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · Intersect",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/intersect.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · DupEdge",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/dupedge.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · DupBorder",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/dupborder.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · ExtractIsocurve",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/extractisocurve.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Crv2View",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/crv2view.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/en/surface-curve-extraction/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/en/surface-curve-extraction/SKILL.md",
+      "webPath": "skills/3d/rhino/en/surface-curve-extraction/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/en/surface-curve-extraction/",
+      "assets": [
+        "skills/3d/rhino/en/surface-curve-extraction/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/en/surface-fillets",
+      "slug": "surface-fillets",
+      "name": "rhino-surface-fillets",
+      "title": "Surface fillets, edge handles and rail types",
+      "description": "Choose a fillet input and specify whether radius or rail spacing governs the blend.",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "FilletSrf",
+        "VariableFilletSrf",
+        "FilletEdge",
+        "RollingBall",
+        "DistBetweenRails",
+        "AddHandle"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · ChamferSrf",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/chamfersrf.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · VariableFilletSrf",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/variablefilletsrf.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · FilletEdge",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/filletedge.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/en/surface-fillets/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/en/surface-fillets/SKILL.md",
+      "webPath": "skills/3d/rhino/en/surface-fillets/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/en/surface-fillets/",
+      "assets": [
+        "skills/3d/rhino/en/surface-fillets/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/en/surface-flattening",
+      "slug": "surface-flattening",
+      "name": "rhino-surface-flattening",
+      "title": "Developable unrolling and compound flattening",
+      "description": "Choose a flattening method by Gaussian curvature and control allowed distortion.",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "CurvatureAnalysis",
+        "UnrollSrf",
+        "Squish",
+        "SquishBack"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · UnrollSrf",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/unrollsrf.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Squish",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/squish.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Curvature",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/curvature.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/en/surface-flattening/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/en/surface-flattening/SKILL.md",
+      "webPath": "skills/3d/rhino/en/surface-flattening/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/en/surface-flattening/",
+      "assets": [
+        "skills/3d/rhino/en/surface-flattening/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/en/surface-matching",
+      "slug": "surface-matching",
+      "name": "rhino-surface-matching",
+      "title": "MatchSrf edge correspondence and G2 continuity",
+      "description": "Reshape an untrimmed edge while preserving the far edge and controlling isocurve flow.",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "MatchSrf",
+        "Zebra",
+        "CurvatureGraph",
+        "G2",
+        "Continuity",
+        "Isocurves"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · MatchSrf",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/matchsrf.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Zebra",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/zebra.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Curvature",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/curvature.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/en/surface-matching/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/en/surface-matching/SKILL.md",
+      "webPath": "skills/3d/rhino/en/surface-matching/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/en/surface-matching/",
+      "assets": [
+        "skills/3d/rhino/en/surface-matching/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/en/surface-reflections",
+      "slug": "surface-reflections",
+      "name": "rhino-surface-reflections",
+      "title": "Surface directions, zebra stripes and environment maps",
+      "description": "Inspect UV orientation and distinguish gaps, tangent breaks and curvature changes in reflections.",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Dir",
+        "Zebra",
+        "EMap",
+        "G0",
+        "G1",
+        "G2"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · Dir",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/dir.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Zebra",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/zebra.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · EMap",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/emap.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/en/surface-reflections/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/en/surface-reflections/SKILL.md",
+      "webPath": "skills/3d/rhino/en/surface-reflections/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/en/surface-reflections/",
+      "assets": [
+        "skills/3d/rhino/en/surface-reflections/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/en/sweep-rails",
+      "slug": "sweep-rails",
+      "name": "rhino-sweep-rails",
+      "title": "Sweep frames, two-rail scaling and slashes",
+      "description": "Select a rail strategy and prevent unintended rotation or height changes.",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Sweep1",
+        "Sweep2",
+        "NetworkSrf"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · Sweep1",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/sweep1.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Sweep2",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/sweep2.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · NetworkSrf",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/networksrf.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/en/sweep-rails/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/en/sweep-rails/SKILL.md",
+      "webPath": "skills/3d/rhino/en/sweep-rails/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/en/sweep-rails/",
+      "assets": [
+        "skills/3d/rhino/en/sweep-rails/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/en/texture-mapping",
+      "slug": "texture-mapping",
+      "name": "rhino-texture-mapping",
+      "title": "Mapping channels, projection widgets and UV islands",
+      "description": "Place textures with projection primitives or edit seams and islands in UV space.",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "ApplyPlanarMapping",
+        "ApplyBoxMapping",
+        "ApplyCylindricalMapping",
+        "Unwrap",
+        "UVEditor",
+        "UV",
+        "Mapping Channel"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · Texture mapping",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/properties/texturemapping.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Materials",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/materials.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/en/texture-mapping/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/en/texture-mapping/SKILL.md",
+      "webPath": "skills/3d/rhino/en/texture-mapping/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/en/texture-mapping/",
+      "assets": [
+        "skills/3d/rhino/en/texture-mapping/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/en/tracking-constraints",
+      "slug": "tracking-constraints",
+      "name": "rhino-tracking-constraints",
+      "title": "SmartTrack, Ortho and Elevator mode",
+      "description": "Combine temporary guides, angle constraints and an explicit height pick.",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "SmartTrack",
+        "Ortho",
+        "OrthoAngle",
+        "Elevator"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · SmartTrack",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/options/modeling_aids_smarttrack.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Ortho",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/ortho.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Accurate drawing",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/user_interface/accurate_modeling.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/en/tracking-constraints/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/en/tracking-constraints/SKILL.md",
+      "webPath": "skills/3d/rhino/en/tracking-constraints/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/en/tracking-constraints/",
+      "assets": [
+        "skills/3d/rhino/en/tracking-constraints/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/en/trimmed-surfaces",
+      "slug": "trimmed-surfaces",
+      "name": "rhino-trimmed-surfaces",
+      "title": "Trim boundaries, underlying surfaces and merging",
+      "description": "Distinguish removing visible regions from reducing or merging the underlying surface.",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Trim",
+        "Split",
+        "Untrim",
+        "ShrinkTrimmedSrf",
+        "MergeSrf"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · Trim",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/trim.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Split",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/split.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · ShrinkTrimmedSrf",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/shrinktrimmedsrf.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · MergeSrf",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/mergesrf.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/en/trimmed-surfaces/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/en/trimmed-surfaces/SKILL.md",
+      "webPath": "skills/3d/rhino/en/trimmed-surfaces/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/en/trimmed-surfaces/",
+      "assets": [
+        "skills/3d/rhino/en/trimmed-surfaces/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/en/units-tolerances",
+      "slug": "units-tolerances",
+      "name": "rhino-units-tolerances",
+      "title": "Model units and joining tolerances",
+      "description": "Relate document precision to feature size, intersections and edge gaps.",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "DocumentProperties",
+        "Join",
+        "Model units",
+        "Absolute tolerance",
+        "Angle tolerance"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · Units properties",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/documentproperties/units.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Join",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/join.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · DocumentProperties",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/documentproperties.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/en/units-tolerances/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/en/units-tolerances/SKILL.md",
+      "webPath": "skills/3d/rhino/en/units-tolerances/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/en/units-tolerances/",
+      "assets": [
+        "skills/3d/rhino/en/units-tolerances/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/en/vector-export",
+      "slug": "vector-export",
+      "name": "rhino-vector-export",
+      "title": "DWG and DXF schemes, AI scale and SVG output",
+      "description": "Transfer planar CAD curves or scaled graphics without applying sheet scale twice.",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Make2D",
+        "Export",
+        "DWG",
+        "DXF",
+        "AI",
+        "SVG",
+        "Scale"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · AutoCAD (.dwg, .dxf) import/export",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/fileio/autocad_dwg_dxf_import_export.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Adobe Illustrator (.ai) Import/Export",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/fileio/ai_ai_import_export.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Scalable Vector Graphics (.svg) import/export",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/fileio/scalable%20vector%20graphics_svg_import_export.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Export",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/export.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Make2D",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/make2d.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/en/vector-export/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/en/vector-export/SKILL.md",
+      "webPath": "skills/3d/rhino/en/vector-export/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/en/vector-export/",
+      "assets": [
+        "skills/3d/rhino/en/vector-export/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/en/viewport-navigation",
+      "slug": "viewport-navigation",
+      "name": "rhino-viewport-navigation",
+      "title": "Viewport targets, orbit and named views",
+      "description": "Control the orbit center and recall a camera without moving geometry.",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "RotateView",
+        "Pan",
+        "Zoom",
+        "NamedView",
+        "NamedCPlane",
+        "Orbit"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · RotateView",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/rotateview.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Pan",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/pan.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Zoom",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/zoom.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · NamedView",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/namedview.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · NamedCPlane",
+          "url": "https://docs.mcneel.com/rhino/8/help/en-us/commands/namedcplane.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/en/viewport-navigation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/en/viewport-navigation/SKILL.md",
+      "webPath": "skills/3d/rhino/en/viewport-navigation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/en/viewport-navigation/",
+      "assets": [
+        "skills/3d/rhino/en/viewport-navigation/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/zh-CN/annotation-print",
+      "slug": "annotation-print",
+      "name": "rhino-annotation-print",
+      "title": "注解比例、尺寸标注与打印线宽",
+      "description": "统一不同比例子视图中的文字大小，预览打印线条。",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "DocumentProperties",
+        "Dim",
+        "DimAligned",
+        "PrintDisplay",
+        "Print",
+        "注解样式",
+        "打印线宽",
+        "缩放比"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · 注解属性",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/documentproperties/annotation.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Dim",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/dimension_commands.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · PrintDisplay",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/printdisplay.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Print",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/print.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/zh-CN/annotation-print/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/zh-CN/annotation-print/SKILL.md",
+      "webPath": "skills/3d/rhino/zh-CN/annotation-print/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/zh-CN/annotation-print/",
+      "assets": [
+        "skills/3d/rhino/zh-CN/annotation-print/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/zh-CN/blend-curves",
+      "slug": "blend-curves",
+      "name": "rhino-blend-curves",
+      "title": "可调式混接曲线与端部控制杆",
+      "description": "在两端分别指定 G0 至 G4 连续性，插入过渡曲线。",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "BlendCrv",
+        "CurvatureGraph",
+        "正切",
+        "曲率",
+        "连续性"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · BlendCrv",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/blendcrv.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Curvature",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/curvature.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/zh-CN/blend-curves/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/zh-CN/blend-curves/SKILL.md",
+      "webPath": "skills/3d/rhino/zh-CN/blend-curves/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/zh-CN/blend-curves/",
+      "assets": [
+        "skills/3d/rhino/zh-CN/blend-curves/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/zh-CN/block-definitions",
+      "slug": "block-definitions",
+      "name": "rhino-block-definitions",
+      "title": "图块定义、引例与外部连结",
+      "description": "管理图块共享编辑，指定插入定义的几何储存位置。",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Block",
+        "Insert",
+        "BlockManager",
+        "BlockEdit",
+        "CreateUniqueBlock",
+        "置入",
+        "连结"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · Block",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/block.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Insert",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/insert.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/zh-CN/block-definitions/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/zh-CN/block-definitions/SKILL.md",
+      "webPath": "skills/3d/rhino/zh-CN/block-definitions/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/zh-CN/block-definitions/",
+      "assets": [
+        "skills/3d/rhino/zh-CN/block-definitions/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/zh-CN/boolean-solids",
+      "slug": "boolean-solids",
+      "name": "rhino-boolean-solids",
+      "title": "布尔区域、运算顺序与失败诊断",
+      "description": "根据保留体积判断联集、差集、交集和布尔运算分割的结果。",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "BooleanUnion",
+        "BooleanIntersection",
+        "BooleanDifference",
+        "BooleanSplit",
+        "Boolean2Objects",
+        "Intersect",
+        "Dir",
+        "实体",
+        "布尔运算"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · BooleanUnion",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/booleanunion.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Intersect",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/intersect.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Dir",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/dir.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/zh-CN/boolean-solids/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/zh-CN/boolean-solids/SKILL.md",
+      "webPath": "skills/3d/rhino/zh-CN/boolean-solids/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/zh-CN/boolean-solids/",
+      "assets": [
+        "skills/3d/rhino/zh-CN/boolean-solids/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/zh-CN/boundary-surfaces",
+      "slug": "boundary-surfaces",
+      "name": "rhino-boundary-surfaces",
+      "title": "边界建面与轮廓旋转成形",
+      "description": "根据平面边界、空间边缘或旋转轴选择建面方法。",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "PlanarSrf",
+        "EdgeSrf",
+        "Revolve",
+        "RailRevolve",
+        "平面曲线",
+        "边缘曲线"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · PlanarSrf",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/planarsrf.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · EdgeSrf",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/edgesrf.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Revolve",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/revolve.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · RailRevolve",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/railrevolve.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/zh-CN/boundary-surfaces/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/zh-CN/boundary-surfaces/SKILL.md",
+      "webPath": "skills/3d/rhino/zh-CN/boundary-surfaces/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/zh-CN/boundary-surfaces/",
+      "assets": [
+        "skills/3d/rhino/zh-CN/boundary-surfaces/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/zh-CN/cad-exchange",
+      "slug": "cad-exchange",
+      "name": "rhino-cad-exchange",
+      "title": "3DM 副本与 STEP、IGES 交换",
+      "description": "保留原生文件数据，或为 CAD 交换设置单位、修剪信息和配置。",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "SaveAs",
+        "SaveACopy",
+        "Export",
+        "StepUnitsAndTolerance",
+        "3DM",
+        "STEP",
+        "IGES"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · Save",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/save.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Export",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/export.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · STEP (.stp; .step) 导入/导出",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/fileio/step_stp_import_export.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Initial Graphics Exchange Specifications (.iges) 导入/导出",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/fileio/iges_iges_import_export.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/zh-CN/cad-exchange/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/zh-CN/cad-exchange/SKILL.md",
+      "webPath": "skills/3d/rhino/zh-CN/cad-exchange/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/zh-CN/cad-exchange/",
+      "assets": [
+        "skills/3d/rhino/zh-CN/cad-exchange/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/zh-CN/clipping-sections",
+      "slug": "clipping-sections",
+      "name": "rhino-clipping-sections",
+      "title": "截平面厚度、剖面类型与图纸",
+      "description": "按视图和物件限制截断范围，指定剖面样式并生成图纸。",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "ClippingPlane",
+        "ClippingSections",
+        "Layer",
+        "ClippingDrawings",
+        "UpdateClippingDrawings",
+        "剖面类型",
+        "自定义厚度"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · clippingplane",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/clippingplane.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · 剖面类型",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/popup_moreinformation/sectionstyle.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Layer",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/layer.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/zh-CN/clipping-sections/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/zh-CN/clipping-sections/SKILL.md",
+      "webPath": "skills/3d/rhino/zh-CN/clipping-sections/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/zh-CN/clipping-sections/",
+      "assets": [
+        "skills/3d/rhino/zh-CN/clipping-sections/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/zh-CN/command-aliases",
+      "slug": "command-aliases",
+      "name": "rhino-command-aliases",
+      "title": "指令行、别名与跨语言巨集",
+      "description": "用别名调用一串英文指令和选项，让巨集跨语言运行。",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "别名",
+        "指令巨集",
+        "指令行",
+        "Zoom"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · 别名选项",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/options/aliases.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Rhino 脚本",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/information/rhinoscripting.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Rhino 视窗",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/user_interface/rhino_window.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Zoom",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/zoom.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Grasshopper",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/grasshopper.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/zh-CN/command-aliases/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/zh-CN/command-aliases/SKILL.md",
+      "webPath": "skills/3d/rhino/zh-CN/command-aliases/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/zh-CN/command-aliases/",
+      "assets": [
+        "skills/3d/rhino/zh-CN/command-aliases/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/zh-CN/construction-planes",
+      "slug": "construction-planes",
+      "name": "rhino-construction-planes",
+      "title": "工作平面定位与自动对齐",
+      "description": "设定局部 XY 坐标系，控制自动工作平面何时跟随选取。",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "CPlane",
+        "AutoAlignCPlane",
+        "NamedCPlane",
+        "三点",
+        "曲面"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · CPlane",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/cplane.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · NamedCPlane",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/namedcplane.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/zh-CN/construction-planes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/zh-CN/construction-planes/SKILL.md",
+      "webPath": "skills/3d/rhino/zh-CN/construction-planes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/zh-CN/construction-planes/",
+      "assets": [
+        "skills/3d/rhino/zh-CN/construction-planes/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/zh-CN/curvature-draft",
+      "slug": "curvature-draft",
+      "name": "rhino-curvature-draft",
+      "title": "曲率范围与拔模角度阈值",
+      "description": "读取主曲率，并按指定脱模方向判断拔模角正负。",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "CurvatureAnalysis",
+        "DraftAngleAnalysis",
+        "高斯",
+        "平均",
+        "半径"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · Curvature",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/curvature.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · DraftAngleAnalysis",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/draftangleanalysis.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/zh-CN/curvature-draft/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/zh-CN/curvature-draft/SKILL.md",
+      "webPath": "skills/3d/rhino/zh-CN/curvature-draft/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/zh-CN/curvature-draft/",
+      "assets": [
+        "skills/3d/rhino/zh-CN/curvature-draft/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/zh-CN/curve-construction",
+      "slug": "curve-construction",
+      "name": "rhino-curve-construction",
+      "title": "控制点曲线、内插曲线与阶数",
+      "description": "决定输入点是控制多边形顶点，还是曲线必须通过的位置。",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Curve",
+        "InterpCrv",
+        "PointsOn",
+        "控制点",
+        "内插点"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · Curve",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/curve.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · PointsOn",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/pointson.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/zh-CN/curve-construction/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/zh-CN/curve-construction/SKILL.md",
+      "webPath": "skills/3d/rhino/zh-CN/curve-construction/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/zh-CN/curve-construction/",
+      "assets": [
+        "skills/3d/rhino/zh-CN/curve-construction/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/zh-CN/curve-continuity",
+      "slug": "curve-continuity",
+      "name": "rhino-curve-continuity",
+      "title": "匹配曲线端点与判读曲率图形",
+      "description": "设置 G0、G1 或 G2 连续性，以相同缩放比观察接点。",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Match",
+        "CurvatureGraph",
+        "G0 · 位置",
+        "G1 · 正切",
+        "G2 · 曲率"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · Match",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/match.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Curvature",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/curvature.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/zh-CN/curve-continuity/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/zh-CN/curve-continuity/SKILL.md",
+      "webPath": "skills/3d/rhino/zh-CN/curve-continuity/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/zh-CN/curve-continuity/",
+      "assets": [
+        "skills/3d/rhino/zh-CN/curve-continuity/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/zh-CN/curve-corners",
+      "slug": "curve-corners",
+      "name": "rhino-curve-corners",
+      "title": "曲线圆角、双距离斜角与延伸",
+      "description": "选择转角连接形式，并控制原曲线端部的保留方式。",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Fillet",
+        "Chamfer",
+        "Extend",
+        "曲线圆角",
+        "曲线斜角",
+        "延伸"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · Fillet",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/fillet.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Chamfer",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/chamfer.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Extend",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/extend.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/zh-CN/curve-corners/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/zh-CN/curve-corners/SKILL.md",
+      "webPath": "skills/3d/rhino/zh-CN/curve-corners/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/zh-CN/curve-corners/",
+      "assets": [
+        "skills/3d/rhino/zh-CN/curve-corners/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/zh-CN/curve-rebuild",
+      "slug": "curve-rebuild",
+      "name": "rhino-curve-rebuild",
+      "title": "重建点数与公差逼近",
+      "description": "用均匀或自适应布点平衡控制点数量与偏差。",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Rebuild",
+        "RebuildCrvNonUniform",
+        "FitCrv",
+        "重建",
+        "重新逼近公差"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · Rebuild",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/rebuild.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · FitCrv",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/fitcrv.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/zh-CN/curve-rebuild/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/zh-CN/curve-rebuild/SKILL.md",
+      "webPath": "skills/3d/rhino/zh-CN/curve-rebuild/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/zh-CN/curve-rebuild/",
+      "assets": [
+        "skills/3d/rhino/zh-CN/curve-rebuild/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/zh-CN/display-modes",
+      "slug": "display-modes",
+      "name": "rhino-display-modes",
+      "title": "工作视窗显示模式与可见性控制",
+      "description": "在建模、材质与线稿视图之间切换并自定义边缘显示。",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "SetDisplayMode",
+        "著色模式",
+        "渲染模式",
+        "极地模式",
+        "工程图模式",
+        "单色模式",
+        "钢笔模式"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · 视图显示模式选项",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/options/view_displaymode_options.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · 极地显示模式选项",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/options/view_displaymodes_arctic.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · 工程图显示模式选项",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/options/view_displaymodes_technical.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/zh-CN/display-modes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/zh-CN/display-modes/SKILL.md",
+      "webPath": "skills/3d/rhino/zh-CN/display-modes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/zh-CN/display-modes/",
+      "assets": [
+        "skills/3d/rhino/zh-CN/display-modes/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/zh-CN/edge-diagnostics",
+      "slug": "edge-diagnostics",
+      "name": "rhino-edge-diagnostics",
+      "title": "外露边缘、非流形接缝与封闭实体修复",
+      "description": "区分损坏物件和开放边界，按边缘连接的面数选择修复方法。",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Check",
+        "SelBadObjects",
+        "SelOpenPolysrf",
+        "ShowEdges",
+        "Cap",
+        "Join",
+        "JoinEdge",
+        "外露边缘",
+        "非流形的边缘"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · ShowEdges",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/showedges.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · JoinEdge",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/joinedge.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Join",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/join.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Cap",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/cap.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · 选取指令",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/selection_commands.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Check",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/check.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/zh-CN/edge-diagnostics/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/zh-CN/edge-diagnostics/SKILL.md",
+      "webPath": "skills/3d/rhino/zh-CN/edge-diagnostics/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/zh-CN/edge-diagnostics/",
+      "assets": [
+        "skills/3d/rhino/zh-CN/edge-diagnostics/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/zh-CN/extrude-pushpull",
+      "slug": "extrude-pushpull",
+      "name": "rhino-extrude-pushpull",
+      "title": "曲线直线挤出与区域推拉",
+      "description": "在独立挤出物件和直接增减面上体积之间选择。",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "ExtrudeCrv",
+        "PushPull",
+        "挤出",
+        "延伸",
+        "实体"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · ExtrudeCrv",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/extrudecrv.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · PushPull",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/pushpull.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/zh-CN/extrude-pushpull/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/zh-CN/extrude-pushpull/SKILL.md",
+      "webPath": "skills/3d/rhino/zh-CN/extrude-pushpull/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/zh-CN/extrude-pushpull/",
+      "assets": [
+        "skills/3d/rhino/zh-CN/extrude-pushpull/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/zh-CN/flow-cage",
+      "slug": "flow-cage",
+      "name": "rhino-flow-cage",
+      "title": "沿着曲面流动与变形控制器衰减",
+      "description": "按曲面坐标映射几何，或通过控制器分配变形。",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "FlowAlongSrf",
+        "Dir",
+        "CageEdit",
+        "UDT",
+        "UV",
+        "变形"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · FlowAlongSrf",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/flowalongsrf.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · CageEdit",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/cageedit.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Dir",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/dir.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/zh-CN/flow-cage/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/zh-CN/flow-cage/SKILL.md",
+      "webPath": "skills/3d/rhino/zh-CN/flow-cage/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/zh-CN/flow-cage/",
+      "assets": [
+        "skills/3d/rhino/zh-CN/flow-cage/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/zh-CN/grasshopper-geometry",
+      "slug": "grasshopper-geometry",
+      "name": "rhino-grasshopper-geometry",
+      "title": "Grasshopper 几何引用、预览模式与烘焙",
+      "description": "区分来自 Rhino 的引用、运算预览和烘焙后的文件物件。",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Grasshopper",
+        "引用",
+        "预览",
+        "烘焙"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · Grasshopper",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/grasshopper.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/zh-CN/grasshopper-geometry/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/zh-CN/grasshopper-geometry/SKILL.md",
+      "webPath": "skills/3d/rhino/zh-CN/grasshopper-geometry/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/zh-CN/grasshopper-geometry/",
+      "assets": [
+        "skills/3d/rhino/zh-CN/grasshopper-geometry/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/zh-CN/gumball-handles",
+      "slug": "gumball-handles",
+      "name": "rhino-gumball-handles",
+      "title": "操作轴的变换、挤出与切割控制杆",
+      "description": "区分轴上的控制杆，在拖动中复制物件或单独定位操作轴。",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Gumball",
+        "GumballRelocate",
+        "操作轴",
+        "挤出控制杆",
+        "切割控制杆",
+        "可锁点"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · Gumball",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/gumball.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/zh-CN/gumball-handles/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/zh-CN/gumball-handles/SKILL.md",
+      "webPath": "skills/3d/rhino/zh-CN/gumball-handles/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/zh-CN/gumball-handles/",
+      "assets": [
+        "skills/3d/rhino/zh-CN/gumball-handles/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/zh-CN/layer-hierarchy",
+      "slug": "layer-hierarchy",
+      "name": "rhino-layer-hierarchy",
+      "title": "图层层级、物件属性与锁定",
+      "description": "用子图层组织物件，区分父图层控制的状态和本层设置。",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Layer",
+        "NamedSelections",
+        "图层",
+        "子图层",
+        "锁定"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · Layer",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/layer.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · NamedSelections",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/namedselections.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/zh-CN/layer-hierarchy/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/zh-CN/layer-hierarchy/SKILL.md",
+      "webPath": "skills/3d/rhino/zh-CN/layer-hierarchy/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/zh-CN/layer-hierarchy/",
+      "assets": [
+        "skills/3d/rhino/zh-CN/layer-hierarchy/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/zh-CN/layout-detail-scale",
+      "slug": "layout-detail-scale",
+      "name": "rhino-layout-detail-scale",
+      "title": "图纸配置子视图比例、锁定与图层覆盖",
+      "description": "设置纸上尺寸与模型尺寸的对应关系，逐个子视图控制图层显示。",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Layout",
+        "Detail",
+        "Layer",
+        "子视图",
+        "缩放比",
+        "锁定",
+        "打印线宽"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · Layout",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/layout.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Detail",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/detail.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Layer",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/layer.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/zh-CN/layout-detail-scale/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/zh-CN/layout-detail-scale/SKILL.md",
+      "webPath": "skills/3d/rhino/zh-CN/layout-detail-scale/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/zh-CN/layout-detail-scale/",
+      "assets": [
+        "skills/3d/rhino/zh-CN/layout-detail-scale/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/zh-CN/loft-seams",
+      "slug": "loft-seams",
+      "name": "rhino-loft-seams",
+      "title": "放样接缝、型式与断面逼近",
+      "description": "对齐断面方向，控制放样曲面的插值与控制点结构。",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Loft",
+        "放样",
+        "接缝",
+        "重建点数",
+        "重新逼近公差"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · Loft",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/loft.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/zh-CN/loft-seams/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/zh-CN/loft-seams/SKILL.md",
+      "webPath": "skills/3d/rhino/zh-CN/loft-seams/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/zh-CN/loft-seams/",
+      "assets": [
+        "skills/3d/rhino/zh-CN/loft-seams/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/zh-CN/make2d-projection",
+      "slug": "make2d-projection",
+      "name": "rhino-make2d-projection",
+      "title": "建立 2D 图面、线条分类与对位",
+      "description": "生成当前视图或四视图矢量线稿，分层管理可见线、隐藏线与正切边缘。",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Make2D",
+        "Intersect",
+        "视图",
+        "第三角 · 美国",
+        "第一角 · 欧洲"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · Make2D",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/make2d.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Intersect",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/intersect.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · clippingplane",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/clippingplane.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/zh-CN/make2d-projection/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/zh-CN/make2d-projection/SKILL.md",
+      "webPath": "skills/3d/rhino/zh-CN/make2d-projection/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/zh-CN/make2d-projection/",
+      "assets": [
+        "skills/3d/rhino/zh-CN/make2d-projection/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/zh-CN/mesh-export",
+      "slug": "mesh-export",
+      "name": "rhino-mesh-export",
+      "title": "STL、3MF 网格精度与 OBJ 属性",
+      "description": "设置网格弦高误差，保留打印或多边形编辑需要的属性。",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Export",
+        "Mesh",
+        "STL",
+        "3MF",
+        "OBJ",
+        "网格精度"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · Mesh",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/mesh.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Stereolithography (.stl) 导入/导出",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/fileio/stereolithography_stl_import_export.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Windows Metafile (.3mf) 导出",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/fileio/3mf.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · OBJ (.obj) 导入/导出",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/fileio/wavefront_obj_import_export.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Export",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/export.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/zh-CN/mesh-export/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/zh-CN/mesh-export/SKILL.md",
+      "webPath": "skills/3d/rhino/zh-CN/mesh-export/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/zh-CN/mesh-export/",
+      "assets": [
+        "skills/3d/rhino/zh-CN/mesh-export/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/zh-CN/mesh-repair",
+      "slug": "mesh-repair",
+      "name": "rhino-mesh-repair",
+      "title": "网格修复、法线与网格布尔运算",
+      "description": "按缺陷类型修复网格，选择输出网格分件的布尔运算。",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "MeshRepair",
+        "MeshBooleanUnion",
+        "MeshBooleanDifference",
+        "MeshBooleanIntersection",
+        "MeshBooleanSplit",
+        "ShowEdges",
+        "网格布尔运算",
+        "网格法线"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · MeshRepair",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/meshrepair.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · MeshBooleanUnion",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/meshboolean_commands.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · ShowEdges",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/showedges.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/zh-CN/mesh-repair/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/zh-CN/mesh-repair/SKILL.md",
+      "webPath": "skills/3d/rhino/zh-CN/mesh-repair/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/zh-CN/mesh-repair/",
+      "assets": [
+        "skills/3d/rhino/zh-CN/mesh-repair/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/zh-CN/network-patch",
+      "slug": "network-patch",
+      "name": "rhino-network-patch",
+      "title": "网线公差与嵌面拟合",
+      "description": "对有序双向网线或散布的曲线与点进行曲面拟合。",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "NetworkSrf",
+        "Patch",
+        "网线",
+        "嵌面",
+        "硬度",
+        "公差"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · NetworkSrf",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/networksrf.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Patch",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/patch.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/zh-CN/network-patch/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/zh-CN/network-patch/SKILL.md",
+      "webPath": "skills/3d/rhino/zh-CN/network-patch/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/zh-CN/network-patch/",
+      "assets": [
+        "skills/3d/rhino/zh-CN/network-patch/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/zh-CN/object-snaps",
+      "slug": "object-snaps",
+      "name": "rhino-object-snaps",
+      "title": "持续性、单次性与投影物件锁点",
+      "description": "管理对象捕捉的目标类型，决定锁点是否保留高度。",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "ShowOsnap",
+        "ProjectOsnap",
+        "Osnap",
+        "物件锁点",
+        "对象捕捉",
+        "单次性物件锁点",
+        "投影"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · 物件锁点",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/user_interface/object_snaps.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · 精确建模",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/user_interface/accurate_modeling.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/zh-CN/object-snaps/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/zh-CN/object-snaps/SKILL.md",
+      "webPath": "skills/3d/rhino/zh-CN/object-snaps/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/zh-CN/object-snaps/",
+      "assets": [
+        "skills/3d/rhino/zh-CN/object-snaps/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/zh-CN/offset-regions",
+      "slug": "offset-regions",
+      "name": "rhino-offset-regions",
+      "title": "偏移转角与曲线布尔区域",
+      "description": "设置偏移转角，从重叠曲线提取封闭边界。",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Offset",
+        "CurveBoolean",
+        "圆角",
+        "选择区域",
+        "结合区域"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · Offset",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/offset.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · CurveBoolean",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/curveboolean.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/zh-CN/offset-regions/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/zh-CN/offset-regions/SKILL.md",
+      "webPath": "skills/3d/rhino/zh-CN/offset-regions/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/zh-CN/offset-regions/",
+      "assets": [
+        "skills/3d/rhino/zh-CN/offset-regions/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/zh-CN/offset-shell",
+      "slug": "offset-shell",
+      "name": "rhino-offset-shell",
+      "title": "偏移曲面侧壁、薄壳开口与平面加盖",
+      "description": "从开放表皮生成厚度，或移除指定面形成薄壳。",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "OffsetSrf",
+        "Shell",
+        "Cap",
+        "两侧",
+        "实体",
+        "薄壳"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · OffsetSrf",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/offsetsrf.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Cap",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/cap.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/zh-CN/offset-shell/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/zh-CN/offset-shell/SKILL.md",
+      "webPath": "skills/3d/rhino/zh-CN/offset-shell/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/zh-CN/offset-shell/",
+      "assets": [
+        "skills/3d/rhino/zh-CN/offset-shell/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/zh-CN/project-pull",
+      "slug": "project-pull",
+      "name": "rhino-project-pull",
+      "title": "定向投影与沿曲面法线拉回",
+      "description": "通过平行投射或局部最近点将曲线放到目标表面。",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Project",
+        "Pull",
+        "工作平面Z",
+        "曲面法线"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · Project",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/project.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Pull",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/pull.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/zh-CN/project-pull/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/zh-CN/project-pull/SKILL.md",
+      "webPath": "skills/3d/rhino/zh-CN/project-pull/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/zh-CN/project-pull/",
+      "assets": [
+        "skills/3d/rhino/zh-CN/project-pull/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/zh-CN/quad-remesh",
+      "slug": "quad-remesh",
+      "name": "rhino-quad-remesh",
+      "title": "四边面重构密度、导向曲线与细分输出",
+      "description": "转换细分物件前，控制四边面数量分配和边缘走向。",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "QuadRemesh",
+        "导向曲线",
+        "细分物件",
+        "对称轴",
+        "自适应大小"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · QuadReMesh",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/quadremesh.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · ToNURBS",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/tonurbs.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/zh-CN/quad-remesh/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/zh-CN/quad-remesh/SKILL.md",
+      "webPath": "skills/3d/rhino/zh-CN/quad-remesh/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/zh-CN/quad-remesh/",
+      "assets": [
+        "skills/3d/rhino/zh-CN/quad-remesh/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/zh-CN/render-materials",
+      "slug": "render-materials",
+      "name": "rhino-render-materials",
+      "title": "物理基础材质、环境与渲染",
+      "description": "按图层或物件赋予材质，用环境设置控制反射与照明。",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Materials",
+        "Environments",
+        "Render",
+        "BatchRenderNamedViews",
+        "物理基础材质",
+        "粗糙度",
+        "环境"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · Materials",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/materials.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Environments",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/environments.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Render",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/render.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · NamedView",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/namedview.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/zh-CN/render-materials/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/zh-CN/render-materials/SKILL.md",
+      "webPath": "skills/3d/rhino/zh-CN/render-materials/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/zh-CN/render-materials/",
+      "assets": [
+        "skills/3d/rhino/zh-CN/render-materials/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/zh-CN/selection-filters",
+      "slug": "selection-filters",
+      "name": "rhino-selection-filters",
+      "title": "选取过滤器、子物件与已命名选集",
+      "description": "按类型限制点选和框选，跨图层保存并调用选集。",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "SelectionFilter",
+        "SelectionFilterNone",
+        "NamedSelections",
+        "子物件",
+        "框选",
+        "跨选"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · SelectionFilter",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/selectionfilter.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · 功能快捷键",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/user_interface/shortcuts.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · NamedSelections",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/namedselections.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/zh-CN/selection-filters/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/zh-CN/selection-filters/SKILL.md",
+      "webPath": "skills/3d/rhino/zh-CN/selection-filters/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/zh-CN/selection-filters/",
+      "assets": [
+        "skills/3d/rhino/zh-CN/selection-filters/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/zh-CN/shrinkwrap-mesh",
+      "slug": "shrinkwrap-mesh",
+      "name": "rhino-shrinkwrap-mesh",
+      "title": "收缩包裹分辨率、偏移与水密网格",
+      "description": "把破碎几何包裹为可打印网格，控制细节损失。",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "ShrinkWrap",
+        "ShowEdges",
+        "QuadRemesh",
+        "水密网格",
+        "3D 打印"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · ShrinkWrap",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/shrinkwrap.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · ShowEdges",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/showedges.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · QuadReMesh",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/quadremesh.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/zh-CN/shrinkwrap-mesh/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/zh-CN/shrinkwrap-mesh/SKILL.md",
+      "webPath": "skills/3d/rhino/zh-CN/shrinkwrap-mesh/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/zh-CN/shrinkwrap-mesh/",
+      "assets": [
+        "skills/3d/rhino/zh-CN/shrinkwrap-mesh/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/zh-CN/solid-face-editing",
+      "slug": "solid-face-editing",
+      "name": "rhino-solid-face-editing",
+      "title": "实体控制点、移动面与线切割深度",
+      "description": "通过边缘端点、整个面或切割轮廓修改多重曲面。",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "SolidPtOn",
+        "MoveFace",
+        "WireCut",
+        "打开点",
+        "将面移动",
+        "线切割"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · PointsOn",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/pointson.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · MoveFace",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/moveface.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · WireCut",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/wirecut.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/zh-CN/solid-face-editing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/zh-CN/solid-face-editing/SKILL.md",
+      "webPath": "skills/3d/rhino/zh-CN/solid-face-editing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/zh-CN/solid-face-editing/",
+      "assets": [
+        "skills/3d/rhino/zh-CN/solid-face-editing/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/zh-CN/subd-bridge-stitch",
+      "slug": "subd-bridge-stitch",
+      "name": "rhino-subd-bridge-stitch",
+      "title": "桥接面带与缝合位置",
+      "description": "为等边数边界增加连接面，或把成对元素移到同一位置。",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Bridge",
+        "Stitch",
+        "细分物件",
+        "边缘循环",
+        "调整对齐"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · Bridge",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/bridge.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Stitch",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/stitch.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/zh-CN/subd-bridge-stitch/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/zh-CN/subd-bridge-stitch/SKILL.md",
+      "webPath": "skills/3d/rhino/zh-CN/subd-bridge-stitch/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/zh-CN/subd-bridge-stitch/",
+      "assets": [
+        "skills/3d/rhino/zh-CN/subd-bridge-stitch/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/zh-CN/subd-creases",
+      "slug": "subd-creases",
+      "name": "rhino-subd-creases",
+      "title": "细分软锐边权重与硬锐边",
+      "description": "沿边链调整锐度，在软锐边处保留连续过渡。",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Crease",
+        "RemoveCrease",
+        "SubDCrease",
+        "SelSubDEdges",
+        "ShowEdges",
+        "细分物件",
+        "软锐边",
+        "权重"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · Crease",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/crease.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · SubDDisplayToggle",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/subddisplaytoggle.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · ShowEdges",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/showedges.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/zh-CN/subd-creases/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/zh-CN/subd-creases/SKILL.md",
+      "webPath": "skills/3d/rhino/zh-CN/subd-creases/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/zh-CN/subd-creases/",
+      "assets": [
+        "skills/3d/rhino/zh-CN/subd-creases/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/zh-CN/subd-edge-loops",
+      "slug": "subd-edge-loops",
+      "name": "rhino-subd-edge-loops",
+      "title": "插入边缘、滑动与斜角支撑回路",
+      "description": "以比例或绝对偏移放置新回路并调整边缘间距。",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "InsertEdge",
+        "Slide",
+        "Bevel",
+        "插入边缘",
+        "滑动",
+        "斜角"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · InsertEdge",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/insertedge.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Slide",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/slide.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Bevel",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/bevel.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Crease",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/crease.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/zh-CN/subd-edge-loops/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/zh-CN/subd-edge-loops/SKILL.md",
+      "webPath": "skills/3d/rhino/zh-CN/subd-edge-loops/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/zh-CN/subd-edge-loops/",
+      "assets": [
+        "skills/3d/rhino/zh-CN/subd-edge-loops/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/zh-CN/subd-form",
+      "slug": "subd-form",
+      "name": "rhino-subd-form",
+      "title": "细分控制网、多管相交与镜面对称",
+      "description": "设置初始拓扑，在编辑光滑极限曲面时保持对称。",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "SubDBox",
+        "SubDDisplayToggle",
+        "MultiPipe",
+        "Reflect",
+        "RemoveSymmetry",
+        "平坦",
+        "平滑"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · SubDBox",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/subdprimitives.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · SubDDisplayToggle",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/subddisplaytoggle.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · MultiPipe",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/multipipe.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Reflect",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/subd_symmetry_commands.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/zh-CN/subd-form/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/zh-CN/subd-form/SKILL.md",
+      "webPath": "skills/3d/rhino/zh-CN/subd-form/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/zh-CN/subd-form/",
+      "assets": [
+        "skills/3d/rhino/zh-CN/subd-form/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/zh-CN/subd-to-nurbs",
+      "slug": "subd-to-nurbs",
+      "name": "rhino-subd-to-nurbs",
+      "title": "转为 NURBS 的面封装与星点连续性",
+      "description": "细分转曲面时控制面片数量与星点附近的连续性。",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "ToNURBS",
+        "Zebra",
+        "细分物件",
+        "面封装",
+        "星点"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · ToNURBS",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/tonurbs.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Zebra",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/zebra.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/zh-CN/subd-to-nurbs/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/zh-CN/subd-to-nurbs/SKILL.md",
+      "webPath": "skills/3d/rhino/zh-CN/subd-to-nurbs/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/zh-CN/subd-to-nurbs/",
+      "assets": [
+        "skills/3d/rhino/zh-CN/subd-to-nurbs/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/zh-CN/surface-blends",
+      "slug": "surface-blends",
+      "name": "rhino-surface-blends",
+      "title": "混接曲面连续性、凸度与断面对齐",
+      "description": "用可编辑的断面连接两条曲面边缘，分别控制两侧连续性。",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "BlendSrf",
+        "Zebra",
+        "端部影响",
+        "加入断面"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · BlendSrf",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/blendsrf.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Zebra",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/zebra.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/zh-CN/surface-blends/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/zh-CN/surface-blends/SKILL.md",
+      "webPath": "skills/3d/rhino/zh-CN/surface-blends/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/zh-CN/surface-blends/",
+      "assets": [
+        "skills/3d/rhino/zh-CN/surface-blends/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/zh-CN/surface-curve-extraction",
+      "slug": "surface-curve-extraction",
+      "name": "rhino-surface-curve-extraction",
+      "title": "交线、边框与结构线提取",
+      "description": "按相交关系、修剪边界、UV 参数或两个视图生成曲线。",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Intersect",
+        "IntersectTwoSets",
+        "DupEdge",
+        "DupBorder",
+        "ExtractIsocurve",
+        "Crv2View",
+        "复制边缘",
+        "复制边框"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · Intersect",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/intersect.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · DupEdge",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/dupedge.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · DupBorder",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/dupborder.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · ExtractIsocurve",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/extractisocurve.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Crv2View",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/crv2view.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/zh-CN/surface-curve-extraction/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/zh-CN/surface-curve-extraction/SKILL.md",
+      "webPath": "skills/3d/rhino/zh-CN/surface-curve-extraction/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/zh-CN/surface-curve-extraction/",
+      "assets": [
+        "skills/3d/rhino/zh-CN/surface-curve-extraction/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/zh-CN/surface-fillets",
+      "slug": "surface-fillets",
+      "name": "rhino-surface-fillets",
+      "title": "曲面圆角、边缘控制杆与路径类型",
+      "description": "按输入类型选择圆角工具，用半径或路径间距控制过渡。",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "FilletSrf",
+        "VariableFilletSrf",
+        "FilletEdge",
+        "滚球",
+        "路径间距",
+        "新增控制杆"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · ChamferSrf",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/chamfersrf.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · VariableFilletSrf",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/variablefilletsrf.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · FilletEdge",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/filletedge.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/zh-CN/surface-fillets/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/zh-CN/surface-fillets/SKILL.md",
+      "webPath": "skills/3d/rhino/zh-CN/surface-fillets/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/zh-CN/surface-fillets/",
+      "assets": [
+        "skills/3d/rhino/zh-CN/surface-fillets/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/zh-CN/surface-flattening",
+      "slug": "surface-flattening",
+      "name": "rhino-surface-flattening",
+      "title": "可展开曲面摊平与双曲面压平",
+      "description": "根据高斯曲率选择摊平方法并控制允许的变形。",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "CurvatureAnalysis",
+        "UnrollSrf",
+        "Squish",
+        "SquishBack",
+        "摊平可展开的曲面",
+        "压平双曲面"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · UnrollSrf",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/unrollsrf.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Squish",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/squish.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Curvature",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/curvature.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/zh-CN/surface-flattening/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/zh-CN/surface-flattening/SKILL.md",
+      "webPath": "skills/3d/rhino/zh-CN/surface-flattening/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/zh-CN/surface-flattening/",
+      "assets": [
+        "skills/3d/rhino/zh-CN/surface-flattening/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/zh-CN/surface-matching",
+      "slug": "surface-matching",
+      "name": "rhino-surface-matching",
+      "title": "曲面匹配的边缘对应与 G2 连续性",
+      "description": "调整未修剪边缘的衔接方式，维持另一端并控制结构线走向。",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "MatchSrf",
+        "Zebra",
+        "CurvatureGraph",
+        "G2",
+        "连续性",
+        "结构线"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · MatchSrf",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/matchsrf.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Zebra",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/zebra.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Curvature",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/curvature.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/zh-CN/surface-matching/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/zh-CN/surface-matching/SKILL.md",
+      "webPath": "skills/3d/rhino/zh-CN/surface-matching/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/zh-CN/surface-matching/",
+      "assets": [
+        "skills/3d/rhino/zh-CN/surface-matching/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/zh-CN/surface-reflections",
+      "slug": "surface-reflections",
+      "name": "rhino-surface-reflections",
+      "title": "曲面方向、斑马纹与环境贴图",
+      "description": "检查 UV 朝向，从反射条纹判读位置、正切与曲率变化。",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Dir",
+        "Zebra",
+        "EMap",
+        "G0 位置",
+        "G1 正切",
+        "G2 曲率"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · Dir",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/dir.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Zebra",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/zebra.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · EMap",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/emap.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/zh-CN/surface-reflections/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/zh-CN/surface-reflections/SKILL.md",
+      "webPath": "skills/3d/rhino/zh-CN/surface-reflections/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/zh-CN/surface-reflections/",
+      "assets": [
+        "skills/3d/rhino/zh-CN/surface-reflections/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/zh-CN/sweep-rails",
+      "slug": "sweep-rails",
+      "name": "rhino-sweep-rails",
+      "title": "扫掠方向、双轨缩放与控制断面",
+      "description": "按路径约束选择扫掠方式，控制断面转动和高度变化。",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Sweep1",
+        "Sweep2",
+        "NetworkSrf",
+        "单轨扫掠",
+        "双轨扫掠",
+        "网线"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · Sweep1",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/sweep1.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Sweep2",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/sweep2.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · NetworkSrf",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/networksrf.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/zh-CN/sweep-rails/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/zh-CN/sweep-rails/SKILL.md",
+      "webPath": "skills/3d/rhino/zh-CN/sweep-rails/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/zh-CN/sweep-rails/",
+      "assets": [
+        "skills/3d/rhino/zh-CN/sweep-rails/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/zh-CN/texture-mapping",
+      "slug": "texture-mapping",
+      "name": "rhino-texture-mapping",
+      "title": "贴图轴通道、投影控件与 UV 岛",
+      "description": "通过投影体放置贴图，或在 UV 空间编辑接缝与贴图岛。",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "ApplyPlanarMapping",
+        "ApplyBoxMapping",
+        "ApplyCylindricalMapping",
+        "Unwrap",
+        "UVEditor",
+        "贴图轴",
+        "贴图轴通道"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · 贴图轴",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/properties/texturemapping.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Materials",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/materials.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/zh-CN/texture-mapping/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/zh-CN/texture-mapping/SKILL.md",
+      "webPath": "skills/3d/rhino/zh-CN/texture-mapping/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/zh-CN/texture-mapping/",
+      "assets": [
+        "skills/3d/rhino/zh-CN/texture-mapping/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/zh-CN/tracking-constraints",
+      "slug": "tracking-constraints",
+      "name": "rhino-tracking-constraints",
+      "title": "智慧轨迹、正交与垂直模式",
+      "description": "结合临时轨迹线、角度限制和独立高度指定空间点。",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "SmartTrack",
+        "Ortho",
+        "OrthoAngle",
+        "智慧轨迹",
+        "正交",
+        "垂直模式"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · 智慧轨迹",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/options/modeling_aids_smarttrack.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Ortho",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/ortho.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · 精确建模",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/user_interface/accurate_modeling.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/zh-CN/tracking-constraints/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/zh-CN/tracking-constraints/SKILL.md",
+      "webPath": "skills/3d/rhino/zh-CN/tracking-constraints/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/zh-CN/tracking-constraints/",
+      "assets": [
+        "skills/3d/rhino/zh-CN/tracking-constraints/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/zh-CN/trimmed-surfaces",
+      "slug": "trimmed-surfaces",
+      "name": "rhino-trimmed-surfaces",
+      "title": "修剪边界、底层曲面与合并",
+      "description": "区分删除可见区域、缩小底层曲面与合并曲面。",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Trim",
+        "Split",
+        "Untrim",
+        "ShrinkTrimmedSrf",
+        "MergeSrf",
+        "修剪",
+        "取消修剪"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · Trim",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/trim.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Split",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/split.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · ShrinkTrimmedSrf",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/shrinktrimmedsrf.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · MergeSrf",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/mergesrf.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/zh-CN/trimmed-surfaces/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/zh-CN/trimmed-surfaces/SKILL.md",
+      "webPath": "skills/3d/rhino/zh-CN/trimmed-surfaces/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/zh-CN/trimmed-surfaces/",
+      "assets": [
+        "skills/3d/rhino/zh-CN/trimmed-surfaces/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/zh-CN/units-tolerances",
+      "slug": "units-tolerances",
+      "name": "rhino-units-tolerances",
+      "title": "模型单位、绝对公差与角度公差",
+      "description": "用最小特征尺寸和接缝间隙判断文件公差是否合适。",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "DocumentProperties",
+        "Join",
+        "模型单位",
+        "绝对公差",
+        "角度公差"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · 单位属性",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/documentproperties/units.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Join",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/join.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · DocumentProperties",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/documentproperties.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/zh-CN/units-tolerances/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/zh-CN/units-tolerances/SKILL.md",
+      "webPath": "skills/3d/rhino/zh-CN/units-tolerances/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/zh-CN/units-tolerances/",
+      "assets": [
+        "skills/3d/rhino/zh-CN/units-tolerances/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/zh-CN/vector-export",
+      "slug": "vector-export",
+      "name": "rhino-vector-export",
+      "title": "DWG 与 DXF 导出配置、AI 比例和 SVG 输出",
+      "description": "传递平面 CAD 曲线或定比矢量图，避免重复套用出图比例。",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Make2D",
+        "Export",
+        "DWG",
+        "DXF",
+        "AI",
+        "SVG",
+        "缩放比"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · AutoCAD (.dwg, .dxf) 导入/导出",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/fileio/autocad_dwg_dxf_import_export.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Adobe Illustrator (.ai) 导入/导出",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/fileio/ai_ai_import_export.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Scalable Vector Graphics (.svg) 导入/导出",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/fileio/scalable%20vector%20graphics_svg_import_export.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Export",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/export.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Make2D",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/make2d.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/zh-CN/vector-export/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/zh-CN/vector-export/SKILL.md",
+      "webPath": "skills/3d/rhino/zh-CN/vector-export/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/zh-CN/vector-export/",
+      "assets": [
+        "skills/3d/rhino/zh-CN/vector-export/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "rhino/zh-CN/viewport-navigation",
+      "slug": "viewport-navigation",
+      "name": "rhino-viewport-navigation",
+      "title": "工作视窗目标点、旋转与已命名视图",
+      "description": "调整视图旋转中心，用已命名视图恢复摄影机位置。",
+      "app": "rhino",
+      "appName": "Rhino 3D",
+      "appVersion": "8",
+      "category": "3d",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "RotateView",
+        "Pan",
+        "Zoom",
+        "NamedView",
+        "NamedCPlane",
+        "平移",
+        "旋转"
+      ],
+      "sources": [
+        {
+          "title": "McNeel · Rhino 8 · RotateView",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/rotateview.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Pan",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/pan.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · Zoom",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/zoom.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · NamedView",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/namedview.htm"
+        },
+        {
+          "title": "McNeel · Rhino 8 · NamedCPlane",
+          "url": "https://docs.mcneel.com/rhino/8/help/zh-cn/commands/namedcplane.htm"
+        }
+      ],
+      "path": "skills/3d/rhino/zh-CN/viewport-navigation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/3d/rhino/zh-CN/viewport-navigation/SKILL.md",
+      "webPath": "skills/3d/rhino/zh-CN/viewport-navigation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/rhino/zh-CN/viewport-navigation/",
+      "assets": [
+        "skills/3d/rhino/zh-CN/viewport-navigation/assets/controls.svg"
       ],
       "imageCount": 1
     },

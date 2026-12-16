@@ -935,6 +935,63 @@
 - **[ViewCube、动态观察中心与鼠标预设](./skills/3d/fusion/zh-CN/viewcube-navigation/SKILL.md)** — 设置观察中心、对齐标准视图并切换鼠标操作方式，保持模型坐标不变。
 - **[工作空间快捷键与 S 工具箱](./skills/3d/fusion/zh-CN/workspace-shortcuts/SKILL.md)** — 在当前环境中搜索命令，区分同一按键在不同工作空间的作用。
 
+### [Rhino 3D](./skills/3d/rhino/zh-CN/INDEX.md)
+
+- **[注解比例、尺寸标注与打印线宽](./skills/3d/rhino/zh-CN/annotation-print/SKILL.md)** — 统一不同比例子视图中的文字大小，预览打印线条。
+- **[可调式混接曲线与端部控制杆](./skills/3d/rhino/zh-CN/blend-curves/SKILL.md)** — 在两端分别指定 G0 至 G4 连续性，插入过渡曲线。
+- **[图块定义、引例与外部连结](./skills/3d/rhino/zh-CN/block-definitions/SKILL.md)** — 管理图块共享编辑，指定插入定义的几何储存位置。
+- **[布尔区域、运算顺序与失败诊断](./skills/3d/rhino/zh-CN/boolean-solids/SKILL.md)** — 根据保留体积判断联集、差集、交集和布尔运算分割的结果。
+- **[边界建面与轮廓旋转成形](./skills/3d/rhino/zh-CN/boundary-surfaces/SKILL.md)** — 根据平面边界、空间边缘或旋转轴选择建面方法。
+- **[3DM 副本与 STEP、IGES 交换](./skills/3d/rhino/zh-CN/cad-exchange/SKILL.md)** — 保留原生文件数据，或为 CAD 交换设置单位、修剪信息和配置。
+- **[截平面厚度、剖面类型与图纸](./skills/3d/rhino/zh-CN/clipping-sections/SKILL.md)** — 按视图和物件限制截断范围，指定剖面样式并生成图纸。
+- **[指令行、别名与跨语言巨集](./skills/3d/rhino/zh-CN/command-aliases/SKILL.md)** — 用别名调用一串英文指令和选项，让巨集跨语言运行。
+- **[工作平面定位与自动对齐](./skills/3d/rhino/zh-CN/construction-planes/SKILL.md)** — 设定局部 XY 坐标系，控制自动工作平面何时跟随选取。
+- **[曲率范围与拔模角度阈值](./skills/3d/rhino/zh-CN/curvature-draft/SKILL.md)** — 读取主曲率，并按指定脱模方向判断拔模角正负。
+- **[控制点曲线、内插曲线与阶数](./skills/3d/rhino/zh-CN/curve-construction/SKILL.md)** — 决定输入点是控制多边形顶点，还是曲线必须通过的位置。
+- **[匹配曲线端点与判读曲率图形](./skills/3d/rhino/zh-CN/curve-continuity/SKILL.md)** — 设置 G0、G1 或 G2 连续性，以相同缩放比观察接点。
+- **[曲线圆角、双距离斜角与延伸](./skills/3d/rhino/zh-CN/curve-corners/SKILL.md)** — 选择转角连接形式，并控制原曲线端部的保留方式。
+- **[重建点数与公差逼近](./skills/3d/rhino/zh-CN/curve-rebuild/SKILL.md)** — 用均匀或自适应布点平衡控制点数量与偏差。
+- **[工作视窗显示模式与可见性控制](./skills/3d/rhino/zh-CN/display-modes/SKILL.md)** — 在建模、材质与线稿视图之间切换并自定义边缘显示。
+- **[外露边缘、非流形接缝与封闭实体修复](./skills/3d/rhino/zh-CN/edge-diagnostics/SKILL.md)** — 区分损坏物件和开放边界，按边缘连接的面数选择修复方法。
+- **[曲线直线挤出与区域推拉](./skills/3d/rhino/zh-CN/extrude-pushpull/SKILL.md)** — 在独立挤出物件和直接增减面上体积之间选择。
+- **[沿着曲面流动与变形控制器衰减](./skills/3d/rhino/zh-CN/flow-cage/SKILL.md)** — 按曲面坐标映射几何，或通过控制器分配变形。
+- **[Grasshopper 几何引用、预览模式与烘焙](./skills/3d/rhino/zh-CN/grasshopper-geometry/SKILL.md)** — 区分来自 Rhino 的引用、运算预览和烘焙后的文件物件。
+- **[操作轴的变换、挤出与切割控制杆](./skills/3d/rhino/zh-CN/gumball-handles/SKILL.md)** — 区分轴上的控制杆，在拖动中复制物件或单独定位操作轴。
+- **[图层层级、物件属性与锁定](./skills/3d/rhino/zh-CN/layer-hierarchy/SKILL.md)** — 用子图层组织物件，区分父图层控制的状态和本层设置。
+- **[图纸配置子视图比例、锁定与图层覆盖](./skills/3d/rhino/zh-CN/layout-detail-scale/SKILL.md)** — 设置纸上尺寸与模型尺寸的对应关系，逐个子视图控制图层显示。
+- **[放样接缝、型式与断面逼近](./skills/3d/rhino/zh-CN/loft-seams/SKILL.md)** — 对齐断面方向，控制放样曲面的插值与控制点结构。
+- **[建立 2D 图面、线条分类与对位](./skills/3d/rhino/zh-CN/make2d-projection/SKILL.md)** — 生成当前视图或四视图矢量线稿，分层管理可见线、隐藏线与正切边缘。
+- **[STL、3MF 网格精度与 OBJ 属性](./skills/3d/rhino/zh-CN/mesh-export/SKILL.md)** — 设置网格弦高误差，保留打印或多边形编辑需要的属性。
+- **[网格修复、法线与网格布尔运算](./skills/3d/rhino/zh-CN/mesh-repair/SKILL.md)** — 按缺陷类型修复网格，选择输出网格分件的布尔运算。
+- **[网线公差与嵌面拟合](./skills/3d/rhino/zh-CN/network-patch/SKILL.md)** — 对有序双向网线或散布的曲线与点进行曲面拟合。
+- **[持续性、单次性与投影物件锁点](./skills/3d/rhino/zh-CN/object-snaps/SKILL.md)** — 管理对象捕捉的目标类型，决定锁点是否保留高度。
+- **[偏移转角与曲线布尔区域](./skills/3d/rhino/zh-CN/offset-regions/SKILL.md)** — 设置偏移转角，从重叠曲线提取封闭边界。
+- **[偏移曲面侧壁、薄壳开口与平面加盖](./skills/3d/rhino/zh-CN/offset-shell/SKILL.md)** — 从开放表皮生成厚度，或移除指定面形成薄壳。
+- **[定向投影与沿曲面法线拉回](./skills/3d/rhino/zh-CN/project-pull/SKILL.md)** — 通过平行投射或局部最近点将曲线放到目标表面。
+- **[四边面重构密度、导向曲线与细分输出](./skills/3d/rhino/zh-CN/quad-remesh/SKILL.md)** — 转换细分物件前，控制四边面数量分配和边缘走向。
+- **[物理基础材质、环境与渲染](./skills/3d/rhino/zh-CN/render-materials/SKILL.md)** — 按图层或物件赋予材质，用环境设置控制反射与照明。
+- **[选取过滤器、子物件与已命名选集](./skills/3d/rhino/zh-CN/selection-filters/SKILL.md)** — 按类型限制点选和框选，跨图层保存并调用选集。
+- **[收缩包裹分辨率、偏移与水密网格](./skills/3d/rhino/zh-CN/shrinkwrap-mesh/SKILL.md)** — 把破碎几何包裹为可打印网格，控制细节损失。
+- **[实体控制点、移动面与线切割深度](./skills/3d/rhino/zh-CN/solid-face-editing/SKILL.md)** — 通过边缘端点、整个面或切割轮廓修改多重曲面。
+- **[桥接面带与缝合位置](./skills/3d/rhino/zh-CN/subd-bridge-stitch/SKILL.md)** — 为等边数边界增加连接面，或把成对元素移到同一位置。
+- **[细分软锐边权重与硬锐边](./skills/3d/rhino/zh-CN/subd-creases/SKILL.md)** — 沿边链调整锐度，在软锐边处保留连续过渡。
+- **[插入边缘、滑动与斜角支撑回路](./skills/3d/rhino/zh-CN/subd-edge-loops/SKILL.md)** — 以比例或绝对偏移放置新回路并调整边缘间距。
+- **[细分控制网、多管相交与镜面对称](./skills/3d/rhino/zh-CN/subd-form/SKILL.md)** — 设置初始拓扑，在编辑光滑极限曲面时保持对称。
+- **[转为 NURBS 的面封装与星点连续性](./skills/3d/rhino/zh-CN/subd-to-nurbs/SKILL.md)** — 细分转曲面时控制面片数量与星点附近的连续性。
+- **[混接曲面连续性、凸度与断面对齐](./skills/3d/rhino/zh-CN/surface-blends/SKILL.md)** — 用可编辑的断面连接两条曲面边缘，分别控制两侧连续性。
+- **[交线、边框与结构线提取](./skills/3d/rhino/zh-CN/surface-curve-extraction/SKILL.md)** — 按相交关系、修剪边界、UV 参数或两个视图生成曲线。
+- **[曲面圆角、边缘控制杆与路径类型](./skills/3d/rhino/zh-CN/surface-fillets/SKILL.md)** — 按输入类型选择圆角工具，用半径或路径间距控制过渡。
+- **[可展开曲面摊平与双曲面压平](./skills/3d/rhino/zh-CN/surface-flattening/SKILL.md)** — 根据高斯曲率选择摊平方法并控制允许的变形。
+- **[曲面匹配的边缘对应与 G2 连续性](./skills/3d/rhino/zh-CN/surface-matching/SKILL.md)** — 调整未修剪边缘的衔接方式，维持另一端并控制结构线走向。
+- **[曲面方向、斑马纹与环境贴图](./skills/3d/rhino/zh-CN/surface-reflections/SKILL.md)** — 检查 UV 朝向，从反射条纹判读位置、正切与曲率变化。
+- **[扫掠方向、双轨缩放与控制断面](./skills/3d/rhino/zh-CN/sweep-rails/SKILL.md)** — 按路径约束选择扫掠方式，控制断面转动和高度变化。
+- **[贴图轴通道、投影控件与 UV 岛](./skills/3d/rhino/zh-CN/texture-mapping/SKILL.md)** — 通过投影体放置贴图，或在 UV 空间编辑接缝与贴图岛。
+- **[智慧轨迹、正交与垂直模式](./skills/3d/rhino/zh-CN/tracking-constraints/SKILL.md)** — 结合临时轨迹线、角度限制和独立高度指定空间点。
+- **[修剪边界、底层曲面与合并](./skills/3d/rhino/zh-CN/trimmed-surfaces/SKILL.md)** — 区分删除可见区域、缩小底层曲面与合并曲面。
+- **[模型单位、绝对公差与角度公差](./skills/3d/rhino/zh-CN/units-tolerances/SKILL.md)** — 用最小特征尺寸和接缝间隙判断文件公差是否合适。
+- **[DWG 与 DXF 导出配置、AI 比例和 SVG 输出](./skills/3d/rhino/zh-CN/vector-export/SKILL.md)** — 传递平面 CAD 曲线或定比矢量图，避免重复套用出图比例。
+- **[工作视窗目标点、旋转与已命名视图](./skills/3d/rhino/zh-CN/viewport-navigation/SKILL.md)** — 调整视图旋转中心，用已命名视图恢复摄影机位置。
+
 ## 音频与音乐制作 (`audio`)
 
 ### [Audacity](./skills/audio/audacity/zh-CN/INDEX.md)

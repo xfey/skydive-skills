@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 344" lang="zh-CN" role="img" aria-labelledby="title" font-family="Inter, Arial, PingFang SC, Noto Sans CJK SC, sans-serif" font-weight="600" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">图层层级、物件属性与锁定 · 父图层关闭 / 父图层打开</title>
+<rect width="960" height="344" rx="21" fill="#101c2c"/>
+<rect x="28" y="23" width="6" height="32" rx="3" fill="#ff7874"/>
+<text x="51" y="49" font-size="27" text-anchor="start" fill="#ecf4ff" data-max="733">图层层级、物件属性与锁定</text>
+<text x="875" y="48" font-size="22" text-anchor="middle" fill="#ff7874" data-max="106">Rhino 8</text>
+<path d="M29,75H931" fill="none" stroke="#90aac6" stroke-width="1" opacity=".5"/>
+<rect x="29" y="95" width="443" height="225" rx="13" fill="#192c42" stroke="#405e79" stroke-width="1.5"/>
+<text x="250" y="131" font-size="23" text-anchor="middle" fill="#ecf4ff" data-max="423">父图层关闭</text>
+<g transform="translate(130 149)">
+<path d="M49,21V87H96M49,55H96" fill="none" stroke="#90aac6" stroke-width="2" stroke-dasharray="5 6"/>
+<circle cx="49" cy="21" r="5.2" fill="#ff7874" stroke="#172b42" stroke-width="1.5"/>
+<path d="M69,21H200M111,55H200M111,87H200" fill="none" stroke="#90aac6" stroke-width="2" stroke-dasharray="5 6"/>
+</g>
+<text x="250" y="299" font-size="21" text-anchor="middle" fill="#71bdff" data-max="423">子图层均隐藏</text>
+<rect x="488" y="95" width="443" height="225" rx="13" fill="#192c42" stroke="#405e79" stroke-width="1.5"/>
+<text x="709" y="131" font-size="23" text-anchor="middle" fill="#ecf4ff" data-max="423">父图层打开</text>
+<g transform="translate(589 149)">
+<path d="M49,21V87H96M49,55H96" fill="none" stroke="#71bdff" stroke-width="3.6"/>
+<circle cx="49" cy="21" r="5.2" fill="#56e3c3" stroke="#172b42" stroke-width="1.5"/>
+<circle cx="96" cy="55" r="5.2" fill="#56e3c3" stroke="#172b42" stroke-width="1.5"/>
+<path d="M69,21H200M111,55H200" fill="none" stroke="#56e3c3" stroke-width="3.6"/>
+<circle cx="96" cy="87" r="5.2" fill="#ff7874" stroke="#172b42" stroke-width="1.5"/>
+<path d="M111,87H200" fill="none" stroke="#90aac6" stroke-width="2" stroke-dasharray="5 6"/>
+</g>
+<text x="709" y="299" font-size="21" text-anchor="middle" fill="#71bdff" data-max="423">单独关闭的仍隐藏</text>
+</svg>
