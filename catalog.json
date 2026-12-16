@@ -4019,6 +4019,149 @@
       ]
     },
     {
+      "id": "balatro",
+      "name": "Balatro",
+      "shortName": "Balatro",
+      "category": "games",
+      "aliases": [
+        "小丑牌"
+      ],
+      "description": {
+        "en": "Read the table, order cards and Jokers, upgrade hands, manage the shop and counter Boss Blinds across all eight Stakes.",
+        "zh-CN": "读懂牌桌与计分顺序，调整手牌和小丑牌，升级牌型、规划商店开支，应对八档赌注下的 Boss 盲注。"
+      },
+      "website": "https://www.playbalatro.com/",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "brandColor": "#F05A54",
+      "icon": "skills/games/balatro/icon.svg",
+      "languages": [
+        "en",
+        "zh-CN"
+      ],
+      "skillCounts": {
+        "en": 38,
+        "zh-CN": 38
+      },
+      "uniqueSkillCount": 38,
+      "indexPath": "skills/games/balatro/INDEX.md",
+      "sections": [
+        {
+          "id": "controls",
+          "title": {
+            "en": "Controls",
+            "zh-CN": "操作界面"
+          },
+          "skills": [
+            "hud",
+            "selection",
+            "run-info",
+            "deck-preview",
+            "settings"
+          ]
+        },
+        {
+          "id": "scoring",
+          "title": {
+            "en": "Scoring",
+            "zh-CN": "计分顺序"
+          },
+          "skills": [
+            "scoring-order",
+            "joker-order",
+            "card-order",
+            "copy-jokers",
+            "held-effects"
+          ]
+        },
+        {
+          "id": "hands",
+          "title": {
+            "en": "Poker Hands",
+            "zh-CN": "牌型升级"
+          },
+          "skills": [
+            "hand-ranks",
+            "hand-rules",
+            "secret-hands",
+            "planets"
+          ]
+        },
+        {
+          "id": "modifiers",
+          "title": {
+            "en": "Modifiers",
+            "zh-CN": "卡牌效果"
+          },
+          "skills": [
+            "enhancements",
+            "editions",
+            "seals",
+            "retriggers"
+          ]
+        },
+        {
+          "id": "shop",
+          "title": {
+            "en": "Shop",
+            "zh-CN": "商店经济"
+          },
+          "skills": [
+            "cash-out",
+            "shopping",
+            "packs",
+            "blocking",
+            "vouchers",
+            "sell-value"
+          ]
+        },
+        {
+          "id": "editing",
+          "title": {
+            "en": "Deck Editing",
+            "zh-CN": "牌组改造"
+          },
+          "skills": [
+            "deck-fixing",
+            "tarot-upgrades",
+            "tarot-generation",
+            "spectral-cards",
+            "joker-sacrifice"
+          ]
+        },
+        {
+          "id": "blinds",
+          "title": {
+            "en": "Run Rules",
+            "zh-CN": "牌局规则"
+          },
+          "skills": [
+            "starting-decks",
+            "stakes",
+            "antes",
+            "skip-tags"
+          ]
+        },
+        {
+          "id": "bosses",
+          "title": {
+            "en": "Boss Blinds",
+            "zh-CN": "盲注对策"
+          },
+          "skills": [
+            "boss-rules",
+            "boss-resources",
+            "boss-debuffs",
+            "hidden-cards",
+            "showdown"
+          ]
+        }
+      ]
+    },
+    {
       "id": "league-of-legends",
       "name": "League of Legends",
       "shortName": "LoL",
@@ -140873,6 +141016,3296 @@
       ],
       "imageCount": 1,
       "section": "text-flow"
+    },
+    {
+      "id": "balatro/en/antes",
+      "slug": "antes",
+      "name": "balatro-antes",
+      "title": "Ante targets and Endless notation",
+      "description": "Calculate Small, Big and Boss thresholds and compare scores written with an exponent.",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Ante",
+        "Blind",
+        "Endless",
+        "The Wall"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Blinds and Antes",
+          "url": "https://balatrowiki.org/w/Blinds_and_Antes"
+        },
+        {
+          "title": "Balatro Wiki · Stakes",
+          "url": "https://balatrowiki.org/w/Stakes"
+        }
+      ],
+      "path": "skills/games/balatro/en/antes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/en/antes/SKILL.md",
+      "webPath": "skills/games/balatro/en/antes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/en/antes/",
+      "assets": [
+        "skills/games/balatro/en/antes/assets/antes.svg"
+      ],
+      "imageCount": 1,
+      "section": "blinds"
+    },
+    {
+      "id": "balatro/en/blocking",
+      "slug": "blocking",
+      "name": "balatro-blocking",
+      "title": "Blocking duplicate consumables",
+      "description": "Hold unwanted results out of random pools and free space before targeted generation.",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Blocking",
+        "Showman",
+        "Telescope",
+        "Blue Seal"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Blocking",
+          "url": "https://balatrowiki.org/w/Blocking"
+        },
+        {
+          "title": "Balatro Wiki · Showman",
+          "url": "https://balatrowiki.org/w/Showman"
+        }
+      ],
+      "path": "skills/games/balatro/en/blocking/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/en/blocking/SKILL.md",
+      "webPath": "skills/games/balatro/en/blocking/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/en/blocking/",
+      "assets": [
+        "skills/games/balatro/en/blocking/assets/blocking.svg"
+      ],
+      "imageCount": 1,
+      "section": "shop"
+    },
+    {
+      "id": "balatro/en/boss-debuffs",
+      "slug": "boss-debuffs",
+      "name": "balatro-boss-debuffs",
+      "title": "Suit debuffs, The Plant and The Pillar",
+      "description": "Preserve hand recognition while replacing disabled card triggers and held effects.",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Debuff",
+        "The Plant",
+        "The Pillar",
+        "Wild"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Blinds and Antes",
+          "url": "https://balatrowiki.org/w/Blinds_and_Antes"
+        },
+        {
+          "title": "Balatro Wiki · The Plant",
+          "url": "https://balatrowiki.org/w/The_Plant"
+        },
+        {
+          "title": "Balatro Wiki · The Pillar",
+          "url": "https://balatrowiki.org/w/The_Pillar"
+        }
+      ],
+      "path": "skills/games/balatro/en/boss-debuffs/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/en/boss-debuffs/SKILL.md",
+      "webPath": "skills/games/balatro/en/boss-debuffs/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/en/boss-debuffs/",
+      "assets": [
+        "skills/games/balatro/en/boss-debuffs/assets/boss-debuffs.svg"
+      ],
+      "imageCount": 1,
+      "section": "bosses"
+    },
+    {
+      "id": "balatro/en/boss-resources",
+      "slug": "boss-resources",
+      "name": "balatro-boss-resources",
+      "title": "Boss effects on draws, levels and cash",
+      "description": "Adjust hand size, discard usage and spending for eight resource and scoring penalties.",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "The Water",
+        "The Serpent",
+        "The Arm",
+        "The Ox"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Blinds and Antes",
+          "url": "https://balatrowiki.org/w/Blinds_and_Antes"
+        },
+        {
+          "title": "Balatro Wiki · The Arm",
+          "url": "https://balatrowiki.org/w/The_Arm"
+        },
+        {
+          "title": "Balatro Wiki · The Serpent",
+          "url": "https://balatrowiki.org/w/The_Serpent"
+        }
+      ],
+      "path": "skills/games/balatro/en/boss-resources/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/en/boss-resources/SKILL.md",
+      "webPath": "skills/games/balatro/en/boss-resources/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/en/boss-resources/",
+      "assets": [
+        "skills/games/balatro/en/boss-resources/assets/boss-resources.svg"
+      ],
+      "imageCount": 1,
+      "section": "bosses"
+    },
+    {
+      "id": "balatro/en/boss-rules",
+      "slug": "boss-rules",
+      "name": "balatro-boss-rules",
+      "title": "Boss hand restrictions and score gates",
+      "description": "Plan valid plays against The Eye, Mouth, Psychic and Needle and budget for The Wall.",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "The Eye",
+        "The Mouth",
+        "The Psychic",
+        "The Needle"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Blinds and Antes",
+          "url": "https://balatrowiki.org/w/Blinds_and_Antes"
+        },
+        {
+          "title": "Balatro Wiki · The Eye",
+          "url": "https://balatrowiki.org/w/The_Eye"
+        },
+        {
+          "title": "Balatro Wiki · The Mouth",
+          "url": "https://balatrowiki.org/w/The_Mouth"
+        }
+      ],
+      "path": "skills/games/balatro/en/boss-rules/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/en/boss-rules/SKILL.md",
+      "webPath": "skills/games/balatro/en/boss-rules/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/en/boss-rules/",
+      "assets": [
+        "skills/games/balatro/en/boss-rules/assets/boss-rules.svg"
+      ],
+      "imageCount": 1,
+      "section": "bosses"
+    },
+    {
+      "id": "balatro/en/card-order",
+      "slug": "card-order",
+      "name": "balatro-card-order",
+      "title": "Glass, Photograph and Hanging Chad",
+      "description": "Choose the first scoring card and decide when a repeated face beats a late double.",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Glass",
+        "Photograph",
+        "Hanging Chad",
+        "Face cards"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Photograph",
+          "url": "https://balatrowiki.org/w/Photograph"
+        },
+        {
+          "title": "Balatro Wiki · Hanging Chad",
+          "url": "https://balatrowiki.org/w/Hanging_Chad"
+        }
+      ],
+      "path": "skills/games/balatro/en/card-order/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/en/card-order/SKILL.md",
+      "webPath": "skills/games/balatro/en/card-order/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/en/card-order/",
+      "assets": [
+        "skills/games/balatro/en/card-order/assets/card-order.svg"
+      ],
+      "imageCount": 1,
+      "section": "scoring"
+    },
+    {
+      "id": "balatro/en/cash-out",
+      "slug": "cash-out",
+      "name": "balatro-cash-out",
+      "title": "Cash Out and interest thresholds",
+      "description": "Calculate interest before rewards and price the cost of spending below a multiple of five.",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Interest",
+        "Cash Out",
+        "Seed Money",
+        "Money Tree"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Interest",
+          "url": "https://balatrowiki.org/w/Interest"
+        },
+        {
+          "title": "Balatro Wiki · Money",
+          "url": "https://balatrowiki.org/w/Economy"
+        }
+      ],
+      "path": "skills/games/balatro/en/cash-out/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/en/cash-out/SKILL.md",
+      "webPath": "skills/games/balatro/en/cash-out/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/en/cash-out/",
+      "assets": [
+        "skills/games/balatro/en/cash-out/assets/cash-out.svg"
+      ],
+      "imageCount": 1,
+      "section": "shop"
+    },
+    {
+      "id": "balatro/en/copy-jokers",
+      "slug": "copy-jokers",
+      "name": "balatro-copy-jokers",
+      "title": "Blueprint and Brainstorm timing",
+      "description": "Chain compatible Jokers and retarget copies at Blind selection, scoring and round end.",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Blueprint",
+        "Brainstorm",
+        "Mime",
+        "Burglar"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Blueprint",
+          "url": "https://balatrowiki.org/w/Blueprint"
+        },
+        {
+          "title": "Balatro Wiki · Brainstorm",
+          "url": "https://balatrowiki.org/w/Brainstorm"
+        }
+      ],
+      "path": "skills/games/balatro/en/copy-jokers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/en/copy-jokers/SKILL.md",
+      "webPath": "skills/games/balatro/en/copy-jokers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/en/copy-jokers/",
+      "assets": [
+        "skills/games/balatro/en/copy-jokers/assets/copy-jokers.svg"
+      ],
+      "imageCount": 1,
+      "section": "scoring"
+    },
+    {
+      "id": "balatro/en/deck-fixing",
+      "slug": "deck-fixing",
+      "name": "balatro-deck-fixing",
+      "title": "Death, removal and suit conversion",
+      "description": "Control copy direction, thin the deck and shift ranks or suits for more consistent draws.",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Death",
+        "The Hanged Man",
+        "Strength",
+        "Suit"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Death",
+          "url": "https://balatrowiki.org/w/Death"
+        },
+        {
+          "title": "Balatro Wiki · Tarot cards",
+          "url": "https://balatrowiki.org/w/Tarot_cards"
+        }
+      ],
+      "path": "skills/games/balatro/en/deck-fixing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/en/deck-fixing/SKILL.md",
+      "webPath": "skills/games/balatro/en/deck-fixing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/en/deck-fixing/",
+      "assets": [
+        "skills/games/balatro/en/deck-fixing/assets/deck-fixing.svg"
+      ],
+      "imageCount": 1,
+      "section": "editing"
+    },
+    {
+      "id": "balatro/en/deck-preview",
+      "slug": "deck-preview",
+      "name": "balatro-deck-preview",
+      "title": "Deck preview and remaining draws",
+      "description": "Cross-check rank and suit counts against the full deck and estimate the chance of a hit.",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Deck",
+        "Remaining cards",
+        "Rank",
+        "Suit"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Playing cards",
+          "url": "https://balatrowiki.org/w/Playing_cards"
+        },
+        {
+          "title": "Balatro Wiki · Hand size",
+          "url": "https://balatrowiki.org/w/Hand_size"
+        }
+      ],
+      "path": "skills/games/balatro/en/deck-preview/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/en/deck-preview/SKILL.md",
+      "webPath": "skills/games/balatro/en/deck-preview/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/en/deck-preview/",
+      "assets": [
+        "skills/games/balatro/en/deck-preview/assets/deck-preview.svg"
+      ],
+      "imageCount": 1,
+      "section": "controls"
+    },
+    {
+      "id": "balatro/en/editions",
+      "slug": "editions",
+      "name": "balatro-editions",
+      "title": "Editions and Negative slots",
+      "description": "Read edition tooltips, identify when bonuses apply and account for a Negative card leaving.",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Foil",
+        "Holographic",
+        "Polychrome",
+        "Negative"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Card modifiers",
+          "url": "https://balatrowiki.org/w/Card_modifiers"
+        },
+        {
+          "title": "Balatro Wiki · Activation sequence",
+          "url": "https://balatrowiki.org/w/Scoring"
+        }
+      ],
+      "path": "skills/games/balatro/en/editions/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/en/editions/SKILL.md",
+      "webPath": "skills/games/balatro/en/editions/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/en/editions/",
+      "assets": [
+        "skills/games/balatro/en/editions/assets/editions.svg"
+      ],
+      "imageCount": 1,
+      "section": "modifiers"
+    },
+    {
+      "id": "balatro/en/enhancements",
+      "slug": "enhancements",
+      "name": "balatro-enhancements",
+      "title": "Eight enhancements and their triggers",
+      "description": "Compare scoring, held and round-end effects before replacing an enhancement.",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Enhancement",
+        "Glass",
+        "Steel",
+        "Lucky"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Card modifiers",
+          "url": "https://balatrowiki.org/w/Card_modifiers"
+        },
+        {
+          "title": "Balatro Wiki · Glass Card",
+          "url": "https://balatrowiki.org/w/Glass_Card"
+        }
+      ],
+      "path": "skills/games/balatro/en/enhancements/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/en/enhancements/SKILL.md",
+      "webPath": "skills/games/balatro/en/enhancements/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/en/enhancements/",
+      "assets": [
+        "skills/games/balatro/en/enhancements/assets/enhancements.svg"
+      ],
+      "imageCount": 1,
+      "section": "modifiers"
+    },
+    {
+      "id": "balatro/en/hand-ranks",
+      "slug": "hand-ranks",
+      "name": "balatro-hand-ranks",
+      "title": "Nine standard poker hands",
+      "description": "Identify scoring cards, level 1 bases and precedence when several patterns fit.",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Poker Hands",
+        "Straight",
+        "Flush",
+        "Full House"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Poker hands",
+          "url": "https://balatrowiki.org/w/Poker_hands"
+        },
+        {
+          "title": "Balatro Wiki · Playing cards",
+          "url": "https://balatrowiki.org/w/Playing_cards"
+        }
+      ],
+      "path": "skills/games/balatro/en/hand-ranks/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/en/hand-ranks/SKILL.md",
+      "webPath": "skills/games/balatro/en/hand-ranks/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/en/hand-ranks/",
+      "assets": [
+        "skills/games/balatro/en/hand-ranks/assets/hand-ranks.svg"
+      ],
+      "imageCount": 1,
+      "section": "hands"
+    },
+    {
+      "id": "balatro/en/hand-rules",
+      "slug": "hand-rules",
+      "name": "balatro-hand-rules",
+      "title": "Hand recognition with rule Jokers",
+      "description": "Separate Splash scoring from Four Fingers, Shortcut and Smeared Joker hand checks.",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Four Fingers",
+        "Shortcut",
+        "Splash",
+        "Smeared Joker"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Four Fingers",
+          "url": "https://balatrowiki.org/w/Four_Fingers"
+        },
+        {
+          "title": "Balatro Wiki · Shortcut",
+          "url": "https://balatrowiki.org/w/Shortcut"
+        },
+        {
+          "title": "Balatro Wiki · Poker hands",
+          "url": "https://balatrowiki.org/w/Poker_hands"
+        }
+      ],
+      "path": "skills/games/balatro/en/hand-rules/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/en/hand-rules/SKILL.md",
+      "webPath": "skills/games/balatro/en/hand-rules/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/en/hand-rules/",
+      "assets": [
+        "skills/games/balatro/en/hand-rules/assets/hand-rules.svg"
+      ],
+      "imageCount": 1,
+      "section": "hands"
+    },
+    {
+      "id": "balatro/en/held-effects",
+      "slug": "held-effects",
+      "name": "balatro-held-effects",
+      "title": "Held Queens, Kings and Steel",
+      "description": "Arrange unplayed cards for Shoot the Moon, Baron, Mime and round-end payouts.",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Steel",
+        "Baron",
+        "Mime",
+        "Shoot the Moon"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Activation sequence",
+          "url": "https://balatrowiki.org/w/Scoring"
+        },
+        {
+          "title": "Balatro Wiki · Mime",
+          "url": "https://balatrowiki.org/w/Mime"
+        }
+      ],
+      "path": "skills/games/balatro/en/held-effects/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/en/held-effects/SKILL.md",
+      "webPath": "skills/games/balatro/en/held-effects/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/en/held-effects/",
+      "assets": [
+        "skills/games/balatro/en/held-effects/assets/held-effects.svg"
+      ],
+      "imageCount": 1,
+      "section": "scoring"
+    },
+    {
+      "id": "balatro/en/hidden-cards",
+      "slug": "hidden-cards",
+      "name": "balatro-hidden-cards",
+      "title": "Deducing face-down cards with Sort",
+      "description": "Use visible neighbors and draw timing to narrow hidden ranks and suits.",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "The Fish",
+        "The House",
+        "The Mark",
+        "The Wheel"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · The Fish",
+          "url": "https://balatrowiki.org/w/The_Fish"
+        },
+        {
+          "title": "Balatro Wiki · The House",
+          "url": "https://balatrowiki.org/w/The_House"
+        },
+        {
+          "title": "Balatro Wiki · The Mark",
+          "url": "https://balatrowiki.org/w/The_Mark"
+        }
+      ],
+      "path": "skills/games/balatro/en/hidden-cards/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/en/hidden-cards/SKILL.md",
+      "webPath": "skills/games/balatro/en/hidden-cards/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/en/hidden-cards/",
+      "assets": [
+        "skills/games/balatro/en/hidden-cards/assets/hidden-cards.svg"
+      ],
+      "imageCount": 1,
+      "section": "bosses"
+    },
+    {
+      "id": "balatro/en/hud",
+      "slug": "hud",
+      "name": "balatro-hud",
+      "title": "Blind target and round score",
+      "description": "Read the sidebar, distinguish the hand preview from banked points and calculate the gap.",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "HUD",
+        "Round score",
+        "Chips",
+        "Mult"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Gameplay loop",
+          "url": "https://balatrowiki.org/w/Run_Info"
+        },
+        {
+          "title": "Balatro Wiki · Hands",
+          "url": "https://balatrowiki.org/w/Hands"
+        }
+      ],
+      "path": "skills/games/balatro/en/hud/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/en/hud/SKILL.md",
+      "webPath": "skills/games/balatro/en/hud/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/en/hud/",
+      "assets": [
+        "skills/games/balatro/en/hud/assets/hud.svg"
+      ],
+      "imageCount": 1,
+      "section": "controls"
+    },
+    {
+      "id": "balatro/en/joker-order",
+      "slug": "joker-order",
+      "name": "balatro-joker-order",
+      "title": "Joker order and compounding Mult",
+      "description": "Drag additive effects ahead of multipliers within the same scoring phase.",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Jokers",
+        "+Mult",
+        "×Mult",
+        "Polychrome"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Activation sequence",
+          "url": "https://balatrowiki.org/w/Scoring"
+        },
+        {
+          "title": "Balatro Wiki · Card modifiers",
+          "url": "https://balatrowiki.org/w/Card_modifiers"
+        }
+      ],
+      "path": "skills/games/balatro/en/joker-order/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/en/joker-order/SKILL.md",
+      "webPath": "skills/games/balatro/en/joker-order/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/en/joker-order/",
+      "assets": [
+        "skills/games/balatro/en/joker-order/assets/joker-order.svg"
+      ],
+      "imageCount": 1,
+      "section": "scoring"
+    },
+    {
+      "id": "balatro/en/joker-sacrifice",
+      "slug": "joker-sacrifice",
+      "name": "balatro-joker-sacrifice",
+      "title": "Ectoplasm, Ankh and Hex costs",
+      "description": "Narrow random Joker targets and calculate hand-size penalties and Eternal survivors.",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Ectoplasm",
+        "Ankh",
+        "Hex",
+        "Eternal"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Ectoplasm",
+          "url": "https://balatrowiki.org/w/Ectoplasm"
+        },
+        {
+          "title": "Balatro Wiki · Ankh",
+          "url": "https://balatrowiki.org/w/Ankh"
+        },
+        {
+          "title": "Balatro Wiki · Hex",
+          "url": "https://balatrowiki.org/w/Hex"
+        },
+        {
+          "title": "Balatro Wiki · Spectral cards",
+          "url": "https://balatrowiki.org/w/Spectral_cards"
+        }
+      ],
+      "path": "skills/games/balatro/en/joker-sacrifice/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/en/joker-sacrifice/SKILL.md",
+      "webPath": "skills/games/balatro/en/joker-sacrifice/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/en/joker-sacrifice/",
+      "assets": [
+        "skills/games/balatro/en/joker-sacrifice/assets/joker-sacrifice.svg"
+      ],
+      "imageCount": 1,
+      "section": "editing"
+    },
+    {
+      "id": "balatro/en/packs",
+      "slug": "packs",
+      "name": "balatro-packs",
+      "title": "Booster Pack sizes and choices",
+      "description": "Compare the five pack families, immediate use, inventory limits and partial Mega skips.",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Arcana",
+        "Celestial",
+        "Spectral",
+        "Buffoon",
+        "Standard"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Booster Packs",
+          "url": "https://balatrowiki.org/w/Booster_Packs"
+        },
+        {
+          "title": "Balatro Wiki · The Shop",
+          "url": "https://balatrowiki.org/w/The_Shop"
+        }
+      ],
+      "path": "skills/games/balatro/en/packs/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/en/packs/SKILL.md",
+      "webPath": "skills/games/balatro/en/packs/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/en/packs/",
+      "assets": [
+        "skills/games/balatro/en/packs/assets/packs.svg"
+      ],
+      "imageCount": 1,
+      "section": "shop"
+    },
+    {
+      "id": "balatro/en/planets",
+      "slug": "planets",
+      "name": "balatro-planets",
+      "title": "Planet levels and Celestial Packs",
+      "description": "Calculate twelve hand upgrades and distinguish Telescope, Observatory and Black Hole.",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Planet",
+        "Celestial Pack",
+        "Black Hole",
+        "Observatory"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Planet cards",
+          "url": "https://balatrowiki.org/w/Planet_cards"
+        },
+        {
+          "title": "Balatro Wiki · Poker hands",
+          "url": "https://balatrowiki.org/w/Poker_hands"
+        }
+      ],
+      "path": "skills/games/balatro/en/planets/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/en/planets/SKILL.md",
+      "webPath": "skills/games/balatro/en/planets/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/en/planets/",
+      "assets": [
+        "skills/games/balatro/en/planets/assets/planets.svg"
+      ],
+      "imageCount": 1,
+      "section": "hands"
+    },
+    {
+      "id": "balatro/en/retriggers",
+      "slug": "retriggers",
+      "name": "balatro-retriggers",
+      "title": "Counting retriggers per card",
+      "description": "Add eligible repeats, then compound Glass, Photograph or Steel once per activation.",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Retrigger",
+        "Sock and Buskin",
+        "Dusk",
+        "Seltzer"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Activation sequence",
+          "url": "https://balatrowiki.org/w/Scoring"
+        },
+        {
+          "title": "Balatro Wiki · Red Seal",
+          "url": "https://balatrowiki.org/w/Red_Seal"
+        },
+        {
+          "title": "Balatro Wiki · Hanging Chad",
+          "url": "https://balatrowiki.org/w/Hanging_Chad"
+        }
+      ],
+      "path": "skills/games/balatro/en/retriggers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/en/retriggers/SKILL.md",
+      "webPath": "skills/games/balatro/en/retriggers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/en/retriggers/",
+      "assets": [
+        "skills/games/balatro/en/retriggers/assets/retriggers.svg"
+      ],
+      "imageCount": 1,
+      "section": "modifiers"
+    },
+    {
+      "id": "balatro/en/run-info",
+      "slug": "run-info",
+      "name": "balatro-run-info",
+      "title": "Run Info tabs and Boss preview",
+      "description": "Check play counts, Blind status, redeemed Vouchers and cumulative Stakes without leaving the run.",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Run Info",
+        "Poker Hands",
+        "Blinds",
+        "Vouchers"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Gameplay loop",
+          "url": "https://balatrowiki.org/w/Run_Info"
+        },
+        {
+          "title": "Balatro Wiki · Poker hands",
+          "url": "https://balatrowiki.org/w/Poker_hands"
+        }
+      ],
+      "path": "skills/games/balatro/en/run-info/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/en/run-info/SKILL.md",
+      "webPath": "skills/games/balatro/en/run-info/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/en/run-info/",
+      "assets": [
+        "skills/games/balatro/en/run-info/assets/run-info.svg"
+      ],
+      "imageCount": 1,
+      "section": "controls"
+    },
+    {
+      "id": "balatro/en/scoring-order",
+      "slug": "scoring-order",
+      "name": "balatro-scoring-order",
+      "title": "From hand base to final score",
+      "description": "Trace each scoring phase and identify which bonuses a retrigger repeats.",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Chips",
+        "Mult",
+        "Scoring",
+        "Activation"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Activation sequence",
+          "url": "https://balatrowiki.org/w/Scoring"
+        },
+        {
+          "title": "Balatro Wiki · Activation Type",
+          "url": "https://balatrowiki.org/w/Activation_Type"
+        }
+      ],
+      "path": "skills/games/balatro/en/scoring-order/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/en/scoring-order/SKILL.md",
+      "webPath": "skills/games/balatro/en/scoring-order/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/en/scoring-order/",
+      "assets": [
+        "skills/games/balatro/en/scoring-order/assets/scoring-order.svg"
+      ],
+      "imageCount": 1,
+      "section": "scoring"
+    },
+    {
+      "id": "balatro/en/seals",
+      "slug": "seals",
+      "name": "balatro-seals",
+      "title": "Seal colors and consumable space",
+      "description": "Choose which sealed card to play, hold or discard and reserve slots for generated cards.",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Red Seal",
+        "Blue Seal",
+        "Gold Seal",
+        "Purple Seal"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Card modifiers",
+          "url": "https://balatrowiki.org/w/Card_modifiers"
+        },
+        {
+          "title": "Balatro Wiki · Red Seal",
+          "url": "https://balatrowiki.org/w/Red_Seal"
+        }
+      ],
+      "path": "skills/games/balatro/en/seals/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/en/seals/SKILL.md",
+      "webPath": "skills/games/balatro/en/seals/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/en/seals/",
+      "assets": [
+        "skills/games/balatro/en/seals/assets/seals.svg"
+      ],
+      "imageCount": 1,
+      "section": "modifiers"
+    },
+    {
+      "id": "balatro/en/secret-hands",
+      "slug": "secret-hands",
+      "name": "balatro-secret-hands",
+      "title": "Secret hands and their Planets",
+      "description": "Build five matching ranks or a suited Full House and add its Planet to this run’s pool.",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Five of a Kind",
+        "Flush House",
+        "Flush Five",
+        "Planet X"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Poker hands",
+          "url": "https://balatrowiki.org/w/Poker_hands"
+        },
+        {
+          "title": "Balatro Wiki · Planet cards",
+          "url": "https://balatrowiki.org/w/Planet_cards"
+        }
+      ],
+      "path": "skills/games/balatro/en/secret-hands/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/en/secret-hands/SKILL.md",
+      "webPath": "skills/games/balatro/en/secret-hands/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/en/secret-hands/",
+      "assets": [
+        "skills/games/balatro/en/secret-hands/assets/secret-hands.svg"
+      ],
+      "imageCount": 1,
+      "section": "hands"
+    },
+    {
+      "id": "balatro/en/selection",
+      "slug": "selection",
+      "name": "balatro-selection",
+      "title": "Selection, sorting and drag order",
+      "description": "Arrange one to five cards for scoring or exchange several with one discard.",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Play Hand",
+        "Discard",
+        "Rank",
+        "Suit"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Controls",
+          "url": "https://balatrowiki.org/w/Controls"
+        },
+        {
+          "title": "Balatro Wiki · Playing cards",
+          "url": "https://balatrowiki.org/w/Playing_cards"
+        }
+      ],
+      "path": "skills/games/balatro/en/selection/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/en/selection/SKILL.md",
+      "webPath": "skills/games/balatro/en/selection/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/en/selection/",
+      "assets": [
+        "skills/games/balatro/en/selection/assets/selection.svg"
+      ],
+      "imageCount": 1,
+      "section": "controls"
+    },
+    {
+      "id": "balatro/en/sell-value",
+      "slug": "sell-value",
+      "name": "balatro-sell-value",
+      "title": "Sell value, Swashbuckler and Temperance",
+      "description": "Price a sale against lost Mult and calculate cash from Egg and Gift Card growth.",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Egg",
+        "Gift Card",
+        "Swashbuckler",
+        "Temperance"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · The Shop",
+          "url": "https://balatrowiki.org/w/The_Shop"
+        },
+        {
+          "title": "Balatro Wiki · Gift Card",
+          "url": "https://balatrowiki.org/w/Gift_Card"
+        },
+        {
+          "title": "Balatro Wiki · Swashbuckler",
+          "url": "https://balatrowiki.org/w/Swashbuckler"
+        }
+      ],
+      "path": "skills/games/balatro/en/sell-value/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/en/sell-value/SKILL.md",
+      "webPath": "skills/games/balatro/en/sell-value/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/en/sell-value/",
+      "assets": [
+        "skills/games/balatro/en/sell-value/assets/sell-value.svg"
+      ],
+      "imageCount": 1,
+      "section": "shop"
+    },
+    {
+      "id": "balatro/en/settings",
+      "slug": "settings",
+      "name": "balatro-settings",
+      "title": "Game speed and high contrast",
+      "description": "Separate suits by color, slow scoring animations and locate the play button after a swap.",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Settings",
+        "Game Speed",
+        "High Contrast Cards",
+        "Reduced Motion"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Settings",
+          "url": "https://balatrowiki.org/w/Settings"
+        },
+        {
+          "title": "Balatro Wiki · Controls",
+          "url": "https://balatrowiki.org/w/Controls"
+        }
+      ],
+      "path": "skills/games/balatro/en/settings/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/en/settings/SKILL.md",
+      "webPath": "skills/games/balatro/en/settings/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/en/settings/",
+      "assets": [
+        "skills/games/balatro/en/settings/assets/settings.svg"
+      ],
+      "imageCount": 1,
+      "section": "controls"
+    },
+    {
+      "id": "balatro/en/shopping",
+      "slug": "shopping",
+      "name": "balatro-shopping",
+      "title": "Shop rows, purchases and rerolls",
+      "description": "Distinguish the refreshable row, buy-and-use option and escalating reroll bill.",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Shop",
+        "Reroll",
+        "Buy",
+        "Next Round"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · The Shop",
+          "url": "https://balatrowiki.org/w/The_Shop"
+        },
+        {
+          "title": "Balatro Wiki · Controls",
+          "url": "https://balatrowiki.org/w/Controls"
+        }
+      ],
+      "path": "skills/games/balatro/en/shopping/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/en/shopping/SKILL.md",
+      "webPath": "skills/games/balatro/en/shopping/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/en/shopping/",
+      "assets": [
+        "skills/games/balatro/en/shopping/assets/shopping.svg"
+      ],
+      "imageCount": 1,
+      "section": "shop"
+    },
+    {
+      "id": "balatro/en/showdown",
+      "slug": "showdown",
+      "name": "balatro-showdown",
+      "title": "Five showdown Boss Blinds",
+      "description": "Prepare a sale, restore shuffled Jokers and respond to forced selections or a sixfold target.",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Showdown",
+        "Amber Acorn",
+        "Verdant Leaf",
+        "Violet Vessel"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Blinds and Antes",
+          "url": "https://balatrowiki.org/w/Blinds_and_Antes"
+        },
+        {
+          "title": "Balatro Wiki · Crimson Heart",
+          "url": "https://balatrowiki.org/w/Crimson_Heart"
+        },
+        {
+          "title": "Balatro Wiki · Cerulean Bell",
+          "url": "https://balatrowiki.org/w/Cerulean_Bell"
+        }
+      ],
+      "path": "skills/games/balatro/en/showdown/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/en/showdown/SKILL.md",
+      "webPath": "skills/games/balatro/en/showdown/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/en/showdown/",
+      "assets": [
+        "skills/games/balatro/en/showdown/assets/showdown.svg"
+      ],
+      "imageCount": 1,
+      "section": "bosses"
+    },
+    {
+      "id": "balatro/en/skip-tags",
+      "slug": "skip-tags",
+      "name": "balatro-skip-tags",
+      "title": "Skip rewards and stacked Double Tags",
+      "description": "Weigh a missed shop against immediate packs, delayed cash and free edition Jokers.",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Skip Tag",
+        "Investment Tag",
+        "Double Tag",
+        "Negative Tag"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Tags",
+          "url": "https://balatrowiki.org/w/Tags"
+        },
+        {
+          "title": "Balatro Wiki · Blinds and Antes",
+          "url": "https://balatrowiki.org/w/Blinds_and_Antes"
+        }
+      ],
+      "path": "skills/games/balatro/en/skip-tags/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/en/skip-tags/SKILL.md",
+      "webPath": "skills/games/balatro/en/skip-tags/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/en/skip-tags/",
+      "assets": [
+        "skills/games/balatro/en/skip-tags/assets/skip-tags.svg"
+      ],
+      "imageCount": 1,
+      "section": "blinds"
+    },
+    {
+      "id": "balatro/en/spectral-cards",
+      "slug": "spectral-cards",
+      "name": "balatro-spectral-cards",
+      "title": "Spectral edits and random losses",
+      "description": "Compare exact copies, seal placement, hand conversion and Immolate’s five-card cost.",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Immolate",
+        "Cryptid",
+        "Deja Vu",
+        "Trance"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Spectral cards",
+          "url": "https://balatrowiki.org/w/Spectral_cards"
+        },
+        {
+          "title": "Balatro Wiki · Card modifiers",
+          "url": "https://balatrowiki.org/w/Card_modifiers"
+        }
+      ],
+      "path": "skills/games/balatro/en/spectral-cards/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/en/spectral-cards/SKILL.md",
+      "webPath": "skills/games/balatro/en/spectral-cards/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/en/spectral-cards/",
+      "assets": [
+        "skills/games/balatro/en/spectral-cards/assets/spectral-cards.svg"
+      ],
+      "imageCount": 1,
+      "section": "editing"
+    },
+    {
+      "id": "balatro/en/stakes",
+      "slug": "stakes",
+      "name": "balatro-stakes",
+      "title": "Cumulative Stakes and Joker stickers",
+      "description": "Read all eight difficulties and price Eternal locks, Perishable timers and recurring Rental charges.",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Stake",
+        "Eternal",
+        "Perishable",
+        "Rental"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Stakes",
+          "url": "https://balatrowiki.org/w/Stakes"
+        },
+        {
+          "title": "Balatro Wiki · Rental",
+          "url": "https://balatrowiki.org/w/Rental"
+        },
+        {
+          "title": "Balatro Wiki · Perishable",
+          "url": "https://balatrowiki.org/w/Perishable"
+        }
+      ],
+      "path": "skills/games/balatro/en/stakes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/en/stakes/SKILL.md",
+      "webPath": "skills/games/balatro/en/stakes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/en/stakes/",
+      "assets": [
+        "skills/games/balatro/en/stakes/assets/stakes.svg"
+      ],
+      "imageCount": 1,
+      "section": "blinds"
+    },
+    {
+      "id": "balatro/en/starting-decks",
+      "slug": "starting-decks",
+      "name": "balatro-starting-decks",
+      "title": "Starting decks and run selection",
+      "description": "Compare all fifteen starting modifiers, identify altered card distributions and calculate Plasma scores.",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "New Run",
+        "Deck",
+        "Plasma Deck",
+        "Checkered Deck"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Decks",
+          "url": "https://balatrowiki.org/w/Decks"
+        },
+        {
+          "title": "Balatro Wiki · Gameplay loop",
+          "url": "https://balatrowiki.org/w/Run_Info"
+        },
+        {
+          "title": "Balatro Wiki · Plasma Deck",
+          "url": "https://balatrowiki.org/w/Plasma_Deck"
+        }
+      ],
+      "path": "skills/games/balatro/en/starting-decks/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/en/starting-decks/SKILL.md",
+      "webPath": "skills/games/balatro/en/starting-decks/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/en/starting-decks/",
+      "assets": [
+        "skills/games/balatro/en/starting-decks/assets/starting-decks.svg"
+      ],
+      "imageCount": 1,
+      "section": "blinds"
+    },
+    {
+      "id": "balatro/en/tarot-generation",
+      "slug": "tarot-generation",
+      "name": "balatro-tarot-generation",
+      "title": "The Fool, generators and cash Tarots",
+      "description": "Control the last-used card, reserve output slots and compare Hermit with Temperance.",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "The Fool",
+        "The Hermit",
+        "Temperance",
+        "The Emperor"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Tarot cards",
+          "url": "https://balatrowiki.org/w/Tarot_cards"
+        },
+        {
+          "title": "Balatro Wiki · The Fool",
+          "url": "https://balatrowiki.org/w/The_Fool"
+        }
+      ],
+      "path": "skills/games/balatro/en/tarot-generation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/en/tarot-generation/SKILL.md",
+      "webPath": "skills/games/balatro/en/tarot-generation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/en/tarot-generation/",
+      "assets": [
+        "skills/games/balatro/en/tarot-generation/assets/tarot-generation.svg"
+      ],
+      "imageCount": 1,
+      "section": "editing"
+    },
+    {
+      "id": "balatro/en/tarot-upgrades",
+      "slug": "tarot-upgrades",
+      "name": "balatro-tarot-upgrades",
+      "title": "Tarot enhancements by target",
+      "description": "Match eight Tarots to scoring, held and suit effects without losing a valuable enhancement.",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "The Magician",
+        "Justice",
+        "The Chariot",
+        "The Devil"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Tarot cards",
+          "url": "https://balatrowiki.org/w/Tarot_cards"
+        },
+        {
+          "title": "Balatro Wiki · Card modifiers",
+          "url": "https://balatrowiki.org/w/Card_modifiers"
+        }
+      ],
+      "path": "skills/games/balatro/en/tarot-upgrades/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/en/tarot-upgrades/SKILL.md",
+      "webPath": "skills/games/balatro/en/tarot-upgrades/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/en/tarot-upgrades/",
+      "assets": [
+        "skills/games/balatro/en/tarot-upgrades/assets/tarot-upgrades.svg"
+      ],
+      "imageCount": 1,
+      "section": "editing"
+    },
+    {
+      "id": "balatro/en/vouchers",
+      "slug": "vouchers",
+      "name": "balatro-vouchers",
+      "title": "Voucher upgrades and Boss rerolls",
+      "description": "Track Ante refreshes, permanent allowances and the two requirements for Antimatter.",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Voucher",
+        "Grabber",
+        "Director’s Cut",
+        "Antimatter"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Vouchers",
+          "url": "https://balatrowiki.org/w/Vouchers"
+        },
+        {
+          "title": "Balatro Wiki · Blinds and Antes",
+          "url": "https://balatrowiki.org/w/Blinds_and_Antes"
+        }
+      ],
+      "path": "skills/games/balatro/en/vouchers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/en/vouchers/SKILL.md",
+      "webPath": "skills/games/balatro/en/vouchers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/en/vouchers/",
+      "assets": [
+        "skills/games/balatro/en/vouchers/assets/vouchers.svg"
+      ],
+      "imageCount": 1,
+      "section": "shop"
+    },
+    {
+      "id": "balatro/zh-CN/antes",
+      "slug": "antes",
+      "name": "balatro-antes",
+      "title": "底注目标与无尽模式记数法",
+      "description": "计算三种盲注门槛，比较用科学记数法显示的分数。",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "底注",
+        "盲注",
+        "无尽模式",
+        "围墙"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Blinds and Antes",
+          "url": "https://balatrowiki.org/w/Blinds_and_Antes"
+        },
+        {
+          "title": "Balatro Wiki · Stakes",
+          "url": "https://balatrowiki.org/w/Stakes"
+        }
+      ],
+      "path": "skills/games/balatro/zh-CN/antes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/zh-CN/antes/SKILL.md",
+      "webPath": "skills/games/balatro/zh-CN/antes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/zh-CN/antes/",
+      "assets": [
+        "skills/games/balatro/zh-CN/antes/assets/antes.svg"
+      ],
+      "imageCount": 1,
+      "section": "blinds"
+    },
+    {
+      "id": "balatro/zh-CN/blocking",
+      "slug": "blocking",
+      "name": "balatro-blocking",
+      "title": "持牌排除重复消耗牌",
+      "description": "用持牌缩小随机牌池，在定向生成前腾出空间。",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "重复牌",
+        "马戏团长",
+        "望远镜",
+        "蓝色蜡封"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Blocking",
+          "url": "https://balatrowiki.org/w/Blocking"
+        },
+        {
+          "title": "Balatro Wiki · Showman",
+          "url": "https://balatrowiki.org/w/Showman"
+        }
+      ],
+      "path": "skills/games/balatro/zh-CN/blocking/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/zh-CN/blocking/SKILL.md",
+      "webPath": "skills/games/balatro/zh-CN/blocking/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/zh-CN/blocking/",
+      "assets": [
+        "skills/games/balatro/zh-CN/blocking/assets/blocking.svg"
+      ],
+      "imageCount": 1,
+      "section": "shop"
+    },
+    {
+      "id": "balatro/zh-CN/boss-debuffs",
+      "slug": "boss-debuffs",
+      "name": "balatro-boss-debuffs",
+      "title": "花色削弱、植物与支柱",
+      "description": "利用被削弱牌凑成牌型，替代失效的计分和留手效果。",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "削弱",
+        "植物",
+        "支柱",
+        "万能牌"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Blinds and Antes",
+          "url": "https://balatrowiki.org/w/Blinds_and_Antes"
+        },
+        {
+          "title": "Balatro Wiki · The Plant",
+          "url": "https://balatrowiki.org/w/The_Plant"
+        },
+        {
+          "title": "Balatro Wiki · The Pillar",
+          "url": "https://balatrowiki.org/w/The_Pillar"
+        }
+      ],
+      "path": "skills/games/balatro/zh-CN/boss-debuffs/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/zh-CN/boss-debuffs/SKILL.md",
+      "webPath": "skills/games/balatro/zh-CN/boss-debuffs/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/zh-CN/boss-debuffs/",
+      "assets": [
+        "skills/games/balatro/zh-CN/boss-debuffs/assets/boss-debuffs.svg"
+      ],
+      "imageCount": 1,
+      "section": "bosses"
+    },
+    {
+      "id": "balatro/zh-CN/boss-resources",
+      "slug": "boss-resources",
+      "name": "balatro-boss-resources",
+      "title": "Boss 对抽牌、等级与资金的影响",
+      "description": "针对八类限制调整手牌张数、弃牌与消费，减少等级和资金损失。",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "水",
+        "巨蟒",
+        "手臂",
+        "公牛"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Blinds and Antes",
+          "url": "https://balatrowiki.org/w/Blinds_and_Antes"
+        },
+        {
+          "title": "Balatro Wiki · The Arm",
+          "url": "https://balatrowiki.org/w/The_Arm"
+        },
+        {
+          "title": "Balatro Wiki · The Serpent",
+          "url": "https://balatrowiki.org/w/The_Serpent"
+        }
+      ],
+      "path": "skills/games/balatro/zh-CN/boss-resources/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/zh-CN/boss-resources/SKILL.md",
+      "webPath": "skills/games/balatro/zh-CN/boss-resources/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/zh-CN/boss-resources/",
+      "assets": [
+        "skills/games/balatro/zh-CN/boss-resources/assets/boss-resources.svg"
+      ],
+      "imageCount": 1,
+      "section": "bosses"
+    },
+    {
+      "id": "balatro/zh-CN/boss-rules",
+      "slug": "boss-rules",
+      "name": "balatro-boss-rules",
+      "title": "Boss 牌型限制与分数门槛",
+      "description": "应对眼睛、嘴巴、灵媒和针的出牌限制，估算围墙所需分数。",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "眼睛",
+        "嘴巴",
+        "灵媒",
+        "针"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Blinds and Antes",
+          "url": "https://balatrowiki.org/w/Blinds_and_Antes"
+        },
+        {
+          "title": "Balatro Wiki · The Eye",
+          "url": "https://balatrowiki.org/w/The_Eye"
+        },
+        {
+          "title": "Balatro Wiki · The Mouth",
+          "url": "https://balatrowiki.org/w/The_Mouth"
+        }
+      ],
+      "path": "skills/games/balatro/zh-CN/boss-rules/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/zh-CN/boss-rules/SKILL.md",
+      "webPath": "skills/games/balatro/zh-CN/boss-rules/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/zh-CN/boss-rules/",
+      "assets": [
+        "skills/games/balatro/zh-CN/boss-rules/assets/boss-rules.svg"
+      ],
+      "imageCount": 1,
+      "section": "bosses"
+    },
+    {
+      "id": "balatro/zh-CN/card-order",
+      "slug": "card-order",
+      "name": "balatro-card-order",
+      "title": "玻璃牌、照片与未断选票",
+      "description": "安排首张计分牌，判断何时应把人物牌前置以重复翻倍。",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "玻璃牌",
+        "照片",
+        "未断选票",
+        "人物牌"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Photograph",
+          "url": "https://balatrowiki.org/w/Photograph"
+        },
+        {
+          "title": "Balatro Wiki · Hanging Chad",
+          "url": "https://balatrowiki.org/w/Hanging_Chad"
+        }
+      ],
+      "path": "skills/games/balatro/zh-CN/card-order/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/zh-CN/card-order/SKILL.md",
+      "webPath": "skills/games/balatro/zh-CN/card-order/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/zh-CN/card-order/",
+      "assets": [
+        "skills/games/balatro/zh-CN/card-order/assets/card-order.svg"
+      ],
+      "imageCount": 1,
+      "section": "scoring"
+    },
+    {
+      "id": "balatro/zh-CN/cash-out",
+      "slug": "cash-out",
+      "name": "balatro-cash-out",
+      "title": "回合结算与利息档位",
+      "description": "在奖励入账前计算利息，估算余额跌破 5 的倍数时损失的收益。",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "利息",
+        "结算",
+        "种子基金",
+        "摇钱树"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Interest",
+          "url": "https://balatrowiki.org/w/Interest"
+        },
+        {
+          "title": "Balatro Wiki · Money",
+          "url": "https://balatrowiki.org/w/Economy"
+        }
+      ],
+      "path": "skills/games/balatro/zh-CN/cash-out/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/zh-CN/cash-out/SKILL.md",
+      "webPath": "skills/games/balatro/zh-CN/cash-out/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/zh-CN/cash-out/",
+      "assets": [
+        "skills/games/balatro/zh-CN/cash-out/assets/cash-out.svg"
+      ],
+      "imageCount": 1,
+      "section": "shop"
+    },
+    {
+      "id": "balatro/zh-CN/copy-jokers",
+      "slug": "copy-jokers",
+      "name": "balatro-copy-jokers",
+      "title": "蓝图与头脑风暴的复制时机",
+      "description": "串联兼容的小丑牌，在选择盲注、出牌和回合结束时切换复制对象。",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "蓝图",
+        "头脑风暴",
+        "哑剧演员",
+        "窃贼"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Blueprint",
+          "url": "https://balatrowiki.org/w/Blueprint"
+        },
+        {
+          "title": "Balatro Wiki · Brainstorm",
+          "url": "https://balatrowiki.org/w/Brainstorm"
+        }
+      ],
+      "path": "skills/games/balatro/zh-CN/copy-jokers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/zh-CN/copy-jokers/SKILL.md",
+      "webPath": "skills/games/balatro/zh-CN/copy-jokers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/zh-CN/copy-jokers/",
+      "assets": [
+        "skills/games/balatro/zh-CN/copy-jokers/assets/copy-jokers.svg"
+      ],
+      "imageCount": 1,
+      "section": "scoring"
+    },
+    {
+      "id": "balatro/zh-CN/deck-fixing",
+      "slug": "deck-fixing",
+      "name": "balatro-deck-fixing",
+      "title": "死神、删牌与花色转换",
+      "description": "掌握复制方向、精简牌组并调整点数和花色，提高抽到目标牌的机会。",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "死神",
+        "倒吊人",
+        "力量",
+        "花色"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Death",
+          "url": "https://balatrowiki.org/w/Death"
+        },
+        {
+          "title": "Balatro Wiki · Tarot cards",
+          "url": "https://balatrowiki.org/w/Tarot_cards"
+        }
+      ],
+      "path": "skills/games/balatro/zh-CN/deck-fixing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/zh-CN/deck-fixing/SKILL.md",
+      "webPath": "skills/games/balatro/zh-CN/deck-fixing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/zh-CN/deck-fixing/",
+      "assets": [
+        "skills/games/balatro/zh-CN/deck-fixing/assets/deck-fixing.svg"
+      ],
+      "imageCount": 1,
+      "section": "editing"
+    },
+    {
+      "id": "balatro/zh-CN/deck-preview",
+      "slug": "deck-preview",
+      "name": "balatro-deck-preview",
+      "title": "牌组预览与剩余抽牌",
+      "description": "用点数、花色矩阵核对剩余牌与完整牌组，估算补牌命中率。",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "牌组",
+        "剩余牌",
+        "点数",
+        "花色"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Playing cards",
+          "url": "https://balatrowiki.org/w/Playing_cards"
+        },
+        {
+          "title": "Balatro Wiki · Hand size",
+          "url": "https://balatrowiki.org/w/Hand_size"
+        }
+      ],
+      "path": "skills/games/balatro/zh-CN/deck-preview/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/zh-CN/deck-preview/SKILL.md",
+      "webPath": "skills/games/balatro/zh-CN/deck-preview/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/zh-CN/deck-preview/",
+      "assets": [
+        "skills/games/balatro/zh-CN/deck-preview/assets/deck-preview.svg"
+      ],
+      "imageCount": 1,
+      "section": "controls"
+    },
+    {
+      "id": "balatro/zh-CN/editions",
+      "slug": "editions",
+      "name": "balatro-editions",
+      "title": "版本与负片槽位",
+      "description": "读懂版本提示，区分加成阶段并计算移除负片后的容量。",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "闪箔",
+        "镭射",
+        "多彩",
+        "负片"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Card modifiers",
+          "url": "https://balatrowiki.org/w/Card_modifiers"
+        },
+        {
+          "title": "Balatro Wiki · Activation sequence",
+          "url": "https://balatrowiki.org/w/Scoring"
+        }
+      ],
+      "path": "skills/games/balatro/zh-CN/editions/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/zh-CN/editions/SKILL.md",
+      "webPath": "skills/games/balatro/zh-CN/editions/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/zh-CN/editions/",
+      "assets": [
+        "skills/games/balatro/zh-CN/editions/assets/editions.svg"
+      ],
+      "imageCount": 1,
+      "section": "modifiers"
+    },
+    {
+      "id": "balatro/zh-CN/enhancements",
+      "slug": "enhancements",
+      "name": "balatro-enhancements",
+      "title": "八种增强与触发条件",
+      "description": "替换增强前，对照计分、留手与回合结束时的收益。",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "增强",
+        "玻璃牌",
+        "钢铁牌",
+        "幸运牌"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Card modifiers",
+          "url": "https://balatrowiki.org/w/Card_modifiers"
+        },
+        {
+          "title": "Balatro Wiki · Glass Card",
+          "url": "https://balatrowiki.org/w/Glass_Card"
+        }
+      ],
+      "path": "skills/games/balatro/zh-CN/enhancements/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/zh-CN/enhancements/SKILL.md",
+      "webPath": "skills/games/balatro/zh-CN/enhancements/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/zh-CN/enhancements/",
+      "assets": [
+        "skills/games/balatro/zh-CN/enhancements/assets/enhancements.svg"
+      ],
+      "imageCount": 1,
+      "section": "modifiers"
+    },
+    {
+      "id": "balatro/zh-CN/hand-ranks",
+      "slug": "hand-ranks",
+      "name": "balatro-hand-ranks",
+      "title": "九种常规牌型",
+      "description": "判断参与计分的牌、1 级底分与多种牌型同时成立时的优先级。",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "牌型",
+        "顺子",
+        "同花",
+        "葫芦"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Poker hands",
+          "url": "https://balatrowiki.org/w/Poker_hands"
+        },
+        {
+          "title": "Balatro Wiki · Playing cards",
+          "url": "https://balatrowiki.org/w/Playing_cards"
+        }
+      ],
+      "path": "skills/games/balatro/zh-CN/hand-ranks/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/zh-CN/hand-ranks/SKILL.md",
+      "webPath": "skills/games/balatro/zh-CN/hand-ranks/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/zh-CN/hand-ranks/",
+      "assets": [
+        "skills/games/balatro/zh-CN/hand-ranks/assets/hand-ranks.svg"
+      ],
+      "imageCount": 1,
+      "section": "hands"
+    },
+    {
+      "id": "balatro/zh-CN/hand-rules",
+      "slug": "hand-rules",
+      "name": "balatro-hand-rules",
+      "title": "改变牌型判定的小丑牌",
+      "description": "区分飞溅扩大的计分范围与四指、捷径、模糊小丑改变的牌型条件。",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "四指",
+        "捷径",
+        "飞溅",
+        "模糊小丑"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Four Fingers",
+          "url": "https://balatrowiki.org/w/Four_Fingers"
+        },
+        {
+          "title": "Balatro Wiki · Shortcut",
+          "url": "https://balatrowiki.org/w/Shortcut"
+        },
+        {
+          "title": "Balatro Wiki · Poker hands",
+          "url": "https://balatrowiki.org/w/Poker_hands"
+        }
+      ],
+      "path": "skills/games/balatro/zh-CN/hand-rules/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/zh-CN/hand-rules/SKILL.md",
+      "webPath": "skills/games/balatro/zh-CN/hand-rules/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/zh-CN/hand-rules/",
+      "assets": [
+        "skills/games/balatro/zh-CN/hand-rules/assets/hand-rules.svg"
+      ],
+      "imageCount": 1,
+      "section": "hands"
+    },
+    {
+      "id": "balatro/zh-CN/held-effects",
+      "slug": "held-effects",
+      "name": "balatro-held-effects",
+      "title": "留手的 Q、K 与钢铁牌",
+      "description": "排列未打出的手牌，让射月、男爵、哑剧演员与回合末收益配合。",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "钢铁牌",
+        "男爵",
+        "哑剧演员",
+        "射月"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Activation sequence",
+          "url": "https://balatrowiki.org/w/Scoring"
+        },
+        {
+          "title": "Balatro Wiki · Mime",
+          "url": "https://balatrowiki.org/w/Mime"
+        }
+      ],
+      "path": "skills/games/balatro/zh-CN/held-effects/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/zh-CN/held-effects/SKILL.md",
+      "webPath": "skills/games/balatro/zh-CN/held-effects/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/zh-CN/held-effects/",
+      "assets": [
+        "skills/games/balatro/zh-CN/held-effects/assets/held-effects.svg"
+      ],
+      "imageCount": 1,
+      "section": "scoring"
+    },
+    {
+      "id": "balatro/zh-CN/hidden-cards",
+      "slug": "hidden-cards",
+      "name": "balatro-hidden-cards",
+      "title": "用排序推断背面朝上的牌",
+      "description": "借相邻明牌与补牌时机缩小暗牌的点数和花色范围。",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "鱼",
+        "房屋",
+        "标记",
+        "车轮"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · The Fish",
+          "url": "https://balatrowiki.org/w/The_Fish"
+        },
+        {
+          "title": "Balatro Wiki · The House",
+          "url": "https://balatrowiki.org/w/The_House"
+        },
+        {
+          "title": "Balatro Wiki · The Mark",
+          "url": "https://balatrowiki.org/w/The_Mark"
+        }
+      ],
+      "path": "skills/games/balatro/zh-CN/hidden-cards/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/zh-CN/hidden-cards/SKILL.md",
+      "webPath": "skills/games/balatro/zh-CN/hidden-cards/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/zh-CN/hidden-cards/",
+      "assets": [
+        "skills/games/balatro/zh-CN/hidden-cards/assets/hidden-cards.svg"
+      ],
+      "imageCount": 1,
+      "section": "bosses"
+    },
+    {
+      "id": "balatro/zh-CN/hud",
+      "slug": "hud",
+      "name": "balatro-hud",
+      "title": "盲注目标与回合分数",
+      "description": "在左栏区分牌型预览与回合累计分数，算出还差多少分过关。",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "界面",
+        "回合分数",
+        "筹码",
+        "倍率"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Gameplay loop",
+          "url": "https://balatrowiki.org/w/Run_Info"
+        },
+        {
+          "title": "Balatro Wiki · Hands",
+          "url": "https://balatrowiki.org/w/Hands"
+        }
+      ],
+      "path": "skills/games/balatro/zh-CN/hud/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/zh-CN/hud/SKILL.md",
+      "webPath": "skills/games/balatro/zh-CN/hud/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/zh-CN/hud/",
+      "assets": [
+        "skills/games/balatro/zh-CN/hud/assets/hud.svg"
+      ],
+      "imageCount": 1,
+      "section": "controls"
+    },
+    {
+      "id": "balatro/zh-CN/joker-order",
+      "slug": "joker-order",
+      "name": "balatro-joker-order",
+      "title": "小丑牌排序与倍率连乘",
+      "description": "在同一计分阶段内，把加倍率的效果拖到乘倍率的效果前面。",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "小丑牌",
+        "加倍率",
+        "乘倍率",
+        "多彩"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Activation sequence",
+          "url": "https://balatrowiki.org/w/Scoring"
+        },
+        {
+          "title": "Balatro Wiki · Card modifiers",
+          "url": "https://balatrowiki.org/w/Card_modifiers"
+        }
+      ],
+      "path": "skills/games/balatro/zh-CN/joker-order/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/zh-CN/joker-order/SKILL.md",
+      "webPath": "skills/games/balatro/zh-CN/joker-order/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/zh-CN/joker-order/",
+      "assets": [
+        "skills/games/balatro/zh-CN/joker-order/assets/joker-order.svg"
+      ],
+      "imageCount": 1,
+      "section": "scoring"
+    },
+    {
+      "id": "balatro/zh-CN/joker-sacrifice",
+      "slug": "joker-sacrifice",
+      "name": "balatro-joker-sacrifice",
+      "title": "灵质、生命十字章与妖法的代价",
+      "description": "缩小随机小丑牌目标范围，计算手牌上限损失与永恒牌的保留规则。",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "灵质",
+        "生命十字章",
+        "妖法",
+        "永恒"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Ectoplasm",
+          "url": "https://balatrowiki.org/w/Ectoplasm"
+        },
+        {
+          "title": "Balatro Wiki · Ankh",
+          "url": "https://balatrowiki.org/w/Ankh"
+        },
+        {
+          "title": "Balatro Wiki · Hex",
+          "url": "https://balatrowiki.org/w/Hex"
+        },
+        {
+          "title": "Balatro Wiki · Spectral cards",
+          "url": "https://balatrowiki.org/w/Spectral_cards"
+        }
+      ],
+      "path": "skills/games/balatro/zh-CN/joker-sacrifice/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/zh-CN/joker-sacrifice/SKILL.md",
+      "webPath": "skills/games/balatro/zh-CN/joker-sacrifice/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/zh-CN/joker-sacrifice/",
+      "assets": [
+        "skills/games/balatro/zh-CN/joker-sacrifice/assets/joker-sacrifice.svg"
+      ],
+      "imageCount": 1,
+      "section": "editing"
+    },
+    {
+      "id": "balatro/zh-CN/packs",
+      "slug": "packs",
+      "name": "balatro-packs",
+      "title": "补充包规格与选择次数",
+      "description": "比较五类补充包的即时使用、栏位要求与巨型包选一后跳过的规则。",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "秘术包",
+        "天体包",
+        "幻灵包",
+        "小丑包",
+        "标准包"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Booster Packs",
+          "url": "https://balatrowiki.org/w/Booster_Packs"
+        },
+        {
+          "title": "Balatro Wiki · The Shop",
+          "url": "https://balatrowiki.org/w/The_Shop"
+        }
+      ],
+      "path": "skills/games/balatro/zh-CN/packs/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/zh-CN/packs/SKILL.md",
+      "webPath": "skills/games/balatro/zh-CN/packs/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/zh-CN/packs/",
+      "assets": [
+        "skills/games/balatro/zh-CN/packs/assets/packs.svg"
+      ],
+      "imageCount": 1,
+      "section": "shop"
+    },
+    {
+      "id": "balatro/zh-CN/planets",
+      "slug": "planets",
+      "name": "balatro-planets",
+      "title": "星球牌升级与天体包",
+      "description": "计算十二种牌型的升级收益，区分望远镜、天文台与黑洞。",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "星球牌",
+        "天体包",
+        "黑洞",
+        "天文台"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Planet cards",
+          "url": "https://balatrowiki.org/w/Planet_cards"
+        },
+        {
+          "title": "Balatro Wiki · Poker hands",
+          "url": "https://balatrowiki.org/w/Poker_hands"
+        }
+      ],
+      "path": "skills/games/balatro/zh-CN/planets/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/zh-CN/planets/SKILL.md",
+      "webPath": "skills/games/balatro/zh-CN/planets/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/zh-CN/planets/",
+      "assets": [
+        "skills/games/balatro/zh-CN/planets/assets/planets.svg"
+      ],
+      "imageCount": 1,
+      "section": "hands"
+    },
+    {
+      "id": "balatro/zh-CN/retriggers",
+      "slug": "retriggers",
+      "name": "balatro-retriggers",
+      "title": "逐张计算重复触发",
+      "description": "先相加各来源的额外次数，再按触发次数连乘玻璃牌、照片或钢铁牌。",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "重复触发",
+        "喜与悲",
+        "黄昏",
+        "苏打水"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Activation sequence",
+          "url": "https://balatrowiki.org/w/Scoring"
+        },
+        {
+          "title": "Balatro Wiki · Red Seal",
+          "url": "https://balatrowiki.org/w/Red_Seal"
+        },
+        {
+          "title": "Balatro Wiki · Hanging Chad",
+          "url": "https://balatrowiki.org/w/Hanging_Chad"
+        }
+      ],
+      "path": "skills/games/balatro/zh-CN/retriggers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/zh-CN/retriggers/SKILL.md",
+      "webPath": "skills/games/balatro/zh-CN/retriggers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/zh-CN/retriggers/",
+      "assets": [
+        "skills/games/balatro/zh-CN/retriggers/assets/retriggers.svg"
+      ],
+      "imageCount": 1,
+      "section": "modifiers"
+    },
+    {
+      "id": "balatro/zh-CN/run-info",
+      "slug": "run-info",
+      "name": "balatro-run-info",
+      "title": "比赛信息与 Boss 预览",
+      "description": "在局内查看牌型次数、盲注状态、已兑换的优惠券及叠加赌注。",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "比赛信息",
+        "牌型",
+        "盲注",
+        "优惠券"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Gameplay loop",
+          "url": "https://balatrowiki.org/w/Run_Info"
+        },
+        {
+          "title": "Balatro Wiki · Poker hands",
+          "url": "https://balatrowiki.org/w/Poker_hands"
+        }
+      ],
+      "path": "skills/games/balatro/zh-CN/run-info/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/zh-CN/run-info/SKILL.md",
+      "webPath": "skills/games/balatro/zh-CN/run-info/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/zh-CN/run-info/",
+      "assets": [
+        "skills/games/balatro/zh-CN/run-info/assets/run-info.svg"
+      ],
+      "imageCount": 1,
+      "section": "controls"
+    },
+    {
+      "id": "balatro/zh-CN/scoring-order",
+      "slug": "scoring-order",
+      "name": "balatro-scoring-order",
+      "title": "从牌型底分到最终得分",
+      "description": "逐段追踪计分，判断重复触发能再次获得哪些加成。",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "筹码",
+        "倍率",
+        "计分",
+        "触发顺序"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Activation sequence",
+          "url": "https://balatrowiki.org/w/Scoring"
+        },
+        {
+          "title": "Balatro Wiki · Activation Type",
+          "url": "https://balatrowiki.org/w/Activation_Type"
+        }
+      ],
+      "path": "skills/games/balatro/zh-CN/scoring-order/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/zh-CN/scoring-order/SKILL.md",
+      "webPath": "skills/games/balatro/zh-CN/scoring-order/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/zh-CN/scoring-order/",
+      "assets": [
+        "skills/games/balatro/zh-CN/scoring-order/assets/scoring-order.svg"
+      ],
+      "imageCount": 1,
+      "section": "scoring"
+    },
+    {
+      "id": "balatro/zh-CN/seals",
+      "slug": "seals",
+      "name": "balatro-seals",
+      "title": "蜡封颜色与消耗牌空位",
+      "description": "按蜡封颜色决定打出、保留或弃掉，并为生成的牌预留位置。",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "红色蜡封",
+        "蓝色蜡封",
+        "金色蜡封",
+        "紫色蜡封"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Card modifiers",
+          "url": "https://balatrowiki.org/w/Card_modifiers"
+        },
+        {
+          "title": "Balatro Wiki · Red Seal",
+          "url": "https://balatrowiki.org/w/Red_Seal"
+        }
+      ],
+      "path": "skills/games/balatro/zh-CN/seals/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/zh-CN/seals/SKILL.md",
+      "webPath": "skills/games/balatro/zh-CN/seals/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/zh-CN/seals/",
+      "assets": [
+        "skills/games/balatro/zh-CN/seals/assets/seals.svg"
+      ],
+      "imageCount": 1,
+      "section": "modifiers"
+    },
+    {
+      "id": "balatro/zh-CN/secret-hands",
+      "slug": "secret-hands",
+      "name": "balatro-secret-hands",
+      "title": "隐藏牌型与对应星球牌",
+      "description": "凑出五张同点数或同花葫芦，让相应星球牌进入本局牌池。",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "五条",
+        "同花葫芦",
+        "同花五条",
+        "X行星"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Poker hands",
+          "url": "https://balatrowiki.org/w/Poker_hands"
+        },
+        {
+          "title": "Balatro Wiki · Planet cards",
+          "url": "https://balatrowiki.org/w/Planet_cards"
+        }
+      ],
+      "path": "skills/games/balatro/zh-CN/secret-hands/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/zh-CN/secret-hands/SKILL.md",
+      "webPath": "skills/games/balatro/zh-CN/secret-hands/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/zh-CN/secret-hands/",
+      "assets": [
+        "skills/games/balatro/zh-CN/secret-hands/assets/secret-hands.svg"
+      ],
+      "imageCount": 1,
+      "section": "hands"
+    },
+    {
+      "id": "balatro/zh-CN/selection",
+      "slug": "selection",
+      "name": "balatro-selection",
+      "title": "选牌、排序与拖动",
+      "description": "调整一至五张牌的计分顺序，或用一次弃牌换掉多张牌。",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "出牌",
+        "弃牌",
+        "点数",
+        "花色"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Controls",
+          "url": "https://balatrowiki.org/w/Controls"
+        },
+        {
+          "title": "Balatro Wiki · Playing cards",
+          "url": "https://balatrowiki.org/w/Playing_cards"
+        }
+      ],
+      "path": "skills/games/balatro/zh-CN/selection/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/zh-CN/selection/SKILL.md",
+      "webPath": "skills/games/balatro/zh-CN/selection/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/zh-CN/selection/",
+      "assets": [
+        "skills/games/balatro/zh-CN/selection/assets/selection.svg"
+      ],
+      "imageCount": 1,
+      "section": "controls"
+    },
+    {
+      "id": "balatro/zh-CN/sell-value",
+      "slug": "sell-value",
+      "name": "balatro-sell-value",
+      "title": "售价、侠盗与节制",
+      "description": "比较卖牌收入与损失的倍率，计算鸡蛋、礼品卡带来的变现收益。",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "鸡蛋",
+        "礼品卡",
+        "侠盗",
+        "节制"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · The Shop",
+          "url": "https://balatrowiki.org/w/The_Shop"
+        },
+        {
+          "title": "Balatro Wiki · Gift Card",
+          "url": "https://balatrowiki.org/w/Gift_Card"
+        },
+        {
+          "title": "Balatro Wiki · Swashbuckler",
+          "url": "https://balatrowiki.org/w/Swashbuckler"
+        }
+      ],
+      "path": "skills/games/balatro/zh-CN/sell-value/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/zh-CN/sell-value/SKILL.md",
+      "webPath": "skills/games/balatro/zh-CN/sell-value/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/zh-CN/sell-value/",
+      "assets": [
+        "skills/games/balatro/zh-CN/sell-value/assets/sell-value.svg"
+      ],
+      "imageCount": 1,
+      "section": "shop"
+    },
+    {
+      "id": "balatro/zh-CN/settings",
+      "slug": "settings",
+      "name": "balatro-settings",
+      "title": "游戏速度与高对比度",
+      "description": "按颜色区分花色，放慢计分动画并确认出牌按钮的位置。",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "设置",
+        "游戏速度",
+        "高对比度卡牌",
+        "减少动态效果"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Settings",
+          "url": "https://balatrowiki.org/w/Settings"
+        },
+        {
+          "title": "Balatro Wiki · Controls",
+          "url": "https://balatrowiki.org/w/Controls"
+        }
+      ],
+      "path": "skills/games/balatro/zh-CN/settings/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/zh-CN/settings/SKILL.md",
+      "webPath": "skills/games/balatro/zh-CN/settings/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/zh-CN/settings/",
+      "assets": [
+        "skills/games/balatro/zh-CN/settings/assets/settings.svg"
+      ],
+      "imageCount": 1,
+      "section": "controls"
+    },
+    {
+      "id": "balatro/zh-CN/shopping",
+      "slug": "shopping",
+      "name": "balatro-shopping",
+      "title": "商店货架、购买与重掷",
+      "description": "识别可刷新的货架、购买并使用选项以及逐次上涨的重掷费用。",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "商店",
+        "重掷",
+        "购买",
+        "下一回合"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · The Shop",
+          "url": "https://balatrowiki.org/w/The_Shop"
+        },
+        {
+          "title": "Balatro Wiki · Controls",
+          "url": "https://balatrowiki.org/w/Controls"
+        }
+      ],
+      "path": "skills/games/balatro/zh-CN/shopping/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/zh-CN/shopping/SKILL.md",
+      "webPath": "skills/games/balatro/zh-CN/shopping/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/zh-CN/shopping/",
+      "assets": [
+        "skills/games/balatro/zh-CN/shopping/assets/shopping.svg"
+      ],
+      "imageCount": 1,
+      "section": "shop"
+    },
+    {
+      "id": "balatro/zh-CN/showdown",
+      "slug": "showdown",
+      "name": "balatro-showdown",
+      "title": "五种终局 Boss 盲注",
+      "description": "预留可卖牌，恢复被打乱的小丑牌顺序，应对强制选牌与六倍目标。",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "终局",
+        "琥珀之实",
+        "翠绿之叶",
+        "靛紫之杯"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Blinds and Antes",
+          "url": "https://balatrowiki.org/w/Blinds_and_Antes"
+        },
+        {
+          "title": "Balatro Wiki · Crimson Heart",
+          "url": "https://balatrowiki.org/w/Crimson_Heart"
+        },
+        {
+          "title": "Balatro Wiki · Cerulean Bell",
+          "url": "https://balatrowiki.org/w/Cerulean_Bell"
+        }
+      ],
+      "path": "skills/games/balatro/zh-CN/showdown/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/zh-CN/showdown/SKILL.md",
+      "webPath": "skills/games/balatro/zh-CN/showdown/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/zh-CN/showdown/",
+      "assets": [
+        "skills/games/balatro/zh-CN/showdown/assets/showdown.svg"
+      ],
+      "imageCount": 1,
+      "section": "bosses"
+    },
+    {
+      "id": "balatro/zh-CN/skip-tags",
+      "slug": "skip-tags",
+      "name": "balatro-skip-tags",
+      "title": "跳过奖励与双倍标签叠加",
+      "description": "权衡少进一家商店与立即开包、延迟收益、免费版本小丑牌的价值。",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "跳过标签",
+        "投资标签",
+        "双倍标签",
+        "负片标签"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Tags",
+          "url": "https://balatrowiki.org/w/Tags"
+        },
+        {
+          "title": "Balatro Wiki · Blinds and Antes",
+          "url": "https://balatrowiki.org/w/Blinds_and_Antes"
+        }
+      ],
+      "path": "skills/games/balatro/zh-CN/skip-tags/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/zh-CN/skip-tags/SKILL.md",
+      "webPath": "skills/games/balatro/zh-CN/skip-tags/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/zh-CN/skip-tags/",
+      "assets": [
+        "skills/games/balatro/zh-CN/skip-tags/assets/skip-tags.svg"
+      ],
+      "imageCount": 1,
+      "section": "blinds"
+    },
+    {
+      "id": "balatro/zh-CN/spectral-cards",
+      "slug": "spectral-cards",
+      "name": "balatro-spectral-cards",
+      "title": "幻灵牌改造与随机损失",
+      "description": "对照精确复制、蜡封、整手转换与火祭的五张牌代价。",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "火祭",
+        "神秘生物",
+        "既视感",
+        "入迷"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Spectral cards",
+          "url": "https://balatrowiki.org/w/Spectral_cards"
+        },
+        {
+          "title": "Balatro Wiki · Card modifiers",
+          "url": "https://balatrowiki.org/w/Card_modifiers"
+        }
+      ],
+      "path": "skills/games/balatro/zh-CN/spectral-cards/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/zh-CN/spectral-cards/SKILL.md",
+      "webPath": "skills/games/balatro/zh-CN/spectral-cards/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/zh-CN/spectral-cards/",
+      "assets": [
+        "skills/games/balatro/zh-CN/spectral-cards/assets/spectral-cards.svg"
+      ],
+      "imageCount": 1,
+      "section": "editing"
+    },
+    {
+      "id": "balatro/zh-CN/stakes",
+      "slug": "stakes",
+      "name": "balatro-stakes",
+      "title": "赌注叠加与小丑牌贴纸",
+      "description": "识别八档难度，评估永恒锁位、易腐倒计时与租用开支。",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "赌注",
+        "永恒",
+        "易腐",
+        "租用"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Stakes",
+          "url": "https://balatrowiki.org/w/Stakes"
+        },
+        {
+          "title": "Balatro Wiki · Rental",
+          "url": "https://balatrowiki.org/w/Rental"
+        },
+        {
+          "title": "Balatro Wiki · Perishable",
+          "url": "https://balatrowiki.org/w/Perishable"
+        }
+      ],
+      "path": "skills/games/balatro/zh-CN/stakes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/zh-CN/stakes/SKILL.md",
+      "webPath": "skills/games/balatro/zh-CN/stakes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/zh-CN/stakes/",
+      "assets": [
+        "skills/games/balatro/zh-CN/stakes/assets/stakes.svg"
+      ],
+      "imageCount": 1,
+      "section": "blinds"
+    },
+    {
+      "id": "balatro/zh-CN/starting-decks",
+      "slug": "starting-decks",
+      "name": "balatro-starting-decks",
+      "title": "起始牌组与开局选择",
+      "description": "比较十五种起始牌组的修正，辨认特殊点数花色分布，计算等离子牌组得分。",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "新游戏",
+        "牌组",
+        "等离子牌组",
+        "方格牌组"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Decks",
+          "url": "https://balatrowiki.org/w/Decks"
+        },
+        {
+          "title": "Balatro Wiki · Gameplay loop",
+          "url": "https://balatrowiki.org/w/Run_Info"
+        },
+        {
+          "title": "Balatro Wiki · Plasma Deck",
+          "url": "https://balatrowiki.org/w/Plasma_Deck"
+        }
+      ],
+      "path": "skills/games/balatro/zh-CN/starting-decks/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/zh-CN/starting-decks/SKILL.md",
+      "webPath": "skills/games/balatro/zh-CN/starting-decks/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/zh-CN/starting-decks/",
+      "assets": [
+        "skills/games/balatro/zh-CN/starting-decks/assets/starting-decks.svg"
+      ],
+      "imageCount": 1,
+      "section": "blinds"
+    },
+    {
+      "id": "balatro/zh-CN/tarot-generation",
+      "slug": "tarot-generation",
+      "name": "balatro-tarot-generation",
+      "title": "愚者、生成牌与经济塔罗牌",
+      "description": "控制上一张使用记录，预留生成位置，比较隐者与节制的收益。",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "愚者",
+        "隐者",
+        "节制",
+        "皇帝"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Tarot cards",
+          "url": "https://balatrowiki.org/w/Tarot_cards"
+        },
+        {
+          "title": "Balatro Wiki · The Fool",
+          "url": "https://balatrowiki.org/w/The_Fool"
+        }
+      ],
+      "path": "skills/games/balatro/zh-CN/tarot-generation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/zh-CN/tarot-generation/SKILL.md",
+      "webPath": "skills/games/balatro/zh-CN/tarot-generation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/zh-CN/tarot-generation/",
+      "assets": [
+        "skills/games/balatro/zh-CN/tarot-generation/assets/tarot-generation.svg"
+      ],
+      "imageCount": 1,
+      "section": "editing"
+    },
+    {
+      "id": "balatro/zh-CN/tarot-upgrades",
+      "slug": "tarot-upgrades",
+      "name": "balatro-tarot-upgrades",
+      "title": "按目标选择增强塔罗牌",
+      "description": "对照八张塔罗牌的计分、留手与花色作用，避免覆盖有用增强。",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "魔术师",
+        "正义",
+        "战车",
+        "恶魔"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Tarot cards",
+          "url": "https://balatrowiki.org/w/Tarot_cards"
+        },
+        {
+          "title": "Balatro Wiki · Card modifiers",
+          "url": "https://balatrowiki.org/w/Card_modifiers"
+        }
+      ],
+      "path": "skills/games/balatro/zh-CN/tarot-upgrades/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/zh-CN/tarot-upgrades/SKILL.md",
+      "webPath": "skills/games/balatro/zh-CN/tarot-upgrades/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/zh-CN/tarot-upgrades/",
+      "assets": [
+        "skills/games/balatro/zh-CN/tarot-upgrades/assets/tarot-upgrades.svg"
+      ],
+      "imageCount": 1,
+      "section": "editing"
+    },
+    {
+      "id": "balatro/zh-CN/vouchers",
+      "slug": "vouchers",
+      "name": "balatro-vouchers",
+      "title": "优惠券升级与 Boss 重掷",
+      "description": "掌握每底注刷新、永久次数加成及反物质出现的两个条件。",
+      "app": "balatro",
+      "appName": "Balatro",
+      "appVersion": "1.0.1o",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "优惠券",
+        "抓手",
+        "导演剪辑版",
+        "反物质"
+      ],
+      "sources": [
+        {
+          "title": "Balatro Wiki · Vouchers",
+          "url": "https://balatrowiki.org/w/Vouchers"
+        },
+        {
+          "title": "Balatro Wiki · Blinds and Antes",
+          "url": "https://balatrowiki.org/w/Blinds_and_Antes"
+        }
+      ],
+      "path": "skills/games/balatro/zh-CN/vouchers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/balatro/zh-CN/vouchers/SKILL.md",
+      "webPath": "skills/games/balatro/zh-CN/vouchers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/balatro/zh-CN/vouchers/",
+      "assets": [
+        "skills/games/balatro/zh-CN/vouchers/assets/vouchers.svg"
+      ],
+      "imageCount": 1,
+      "section": "shop"
     },
     {
       "id": "league-of-legends/en/ability-keys",

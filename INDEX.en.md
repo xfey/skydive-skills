@@ -3389,6 +3389,47 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 
 ## Games (`games`)
 
+### [Balatro](./skills/games/balatro/en/INDEX.md)
+
+- **[Ante targets and Endless notation](./skills/games/balatro/en/antes/SKILL.md)** — Calculate Small, Big and Boss thresholds and compare scores written with an exponent.
+- **[Blocking duplicate consumables](./skills/games/balatro/en/blocking/SKILL.md)** — Hold unwanted results out of random pools and free space before targeted generation.
+- **[Suit debuffs, The Plant and The Pillar](./skills/games/balatro/en/boss-debuffs/SKILL.md)** — Preserve hand recognition while replacing disabled card triggers and held effects.
+- **[Boss effects on draws, levels and cash](./skills/games/balatro/en/boss-resources/SKILL.md)** — Adjust hand size, discard usage and spending for eight resource and scoring penalties.
+- **[Boss hand restrictions and score gates](./skills/games/balatro/en/boss-rules/SKILL.md)** — Plan valid plays against The Eye, Mouth, Psychic and Needle and budget for The Wall.
+- **[Glass, Photograph and Hanging Chad](./skills/games/balatro/en/card-order/SKILL.md)** — Choose the first scoring card and decide when a repeated face beats a late double.
+- **[Cash Out and interest thresholds](./skills/games/balatro/en/cash-out/SKILL.md)** — Calculate interest before rewards and price the cost of spending below a multiple of five.
+- **[Blueprint and Brainstorm timing](./skills/games/balatro/en/copy-jokers/SKILL.md)** — Chain compatible Jokers and retarget copies at Blind selection, scoring and round end.
+- **[Death, removal and suit conversion](./skills/games/balatro/en/deck-fixing/SKILL.md)** — Control copy direction, thin the deck and shift ranks or suits for more consistent draws.
+- **[Deck preview and remaining draws](./skills/games/balatro/en/deck-preview/SKILL.md)** — Cross-check rank and suit counts against the full deck and estimate the chance of a hit.
+- **[Editions and Negative slots](./skills/games/balatro/en/editions/SKILL.md)** — Read edition tooltips, identify when bonuses apply and account for a Negative card leaving.
+- **[Eight enhancements and their triggers](./skills/games/balatro/en/enhancements/SKILL.md)** — Compare scoring, held and round-end effects before replacing an enhancement.
+- **[Nine standard poker hands](./skills/games/balatro/en/hand-ranks/SKILL.md)** — Identify scoring cards, level 1 bases and precedence when several patterns fit.
+- **[Hand recognition with rule Jokers](./skills/games/balatro/en/hand-rules/SKILL.md)** — Separate Splash scoring from Four Fingers, Shortcut and Smeared Joker hand checks.
+- **[Held Queens, Kings and Steel](./skills/games/balatro/en/held-effects/SKILL.md)** — Arrange unplayed cards for Shoot the Moon, Baron, Mime and round-end payouts.
+- **[Deducing face-down cards with Sort](./skills/games/balatro/en/hidden-cards/SKILL.md)** — Use visible neighbors and draw timing to narrow hidden ranks and suits.
+- **[Blind target and round score](./skills/games/balatro/en/hud/SKILL.md)** — Read the sidebar, distinguish the hand preview from banked points and calculate the gap.
+- **[Joker order and compounding Mult](./skills/games/balatro/en/joker-order/SKILL.md)** — Drag additive effects ahead of multipliers within the same scoring phase.
+- **[Ectoplasm, Ankh and Hex costs](./skills/games/balatro/en/joker-sacrifice/SKILL.md)** — Narrow random Joker targets and calculate hand-size penalties and Eternal survivors.
+- **[Booster Pack sizes and choices](./skills/games/balatro/en/packs/SKILL.md)** — Compare the five pack families, immediate use, inventory limits and partial Mega skips.
+- **[Planet levels and Celestial Packs](./skills/games/balatro/en/planets/SKILL.md)** — Calculate twelve hand upgrades and distinguish Telescope, Observatory and Black Hole.
+- **[Counting retriggers per card](./skills/games/balatro/en/retriggers/SKILL.md)** — Add eligible repeats, then compound Glass, Photograph or Steel once per activation.
+- **[Run Info tabs and Boss preview](./skills/games/balatro/en/run-info/SKILL.md)** — Check play counts, Blind status, redeemed Vouchers and cumulative Stakes without leaving the run.
+- **[From hand base to final score](./skills/games/balatro/en/scoring-order/SKILL.md)** — Trace each scoring phase and identify which bonuses a retrigger repeats.
+- **[Seal colors and consumable space](./skills/games/balatro/en/seals/SKILL.md)** — Choose which sealed card to play, hold or discard and reserve slots for generated cards.
+- **[Secret hands and their Planets](./skills/games/balatro/en/secret-hands/SKILL.md)** — Build five matching ranks or a suited Full House and add its Planet to this run’s pool.
+- **[Selection, sorting and drag order](./skills/games/balatro/en/selection/SKILL.md)** — Arrange one to five cards for scoring or exchange several with one discard.
+- **[Sell value, Swashbuckler and Temperance](./skills/games/balatro/en/sell-value/SKILL.md)** — Price a sale against lost Mult and calculate cash from Egg and Gift Card growth.
+- **[Game speed and high contrast](./skills/games/balatro/en/settings/SKILL.md)** — Separate suits by color, slow scoring animations and locate the play button after a swap.
+- **[Shop rows, purchases and rerolls](./skills/games/balatro/en/shopping/SKILL.md)** — Distinguish the refreshable row, buy-and-use option and escalating reroll bill.
+- **[Five showdown Boss Blinds](./skills/games/balatro/en/showdown/SKILL.md)** — Prepare a sale, restore shuffled Jokers and respond to forced selections or a sixfold target.
+- **[Skip rewards and stacked Double Tags](./skills/games/balatro/en/skip-tags/SKILL.md)** — Weigh a missed shop against immediate packs, delayed cash and free edition Jokers.
+- **[Spectral edits and random losses](./skills/games/balatro/en/spectral-cards/SKILL.md)** — Compare exact copies, seal placement, hand conversion and Immolate’s five-card cost.
+- **[Cumulative Stakes and Joker stickers](./skills/games/balatro/en/stakes/SKILL.md)** — Read all eight difficulties and price Eternal locks, Perishable timers and recurring Rental charges.
+- **[Starting decks and run selection](./skills/games/balatro/en/starting-decks/SKILL.md)** — Compare all fifteen starting modifiers, identify altered card distributions and calculate Plasma scores.
+- **[The Fool, generators and cash Tarots](./skills/games/balatro/en/tarot-generation/SKILL.md)** — Control the last-used card, reserve output slots and compare Hermit with Temperance.
+- **[Tarot enhancements by target](./skills/games/balatro/en/tarot-upgrades/SKILL.md)** — Match eight Tarots to scoring, held and suit effects without losing a valuable enhancement.
+- **[Voucher upgrades and Boss rerolls](./skills/games/balatro/en/vouchers/SKILL.md)** — Track Ante refreshes, permanent allowances and the two requirements for Antimatter.
+
 ### [League of Legends](./skills/games/league-of-legends/en/INDEX.md)
 
 - **[Ability ranks, tooltips and self-cast](./skills/games/league-of-legends/en/ability-keys/SKILL.md)** — Spend a skill point without casting and apply eligible spells to yourself.

@@ -3389,6 +3389,47 @@
 
 ## 游戏 (`games`)
 
+### [Balatro](./skills/games/balatro/zh-CN/INDEX.md)
+
+- **[底注目标与无尽模式记数法](./skills/games/balatro/zh-CN/antes/SKILL.md)** — 计算三种盲注门槛，比较用科学记数法显示的分数。
+- **[持牌排除重复消耗牌](./skills/games/balatro/zh-CN/blocking/SKILL.md)** — 用持牌缩小随机牌池，在定向生成前腾出空间。
+- **[花色削弱、植物与支柱](./skills/games/balatro/zh-CN/boss-debuffs/SKILL.md)** — 利用被削弱牌凑成牌型，替代失效的计分和留手效果。
+- **[Boss 对抽牌、等级与资金的影响](./skills/games/balatro/zh-CN/boss-resources/SKILL.md)** — 针对八类限制调整手牌张数、弃牌与消费，减少等级和资金损失。
+- **[Boss 牌型限制与分数门槛](./skills/games/balatro/zh-CN/boss-rules/SKILL.md)** — 应对眼睛、嘴巴、灵媒和针的出牌限制，估算围墙所需分数。
+- **[玻璃牌、照片与未断选票](./skills/games/balatro/zh-CN/card-order/SKILL.md)** — 安排首张计分牌，判断何时应把人物牌前置以重复翻倍。
+- **[回合结算与利息档位](./skills/games/balatro/zh-CN/cash-out/SKILL.md)** — 在奖励入账前计算利息，估算余额跌破 5 的倍数时损失的收益。
+- **[蓝图与头脑风暴的复制时机](./skills/games/balatro/zh-CN/copy-jokers/SKILL.md)** — 串联兼容的小丑牌，在选择盲注、出牌和回合结束时切换复制对象。
+- **[死神、删牌与花色转换](./skills/games/balatro/zh-CN/deck-fixing/SKILL.md)** — 掌握复制方向、精简牌组并调整点数和花色，提高抽到目标牌的机会。
+- **[牌组预览与剩余抽牌](./skills/games/balatro/zh-CN/deck-preview/SKILL.md)** — 用点数、花色矩阵核对剩余牌与完整牌组，估算补牌命中率。
+- **[版本与负片槽位](./skills/games/balatro/zh-CN/editions/SKILL.md)** — 读懂版本提示，区分加成阶段并计算移除负片后的容量。
+- **[八种增强与触发条件](./skills/games/balatro/zh-CN/enhancements/SKILL.md)** — 替换增强前，对照计分、留手与回合结束时的收益。
+- **[九种常规牌型](./skills/games/balatro/zh-CN/hand-ranks/SKILL.md)** — 判断参与计分的牌、1 级底分与多种牌型同时成立时的优先级。
+- **[改变牌型判定的小丑牌](./skills/games/balatro/zh-CN/hand-rules/SKILL.md)** — 区分飞溅扩大的计分范围与四指、捷径、模糊小丑改变的牌型条件。
+- **[留手的 Q、K 与钢铁牌](./skills/games/balatro/zh-CN/held-effects/SKILL.md)** — 排列未打出的手牌，让射月、男爵、哑剧演员与回合末收益配合。
+- **[用排序推断背面朝上的牌](./skills/games/balatro/zh-CN/hidden-cards/SKILL.md)** — 借相邻明牌与补牌时机缩小暗牌的点数和花色范围。
+- **[盲注目标与回合分数](./skills/games/balatro/zh-CN/hud/SKILL.md)** — 在左栏区分牌型预览与回合累计分数，算出还差多少分过关。
+- **[小丑牌排序与倍率连乘](./skills/games/balatro/zh-CN/joker-order/SKILL.md)** — 在同一计分阶段内，把加倍率的效果拖到乘倍率的效果前面。
+- **[灵质、生命十字章与妖法的代价](./skills/games/balatro/zh-CN/joker-sacrifice/SKILL.md)** — 缩小随机小丑牌目标范围，计算手牌上限损失与永恒牌的保留规则。
+- **[补充包规格与选择次数](./skills/games/balatro/zh-CN/packs/SKILL.md)** — 比较五类补充包的即时使用、栏位要求与巨型包选一后跳过的规则。
+- **[星球牌升级与天体包](./skills/games/balatro/zh-CN/planets/SKILL.md)** — 计算十二种牌型的升级收益，区分望远镜、天文台与黑洞。
+- **[逐张计算重复触发](./skills/games/balatro/zh-CN/retriggers/SKILL.md)** — 先相加各来源的额外次数，再按触发次数连乘玻璃牌、照片或钢铁牌。
+- **[比赛信息与 Boss 预览](./skills/games/balatro/zh-CN/run-info/SKILL.md)** — 在局内查看牌型次数、盲注状态、已兑换的优惠券及叠加赌注。
+- **[从牌型底分到最终得分](./skills/games/balatro/zh-CN/scoring-order/SKILL.md)** — 逐段追踪计分，判断重复触发能再次获得哪些加成。
+- **[蜡封颜色与消耗牌空位](./skills/games/balatro/zh-CN/seals/SKILL.md)** — 按蜡封颜色决定打出、保留或弃掉，并为生成的牌预留位置。
+- **[隐藏牌型与对应星球牌](./skills/games/balatro/zh-CN/secret-hands/SKILL.md)** — 凑出五张同点数或同花葫芦，让相应星球牌进入本局牌池。
+- **[选牌、排序与拖动](./skills/games/balatro/zh-CN/selection/SKILL.md)** — 调整一至五张牌的计分顺序，或用一次弃牌换掉多张牌。
+- **[售价、侠盗与节制](./skills/games/balatro/zh-CN/sell-value/SKILL.md)** — 比较卖牌收入与损失的倍率，计算鸡蛋、礼品卡带来的变现收益。
+- **[游戏速度与高对比度](./skills/games/balatro/zh-CN/settings/SKILL.md)** — 按颜色区分花色，放慢计分动画并确认出牌按钮的位置。
+- **[商店货架、购买与重掷](./skills/games/balatro/zh-CN/shopping/SKILL.md)** — 识别可刷新的货架、购买并使用选项以及逐次上涨的重掷费用。
+- **[五种终局 Boss 盲注](./skills/games/balatro/zh-CN/showdown/SKILL.md)** — 预留可卖牌，恢复被打乱的小丑牌顺序，应对强制选牌与六倍目标。
+- **[跳过奖励与双倍标签叠加](./skills/games/balatro/zh-CN/skip-tags/SKILL.md)** — 权衡少进一家商店与立即开包、延迟收益、免费版本小丑牌的价值。
+- **[幻灵牌改造与随机损失](./skills/games/balatro/zh-CN/spectral-cards/SKILL.md)** — 对照精确复制、蜡封、整手转换与火祭的五张牌代价。
+- **[赌注叠加与小丑牌贴纸](./skills/games/balatro/zh-CN/stakes/SKILL.md)** — 识别八档难度，评估永恒锁位、易腐倒计时与租用开支。
+- **[起始牌组与开局选择](./skills/games/balatro/zh-CN/starting-decks/SKILL.md)** — 比较十五种起始牌组的修正，辨认特殊点数花色分布，计算等离子牌组得分。
+- **[愚者、生成牌与经济塔罗牌](./skills/games/balatro/zh-CN/tarot-generation/SKILL.md)** — 控制上一张使用记录，预留生成位置，比较隐者与节制的收益。
+- **[按目标选择增强塔罗牌](./skills/games/balatro/zh-CN/tarot-upgrades/SKILL.md)** — 对照八张塔罗牌的计分、留手与花色作用，避免覆盖有用增强。
+- **[优惠券升级与 Boss 重掷](./skills/games/balatro/zh-CN/vouchers/SKILL.md)** — 掌握每底注刷新、永久次数加成及反物质出现的两个条件。
+
 ### [League of Legends](./skills/games/league-of-legends/zh-CN/INDEX.md)
 
 - **[技能加点、说明与自我施法](./skills/games/league-of-legends/zh-CN/ability-keys/SKILL.md)** — 用组合键加点，区分学习技能和对自己施法。

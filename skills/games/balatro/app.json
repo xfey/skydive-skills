@@ -1,0 +1,132 @@
+{
+  "id": "balatro",
+  "name": "Balatro",
+  "shortName": "Balatro",
+  "category": "games",
+  "aliases": [
+    "小丑牌"
+  ],
+  "description": {
+    "en": "Read the table, order cards and Jokers, upgrade hands, manage the shop and counter Boss Blinds across all eight Stakes.",
+    "zh-CN": "读懂牌桌与计分顺序，调整手牌和小丑牌，升级牌型、规划商店开支，应对八档赌注下的 Boss 盲注。"
+  },
+  "website": "https://www.playbalatro.com/",
+  "os": [
+    "macos",
+    "windows",
+    "linux"
+  ],
+  "brandColor": "#F05A54",
+  "sections": [
+    {
+      "id": "controls",
+      "title": {
+        "en": "Controls",
+        "zh-CN": "操作界面"
+      },
+      "skills": [
+        "hud",
+        "selection",
+        "run-info",
+        "deck-preview",
+        "settings"
+      ]
+    },
+    {
+      "id": "scoring",
+      "title": {
+        "en": "Scoring",
+        "zh-CN": "计分顺序"
+      },
+      "skills": [
+        "scoring-order",
+        "joker-order",
+        "card-order",
+        "copy-jokers",
+        "held-effects"
+      ]
+    },
+    {
+      "id": "hands",
+      "title": {
+        "en": "Poker Hands",
+        "zh-CN": "牌型升级"
+      },
+      "skills": [
+        "hand-ranks",
+        "hand-rules",
+        "secret-hands",
+        "planets"
+      ]
+    },
+    {
+      "id": "modifiers",
+      "title": {
+        "en": "Modifiers",
+        "zh-CN": "卡牌效果"
+      },
+      "skills": [
+        "enhancements",
+        "editions",
+        "seals",
+        "retriggers"
+      ]
+    },
+    {
+      "id": "shop",
+      "title": {
+        "en": "Shop",
+        "zh-CN": "商店经济"
+      },
+      "skills": [
+        "cash-out",
+        "shopping",
+        "packs",
+        "blocking",
+        "vouchers",
+        "sell-value"
+      ]
+    },
+    {
+      "id": "editing",
+      "title": {
+        "en": "Deck Editing",
+        "zh-CN": "牌组改造"
+      },
+      "skills": [
+        "deck-fixing",
+        "tarot-upgrades",
+        "tarot-generation",
+        "spectral-cards",
+        "joker-sacrifice"
+      ]
+    },
+    {
+      "id": "blinds",
+      "title": {
+        "en": "Run Rules",
+        "zh-CN": "牌局规则"
+      },
+      "skills": [
+        "starting-decks",
+        "stakes",
+        "antes",
+        "skip-tags"
+      ]
+    },
+    {
+      "id": "bosses",
+      "title": {
+        "en": "Boss Blinds",
+        "zh-CN": "盲注对策"
+      },
+      "skills": [
+        "boss-rules",
+        "boss-resources",
+        "boss-debuffs",
+        "hidden-cards",
+        "showdown"
+      ]
+    }
+  ]
+}
