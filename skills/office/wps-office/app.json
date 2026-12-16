@@ -1,0 +1,237 @@
+{
+  "id": "wps-office",
+  "name": "WPS Office",
+  "shortName": "WPS",
+  "category": "office",
+  "aliases": [
+    "WPS",
+    "Kingsoft Office",
+    "WPS 365",
+    "WPS Writer",
+    "WPS Docs",
+    "WPS Spreadsheets",
+    "WPS Sheets",
+    "WPS Presentation",
+    "WPS Slides",
+    "WPS PDF",
+    "金山办公",
+    "WPS 文字",
+    "WPS 表格",
+    "WPS 演示",
+    "WPS 云文档",
+    "智能工具箱"
+  ],
+  "description": {
+    "en": "Lay out documents, analyze worksheets, present slides, edit PDFs and manage cloud revisions in WPS Office.",
+    "zh-CN": "使用 WPS 文字排版、表格分析数据、演示组织放映，编辑和转换 PDF，管理云文档协作与修订。"
+  },
+  "website": "https://www.wps.com/",
+  "os": [
+    "macos",
+    "windows"
+  ],
+  "brandColor": "#E5252A",
+  "sections": [
+    {
+      "id": "writer-layout",
+      "title": {
+        "en": "Writer Layout",
+        "zh-CN": "文字排版"
+      },
+      "skills": [
+        "writer-heading-styles",
+        "writer-outline",
+        "writer-numbering",
+        "writer-pagination",
+        "writer-tab-stops",
+        "writer-typesetting",
+        "writer-find-replace",
+        "writer-wildcards",
+        "writer-section-breaks",
+        "writer-columns",
+        "writer-document-grid",
+        "writer-header-links",
+        "writer-page-numbers",
+        "writer-table-flow",
+        "writer-picture-wrap",
+        "writer-watermark"
+      ]
+    },
+    {
+      "id": "writer-references",
+      "title": {
+        "en": "Writer References",
+        "zh-CN": "引用与域"
+      },
+      "skills": [
+        "writer-contents",
+        "writer-cross-references",
+        "writer-figure-list",
+        "writer-notes",
+        "writer-index",
+        "writer-equations",
+        "writer-fields",
+        "writer-content-controls",
+        "writer-merge-fields",
+        "writer-merge-output",
+        "writer-merge-email",
+        "writer-macro-recorder"
+      ]
+    },
+    {
+      "id": "sheet-data",
+      "title": {
+        "en": "Sheet Data",
+        "zh-CN": "表格数据"
+      },
+      "skills": [
+        "sheets-import",
+        "sheets-paste-special",
+        "sheets-text-columns",
+        "sheets-smart-text",
+        "sheets-smart-fill",
+        "sheets-duplicates",
+        "sheets-compare",
+        "sheets-merge",
+        "sheets-split",
+        "sheets-workbook-batches",
+        "sheets-refresh",
+        "sheets-reading-layout",
+        "sheets-panes",
+        "sheets-sort",
+        "sheets-advanced-filter",
+        "sheets-validation",
+        "sheets-custom-number",
+        "sheets-conditional-format",
+        "sheets-protection",
+        "sheets-print-layout"
+      ]
+    },
+    {
+      "id": "sheet-analysis",
+      "title": {
+        "en": "Sheet Analysis",
+        "zh-CN": "公式与分析"
+      },
+      "skills": [
+        "sheets-names",
+        "sheets-lookup",
+        "sheets-sumifs",
+        "sheets-filter-arrays",
+        "sheets-audit",
+        "sheets-recalculation",
+        "sheets-subtotals",
+        "sheets-consolidate",
+        "sheets-goal-seek",
+        "sheets-data-table",
+        "sheets-solver",
+        "sheets-pivot-layout",
+        "sheets-pivot-chart",
+        "sheets-slicers",
+        "sheets-charts",
+        "sheets-sparklines",
+        "sheets-selection-pane",
+        "sheets-camera"
+      ]
+    },
+    {
+      "id": "presentation",
+      "title": {
+        "en": "Presentation",
+        "zh-CN": "演示"
+      },
+      "skills": [
+        "slides-sections",
+        "slides-master",
+        "slides-size-background",
+        "slides-fonts",
+        "slides-align",
+        "slides-merge-shapes",
+        "slides-wps-art",
+        "slides-photo-layout",
+        "slides-media",
+        "slides-animation-pane",
+        "slides-timing",
+        "slides-motion-path",
+        "slides-transitions",
+        "slides-actions",
+        "slides-custom-show",
+        "slides-rehearse",
+        "slides-presenter",
+        "slides-focus",
+        "slides-notes-master",
+        "slides-handouts",
+        "slides-recording",
+        "slides-delivery"
+      ]
+    },
+    {
+      "id": "pdf-editing",
+      "title": {
+        "en": "PDF Editing",
+        "zh-CN": "PDF编辑"
+      },
+      "skills": [
+        "pdf-text",
+        "pdf-images",
+        "pdf-page-organizer",
+        "pdf-split-merge",
+        "pdf-extract",
+        "pdf-crop",
+        "pdf-split-page",
+        "pdf-watermark",
+        "pdf-page-labels",
+        "pdf-bookmarks",
+        "pdf-links",
+        "pdf-comments",
+        "pdf-measure"
+      ]
+    },
+    {
+      "id": "pdf-tools",
+      "title": {
+        "en": "PDF Tools",
+        "zh-CN": "PDF工具"
+      },
+      "skills": [
+        "pdf-scans",
+        "pdf-ocr",
+        "pdf-office-conversion",
+        "pdf-to-excel",
+        "pdf-images-export",
+        "pdf-compression",
+        "pdf-batch-rename",
+        "pdf-batch-print",
+        "pdf-forms",
+        "pdf-erase",
+        "pdf-permissions",
+        "pdf-sign-stamp",
+        "pdf-certificates"
+      ]
+    },
+    {
+      "id": "review-cloud",
+      "title": {
+        "en": "Review & Cloud",
+        "zh-CN": "审阅与协作"
+      },
+      "skills": [
+        "shared-reading",
+        "shared-translation",
+        "writer-restrict-editing",
+        "writer-track-changes",
+        "writer-compare",
+        "writer-comments",
+        "shared-encryption",
+        "cloud-access",
+        "cloud-ownership",
+        "cloud-version-history",
+        "cloud-records",
+        "sheets-file-slimming",
+        "shared-recovery",
+        "writer-redaction",
+        "shared-pdf-output"
+      ]
+    }
+  ]
+}

@@ -1597,6 +1597,138 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 - **[Wildcard groups, repetition and replacement order](./skills/office/word/en/wildcard-groups/SKILL.md)** — Capture variable-length text with Word wildcards and rebuild each match from numbered groups.
 - **[Picture wrapping, edit points and object anchors](./skills/office/word/en/wrap-anchors/SKILL.md)** — Shape a text contour around a floating picture and separate its page position from its paragraph anchor.
 
+### [WPS Office](./skills/office/wps-office/en/INDEX.md)
+
+- **[Share links and collaborator permissions](./skills/office/wps-office/en/cloud-access/SKILL.md)** — Separate account grants from access inherited through a public link.
+- **[Document ownership transfer and acceptance](./skills/office/wps-office/en/cloud-ownership/SKILL.md)** — Choose direct contact transfer or a link requiring recipient confirmation.
+- **[Collaboration records and cell-level history](./skills/office/wps-office/en/cloud-records/SKILL.md)** — Filter edits by member and distinguish activity summaries from file snapshots.
+- **[Version history, snapshots and restore scope](./skills/office/wps-office/en/cloud-version-history/SKILL.md)** — Preview a saved state and choose between extracting a copy and rolling back the shared file.
+- **[Batch print ranges and scaling](./skills/office/wps-office/en/pdf-batch-print/SKILL.md)** — Assign ranges per file and share printer, duplex and content settings.
+- **[Batch rename rules and numbered sequences](./skills/office/wps-office/en/pdf-batch-rename/SKILL.md)** — Chain character rules and control start, padding and increment across files.
+- **[Bookmarks and a printable contents page](./skills/office/wps-office/en/pdf-bookmarks/SKILL.md)** — Turn page destinations into navigation and maintain the generated contents page.
+- **[Certificate signatures, timestamps and verification](./skills/office/wps-office/en/pdf-certificates/SKILL.md)** — Place a signing field, select a digital identity and interpret verification results.
+- **[Text highlights, area marks and annotation management](./skills/office/wps-office/en/pdf-comments/SKILL.md)** — Choose a text-bound or geometric mark and distinguish hiding from deleting.
+- **[PDF compression and image quality](./skills/office/wps-office/en/pdf-compression/SKILL.md)** — Choose a document-wide compression level and distinguish selected image optimization.
+- **[Crop margins and repeated page bounds](./skills/office/wps-office/en/pdf-crop/SKILL.md)** — Trim visible margins by measurement or handle and apply the box selectively.
+- **[Erase brush, rectangular selection and masking limits](./skills/office/wps-office/en/pdf-erase/SKILL.md)** — Match the page background and distinguish visible cleanup from verified redaction.
+- **[Extract pages by range, orientation or bookmark](./skills/office/wps-office/en/pdf-extract/SKILL.md)** — Choose which pages qualify and how they map to output files.
+- **[Form fields and fill mode](./skills/office/wps-office/en/pdf-forms/SKILL.md)** — Distinguish reusable fields from a one-time text or checkmark overlay.
+- **[PDF image replacement and embedded text](./skills/office/wps-office/en/pdf-images/SKILL.md)** — Replace an existing image object or recognize words inside it.
+- **[Page images, long images and image-to-PDF layout](./skills/office/wps-office/en/pdf-images-export/SKILL.md)** — Choose raster output boundaries or assemble pictures on sized pages.
+- **[Link rectangles and page destinations](./skills/office/wps-office/en/pdf-links/SKILL.md)** — Set clickable bounds, appearance and navigation actions separately.
+- **[Scale, distance and area measurements](./skills/office/wps-office/en/pdf-measure/SKILL.md)** — Calibrate drawing units and snap measurement points to geometry.
+- **[OCR, searchable PDFs and text extraction](./skills/office/wps-office/en/pdf-ocr/SKILL.md)** — Choose editable recognition, a searchable batch output or a selected text region.
+- **[Batch conversion to Word and Presentation](./skills/office/wps-office/en/pdf-office-conversion/SKILL.md)** — Select page ranges, recognition modes, image quality and editable output formats.
+- **[Printed page numbers, headers and footers](./skills/office/wps-office/en/pdf-page-labels/SKILL.md)** — Set the first printed number, page scope and offsets from the paper edges.
+- **[Page insertion, replacement and deletion](./skills/office/wps-office/en/pdf-page-organizer/SKILL.md)** — Change the page sequence while distinguishing source and destination ranges.
+- **[Open passwords, editing permissions and certificates](./skills/office/wps-office/en/pdf-permissions/SKILL.md)** — Separate access to a PDF from allowed operations after opening.
+- **[Scan deskew and batch filters](./skills/office/wps-office/en/pdf-scans/SKILL.md)** — Correct skew, remove shadows or moiré and limit enhancement to selected pages.
+- **[Handwritten signatures and custom stamps](./skills/office/wps-office/en/pdf-sign-stamp/SKILL.md)** — Place a visual signature and reuse a dated stamp without confusing it with certificate signing.
+- **[Split and merge PDF documents](./skills/office/wps-office/en/pdf-split-merge/SKILL.md)** — Choose input order, file ranges and output protection for assembled PDFs.
+- **[Split a page by grid or exact size](./skills/office/wps-office/en/pdf-split-page/SKILL.md)** — Cut spreads into individual pages and choose whether to retain the original.
+- **[PDF text blocks, spacing and replacement](./skills/office/wps-office/en/pdf-text/SKILL.md)** — Edit the text layer and correct overflow after a replacement.
+- **[PDF tables to Excel worksheets](./skills/office/wps-office/en/pdf-to-excel/SKILL.md)** — Choose OCR, table fidelity and worksheet boundaries before generating XLSX.
+- **[PDF watermark placement and batch updates](./skills/office/wps-office/en/pdf-watermark/SKILL.md)** — Set text or image source, relative scale, angle and affected pages.
+- **[Document encryption and edit passwords](./skills/office/wps-office/en/shared-encryption/SKILL.md)** — Separate file-open protection from edit permission and apply password changes to a local file.
+- **[PDF export range, markup and font embedding](./skills/office/wps-office/en/shared-pdf-output/SKILL.md)** — Control which document content survives conversion and preserve type on other devices.
+- **[Eye Protection Mode and reading views](./skills/office/wps-office/en/shared-reading/SKILL.md)** — Distinguish screen tint, distraction-free page display and spreadsheet tracking.
+- **[Backup Center, Recycle Bin and document recovery](./skills/office/wps-office/en/shared-recovery/SKILL.md)** — Choose a recovery route for lost edits, deleted cloud files or damaged documents.
+- **[Selection and parallel translation](./skills/office/wps-office/en/shared-translation/SKILL.md)** — Translate selected text in Writer or PDF and compare a translated document sentence by sentence.
+- **[Advanced Filter criteria and extraction](./skills/office/wps-office/en/sheets-advanced-filter/SKILL.md)** — Encode AND and OR conditions in a worksheet criteria block.
+- **[Formula arrows and stepwise evaluation](./skills/office/wps-office/en/sheets-audit/SKILL.md)** — Follow a dependency in either direction and inspect a nested expression.
+- **[Camera linked pictures](./skills/office/wps-office/en/sheets-camera/SKILL.md)** — Display a live range elsewhere without matching column widths.
+- **[Chart series, labels and secondary axes](./skills/office/wps-office/en/sheets-charts/SKILL.md)** — Repair category assignments and combine different measurement units.
+- **[Smart Toolbox range comparison](./skills/office/wps-office/en/sheets-compare/SKILL.md)** — Mark or extract values shared by two ranges and values unique to one side.
+- **[Conditional formatting formulas and rule scope](./skills/office/wps-office/en/sheets-conditional-format/SKILL.md)** — Shade entire rows with a mixed reference and resolve overlapping rules.
+- **[Consolidate by position or label](./skills/office/wps-office/en/sheets-consolidate/SKILL.md)** — Aggregate multiple source ranges into a single summary grid.
+- **[Custom number formats and display precision](./skills/office/wps-office/en/sheets-custom-number/SKILL.md)** — Control padding, optional decimal places, units and negative display without changing the value.
+- **[One- and two-input data tables](./skills/office/wps-office/en/sheets-data-table/SKILL.md)** — Map trial values across a grid to model inputs and read their intersections.
+- **[Duplicate highlighting, rejection and removal](./skills/office/wps-office/en/sheets-duplicates/SKILL.md)** — Inspect repeated values and define which columns make a row unique.
+- **[File Slimming in collaborative Sheets](./skills/office/wps-office/en/sheets-file-slimming/SKILL.md)** — Reduce excess styles, caches and image weight in a cloud spreadsheet.
+- **[FILTER arrays and blocked spill ranges](./skills/office/wps-office/en/sheets-filter-arrays/SKILL.md)** — Build row masks and release the output area for a resizable result.
+- **[Goal Seek and the changing cell](./skills/office/wps-office/en/sheets-goal-seek/SKILL.md)** — Find one input that yields a specified formula result.
+- **[Import text files and worksheet data](./skills/office/wps-office/en/sheets-import/SKILL.md)** — Choose encoding, delimiters and source fields before loading a range.
+- **[Exact lookups with VLOOKUP and XLOOKUP](./skills/office/wps-office/en/sheets-lookup/SKILL.md)** — Select the search column and return array and handle absent or duplicate keys.
+- **[Batch merge worksheets and workbooks](./skills/office/wps-office/en/sheets-merge/SKILL.md)** — Choose row stacking, matching by key or gathering intact worksheets.
+- **[Named ranges and reference locks](./skills/office/wps-office/en/sheets-names/SKILL.md)** — Define workbook names and predict which references move during fill.
+- **[Freeze boundaries and split panes](./skills/office/wps-office/en/sheets-panes/SKILL.md)** — Keep labels fixed or scroll distant parts of a worksheet side by side.
+- **[Paste Special operations and transpose](./skills/office/wps-office/en/sheets-paste-special/SKILL.md)** — Copy results or formulas, turn rows into columns and apply a constant to a selection.
+- **[PivotChart axes, series and filters](./skills/office/wps-office/en/sheets-pivot-chart/SKILL.md)** — Map categories and series and control the chart through its linked PivotTable.
+- **[PivotTable field areas and refresh](./skills/office/wps-office/en/sheets-pivot-layout/SKILL.md)** — Place dimensions, change aggregation and extend a source range.
+- **[Print area, repeating titles and page fit](./skills/office/wps-office/en/sheets-print-layout/SKILL.md)** — Keep headers visible on paper and fit columns without shrinking every row to one page.
+- **[Locked cells, editable ranges and structure](./skills/office/wps-office/en/sheets-protection/SKILL.md)** — Expose selected inputs while protecting formulas and sheet organization.
+- **[Reading Layout and active-cell highlighting](./skills/office/wps-office/en/sheets-reading-layout/SKILL.md)** — Follow a cell across wide sheets without changing fill or print output.
+- **[Calculation modes and selective recalculation](./skills/office/wps-office/en/sheets-recalculation/SKILL.md)** — Refresh one sheet or all formulas and exclude large what-if tables.
+- **[External range refresh and link scope](./skills/office/wps-office/en/sheets-refresh/SKILL.md)** — Choose automatic refresh timing and how a growing import affects nearby cells.
+- **[Selection Pane and object stacking](./skills/office/wps-office/en/sheets-selection-pane/SKILL.md)** — Select obscured objects, rename layers and control visibility independently of stacking order.
+- **[PivotTable slicers and connections](./skills/office/wps-office/en/sheets-slicers/SKILL.md)** — Filter multiple compatible pivots and control the slicer button layout.
+- **[Smart Fill patterns and numeric series](./skills/office/wps-office/en/sheets-smart-fill/SKILL.md)** — Choose example-based text extraction or explicit step and stop values.
+- **[Smart Toolbox text extraction and insertion](./skills/office/wps-office/en/sheets-smart-text/SKILL.md)** — Keep character classes, extract substrings and add text at a fixed position.
+- **[Solver objectives, constraints and methods](./skills/office/wps-office/en/sheets-solver/SKILL.md)** — Optimize a formula over multiple variable cells with explicit bounds.
+- **[Multilevel sort and selection expansion](./skills/office/wps-office/en/sheets-sort/SKILL.md)** — Order records by key priority, values or colors while keeping rows intact.
+- **[Sparkline ranges and sign displays](./skills/office/wps-office/en/sheets-sparklines/SKILL.md)** — Fit one data series per cell and fill adjacent rows with their own trends.
+- **[Split a worksheet by value or a workbook by tab](./skills/office/wps-office/en/sheets-split/SKILL.md)** — Choose whether distinct values or existing sheet boundaries determine the outputs.
+- **[Subtotals and outline levels](./skills/office/wps-office/en/sheets-subtotals/SKILL.md)** — Group contiguous records, add nested summaries and collapse detail.
+- **[SUMIFS criteria pairs and date bounds](./skills/office/wps-office/en/sheets-sumifs/SKILL.md)** — Align ranges and build inclusive or exclusive comparisons with cell values.
+- **[Text to Columns and advanced splitting](./skills/office/wps-office/en/sheets-text-columns/SKILL.md)** — Split at delimiters, fixed positions or changes of character type.
+- **[Drop-down sources and invalid data circles](./skills/office/wps-office/en/sheets-validation/SKILL.md)** — Constrain entries, choose alert severity and find violations already present.
+- **[Split workbooks by tab count or interval](./skills/office/wps-office/en/sheets-workbook-batches/SKILL.md)** — Choose which dimension to fix when partitioning a multi-sheet workbook.
+- **[Action settings and interactive navigation](./skills/office/wps-office/en/slides-actions/SKILL.md)** — Bind different actions to a click or pointer entry and control slide targets.
+- **[Guide snapping and alignment references](./skills/office/wps-office/en/slides-align/SKILL.md)** — Control snap spacing and distinguish centering from distribution.
+- **[Animation Pane stacking and Animation Painter](./skills/office/wps-office/en/slides-animation-pane/SKILL.md)** — Append effects, reorder individual events and transfer animation settings.
+- **[Custom shows and alternative slide orders](./skills/office/wps-office/en/slides-custom-show/SKILL.md)** — Create named sequences from a single deck without duplicating slides.
+- **[Presentation packaging and timed video export](./skills/office/wps-office/en/slides-delivery/SKILL.md)** — Choose editable delivery, timed playback or a fixed-page handout.
+- **[Slides Focus, magnifier and spotlight](./skills/office/wps-office/en/slides-focus/SKILL.md)** — Control live pointer emphasis, lens size and background dimming during playback.
+- **[Unified Fonts and script-specific replacement](./skills/office/wps-office/en/slides-fonts/SKILL.md)** — Replace a typeface or standardize selected content by script and role.
+- **[Handout Master and notes printing](./skills/office/wps-office/en/slides-handouts/SKILL.md)** — Set slides per sheet and control which presenter information appears in print.
+- **[Slide Master hierarchy and placeholders](./skills/office/wps-office/en/slides-master/SKILL.md)** — Place inherited objects at the right level and create editable layout slots.
+- **[Embedded video and background audio](./skills/office/wps-office/en/slides-media/SKILL.md)** — Choose embedded or linked playback and distinguish slide audio from music across slides.
+- **[Merge Shapes and subtraction order](./skills/office/wps-office/en/slides-merge-shapes/SKILL.md)** — Keep overlaps, cut holes or split a drawing into editable regions.
+- **[Motion paths and custom trajectories](./skills/office/wps-office/en/slides-motion-path/SKILL.md)** — Edit a path independently of the object and control travel speed.
+- **[Notes Master and printed placeholders](./skills/office/wps-office/en/slides-notes-master/SKILL.md)** — Control the slide image, speaker text and page numbering on printed notes.
+- **[Paginated images, crop frames and compression](./skills/office/wps-office/en/slides-photo-layout/SKILL.md)** — Place one image per slide and separate frame size from image resolution.
+- **[Presenter View and display routing](./skills/office/wps-office/en/slides-presenter/SKILL.md)** — Route slides to the audience and keep notes, timer and preview private.
+- **[Screen Recorder capture area and sound](./skills/office/wps-office/en/slides-recording/SKILL.md)** — Capture a slide show with a defined region, separate audio settings and optional file splitting.
+- **[Rehearsal timings and kiosk looping](./skills/office/wps-office/en/slides-rehearse/SKILL.md)** — Record unequal slide durations and play them back automatically in a loop.
+- **[Slide sections and outline import](./skills/office/wps-office/en/slides-sections/SKILL.md)** — Organize slide ranges and distinguish importing an outline from grouping existing slides.
+- **[Slide size and background inheritance](./skills/office/wps-office/en/slides-size-background/SKILL.md)** — Control the deck aspect ratio and isolate slide-level background overrides.
+- **[Animation start modes, delay and triggers](./skills/office/wps-office/en/slides-timing/SKILL.md)** — Schedule overlapping effects or start a sequence from a particular object.
+- **[Transition duration and automatic advance](./skills/office/wps-office/en/slides-transitions/SKILL.md)** — Separate the transition into a slide from its dwell and advance controls.
+- **[WPS Art hierarchy and conversion](./skills/office/wps-office/en/slides-wps-art/SKILL.md)** — Edit diagram structure from the text pane and detach shapes for manual layout.
+- **[Column widths, flow and section scope](./skills/office/wps-office/en/writer-columns/SKILL.md)** — Mix full-width headings with newspaper columns and force column starts.
+- **[Comment threads, resolution and visibility](./skills/office/wps-office/en/writer-comments/SKILL.md)** — Keep discussion tied to a passage and control whether comments are hidden, resolved or deleted.
+- **[Compare documents and resolve differences](./skills/office/wps-office/en/writer-compare/SKILL.md)** — Generate reviewable marks from two saved versions without recorded changes.
+- **[Content control properties and form protection](./skills/office/wps-office/en/writer-content-controls/SKILL.md)** — Define list values and limit edits to form inputs in supported desktop editions.
+- **[Automatic contents and update scope](./skills/office/wps-office/en/writer-contents/SKILL.md)** — Filter heading levels, align page numbers and rebuild changed titles.
+- **[Captions and live cross-references](./skills/office/wps-office/en/writer-cross-references/SKILL.md)** — Maintain separate numbering sequences and reference the label or page.
+- **[Document grid and East Asian spacing](./skills/office/wps-office/en/writer-document-grid/SKILL.md)** — Set lines per page independently of character pitch and script spacing.
+- **[Equation structures and LaTeX input](./skills/office/wps-office/en/writer-equations/SKILL.md)** — Build nested expressions and distinguish current and legacy editors.
+- **[Document parts, field display and updates](./skills/office/wps-office/en/writer-fields/SKILL.md)** — Distinguish fixed dates, calculated fields and reusable AutoText.
+- **[Table of Figures and caption labels](./skills/office/wps-office/en/writer-figure-list/SKILL.md)** — Build separate linked lists of figures and tables with aligned page numbers.
+- **[Find, replace and jump by element](./skills/office/wps-office/en/writer-find-replace/SKILL.md)** — Control match scope, paragraph tokens and navigation targets.
+- **[Header inheritance and first-page variants](./skills/office/wps-office/en/writer-header-links/SKILL.md)** — Isolate one section and edit first, odd and even headers independently.
+- **[Heading styles and chapter navigation](./skills/office/wps-office/en/writer-heading-styles/SKILL.md)** — Build a navigable hierarchy and move whole sections from the pane.
+- **[Index entries and subentries](./skills/office/wps-office/en/writer-index/SKILL.md)** — Mark occurrences and generate an alphabetical, paginated index.
+- **[Macro recording, scope and JS versus VBA](./skills/office/wps-office/en/writer-macro-recorder/SKILL.md)** — Record a repeatable Writer command sequence and choose a compatible macro environment.
+- **[Mail merge email fields and message formats](./skills/office/wps-office/en/writer-merge-email/SKILL.md)** — Bind the recipient column, preview the record set and select HTML or plain text.
+- **[Mail merge data, field mapping and Next](./skills/office/wps-office/en/writer-merge-fields/SKILL.md)** — Connect worksheet records and advance only at repeated block boundaries.
+- **[Mail merge preview and per-record output](./skills/office/wps-office/en/writer-merge-output/SKILL.md)** — Filter recipients, inspect resolved values and choose combined or separate documents.
+- **[Footnotes, endnotes and conversion](./skills/office/wps-office/en/writer-notes/SKILL.md)** — Control placement and numbering while retaining the inline reference.
+- **[Multilevel numbering and chapter restarts](./skills/office/wps-office/en/writer-numbering/SKILL.md)** — Assign a number format to each list level and reset subordinate counters at chapter boundaries.
+- **[Outline View and chapter order](./skills/office/wps-office/en/writer-outline/SKILL.md)** — Separate heading depth, list numbering and document order.
+- **[Page number formats and restarts](./skills/office/wps-office/en/writer-page-numbers/SKILL.md)** — Separate a hidden cover number from a true numbering restart.
+- **[Paragraph pagination and line spacing](./skills/office/wps-office/en/writer-pagination/SKILL.md)** — Keep headings with text and diagnose gaps or clipped inline objects.
+- **[Picture wrapping, stacking and cropping](./skills/office/wps-office/en/writer-picture-wrap/SKILL.md)** — Choose inline or floating placement and control what cropping retains.
+- **[Document Redaction and reversible masking](./skills/office/wps-office/en/writer-redaction/SKILL.md)** — Select sensitive data categories and review individual replacements before saving a copy.
+- **[Restrict Editing and allowed exceptions](./skills/office/wps-office/en/writer-restrict-editing/SKILL.md)** — Limit styles or permitted edits and distinguish local form fields from collaborative content controls.
+- **[Section breaks and mixed orientation](./skills/office/wps-office/en/writer-section-breaks/SKILL.md)** — Isolate page geometry and control odd, even or continuous starts.
+- **[Tab stops, decimal alignment and leaders](./skills/office/wps-office/en/writer-tab-stops/SKILL.md)** — Align variable-width text at paragraph-specific ruler positions.
+- **[Multipage tables and repeating headers](./skills/office/wps-office/en/writer-table-flow/SKILL.md)** — Set width constraints, header rows and row splitting for flowing tables.
+- **[Track Changes and collaborative revision views](./skills/office/wps-office/en/writer-track-changes/SKILL.md)** — Distinguish recording, displaying and resolving edits across local and cloud documents.
+- **[Word Typesetting and paragraph cleanup](./skills/office/wps-office/en/writer-typesetting/SKILL.md)** — Separate surplus blank paragraphs, manual breaks and hard-wrapped lines.
+- **[Text and picture watermarks in Writer](./skills/office/wps-office/en/writer-watermark/SKILL.md)** — Set scale, contrast and direction for a repeating page mark.
+- **[Wildcard searches and format-only replacement](./skills/office/wps-office/en/writer-wildcards/SKILL.md)** — Match variable text and assign independent formatting to find and replacement fields.
+
 ## Productivity & Notes (`productivity`)
 
 ### [Miro](./skills/productivity/miro/en/INDEX.md)

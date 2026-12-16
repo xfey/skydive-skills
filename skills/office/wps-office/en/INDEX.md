@@ -1,0 +1,414 @@
+# WPS Office Skills Index (English)
+
+Lay out documents, analyze worksheets, present slides, edit PDFs and manage cloud revisions in WPS Office.
+
+## Writer Layout
+
+- **[Heading styles and chapter navigation](./writer-heading-styles/SKILL.md)**
+  - Build a navigable hierarchy and move whole sections from the pane.
+  - `WPS Writer` · `Heading 1` · `Heading 2` · `Navigation Pane`
+- **[Outline View and chapter order](./writer-outline/SKILL.md)**
+  - Separate heading depth, list numbering and document order.
+  - `WPS Writer` · `Outline View` · `Promote` · `Demote` · `Continue`
+- **[Multilevel numbering and chapter restarts](./writer-numbering/SKILL.md)**
+  - Assign a number format to each list level and reset subordinate counters at chapter boundaries.
+  - `WPS Writer` · `Multi-level Numbering` · `Level 1` · `Restart` · `Continue`
+- **[Paragraph pagination and line spacing](./writer-pagination/SKILL.md)**
+  - Keep headings with text and diagnose gaps or clipped inline objects.
+  - `WPS Writer` · `Keep with next` · `Keep lines` · `Widow control`
+- **[Tab stops, decimal alignment and leaders](./writer-tab-stops/SKILL.md)**
+  - Align variable-width text at paragraph-specific ruler positions.
+  - `WPS Writer` · `Left` · `Decimal` · `Leader`
+- **[Word Typesetting and paragraph cleanup](./writer-typesetting/SKILL.md)**
+  - Separate surplus blank paragraphs, manual breaks and hard-wrapped lines.
+  - `WPS Writer` · `Word Typesetting` · `Paragraphs` · `Line break` · `Word wrap`
+- **[Find, replace and jump by element](./writer-find-replace/SKILL.md)**
+  - Control match scope, paragraph tokens and navigation targets.
+  - `WPS Writer` · `Find and Replace` · `Match width` · `Replace` · `Go To`
+- **[Wildcard searches and format-only replacement](./writer-wildcards/SKILL.md)**
+  - Match variable text and assign independent formatting to find and replacement fields.
+  - `WPS Writer` · `Use wildcards` · `One character` · `Variable` · `Format`
+- **[Section breaks and mixed orientation](./writer-section-breaks/SKILL.md)**
+  - Isolate page geometry and control odd, even or continuous starts.
+  - `WPS Writer` · `Page break` · `Next page` · `Odd page`
+- **[Column widths, flow and section scope](./writer-columns/SKILL.md)**
+  - Mix full-width headings with newspaper columns and force column starts.
+  - `WPS Writer` · `Columns` · `Full width` · `Equal width` · `Unequal`
+- **[Document grid and East Asian spacing](./writer-document-grid/SKILL.md)**
+  - Set lines per page independently of character pitch and script spacing.
+  - `WPS Writer` · `No Grid` · `Line Grid` · `Character Grid`
+- **[Header inheritance and first-page variants](./writer-header-links/SKILL.md)**
+  - Isolate one section and edit first, odd and even headers independently.
+  - `WPS Writer` · `Link to Previous` · `Linked` · `One break` · `Isolated`
+- **[Page number formats and restarts](./writer-page-numbers/SKILL.md)**
+  - Separate a hidden cover number from a true numbering restart.
+  - `WPS Writer` · `Page Number` · `Hidden cover` · `Restart` · `Continue`
+- **[Multipage tables and repeating headers](./writer-table-flow/SKILL.md)**
+  - Set width constraints, header rows and row splitting for flowing tables.
+  - `WPS Writer` · `Header rows` · `Page 2` · `Split table`
+- **[Picture wrapping, stacking and cropping](./writer-picture-wrap/SKILL.md)**
+  - Choose inline or floating placement and control what cropping retains.
+  - `WPS Writer` · `Inline` · `Square` · `Top and bottom`
+- **[Text and picture watermarks in Writer](./writer-watermark/SKILL.md)**
+  - Set scale, contrast and direction for a repeating page mark.
+  - `WPS Writer` · `Text` · `Scale` · `Transparency`
+
+## Writer References
+
+- **[Automatic contents and update scope](./writer-contents/SKILL.md)**
+  - Filter heading levels, align page numbers and rebuild changed titles.
+  - `WPS Writer` · `Table of Contents` · `Levels` · `Page numbers` · `Full update`
+- **[Captions and live cross-references](./writer-cross-references/SKILL.md)**
+  - Maintain separate numbering sequences and reference the label or page.
+  - `WPS Writer` · `Caption` · `Label` · `Page`
+- **[Table of Figures and caption labels](./writer-figure-list/SKILL.md)**
+  - Build separate linked lists of figures and tables with aligned page numbers.
+  - `WPS Writer` · `Insert Table of Figures` · `Captions` · `Figures` · `Tables`
+- **[Footnotes, endnotes and conversion](./writer-notes/SKILL.md)**
+  - Control placement and numbering while retaining the inline reference.
+  - `WPS Writer` · `Footnote` · `Below text` · `Endnote`
+- **[Index entries and subentries](./writer-index/SKILL.md)**
+  - Mark occurrences and generate an alphabetical, paginated index.
+  - `WPS Writer` · `Insert Index` · `Mark` · `Mark All` · `Indented`
+- **[Equation structures and LaTeX input](./writer-equations/SKILL.md)**
+  - Build nested expressions and distinguish current and legacy editors.
+  - `WPS Writer` · `LaTeX` · `Numerator` · `Denominator` · `Fraction`
+- **[Document parts, field display and updates](./writer-fields/SKILL.md)**
+  - Distinguish fixed dates, calculated fields and reusable AutoText.
+  - `WPS Writer` · `Field code` · `Result` · `AutoText`
+- **[Content control properties and form protection](./writer-content-controls/SKILL.md)**
+  - Define list values and limit edits to form inputs in supported desktop editions.
+  - `WPS Writer` · `Display name` · `Value` · `Form filling`
+- **[Mail merge data, field mapping and Next](./writer-merge-fields/SKILL.md)**
+  - Connect worksheet records and advance only at repeated block boundaries.
+  - `WPS Writer` · `Field Mapping` · `Source row` · `Next field` · `Merge fields`
+- **[Mail merge preview and per-record output](./writer-merge-output/SKILL.md)**
+  - Filter recipients, inspect resolved values and choose combined or separate documents.
+  - `WPS Writer` · `Mail Merge` · `Preview` · `One document` · `Separate files`
+- **[Mail merge email fields and message formats](./writer-merge-email/SKILL.md)**
+  - Bind the recipient column, preview the record set and select HTML or plain text.
+  - `WPS Writer` · `Recipients` · `Message format` · `Merge and Send`
+- **[Macro recording, scope and JS versus VBA](./writer-macro-recorder/SKILL.md)**
+  - Record a repeatable Writer command sequence and choose a compatible macro environment.
+  - `WPS Writer` · `Record New Macro` · `JS` · `VBA` · `Current document`
+
+## Sheet Data
+
+- **[Import text files and worksheet data](./sheets-import/SKILL.md)**
+  - Choose encoding, delimiters and source fields before loading a range.
+  - `WPS Spreadsheets` · `Get Data` · `Encoding` · `Delimiter` · `Text`
+- **[Paste Special operations and transpose](./sheets-paste-special/SKILL.md)**
+  - Copy results or formulas, turn rows into columns and apply a constant to a selection.
+  - `WPS Spreadsheets` · `Paste Special` · `Copy` · `Transpose` · `Multiply`
+- **[Text to Columns and advanced splitting](./sheets-text-columns/SKILL.md)**
+  - Split at delimiters, fixed positions or changes of character type.
+  - `WPS Spreadsheets` · `Delimiter` · `Fixed width` · `Character type`
+- **[Smart Toolbox text extraction and insertion](./sheets-smart-text/SKILL.md)**
+  - Keep character classes, extract substrings and add text at a fixed position.
+  - `WPS Spreadsheets` · `Keep digits` · `Remove digits` · `Insert text` · `Smart Toolbox`
+- **[Smart Fill patterns and numeric series](./sheets-smart-fill/SKILL.md)**
+  - Choose example-based text extraction or explicit step and stop values.
+  - `WPS Spreadsheets` · `Smart Fill` · `Linear` · `Growth`
+- **[Duplicate highlighting, rejection and removal](./sheets-duplicates/SKILL.md)**
+  - Inspect repeated values and define which columns make a row unique.
+  - `WPS Spreadsheets` · `Highlight` · `ID` · `ID + date`
+- **[Smart Toolbox range comparison](./sheets-compare/SKILL.md)**
+  - Mark or extract values shared by two ranges and values unique to one side.
+  - `WPS Spreadsheets` · `Data Comparison` · `Source` · `Overlap` · `Comparison`
+- **[Batch merge worksheets and workbooks](./sheets-merge/SKILL.md)**
+  - Choose row stacking, matching by key or gathering intact worksheets.
+  - `WPS Spreadsheets` · `Append` · `Match keys` · `Workbook` · `Merge Sheets` · `Smart Toolbox`
+- **[Split a worksheet by value or a workbook by tab](./sheets-split/SKILL.md)**
+  - Choose whether distinct values or existing sheet boundaries determine the outputs.
+  - `WPS Spreadsheets` · `Source` · `By content` · `By sheet` · `Split Sheet` · `Smart Toolbox`
+- **[Split workbooks by tab count or interval](./sheets-workbook-batches/SKILL.md)**
+  - Choose which dimension to fix when partitioning a multi-sheet workbook.
+  - `WPS Spreadsheets` · `Fixed Pages` · `Page Range` · `File count`
+- **[External range refresh and link scope](./sheets-refresh/SKILL.md)**
+  - Choose automatic refresh timing and how a growing import affects nearby cells.
+  - `WPS Spreadsheets` · `Refresh All` · `Open` · `Interval` · `Insert rows`
+- **[Reading Layout and active-cell highlighting](./sheets-reading-layout/SKILL.md)**
+  - Follow a cell across wide sheets without changing fill or print output.
+  - `WPS Spreadsheets` · `Reading Layout` · `Highlight Row and Column` · `Other Colors`
+- **[Freeze boundaries and split panes](./sheets-panes/SKILL.md)**
+  - Keep labels fixed or scroll distant parts of a worksheet side by side.
+  - `WPS Spreadsheets` · `Freeze Panes` · `Split Window` · `Unfreeze Panes`
+- **[Multilevel sort and selection expansion](./sheets-sort/SKILL.md)**
+  - Order records by key priority, values or colors while keeping rows intact.
+  - `WPS Spreadsheets` · `Custom Sort` · `Source` · `Primary` · `Secondary`
+- **[Advanced Filter criteria and extraction](./sheets-advanced-filter/SKILL.md)**
+  - Encode AND and OR conditions in a worksheet criteria block.
+  - `WPS Spreadsheets` · `Advanced Filter` · `Same row` · `Two rows` · `Extract`
+- **[Drop-down sources and invalid data circles](./sheets-validation/SKILL.md)**
+  - Constrain entries, choose alert severity and find violations already present.
+  - `WPS Spreadsheets` · `Validation` · `Source` · `Allowed` · `Invalid`
+- **[Custom number formats and display precision](./sheets-custom-number/SKILL.md)**
+  - Control padding, optional decimal places, units and negative display without changing the value.
+  - `WPS Spreadsheets` · `Custom number format` · `Padding` · `Decimal` · `Negative`
+- **[Conditional formatting formulas and rule scope](./sheets-conditional-format/SKILL.md)**
+  - Shade entire rows with a mixed reference and resolve overlapping rules.
+  - `WPS Spreadsheets` · `Conditional Formatting` · `Starting cell` · `Next row` · `Result`
+- **[Locked cells, editable ranges and structure](./sheets-protection/SKILL.md)**
+  - Expose selected inputs while protecting formulas and sheet organization.
+  - `WPS Spreadsheets` · `Protect Sheet` · `Inputs` · `Formulas` · `Structure`
+- **[Print area, repeating titles and page fit](./sheets-print-layout/SKILL.md)**
+  - Keep headers visible on paper and fit columns without shrinking every row to one page.
+  - `WPS Spreadsheets` · `Print area` · `Titles` · `Fit width`
+
+## Sheet Analysis
+
+- **[Named ranges and reference locks](./sheets-names/SKILL.md)**
+  - Define workbook names and predict which references move during fill.
+  - `WPS Spreadsheets` · `Name Manager` · `Relative` · `Mixed` · `Absolute`
+- **[Exact lookups with VLOOKUP and XLOOKUP](./sheets-lookup/SKILL.md)**
+  - Select the search column and return array and handle absent or duplicate keys.
+  - `WPS Spreadsheets` · `VLOOKUP` · `XLOOKUP` · `search_mode`
+- **[SUMIFS criteria pairs and date bounds](./sheets-sumifs/SKILL.md)**
+  - Align ranges and build inclusive or exclusive comparisons with cell values.
+  - `WPS Spreadsheets` · `SUMIFS` · `Date range` · `Criteria`
+- **[FILTER arrays and blocked spill ranges](./sheets-filter-arrays/SKILL.md)**
+  - Build row masks and release the output area for a resizable result.
+  - `WPS Spreadsheets` · `FILTER` · `Source` · `Blocked` · `Spill`
+- **[Formula arrows and stepwise evaluation](./sheets-audit/SKILL.md)**
+  - Follow a dependency in either direction and inspect a nested expression.
+  - `WPS Spreadsheets` · `Precedents` · `Dependents` · `Evaluate`
+- **[Calculation modes and selective recalculation](./sheets-recalculation/SKILL.md)**
+  - Refresh one sheet or all formulas and exclude large what-if tables.
+  - `WPS Spreadsheets` · `Manual` · `Current sheet` · `All formulas`
+- **[Subtotals and outline levels](./sheets-subtotals/SKILL.md)**
+  - Group contiguous records, add nested summaries and collapse detail.
+  - `WPS Spreadsheets` · `Outline` · `Detail` · `Subtotal` · `Grand total`
+- **[Consolidate by position or label](./sheets-consolidate/SKILL.md)**
+  - Aggregate multiple source ranges into a single summary grid.
+  - `WPS Spreadsheets` · `Position` · `Label` · `Function`
+- **[Goal Seek and the changing cell](./sheets-goal-seek/SKILL.md)**
+  - Find one input that yields a specified formula result.
+  - `WPS Spreadsheets` · `Goal Seek` · `Formula` · `Target` · `Input`
+- **[One- and two-input data tables](./sheets-data-table/SKILL.md)**
+  - Map trial values across a grid to model inputs and read their intersections.
+  - `WPS Spreadsheets` · `Data Table` · `Row input` · `Column input` · `Intersection`
+- **[Solver objectives, constraints and methods](./sheets-solver/SKILL.md)**
+  - Optimize a formula over multiple variable cells with explicit bounds.
+  - `WPS Spreadsheets` · `Solver` · `Variables` · `Constraint` · `Objective`
+- **[PivotTable field areas and refresh](./sheets-pivot-layout/SKILL.md)**
+  - Place dimensions, change aggregation and extend a source range.
+  - `WPS Spreadsheets` · `PivotTable` · `Rows` · `Columns` · `Values`
+- **[PivotChart axes, series and filters](./sheets-pivot-chart/SKILL.md)**
+  - Map categories and series and control the chart through its linked PivotTable.
+  - `WPS Spreadsheets` · `PivotChart` · `Axis` · `Series` · `Filter`
+- **[PivotTable slicers and connections](./sheets-slicers/SKILL.md)**
+  - Filter multiple compatible pivots and control the slicer button layout.
+  - `WPS Spreadsheets` · `Slicer` · `Connections` · `Two fields`
+- **[Chart series, labels and secondary axes](./sheets-charts/SKILL.md)**
+  - Repair category assignments and combine different measurement units.
+  - `WPS Spreadsheets` · `Combo Chart` · `Categories` · `Columns` · `Line`
+- **[Sparkline ranges and sign displays](./sheets-sparklines/SKILL.md)**
+  - Fit one data series per cell and fill adjacent rows with their own trends.
+  - `WPS Spreadsheets` · `Sparklines` · `Data` · `Column` · `Win/Loss`
+- **[Selection Pane and object stacking](./sheets-selection-pane/SKILL.md)**
+  - Select obscured objects, rename layers and control visibility independently of stacking order.
+  - `WPS Spreadsheets` · `Selection Pane` · `Front` · `Hide A` · `Reorder`
+- **[Camera linked pictures](./sheets-camera/SKILL.md)**
+  - Display a live range elsewhere without matching column widths.
+  - `WPS Spreadsheets` · `Source` · `Camera` · `Picture`
+
+## Presentation
+
+- **[Slide sections and outline import](./slides-sections/SKILL.md)**
+  - Organize slide ranges and distinguish importing an outline from grouping existing slides.
+  - `WPS Presentation` · `Order` · `Sections` · `Delete Section`
+- **[Slide Master hierarchy and placeholders](./slides-master/SKILL.md)**
+  - Place inherited objects at the right level and create editable layout slots.
+  - `WPS Presentation` · `Slide Master` · `Master` · `Layout` · `Slide`
+- **[Slide size and background inheritance](./slides-size-background/SKILL.md)**
+  - Control the deck aspect ratio and isolate slide-level background overrides.
+  - `WPS Presentation` · `Standard` · `Widescreen` · `Custom Size`
+- **[Unified Fonts and script-specific replacement](./slides-fonts/SKILL.md)**
+  - Replace a typeface or standardize selected content by script and role.
+  - `WPS Presentation` · `Replace Fonts` · `Batch Set Fonts` · `Scripts`
+- **[Guide snapping and alignment references](./slides-align/SKILL.md)**
+  - Control snap spacing and distinguish centering from distribution.
+  - `WPS Presentation` · `Selection` · `Align Top` · `Distribute`
+- **[Merge Shapes and subtraction order](./slides-merge-shapes/SKILL.md)**
+  - Keep overlaps, cut holes or split a drawing into editable regions.
+  - `WPS Presentation` · `Union` · `Intersect` · `Subtract`
+- **[WPS Art hierarchy and conversion](./slides-wps-art/SKILL.md)**
+  - Edit diagram structure from the text pane and detach shapes for manual layout.
+  - `WPS Presentation` · `WPS Art` · `Demote` · `Promote`
+- **[Paginated images, crop frames and compression](./slides-photo-layout/SKILL.md)**
+  - Place one image per slide and separate frame size from image resolution.
+  - `WPS Presentation` · `Paginated` · `Fill` · `Fit`
+- **[Embedded video and background audio](./slides-media/SKILL.md)**
+  - Choose embedded or linked playback and distinguish slide audio from music across slides.
+  - `WPS Presentation` · `Embedded` · `Linked` · `Background`
+- **[Animation Pane stacking and Animation Painter](./slides-animation-pane/SKILL.md)**
+  - Append effects, reorder individual events and transfer animation settings.
+  - `WPS Presentation` · `Animation Pane` · `Entrance` · `Emphasis` · `Exit`
+- **[Animation start modes, delay and triggers](./slides-timing/SKILL.md)**
+  - Schedule overlapping effects or start a sequence from a particular object.
+  - `WPS Presentation` · `Triggers` · `Timing` · `With Previous` · `After Previous`
+- **[Motion paths and custom trajectories](./slides-motion-path/SKILL.md)**
+  - Edit a path independently of the object and control travel speed.
+  - `WPS Presentation` · `Straight` · `Custom path` · `Duration`
+- **[Transition duration and automatic advance](./slides-transitions/SKILL.md)**
+  - Separate the transition into a slide from its dwell and advance controls.
+  - `WPS Presentation` · `Transition` · `Dwell` · `Advance`
+- **[Action settings and interactive navigation](./slides-actions/SKILL.md)**
+  - Bind different actions to a click or pointer entry and control slide targets.
+  - `WPS Presentation` · `Mouse Click` · `Mouse Over` · `Return`
+- **[Custom shows and alternative slide orders](./slides-custom-show/SKILL.md)**
+  - Create named sequences from a single deck without duplicating slides.
+  - `WPS Presentation` · `Custom Show` · `Deck` · `Show A` · `Show B`
+- **[Rehearsal timings and kiosk looping](./slides-rehearse/SKILL.md)**
+  - Record unequal slide durations and play them back automatically in a loop.
+  - `WPS Presentation` · `Rehearse Timing` · `Slide 1` · `Slide 2` · `Loop`
+- **[Presenter View and display routing](./slides-presenter/SKILL.md)**
+  - Route slides to the audience and keep notes, timer and preview private.
+  - `WPS Presentation` · `Presenter View` · `Extended` · `Presenter` · `Audience`
+- **[Slides Focus, magnifier and spotlight](./slides-focus/SKILL.md)**
+  - Control live pointer emphasis, lens size and background dimming during playback.
+  - `WPS Presentation` · `Laser Pointer` · `Magnifier` · `Spotlight`
+- **[Notes Master and printed placeholders](./slides-notes-master/SKILL.md)**
+  - Control the slide image, speaker text and page numbering on printed notes.
+  - `WPS Presentation` · `Notes Master` · `Slide Image` · `Notes Text` · `Footer`
+- **[Handout Master and notes printing](./slides-handouts/SKILL.md)**
+  - Set slides per sheet and control which presenter information appears in print.
+  - `WPS Presentation` · `Handout Master` · `Handout` · `Overview` · `Notes Pages`
+- **[Screen Recorder capture area and sound](./slides-recording/SKILL.md)**
+  - Capture a slide show with a defined region, separate audio settings and optional file splitting.
+  - `WPS Presentation` · `Screen Recorder` · `Full Screen` · `Fixed Region` · `Auto Split`
+- **[Presentation packaging and timed video export](./slides-delivery/SKILL.md)**
+  - Choose editable delivery, timed playback or a fixed-page handout.
+  - `WPS Presentation` · `Package` · `Video` · `PDF`
+
+## PDF Editing
+
+- **[PDF text blocks, spacing and replacement](./pdf-text/SKILL.md)**
+  - Edit the text layer and correct overflow after a replacement.
+  - `WPS PDF` · `Text block` · `Line spacing` · `Character spacing`
+- **[PDF image replacement and embedded text](./pdf-images/SKILL.md)**
+  - Replace an existing image object or recognize words inside it.
+  - `WPS PDF` · `Insert` · `Replace` · `OCR`
+- **[Page insertion, replacement and deletion](./pdf-page-organizer/SKILL.md)**
+  - Change the page sequence while distinguishing source and destination ranges.
+  - `WPS PDF` · `Insert` · `Replace` · `Delete`
+- **[Split and merge PDF documents](./pdf-split-merge/SKILL.md)**
+  - Choose input order, file ranges and output protection for assembled PDFs.
+  - `WPS PDF` · `Inputs` · `Merge` · `Split`
+- **[Extract pages by range, orientation or bookmark](./pdf-extract/SKILL.md)**
+  - Choose which pages qualify and how they map to output files.
+  - `WPS PDF` · `Extract Pages` · `Range` · `Separate` · `Combined`
+- **[Crop margins and repeated page bounds](./pdf-crop/SKILL.md)**
+  - Trim visible margins by measurement or handle and apply the box selectively.
+  - `WPS PDF` · `Crop Pages` · `Page` · `Margins` · `Visible`
+- **[Split a page by grid or exact size](./pdf-split-page/SKILL.md)**
+  - Cut spreads into individual pages and choose whether to retain the original.
+  - `WPS PDF` · `Split Page` · `Spread` · `Two columns` · `Four tiles`
+- **[PDF watermark placement and batch updates](./pdf-watermark/SKILL.md)**
+  - Set text or image source, relative scale, angle and affected pages.
+  - `WPS PDF` · `Watermark` · `Rotation` · `Scale` · `Position`
+- **[Printed page numbers, headers and footers](./pdf-page-labels/SKILL.md)**
+  - Set the first printed number, page scope and offsets from the paper edges.
+  - `WPS PDF` · `Physical page` · `Range` · `Page Number`
+- **[Bookmarks and a printable contents page](./pdf-bookmarks/SKILL.md)**
+  - Turn page destinations into navigation and maintain the generated contents page.
+  - `WPS PDF` · `Bookmark` · `Contents` · `Update`
+- **[Link rectangles and page destinations](./pdf-links/SKILL.md)**
+  - Set clickable bounds, appearance and navigation actions separately.
+  - `WPS PDF` · `Rectangle` · `Page view` · `Web`
+- **[Text highlights, area marks and annotation management](./pdf-comments/SKILL.md)**
+  - Choose a text-bound or geometric mark and distinguish hiding from deleting.
+  - `WPS PDF` · `Text` · `Area` · `Hidden`
+- **[Scale, distance and area measurements](./pdf-measure/SKILL.md)**
+  - Calibrate drawing units and snap measurement points to geometry.
+  - `WPS PDF` · `Scale` · `Distance` · `Area`
+
+## PDF Tools
+
+- **[Scan deskew and batch filters](./pdf-scans/SKILL.md)**
+  - Correct skew, remove shadows or moiré and limit enhancement to selected pages.
+  - `WPS PDF` · `Deskew` · `Enhance Text` · `Batch`
+- **[OCR, searchable PDFs and text extraction](./pdf-ocr/SKILL.md)**
+  - Choose editable recognition, a searchable batch output or a selected text region.
+  - `WPS PDF` · `Scan` · `OCR` · `Extract Text`
+- **[Batch conversion to Word and Presentation](./pdf-office-conversion/SKILL.md)**
+  - Select page ranges, recognition modes, image quality and editable output formats.
+  - `WPS PDF` · `Queue` · `Word` · `Presentation`
+- **[PDF tables to Excel worksheets](./pdf-to-excel/SKILL.md)**
+  - Choose OCR, table fidelity and worksheet boundaries before generating XLSX.
+  - `WPS PDF` · `To Excel` · `PDF pages` · `One sheet` · `Separate`
+- **[Page images, long images and image-to-PDF layout](./pdf-images-export/SKILL.md)**
+  - Choose raster output boundaries or assemble pictures on sized pages.
+  - `WPS PDF` · `Per page` · `Long image` · `Image to PDF`
+- **[PDF compression and image quality](./pdf-compression/SKILL.md)**
+  - Choose a document-wide compression level and distinguish selected image optimization.
+  - `WPS PDF` · `Original` · `Compress` · `Inspect`
+- **[Batch rename rules and numbered sequences](./pdf-batch-rename/SKILL.md)**
+  - Chain character rules and control start, padding and increment across files.
+  - `WPS PDF` · `Batch Rename` · `Initial value` · `Digits` · `Increment`
+- **[Batch print ranges and scaling](./pdf-batch-print/SKILL.md)**
+  - Assign ranges per file and share printer, duplex and content settings.
+  - `WPS PDF` · `Batch Print` · `File A` · `File B` · `Queue`
+- **[Form fields and fill mode](./pdf-forms/SKILL.md)**
+  - Distinguish reusable fields from a one-time text or checkmark overlay.
+  - `WPS PDF` · `Text field` · `Checkbox` · `Radio buttons`
+- **[Erase brush, rectangular selection and masking limits](./pdf-erase/SKILL.md)**
+  - Match the page background and distinguish visible cleanup from verified redaction.
+  - `WPS PDF` · `Erase` · `Brush` · `Rectangle` · `Text layer`
+- **[Open passwords, editing permissions and certificates](./pdf-permissions/SKILL.md)**
+  - Separate access to a PDF from allowed operations after opening.
+  - `WPS PDF` · `Document Encryption` · `Open` · `Permissions` · `Certificate`
+- **[Handwritten signatures and custom stamps](./pdf-sign-stamp/SKILL.md)**
+  - Place a visual signature and reuse a dated stamp without confusing it with certificate signing.
+  - `WPS PDF` · `Signature` · `Stamp` · `Certificate`
+- **[Certificate signatures, timestamps and verification](./pdf-certificates/SKILL.md)**
+  - Place a signing field, select a digital identity and interpret verification results.
+  - `WPS PDF` · `Field` · `Certificate` · `Verification`
+
+## Review & Cloud
+
+- **[Eye Protection Mode and reading views](./shared-reading/SKILL.md)**
+  - Distinguish screen tint, distraction-free page display and spreadsheet tracking.
+  - `WPS Office` · `Eye protection` · `Writer` · `Sheets`
+- **[Selection and parallel translation](./shared-translation/SKILL.md)**
+  - Translate selected text in Writer or PDF and compare a translated document sentence by sentence.
+  - `WPS Office` · `Side-by-Side Translation` · `Selection` · `Parallel` · `Full document`
+- **[Restrict Editing and allowed exceptions](./writer-restrict-editing/SKILL.md)**
+  - Limit styles or permitted edits and distinguish local form fields from collaborative content controls.
+  - `WPS Writer` · `Restrict Editing` · `Read-only` · `Comments` · `Tracked changes`
+- **[Track Changes and collaborative revision views](./writer-track-changes/SKILL.md)**
+  - Distinguish recording, displaying and resolving edits across local and cloud documents.
+  - `WPS Writer` · `Track Changes` · `Accept` · `Reject`
+- **[Compare documents and resolve differences](./writer-compare/SKILL.md)**
+  - Generate reviewable marks from two saved versions without recorded changes.
+  - `WPS Writer` · `Original` · `Revised` · `Compare`
+- **[Comment threads, resolution and visibility](./writer-comments/SKILL.md)**
+  - Keep discussion tied to a passage and control whether comments are hidden, resolved or deleted.
+  - `WPS Writer` · `Reply` · `Resolve` · `Hide`
+- **[Document encryption and edit passwords](./shared-encryption/SKILL.md)**
+  - Separate file-open protection from edit permission and apply password changes to a local file.
+  - `WPS Office` · `Document Encryption` · `Open password` · `Edit password` · `Read-only`
+- **[Share links and collaborator permissions](./cloud-access/SKILL.md)**
+  - Separate account grants from access inherited through a public link.
+  - `WPS Cloud` · `Manage Collaborators` · `View` · `Comment` · `Edit`
+- **[Document ownership transfer and acceptance](./cloud-ownership/SKILL.md)**
+  - Choose direct contact transfer or a link requiring recipient confirmation.
+  - `WPS Cloud` · `Current owner` · `Link transfer` · `Confirmed`
+- **[Version history, snapshots and restore scope](./cloud-version-history/SKILL.md)**
+  - Preview a saved state and choose between extracting a copy and rolling back the shared file.
+  - `WPS Cloud` · `Version History` · `Preview` · `Save As` · `Restore`
+- **[Collaboration records and cell-level history](./cloud-records/SKILL.md)**
+  - Filter edits by member and distinguish activity summaries from file snapshots.
+  - `WPS Cloud` · `Collaboration Records` · `Records` · `Filter` · `Cell history`
+- **[File Slimming in collaborative Sheets](./sheets-file-slimming/SKILL.md)**
+  - Reduce excess styles, caches and image weight in a cloud spreadsheet.
+  - `WPS Spreadsheets` · `File Slimming` · `Images` · `Cloud`
+- **[Backup Center, Recycle Bin and document recovery](./shared-recovery/SKILL.md)**
+  - Choose a recovery route for lost edits, deleted cloud files or damaged documents.
+  - `WPS Office` · `Lost edits` · `Deleted file` · `Damaged file`
+- **[Document Redaction and reversible masking](./writer-redaction/SKILL.md)**
+  - Select sensitive data categories and review individual replacements before saving a copy.
+  - `WPS Writer` · `AI Document Redaction` · `Partial` · `Full`
+- **[PDF export range, markup and font embedding](./shared-pdf-output/SKILL.md)**
+  - Control which document content survives conversion and preserve type on other devices.
+  - `WPS Office` · `Range` · `Output Settings` · `Scanned PDF`
