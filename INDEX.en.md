@@ -567,6 +567,53 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 - **[Threaded frames, overset text and Story Editor](./skills/design/indesign/en/text-threading/SKILL.md)** — Trace text direction, insert frames into an existing thread and edit hidden overflow.
 - **[Text wrap contours, offsets and exceptions](./skills/design/indesign/en/text-wrap/SKILL.md)** — Choose rectangular or subject-based exclusion areas and exempt individual text frames.
 
+### [Sketch](./skills/design/sketch/en/INDEX.md)
+
+- **[Assets view and component groups](./skills/design/sketch/en/assets-view/SKILL.md)** — Jump between canvas sources and the former Components View, filter by type and group reusable assets.
+- **[Editable Boolean shapes and Flatten](./skills/design/sketch/en/boolean-shapes/SKILL.md)** — Choose overlap regions, change operand order and commit combined geometry to paths.
+- **[Border placement, dashes and arrowheads](./skills/design/sketch/en/border-settings/SKILL.md)** — Control stroke extents, custom sides, corner joins and the direction of line endpoints.
+- **[Color Variables, presets and Tints](./skills/design/sketch/en/color-tints/SKILL.md)** — Link swatches, preserve opacity during replacement and recolor nested components with a solid Tint.
+- **[Command Bar and plugin management](./skills/design/sketch/en/command-plugins/SKILL.md)** — Find commands, customize the launcher, update plugins and isolate failures in Safe Mode.
+- **[Comment pins and resolved threads](./skills/design/sketch/en/comment-threads/SKILL.md)** — Anchor feedback to a frame, return to a thread and reopen resolved comments on Mac or web.
+- **[Variant properties and conflicts](./skills/design/sketch/en/component-variants/SKILL.md)** — Combine existing sources without losing instances and identify duplicate property combinations.
+- **[Data feeds, random order and refresh](./skills/design/sketch/en/data-refresh/SKILL.md)** — Populate text and image layers from built-in or local feeds and refresh individual overrides.
+- **[Export presets, scales and filenames](./skills/design/sketch/en/export-presets/SKILL.md)** — Combine density and target-size exports with prefixes, suffixes and reusable preset sets.
+- **[Multiple fills and gradient stops](./skills/design/sketch/en/fill-stack/SKILL.md)** — Layer translucent gradients over image fills and position stops with keyboard increments.
+- **[Edge pins and fixed or relative sizing](./skills/design/sketch/en/frame-pins/SKILL.md)** — Anchor children, assign automatic pins and isolate position changes from width and height changes.
+- **[Frames, legacy Artboards and clipping](./skills/design/sketch/en/frames-artboards/SKILL.md)** — Choose drawn or wrapped frames, control overflow and resize a viewport independently of its children.
+- **[Glass optics and surface controls](./skills/design/sketch/en/glass-effect/SKILL.md)** — Tune blur, distortion, edge depth and color fringing independently of glass brightness.
+- **[Square grids and column layouts](./skills/design/sketch/en/grid-layout/SKILL.md)** — Set grid intervals, compute column spans and switch snapping references on top-level frames.
+- **[Web Inspect, assets and design tokens](./skills/design/sketch/en/inspect-assets/SKILL.md)** — Measure nested layers in the browser, copy CSS and download individual assets, ZIP bundles or tokens.
+- **[Local, Workspace and document Libraries](./skills/design/sketch/en/library-scope/SKILL.md)** — Enable shared assets globally or per document and distinguish source editing from unlinking.
+- **[Selective Library updates and replacements](./skills/design/sketch/en/library-updates/SKILL.md)** — Review incoming changes, defer individual components and swap matching assets across libraries.
+- **[Linked JSON and nested layer names](./skills/design/sketch/en/linked-json/SKILL.md)** — Bind complete records to groups or instances so related text and images refresh together.
+- **[Links, Hotspots and back navigation](./skills/design/sketch/en/links-hotspots/SKILL.md)** — Choose a visible trigger or invisible hit area and distinguish history from frame order.
+- **[Outline and alpha mask boundaries](./skills/design/sketch/en/mask-modes/SKILL.md)** — Control hard clipping, gradient fades and which siblings escape a mask.
+- **[Ruler guides and distance measurements](./skills/design/sketch/en/measure-guides/SKILL.md)** — Measure layer gaps and type baselines relative to the nearest frame and clear guides by axis.
+- **[Overlay anchors, triggers and dismissal](./skills/design/sketch/en/overlay-options/SKILL.md)** — Position overlays against a screen or trigger and control outside clicks and stacking.
+- **[Open paths, Scissors and Join](./skills/design/sketch/en/path-surgery/SKILL.md)** — Remove individual segments, reconnect endpoints and reverse path direction for arrows.
+- **[Pixel preview, grid and rounding](./skills/design/sketch/en/pixel-grid/SKILL.md)** — Distinguish raster preview from the pixel grid and choose whole, half or quarter pixel snapping.
+- **[Layer, background and progressive blur](./skills/design/sketch/en/progressive-blur/SKILL.md)** — Choose the blurred surface and shape the falloff with linear or radial stops.
+- **[Start Points and prototype preview](./skills/design/sketch/en/prototype-preview/SKILL.md)** — Launch multiple flows, pin a preview while editing and share a browser player with optional hints.
+- **[Scale, resize and outline strokes](./skills/design/sketch/en/scale-outlines/SKILL.md)** — Scale borders, corners and shadows with geometry or turn a stroke into an editable filled path.
+- **[Scroll areas and fixed elements](./skills/design/sketch/en/scroll-areas/SKILL.md)** — Define viewport overflow, nest independent scroll directions and pin layers or Hotspots.
+- **[Drop shadows, inner shadows and spread](./skills/design/sketch/en/shadow-layers/SKILL.md)** — Separate offset, blur and spread and convert stacked shadows between inner and outer edges.
+- **[Text and Layer Style synchronization](./skills/design/sketch/en/shared-styles/SKILL.md)** — Publish local edits, discard overrides or keep a layer’s appearance while breaking its style link.
+- **[Slice bounds, trimming and isolation](./skills/design/sketch/en/slice-bounds/SKILL.md)** — Export a fixed rectangle, exclude unrelated overlaps and preserve or trim transparent margins.
+- **[Smart Animate and layer visibility](./skills/design/sketch/en/smart-animate/SKILL.md)** — Match layers across frames, diagnose dissolves and trigger local visibility changes.
+- **[Tidy spacing and Smart Distribute handles](./skills/design/sketch/en/smart-distribute/SKILL.md)** — Regularize uneven selections, adjust gaps and swap grid positions without rebuilding rows.
+- **[Legacy Smart Layout in Symbols](./skills/design/sketch/en/smart-layout/SKILL.md)** — Set directional growth, preserve padding across overrides and repair stale instance sizes.
+- **[Stack sizing, wrap and minimums](./skills/design/sketch/en/stack-sizing/SKILL.md)** — Allocate spare space with Fit, Fill, Fixed and Relative sizing and control when rows wrap.
+- **[Stack direction, padding and spacing](./skills/design/sketch/en/stack-spacing/SKILL.md)** — Control Stack Layout flow, overlap and automatic gaps with paired or independent padding.
+- **[Instance overrides and source permissions](./skills/design/sketch/en/symbol-overrides/SKILL.md)** — Swap nested components, text, images and styles and limit which override fields appear.
+- **[Symbol sources, instances and detach scope](./skills/design/sketch/en/symbol-source/SKILL.md)** — Edit one source, nest linked instances and choose which links survive detaching.
+- **[Text on Path and glyph outlines](./skills/design/sketch/en/text-path/SKILL.md)** — Snap live type to a shape, release it or edit individual letters as vectors.
+- **[Text sizing, baselines and OpenType](./skills/design/sketch/en/text-sizing/SKILL.md)** — Map auto width and height to Fit or Fixed axes and control line metrics and font features.
+- **[Transform handles and Rotate Copies](./skills/design/sketch/en/transform-copies/SKILL.md)** — Skew paired corners, isolate one vertex and arrange editable copies around a movable pivot.
+- **[Vector point types and corner radii](./skills/design/sketch/en/vector-points/SKILL.md)** — Control Bézier handle symmetry, split tangents and round individual straight points.
+- **[Version history and starred releases](./skills/design/sketch/en/version-history/SKILL.md)** — Create named checkpoints, retrieve earlier copies and control which versions reach viewers and libraries.
+- **[Workspace links and handoff access](./skills/design/sketch/en/workspace-sharing/SKILL.md)** — Link to a document, frame or exact canvas position and scope browser review and downloads.
+
 ## Video & VFX (`video`)
 
 ### [Adobe After Effects](./skills/video/after-effects/en/INDEX.md)

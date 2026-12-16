@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" lang="zh-CN" viewBox="0 0 960 300" font-family="Inter, Arial, PingFang SC, Noto Sans CJK SC, sans-serif">
+<title id="title">状态和尺寸组成三种唯一组合，第四项与已有组合重复</title>
+<rect x="0" y="0" width="960" height="300" rx="20" fill="#101827" stroke="none" stroke-width="2" />
+<path d="M32 38L41 27H61L70 38L51 59Z" stroke="#ffbc52" stroke-width="1" stroke-linejoin="round" fill="#ffbc52"/>
+<path d="M32 38H70M42 27L51 58L60 27" stroke="#101827" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<text x="90" y="53" text-anchor="start" font-size="28" font-weight="600" fill="#f2f6ff">属性组合</text>
+<text x="925" y="51" text-anchor="end" font-size="21" font-weight="600" fill="#ffbc52">Size × State</text>
+<path d="M36 73L924 73" stroke="#364862" stroke-width="2" stroke-dasharray="none"/>
+<rect x="51" y="129" width="185" height="50" rx="10" fill="#1a2739" stroke="#fe8996" stroke-width="2" />
+<text x="143" y="161" text-anchor="middle" font-size="20" font-weight="600" fill="#fe8996">S · On</text>
+<text x="143" y="230" text-anchor="middle" font-size="22" font-weight="600" fill="#fe8996">冲突</text>
+<rect x="276" y="129" width="185" height="50" rx="10" fill="#1a2739" stroke="#54ded3" stroke-width="2" />
+<text x="368" y="161" text-anchor="middle" font-size="20" font-weight="600" fill="#54ded3">S · Off</text>
+<text x="368" y="230" text-anchor="middle" font-size="22" font-weight="600" fill="#b2c4df">唯一</text>
+<rect x="501" y="129" width="185" height="50" rx="10" fill="#1a2739" stroke="#54ded3" stroke-width="2" />
+<text x="593" y="161" text-anchor="middle" font-size="20" font-weight="600" fill="#54ded3">L · On</text>
+<text x="593" y="230" text-anchor="middle" font-size="22" font-weight="600" fill="#b2c4df">唯一</text>
+<rect x="726" y="129" width="185" height="50" rx="10" fill="#1a2739" stroke="#fe8996" stroke-width="2" />
+<text x="818" y="161" text-anchor="middle" font-size="20" font-weight="600" fill="#fe8996">S · On</text>
+<text x="818" y="230" text-anchor="middle" font-size="22" font-weight="600" fill="#fe8996">冲突</text>
+<path d="M142 118V99H818V118" stroke="#fe8996" stroke-width="2" stroke-linejoin="round" fill="none"/>
+</svg>

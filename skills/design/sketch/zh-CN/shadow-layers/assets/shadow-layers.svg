@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" lang="zh-CN" viewBox="0 0 960 300" font-family="Inter, Arial, PingFang SC, Noto Sans CJK SC, sans-serif">
+<title id="title">同一偏移的外投影、内阴影和增加扩展量的投影</title>
+<rect x="0" y="0" width="960" height="300" rx="20" fill="#101827" stroke="none" stroke-width="2" />
+<path d="M32 38L41 27H61L70 38L51 59Z" stroke="#ffbc52" stroke-width="1" stroke-linejoin="round" fill="#ffbc52"/>
+<path d="M32 38H70M42 27L51 58L60 27" stroke="#101827" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<text x="90" y="53" text-anchor="start" font-size="28" font-weight="600" fill="#f2f6ff">偏移与扩展</text>
+<text x="925" y="51" text-anchor="end" font-size="21" font-weight="600" fill="#ffbc52">Y +12</text>
+<path d="M36 73L924 73" stroke="#364862" stroke-width="2" stroke-dasharray="none"/>
+<rect x="36" y="88" width="288" height="188" rx="10" fill="#19273c" stroke="none" stroke-width="2" />
+<text x="180" y="254" text-anchor="middle" font-size="20" font-weight="600" fill="#b2c4df">投影</text>
+<rect x="336" y="88" width="288" height="188" rx="10" fill="#19273c" stroke="none" stroke-width="2" />
+<text x="480" y="254" text-anchor="middle" font-size="20" font-weight="600" fill="#b2c4df">内阴影</text>
+<rect x="636" y="88" width="288" height="188" rx="10" fill="#19273c" stroke="none" stroke-width="2" />
+<text x="780" y="254" text-anchor="middle" font-size="20" font-weight="600" fill="#b2c4df">扩展 +12</text>
+<defs><filter id="b1" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="6"/></filter></defs>
+<rect x="100" y="131" width="160" height="73" rx="16" fill="#c3a0ff" stroke="none" stroke-width="2" filter="url(#b1)"/>
+<rect x="100" y="119" width="160" height="73" rx="14" fill="#84acff" stroke="none" stroke-width="2" />
+<rect x="400" y="119" width="160" height="73" rx="14" fill="#84acff" stroke="none" stroke-width="2" />
+<defs><clipPath id="inner"><rect x="400" y="119" width="160" height="73" rx="14"/></clipPath></defs>
+<rect x="382" y="111" width="196" height="121" rx="15" fill="none" stroke="#3c2179" stroke-width="40" clip-path="url(#inner)" filter="url(#b1)"/>
+<rect x="688" y="119" width="184" height="97" rx="16" fill="#c3a0ff" stroke="none" stroke-width="2" filter="url(#b1)"/>
+<rect x="700" y="119" width="160" height="73" rx="14" fill="#84acff" stroke="none" stroke-width="2" />
+</svg>

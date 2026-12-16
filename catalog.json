@@ -4019,6 +4019,161 @@
       ]
     },
     {
+      "id": "sketch",
+      "name": "Sketch",
+      "shortName": "Sketch",
+      "category": "design",
+      "aliases": [
+        "Sketch",
+        "Sketch for Mac",
+        "Sketch.app",
+        "UI design",
+        "Symbols",
+        "Sketch 设计",
+        "界面设计",
+        "原型设计",
+        "组件库"
+      ],
+      "description": {
+        "en": "Design adaptive interfaces on macOS, share Sketch components and styles, preview interactions and hand off assets in the browser.",
+        "zh-CN": "在 macOS 上用 Sketch 设计自适应界面、共享组件与样式、预览交互，并通过浏览器交付设计资源。"
+      },
+      "website": "https://www.sketch.com/",
+      "os": [
+        "macos"
+      ],
+      "brandColor": "#F7B500",
+      "icon": "skills/design/sketch/icon.svg",
+      "languages": [
+        "en",
+        "zh-CN"
+      ],
+      "skillCounts": {
+        "en": 44,
+        "zh-CN": 44
+      },
+      "uniqueSkillCount": 44,
+      "indexPath": "skills/design/sketch/INDEX.md",
+      "sections": [
+        {
+          "id": "canvas",
+          "title": {
+            "en": "Canvas",
+            "zh-CN": "画布与工具"
+          },
+          "skills": [
+            "grid-layout",
+            "measure-guides",
+            "pixel-grid",
+            "smart-distribute",
+            "command-plugins"
+          ]
+        },
+        {
+          "id": "layout",
+          "title": {
+            "en": "Layout",
+            "zh-CN": "响应式布局"
+          },
+          "skills": [
+            "frames-artboards",
+            "frame-pins",
+            "stack-spacing",
+            "stack-sizing",
+            "smart-layout"
+          ]
+        },
+        {
+          "id": "vectors",
+          "title": {
+            "en": "Vectors",
+            "zh-CN": "矢量编辑"
+          },
+          "skills": [
+            "vector-points",
+            "path-surgery",
+            "boolean-shapes",
+            "mask-modes",
+            "scale-outlines",
+            "transform-copies"
+          ]
+        },
+        {
+          "id": "components",
+          "title": {
+            "en": "Components & Data",
+            "zh-CN": "组件与数据"
+          },
+          "skills": [
+            "symbol-source",
+            "symbol-overrides",
+            "component-variants",
+            "data-refresh",
+            "linked-json"
+          ]
+        },
+        {
+          "id": "libraries",
+          "title": {
+            "en": "Libraries",
+            "zh-CN": "库与样式"
+          },
+          "skills": [
+            "assets-view",
+            "library-scope",
+            "library-updates",
+            "shared-styles",
+            "color-tints"
+          ]
+        },
+        {
+          "id": "appearance",
+          "title": {
+            "en": "Style & Type",
+            "zh-CN": "外观与文字"
+          },
+          "skills": [
+            "fill-stack",
+            "border-settings",
+            "shadow-layers",
+            "progressive-blur",
+            "glass-effect",
+            "text-sizing",
+            "text-path"
+          ]
+        },
+        {
+          "id": "prototyping",
+          "title": {
+            "en": "Prototyping",
+            "zh-CN": "交互原型"
+          },
+          "skills": [
+            "links-hotspots",
+            "smart-animate",
+            "overlay-options",
+            "scroll-areas",
+            "prototype-preview"
+          ]
+        },
+        {
+          "id": "handoff",
+          "title": {
+            "en": "Export & Handoff",
+            "zh-CN": "导出与交付"
+          },
+          "skills": [
+            "export-presets",
+            "slice-bounds",
+            "workspace-sharing",
+            "comment-threads",
+            "version-history",
+            "inspect-assets"
+          ]
+        }
+      ]
+    },
+    {
       "id": "balatro",
       "name": "Balatro",
       "shortName": "Balatro",
@@ -141016,6 +141171,3806 @@
       ],
       "imageCount": 1,
       "section": "text-flow"
+    },
+    {
+      "id": "sketch/en/assets-view",
+      "slug": "assets-view",
+      "name": "sketch-assets-view",
+      "title": "Assets view and component groups",
+      "description": "Jump between canvas sources and the former Components View, filter by type and group reusable assets.",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Components View",
+        "Assets",
+        "groups",
+        "templates"
+      ],
+      "sources": [
+        {
+          "title": "The assets view",
+          "url": "https://www.sketch.com/docs/interface-and-settings/the-mac-app-interface/the-assets-view/"
+        },
+        {
+          "title": "Components",
+          "url": "https://www.sketch.com/docs/components-and-styles/components/"
+        },
+        {
+          "title": "Mac app shortcuts",
+          "url": "https://www.sketch.com/docs/shortcuts/mac/"
+        }
+      ],
+      "path": "skills/design/sketch/en/assets-view/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/en/assets-view/SKILL.md",
+      "webPath": "skills/design/sketch/en/assets-view/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/en/assets-view/",
+      "assets": [
+        "skills/design/sketch/en/assets-view/assets/assets-view.svg"
+      ],
+      "imageCount": 1,
+      "section": "libraries"
+    },
+    {
+      "id": "sketch/en/boolean-shapes",
+      "slug": "boolean-shapes",
+      "name": "sketch-boolean-shapes",
+      "title": "Editable Boolean shapes and Flatten",
+      "description": "Choose overlap regions, change operand order and commit combined geometry to paths.",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Union",
+        "Subtract",
+        "Intersect",
+        "Difference",
+        "Flatten"
+      ],
+      "sources": [
+        {
+          "title": "Boolean operations",
+          "url": "https://www.sketch.com/docs/designing/shapes/boolean-operations/"
+        },
+        {
+          "title": "Editing shapes",
+          "url": "https://www.sketch.com/docs/designing/shapes/editing-shapes/"
+        },
+        {
+          "title": "Mac app shortcuts",
+          "url": "https://www.sketch.com/docs/shortcuts/mac/"
+        }
+      ],
+      "path": "skills/design/sketch/en/boolean-shapes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/en/boolean-shapes/SKILL.md",
+      "webPath": "skills/design/sketch/en/boolean-shapes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/en/boolean-shapes/",
+      "assets": [
+        "skills/design/sketch/en/boolean-shapes/assets/boolean-shapes.svg"
+      ],
+      "imageCount": 1,
+      "section": "vectors"
+    },
+    {
+      "id": "sketch/en/border-settings",
+      "slug": "border-settings",
+      "name": "sketch-border-settings",
+      "title": "Border placement, dashes and arrowheads",
+      "description": "Control stroke extents, custom sides, corner joins and the direction of line endpoints.",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Borders",
+        "Dash",
+        "Gap",
+        "Points",
+        "caps"
+      ],
+      "sources": [
+        {
+          "title": "Borders",
+          "url": "https://www.sketch.com/docs/components-and-styles/styling/borders/"
+        },
+        {
+          "title": "Vector editing",
+          "url": "https://www.sketch.com/docs/designing/vector-editing/"
+        }
+      ],
+      "path": "skills/design/sketch/en/border-settings/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/en/border-settings/SKILL.md",
+      "webPath": "skills/design/sketch/en/border-settings/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/en/border-settings/",
+      "assets": [
+        "skills/design/sketch/en/border-settings/assets/border-settings.svg"
+      ],
+      "imageCount": 1,
+      "section": "appearance"
+    },
+    {
+      "id": "sketch/en/color-tints",
+      "slug": "color-tints",
+      "name": "sketch-color-tints",
+      "title": "Color Variables, presets and Tints",
+      "description": "Link swatches, preserve opacity during replacement and recolor nested components with a solid Tint.",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Color Variables",
+        "global swatches",
+        "document presets",
+        "Tint"
+      ],
+      "sources": [
+        {
+          "title": "Color Variables",
+          "url": "https://www.sketch.com/docs/components-and-styles/color-variables/"
+        },
+        {
+          "title": "The Color Panel",
+          "url": "https://www.sketch.com/docs/components-and-styles/styling/the-color-panel/"
+        },
+        {
+          "title": "Tints",
+          "url": "https://www.sketch.com/docs/components-and-styles/styling/tints/"
+        }
+      ],
+      "path": "skills/design/sketch/en/color-tints/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/en/color-tints/SKILL.md",
+      "webPath": "skills/design/sketch/en/color-tints/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/en/color-tints/",
+      "assets": [
+        "skills/design/sketch/en/color-tints/assets/color-tints.svg"
+      ],
+      "imageCount": 1,
+      "section": "libraries"
+    },
+    {
+      "id": "sketch/en/command-plugins",
+      "slug": "command-plugins",
+      "name": "sketch-command-plugins",
+      "title": "Command Bar and plugin management",
+      "description": "Find commands, customize the launcher, update plugins and isolate failures in Safe Mode.",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Command Bar",
+        "plugins",
+        "Safe Mode",
+        "shortcuts"
+      ],
+      "sources": [
+        {
+          "title": "The Command Bar",
+          "url": "https://www.sketch.com/docs/interface-and-settings/the-mac-app-interface/the-command-bar/"
+        },
+        {
+          "title": "Managing plugins",
+          "url": "https://www.sketch.com/docs/interface-and-settings/plugins/"
+        },
+        {
+          "title": "Disabling and uninstalling Plugins",
+          "url": "https://www.sketch.com/docs/interface-and-settings/mac-app-settings/plugins/"
+        },
+        {
+          "title": "Mac app shortcuts",
+          "url": "https://www.sketch.com/docs/shortcuts/mac/"
+        }
+      ],
+      "path": "skills/design/sketch/en/command-plugins/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/en/command-plugins/SKILL.md",
+      "webPath": "skills/design/sketch/en/command-plugins/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/en/command-plugins/",
+      "assets": [
+        "skills/design/sketch/en/command-plugins/assets/command-plugins.svg"
+      ],
+      "imageCount": 1,
+      "section": "canvas"
+    },
+    {
+      "id": "sketch/en/comment-threads",
+      "slug": "comment-threads",
+      "name": "sketch-comment-threads",
+      "title": "Comment pins and resolved threads",
+      "description": "Anchor feedback to a frame, return to a thread and reopen resolved comments on Mac or web.",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "comments",
+        "pins",
+        "resolve",
+        "threads"
+      ],
+      "sources": [
+        {
+          "title": "Commenting in documents",
+          "url": "https://www.sketch.com/docs/sharing-and-collaborating/commenting/"
+        },
+        {
+          "title": "Mac app shortcuts",
+          "url": "https://www.sketch.com/docs/shortcuts/mac/"
+        },
+        {
+          "title": "Web app shortcuts",
+          "url": "https://www.sketch.com/docs/shortcuts/web/"
+        }
+      ],
+      "path": "skills/design/sketch/en/comment-threads/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/en/comment-threads/SKILL.md",
+      "webPath": "skills/design/sketch/en/comment-threads/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/en/comment-threads/",
+      "assets": [
+        "skills/design/sketch/en/comment-threads/assets/comment-threads.svg"
+      ],
+      "imageCount": 1,
+      "section": "handoff"
+    },
+    {
+      "id": "sketch/en/component-variants",
+      "slug": "component-variants",
+      "name": "sketch-component-variants",
+      "title": "Variant properties and conflicts",
+      "description": "Combine existing sources without losing instances and identify duplicate property combinations.",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "variants",
+        "properties",
+        "conflicts",
+        "matching layers"
+      ],
+      "sources": [
+        {
+          "title": "Variants",
+          "url": "https://www.sketch.com/docs/components-and-styles/variants/"
+        },
+        {
+          "title": "Components",
+          "url": "https://www.sketch.com/docs/components-and-styles/components/"
+        },
+        {
+          "title": "Ghent (2026.4)",
+          "url": "https://www.sketch.com/changelog/ghent/"
+        }
+      ],
+      "path": "skills/design/sketch/en/component-variants/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/en/component-variants/SKILL.md",
+      "webPath": "skills/design/sketch/en/component-variants/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/en/component-variants/",
+      "assets": [
+        "skills/design/sketch/en/component-variants/assets/component-variants.svg"
+      ],
+      "imageCount": 1,
+      "section": "components"
+    },
+    {
+      "id": "sketch/en/data-refresh",
+      "slug": "data-refresh",
+      "name": "sketch-data-refresh",
+      "title": "Data feeds, random order and refresh",
+      "description": "Populate text and image layers from built-in or local feeds and refresh individual overrides.",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Data",
+        "Refresh Data",
+        "randomize",
+        "images",
+        "TXT"
+      ],
+      "sources": [
+        {
+          "title": "Data",
+          "url": "https://www.sketch.com/docs/designing/data/"
+        },
+        {
+          "title": "Adding and removing Sketch Data sources",
+          "url": "https://www.sketch.com/docs/interface-and-settings/mac-app-settings/data/"
+        },
+        {
+          "title": "Mac app shortcuts",
+          "url": "https://www.sketch.com/docs/shortcuts/mac/"
+        }
+      ],
+      "path": "skills/design/sketch/en/data-refresh/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/en/data-refresh/SKILL.md",
+      "webPath": "skills/design/sketch/en/data-refresh/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/en/data-refresh/",
+      "assets": [
+        "skills/design/sketch/en/data-refresh/assets/data-refresh.svg"
+      ],
+      "imageCount": 1,
+      "section": "components"
+    },
+    {
+      "id": "sketch/en/export-presets",
+      "slug": "export-presets",
+      "name": "sketch-export-presets",
+      "title": "Export presets, scales and filenames",
+      "description": "Combine density and target-size exports with prefixes, suffixes and reusable preset sets.",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Make Exportable",
+        "PNG",
+        "JPG",
+        "WebP",
+        "SVG",
+        "PDF"
+      ],
+      "sources": [
+        {
+          "title": "Importing & exporting",
+          "url": "https://www.sketch.com/docs/designing/importing-and-exporting/"
+        },
+        {
+          "title": "Presets",
+          "url": "https://www.sketch.com/docs/interface-and-settings/mac-app-settings/presets/"
+        },
+        {
+          "title": "Mac app shortcuts",
+          "url": "https://www.sketch.com/docs/shortcuts/mac/"
+        }
+      ],
+      "path": "skills/design/sketch/en/export-presets/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/en/export-presets/SKILL.md",
+      "webPath": "skills/design/sketch/en/export-presets/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/en/export-presets/",
+      "assets": [
+        "skills/design/sketch/en/export-presets/assets/export-presets.svg"
+      ],
+      "imageCount": 1,
+      "section": "handoff"
+    },
+    {
+      "id": "sketch/en/fill-stack",
+      "slug": "fill-stack",
+      "name": "sketch-fill-stack",
+      "title": "Multiple fills and gradient stops",
+      "description": "Layer translucent gradients over image fills and position stops with keyboard increments.",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "fills",
+        "gradient",
+        "image fill",
+        "opacity"
+      ],
+      "sources": [
+        {
+          "title": "Fills",
+          "url": "https://www.sketch.com/docs/components-and-styles/styling/fills/"
+        },
+        {
+          "title": "Gradients",
+          "url": "https://www.sketch.com/docs/components-and-styles/styling/gradients/"
+        },
+        {
+          "title": "Managing style properties",
+          "url": "https://www.sketch.com/docs/components-and-styles/styling/managing-style-properties/"
+        }
+      ],
+      "path": "skills/design/sketch/en/fill-stack/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/en/fill-stack/SKILL.md",
+      "webPath": "skills/design/sketch/en/fill-stack/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/en/fill-stack/",
+      "assets": [
+        "skills/design/sketch/en/fill-stack/assets/fill-stack.svg"
+      ],
+      "imageCount": 1,
+      "section": "appearance"
+    },
+    {
+      "id": "sketch/en/frame-pins",
+      "slug": "frame-pins",
+      "name": "sketch-frame-pins",
+      "title": "Edge pins and fixed or relative sizing",
+      "description": "Anchor children, assign automatic pins and isolate position changes from width and height changes.",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "pinning",
+        "Auto Pin",
+        "Fix Size",
+        "relative sizing"
+      ],
+      "sources": [
+        {
+          "title": "Frames",
+          "url": "https://www.sketch.com/docs/designing/frames/"
+        },
+        {
+          "title": "Mac app shortcuts",
+          "url": "https://www.sketch.com/docs/shortcuts/mac/"
+        }
+      ],
+      "path": "skills/design/sketch/en/frame-pins/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/en/frame-pins/SKILL.md",
+      "webPath": "skills/design/sketch/en/frame-pins/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/en/frame-pins/",
+      "assets": [
+        "skills/design/sketch/en/frame-pins/assets/frame-pins.svg"
+      ],
+      "imageCount": 1,
+      "section": "layout"
+    },
+    {
+      "id": "sketch/en/frames-artboards",
+      "slug": "frames-artboards",
+      "name": "sketch-frames-artboards",
+      "title": "Frames, legacy Artboards and clipping",
+      "description": "Choose drawn or wrapped frames, control overflow and resize a viewport independently of its children.",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Frames",
+        "Artboards",
+        "Clip contents",
+        "Size to Fit"
+      ],
+      "sources": [
+        {
+          "title": "Frames",
+          "url": "https://www.sketch.com/docs/designing/frames/"
+        },
+        {
+          "title": "Mac app shortcuts",
+          "url": "https://www.sketch.com/docs/shortcuts/mac/"
+        },
+        {
+          "title": "Athens (2025.1)",
+          "url": "https://www.sketch.com/changelog/athens/"
+        }
+      ],
+      "path": "skills/design/sketch/en/frames-artboards/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/en/frames-artboards/SKILL.md",
+      "webPath": "skills/design/sketch/en/frames-artboards/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/en/frames-artboards/",
+      "assets": [
+        "skills/design/sketch/en/frames-artboards/assets/frames-artboards.svg"
+      ],
+      "imageCount": 1,
+      "section": "layout"
+    },
+    {
+      "id": "sketch/en/glass-effect",
+      "slug": "glass-effect",
+      "name": "sketch-glass-effect",
+      "title": "Glass optics and surface controls",
+      "description": "Tune blur, distortion, edge depth and color fringing independently of glass brightness.",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Glass",
+        "Distortion",
+        "Depth",
+        "Chromatic aberration"
+      ],
+      "sources": [
+        {
+          "title": "Glass",
+          "url": "https://www.sketch.com/docs/components-and-styles/styling/effects/glass/"
+        },
+        {
+          "title": "Layer and Background Blur",
+          "url": "https://www.sketch.com/docs/components-and-styles/styling/effects/layer-and-background/"
+        }
+      ],
+      "path": "skills/design/sketch/en/glass-effect/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/en/glass-effect/SKILL.md",
+      "webPath": "skills/design/sketch/en/glass-effect/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/en/glass-effect/",
+      "assets": [
+        "skills/design/sketch/en/glass-effect/assets/glass-effect.svg"
+      ],
+      "imageCount": 1,
+      "section": "appearance"
+    },
+    {
+      "id": "sketch/en/grid-layout",
+      "slug": "grid-layout",
+      "name": "sketch-grid-layout",
+      "title": "Square grids and column layouts",
+      "description": "Set grid intervals, compute column spans and switch snapping references on top-level frames.",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Grid Settings",
+        "Layout Settings",
+        "gutter",
+        "snapping"
+      ],
+      "sources": [
+        {
+          "title": "The Canvas",
+          "url": "https://www.sketch.com/docs/interface-and-settings/the-mac-app-interface/the-canvas/"
+        },
+        {
+          "title": "Mac app shortcuts",
+          "url": "https://www.sketch.com/docs/shortcuts/mac/"
+        }
+      ],
+      "path": "skills/design/sketch/en/grid-layout/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/en/grid-layout/SKILL.md",
+      "webPath": "skills/design/sketch/en/grid-layout/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/en/grid-layout/",
+      "assets": [
+        "skills/design/sketch/en/grid-layout/assets/grid-layout.svg"
+      ],
+      "imageCount": 1,
+      "section": "canvas"
+    },
+    {
+      "id": "sketch/en/inspect-assets",
+      "slug": "inspect-assets",
+      "name": "sketch-inspect-assets",
+      "title": "Web Inspect, assets and design tokens",
+      "description": "Measure nested layers in the browser, copy CSS and download individual assets, ZIP bundles or tokens.",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Inspect",
+        "developer handoff",
+        "CSS",
+        "JSON",
+        "tokens"
+      ],
+      "sources": [
+        {
+          "title": "Inspect",
+          "url": "https://www.sketch.com/docs/developer-handoff/inspect/"
+        },
+        {
+          "title": "Export",
+          "url": "https://www.sketch.com/docs/developer-handoff/export/"
+        },
+        {
+          "title": "Web app shortcuts",
+          "url": "https://www.sketch.com/docs/shortcuts/web/"
+        }
+      ],
+      "path": "skills/design/sketch/en/inspect-assets/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/en/inspect-assets/SKILL.md",
+      "webPath": "skills/design/sketch/en/inspect-assets/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/en/inspect-assets/",
+      "assets": [
+        "skills/design/sketch/en/inspect-assets/assets/inspect-assets.svg"
+      ],
+      "imageCount": 1,
+      "section": "handoff"
+    },
+    {
+      "id": "sketch/en/library-scope",
+      "slug": "library-scope",
+      "name": "sketch-library-scope",
+      "title": "Local, Workspace and document Libraries",
+      "description": "Enable shared assets globally or per document and distinguish source editing from unlinking.",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Libraries",
+        "Workspace",
+        "Document Libraries",
+        "Unlink"
+      ],
+      "sources": [
+        {
+          "title": "Creating and Adding Libraries",
+          "url": "https://www.sketch.com/docs/libraries/creating-and-adding-libraries/"
+        },
+        {
+          "title": "Document Libraries",
+          "url": "https://www.sketch.com/docs/interface-and-settings/document-settings/document-libraries/"
+        },
+        {
+          "title": "Library components",
+          "url": "https://www.sketch.com/docs/libraries/library-components/"
+        }
+      ],
+      "path": "skills/design/sketch/en/library-scope/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/en/library-scope/SKILL.md",
+      "webPath": "skills/design/sketch/en/library-scope/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/en/library-scope/",
+      "assets": [
+        "skills/design/sketch/en/library-scope/assets/library-scope.svg"
+      ],
+      "imageCount": 1,
+      "section": "libraries"
+    },
+    {
+      "id": "sketch/en/library-updates",
+      "slug": "library-updates",
+      "name": "sketch-library-updates",
+      "title": "Selective Library updates and replacements",
+      "description": "Review incoming changes, defer individual components and swap matching assets across libraries.",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Update Components",
+        "Replace Library",
+        "swap",
+        "starred version"
+      ],
+      "sources": [
+        {
+          "title": "Updating Library components",
+          "url": "https://www.sketch.com/docs/libraries/updating-library-components/"
+        },
+        {
+          "title": "Renaming and replacing Libraries",
+          "url": "https://www.sketch.com/docs/libraries/renaming-and-replacing-libraries/"
+        },
+        {
+          "title": "Replacing components",
+          "url": "https://www.sketch.com/docs/components-and-styles/replacing/"
+        }
+      ],
+      "path": "skills/design/sketch/en/library-updates/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/en/library-updates/SKILL.md",
+      "webPath": "skills/design/sketch/en/library-updates/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/en/library-updates/",
+      "assets": [
+        "skills/design/sketch/en/library-updates/assets/library-updates.svg"
+      ],
+      "imageCount": 1,
+      "section": "libraries"
+    },
+    {
+      "id": "sketch/en/linked-json",
+      "slug": "linked-json",
+      "name": "sketch-linked-json",
+      "title": "Linked JSON and nested layer names",
+      "description": "Bind complete records to groups or instances so related text and images refresh together.",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Linked Data",
+        "JSON",
+        "layer names",
+        "Data"
+      ],
+      "sources": [
+        {
+          "title": "Data",
+          "url": "https://www.sketch.com/docs/designing/data/"
+        },
+        {
+          "title": "Adding and removing Sketch Data sources",
+          "url": "https://www.sketch.com/docs/interface-and-settings/mac-app-settings/data/"
+        },
+        {
+          "title": "Aligning layers",
+          "url": "https://www.sketch.com/docs/designing/layer-basics/aligning-layers/"
+        }
+      ],
+      "path": "skills/design/sketch/en/linked-json/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/en/linked-json/SKILL.md",
+      "webPath": "skills/design/sketch/en/linked-json/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/en/linked-json/",
+      "assets": [
+        "skills/design/sketch/en/linked-json/assets/linked-json.svg"
+      ],
+      "imageCount": 1,
+      "section": "components"
+    },
+    {
+      "id": "sketch/en/links-hotspots",
+      "slug": "links-hotspots",
+      "name": "sketch-links-hotspots",
+      "title": "Links, Hotspots and back navigation",
+      "description": "Choose a visible trigger or invisible hit area and distinguish history from frame order.",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Links",
+        "Hotspots",
+        "Previous Frame",
+        "Back",
+        "Target Artboard"
+      ],
+      "sources": [
+        {
+          "title": "Adding Links",
+          "url": "https://www.sketch.com/docs/prototyping/adding-links/"
+        },
+        {
+          "title": "Adding Hotspots",
+          "url": "https://www.sketch.com/docs/prototyping/adding-hotspots/"
+        },
+        {
+          "title": "Mac app shortcuts",
+          "url": "https://www.sketch.com/docs/shortcuts/mac/"
+        }
+      ],
+      "path": "skills/design/sketch/en/links-hotspots/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/en/links-hotspots/SKILL.md",
+      "webPath": "skills/design/sketch/en/links-hotspots/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/en/links-hotspots/",
+      "assets": [
+        "skills/design/sketch/en/links-hotspots/assets/links-hotspots.svg"
+      ],
+      "imageCount": 1,
+      "section": "prototyping"
+    },
+    {
+      "id": "sketch/en/mask-modes",
+      "slug": "mask-modes",
+      "name": "sketch-mask-modes",
+      "title": "Outline and alpha mask boundaries",
+      "description": "Control hard clipping, gradient fades and which siblings escape a mask.",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Outline Mask",
+        "Alpha Mask",
+        "Ignore Underlying Mask",
+        "gradient"
+      ],
+      "sources": [
+        {
+          "title": "Masking shapes",
+          "url": "https://www.sketch.com/docs/designing/shapes/masking-shapes/"
+        },
+        {
+          "title": "Gradients",
+          "url": "https://www.sketch.com/docs/components-and-styles/styling/gradients/"
+        }
+      ],
+      "path": "skills/design/sketch/en/mask-modes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/en/mask-modes/SKILL.md",
+      "webPath": "skills/design/sketch/en/mask-modes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/en/mask-modes/",
+      "assets": [
+        "skills/design/sketch/en/mask-modes/assets/mask-modes.svg"
+      ],
+      "imageCount": 1,
+      "section": "vectors"
+    },
+    {
+      "id": "sketch/en/measure-guides",
+      "slug": "measure-guides",
+      "name": "sketch-measure-guides",
+      "title": "Ruler guides and distance measurements",
+      "description": "Measure layer gaps and type baselines relative to the nearest frame and clear guides by axis.",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "rulers",
+        "guides",
+        "measure",
+        "baseline"
+      ],
+      "sources": [
+        {
+          "title": "The Canvas",
+          "url": "https://www.sketch.com/docs/interface-and-settings/the-mac-app-interface/the-canvas/"
+        },
+        {
+          "title": "Frames",
+          "url": "https://www.sketch.com/docs/designing/frames/"
+        },
+        {
+          "title": "Mac app shortcuts",
+          "url": "https://www.sketch.com/docs/shortcuts/mac/"
+        }
+      ],
+      "path": "skills/design/sketch/en/measure-guides/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/en/measure-guides/SKILL.md",
+      "webPath": "skills/design/sketch/en/measure-guides/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/en/measure-guides/",
+      "assets": [
+        "skills/design/sketch/en/measure-guides/assets/measure-guides.svg"
+      ],
+      "imageCount": 1,
+      "section": "canvas"
+    },
+    {
+      "id": "sketch/en/overlay-options",
+      "slug": "overlay-options",
+      "name": "sketch-overlay-options",
+      "title": "Overlay anchors, triggers and dismissal",
+      "description": "Position overlays against a screen or trigger and control outside clicks and stacking.",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Overlay",
+        "Backdrop",
+        "Origin",
+        "Offset",
+        "Trigger"
+      ],
+      "sources": [
+        {
+          "title": "Using Overlays",
+          "url": "https://www.sketch.com/docs/prototyping/overlays/"
+        },
+        {
+          "title": "Adding Links",
+          "url": "https://www.sketch.com/docs/prototyping/adding-links/"
+        }
+      ],
+      "path": "skills/design/sketch/en/overlay-options/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/en/overlay-options/SKILL.md",
+      "webPath": "skills/design/sketch/en/overlay-options/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/en/overlay-options/",
+      "assets": [
+        "skills/design/sketch/en/overlay-options/assets/overlay-options.svg"
+      ],
+      "imageCount": 1,
+      "section": "prototyping"
+    },
+    {
+      "id": "sketch/en/path-surgery",
+      "slug": "path-surgery",
+      "name": "sketch-path-surgery",
+      "title": "Open paths, Scissors and Join",
+      "description": "Remove individual segments, reconnect endpoints and reverse path direction for arrows.",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Scissors",
+        "Open Path",
+        "Close Path",
+        "Join",
+        "Reverse Order"
+      ],
+      "sources": [
+        {
+          "title": "Vector editing",
+          "url": "https://www.sketch.com/docs/designing/vector-editing/"
+        },
+        {
+          "title": "Editing shapes",
+          "url": "https://www.sketch.com/docs/designing/shapes/editing-shapes/"
+        }
+      ],
+      "path": "skills/design/sketch/en/path-surgery/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/en/path-surgery/SKILL.md",
+      "webPath": "skills/design/sketch/en/path-surgery/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/en/path-surgery/",
+      "assets": [
+        "skills/design/sketch/en/path-surgery/assets/path-surgery.svg"
+      ],
+      "imageCount": 1,
+      "section": "vectors"
+    },
+    {
+      "id": "sketch/en/pixel-grid",
+      "slug": "pixel-grid",
+      "name": "sketch-pixel-grid",
+      "title": "Pixel preview, grid and rounding",
+      "description": "Distinguish raster preview from the pixel grid and choose whole, half or quarter pixel snapping.",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Pixel Grid",
+        "Pixel Fitting",
+        "Round to Pixel",
+        "vector snapping"
+      ],
+      "sources": [
+        {
+          "title": "The Canvas",
+          "url": "https://www.sketch.com/docs/interface-and-settings/the-mac-app-interface/the-canvas/"
+        },
+        {
+          "title": "Vector editing",
+          "url": "https://www.sketch.com/docs/designing/vector-editing/"
+        },
+        {
+          "title": "Mac app shortcuts",
+          "url": "https://www.sketch.com/docs/shortcuts/mac/"
+        }
+      ],
+      "path": "skills/design/sketch/en/pixel-grid/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/en/pixel-grid/SKILL.md",
+      "webPath": "skills/design/sketch/en/pixel-grid/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/en/pixel-grid/",
+      "assets": [
+        "skills/design/sketch/en/pixel-grid/assets/pixel-grid.svg"
+      ],
+      "imageCount": 1,
+      "section": "canvas"
+    },
+    {
+      "id": "sketch/en/progressive-blur",
+      "slug": "progressive-blur",
+      "name": "sketch-progressive-blur",
+      "title": "Layer, background and progressive blur",
+      "description": "Choose the blurred surface and shape the falloff with linear or radial stops.",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Layer Blur",
+        "Background Blur",
+        "Progressive Blur",
+        "Saturation"
+      ],
+      "sources": [
+        {
+          "title": "Layer and Background Blur",
+          "url": "https://www.sketch.com/docs/components-and-styles/styling/effects/layer-and-background/"
+        },
+        {
+          "title": "Effects",
+          "url": "https://www.sketch.com/docs/components-and-styles/styling/effects/"
+        }
+      ],
+      "path": "skills/design/sketch/en/progressive-blur/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/en/progressive-blur/SKILL.md",
+      "webPath": "skills/design/sketch/en/progressive-blur/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/en/progressive-blur/",
+      "assets": [
+        "skills/design/sketch/en/progressive-blur/assets/progressive-blur.svg"
+      ],
+      "imageCount": 1,
+      "section": "appearance"
+    },
+    {
+      "id": "sketch/en/prototype-preview",
+      "slug": "prototype-preview",
+      "name": "sketch-prototype-preview",
+      "title": "Start Points and prototype preview",
+      "description": "Launch multiple flows, pin a preview while editing and share a browser player with optional hints.",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Start Point",
+        "Preview",
+        "Follow Selection",
+        "sharing"
+      ],
+      "sources": [
+        {
+          "title": "Using Start Points",
+          "url": "https://www.sketch.com/docs/prototyping/using-starting-points/"
+        },
+        {
+          "title": "Previewing prototypes",
+          "url": "https://www.sketch.com/docs/prototyping/previewing-prototypes/"
+        },
+        {
+          "title": "Sharing prototypes",
+          "url": "https://www.sketch.com/docs/prototyping/sharing-prototypes/"
+        }
+      ],
+      "path": "skills/design/sketch/en/prototype-preview/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/en/prototype-preview/SKILL.md",
+      "webPath": "skills/design/sketch/en/prototype-preview/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/en/prototype-preview/",
+      "assets": [
+        "skills/design/sketch/en/prototype-preview/assets/prototype-preview.svg"
+      ],
+      "imageCount": 1,
+      "section": "prototyping"
+    },
+    {
+      "id": "sketch/en/scale-outlines",
+      "slug": "scale-outlines",
+      "name": "sketch-scale-outlines",
+      "title": "Scale, resize and outline strokes",
+      "description": "Scale borders, corners and shadows with geometry or turn a stroke into an editable filled path.",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Scale",
+        "Outline Stroke",
+        "Convert to Outlines",
+        "radius",
+        "resize"
+      ],
+      "sources": [
+        {
+          "title": "Scaling layers",
+          "url": "https://www.sketch.com/docs/designing/layer-basics/scaling-layers/"
+        },
+        {
+          "title": "Vector editing",
+          "url": "https://www.sketch.com/docs/designing/vector-editing/"
+        },
+        {
+          "title": "Mac app shortcuts",
+          "url": "https://www.sketch.com/docs/shortcuts/mac/"
+        }
+      ],
+      "path": "skills/design/sketch/en/scale-outlines/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/en/scale-outlines/SKILL.md",
+      "webPath": "skills/design/sketch/en/scale-outlines/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/en/scale-outlines/",
+      "assets": [
+        "skills/design/sketch/en/scale-outlines/assets/scale-outlines.svg"
+      ],
+      "imageCount": 1,
+      "section": "vectors"
+    },
+    {
+      "id": "sketch/en/scroll-areas",
+      "slug": "scroll-areas",
+      "name": "sketch-scroll-areas",
+      "title": "Scroll areas and fixed elements",
+      "description": "Define viewport overflow, nest independent scroll directions and pin layers or Hotspots.",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Scroll Area",
+        "viewport",
+        "Fix position when scrolling",
+        "pins"
+      ],
+      "sources": [
+        {
+          "title": "Creating scrolling effects",
+          "url": "https://www.sketch.com/docs/prototyping/creating-scrolling-effects/"
+        },
+        {
+          "title": "Creating fixed elements",
+          "url": "https://www.sketch.com/docs/prototyping/creating-fixed-elements/"
+        },
+        {
+          "title": "Adding Links",
+          "url": "https://www.sketch.com/docs/prototyping/adding-links/"
+        }
+      ],
+      "path": "skills/design/sketch/en/scroll-areas/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/en/scroll-areas/SKILL.md",
+      "webPath": "skills/design/sketch/en/scroll-areas/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/en/scroll-areas/",
+      "assets": [
+        "skills/design/sketch/en/scroll-areas/assets/scroll-areas.svg"
+      ],
+      "imageCount": 1,
+      "section": "prototyping"
+    },
+    {
+      "id": "sketch/en/shadow-layers",
+      "slug": "shadow-layers",
+      "name": "sketch-shadow-layers",
+      "title": "Drop shadows, inner shadows and spread",
+      "description": "Separate offset, blur and spread and convert stacked shadows between inner and outer edges.",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Shadows",
+        "Inner Shadows",
+        "Blur",
+        "Spread"
+      ],
+      "sources": [
+        {
+          "title": "Shadows",
+          "url": "https://www.sketch.com/docs/components-and-styles/styling/shadows/"
+        },
+        {
+          "title": "Managing style properties",
+          "url": "https://www.sketch.com/docs/components-and-styles/styling/managing-style-properties/"
+        }
+      ],
+      "path": "skills/design/sketch/en/shadow-layers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/en/shadow-layers/SKILL.md",
+      "webPath": "skills/design/sketch/en/shadow-layers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/en/shadow-layers/",
+      "assets": [
+        "skills/design/sketch/en/shadow-layers/assets/shadow-layers.svg"
+      ],
+      "imageCount": 1,
+      "section": "appearance"
+    },
+    {
+      "id": "sketch/en/shared-styles",
+      "slug": "shared-styles",
+      "name": "sketch-shared-styles",
+      "title": "Text and Layer Style synchronization",
+      "description": "Publish local edits, discard overrides or keep a layer’s appearance while breaking its style link.",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Text Styles",
+        "Layer Styles",
+        "Update",
+        "Reset Overrides",
+        "Detach"
+      ],
+      "sources": [
+        {
+          "title": "Text Styles",
+          "url": "https://www.sketch.com/docs/components-and-styles/text-and-layer-styles/text-styles/"
+        },
+        {
+          "title": "Layer Styles",
+          "url": "https://www.sketch.com/docs/components-and-styles/text-and-layer-styles/layer-styles/"
+        }
+      ],
+      "path": "skills/design/sketch/en/shared-styles/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/en/shared-styles/SKILL.md",
+      "webPath": "skills/design/sketch/en/shared-styles/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/en/shared-styles/",
+      "assets": [
+        "skills/design/sketch/en/shared-styles/assets/shared-styles.svg"
+      ],
+      "imageCount": 1,
+      "section": "libraries"
+    },
+    {
+      "id": "sketch/en/slice-bounds",
+      "slug": "slice-bounds",
+      "name": "sketch-slice-bounds",
+      "title": "Slice bounds, trimming and isolation",
+      "description": "Export a fixed rectangle, exclude unrelated overlaps and preserve or trim transparent margins.",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Slice",
+        "Trim Transparent Pixels",
+        "Export Group Contents Only",
+        "Background Color"
+      ],
+      "sources": [
+        {
+          "title": "Importing & exporting",
+          "url": "https://www.sketch.com/docs/designing/importing-and-exporting/"
+        },
+        {
+          "title": "Mac app shortcuts",
+          "url": "https://www.sketch.com/docs/shortcuts/mac/"
+        },
+        {
+          "title": "Athens (2025.1)",
+          "url": "https://www.sketch.com/changelog/athens/"
+        }
+      ],
+      "path": "skills/design/sketch/en/slice-bounds/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/en/slice-bounds/SKILL.md",
+      "webPath": "skills/design/sketch/en/slice-bounds/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/en/slice-bounds/",
+      "assets": [
+        "skills/design/sketch/en/slice-bounds/assets/slice-bounds.svg"
+      ],
+      "imageCount": 1,
+      "section": "handoff"
+    },
+    {
+      "id": "sketch/en/smart-animate",
+      "slug": "smart-animate",
+      "name": "sketch-smart-animate",
+      "title": "Smart Animate and layer visibility",
+      "description": "Match layers across frames, diagnose dissolves and trigger local visibility changes.",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Smart Animate",
+        "Dissolve",
+        "Slide",
+        "Visibility",
+        "Hover"
+      ],
+      "sources": [
+        {
+          "title": "Adding animations",
+          "url": "https://www.sketch.com/docs/prototyping/animating/"
+        },
+        {
+          "title": "Customizing layer visibility",
+          "url": "https://www.sketch.com/docs/prototyping/customizing-layer-visibility/"
+        },
+        {
+          "title": "Previewing prototypes",
+          "url": "https://www.sketch.com/docs/prototyping/previewing-prototypes/"
+        }
+      ],
+      "path": "skills/design/sketch/en/smart-animate/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/en/smart-animate/SKILL.md",
+      "webPath": "skills/design/sketch/en/smart-animate/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/en/smart-animate/",
+      "assets": [
+        "skills/design/sketch/en/smart-animate/assets/smart-animate.svg"
+      ],
+      "imageCount": 1,
+      "section": "prototyping"
+    },
+    {
+      "id": "sketch/en/smart-distribute",
+      "slug": "smart-distribute",
+      "name": "sketch-smart-distribute",
+      "title": "Tidy spacing and Smart Distribute handles",
+      "description": "Regularize uneven selections, adjust gaps and swap grid positions without rebuilding rows.",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Smart Distribute",
+        "Tidy",
+        "Make Grid",
+        "reorder"
+      ],
+      "sources": [
+        {
+          "title": "Aligning layers",
+          "url": "https://www.sketch.com/docs/designing/layer-basics/aligning-layers/"
+        },
+        {
+          "title": "Mac app shortcuts",
+          "url": "https://www.sketch.com/docs/shortcuts/mac/"
+        }
+      ],
+      "path": "skills/design/sketch/en/smart-distribute/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/en/smart-distribute/SKILL.md",
+      "webPath": "skills/design/sketch/en/smart-distribute/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/en/smart-distribute/",
+      "assets": [
+        "skills/design/sketch/en/smart-distribute/assets/smart-distribute.svg"
+      ],
+      "imageCount": 1,
+      "section": "canvas"
+    },
+    {
+      "id": "sketch/en/smart-layout",
+      "slug": "smart-layout",
+      "name": "sketch-smart-layout",
+      "title": "Legacy Smart Layout in Symbols",
+      "description": "Set directional growth, preserve padding across overrides and repair stale instance sizes.",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Smart Layout",
+        "Symbols",
+        "overrides",
+        "minimum width"
+      ],
+      "sources": [
+        {
+          "title": "Smart Layout (Legacy)",
+          "url": "https://www.sketch.com/docs/designing/smart-layout/"
+        },
+        {
+          "title": "Components",
+          "url": "https://www.sketch.com/docs/components-and-styles/components/"
+        },
+        {
+          "title": "Athens (2025.1)",
+          "url": "https://www.sketch.com/changelog/athens/"
+        }
+      ],
+      "path": "skills/design/sketch/en/smart-layout/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/en/smart-layout/SKILL.md",
+      "webPath": "skills/design/sketch/en/smart-layout/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/en/smart-layout/",
+      "assets": [
+        "skills/design/sketch/en/smart-layout/assets/smart-layout.svg"
+      ],
+      "imageCount": 1,
+      "section": "layout"
+    },
+    {
+      "id": "sketch/en/stack-sizing",
+      "slug": "stack-sizing",
+      "name": "sketch-stack-sizing",
+      "title": "Stack sizing, wrap and minimums",
+      "description": "Allocate spare space with Fit, Fill, Fixed and Relative sizing and control when rows wrap.",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Hug",
+        "Fit",
+        "Fill",
+        "Fixed",
+        "Wrap",
+        "min size"
+      ],
+      "sources": [
+        {
+          "title": "Stack Layout",
+          "url": "https://www.sketch.com/docs/designing/stack-layout/"
+        },
+        {
+          "title": "Mac app shortcuts",
+          "url": "https://www.sketch.com/docs/shortcuts/mac/"
+        }
+      ],
+      "path": "skills/design/sketch/en/stack-sizing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/en/stack-sizing/SKILL.md",
+      "webPath": "skills/design/sketch/en/stack-sizing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/en/stack-sizing/",
+      "assets": [
+        "skills/design/sketch/en/stack-sizing/assets/stack-sizing.svg"
+      ],
+      "imageCount": 1,
+      "section": "layout"
+    },
+    {
+      "id": "sketch/en/stack-spacing",
+      "slug": "stack-spacing",
+      "name": "sketch-stack-spacing",
+      "title": "Stack direction, padding and spacing",
+      "description": "Control Stack Layout flow, overlap and automatic gaps with paired or independent padding.",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Stack Layout",
+        "padding",
+        "gap",
+        "Space Between"
+      ],
+      "sources": [
+        {
+          "title": "Stack Layout",
+          "url": "https://www.sketch.com/docs/designing/stack-layout/"
+        },
+        {
+          "title": "Mac app shortcuts",
+          "url": "https://www.sketch.com/docs/shortcuts/mac/"
+        }
+      ],
+      "path": "skills/design/sketch/en/stack-spacing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/en/stack-spacing/SKILL.md",
+      "webPath": "skills/design/sketch/en/stack-spacing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/en/stack-spacing/",
+      "assets": [
+        "skills/design/sketch/en/stack-spacing/assets/stack-spacing.svg"
+      ],
+      "imageCount": 1,
+      "section": "layout"
+    },
+    {
+      "id": "sketch/en/symbol-overrides",
+      "slug": "symbol-overrides",
+      "name": "sketch-symbol-overrides",
+      "title": "Instance overrides and source permissions",
+      "description": "Swap nested components, text, images and styles and limit which override fields appear.",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "overrides",
+        "Text Style",
+        "Layer Style",
+        "nested Symbol",
+        "Data"
+      ],
+      "sources": [
+        {
+          "title": "Overrides",
+          "url": "https://www.sketch.com/docs/components-and-styles/overrides/"
+        },
+        {
+          "title": "Components",
+          "url": "https://www.sketch.com/docs/components-and-styles/components/"
+        },
+        {
+          "title": "Data",
+          "url": "https://www.sketch.com/docs/designing/data/"
+        }
+      ],
+      "path": "skills/design/sketch/en/symbol-overrides/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/en/symbol-overrides/SKILL.md",
+      "webPath": "skills/design/sketch/en/symbol-overrides/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/en/symbol-overrides/",
+      "assets": [
+        "skills/design/sketch/en/symbol-overrides/assets/symbol-overrides.svg"
+      ],
+      "imageCount": 1,
+      "section": "components"
+    },
+    {
+      "id": "sketch/en/symbol-source",
+      "slug": "symbol-source",
+      "name": "sketch-symbol-source",
+      "title": "Symbol sources, instances and detach scope",
+      "description": "Edit one source, nest linked instances and choose which links survive detaching.",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Symbols",
+        "Master",
+        "Source",
+        "Instance",
+        "Detach from Symbol"
+      ],
+      "sources": [
+        {
+          "title": "Components",
+          "url": "https://www.sketch.com/docs/components-and-styles/components/"
+        },
+        {
+          "title": "Mac app shortcuts",
+          "url": "https://www.sketch.com/docs/shortcuts/mac/"
+        }
+      ],
+      "path": "skills/design/sketch/en/symbol-source/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/en/symbol-source/SKILL.md",
+      "webPath": "skills/design/sketch/en/symbol-source/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/en/symbol-source/",
+      "assets": [
+        "skills/design/sketch/en/symbol-source/assets/symbol-source.svg"
+      ],
+      "imageCount": 1,
+      "section": "components"
+    },
+    {
+      "id": "sketch/en/text-path",
+      "slug": "text-path",
+      "name": "sketch-text-path",
+      "title": "Text on Path and glyph outlines",
+      "description": "Snap live type to a shape, release it or edit individual letters as vectors.",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Text on Path",
+        "Convert to Outlines",
+        "glyphs"
+      ],
+      "sources": [
+        {
+          "title": "Text",
+          "url": "https://www.sketch.com/docs/designing/text/"
+        },
+        {
+          "title": "Vector editing",
+          "url": "https://www.sketch.com/docs/designing/vector-editing/"
+        },
+        {
+          "title": "Mac app shortcuts",
+          "url": "https://www.sketch.com/docs/shortcuts/mac/"
+        }
+      ],
+      "path": "skills/design/sketch/en/text-path/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/en/text-path/SKILL.md",
+      "webPath": "skills/design/sketch/en/text-path/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/en/text-path/",
+      "assets": [
+        "skills/design/sketch/en/text-path/assets/text-path.svg"
+      ],
+      "imageCount": 1,
+      "section": "appearance"
+    },
+    {
+      "id": "sketch/en/text-sizing",
+      "slug": "text-sizing",
+      "name": "sketch-text-sizing",
+      "title": "Text sizing, baselines and OpenType",
+      "description": "Map auto width and height to Fit or Fixed axes and control line metrics and font features.",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Auto Width",
+        "Auto Height",
+        "Fixed Size",
+        "OpenType",
+        "baseline"
+      ],
+      "sources": [
+        {
+          "title": "Text",
+          "url": "https://www.sketch.com/docs/designing/text/"
+        },
+        {
+          "title": "Mac app shortcuts",
+          "url": "https://www.sketch.com/docs/shortcuts/mac/"
+        }
+      ],
+      "path": "skills/design/sketch/en/text-sizing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/en/text-sizing/SKILL.md",
+      "webPath": "skills/design/sketch/en/text-sizing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/en/text-sizing/",
+      "assets": [
+        "skills/design/sketch/en/text-sizing/assets/text-sizing.svg"
+      ],
+      "imageCount": 1,
+      "section": "appearance"
+    },
+    {
+      "id": "sketch/en/transform-copies",
+      "slug": "transform-copies",
+      "name": "sketch-transform-copies",
+      "title": "Transform handles and Rotate Copies",
+      "description": "Skew paired corners, isolate one vertex and arrange editable copies around a movable pivot.",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Transform",
+        "skew",
+        "Rotate Copies",
+        "rotation"
+      ],
+      "sources": [
+        {
+          "title": "Editing shapes",
+          "url": "https://www.sketch.com/docs/designing/shapes/editing-shapes/"
+        },
+        {
+          "title": "Rotating Copies",
+          "url": "https://www.sketch.com/docs/designing/layer-basics/rotating-copies/"
+        },
+        {
+          "title": "Mac app shortcuts",
+          "url": "https://www.sketch.com/docs/shortcuts/mac/"
+        },
+        {
+          "title": "Athens (2025.1)",
+          "url": "https://www.sketch.com/changelog/athens/"
+        }
+      ],
+      "path": "skills/design/sketch/en/transform-copies/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/en/transform-copies/SKILL.md",
+      "webPath": "skills/design/sketch/en/transform-copies/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/en/transform-copies/",
+      "assets": [
+        "skills/design/sketch/en/transform-copies/assets/transform-copies.svg"
+      ],
+      "imageCount": 1,
+      "section": "vectors"
+    },
+    {
+      "id": "sketch/en/vector-points",
+      "slug": "vector-points",
+      "name": "sketch-vector-points",
+      "title": "Vector point types and corner radii",
+      "description": "Control Bézier handle symmetry, split tangents and round individual straight points.",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Mirrored",
+        "Asymmetric",
+        "Disconnected",
+        "Bézier",
+        "corner radius"
+      ],
+      "sources": [
+        {
+          "title": "Vector editing",
+          "url": "https://www.sketch.com/docs/designing/vector-editing/"
+        },
+        {
+          "title": "Editing shapes",
+          "url": "https://www.sketch.com/docs/designing/shapes/editing-shapes/"
+        },
+        {
+          "title": "Mac app shortcuts",
+          "url": "https://www.sketch.com/docs/shortcuts/mac/"
+        }
+      ],
+      "path": "skills/design/sketch/en/vector-points/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/en/vector-points/SKILL.md",
+      "webPath": "skills/design/sketch/en/vector-points/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/en/vector-points/",
+      "assets": [
+        "skills/design/sketch/en/vector-points/assets/vector-points.svg"
+      ],
+      "imageCount": 1,
+      "section": "vectors"
+    },
+    {
+      "id": "sketch/en/version-history",
+      "slug": "version-history",
+      "name": "sketch-version-history",
+      "title": "Version history and starred releases",
+      "description": "Create named checkpoints, retrieve earlier copies and control which versions reach viewers and libraries.",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Versions",
+        "starred version",
+        "history",
+        "download"
+      ],
+      "sources": [
+        {
+          "title": "Saving and managing documents",
+          "url": "https://www.sketch.com/docs/getting-started/saving-and-managing-documents/"
+        },
+        {
+          "title": "Creating starred versions",
+          "url": "https://www.sketch.com/docs/sharing-and-collaborating/sharing-and-viewing-documents/creating-starred-versions/"
+        },
+        {
+          "title": "Updating Library components",
+          "url": "https://www.sketch.com/docs/libraries/updating-library-components/"
+        }
+      ],
+      "path": "skills/design/sketch/en/version-history/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/en/version-history/SKILL.md",
+      "webPath": "skills/design/sketch/en/version-history/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/en/version-history/",
+      "assets": [
+        "skills/design/sketch/en/version-history/assets/version-history.svg"
+      ],
+      "imageCount": 1,
+      "section": "handoff"
+    },
+    {
+      "id": "sketch/en/workspace-sharing",
+      "slug": "workspace-sharing",
+      "name": "sketch-workspace-sharing",
+      "title": "Workspace links and handoff access",
+      "description": "Link to a document, frame or exact canvas position and scope browser review and downloads.",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Workspace",
+        "Share",
+        "permissions",
+        "Copy Link"
+      ],
+      "sources": [
+        {
+          "title": "Sharing a document via link or email",
+          "url": "https://www.sketch.com/docs/sharing-and-collaborating/sharing-and-viewing-documents/sharing-a-document/"
+        },
+        {
+          "title": "Managing share settings",
+          "url": "https://www.sketch.com/docs/sharing-and-collaborating/sharing-and-viewing-documents/managing-share-settings/"
+        },
+        {
+          "title": "Export",
+          "url": "https://www.sketch.com/docs/developer-handoff/export/"
+        }
+      ],
+      "path": "skills/design/sketch/en/workspace-sharing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/en/workspace-sharing/SKILL.md",
+      "webPath": "skills/design/sketch/en/workspace-sharing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/en/workspace-sharing/",
+      "assets": [
+        "skills/design/sketch/en/workspace-sharing/assets/workspace-sharing.svg"
+      ],
+      "imageCount": 1,
+      "section": "handoff"
+    },
+    {
+      "id": "sketch/zh-CN/assets-view",
+      "slug": "assets-view",
+      "name": "sketch-assets-view",
+      "title": "资源视图与组件分组",
+      "description": "在画布源组件与原组件视图间跳转，按类型筛选并整理可复用资源。",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "组件视图",
+        "资源",
+        "分组",
+        "模板"
+      ],
+      "sources": [
+        {
+          "title": "The assets view",
+          "url": "https://www.sketch.com/docs/interface-and-settings/the-mac-app-interface/the-assets-view/"
+        },
+        {
+          "title": "Components",
+          "url": "https://www.sketch.com/docs/components-and-styles/components/"
+        },
+        {
+          "title": "Mac app shortcuts",
+          "url": "https://www.sketch.com/docs/shortcuts/mac/"
+        }
+      ],
+      "path": "skills/design/sketch/zh-CN/assets-view/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/zh-CN/assets-view/SKILL.md",
+      "webPath": "skills/design/sketch/zh-CN/assets-view/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/zh-CN/assets-view/",
+      "assets": [
+        "skills/design/sketch/zh-CN/assets-view/assets/assets-view.svg"
+      ],
+      "imageCount": 1,
+      "section": "libraries"
+    },
+    {
+      "id": "sketch/zh-CN/boolean-shapes",
+      "slug": "boolean-shapes",
+      "name": "sketch-boolean-shapes",
+      "title": "可编辑布尔运算与路径拼合",
+      "description": "按重叠区域选择运算，调整子形状层序，再将组合结果固化为路径。",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "并集",
+        "相减",
+        "交集",
+        "差集",
+        "拼合"
+      ],
+      "sources": [
+        {
+          "title": "Boolean operations",
+          "url": "https://www.sketch.com/docs/designing/shapes/boolean-operations/"
+        },
+        {
+          "title": "Editing shapes",
+          "url": "https://www.sketch.com/docs/designing/shapes/editing-shapes/"
+        },
+        {
+          "title": "Mac app shortcuts",
+          "url": "https://www.sketch.com/docs/shortcuts/mac/"
+        }
+      ],
+      "path": "skills/design/sketch/zh-CN/boolean-shapes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/zh-CN/boolean-shapes/SKILL.md",
+      "webPath": "skills/design/sketch/zh-CN/boolean-shapes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/zh-CN/boolean-shapes/",
+      "assets": [
+        "skills/design/sketch/zh-CN/boolean-shapes/assets/boolean-shapes.svg"
+      ],
+      "imageCount": 1,
+      "section": "vectors"
+    },
+    {
+      "id": "sketch/zh-CN/border-settings",
+      "slug": "border-settings",
+      "name": "sketch-border-settings",
+      "title": "描边位置、虚线与箭头",
+      "description": "控制描边占位、单边线、转角连接及线段端点方向。",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "描边",
+        "虚线",
+        "间隔",
+        "箭头",
+        "端帽"
+      ],
+      "sources": [
+        {
+          "title": "Borders",
+          "url": "https://www.sketch.com/docs/components-and-styles/styling/borders/"
+        },
+        {
+          "title": "Vector editing",
+          "url": "https://www.sketch.com/docs/designing/vector-editing/"
+        }
+      ],
+      "path": "skills/design/sketch/zh-CN/border-settings/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/zh-CN/border-settings/SKILL.md",
+      "webPath": "skills/design/sketch/zh-CN/border-settings/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/zh-CN/border-settings/",
+      "assets": [
+        "skills/design/sketch/zh-CN/border-settings/assets/border-settings.svg"
+      ],
+      "imageCount": 1,
+      "section": "appearance"
+    },
+    {
+      "id": "sketch/zh-CN/color-tints",
+      "slug": "color-tints",
+      "name": "sketch-color-tints",
+      "title": "颜色变量、预设与着色",
+      "description": "关联色样，替换颜色时保留透明度，用纯色 Tint 统一嵌套组件配色。",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "颜色变量",
+        "全局色样",
+        "文档预设",
+        "着色"
+      ],
+      "sources": [
+        {
+          "title": "Color Variables",
+          "url": "https://www.sketch.com/docs/components-and-styles/color-variables/"
+        },
+        {
+          "title": "The Color Panel",
+          "url": "https://www.sketch.com/docs/components-and-styles/styling/the-color-panel/"
+        },
+        {
+          "title": "Tints",
+          "url": "https://www.sketch.com/docs/components-and-styles/styling/tints/"
+        }
+      ],
+      "path": "skills/design/sketch/zh-CN/color-tints/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/zh-CN/color-tints/SKILL.md",
+      "webPath": "skills/design/sketch/zh-CN/color-tints/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/zh-CN/color-tints/",
+      "assets": [
+        "skills/design/sketch/zh-CN/color-tints/assets/color-tints.svg"
+      ],
+      "imageCount": 1,
+      "section": "libraries"
+    },
+    {
+      "id": "sketch/zh-CN/command-plugins",
+      "slug": "command-plugins",
+      "name": "sketch-command-plugins",
+      "title": "命令栏与插件管理",
+      "description": "搜索命令、自定义唤起键、更新插件并通过安全模式排查异常。",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "命令栏",
+        "插件",
+        "安全模式",
+        "快捷键"
+      ],
+      "sources": [
+        {
+          "title": "The Command Bar",
+          "url": "https://www.sketch.com/docs/interface-and-settings/the-mac-app-interface/the-command-bar/"
+        },
+        {
+          "title": "Managing plugins",
+          "url": "https://www.sketch.com/docs/interface-and-settings/plugins/"
+        },
+        {
+          "title": "Disabling and uninstalling Plugins",
+          "url": "https://www.sketch.com/docs/interface-and-settings/mac-app-settings/plugins/"
+        },
+        {
+          "title": "Mac app shortcuts",
+          "url": "https://www.sketch.com/docs/shortcuts/mac/"
+        }
+      ],
+      "path": "skills/design/sketch/zh-CN/command-plugins/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/zh-CN/command-plugins/SKILL.md",
+      "webPath": "skills/design/sketch/zh-CN/command-plugins/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/zh-CN/command-plugins/",
+      "assets": [
+        "skills/design/sketch/zh-CN/command-plugins/assets/command-plugins.svg"
+      ],
+      "imageCount": 1,
+      "section": "canvas"
+    },
+    {
+      "id": "sketch/zh-CN/comment-threads",
+      "slug": "comment-threads",
+      "name": "sketch-comment-threads",
+      "title": "评论标记与已解决讨论",
+      "description": "将反馈定位到框架，在 Mac 和网页中返回讨论并重新打开已解决评论。",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "评论",
+        "定位点",
+        "解决",
+        "讨论串"
+      ],
+      "sources": [
+        {
+          "title": "Commenting in documents",
+          "url": "https://www.sketch.com/docs/sharing-and-collaborating/commenting/"
+        },
+        {
+          "title": "Mac app shortcuts",
+          "url": "https://www.sketch.com/docs/shortcuts/mac/"
+        },
+        {
+          "title": "Web app shortcuts",
+          "url": "https://www.sketch.com/docs/shortcuts/web/"
+        }
+      ],
+      "path": "skills/design/sketch/zh-CN/comment-threads/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/zh-CN/comment-threads/SKILL.md",
+      "webPath": "skills/design/sketch/zh-CN/comment-threads/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/zh-CN/comment-threads/",
+      "assets": [
+        "skills/design/sketch/zh-CN/comment-threads/assets/comment-threads.svg"
+      ],
+      "imageCount": 1,
+      "section": "handoff"
+    },
+    {
+      "id": "sketch/zh-CN/component-variants",
+      "slug": "component-variants",
+      "name": "sketch-component-variants",
+      "title": "变体属性与冲突处理",
+      "description": "合并现有源组件并保留实例关联，定位重复的属性组合。",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "变体",
+        "属性",
+        "冲突",
+        "匹配图层"
+      ],
+      "sources": [
+        {
+          "title": "Variants",
+          "url": "https://www.sketch.com/docs/components-and-styles/variants/"
+        },
+        {
+          "title": "Components",
+          "url": "https://www.sketch.com/docs/components-and-styles/components/"
+        },
+        {
+          "title": "Ghent (2026.4)",
+          "url": "https://www.sketch.com/changelog/ghent/"
+        }
+      ],
+      "path": "skills/design/sketch/zh-CN/component-variants/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/zh-CN/component-variants/SKILL.md",
+      "webPath": "skills/design/sketch/zh-CN/component-variants/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/zh-CN/component-variants/",
+      "assets": [
+        "skills/design/sketch/zh-CN/component-variants/assets/component-variants.svg"
+      ],
+      "imageCount": 1,
+      "section": "components"
+    },
+    {
+      "id": "sketch/zh-CN/data-refresh",
+      "slug": "data-refresh",
+      "name": "sketch-data-refresh",
+      "title": "数据源、随机顺序与刷新",
+      "description": "用内置或本地数据填充文字和图片，单独刷新实例覆盖项。",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "数据",
+        "刷新数据",
+        "随机",
+        "图片",
+        "文本文件"
+      ],
+      "sources": [
+        {
+          "title": "Data",
+          "url": "https://www.sketch.com/docs/designing/data/"
+        },
+        {
+          "title": "Adding and removing Sketch Data sources",
+          "url": "https://www.sketch.com/docs/interface-and-settings/mac-app-settings/data/"
+        },
+        {
+          "title": "Mac app shortcuts",
+          "url": "https://www.sketch.com/docs/shortcuts/mac/"
+        }
+      ],
+      "path": "skills/design/sketch/zh-CN/data-refresh/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/zh-CN/data-refresh/SKILL.md",
+      "webPath": "skills/design/sketch/zh-CN/data-refresh/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/zh-CN/data-refresh/",
+      "assets": [
+        "skills/design/sketch/zh-CN/data-refresh/assets/data-refresh.svg"
+      ],
+      "imageCount": 1,
+      "section": "components"
+    },
+    {
+      "id": "sketch/zh-CN/export-presets",
+      "slug": "export-presets",
+      "name": "sketch-export-presets",
+      "title": "导出预设、倍率与文件名",
+      "description": "混合使用倍率和目标尺寸导出，通过前后缀与预设组复用命名规则。",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "导出预设",
+        "倍率",
+        "前缀",
+        "后缀",
+        "矢量格式"
+      ],
+      "sources": [
+        {
+          "title": "Importing & exporting",
+          "url": "https://www.sketch.com/docs/designing/importing-and-exporting/"
+        },
+        {
+          "title": "Presets",
+          "url": "https://www.sketch.com/docs/interface-and-settings/mac-app-settings/presets/"
+        },
+        {
+          "title": "Mac app shortcuts",
+          "url": "https://www.sketch.com/docs/shortcuts/mac/"
+        }
+      ],
+      "path": "skills/design/sketch/zh-CN/export-presets/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/zh-CN/export-presets/SKILL.md",
+      "webPath": "skills/design/sketch/zh-CN/export-presets/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/zh-CN/export-presets/",
+      "assets": [
+        "skills/design/sketch/zh-CN/export-presets/assets/export-presets.svg"
+      ],
+      "imageCount": 1,
+      "section": "handoff"
+    },
+    {
+      "id": "sketch/zh-CN/fill-stack",
+      "slug": "fill-stack",
+      "name": "sketch-fill-stack",
+      "title": "多重填充与渐变色标",
+      "description": "在图片填充上叠加半透明渐变，用键盘精确定位色标。",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "填充",
+        "渐变",
+        "图片填充",
+        "不透明度"
+      ],
+      "sources": [
+        {
+          "title": "Fills",
+          "url": "https://www.sketch.com/docs/components-and-styles/styling/fills/"
+        },
+        {
+          "title": "Gradients",
+          "url": "https://www.sketch.com/docs/components-and-styles/styling/gradients/"
+        },
+        {
+          "title": "Managing style properties",
+          "url": "https://www.sketch.com/docs/components-and-styles/styling/managing-style-properties/"
+        }
+      ],
+      "path": "skills/design/sketch/zh-CN/fill-stack/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/zh-CN/fill-stack/SKILL.md",
+      "webPath": "skills/design/sketch/zh-CN/fill-stack/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/zh-CN/fill-stack/",
+      "assets": [
+        "skills/design/sketch/zh-CN/fill-stack/assets/fill-stack.svg"
+      ],
+      "imageCount": 1,
+      "section": "appearance"
+    },
+    {
+      "id": "sketch/zh-CN/frame-pins",
+      "slug": "frame-pins",
+      "name": "sketch-frame-pins",
+      "title": "边缘固定与相对尺寸",
+      "description": "设置子层锚边和自动固定，分别控制位置与宽高变化。",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "固定边",
+        "自动固定",
+        "固定尺寸",
+        "相对尺寸"
+      ],
+      "sources": [
+        {
+          "title": "Frames",
+          "url": "https://www.sketch.com/docs/designing/frames/"
+        },
+        {
+          "title": "Mac app shortcuts",
+          "url": "https://www.sketch.com/docs/shortcuts/mac/"
+        }
+      ],
+      "path": "skills/design/sketch/zh-CN/frame-pins/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/zh-CN/frame-pins/SKILL.md",
+      "webPath": "skills/design/sketch/zh-CN/frame-pins/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/zh-CN/frame-pins/",
+      "assets": [
+        "skills/design/sketch/zh-CN/frame-pins/assets/frame-pins.svg"
+      ],
+      "imageCount": 1,
+      "section": "layout"
+    },
+    {
+      "id": "sketch/zh-CN/frames-artboards",
+      "slug": "frames-artboards",
+      "name": "sketch-frames-artboards",
+      "title": "框架、旧版画板与裁切",
+      "description": "区分绘制和包裹生成的框架，控制溢出并独立调整可视区域。",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "框架",
+        "画板",
+        "裁切内容",
+        "适应内容"
+      ],
+      "sources": [
+        {
+          "title": "Frames",
+          "url": "https://www.sketch.com/docs/designing/frames/"
+        },
+        {
+          "title": "Mac app shortcuts",
+          "url": "https://www.sketch.com/docs/shortcuts/mac/"
+        },
+        {
+          "title": "Athens (2025.1)",
+          "url": "https://www.sketch.com/changelog/athens/"
+        }
+      ],
+      "path": "skills/design/sketch/zh-CN/frames-artboards/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/zh-CN/frames-artboards/SKILL.md",
+      "webPath": "skills/design/sketch/zh-CN/frames-artboards/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/zh-CN/frames-artboards/",
+      "assets": [
+        "skills/design/sketch/zh-CN/frames-artboards/assets/frames-artboards.svg"
+      ],
+      "imageCount": 1,
+      "section": "layout"
+    },
+    {
+      "id": "sketch/zh-CN/glass-effect",
+      "slug": "glass-effect",
+      "name": "sketch-glass-effect",
+      "title": "玻璃效果的折射与表面控制",
+      "description": "分别调整玻璃效果的模糊、扭曲、边缘厚度、色散和亮度。",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "玻璃",
+        "扭曲",
+        "深度",
+        "色散"
+      ],
+      "sources": [
+        {
+          "title": "Glass",
+          "url": "https://www.sketch.com/docs/components-and-styles/styling/effects/glass/"
+        },
+        {
+          "title": "Layer and Background Blur",
+          "url": "https://www.sketch.com/docs/components-and-styles/styling/effects/layer-and-background/"
+        }
+      ],
+      "path": "skills/design/sketch/zh-CN/glass-effect/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/zh-CN/glass-effect/SKILL.md",
+      "webPath": "skills/design/sketch/zh-CN/glass-effect/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/zh-CN/glass-effect/",
+      "assets": [
+        "skills/design/sketch/zh-CN/glass-effect/assets/glass-effect.svg"
+      ],
+      "imageCount": 1,
+      "section": "appearance"
+    },
+    {
+      "id": "sketch/zh-CN/grid-layout",
+      "slug": "grid-layout",
+      "name": "sketch-grid-layout",
+      "title": "方格网与分栏布局",
+      "description": "设置网格间距，计算跨栏宽度，在顶层框架上切换吸附基准。",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "网格",
+        "布局设置",
+        "栏间距",
+        "吸附"
+      ],
+      "sources": [
+        {
+          "title": "The Canvas",
+          "url": "https://www.sketch.com/docs/interface-and-settings/the-mac-app-interface/the-canvas/"
+        },
+        {
+          "title": "Mac app shortcuts",
+          "url": "https://www.sketch.com/docs/shortcuts/mac/"
+        }
+      ],
+      "path": "skills/design/sketch/zh-CN/grid-layout/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/zh-CN/grid-layout/SKILL.md",
+      "webPath": "skills/design/sketch/zh-CN/grid-layout/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/zh-CN/grid-layout/",
+      "assets": [
+        "skills/design/sketch/zh-CN/grid-layout/assets/grid-layout.svg"
+      ],
+      "imageCount": 1,
+      "section": "canvas"
+    },
+    {
+      "id": "sketch/zh-CN/inspect-assets",
+      "slug": "inspect-assets",
+      "name": "sketch-inspect-assets",
+      "title": "网页检查、资源与设计令牌",
+      "description": "在浏览器测量嵌套层、复制 CSS，下载单项资源、ZIP 包或设计令牌。",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "检查模式",
+        "开发交付",
+        "CSS",
+        "JSON",
+        "设计令牌"
+      ],
+      "sources": [
+        {
+          "title": "Inspect",
+          "url": "https://www.sketch.com/docs/developer-handoff/inspect/"
+        },
+        {
+          "title": "Export",
+          "url": "https://www.sketch.com/docs/developer-handoff/export/"
+        },
+        {
+          "title": "Web app shortcuts",
+          "url": "https://www.sketch.com/docs/shortcuts/web/"
+        }
+      ],
+      "path": "skills/design/sketch/zh-CN/inspect-assets/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/zh-CN/inspect-assets/SKILL.md",
+      "webPath": "skills/design/sketch/zh-CN/inspect-assets/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/zh-CN/inspect-assets/",
+      "assets": [
+        "skills/design/sketch/zh-CN/inspect-assets/assets/inspect-assets.svg"
+      ],
+      "imageCount": 1,
+      "section": "handoff"
+    },
+    {
+      "id": "sketch/zh-CN/library-scope",
+      "slug": "library-scope",
+      "name": "sketch-library-scope",
+      "title": "本地库、工作区库与文档库",
+      "description": "全局或按文档启用共享资源，区分修改库源与解除关联。",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "组件库",
+        "工作区",
+        "文档库",
+        "解除关联"
+      ],
+      "sources": [
+        {
+          "title": "Creating and Adding Libraries",
+          "url": "https://www.sketch.com/docs/libraries/creating-and-adding-libraries/"
+        },
+        {
+          "title": "Document Libraries",
+          "url": "https://www.sketch.com/docs/interface-and-settings/document-settings/document-libraries/"
+        },
+        {
+          "title": "Library components",
+          "url": "https://www.sketch.com/docs/libraries/library-components/"
+        }
+      ],
+      "path": "skills/design/sketch/zh-CN/library-scope/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/zh-CN/library-scope/SKILL.md",
+      "webPath": "skills/design/sketch/zh-CN/library-scope/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/zh-CN/library-scope/",
+      "assets": [
+        "skills/design/sketch/zh-CN/library-scope/assets/library-scope.svg"
+      ],
+      "imageCount": 1,
+      "section": "libraries"
+    },
+    {
+      "id": "sketch/zh-CN/library-updates",
+      "slug": "library-updates",
+      "name": "sketch-library-updates",
+      "title": "按需更新与替换库组件",
+      "description": "逐项审阅变更，暂缓部分更新，并在库之间替换同名同路径资源。",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "组件更新",
+        "替换库",
+        "切换组件",
+        "星标版本"
+      ],
+      "sources": [
+        {
+          "title": "Updating Library components",
+          "url": "https://www.sketch.com/docs/libraries/updating-library-components/"
+        },
+        {
+          "title": "Renaming and replacing Libraries",
+          "url": "https://www.sketch.com/docs/libraries/renaming-and-replacing-libraries/"
+        },
+        {
+          "title": "Replacing components",
+          "url": "https://www.sketch.com/docs/components-and-styles/replacing/"
+        }
+      ],
+      "path": "skills/design/sketch/zh-CN/library-updates/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/zh-CN/library-updates/SKILL.md",
+      "webPath": "skills/design/sketch/zh-CN/library-updates/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/zh-CN/library-updates/",
+      "assets": [
+        "skills/design/sketch/zh-CN/library-updates/assets/library-updates.svg"
+      ],
+      "imageCount": 1,
+      "section": "libraries"
+    },
+    {
+      "id": "sketch/zh-CN/linked-json",
+      "slug": "linked-json",
+      "name": "sketch-linked-json",
+      "title": "关联 JSON 与嵌套图层命名",
+      "description": "将整条记录映射到组或实例，让关联的文字与图片同步刷新。",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "关联数据",
+        "JSON",
+        "图层命名",
+        "数据源"
+      ],
+      "sources": [
+        {
+          "title": "Data",
+          "url": "https://www.sketch.com/docs/designing/data/"
+        },
+        {
+          "title": "Adding and removing Sketch Data sources",
+          "url": "https://www.sketch.com/docs/interface-and-settings/mac-app-settings/data/"
+        },
+        {
+          "title": "Aligning layers",
+          "url": "https://www.sketch.com/docs/designing/layer-basics/aligning-layers/"
+        }
+      ],
+      "path": "skills/design/sketch/zh-CN/linked-json/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/zh-CN/linked-json/SKILL.md",
+      "webPath": "skills/design/sketch/zh-CN/linked-json/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/zh-CN/linked-json/",
+      "assets": [
+        "skills/design/sketch/zh-CN/linked-json/assets/linked-json.svg"
+      ],
+      "imageCount": 1,
+      "section": "components"
+    },
+    {
+      "id": "sketch/zh-CN/links-hotspots",
+      "slug": "links-hotspots",
+      "name": "sketch-links-hotspots",
+      "title": "链接、热区与返回导航",
+      "description": "选择可见触发层或隐形热区，区分历史返回与画布顺序。",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "链接",
+        "热区",
+        "上一帧",
+        "返回",
+        "目标画板"
+      ],
+      "sources": [
+        {
+          "title": "Adding Links",
+          "url": "https://www.sketch.com/docs/prototyping/adding-links/"
+        },
+        {
+          "title": "Adding Hotspots",
+          "url": "https://www.sketch.com/docs/prototyping/adding-hotspots/"
+        },
+        {
+          "title": "Mac app shortcuts",
+          "url": "https://www.sketch.com/docs/shortcuts/mac/"
+        }
+      ],
+      "path": "skills/design/sketch/zh-CN/links-hotspots/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/zh-CN/links-hotspots/SKILL.md",
+      "webPath": "skills/design/sketch/zh-CN/links-hotspots/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/zh-CN/links-hotspots/",
+      "assets": [
+        "skills/design/sketch/zh-CN/links-hotspots/assets/links-hotspots.svg"
+      ],
+      "imageCount": 1,
+      "section": "prototyping"
+    },
+    {
+      "id": "sketch/zh-CN/mask-modes",
+      "slug": "mask-modes",
+      "name": "sketch-mask-modes",
+      "title": "轮廓蒙版与透明度蒙版",
+      "description": "控制硬边裁切、渐隐范围及同级图层是否受蒙版影响。",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "轮廓蒙版",
+        "透明度蒙版",
+        "忽略下方蒙版",
+        "渐变"
+      ],
+      "sources": [
+        {
+          "title": "Masking shapes",
+          "url": "https://www.sketch.com/docs/designing/shapes/masking-shapes/"
+        },
+        {
+          "title": "Gradients",
+          "url": "https://www.sketch.com/docs/components-and-styles/styling/gradients/"
+        }
+      ],
+      "path": "skills/design/sketch/zh-CN/mask-modes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/zh-CN/mask-modes/SKILL.md",
+      "webPath": "skills/design/sketch/zh-CN/mask-modes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/zh-CN/mask-modes/",
+      "assets": [
+        "skills/design/sketch/zh-CN/mask-modes/assets/mask-modes.svg"
+      ],
+      "imageCount": 1,
+      "section": "vectors"
+    },
+    {
+      "id": "sketch/zh-CN/measure-guides",
+      "slug": "measure-guides",
+      "name": "sketch-measure-guides",
+      "title": "标尺参考线与间距测量",
+      "description": "以最近的框架为基准测量图层间距和文字基线，按方向清除参考线。",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "标尺",
+        "参考线",
+        "测距",
+        "基线"
+      ],
+      "sources": [
+        {
+          "title": "The Canvas",
+          "url": "https://www.sketch.com/docs/interface-and-settings/the-mac-app-interface/the-canvas/"
+        },
+        {
+          "title": "Frames",
+          "url": "https://www.sketch.com/docs/designing/frames/"
+        },
+        {
+          "title": "Mac app shortcuts",
+          "url": "https://www.sketch.com/docs/shortcuts/mac/"
+        }
+      ],
+      "path": "skills/design/sketch/zh-CN/measure-guides/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/zh-CN/measure-guides/SKILL.md",
+      "webPath": "skills/design/sketch/zh-CN/measure-guides/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/zh-CN/measure-guides/",
+      "assets": [
+        "skills/design/sketch/zh-CN/measure-guides/assets/measure-guides.svg"
+      ],
+      "imageCount": 1,
+      "section": "canvas"
+    },
+    {
+      "id": "sketch/zh-CN/overlay-options",
+      "slug": "overlay-options",
+      "name": "sketch-overlay-options",
+      "title": "浮层锚点、触发与关闭",
+      "description": "让浮层相对屏幕或触发层定位，控制外部点击与多层叠放。",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "浮层",
+        "背景遮罩",
+        "原点",
+        "偏移",
+        "触发器"
+      ],
+      "sources": [
+        {
+          "title": "Using Overlays",
+          "url": "https://www.sketch.com/docs/prototyping/overlays/"
+        },
+        {
+          "title": "Adding Links",
+          "url": "https://www.sketch.com/docs/prototyping/adding-links/"
+        }
+      ],
+      "path": "skills/design/sketch/zh-CN/overlay-options/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/zh-CN/overlay-options/SKILL.md",
+      "webPath": "skills/design/sketch/zh-CN/overlay-options/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/zh-CN/overlay-options/",
+      "assets": [
+        "skills/design/sketch/zh-CN/overlay-options/assets/overlay-options.svg"
+      ],
+      "imageCount": 1,
+      "section": "prototyping"
+    },
+    {
+      "id": "sketch/zh-CN/path-surgery",
+      "slug": "path-surgery",
+      "name": "sketch-path-surgery",
+      "title": "开放路径、剪刀与连接",
+      "description": "移除指定线段，重连端点并反转路径箭头方向。",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "剪刀",
+        "打开路径",
+        "闭合路径",
+        "连接",
+        "反转方向"
+      ],
+      "sources": [
+        {
+          "title": "Vector editing",
+          "url": "https://www.sketch.com/docs/designing/vector-editing/"
+        },
+        {
+          "title": "Editing shapes",
+          "url": "https://www.sketch.com/docs/designing/shapes/editing-shapes/"
+        }
+      ],
+      "path": "skills/design/sketch/zh-CN/path-surgery/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/zh-CN/path-surgery/SKILL.md",
+      "webPath": "skills/design/sketch/zh-CN/path-surgery/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/zh-CN/path-surgery/",
+      "assets": [
+        "skills/design/sketch/zh-CN/path-surgery/assets/path-surgery.svg"
+      ],
+      "imageCount": 1,
+      "section": "vectors"
+    },
+    {
+      "id": "sketch/zh-CN/pixel-grid",
+      "slug": "pixel-grid",
+      "name": "sketch-pixel-grid",
+      "title": "像素预览、网格与取整",
+      "description": "区分栅格预览与像素网格，为锚点选择整像素、半像素或四分之一像素吸附。",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "像素网格",
+        "像素对齐",
+        "取整",
+        "锚点吸附"
+      ],
+      "sources": [
+        {
+          "title": "The Canvas",
+          "url": "https://www.sketch.com/docs/interface-and-settings/the-mac-app-interface/the-canvas/"
+        },
+        {
+          "title": "Vector editing",
+          "url": "https://www.sketch.com/docs/designing/vector-editing/"
+        },
+        {
+          "title": "Mac app shortcuts",
+          "url": "https://www.sketch.com/docs/shortcuts/mac/"
+        }
+      ],
+      "path": "skills/design/sketch/zh-CN/pixel-grid/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/zh-CN/pixel-grid/SKILL.md",
+      "webPath": "skills/design/sketch/zh-CN/pixel-grid/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/zh-CN/pixel-grid/",
+      "assets": [
+        "skills/design/sketch/zh-CN/pixel-grid/assets/pixel-grid.svg"
+      ],
+      "imageCount": 1,
+      "section": "canvas"
+    },
+    {
+      "id": "sketch/zh-CN/progressive-blur",
+      "slug": "progressive-blur",
+      "name": "sketch-progressive-blur",
+      "title": "图层模糊、背景模糊与渐进模糊",
+      "description": "选择被模糊的对象，使用线性或径向控制点调整模糊变化范围。",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "图层模糊",
+        "背景模糊",
+        "渐进模糊",
+        "饱和度"
+      ],
+      "sources": [
+        {
+          "title": "Layer and Background Blur",
+          "url": "https://www.sketch.com/docs/components-and-styles/styling/effects/layer-and-background/"
+        },
+        {
+          "title": "Effects",
+          "url": "https://www.sketch.com/docs/components-and-styles/styling/effects/"
+        }
+      ],
+      "path": "skills/design/sketch/zh-CN/progressive-blur/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/zh-CN/progressive-blur/SKILL.md",
+      "webPath": "skills/design/sketch/zh-CN/progressive-blur/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/zh-CN/progressive-blur/",
+      "assets": [
+        "skills/design/sketch/zh-CN/progressive-blur/assets/progressive-blur.svg"
+      ],
+      "imageCount": 1,
+      "section": "appearance"
+    },
+    {
+      "id": "sketch/zh-CN/prototype-preview",
+      "slug": "prototype-preview",
+      "name": "sketch-prototype-preview",
+      "title": "原型起点与预览",
+      "description": "设置多条流程起点，编辑时锁定预览，并控制网页播放提示。",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "原型起点",
+        "预览",
+        "跟随选择",
+        "分享"
+      ],
+      "sources": [
+        {
+          "title": "Using Start Points",
+          "url": "https://www.sketch.com/docs/prototyping/using-starting-points/"
+        },
+        {
+          "title": "Previewing prototypes",
+          "url": "https://www.sketch.com/docs/prototyping/previewing-prototypes/"
+        },
+        {
+          "title": "Sharing prototypes",
+          "url": "https://www.sketch.com/docs/prototyping/sharing-prototypes/"
+        }
+      ],
+      "path": "skills/design/sketch/zh-CN/prototype-preview/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/zh-CN/prototype-preview/SKILL.md",
+      "webPath": "skills/design/sketch/zh-CN/prototype-preview/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/zh-CN/prototype-preview/",
+      "assets": [
+        "skills/design/sketch/zh-CN/prototype-preview/assets/prototype-preview.svg"
+      ],
+      "imageCount": 1,
+      "section": "prototyping"
+    },
+    {
+      "id": "sketch/zh-CN/scale-outlines",
+      "slug": "scale-outlines",
+      "name": "sketch-scale-outlines",
+      "title": "等比缩放、改尺寸与描边转轮廓",
+      "description": "让描边、圆角和阴影随几何尺寸等比变化，或把描边转成可编辑的填充路径。",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "缩放",
+        "描边轮廓",
+        "转轮廓",
+        "圆角",
+        "调整尺寸"
+      ],
+      "sources": [
+        {
+          "title": "Scaling layers",
+          "url": "https://www.sketch.com/docs/designing/layer-basics/scaling-layers/"
+        },
+        {
+          "title": "Vector editing",
+          "url": "https://www.sketch.com/docs/designing/vector-editing/"
+        },
+        {
+          "title": "Mac app shortcuts",
+          "url": "https://www.sketch.com/docs/shortcuts/mac/"
+        }
+      ],
+      "path": "skills/design/sketch/zh-CN/scale-outlines/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/zh-CN/scale-outlines/SKILL.md",
+      "webPath": "skills/design/sketch/zh-CN/scale-outlines/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/zh-CN/scale-outlines/",
+      "assets": [
+        "skills/design/sketch/zh-CN/scale-outlines/assets/scale-outlines.svg"
+      ],
+      "imageCount": 1,
+      "section": "vectors"
+    },
+    {
+      "id": "sketch/zh-CN/scroll-areas",
+      "slug": "scroll-areas",
+      "name": "sketch-scroll-areas",
+      "title": "滚动区域与固定元素",
+      "description": "设定视口溢出范围，嵌套不同滚动方向并固定图层或热区。",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "滚动区域",
+        "视口",
+        "固定位置",
+        "固定边"
+      ],
+      "sources": [
+        {
+          "title": "Creating scrolling effects",
+          "url": "https://www.sketch.com/docs/prototyping/creating-scrolling-effects/"
+        },
+        {
+          "title": "Creating fixed elements",
+          "url": "https://www.sketch.com/docs/prototyping/creating-fixed-elements/"
+        },
+        {
+          "title": "Adding Links",
+          "url": "https://www.sketch.com/docs/prototyping/adding-links/"
+        }
+      ],
+      "path": "skills/design/sketch/zh-CN/scroll-areas/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/zh-CN/scroll-areas/SKILL.md",
+      "webPath": "skills/design/sketch/zh-CN/scroll-areas/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/zh-CN/scroll-areas/",
+      "assets": [
+        "skills/design/sketch/zh-CN/scroll-areas/assets/scroll-areas.svg"
+      ],
+      "imageCount": 1,
+      "section": "prototyping"
+    },
+    {
+      "id": "sketch/zh-CN/shadow-layers",
+      "slug": "shadow-layers",
+      "name": "sketch-shadow-layers",
+      "title": "投影、内阴影与扩展量",
+      "description": "分别调整偏移、模糊与扩展量，在内外边缘间转换多重阴影。",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "投影",
+        "内阴影",
+        "模糊",
+        "扩展"
+      ],
+      "sources": [
+        {
+          "title": "Shadows",
+          "url": "https://www.sketch.com/docs/components-and-styles/styling/shadows/"
+        },
+        {
+          "title": "Managing style properties",
+          "url": "https://www.sketch.com/docs/components-and-styles/styling/managing-style-properties/"
+        }
+      ],
+      "path": "skills/design/sketch/zh-CN/shadow-layers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/zh-CN/shadow-layers/SKILL.md",
+      "webPath": "skills/design/sketch/zh-CN/shadow-layers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/zh-CN/shadow-layers/",
+      "assets": [
+        "skills/design/sketch/zh-CN/shadow-layers/assets/shadow-layers.svg"
+      ],
+      "imageCount": 1,
+      "section": "appearance"
+    },
+    {
+      "id": "sketch/zh-CN/shared-styles",
+      "slug": "shared-styles",
+      "name": "sketch-shared-styles",
+      "title": "文本与图层样式同步",
+      "description": "将本地修改同步到样式、还原覆盖，或保留外观并解除样式关联。",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "文本样式",
+        "图层样式",
+        "同步更新",
+        "重置覆盖",
+        "分离"
+      ],
+      "sources": [
+        {
+          "title": "Text Styles",
+          "url": "https://www.sketch.com/docs/components-and-styles/text-and-layer-styles/text-styles/"
+        },
+        {
+          "title": "Layer Styles",
+          "url": "https://www.sketch.com/docs/components-and-styles/text-and-layer-styles/layer-styles/"
+        }
+      ],
+      "path": "skills/design/sketch/zh-CN/shared-styles/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/zh-CN/shared-styles/SKILL.md",
+      "webPath": "skills/design/sketch/zh-CN/shared-styles/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/zh-CN/shared-styles/",
+      "assets": [
+        "skills/design/sketch/zh-CN/shared-styles/assets/shared-styles.svg"
+      ],
+      "imageCount": 1,
+      "section": "libraries"
+    },
+    {
+      "id": "sketch/zh-CN/slice-bounds",
+      "slug": "slice-bounds",
+      "name": "sketch-slice-bounds",
+      "title": "切片边界、裁边与组隔离",
+      "description": "按矩形区域导出，排除外部重叠图层，按需保留或裁去透明边距。",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "切片",
+        "透明像素",
+        "仅导出组内容",
+        "背景色"
+      ],
+      "sources": [
+        {
+          "title": "Importing & exporting",
+          "url": "https://www.sketch.com/docs/designing/importing-and-exporting/"
+        },
+        {
+          "title": "Mac app shortcuts",
+          "url": "https://www.sketch.com/docs/shortcuts/mac/"
+        },
+        {
+          "title": "Athens (2025.1)",
+          "url": "https://www.sketch.com/changelog/athens/"
+        }
+      ],
+      "path": "skills/design/sketch/zh-CN/slice-bounds/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/zh-CN/slice-bounds/SKILL.md",
+      "webPath": "skills/design/sketch/zh-CN/slice-bounds/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/zh-CN/slice-bounds/",
+      "assets": [
+        "skills/design/sketch/zh-CN/slice-bounds/assets/slice-bounds.svg"
+      ],
+      "imageCount": 1,
+      "section": "handoff"
+    },
+    {
+      "id": "sketch/zh-CN/smart-animate",
+      "slug": "smart-animate",
+      "name": "sketch-smart-animate",
+      "title": "智能动画与图层显隐",
+      "description": "跨框架匹配图层，定位溶解过渡原因，并触发局部显隐变化。",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "智能动画",
+        "溶解",
+        "滑动",
+        "可见性",
+        "悬停"
+      ],
+      "sources": [
+        {
+          "title": "Adding animations",
+          "url": "https://www.sketch.com/docs/prototyping/animating/"
+        },
+        {
+          "title": "Customizing layer visibility",
+          "url": "https://www.sketch.com/docs/prototyping/customizing-layer-visibility/"
+        },
+        {
+          "title": "Previewing prototypes",
+          "url": "https://www.sketch.com/docs/prototyping/previewing-prototypes/"
+        }
+      ],
+      "path": "skills/design/sketch/zh-CN/smart-animate/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/zh-CN/smart-animate/SKILL.md",
+      "webPath": "skills/design/sketch/zh-CN/smart-animate/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/zh-CN/smart-animate/",
+      "assets": [
+        "skills/design/sketch/zh-CN/smart-animate/assets/smart-animate.svg"
+      ],
+      "imageCount": 1,
+      "section": "prototyping"
+    },
+    {
+      "id": "sketch/zh-CN/smart-distribute",
+      "slug": "smart-distribute",
+      "name": "sketch-smart-distribute",
+      "title": "Tidy 整理与智能分布手柄",
+      "description": "整理间距不一的选区，拖动间隙并在保留行列结构的情况下交换位置。",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "智能分布",
+        "整理",
+        "网格",
+        "换位"
+      ],
+      "sources": [
+        {
+          "title": "Aligning layers",
+          "url": "https://www.sketch.com/docs/designing/layer-basics/aligning-layers/"
+        },
+        {
+          "title": "Mac app shortcuts",
+          "url": "https://www.sketch.com/docs/shortcuts/mac/"
+        }
+      ],
+      "path": "skills/design/sketch/zh-CN/smart-distribute/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/zh-CN/smart-distribute/SKILL.md",
+      "webPath": "skills/design/sketch/zh-CN/smart-distribute/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/zh-CN/smart-distribute/",
+      "assets": [
+        "skills/design/sketch/zh-CN/smart-distribute/assets/smart-distribute.svg"
+      ],
+      "imageCount": 1,
+      "section": "canvas"
+    },
+    {
+      "id": "sketch/zh-CN/smart-layout",
+      "slug": "smart-layout",
+      "name": "sketch-smart-layout",
+      "title": "旧版智能布局与组件伸缩",
+      "description": "设置伸展方向，在覆盖内容时保留内边距，并修正实例尺寸。",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "智能布局",
+        "组件",
+        "覆盖",
+        "最小宽度"
+      ],
+      "sources": [
+        {
+          "title": "Smart Layout (Legacy)",
+          "url": "https://www.sketch.com/docs/designing/smart-layout/"
+        },
+        {
+          "title": "Components",
+          "url": "https://www.sketch.com/docs/components-and-styles/components/"
+        },
+        {
+          "title": "Athens (2025.1)",
+          "url": "https://www.sketch.com/changelog/athens/"
+        }
+      ],
+      "path": "skills/design/sketch/zh-CN/smart-layout/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/zh-CN/smart-layout/SKILL.md",
+      "webPath": "skills/design/sketch/zh-CN/smart-layout/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/zh-CN/smart-layout/",
+      "assets": [
+        "skills/design/sketch/zh-CN/smart-layout/assets/smart-layout.svg"
+      ],
+      "imageCount": 1,
+      "section": "layout"
+    },
+    {
+      "id": "sketch/zh-CN/stack-sizing",
+      "slug": "stack-sizing",
+      "name": "sketch-stack-sizing",
+      "title": "堆栈尺寸、换行与上下限",
+      "description": "用 Fit、Fill、Fixed 和 Relative 分配空间，控制换行时机与尺寸上下限。",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "适应内容",
+        "填满",
+        "固定尺寸",
+        "换行",
+        "最小尺寸"
+      ],
+      "sources": [
+        {
+          "title": "Stack Layout",
+          "url": "https://www.sketch.com/docs/designing/stack-layout/"
+        },
+        {
+          "title": "Mac app shortcuts",
+          "url": "https://www.sketch.com/docs/shortcuts/mac/"
+        }
+      ],
+      "path": "skills/design/sketch/zh-CN/stack-sizing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/zh-CN/stack-sizing/SKILL.md",
+      "webPath": "skills/design/sketch/zh-CN/stack-sizing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/zh-CN/stack-sizing/",
+      "assets": [
+        "skills/design/sketch/zh-CN/stack-sizing/assets/stack-sizing.svg"
+      ],
+      "imageCount": 1,
+      "section": "layout"
+    },
+    {
+      "id": "sketch/zh-CN/stack-spacing",
+      "slug": "stack-spacing",
+      "name": "sketch-stack-spacing",
+      "title": "堆栈方向、内边距与间距",
+      "description": "设置堆栈排列方向、重叠与自动间距，联动或独立调整各边内边距。",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "堆栈布局",
+        "内边距",
+        "间距",
+        "两端对齐"
+      ],
+      "sources": [
+        {
+          "title": "Stack Layout",
+          "url": "https://www.sketch.com/docs/designing/stack-layout/"
+        },
+        {
+          "title": "Mac app shortcuts",
+          "url": "https://www.sketch.com/docs/shortcuts/mac/"
+        }
+      ],
+      "path": "skills/design/sketch/zh-CN/stack-spacing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/zh-CN/stack-spacing/SKILL.md",
+      "webPath": "skills/design/sketch/zh-CN/stack-spacing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/zh-CN/stack-spacing/",
+      "assets": [
+        "skills/design/sketch/zh-CN/stack-spacing/assets/stack-spacing.svg"
+      ],
+      "imageCount": 1,
+      "section": "layout"
+    },
+    {
+      "id": "sketch/zh-CN/symbol-overrides",
+      "slug": "symbol-overrides",
+      "name": "sketch-symbol-overrides",
+      "title": "实例覆盖与源组件权限",
+      "description": "替换嵌套组件、文字、图片和样式，限制实例可用的覆盖字段。",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "覆盖",
+        "文本样式",
+        "图层样式",
+        "嵌套组件",
+        "数据"
+      ],
+      "sources": [
+        {
+          "title": "Overrides",
+          "url": "https://www.sketch.com/docs/components-and-styles/overrides/"
+        },
+        {
+          "title": "Components",
+          "url": "https://www.sketch.com/docs/components-and-styles/components/"
+        },
+        {
+          "title": "Data",
+          "url": "https://www.sketch.com/docs/designing/data/"
+        }
+      ],
+      "path": "skills/design/sketch/zh-CN/symbol-overrides/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/zh-CN/symbol-overrides/SKILL.md",
+      "webPath": "skills/design/sketch/zh-CN/symbol-overrides/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/zh-CN/symbol-overrides/",
+      "assets": [
+        "skills/design/sketch/zh-CN/symbol-overrides/assets/symbol-overrides.svg"
+      ],
+      "imageCount": 1,
+      "section": "components"
+    },
+    {
+      "id": "sketch/zh-CN/symbol-source",
+      "slug": "symbol-source",
+      "name": "sketch-symbol-source",
+      "title": "源组件、实例与分离范围",
+      "description": "编辑源组件、嵌套实例，并决定分离后保留哪些关联。",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "组件",
+        "主组件",
+        "源组件",
+        "实例",
+        "分离"
+      ],
+      "sources": [
+        {
+          "title": "Components",
+          "url": "https://www.sketch.com/docs/components-and-styles/components/"
+        },
+        {
+          "title": "Mac app shortcuts",
+          "url": "https://www.sketch.com/docs/shortcuts/mac/"
+        }
+      ],
+      "path": "skills/design/sketch/zh-CN/symbol-source/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/zh-CN/symbol-source/SKILL.md",
+      "webPath": "skills/design/sketch/zh-CN/symbol-source/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/zh-CN/symbol-source/",
+      "assets": [
+        "skills/design/sketch/zh-CN/symbol-source/assets/symbol-source.svg"
+      ],
+      "imageCount": 1,
+      "section": "components"
+    },
+    {
+      "id": "sketch/zh-CN/text-path",
+      "slug": "text-path",
+      "name": "sketch-text-path",
+      "title": "沿路径排字与字形转轮廓",
+      "description": "让可编辑文本吸附形状路径，解除吸附或将单字转为矢量编辑。",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "路径文字",
+        "转轮廓",
+        "字形"
+      ],
+      "sources": [
+        {
+          "title": "Text",
+          "url": "https://www.sketch.com/docs/designing/text/"
+        },
+        {
+          "title": "Vector editing",
+          "url": "https://www.sketch.com/docs/designing/vector-editing/"
+        },
+        {
+          "title": "Mac app shortcuts",
+          "url": "https://www.sketch.com/docs/shortcuts/mac/"
+        }
+      ],
+      "path": "skills/design/sketch/zh-CN/text-path/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/zh-CN/text-path/SKILL.md",
+      "webPath": "skills/design/sketch/zh-CN/text-path/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/zh-CN/text-path/",
+      "assets": [
+        "skills/design/sketch/zh-CN/text-path/assets/text-path.svg"
+      ],
+      "imageCount": 1,
+      "section": "appearance"
+    },
+    {
+      "id": "sketch/zh-CN/text-sizing",
+      "slug": "text-sizing",
+      "name": "sketch-text-sizing",
+      "title": "文本尺寸、基线与 OpenType",
+      "description": "用 Fit 和 Fixed 组合自动宽高，调整行高基线与字体特性。",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "自动宽度",
+        "自动高度",
+        "固定尺寸",
+        "字体特性",
+        "基线"
+      ],
+      "sources": [
+        {
+          "title": "Text",
+          "url": "https://www.sketch.com/docs/designing/text/"
+        },
+        {
+          "title": "Mac app shortcuts",
+          "url": "https://www.sketch.com/docs/shortcuts/mac/"
+        }
+      ],
+      "path": "skills/design/sketch/zh-CN/text-sizing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/zh-CN/text-sizing/SKILL.md",
+      "webPath": "skills/design/sketch/zh-CN/text-sizing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/zh-CN/text-sizing/",
+      "assets": [
+        "skills/design/sketch/zh-CN/text-sizing/assets/text-sizing.svg"
+      ],
+      "imageCount": 1,
+      "section": "appearance"
+    },
+    {
+      "id": "sketch/zh-CN/transform-copies",
+      "slug": "transform-copies",
+      "name": "sketch-transform-copies",
+      "title": "变形手柄与旋转复制",
+      "description": "联动变形或单独移动角点，围绕可移动的中心旋转复制图层。",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "变形",
+        "斜切",
+        "旋转复制",
+        "旋转中心"
+      ],
+      "sources": [
+        {
+          "title": "Editing shapes",
+          "url": "https://www.sketch.com/docs/designing/shapes/editing-shapes/"
+        },
+        {
+          "title": "Rotating Copies",
+          "url": "https://www.sketch.com/docs/designing/layer-basics/rotating-copies/"
+        },
+        {
+          "title": "Mac app shortcuts",
+          "url": "https://www.sketch.com/docs/shortcuts/mac/"
+        },
+        {
+          "title": "Athens (2025.1)",
+          "url": "https://www.sketch.com/changelog/athens/"
+        }
+      ],
+      "path": "skills/design/sketch/zh-CN/transform-copies/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/zh-CN/transform-copies/SKILL.md",
+      "webPath": "skills/design/sketch/zh-CN/transform-copies/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/zh-CN/transform-copies/",
+      "assets": [
+        "skills/design/sketch/zh-CN/transform-copies/assets/transform-copies.svg"
+      ],
+      "imageCount": 1,
+      "section": "vectors"
+    },
+    {
+      "id": "sketch/zh-CN/vector-points",
+      "slug": "vector-points",
+      "name": "sketch-vector-points",
+      "title": "矢量锚点类型与独立圆角",
+      "description": "控制贝塞尔手柄对称性，拆分切线并单独调整直线锚点的圆角。",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "镜像",
+        "非对称",
+        "断开",
+        "贝塞尔",
+        "圆角"
+      ],
+      "sources": [
+        {
+          "title": "Vector editing",
+          "url": "https://www.sketch.com/docs/designing/vector-editing/"
+        },
+        {
+          "title": "Editing shapes",
+          "url": "https://www.sketch.com/docs/designing/shapes/editing-shapes/"
+        },
+        {
+          "title": "Mac app shortcuts",
+          "url": "https://www.sketch.com/docs/shortcuts/mac/"
+        }
+      ],
+      "path": "skills/design/sketch/zh-CN/vector-points/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/zh-CN/vector-points/SKILL.md",
+      "webPath": "skills/design/sketch/zh-CN/vector-points/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/zh-CN/vector-points/",
+      "assets": [
+        "skills/design/sketch/zh-CN/vector-points/assets/vector-points.svg"
+      ],
+      "imageCount": 1,
+      "section": "vectors"
+    },
+    {
+      "id": "sketch/zh-CN/version-history",
+      "slug": "version-history",
+      "name": "sketch-version-history",
+      "title": "版本历史与星标发布",
+      "description": "创建带说明的版本，下载旧副本，控制查看者和库使用者收到的版本。",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "版本",
+        "星标",
+        "历史",
+        "下载"
+      ],
+      "sources": [
+        {
+          "title": "Saving and managing documents",
+          "url": "https://www.sketch.com/docs/getting-started/saving-and-managing-documents/"
+        },
+        {
+          "title": "Creating starred versions",
+          "url": "https://www.sketch.com/docs/sharing-and-collaborating/sharing-and-viewing-documents/creating-starred-versions/"
+        },
+        {
+          "title": "Updating Library components",
+          "url": "https://www.sketch.com/docs/libraries/updating-library-components/"
+        }
+      ],
+      "path": "skills/design/sketch/zh-CN/version-history/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/zh-CN/version-history/SKILL.md",
+      "webPath": "skills/design/sketch/zh-CN/version-history/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/zh-CN/version-history/",
+      "assets": [
+        "skills/design/sketch/zh-CN/version-history/assets/version-history.svg"
+      ],
+      "imageCount": 1,
+      "section": "handoff"
+    },
+    {
+      "id": "sketch/zh-CN/workspace-sharing",
+      "slug": "workspace-sharing",
+      "name": "sketch-workspace-sharing",
+      "title": "工作区链接与交付权限",
+      "description": "链接到文档、框架或精确画布位置，设置网页审阅与下载范围。",
+      "app": "sketch",
+      "appName": "Sketch",
+      "appVersion": "2026.4",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "工作区",
+        "分享",
+        "权限",
+        "复制链接"
+      ],
+      "sources": [
+        {
+          "title": "Sharing a document via link or email",
+          "url": "https://www.sketch.com/docs/sharing-and-collaborating/sharing-and-viewing-documents/sharing-a-document/"
+        },
+        {
+          "title": "Managing share settings",
+          "url": "https://www.sketch.com/docs/sharing-and-collaborating/sharing-and-viewing-documents/managing-share-settings/"
+        },
+        {
+          "title": "Export",
+          "url": "https://www.sketch.com/docs/developer-handoff/export/"
+        }
+      ],
+      "path": "skills/design/sketch/zh-CN/workspace-sharing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/sketch/zh-CN/workspace-sharing/SKILL.md",
+      "webPath": "skills/design/sketch/zh-CN/workspace-sharing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/sketch/zh-CN/workspace-sharing/",
+      "assets": [
+        "skills/design/sketch/zh-CN/workspace-sharing/assets/workspace-sharing.svg"
+      ],
+      "imageCount": 1,
+      "section": "handoff"
     },
     {
       "id": "balatro/en/antes",

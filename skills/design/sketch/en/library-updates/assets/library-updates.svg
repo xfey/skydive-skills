@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" lang="en" viewBox="0 0 960 300" font-family="Inter, Arial, PingFang SC, Noto Sans CJK SC, sans-serif">
+<title id="title">One component updates, one stays on its prior revision and one has no matching path</title>
+<rect x="0" y="0" width="960" height="300" rx="20" fill="#101827" stroke="none" stroke-width="2" />
+<path d="M32 38L41 27H61L70 38L51 59Z" stroke="#ffbc52" stroke-width="1" stroke-linejoin="round" fill="#ffbc52"/>
+<path d="M32 38H70M42 27L51 58L60 27" stroke="#101827" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<text x="90" y="53" text-anchor="start" font-size="28" font-weight="600" fill="#f2f6ff">Review and replace</text>
+<text x="925" y="51" text-anchor="end" font-size="21" font-weight="600" fill="#ffbc52">Library A → Library B</text>
+<path d="M36 73L924 73" stroke="#364862" stroke-width="2" stroke-dasharray="none"/>
+<rect x="47" y="108" width="28" height="28" rx="5" fill="#1a2739" stroke="#54ded3" stroke-width="2" />
+<path d="M52 122l7 7 11-15" stroke="#54ded3" stroke-width="3" stroke-linejoin="round" fill="none"/>
+<text x="99" y="129" text-anchor="start" font-size="21" font-weight="600" fill="#f2f6ff">Controls › Small</text>
+<path d="M328 122L423 122" stroke="#54ded3" stroke-width="3" stroke-dasharray="none"/>
+<path d="M423 122L412 128" stroke="#54ded3" stroke-width="3" stroke-dasharray="none"/>
+<path d="M423 122L412 116" stroke="#54ded3" stroke-width="3" stroke-dasharray="none"/>
+<text x="462" y="129" text-anchor="start" font-size="21" font-weight="600" fill="#b2c4df">Controls › Small</text>
+<text x="913" y="129" text-anchor="end" font-size="21" font-weight="600" fill="#54ded3">Update</text>
+<rect x="47" y="171" width="28" height="28" rx="5" fill="#1a2739" stroke="#ffbc52" stroke-width="2" />
+<text x="99" y="192" text-anchor="start" font-size="21" font-weight="600" fill="#f2f6ff">Controls › Large</text>
+<path d="M328 185L423 185" stroke="#ffbc52" stroke-width="3" stroke-dasharray="none"/>
+<path d="M423 185L412 191" stroke="#ffbc52" stroke-width="3" stroke-dasharray="none"/>
+<path d="M423 185L412 179" stroke="#ffbc52" stroke-width="3" stroke-dasharray="none"/>
+<text x="462" y="192" text-anchor="start" font-size="21" font-weight="600" fill="#b2c4df">Controls › Large</text>
+<text x="913" y="192" text-anchor="end" font-size="21" font-weight="600" fill="#ffbc52">Deferred</text>
+<rect x="47" y="234" width="28" height="28" rx="5" fill="#1a2739" stroke="#fe8996" stroke-width="2" />
+<text x="99" y="255" text-anchor="start" font-size="21" font-weight="600" fill="#f2f6ff">Nav › Back</text>
+<path d="M328 248L423 248" stroke="#fe8996" stroke-width="3" stroke-dasharray="none"/>
+<path d="M423 248L412 254" stroke="#fe8996" stroke-width="3" stroke-dasharray="none"/>
+<path d="M423 248L412 242" stroke="#fe8996" stroke-width="3" stroke-dasharray="none"/>
+<text x="462" y="255" text-anchor="start" font-size="21" font-weight="600" fill="#b2c4df">Icons › Back</text>
+<text x="913" y="255" text-anchor="end" font-size="21" font-weight="600" fill="#fe8996">Path mismatch</text>
+</svg>

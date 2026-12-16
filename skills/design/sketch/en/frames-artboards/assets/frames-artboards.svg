@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" lang="en" viewBox="0 0 960 300" font-family="Inter, Arial, PingFang SC, Noto Sans CJK SC, sans-serif">
+<title id="title">A nested frame clips overflow while the outer frame retains its size</title>
+<rect x="0" y="0" width="960" height="300" rx="20" fill="#101827" stroke="none" stroke-width="2" />
+<path d="M32 38L41 27H61L70 38L51 59Z" stroke="#ffbc52" stroke-width="1" stroke-linejoin="round" fill="#ffbc52"/>
+<path d="M32 38H70M42 27L51 58L60 27" stroke="#101827" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<text x="90" y="53" text-anchor="start" font-size="28" font-weight="600" fill="#f2f6ff">Nested frame overflow</text>
+<text x="925" y="51" text-anchor="end" font-size="21" font-weight="600" fill="#ffbc52">Clip contents</text>
+<path d="M36 73L924 73" stroke="#364862" stroke-width="2" stroke-dasharray="none"/>
+<rect x="36" y="88" width="438" height="188" rx="10" fill="#19273c" stroke="none" stroke-width="2" />
+<text x="255" y="254" text-anchor="middle" font-size="20" font-weight="600" fill="#b2c4df">Off · Overflow visible</text>
+<rect x="486" y="88" width="438" height="188" rx="10" fill="#19273c" stroke="none" stroke-width="2" />
+<text x="705" y="254" text-anchor="middle" font-size="20" font-weight="600" fill="#b2c4df">On · Cropped</text>
+<rect x="90" y="100" width="330" height="122" rx="10" fill="none" stroke="#84acff" stroke-width="2" />
+<rect x="148" y="120" width="205" height="82" rx="2" fill="#1a2739" stroke="#54ded3" stroke-width="2" />
+<rect x="200" y="137" width="192" height="48" rx="2" fill="#ffbc52" stroke="none" stroke-width="2" />
+<path d="M353 113L353 212" stroke="#54ded3" stroke-width="2" stroke-dasharray="4 4"/>
+<rect x="540" y="100" width="330" height="122" rx="10" fill="none" stroke="#84acff" stroke-width="2" />
+<rect x="598" y="120" width="205" height="82" rx="2" fill="#1a2739" stroke="#54ded3" stroke-width="2" />
+<rect x="650" y="137" width="153" height="48" rx="2" fill="#ffbc52" stroke="none" stroke-width="2" />
+<path d="M803 113L803 212" stroke="#54ded3" stroke-width="2" stroke-dasharray="4 4"/>
+</svg>

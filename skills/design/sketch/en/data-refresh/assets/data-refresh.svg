@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" lang="en" viewBox="0 0 960 300" font-family="Inter, Arial, PingFang SC, Noto Sans CJK SC, sans-serif">
+<title id="title">Ordered records keep file order while random insertion samples the list</title>
+<rect x="0" y="0" width="960" height="300" rx="20" fill="#101827" stroke="none" stroke-width="2" />
+<path d="M32 38L41 27H61L70 38L51 59Z" stroke="#ffbc52" stroke-width="1" stroke-linejoin="round" fill="#ffbc52"/>
+<path d="M32 38H70M42 27L51 58L60 27" stroke="#101827" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<text x="90" y="53" text-anchor="start" font-size="28" font-weight="600" fill="#f2f6ff">Insert Data at Random</text>
+<text x="925" y="51" text-anchor="end" font-size="21" font-weight="600" fill="#ffbc52">Layer → Data</text>
+<path d="M36 73L924 73" stroke="#364862" stroke-width="2" stroke-dasharray="none"/>
+<text x="64" y="141" text-anchor="start" font-size="22" font-weight="600" fill="#f2f6ff">Off · Ordered</text>
+<rect x="316" y="108" width="108" height="50" rx="10" fill="#1a2739" stroke="#84acff" stroke-width="2" />
+<text x="370" y="140" text-anchor="middle" font-size="20" font-weight="600" fill="#84acff">A</text>
+<rect x="466" y="108" width="108" height="50" rx="10" fill="#1a2739" stroke="#54ded3" stroke-width="2" />
+<text x="520" y="140" text-anchor="middle" font-size="20" font-weight="600" fill="#54ded3">B</text>
+<rect x="616" y="108" width="108" height="50" rx="10" fill="#1a2739" stroke="#c3a0ff" stroke-width="2" />
+<text x="670" y="140" text-anchor="middle" font-size="20" font-weight="600" fill="#c3a0ff">C</text>
+<rect x="766" y="108" width="108" height="50" rx="10" fill="#1a2739" stroke="#ffbc52" stroke-width="2" />
+<text x="820" y="140" text-anchor="middle" font-size="20" font-weight="600" fill="#ffbc52">D</text>
+<text x="64" y="237" text-anchor="start" font-size="22" font-weight="600" fill="#f2f6ff">On · Random</text>
+<rect x="316" y="204" width="108" height="50" rx="10" fill="#1a2739" stroke="#c3a0ff" stroke-width="2" />
+<text x="370" y="236" text-anchor="middle" font-size="20" font-weight="600" fill="#c3a0ff">C</text>
+<rect x="466" y="204" width="108" height="50" rx="10" fill="#1a2739" stroke="#84acff" stroke-width="2" />
+<text x="520" y="236" text-anchor="middle" font-size="20" font-weight="600" fill="#84acff">A</text>
+<rect x="616" y="204" width="108" height="50" rx="10" fill="#1a2739" stroke="#ffbc52" stroke-width="2" />
+<text x="670" y="236" text-anchor="middle" font-size="20" font-weight="600" fill="#ffbc52">D</text>
+<rect x="766" y="204" width="108" height="50" rx="10" fill="#1a2739" stroke="#54ded3" stroke-width="2" />
+<text x="820" y="236" text-anchor="middle" font-size="20" font-weight="600" fill="#54ded3">B</text>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" lang="en" viewBox="0 0 960 300" font-family="Inter, Arial, PingFang SC, Noto Sans CJK SC, sans-serif">
+<title id="title">An image under a gradient whose three stops have different opacity</title>
+<rect x="0" y="0" width="960" height="300" rx="20" fill="#101827" stroke="none" stroke-width="2" />
+<path d="M32 38L41 27H61L70 38L51 59Z" stroke="#ffbc52" stroke-width="1" stroke-linejoin="round" fill="#ffbc52"/>
+<path d="M32 38H70M42 27L51 58L60 27" stroke="#101827" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<text x="90" y="53" text-anchor="start" font-size="28" font-weight="600" fill="#f2f6ff">Paint order and opacity</text>
+<text x="925" y="51" text-anchor="end" font-size="21" font-weight="600" fill="#ffbc52">Fills</text>
+<path d="M36 73L924 73" stroke="#364862" stroke-width="2" stroke-dasharray="none"/>
+<defs><linearGradient id="g"><stop stop-color="#13213b"/><stop offset="1" stop-color="#13213b" stop-opacity="0"/></linearGradient></defs>
+<rect x="70" y="112" width="240" height="50" rx="10" fill="#1a2739" stroke="#c3a0ff" stroke-width="2" />
+<text x="190" y="144" text-anchor="middle" font-size="20" font-weight="600" fill="#c3a0ff">Gradient</text>
+<rect x="70" y="205" width="240" height="50" rx="10" fill="#1a2739" stroke="#84acff" stroke-width="2" />
+<text x="190" y="237" text-anchor="middle" font-size="20" font-weight="600" fill="#84acff">Image</text>
+<path d="M328 137L413 137" stroke="#ffbc52" stroke-width="3" stroke-dasharray="none"/>
+<path d="M413 137L402 143" stroke="#ffbc52" stroke-width="3" stroke-dasharray="none"/>
+<path d="M413 137L402 131" stroke="#ffbc52" stroke-width="3" stroke-dasharray="none"/>
+<path d="M328 230L413 230" stroke="#ffbc52" stroke-width="3" stroke-dasharray="none"/>
+<path d="M413 230L402 236" stroke="#ffbc52" stroke-width="3" stroke-dasharray="none"/>
+<path d="M413 230L402 224" stroke="#ffbc52" stroke-width="3" stroke-dasharray="none"/>
+<rect x="433" y="134" width="457" height="124" rx="0" fill="#84acff" stroke="none" stroke-width="2" />
+<path d="M433 237L529 167L640 223L759 155L890 242V258H433Z" stroke="#54ded3" stroke-width="0" stroke-linejoin="round" fill="#54ded3"/>
+<rect x="433" y="134" width="457" height="124" rx="0" fill="url(#g)" stroke="none" stroke-width="2" />
+<path d="M449 193L875 193" stroke="#f2f6ff" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="449" cy="193" r="8" fill="#f2f6ff" stroke="#101827" stroke-width="2"/>
+<text x="449" y="118" text-anchor="middle" font-size="19" font-weight="600" fill="#b2c4df">100%</text>
+<circle cx="662" cy="193" r="8" fill="#f2f6ff" stroke="#101827" stroke-width="2"/>
+<text x="662" y="118" text-anchor="middle" font-size="19" font-weight="600" fill="#b2c4df">50%</text>
+<circle cx="875" cy="193" r="8" fill="#f2f6ff" stroke="#101827" stroke-width="2"/>
+<text x="875" y="118" text-anchor="middle" font-size="19" font-weight="600" fill="#b2c4df">0%</text>
+</svg>

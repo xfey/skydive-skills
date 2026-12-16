@@ -1,0 +1,144 @@
+{
+  "id": "sketch",
+  "name": "Sketch",
+  "shortName": "Sketch",
+  "category": "design",
+  "aliases": [
+    "Sketch",
+    "Sketch for Mac",
+    "Sketch.app",
+    "UI design",
+    "Symbols",
+    "Sketch 设计",
+    "界面设计",
+    "原型设计",
+    "组件库"
+  ],
+  "description": {
+    "en": "Design adaptive interfaces on macOS, share Sketch components and styles, preview interactions and hand off assets in the browser.",
+    "zh-CN": "在 macOS 上用 Sketch 设计自适应界面、共享组件与样式、预览交互，并通过浏览器交付设计资源。"
+  },
+  "website": "https://www.sketch.com/",
+  "os": [
+    "macos"
+  ],
+  "brandColor": "#F7B500",
+  "sections": [
+    {
+      "id": "canvas",
+      "title": {
+        "en": "Canvas",
+        "zh-CN": "画布与工具"
+      },
+      "skills": [
+        "grid-layout",
+        "measure-guides",
+        "pixel-grid",
+        "smart-distribute",
+        "command-plugins"
+      ]
+    },
+    {
+      "id": "layout",
+      "title": {
+        "en": "Layout",
+        "zh-CN": "响应式布局"
+      },
+      "skills": [
+        "frames-artboards",
+        "frame-pins",
+        "stack-spacing",
+        "stack-sizing",
+        "smart-layout"
+      ]
+    },
+    {
+      "id": "vectors",
+      "title": {
+        "en": "Vectors",
+        "zh-CN": "矢量编辑"
+      },
+      "skills": [
+        "vector-points",
+        "path-surgery",
+        "boolean-shapes",
+        "mask-modes",
+        "scale-outlines",
+        "transform-copies"
+      ]
+    },
+    {
+      "id": "components",
+      "title": {
+        "en": "Components & Data",
+        "zh-CN": "组件与数据"
+      },
+      "skills": [
+        "symbol-source",
+        "symbol-overrides",
+        "component-variants",
+        "data-refresh",
+        "linked-json"
+      ]
+    },
+    {
+      "id": "libraries",
+      "title": {
+        "en": "Libraries",
+        "zh-CN": "库与样式"
+      },
+      "skills": [
+        "assets-view",
+        "library-scope",
+        "library-updates",
+        "shared-styles",
+        "color-tints"
+      ]
+    },
+    {
+      "id": "appearance",
+      "title": {
+        "en": "Style & Type",
+        "zh-CN": "外观与文字"
+      },
+      "skills": [
+        "fill-stack",
+        "border-settings",
+        "shadow-layers",
+        "progressive-blur",
+        "glass-effect",
+        "text-sizing",
+        "text-path"
+      ]
+    },
+    {
+      "id": "prototyping",
+      "title": {
+        "en": "Prototyping",
+        "zh-CN": "交互原型"
+      },
+      "skills": [
+        "links-hotspots",
+        "smart-animate",
+        "overlay-options",
+        "scroll-areas",
+        "prototype-preview"
+      ]
+    },
+    {
+      "id": "handoff",
+      "title": {
+        "en": "Export & Handoff",
+        "zh-CN": "导出与交付"
+      },
+      "skills": [
+        "export-presets",
+        "slice-bounds",
+        "workspace-sharing",
+        "comment-threads",
+        "version-history",
+        "inspect-assets"
+      ]
+    }
+  ]
+}

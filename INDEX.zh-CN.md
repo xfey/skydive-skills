@@ -567,6 +567,53 @@
 - **[框架串接、溢流文本与文章编辑器](./skills/design/indesign/zh-CN/text-threading/SKILL.md)** — 追踪文本流向，在已有串接中插入框架并编辑未显示的溢流内容。
 - **[文本环绕轮廓、偏移量与例外](./skills/design/indesign/zh-CN/text-wrap/SKILL.md)** — 指定矩形或主体轮廓作为绕排范围，让个别文本框架忽略环绕。
 
+### [Sketch](./skills/design/sketch/zh-CN/INDEX.md)
+
+- **[资源视图与组件分组](./skills/design/sketch/zh-CN/assets-view/SKILL.md)** — 在画布源组件与原组件视图间跳转，按类型筛选并整理可复用资源。
+- **[可编辑布尔运算与路径拼合](./skills/design/sketch/zh-CN/boolean-shapes/SKILL.md)** — 按重叠区域选择运算，调整子形状层序，再将组合结果固化为路径。
+- **[描边位置、虚线与箭头](./skills/design/sketch/zh-CN/border-settings/SKILL.md)** — 控制描边占位、单边线、转角连接及线段端点方向。
+- **[颜色变量、预设与着色](./skills/design/sketch/zh-CN/color-tints/SKILL.md)** — 关联色样，替换颜色时保留透明度，用纯色 Tint 统一嵌套组件配色。
+- **[命令栏与插件管理](./skills/design/sketch/zh-CN/command-plugins/SKILL.md)** — 搜索命令、自定义唤起键、更新插件并通过安全模式排查异常。
+- **[评论标记与已解决讨论](./skills/design/sketch/zh-CN/comment-threads/SKILL.md)** — 将反馈定位到框架，在 Mac 和网页中返回讨论并重新打开已解决评论。
+- **[变体属性与冲突处理](./skills/design/sketch/zh-CN/component-variants/SKILL.md)** — 合并现有源组件并保留实例关联，定位重复的属性组合。
+- **[数据源、随机顺序与刷新](./skills/design/sketch/zh-CN/data-refresh/SKILL.md)** — 用内置或本地数据填充文字和图片，单独刷新实例覆盖项。
+- **[导出预设、倍率与文件名](./skills/design/sketch/zh-CN/export-presets/SKILL.md)** — 混合使用倍率和目标尺寸导出，通过前后缀与预设组复用命名规则。
+- **[多重填充与渐变色标](./skills/design/sketch/zh-CN/fill-stack/SKILL.md)** — 在图片填充上叠加半透明渐变，用键盘精确定位色标。
+- **[边缘固定与相对尺寸](./skills/design/sketch/zh-CN/frame-pins/SKILL.md)** — 设置子层锚边和自动固定，分别控制位置与宽高变化。
+- **[框架、旧版画板与裁切](./skills/design/sketch/zh-CN/frames-artboards/SKILL.md)** — 区分绘制和包裹生成的框架，控制溢出并独立调整可视区域。
+- **[玻璃效果的折射与表面控制](./skills/design/sketch/zh-CN/glass-effect/SKILL.md)** — 分别调整玻璃效果的模糊、扭曲、边缘厚度、色散和亮度。
+- **[方格网与分栏布局](./skills/design/sketch/zh-CN/grid-layout/SKILL.md)** — 设置网格间距，计算跨栏宽度，在顶层框架上切换吸附基准。
+- **[网页检查、资源与设计令牌](./skills/design/sketch/zh-CN/inspect-assets/SKILL.md)** — 在浏览器测量嵌套层、复制 CSS，下载单项资源、ZIP 包或设计令牌。
+- **[本地库、工作区库与文档库](./skills/design/sketch/zh-CN/library-scope/SKILL.md)** — 全局或按文档启用共享资源，区分修改库源与解除关联。
+- **[按需更新与替换库组件](./skills/design/sketch/zh-CN/library-updates/SKILL.md)** — 逐项审阅变更，暂缓部分更新，并在库之间替换同名同路径资源。
+- **[关联 JSON 与嵌套图层命名](./skills/design/sketch/zh-CN/linked-json/SKILL.md)** — 将整条记录映射到组或实例，让关联的文字与图片同步刷新。
+- **[链接、热区与返回导航](./skills/design/sketch/zh-CN/links-hotspots/SKILL.md)** — 选择可见触发层或隐形热区，区分历史返回与画布顺序。
+- **[轮廓蒙版与透明度蒙版](./skills/design/sketch/zh-CN/mask-modes/SKILL.md)** — 控制硬边裁切、渐隐范围及同级图层是否受蒙版影响。
+- **[标尺参考线与间距测量](./skills/design/sketch/zh-CN/measure-guides/SKILL.md)** — 以最近的框架为基准测量图层间距和文字基线，按方向清除参考线。
+- **[浮层锚点、触发与关闭](./skills/design/sketch/zh-CN/overlay-options/SKILL.md)** — 让浮层相对屏幕或触发层定位，控制外部点击与多层叠放。
+- **[开放路径、剪刀与连接](./skills/design/sketch/zh-CN/path-surgery/SKILL.md)** — 移除指定线段，重连端点并反转路径箭头方向。
+- **[像素预览、网格与取整](./skills/design/sketch/zh-CN/pixel-grid/SKILL.md)** — 区分栅格预览与像素网格，为锚点选择整像素、半像素或四分之一像素吸附。
+- **[图层模糊、背景模糊与渐进模糊](./skills/design/sketch/zh-CN/progressive-blur/SKILL.md)** — 选择被模糊的对象，使用线性或径向控制点调整模糊变化范围。
+- **[原型起点与预览](./skills/design/sketch/zh-CN/prototype-preview/SKILL.md)** — 设置多条流程起点，编辑时锁定预览，并控制网页播放提示。
+- **[等比缩放、改尺寸与描边转轮廓](./skills/design/sketch/zh-CN/scale-outlines/SKILL.md)** — 让描边、圆角和阴影随几何尺寸等比变化，或把描边转成可编辑的填充路径。
+- **[滚动区域与固定元素](./skills/design/sketch/zh-CN/scroll-areas/SKILL.md)** — 设定视口溢出范围，嵌套不同滚动方向并固定图层或热区。
+- **[投影、内阴影与扩展量](./skills/design/sketch/zh-CN/shadow-layers/SKILL.md)** — 分别调整偏移、模糊与扩展量，在内外边缘间转换多重阴影。
+- **[文本与图层样式同步](./skills/design/sketch/zh-CN/shared-styles/SKILL.md)** — 将本地修改同步到样式、还原覆盖，或保留外观并解除样式关联。
+- **[切片边界、裁边与组隔离](./skills/design/sketch/zh-CN/slice-bounds/SKILL.md)** — 按矩形区域导出，排除外部重叠图层，按需保留或裁去透明边距。
+- **[智能动画与图层显隐](./skills/design/sketch/zh-CN/smart-animate/SKILL.md)** — 跨框架匹配图层，定位溶解过渡原因，并触发局部显隐变化。
+- **[Tidy 整理与智能分布手柄](./skills/design/sketch/zh-CN/smart-distribute/SKILL.md)** — 整理间距不一的选区，拖动间隙并在保留行列结构的情况下交换位置。
+- **[旧版智能布局与组件伸缩](./skills/design/sketch/zh-CN/smart-layout/SKILL.md)** — 设置伸展方向，在覆盖内容时保留内边距，并修正实例尺寸。
+- **[堆栈尺寸、换行与上下限](./skills/design/sketch/zh-CN/stack-sizing/SKILL.md)** — 用 Fit、Fill、Fixed 和 Relative 分配空间，控制换行时机与尺寸上下限。
+- **[堆栈方向、内边距与间距](./skills/design/sketch/zh-CN/stack-spacing/SKILL.md)** — 设置堆栈排列方向、重叠与自动间距，联动或独立调整各边内边距。
+- **[实例覆盖与源组件权限](./skills/design/sketch/zh-CN/symbol-overrides/SKILL.md)** — 替换嵌套组件、文字、图片和样式，限制实例可用的覆盖字段。
+- **[源组件、实例与分离范围](./skills/design/sketch/zh-CN/symbol-source/SKILL.md)** — 编辑源组件、嵌套实例，并决定分离后保留哪些关联。
+- **[沿路径排字与字形转轮廓](./skills/design/sketch/zh-CN/text-path/SKILL.md)** — 让可编辑文本吸附形状路径，解除吸附或将单字转为矢量编辑。
+- **[文本尺寸、基线与 OpenType](./skills/design/sketch/zh-CN/text-sizing/SKILL.md)** — 用 Fit 和 Fixed 组合自动宽高，调整行高基线与字体特性。
+- **[变形手柄与旋转复制](./skills/design/sketch/zh-CN/transform-copies/SKILL.md)** — 联动变形或单独移动角点，围绕可移动的中心旋转复制图层。
+- **[矢量锚点类型与独立圆角](./skills/design/sketch/zh-CN/vector-points/SKILL.md)** — 控制贝塞尔手柄对称性，拆分切线并单独调整直线锚点的圆角。
+- **[版本历史与星标发布](./skills/design/sketch/zh-CN/version-history/SKILL.md)** — 创建带说明的版本，下载旧副本，控制查看者和库使用者收到的版本。
+- **[工作区链接与交付权限](./skills/design/sketch/zh-CN/workspace-sharing/SKILL.md)** — 链接到文档、框架或精确画布位置，设置网页审阅与下载范围。
+
 ## 视频剪辑与后期 (`video`)
 
 ### [Adobe After Effects](./skills/video/after-effects/zh-CN/INDEX.md)

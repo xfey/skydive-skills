@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" lang="en" viewBox="0 0 960 300" font-family="Inter, Arial, PingFang SC, Noto Sans CJK SC, sans-serif">
+<title id="title">Right pin preserves a 16-point inset as the frame widens</title>
+<rect x="0" y="0" width="960" height="300" rx="20" fill="#101827" stroke="none" stroke-width="2" />
+<path d="M32 38L41 27H61L70 38L51 59Z" stroke="#ffbc52" stroke-width="1" stroke-linejoin="round" fill="#ffbc52"/>
+<path d="M32 38H70M42 27L51 58L60 27" stroke="#101827" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<text x="90" y="53" text-anchor="start" font-size="28" font-weight="600" fill="#f2f6ff">Fixed width · Right pin</text>
+<text x="925" y="51" text-anchor="end" font-size="21" font-weight="600" fill="#ffbc52">16 pt</text>
+<path d="M36 73L924 73" stroke="#364862" stroke-width="2" stroke-dasharray="none"/>
+<rect x="76" y="106" width="475" height="65" rx="10" fill="#19273c" stroke="#84acff" stroke-width="2" />
+<rect x="339" y="116" width="118" height="45" rx="10" fill="#224954" stroke="#54ded3" stroke-width="2" />
+<text x="398" y="146" text-anchor="middle" font-size="19" font-weight="600" fill="#54ded3">Fixed</text>
+<path d="M457 141L457 157" stroke="#ffbc52" stroke-width="2" stroke-dasharray="none"/>
+<path d="M551 141L551 157" stroke="#ffbc52" stroke-width="2" stroke-dasharray="none"/>
+<path d="M457 149L551 149" stroke="#ffbc52" stroke-width="2" stroke-dasharray="none"/>
+<text x="504" y="137" text-anchor="middle" font-size="19" font-weight="600" fill="#ffbc52">16</text>
+<text x="100" y="146" text-anchor="start" font-size="20" font-weight="600" fill="#b2c4df">Before</text>
+<rect x="76" y="197" width="794" height="65" rx="10" fill="#19273c" stroke="#84acff" stroke-width="2" />
+<rect x="658" y="207" width="118" height="45" rx="10" fill="#224954" stroke="#54ded3" stroke-width="2" />
+<text x="717" y="237" text-anchor="middle" font-size="19" font-weight="600" fill="#54ded3">Fixed</text>
+<path d="M776 232L776 248" stroke="#ffbc52" stroke-width="2" stroke-dasharray="none"/>
+<path d="M870 232L870 248" stroke="#ffbc52" stroke-width="2" stroke-dasharray="none"/>
+<path d="M776 240L870 240" stroke="#ffbc52" stroke-width="2" stroke-dasharray="none"/>
+<text x="823" y="228" text-anchor="middle" font-size="19" font-weight="600" fill="#ffbc52">16</text>
+<text x="100" y="237" text-anchor="start" font-size="20" font-weight="600" fill="#b2c4df">Wider</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" lang="zh-CN" viewBox="0 0 960 300" font-family="Inter, Arial, PingFang SC, Noto Sans CJK SC, sans-serif">
+<title id="title">相对视图居中与跟随触发层定位的区别</title>
+<rect x="0" y="0" width="960" height="300" rx="20" fill="#101827" stroke="none" stroke-width="2" />
+<path d="M32 38L41 27H61L70 38L51 59Z" stroke="#ffbc52" stroke-width="1" stroke-linejoin="round" fill="#ffbc52"/>
+<path d="M32 38H70M42 27L51 58L60 27" stroke="#101827" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<text x="90" y="53" text-anchor="start" font-size="28" font-weight="600" fill="#f2f6ff">浮层定位原点</text>
+<text x="925" y="51" text-anchor="end" font-size="21" font-weight="600" fill="#ffbc52">Origin + Offset</text>
+<path d="M36 73L924 73" stroke="#364862" stroke-width="2" stroke-dasharray="none"/>
+<rect x="36" y="88" width="438" height="188" rx="10" fill="#19273c" stroke="none" stroke-width="2" />
+<text x="255" y="254" text-anchor="middle" font-size="20" font-weight="600" fill="#b2c4df">视图 · 居中</text>
+<rect x="486" y="88" width="438" height="188" rx="10" fill="#19273c" stroke="none" stroke-width="2" />
+<text x="705" y="254" text-anchor="middle" font-size="20" font-weight="600" fill="#b2c4df">图层 · 位于触发层下方</text>
+<rect x="101" y="101" width="308" height="121" rx="10" fill="#1a2739" stroke="#b2c4df" stroke-width="2" />
+<rect x="121" y="112" width="63" height="24" rx="6" fill="#ffbc52" stroke="none" stroke-width="2" />
+<rect x="185" y="129" width="140" height="65" rx="10" fill="#284850" stroke="#54ded3" stroke-width="2" />
+<circle cx="255" cy="161" r="5" fill="#54ded3" stroke="none" stroke-width="2"/>
+<rect x="551" y="101" width="308" height="121" rx="10" fill="#1a2739" stroke="#b2c4df" stroke-width="2" />
+<rect x="571" y="112" width="63" height="24" rx="6" fill="#ffbc52" stroke="none" stroke-width="2" />
+<rect x="571" y="153" width="141" height="55" rx="10" fill="#284850" stroke="#54ded3" stroke-width="2" />
+<path d="M571 111L571 206" stroke="#f2f6ff" stroke-width="2" stroke-dasharray="5 3"/>
+<path d="M611 136L611 153" stroke="#ffbc52" stroke-width="2" stroke-dasharray="none"/>
+</svg>

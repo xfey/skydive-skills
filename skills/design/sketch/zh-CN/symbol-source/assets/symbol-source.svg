@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" lang="zh-CN" viewBox="0 0 960 300" font-family="Inter, Arial, PingFang SC, Noto Sans CJK SC, sans-serif">
+<title id="title">两个实例共用一个源，分离后只有一个继续同步</title>
+<rect x="0" y="0" width="960" height="300" rx="20" fill="#101827" stroke="none" stroke-width="2" />
+<path d="M32 38L41 27H61L70 38L51 59Z" stroke="#ffbc52" stroke-width="1" stroke-linejoin="round" fill="#ffbc52"/>
+<path d="M32 38H70M42 27L51 58L60 27" stroke="#101827" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<text x="90" y="53" text-anchor="start" font-size="28" font-weight="600" fill="#f2f6ff">源组件与实例</text>
+<text x="925" y="51" text-anchor="end" font-size="21" font-weight="600" fill="#ffbc52">Detach</text>
+<path d="M36 73L924 73" stroke="#364862" stroke-width="2" stroke-dasharray="none"/>
+<rect x="55" y="157" width="200" height="50" rx="10" fill="#1a2739" stroke="#c3a0ff" stroke-width="2" />
+<text x="155" y="189" text-anchor="middle" font-size="20" font-weight="600" fill="#c3a0ff">源组件</text>
+<path d="M255 182L355 182" stroke="#c3a0ff" stroke-width="2" stroke-dasharray="none"/>
+<path d="M355 182L355 130" stroke="#c3a0ff" stroke-width="2" stroke-dasharray="none"/>
+<path d="M355 130L543 130" stroke="#54ded3" stroke-width="3" stroke-dasharray="none"/>
+<path d="M543 130L532 136" stroke="#54ded3" stroke-width="3" stroke-dasharray="none"/>
+<path d="M543 130L532 124" stroke="#54ded3" stroke-width="3" stroke-dasharray="none"/>
+<rect x="556" y="105" width="260" height="50" rx="10" fill="#1a2739" stroke="#54ded3" stroke-width="2" />
+<text x="686" y="137" text-anchor="middle" font-size="20" font-weight="600" fill="#54ded3">保持关联</text>
+<path d="M255 182L355 182" stroke="#c3a0ff" stroke-width="2" stroke-dasharray="none"/>
+<path d="M355 182L355 233" stroke="#c3a0ff" stroke-width="2" stroke-dasharray="none"/>
+<path d="M355 233L425 233" stroke="#b2c4df" stroke-width="2" stroke-dasharray="6 5"/>
+<path d="M480 233L543 233" stroke="#b2c4df" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="452" y="241" text-anchor="middle" font-size="31" font-weight="600" fill="#fe8996">×</text>
+<rect x="556" y="208" width="260" height="50" rx="10" fill="#1a2739" stroke="#b2c4df" stroke-width="2" />
+<text x="686" y="240" text-anchor="middle" font-size="20" font-weight="600" fill="#b2c4df">已分离</text>
+</svg>

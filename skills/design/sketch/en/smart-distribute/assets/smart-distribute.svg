@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" lang="en" viewBox="0 0 960 300" font-family="Inter, Arial, PingFang SC, Noto Sans CJK SC, sans-serif">
+<title id="title">Gap handles resize spaces while circular handles reorder layers</title>
+<rect x="0" y="0" width="960" height="300" rx="20" fill="#101827" stroke="none" stroke-width="2" />
+<path d="M32 38L41 27H61L70 38L51 59Z" stroke="#ffbc52" stroke-width="1" stroke-linejoin="round" fill="#ffbc52"/>
+<path d="M32 38H70M42 27L51 58L60 27" stroke="#101827" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<text x="90" y="53" text-anchor="start" font-size="28" font-weight="600" fill="#f2f6ff">Smart Distribute</text>
+<text x="925" y="51" text-anchor="end" font-size="21" font-weight="600" fill="#ffbc52">Gap vs. reorder</text>
+<path d="M36 73L924 73" stroke="#364862" stroke-width="2" stroke-dasharray="none"/>
+<rect x="115" y="145" width="100" height="90" rx="10" fill="#1a2739" stroke="#84acff" stroke-width="2" />
+<circle cx="165" cy="190" r="18" fill="#54ded3" stroke="none" stroke-width="2"/>
+<text x="165" y="197" text-anchor="middle" font-size="19" font-weight="600" fill="#101827">A</text>
+<rect x="244" y="181" width="52" height="18" rx="6" fill="#ffbc52" stroke="none" stroke-width="2" />
+<rect x="325" y="145" width="100" height="90" rx="10" fill="#1a2739" stroke="#84acff" stroke-width="2" />
+<circle cx="375" cy="190" r="18" fill="#54ded3" stroke="none" stroke-width="2"/>
+<text x="375" y="197" text-anchor="middle" font-size="19" font-weight="600" fill="#101827">B</text>
+<rect x="454" y="181" width="52" height="18" rx="6" fill="#ffbc52" stroke="none" stroke-width="2" />
+<rect x="535" y="145" width="100" height="90" rx="10" fill="#1a2739" stroke="#84acff" stroke-width="2" />
+<circle cx="585" cy="190" r="18" fill="#54ded3" stroke="none" stroke-width="2"/>
+<text x="585" y="197" text-anchor="middle" font-size="19" font-weight="600" fill="#101827">C</text>
+<rect x="664" y="181" width="52" height="18" rx="6" fill="#ffbc52" stroke="none" stroke-width="2" />
+<rect x="745" y="145" width="100" height="90" rx="10" fill="#1a2739" stroke="#84acff" stroke-width="2" />
+<circle cx="795" cy="190" r="18" fill="#54ded3" stroke="none" stroke-width="2"/>
+<text x="795" y="197" text-anchor="middle" font-size="19" font-weight="600" fill="#101827">D</text>
+<path d="M165 136V111H585V129" stroke="#54ded3" stroke-width="3" stroke-linejoin="round" fill="none"/>
+<path d="M585 115L585 138" stroke="#54ded3" stroke-width="3" stroke-dasharray="none"/>
+<path d="M585 138L579 127" stroke="#54ded3" stroke-width="3" stroke-dasharray="none"/>
+<path d="M585 138L591 127" stroke="#54ded3" stroke-width="3" stroke-dasharray="none"/>
+<text x="375" y="276" text-anchor="middle" font-size="22" font-weight="600" fill="#54ded3">Drag center to swap</text>
+<text x="730" y="276" text-anchor="middle" font-size="22" font-weight="600" fill="#ffbc52">Drag gap to space</text>
+</svg>

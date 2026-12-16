@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" lang="en" viewBox="0 0 960 300" font-family="Inter, Arial, PingFang SC, Noto Sans CJK SC, sans-serif">
+<title id="title">A fixed item and two equal Fill items share an inner width of 240</title>
+<rect x="0" y="0" width="960" height="300" rx="20" fill="#101827" stroke="none" stroke-width="2" />
+<path d="M32 38L41 27H61L70 38L51 59Z" stroke="#ffbc52" stroke-width="1" stroke-linejoin="round" fill="#ffbc52"/>
+<path d="M32 38H70M42 27L51 58L60 27" stroke="#101827" stroke-width="2" stroke-linejoin="round" fill="none"/>
+<text x="90" y="53" text-anchor="start" font-size="28" font-weight="600" fill="#f2f6ff">Fill allocation</text>
+<text x="925" y="51" text-anchor="end" font-size="21" font-weight="600" fill="#ffbc52">240 − 60 − 20 = 160</text>
+<path d="M36 73L924 73" stroke="#364862" stroke-width="2" stroke-dasharray="none"/>
+<rect x="90" y="133" width="780" height="100" rx="10" fill="#19273c" stroke="#84acff" stroke-width="2" />
+<rect x="120" y="150" width="180" height="66" rx="10" fill="#24465c" stroke="#54ded3" stroke-width="2" />
+<text x="210" y="191" text-anchor="middle" font-size="22" font-weight="600" fill="#54ded3">Fixed · 60</text>
+<path d="M300 189L300 205" stroke="#ffbc52" stroke-width="2" stroke-dasharray="none"/>
+<path d="M330 189L330 205" stroke="#ffbc52" stroke-width="2" stroke-dasharray="none"/>
+<path d="M300 197L330 197" stroke="#ffbc52" stroke-width="2" stroke-dasharray="none"/>
+<text x="315" y="185" text-anchor="middle" font-size="19" font-weight="600" fill="#ffbc52">10</text>
+<rect x="330" y="150" width="240" height="66" rx="10" fill="#24465c" stroke="#54ded3" stroke-width="2" />
+<text x="450" y="191" text-anchor="middle" font-size="22" font-weight="600" fill="#54ded3">Fill · 80</text>
+<path d="M570 189L570 205" stroke="#ffbc52" stroke-width="2" stroke-dasharray="none"/>
+<path d="M600 189L600 205" stroke="#ffbc52" stroke-width="2" stroke-dasharray="none"/>
+<path d="M570 197L600 197" stroke="#ffbc52" stroke-width="2" stroke-dasharray="none"/>
+<text x="585" y="185" text-anchor="middle" font-size="19" font-weight="600" fill="#ffbc52">10</text>
+<rect x="600" y="150" width="240" height="66" rx="10" fill="#24465c" stroke="#54ded3" stroke-width="2" />
+<text x="720" y="191" text-anchor="middle" font-size="22" font-weight="600" fill="#54ded3">Fill · 80</text>
+<path d="M120 116L120 132" stroke="#ffbc52" stroke-width="2" stroke-dasharray="none"/>
+<path d="M840 116L840 132" stroke="#ffbc52" stroke-width="2" stroke-dasharray="none"/>
+<path d="M120 124L840 124" stroke="#ffbc52" stroke-width="2" stroke-dasharray="none"/>
+<text x="480" y="112" text-anchor="middle" font-size="19" font-weight="600" fill="#ffbc52">Inner width · 240</text>
+</svg>
