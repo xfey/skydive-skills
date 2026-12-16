@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="334" viewBox="0 0 960 334" role="img" lang="zh-CN" aria-labelledby="title desc" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-weight="600" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">音频硬件、缓冲延迟与声道映射</title>
+<desc id="desc">设备类 · CoreAudio · ASIO · I/O 缓冲区 · 128 ÷ 48 kHz ≈ 2.67 ms · 声道映射 · 左 → 1     右 → 2</desc>
+<rect x="0" y="0" width="960" height="334" rx="18" fill="#101a2b" opacity="1"/>
+<rect x="30" y="23" width="6" height="31" rx="3" fill="#61e3c2" opacity="1"/>
+<text x="50" y="48" font-size="26" fill="#f0f6ff" text-anchor="start" data-max="748">音频硬件、缓冲延迟与声道映射</text>
+<text x="930" y="47" font-size="21" fill="#b7a6ff" text-anchor="end" data-max="108">Audition</text>
+<path d="M30 73H930" stroke="#415978" stroke-width="1.5" fill="none"/>
+<rect x="39" y="91" width="282" height="219" rx="11" fill="#1b2d45" opacity="1"/>
+<text x="180" y="124" font-size="21" fill="#61e3c2" text-anchor="middle" data-max="256">设备类</text>
+<g transform="translate(60 141)">
+<rect x="13" y="17" width="214" height="82" rx="9" fill="#101a2b" opacity="1"/>
+<circle cx="51" cy="58" r="25" fill="#61e3c2"/>
+<circle cx="51" cy="58" r="21" fill="#1b2d45"/>
+<circle cx="51" cy="58" r="10" fill="#c2d4eb"/>
+<circle cx="51" cy="58" r="6" fill="#101a2b"/>
+<circle cx="114" cy="58" r="25" fill="#61e3c2"/>
+<circle cx="114" cy="58" r="21" fill="#1b2d45"/>
+<circle cx="114" cy="58" r="10" fill="#c2d4eb"/>
+<circle cx="114" cy="58" r="6" fill="#101a2b"/>
+<rect x="164" y="49" width="8" height="33" rx="2" fill="#61e3c2" opacity="1"/>
+<rect x="178" y="33" width="8" height="49" rx="2" fill="#61e3c2" opacity="1"/>
+<rect x="192" y="41" width="8" height="41" rx="2" fill="#61e3c2" opacity="1"/>
+</g>
+<text x="180" y="291" font-size="18" fill="#c2d4eb" text-anchor="middle" data-max="256">CoreAudio · ASIO</text>
+<rect x="339" y="91" width="282" height="219" rx="11" fill="#1b2d45" opacity="1"/>
+<text x="480" y="124" font-size="21" fill="#82c5ff" text-anchor="middle" data-max="256">I/O 缓冲区</text>
+<g transform="translate(360 141)">
+<rect x="7" y="27" width="51" height="55" rx="4" fill="#82c5ff" opacity="0.24"/>
+<path d="M10 55h45" stroke="#415978" stroke-width="1.6" fill="none"/>
+<path d="M12 45.9V64.1M16 41.9V68.1M20 46.8V63.2M24 42.6V67.4M28 42.7V67.3M32 50.6V59.4M36 40.4V69.6M40 40.9V69.1M44 52.4V57.6M48 41.9V68.1M52 40.0V70.0" stroke="#82c5ff" stroke-width="2.7" fill="none"/>
+<rect x="65" y="27" width="51" height="55" rx="4" fill="#82c5ff" opacity="0.24"/>
+<path d="M68 55h45" stroke="#415978" stroke-width="1.6" fill="none"/>
+<path d="M70 45.9V64.1M74 41.9V68.1M78 46.8V63.2M82 42.6V67.4M86 42.7V67.3M90 50.6V59.4M94 40.4V69.6M98 40.9V69.1M102 52.4V57.6M106 41.9V68.1M110 40.0V70.0" stroke="#82c5ff" stroke-width="2.7" fill="none"/>
+<rect x="123" y="27" width="51" height="55" rx="4" fill="#82c5ff" opacity="0.24"/>
+<path d="M126 55h45" stroke="#415978" stroke-width="1.6" fill="none"/>
+<path d="M128 45.9V64.1M132 41.9V68.1M136 46.8V63.2M140 42.6V67.4M144 42.7V67.3M148 50.6V59.4M152 40.4V69.6M156 40.9V69.1M160 52.4V57.6M164 41.9V68.1M168 40.0V70.0" stroke="#82c5ff" stroke-width="2.7" fill="none"/>
+<rect x="181" y="27" width="51" height="55" rx="4" fill="#82c5ff" opacity="0.24"/>
+<path d="M184 55h45" stroke="#415978" stroke-width="1.6" fill="none"/>
+<path d="M186 45.9V64.1M190 41.9V68.1M194 46.8V63.2M198 42.6V67.4M202 42.7V67.3M206 50.6V59.4M210 40.4V69.6M214 40.9V69.1M218 52.4V57.6M222 41.9V68.1M226 40.0V70.0" stroke="#82c5ff" stroke-width="2.7" fill="none"/>
+<path d="M8 98H56m-7 -6l7 6 -7 6" stroke="#ffca79" stroke-width="2.6" fill="none"/>
+<path d="M7 87V109M58 87V109" stroke="#ffca79" stroke-width="2" fill="none"/>
+</g>
+<text x="480" y="291" font-size="18" fill="#c2d4eb" text-anchor="middle" data-max="256">128 ÷ 48 kHz ≈ 2.67 ms</text>
+<rect x="639" y="91" width="282" height="219" rx="11" fill="#1b2d45" opacity="1"/>
+<text x="780" y="124" font-size="21" fill="#b7a6ff" text-anchor="middle" data-max="256">声道映射</text>
+<g transform="translate(660 141)">
+<rect x="14" y="8" width="46" height="42" rx="6" fill="#101a2b" opacity="1"/>
+<text x="37" y="36" font-size="21" fill="#61e3c2" text-anchor="middle" data-max="40">L</text>
+<rect x="180" y="8" width="46" height="42" rx="6" fill="#101a2b" opacity="1"/>
+<text x="203" y="36" font-size="21" fill="#61e3c2" text-anchor="middle" data-max="40">1</text>
+<path d="M68 29H169m-7 -6l7 6 -7 6" stroke="#61e3c2" stroke-width="2.6" fill="none"/>
+<rect x="14" y="66" width="46" height="42" rx="6" fill="#101a2b" opacity="1"/>
+<text x="37" y="94" font-size="21" fill="#82c5ff" text-anchor="middle" data-max="40">R</text>
+<rect x="180" y="66" width="46" height="42" rx="6" fill="#101a2b" opacity="1"/>
+<text x="203" y="94" font-size="21" fill="#82c5ff" text-anchor="middle" data-max="40">2</text>
+<path d="M68 87H169m-7 -6l7 6 -7 6" stroke="#82c5ff" stroke-width="2.6" fill="none"/>
+</g>
+<text x="780" y="291" font-size="18" fill="#c2d4eb" text-anchor="middle" data-max="256">左 → 1     右 → 2</text>
+</svg>

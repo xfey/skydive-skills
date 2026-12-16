@@ -1249,6 +1249,60 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 - **[Optional vocal reduction and center isolation](./skills/audio/audacity/en/vocal-isolation/SKILL.md)** — Use the downloadable Nyquist effect to separate shared stereo content within a frequency band.
 - **[Zero crossings at edit boundaries](./skills/audio/audacity/en/zero-crossings/SKILL.md)** — Align a cursor or both selection edges with low-amplitude rising crossings to reduce clicks.
 
+### [Adobe Audition](./skills/audio/audition/en/INDEX.md)
+
+- **[Adaptive Noise Reduction, DeNoise and DeReverb](./skills/audio/audition/en/adaptive-restoration/SKILL.md)** — Choose live restoration for a moving floor, broadband noise or excessive room decay.
+- **[Frequency Analysis and Amplitude Statistics](./skills/audio/audition/en/analysis-panels/SKILL.md)** — Compare averaged spectra, inspect sample peaks and read the distribution of RMS levels.
+- **[Essential Sound auto-ducking envelopes](./skills/audio/audition/en/auto-ducking/SKILL.md)** — Generate music or ambience level changes from tagged trigger clips and update them after edits.
+- **[Clip envelopes and track automation lanes](./skills/audio/audition/en/automation-lanes/SKILL.md)** — Choose whether keyframes move with a clip or remain anchored to the session timeline.
+- **[Automation write modes and keyframe thinning](./skills/audio/audition/en/automation-modes/SKILL.md)** — Control when fader moves start recording and what happens when a control is released.
+- **[Track groups, bus faders and the Mix output](./skills/audio/audition/en/bus-routing/SKILL.md)** — Group track outputs under a shared gain stage and place effects on either side of the track fader.
+- **[Center Channel Extractor separation and bleed](./skills/audio/audition/en/center-channel/SKILL.md)** — Isolate or attenuate shared stereo content by position, frequency range and phase similarity.
+- **[Razor cuts, slip edits and ripple scope](./skills/audio/audition/en/clip-edits/SKILL.md)** — Cut across tracks, shift source content inside a fixed clip or close a gap on chosen tracks.
+- **[Clip gain, spot effects and crossfade shapes](./skills/audio/audition/en/clip-fades/SKILL.md)** — Set local level and effects, then shape paired fades across an overlap.
+- **[Single-band, multiband and tube compression](./skills/audio/audition/en/compressors/SKILL.md)** — Control gain reduction across the full signal or isolate it to one of four frequency bands.
+- **[Diagnostics for clicks and clipped peaks](./skills/audio/audition/en/diagnostic-repair/SKILL.md)** — Scan individual events and distinguish impulse removal from clipped-waveform reconstruction.
+- **[Dynamics Processing transfer curves and gates](./skills/audio/audition/en/dynamics-curve/SKILL.md)** — Read input and output levels from the graph and shape expansion, compression and limiting.
+- **[Waveform edits and Multitrack references](./skills/audio/audition/en/editor-modes/SKILL.md)** — Choose where to edit shared media and trace a clip back to its source.
+- **[Effects Rack scope, order and pre-rendering](./skills/audio/audition/en/effects-rack/SKILL.md)** — Place a chain on samples, clips or tracks, compare bypass states and cache expensive processing.
+- **[Parametric Equalizer bands and FFT Filter curves](./skills/audio/audition/en/equalizers/SKILL.md)** — Set pass filters, shelves and bell widths or draw an irregular spectral response.
+- **[Essential Sound types and dialogue controls](./skills/audio/audition/en/essential-sound/SKILL.md)** — Tag groups of clips, match voice loudness and refine generated repair effects.
+- **[Favorites recording and Batch Process exports](./skills/audio/audition/en/favorites-batch/SKILL.md)** — Record a reusable Waveform operation and convert files from multiple folders with one export configuration.
+- **[Audio hardware, buffer latency and channel mapping](./skills/audio/audition/en/hardware-mapping/SKILL.md)** — Set the driver and clock, estimate buffer delay and assign physical ports to channels.
+- **[DeHummer harmonics and DeEsser detection](./skills/audio/audition/en/hum-sibilance/SKILL.md)** — Remove a harmonic series with fixed notches or compress a band only when sibilance crosses threshold.
+- **[OMF handles, FCP XML and AAF interchange](./skills/audio/audition/en/interchange/SKILL.md)** — Package timeline edits and source media with a format supported by the receiving application.
+- **[Keyboard presets, modifier keys and command repeat](./skills/audio/audition/en/keyboard-shortcuts/SKILL.md)** — Find active assignments, resolve conflicts and repeat processing with or without its dialog.
+- **[Hard Limiter timing and true peak ceilings](./skills/audio/audition/en/limiter/SKILL.md)** — Drive peaks into a ceiling, set recovery time and control intersample overshoots.
+- **[Loudness Radar history and meter scales](./skills/audio/audition/en/loudness-radar/SKILL.md)** — Read the radar sweep, momentary ring and true peak display at the end of a mix.
+- **[Clip and session markers, ranges and batch export](./skills/audio/audition/en/markers-export/SKILL.md)** — Set marker scope and export named Waveform ranges as individual files.
+- **[Match Loudness batch targets and true peak limits](./skills/audio/audition/en/match-loudness/SKILL.md)** — Scan files, choose an integrated loudness target and constrain true peaks during normalization.
+- **[Multitrack Mixdown ranges, stems and output channels](./skills/audio/audition/en/mixdown-stems/SKILL.md)** — Select an export range, render separate tracks or buses and map sources to output channels.
+- **[Multichannel import and source channel routing](./skills/audio/audition/en/multichannel/SKILL.md)** — Import grouped or split channels and remap individual sources and effect inputs.
+- **[Capture Noise Print and Noise Reduction (process)](./skills/audio/audition/en/noise-print/SKILL.md)** — Sample a steady noise floor, monitor the removed signal and balance spectral detail against transient smear.
+- **[Phase Meter and Automatic Phase Correction](./skills/audio/audition/en/phase-analysis/SKILL.md)** — Distinguish polarity inversion from a channel offset and align stereo recordings.
+- **[Spectral Pitch Display and pitch correction](./skills/audio/audition/en/pitch-correction/SKILL.md)** — Trace a fundamental, draw local pitch offsets or tune monophonic material to a scale.
+- **[Audio Plug-in Manager scanning and effect layouts](./skills/audio/audition/en/plugin-manager/SKILL.md)** — Scan supported formats, reload an updated effect and request a compatible channel layout.
+- **[Premiere clip and sequence round-trips](./skills/audio/audition/en/premiere-roundtrip/SKILL.md)** — Send one rendered clip or an editable sequence to Audition and return a mix or aligned stems.
+- **[Preview Editor and effect bypass](./skills/audio/audition/en/preview-editor/SKILL.md)** — Compare source and processed waveforms and audition a selection before applying effects.
+- **[Punch and Roll, pre-roll and replacement takes](./skills/audio/audition/en/punch-roll/SKILL.md)** — Set a repeatable recording entry with a lead-in or confine a replacement take to a selected interval.
+- **[Remix duration and transition matching](./skills/audio/audition/en/remix/SKILL.md)** — Rearrange musical sections, constrain edit density and use stretching only for the final duration difference.
+- **[Convolution Reverb and Studio Reverb returns](./skills/audio/audition/en/reverb/SKILL.md)** — Choose an impulse or a synthesized decay and balance the return independently of the dry signal.
+- **[Convert Sample Type and dither shaping](./skills/audio/audition/en/sample-conversion/SKILL.md)** — Resample, change channel count and dither the final reduction to integer PCM.
+- **[Parallel sends before and after the fader](./skills/audio/audition/en/sends/SKILL.md)** — Split a source into a main output and a separately panned send with independent or linked gain.
+- **[Session templates and portable SESX archives](./skills/audio/audition/en/session-archives/SKILL.md)** — Reuse mixer layouts and package source media with a session for transfer or later edits.
+- **[Sidechain sends and compressor detection](./skills/audio/audition/en/sidechain/SKILL.md)** — Use a separate track as a compressor key while preserving both audible output paths.
+- **[Mark Audio, Delete Silence and multitrack splits](./skills/audio/audition/en/silence-diagnostics/SKILL.md)** — Tune level and duration thresholds, then mark content, shorten gaps or split clips in place.
+- **[Sound Remover models and refinement passes](./skills/audio/audition/en/sound-remover/SKILL.md)** — Learn the pattern of an identifiable sound and suppress repeated occurrences in a longer selection.
+- **[Spectral Frequency Display resolution and scale](./skills/audio/audition/en/spectral-display/SKILL.md)** — Trade time detail for frequency separation and adjust the visible dynamic range.
+- **[Spectral selections and harmonic masks](./skills/audio/audition/en/spectral-selection/SKILL.md)** — Isolate narrow bands, follow pitch drift and weight a selection with brush opacity.
+- **[Automatic Speech Alignment for ADR](./skills/audio/audition/en/speech-alignment/SKILL.md)** — Fit replacement dialogue to reference timing and distinguish a constant offset from changing syllable spacing.
+- **[Speech Volume Leveler and the noise floor](./skills/audio/audition/en/speech-leveler/SKILL.md)** — Balance quiet and loud phrases while limiting how much background the leveler lifts.
+- **[Spot Healing Brush and Auto Heal](./skills/audio/audition/en/spot-healing/SKILL.md)** — Replace isolated spectral defects with surrounding audio while preserving adjacent frequencies.
+- **[Stretch and Pitch processing and clip stretching](./skills/audio/audition/en/stretch-pitch/SKILL.md)** — Set exact duration independently of pitch or link both for a tape-speed change.
+- **[5.1 Track Panner and send placement](./skills/audio/audition/en/surround-panner/SKILL.md)** — Position a mono or stereo source in a surround mix and pan a 5.1 send separately.
+- **[Video reference tracks and frame-accurate spotting](./skills/audio/audition/en/video-sync/SKILL.md)** — Align audio to picture using a matching SMPTE ruler, frame snapping and video timecode overlays.
+- **[Zero crossings and snap targets](./skills/audio/audition/en/zero-crossings/SKILL.md)** — Place sample edits near zero amplitude and switch between marker, ruler and frame grids.
+
 ### [Logic Pro](./skills/audio/logic-pro/en/INDEX.md)
 
 - **[Track and region automation editing](./skills/audio/logic-pro/en/automation-lanes/SKILL.md)** — Choose where automation is stored, isolate a level change with boundary points and convert between scopes.

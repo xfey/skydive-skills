@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="334" viewBox="0 0 960 334" role="img" lang="zh-CN" aria-labelledby="title desc" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-weight="600" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">诊断咔嗒声与削波峰值</title>
+<desc id="desc">咔嗒声移除 · 孤立脉冲 · DeClipper · 平顶采样 · 插值法 · 估算峰值</desc>
+<rect x="0" y="0" width="960" height="334" rx="18" fill="#101a2b" opacity="1"/>
+<rect x="30" y="23" width="6" height="31" rx="3" fill="#61e3c2" opacity="1"/>
+<text x="50" y="48" font-size="26" fill="#f0f6ff" text-anchor="start" data-max="748">诊断咔嗒声与削波峰值</text>
+<text x="930" y="47" font-size="21" fill="#b7a6ff" text-anchor="end" data-max="108">Audition</text>
+<path d="M30 73H930" stroke="#415978" stroke-width="1.5" fill="none"/>
+<rect x="39" y="91" width="282" height="219" rx="11" fill="#1b2d45" opacity="1"/>
+<text x="180" y="124" font-size="21" fill="#61e3c2" text-anchor="middle" data-max="256">咔嗒声移除</text>
+<g transform="translate(60 141)">
+<path d="M4 58H236" stroke="#415978" stroke-width="1.6" fill="none"/>
+<path d="M4 58h232" stroke="#415978" stroke-width="1.6" fill="none"/>
+<path d="M6 48.3V67.7M10 51.1V64.9M14 52.9V63.1M18 54.8V61.2M22 49.7V66.3M26 53.0V63.0M30 45.7V70.3M34 54.8V61.2M38 51.0V65.0M42 55.6V60.4M46 50.6V65.4M50 53.4V62.6M54 46.1V69.9M58 51.7V64.3M62 50.5V65.5M66 54.9V61.1M70 52.9V63.1M74 50.0V66.0M78 49.4V66.6M82 47.5V68.5M86 52.2V63.8M90 53.0V63.0M94 55.0V61.0M98 49.1V66.9M102 54.4V61.6M106 45.6V70.4M110 55.2V60.8M114 51.4V64.6M118 55.5V60.5M122 50.5V65.5M126 52.1V63.9M130 46.7V69.3M134 50.6V65.4M138 51.3V64.7M142 55.0V61.0M146 53.0V63.0M150 49.0V67.0M154 50.6V65.4M158 46.9V69.1M162 53.4V62.6M166 53.3V62.7M170 55.2V60.8M174 48.6V67.4M178 55.4V60.6M182 45.7V70.3M186 54.0V62.0M190 52.0V64.0M194 55.2V60.8M198 50.4V65.6M202 50.7V65.3M206 47.6V68.4M210 49.7V66.3M214 52.2V63.8M218 55.3V60.7M222 53.3V62.7M226 48.2V67.8M230 52.0V64.0M234 46.5V69.5" stroke="#61e3c2" stroke-width="2.7" fill="none"/>
+<path d="M6 58H48L52 7L55 105L59 58H166L171 15L176 93L179 58H234" stroke="#ff889e" stroke-width="3" fill="none"/>
+</g>
+<text x="180" y="291" font-size="18" fill="#c2d4eb" text-anchor="middle" data-max="256">孤立脉冲</text>
+<rect x="339" y="91" width="282" height="219" rx="11" fill="#1b2d45" opacity="1"/>
+<text x="480" y="124" font-size="21" fill="#82c5ff" text-anchor="middle" data-max="256">DeClipper</text>
+<g transform="translate(360 141)">
+<path d="M4 58H236" stroke="#415978" stroke-width="1.6" fill="none"/>
+<path d="M5 78.4 8 71.2 11 63.6 14 55.9 17 48.2 20 40.8 23 34.0 26 27.9 29 25 32 25 35 25 38 25 41 25 44 25 47 25 50 25 53 26.4 56 32.3 59 39.0 62 46.3 65 53.9 68 61.6 71 69.3 74 76.6 77 83.3 80 89.2 83 91 86 91 89 91 92 91 95 91 98 91 101 91 104 91 107 88.5 110 82.4 113 75.6 116 68.3 119 60.6 122 52.8 125 45.2 128 38.0 131 31.5 134 25.7 137 25 140 25 143 25 146 25 149 25 152 25 155 25 158 25 161 28.7 164 34.9 167 41.8 170 49.2 173 56.9 176 64.7 179 72.2 182 79.3 185 85.7 188 91 191 91 194 91 197 91 200 91 203 91 206 91 209 91 212 91 215 86.2 218 79.8 221 72.8 224 65.3 227 57.5 230 49.8 233 42.3" stroke="#82c5ff" stroke-width="3" fill="none"/>
+<path d="M4 25H236M4 91H236" stroke="#ff889e" stroke-width="1.5" fill="none" stroke-dasharray="5 6"/>
+</g>
+<text x="480" y="291" font-size="18" fill="#c2d4eb" text-anchor="middle" data-max="256">平顶采样</text>
+<rect x="639" y="91" width="282" height="219" rx="11" fill="#1b2d45" opacity="1"/>
+<text x="780" y="124" font-size="21" fill="#b7a6ff" text-anchor="middle" data-max="256">插值法</text>
+<g transform="translate(660 141)">
+<path d="M4 58H236" stroke="#415978" stroke-width="1.6" fill="none"/>
+<path d="M5 78.4 8 71.2 11 63.6 14 55.9 17 48.2 20 40.8 23 34.0 26 27.9 29 22.7 32 18.7 35 15.8 38 14.3 41 14.1 44 15.3 47 17.8 50 21.6 53 26.4 56 32.3 59 39.0 62 46.3 65 53.9 68 61.6 71 69.3 74 76.6 77 83.3 80 89.2 83 94.2 86 98.0 89 100.6 92 101.9 95 101.8 98 100.3 101 97.6 104 93.6 107 88.5 110 82.4 113 75.6 116 68.3 119 60.6 122 52.8 125 45.2 128 38.0 131 31.5 134 25.7 137 21.0 140 17.4 143 15.0 146 14.0 149 14.4 152 16.1 155 19.1 158 23.4 161 28.7 164 34.9 167 41.8 170 49.2 173 56.9 176 64.7 179 72.2 182 79.3 185 85.7 188 91.3 191 95.8 194 99.2 197 101.3 200 102.0 203 101.4 206 99.4 209 96.1 212 91.7 215 86.2 218 79.8 221 72.8 224 65.3 227 57.5 230 49.8 233 42.3" stroke="#b7a6ff" stroke-width="3" fill="none"/>
+<path d="M4 25H236M4 91H236" stroke="#ff889e" stroke-width="1.5" fill="none" stroke-dasharray="5 6"/>
+</g>
+<text x="780" y="291" font-size="18" fill="#c2d4eb" text-anchor="middle" data-max="256">估算峰值</text>
+</svg>

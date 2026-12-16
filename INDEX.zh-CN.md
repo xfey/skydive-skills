@@ -1249,6 +1249,60 @@
 - **[可选人声消除与中央声像隔离](./skills/audio/audacity/zh-CN/vocal-isolation/SKILL.md)** — 使用另行下载的 Nyquist 效果，在指定频带内分离立体声共有成分。
 - **[编辑边界的过零点](./skills/audio/audacity/zh-CN/zero-crossings/SKILL.md)** — 将光标或选区两端对准低振幅的上行过零点，减轻接缝爆音。
 
+### [Adobe Audition](./skills/audio/audition/zh-CN/INDEX.md)
+
+- **[自适应降噪、降噪与减少混响](./skills/audio/audition/zh-CN/adaptive-restoration/SKILL.md)** — 针对变化的底噪、宽频噪声或过长的房间尾音选择实时修复效果。
+- **[频率分析与振幅统计数据](./skills/audio/audition/zh-CN/analysis-panels/SKILL.md)** — 对照平均频谱，检查采样峰值并读取 RMS 电平分布。
+- **[基本声音自动闪避包络](./skills/audio/audition/zh-CN/auto-ducking/SKILL.md)** — 依据已分类的触发剪辑生成音乐或环境音量变化，剪辑改动后更新包络。
+- **[剪辑包络与轨道自动化通道](./skills/audio/audition/zh-CN/automation-lanes/SKILL.md)** — 决定关键帧随剪辑移动还是固定在会话时间线上。
+- **[自动化写入模式与关键帧精简](./skills/audio/audition/zh-CN/automation-modes/SKILL.md)** — 控制推子何时开始记录，以及松开后继续写入还是返回原包络。
+- **[轨道分组、总线推子与混音输出](./skills/audio/audition/zh-CN/bus-routing/SKILL.md)** — 将多条轨道输出汇入共同的增益级，并选择轨道效果相对推子的位置。
+- **[中置声道提取器的分离与渗透](./skills/audio/audition/zh-CN/center-channel/SKILL.md)** — 依据位置、频率范围和相位相似度分离或衰减立体声共有成分。
+- **[剃刀拆分、滑动编辑与波纹删除范围](./skills/audio/audition/zh-CN/clip-edits/SKILL.md)** — 跨轨拆分，在固定剪辑内移动源内容，或只收拢指定轨道的间隔。
+- **[剪辑增益、局部效果与交叉淡化曲线](./skills/audio/audition/zh-CN/clip-fades/SKILL.md)** — 设置局部电平与效果，调整重叠区内成对淡化的形状。
+- **[单频段、多频段与电子管建模压缩](./skills/audio/audition/zh-CN/compressors/SKILL.md)** — 让全频信号联动衰减，或只压缩四个频段中的指定频段。
+- **[诊断咔嗒声与削波峰值](./skills/audio/audition/zh-CN/diagnostic-repair/SKILL.md)** — 扫描单个问题，区分脉冲移除与削波波形重建。
+- **[动态处理的传输曲线与噪声门](./skills/audio/audition/zh-CN/dynamics-curve/SKILL.md)** — 读懂输入与输出电平曲线，设置扩展、压缩与限幅。
+- **[波形编辑与多轨会话的源文件引用](./skills/audio/audition/zh-CN/editor-modes/SKILL.md)** — 区分源文件编辑和剪辑编辑，追踪多个剪辑共用的媒体。
+- **[效果组的作用范围、顺序与预渲染](./skills/audio/audition/zh-CN/effects-rack/SKILL.md)** — 给采样、剪辑或轨道添加效果链，比较旁路状态并缓存高负载处理。
+- **[参数均衡器频段与 FFT 滤波器曲线](./skills/audio/audition/zh-CN/equalizers/SKILL.md)** — 设置高低通、搁架及钟形带宽，或绘制不规则频率响应。
+- **[基本声音分类与对话控件](./skills/audio/audition/zh-CN/essential-sound/SKILL.md)** — 批量标记剪辑类型，匹配人声响度并细调生成的修复效果。
+- **[收藏夹宏录制与批处理导出](./skills/audio/audition/zh-CN/favorites-batch/SKILL.md)** — 录制可复用的波形操作，使用同一导出设置转换多个文件夹中的素材。
+- **[音频硬件、缓冲延迟与声道映射](./skills/audio/audition/zh-CN/hardware-mapping/SKILL.md)** — 选择驱动和时钟，估算缓冲延迟并为各声道分配硬件端口。
+- **[消除嗡嗡声的谐波与消除齿音的检测频段](./skills/audio/audition/zh-CN/hum-sibilance/SKILL.md)** — 用固定陷波去除整组谐波，或在齿音超过阈值时压缩指定频带。
+- **[OMF 手柄、FCP XML 与 AAF 交换](./skills/audio/audition/zh-CN/interchange/SKILL.md)** — 根据接收应用支持的格式打包时间线编辑与源媒体。
+- **[键盘预设、修饰键与重复命令](./skills/audio/audition/zh-CN/keyboard-shortcuts/SKILL.md)** — 查找当前绑定、解决按键冲突，选择是否打开对话框重复处理。
+- **[强制限幅的时间参数与真峰值上限](./skills/audio/audition/zh-CN/limiter/SKILL.md)** — 调节输入、峰值上限和恢复时间，控制采样间峰值。
+- **[响度雷达历史与仪表刻度](./skills/audio/audition/zh-CN/loudness-radar/SKILL.md)** — 在混音末端读取雷达扫描、瞬时响度环和真峰值。
+- **[剪辑标记、会话标记与范围批量导出](./skills/audio/audition/zh-CN/markers-export/SKILL.md)** — 指定标记归属，把波形中命名的范围分别导出为文件。
+- **[批量匹配响度与真峰值限制](./skills/audio/audition/zh-CN/match-loudness/SKILL.md)** — 扫描多个文件，指定综合响度目标，在标准化时限制真峰值。
+- **[多轨混音范围、分轨与输出声道](./skills/audio/audition/zh-CN/mixdown-stems/SKILL.md)** — 选择导出范围，分别渲染轨道或总线，将信号分配到输出声道。
+- **[多声道导入与源声道路由](./skills/audio/audition/zh-CN/multichannel/SKILL.md)** — 合并或拆分导入多个声道，重设单独的源声道及效果输入。
+- **[捕捉噪声样本与降噪（处理）](./skills/audio/audition/zh-CN/noise-print/SKILL.md)** — 采集稳定底噪，监听被减去的信号，权衡频率细节与瞬态拖尾。
+- **[相位表与自动相位校正](./skills/audio/audition/zh-CN/phase-analysis/SKILL.md)** — 区分极性反转和声道时间差，校正立体声录音。
+- **[频谱音高显示与手动音高更正](./skills/audio/audition/zh-CN/pitch-correction/SKILL.md)** — 跟踪基频，绘制局部音高偏移，或将单音素材校正到指定音阶。
+- **[音频插件管理器扫描与效果布局](./skills/audio/audition/zh-CN/plugin-manager/SKILL.md)** — 扫描支持的格式，重新载入更新后的效果并请求兼容的声道布局。
+- **[Premiere 片段与序列往返编辑](./skills/audio/audition/zh-CN/premiere-roundtrip/SKILL.md)** — 发送单个渲染片段或可编辑序列到 Audition，再返回混音或对齐的分轨。
+- **[预览编辑器与效果旁路](./skills/audio/audition/zh-CN/preview-editor/SKILL.md)** — 应用效果前对照原始和处理后的波形，试听选区的变化。
+- **[穿插并滚动录制、预卷与替换录音](./skills/audio/audition/zh-CN/punch-roll/SKILL.md)** — 设置带预卷的固定录音切入点，或把替换录音限制在指定区间。
+- **[重新混音的目标时长与过渡匹配](./skills/audio/audition/zh-CN/remix/SKILL.md)** — 重排音乐段落，约束剪辑密度，用拉伸补齐剩余时长差。
+- **[卷积混响与室内混响的总线返回](./skills/audio/audition/zh-CN/reverb/SKILL.md)** — 选择脉冲响应或合成衰减，独立控制混响返回与干声的比例。
+- **[转换采样类型与抖动噪声修整](./skills/audio/audition/zh-CN/sample-conversion/SKILL.md)** — 重采样、更改声道数量，并在最终降低至整数 PCM 位深时加入抖动。
+- **[推子前与推子后的并行发送](./skills/audio/audition/zh-CN/sends/SKILL.md)** — 将源信号分为主输出和独立声像的发送，决定发送量是否跟随推子。
+- **[会话模板与可移植的 SESX 存档](./skills/audio/audition/zh-CN/session-archives/SKILL.md)** — 复用混合器布局，将会话与源媒体打包以迁移或继续编辑。
+- **[侧链发送与压缩器检测](./skills/audio/audition/zh-CN/sidechain/SKILL.md)** — 用另一轨信号触发压缩器，同时保留两条可听输出路径。
+- **[标记音频、删除静音与多轨拆分](./skills/audio/audition/zh-CN/silence-diagnostics/SKILL.md)** — 设定电平和时长阈值，再标记内容、缩短间隔或原位拆分剪辑。
+- **[声音移除的模型与改进遍数](./skills/audio/audition/zh-CN/sound-remover/SKILL.md)** — 学习特定声音的变化规律，抑制较长选区中的同类声音。
+- **[频谱频率显示的分辨率与刻度](./skills/audio/audition/zh-CN/spectral-display/SKILL.md)** — 权衡时间细节和频率分离度，调节可见动态范围。
+- **[频谱选区与谐波选择](./skills/audio/audition/zh-CN/spectral-selection/SKILL.md)** — 隔离窄频带、追踪音高变化，用画笔不透明度控制选区权重。
+- **[自动语音对齐与 ADR 同步](./skills/audio/audition/zh-CN/speech-alignment/SKILL.md)** — 将补录对白对齐参考录音，区分整体偏移与音节间距变化。
+- **[语音音量均衡与底噪控制](./skills/audio/audition/zh-CN/speech-leveler/SKILL.md)** — 平衡轻重语句，同时限制均衡器对背景噪声的提升。
+- **[污点修复画笔与自动修复](./skills/audio/audition/zh-CN/spot-healing/SKILL.md)** — 根据周围音频修复孤立的频谱瑕疵，保留相邻频率。
+- **[伸缩与变调处理及多轨剪辑拉伸](./skills/audio/audition/zh-CN/stretch-pitch/SKILL.md)** — 独立设定时长和音高，或联动两者模拟磁带变速。
+- **[5.1 轨道声像器与发送定位](./skills/audio/audition/zh-CN/surround-panner/SKILL.md)** — 在环绕混音中定位单声道或立体声源，单独调整 5.1 发送的声像。
+- **[视频参考轨道与逐帧定位](./skills/audio/audition/zh-CN/video-sync/SKILL.md)** — 通过匹配的 SMPTE 标尺、帧对齐和视频时间码叠加将音频对准画面。
+- **[过零点与对齐目标](./skills/audio/audition/zh-CN/zero-crossings/SKILL.md)** — 让采样剪切点靠近零振幅，并在标记、标尺与帧网格间切换。
+
 ### [Logic Pro](./skills/audio/logic-pro/zh-CN/INDEX.md)
 
 - **[轨道与片段自动化编辑](./skills/audio/logic-pro/zh-CN/automation-lanes/SKILL.md)** — 选择自动化存储位置，用边界点限制电平变化并转换自动化的归属。

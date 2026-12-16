@@ -1094,6 +1094,149 @@
       ]
     },
     {
+      "id": "audition",
+      "name": "Adobe Audition",
+      "shortName": "Audition",
+      "category": "audio",
+      "aliases": [
+        "Au",
+        "Adobe Au",
+        "Audition CC",
+        "Adobe Audition CC",
+        "音频后期",
+        "音频修复",
+        "多轨混音"
+      ],
+      "description": {
+        "en": "Repair audio in the spectral display, mix multitrack sessions and deliver loudness-matched files and stems.",
+        "zh-CN": "在频谱显示中修复音频，编辑多轨会话，混音并交付响度匹配的文件和分轨。"
+      },
+      "website": "https://www.adobe.com/products/audition.html",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "brandColor": "#9999FF",
+      "icon": "skills/audio/audition/icon.svg",
+      "languages": [
+        "en",
+        "zh-CN"
+      ],
+      "skillCounts": {
+        "en": 51,
+        "zh-CN": 51
+      },
+      "uniqueSkillCount": 51,
+      "indexPath": "skills/audio/audition/INDEX.md",
+      "sections": [
+        {
+          "id": "waveform-recording",
+          "title": {
+            "en": "Waveform & Recording",
+            "zh-CN": "波形与录音"
+          },
+          "skills": [
+            "editor-modes",
+            "hardware-mapping",
+            "keyboard-shortcuts",
+            "zero-crossings",
+            "punch-roll",
+            "markers-export",
+            "sample-conversion",
+            "multichannel"
+          ]
+        },
+        {
+          "id": "spectral-restoration",
+          "title": {
+            "en": "Spectral & Repair",
+            "zh-CN": "频谱与修复"
+          },
+          "skills": [
+            "spectral-display",
+            "spectral-selection",
+            "spot-healing",
+            "noise-print",
+            "adaptive-restoration",
+            "sound-remover",
+            "diagnostic-repair",
+            "hum-sibilance",
+            "silence-diagnostics",
+            "phase-analysis"
+          ]
+        },
+        {
+          "id": "multitrack-editing",
+          "title": {
+            "en": "Multitrack & Sync",
+            "zh-CN": "多轨与对齐"
+          },
+          "skills": [
+            "clip-edits",
+            "clip-fades",
+            "stretch-pitch",
+            "pitch-correction",
+            "remix",
+            "speech-alignment",
+            "video-sync",
+            "center-channel"
+          ]
+        },
+        {
+          "id": "effects-dynamics",
+          "title": {
+            "en": "Effects & Dynamics",
+            "zh-CN": "效果与动态"
+          },
+          "skills": [
+            "effects-rack",
+            "preview-editor",
+            "plugin-manager",
+            "equalizers",
+            "compressors",
+            "dynamics-curve",
+            "limiter",
+            "reverb",
+            "speech-leveler"
+          ]
+        },
+        {
+          "id": "mixing-routing",
+          "title": {
+            "en": "Mixing & Routing",
+            "zh-CN": "混音与路由"
+          },
+          "skills": [
+            "bus-routing",
+            "sends",
+            "sidechain",
+            "automation-lanes",
+            "automation-modes",
+            "essential-sound",
+            "auto-ducking",
+            "surround-panner",
+            "analysis-panels"
+          ]
+        },
+        {
+          "id": "loudness-delivery",
+          "title": {
+            "en": "Loudness & Delivery",
+            "zh-CN": "响度与交付"
+          },
+          "skills": [
+            "loudness-radar",
+            "match-loudness",
+            "favorites-batch",
+            "mixdown-stems",
+            "session-archives",
+            "premiere-roundtrip",
+            "interchange"
+          ]
+        }
+      ]
+    },
+    {
       "id": "logic-pro",
       "name": "Logic Pro",
       "shortName": "Logic Pro",
@@ -39632,6 +39775,4416 @@
       ],
       "imageCount": 1,
       "section": "clip-editing"
+    },
+    {
+      "id": "audition/en/adaptive-restoration",
+      "slug": "adaptive-restoration",
+      "name": "audition-adaptive-restoration",
+      "title": "Adaptive Noise Reduction, DeNoise and DeReverb",
+      "description": "Choose live restoration for a moving floor, broadband noise or excessive room decay.",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Adaptive Noise Reduction",
+        "DeNoise",
+        "DeReverb"
+      ],
+      "sources": [
+        {
+          "title": "Applying noise reduction techniques and restoration effects | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/effects-reference/noise-reduction-restoration-effects.html"
+        },
+        {
+          "title": "Applying effects while working on multitrack sessions | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/applying-effects/applying-effects-multitrack-editor.html"
+        }
+      ],
+      "path": "skills/audio/audition/en/adaptive-restoration/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/en/adaptive-restoration/SKILL.md",
+      "webPath": "skills/audio/audition/en/adaptive-restoration/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/en/adaptive-restoration/",
+      "assets": [
+        "skills/audio/audition/en/adaptive-restoration/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "spectral-restoration"
+    },
+    {
+      "id": "audition/en/analysis-panels",
+      "slug": "analysis-panels",
+      "name": "audition-analysis-panels",
+      "title": "Frequency Analysis and Amplitude Statistics",
+      "description": "Compare averaged spectra, inspect sample peaks and read the distribution of RMS levels.",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Frequency Analysis",
+        "Amplitude Statistics",
+        "RMS"
+      ],
+      "sources": [
+        {
+          "title": "Use Audition to analyze phase, frequency, & amplitude | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/editing-audio-files/analyzing-phase-frequency-amplitude.html"
+        },
+        {
+          "title": "Selecting audio & audio ranges in Adobe audition | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/editing-audio-files/selecting-audio.html"
+        }
+      ],
+      "path": "skills/audio/audition/en/analysis-panels/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/en/analysis-panels/SKILL.md",
+      "webPath": "skills/audio/audition/en/analysis-panels/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/en/analysis-panels/",
+      "assets": [
+        "skills/audio/audition/en/analysis-panels/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "mixing-routing"
+    },
+    {
+      "id": "audition/en/auto-ducking",
+      "slug": "auto-ducking",
+      "name": "audition-auto-ducking",
+      "title": "Essential Sound auto-ducking envelopes",
+      "description": "Generate music or ambience level changes from tagged trigger clips and update them after edits.",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Ducking",
+        "Essential Sound",
+        "Reduce By",
+        "Fades"
+      ],
+      "sources": [
+        {
+          "title": "Understand editing audio and using essential sound panel | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/editing-audio-files/essential-sound-panel.html"
+        },
+        {
+          "title": "Automate mixes with envelopes in Adobe Audition CC | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/mixing-multitrack-sessions/automating-mixes-envelopes1.html"
+        }
+      ],
+      "path": "skills/audio/audition/en/auto-ducking/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/en/auto-ducking/SKILL.md",
+      "webPath": "skills/audio/audition/en/auto-ducking/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/en/auto-ducking/",
+      "assets": [
+        "skills/audio/audition/en/auto-ducking/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "mixing-routing"
+    },
+    {
+      "id": "audition/en/automation-lanes",
+      "slug": "automation-lanes",
+      "name": "audition-automation-lanes",
+      "title": "Clip envelopes and track automation lanes",
+      "description": "Choose whether keyframes move with a clip or remain anchored to the session timeline.",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Clip Envelopes",
+        "Automation Lanes",
+        "Keyframes"
+      ],
+      "sources": [
+        {
+          "title": "Automate mixes with envelopes in Adobe Audition CC | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/mixing-multitrack-sessions/automating-mixes-envelopes1.html"
+        },
+        {
+          "title": "Applying effects while working on multitrack sessions | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/applying-effects/applying-effects-multitrack-editor.html"
+        }
+      ],
+      "path": "skills/audio/audition/en/automation-lanes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/en/automation-lanes/SKILL.md",
+      "webPath": "skills/audio/audition/en/automation-lanes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/en/automation-lanes/",
+      "assets": [
+        "skills/audio/audition/en/automation-lanes/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "mixing-routing"
+    },
+    {
+      "id": "audition/en/automation-modes",
+      "slug": "automation-modes",
+      "name": "audition-automation-modes",
+      "title": "Automation write modes and keyframe thinning",
+      "description": "Control when fader moves start recording and what happens when a control is released.",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Read",
+        "Write",
+        "Latch",
+        "Touch",
+        "Automation"
+      ],
+      "sources": [
+        {
+          "title": "Automate mixes with envelopes in Adobe Audition CC | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/mixing-multitrack-sessions/automating-mixes-envelopes1.html"
+        }
+      ],
+      "path": "skills/audio/audition/en/automation-modes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/en/automation-modes/SKILL.md",
+      "webPath": "skills/audio/audition/en/automation-modes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/en/automation-modes/",
+      "assets": [
+        "skills/audio/audition/en/automation-modes/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "mixing-routing"
+    },
+    {
+      "id": "audition/en/bus-routing",
+      "slug": "bus-routing",
+      "name": "audition-bus-routing",
+      "title": "Track groups, bus faders and the Mix output",
+      "description": "Group track outputs under a shared gain stage and place effects on either side of the track fader.",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Bus Track",
+        "Mixer",
+        "Mix Track",
+        "Pre-Fader"
+      ],
+      "sources": [
+        {
+          "title": "Use basic multitrack controls for Adobe Audition | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/mixing-multitrack-sessions/basic-multitrack-controls.html"
+        },
+        {
+          "title": "Routing and EQ controls in a multitrack session | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/mixing-multitrack-sessions/multitrack-routing-eq-controls.html"
+        },
+        {
+          "title": "Applying effects while working on multitrack sessions | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/applying-effects/applying-effects-multitrack-editor.html"
+        },
+        {
+          "title": "Learn and understand the default keyboard shortcuts | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/keyboard-shortcuts/default-keyboard-shortcuts.html"
+        }
+      ],
+      "path": "skills/audio/audition/en/bus-routing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/en/bus-routing/SKILL.md",
+      "webPath": "skills/audio/audition/en/bus-routing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/en/bus-routing/",
+      "assets": [
+        "skills/audio/audition/en/bus-routing/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "mixing-routing"
+    },
+    {
+      "id": "audition/en/center-channel",
+      "slug": "center-channel",
+      "name": "audition-center-channel",
+      "title": "Center Channel Extractor separation and bleed",
+      "description": "Isolate or attenuate shared stereo content by position, frequency range and phase similarity.",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Center Channel Extractor",
+        "Stereo Imagery",
+        "Phase Discrimination"
+      ],
+      "sources": [
+        {
+          "title": "Stereo imagery effects | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/effects-reference/stereo-imagery-effects.html"
+        },
+        {
+          "title": "Use Audition to analyze phase, frequency, & amplitude | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/editing-audio-files/analyzing-phase-frequency-amplitude.html"
+        }
+      ],
+      "path": "skills/audio/audition/en/center-channel/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/en/center-channel/SKILL.md",
+      "webPath": "skills/audio/audition/en/center-channel/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/en/center-channel/",
+      "assets": [
+        "skills/audio/audition/en/center-channel/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "multitrack-editing"
+    },
+    {
+      "id": "audition/en/clip-edits",
+      "slug": "clip-edits",
+      "name": "audition-clip-edits",
+      "title": "Razor cuts, slip edits and ripple scope",
+      "description": "Cut across tracks, shift source content inside a fixed clip or close a gap on chosen tracks.",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Razor",
+        "Razor All Clips",
+        "Slip",
+        "Ripple Delete"
+      ],
+      "sources": [
+        {
+          "title": "Understand how to edit and arrange clips | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/mixing-multitrack-sessions/arranging-editing-multitrack-clips.html"
+        },
+        {
+          "title": "Learn and understand the default keyboard shortcuts | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/keyboard-shortcuts/default-keyboard-shortcuts.html"
+        },
+        {
+          "title": "Using the visual keyboard shortcuts and customizing shortcuts | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/workspace-and-setup/finding-customizing-shortcuts.html"
+        }
+      ],
+      "path": "skills/audio/audition/en/clip-edits/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/en/clip-edits/SKILL.md",
+      "webPath": "skills/audio/audition/en/clip-edits/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/en/clip-edits/",
+      "assets": [
+        "skills/audio/audition/en/clip-edits/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "multitrack-editing"
+    },
+    {
+      "id": "audition/en/clip-fades",
+      "slug": "clip-fades",
+      "name": "audition-clip-fades",
+      "title": "Clip gain, spot effects and crossfade shapes",
+      "description": "Set local level and effects, then shape paired fades across an overlap.",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Clip Gain",
+        "Clip Effects",
+        "Crossfade",
+        "Cosine"
+      ],
+      "sources": [
+        {
+          "title": "Match, fade, & mix clip volume with Adobe Audition | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/mixing-multitrack-sessions/clip-volume-matching-fading-mixing.html"
+        },
+        {
+          "title": "Automate mixes with envelopes in Adobe Audition CC | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/mixing-multitrack-sessions/automating-mixes-envelopes1.html"
+        },
+        {
+          "title": "Applying effects while working on multitrack sessions | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/applying-effects/applying-effects-multitrack-editor.html"
+        },
+        {
+          "title": "Understand how to edit and arrange clips | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/mixing-multitrack-sessions/arranging-editing-multitrack-clips.html"
+        }
+      ],
+      "path": "skills/audio/audition/en/clip-fades/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/en/clip-fades/SKILL.md",
+      "webPath": "skills/audio/audition/en/clip-fades/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/en/clip-fades/",
+      "assets": [
+        "skills/audio/audition/en/clip-fades/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "multitrack-editing"
+    },
+    {
+      "id": "audition/en/compressors",
+      "slug": "compressors",
+      "name": "audition-compressors",
+      "title": "Single-band, multiband and tube compression",
+      "description": "Control gain reduction across the full signal or isolate it to one of four frequency bands.",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Single-band Compressor",
+        "Multiband Compressor",
+        "Tube-modeled Compressor"
+      ],
+      "sources": [
+        {
+          "title": "Apply amplitude and compression effects to audio | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/effects-reference/amplitude-compression-effects.html"
+        },
+        {
+          "title": "Using effects control in Audition | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/applying-effects/effects-controls.html"
+        }
+      ],
+      "path": "skills/audio/audition/en/compressors/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/en/compressors/SKILL.md",
+      "webPath": "skills/audio/audition/en/compressors/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/en/compressors/",
+      "assets": [
+        "skills/audio/audition/en/compressors/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "effects-dynamics"
+    },
+    {
+      "id": "audition/en/diagnostic-repair",
+      "slug": "diagnostic-repair",
+      "name": "audition-diagnostic-repair",
+      "title": "Diagnostics for clicks and clipped peaks",
+      "description": "Scan individual events and distinguish impulse removal from clipped-waveform reconstruction.",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Diagnostics",
+        "DeClicker",
+        "DeClipper",
+        "Automatic Click Remover"
+      ],
+      "sources": [
+        {
+          "title": "Diagnostics effects in Adobe Audition | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/effects-reference/diagnostics-effects-waveform-editor-only.html"
+        },
+        {
+          "title": "Applying noise reduction techniques and restoration effects | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/effects-reference/noise-reduction-restoration-effects.html"
+        }
+      ],
+      "path": "skills/audio/audition/en/diagnostic-repair/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/en/diagnostic-repair/SKILL.md",
+      "webPath": "skills/audio/audition/en/diagnostic-repair/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/en/diagnostic-repair/",
+      "assets": [
+        "skills/audio/audition/en/diagnostic-repair/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "spectral-restoration"
+    },
+    {
+      "id": "audition/en/dynamics-curve",
+      "slug": "dynamics-curve",
+      "name": "audition-dynamics-curve",
+      "title": "Dynamics Processing transfer curves and gates",
+      "description": "Read input and output levels from the graph and shape expansion, compression and limiting.",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Dynamics Processing",
+        "Dynamics",
+        "Auto Gate",
+        "Expander"
+      ],
+      "sources": [
+        {
+          "title": "Apply amplitude and compression effects to audio | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/effects-reference/amplitude-compression-effects.html"
+        }
+      ],
+      "path": "skills/audio/audition/en/dynamics-curve/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/en/dynamics-curve/SKILL.md",
+      "webPath": "skills/audio/audition/en/dynamics-curve/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/en/dynamics-curve/",
+      "assets": [
+        "skills/audio/audition/en/dynamics-curve/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "effects-dynamics"
+    },
+    {
+      "id": "audition/en/editor-modes",
+      "slug": "editor-modes",
+      "name": "audition-editor-modes",
+      "title": "Waveform edits and Multitrack references",
+      "description": "Choose where to edit shared media and trace a clip back to its source.",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Waveform",
+        "Multitrack",
+        "SESX"
+      ],
+      "sources": [
+        {
+          "title": "Using Audition to view, zoom, and navigate audio | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/workspace-and-setup/viewing-zooming-navigating-audio.html"
+        },
+        {
+          "title": "Create, open, or import audio files in Audition | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/importing-recording-and-playing/creating-opening-files.html"
+        },
+        {
+          "title": "Understand how to edit and arrange clips | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/mixing-multitrack-sessions/arranging-editing-multitrack-clips.html"
+        },
+        {
+          "title": "Learn and understand the default keyboard shortcuts | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/keyboard-shortcuts/default-keyboard-shortcuts.html"
+        }
+      ],
+      "path": "skills/audio/audition/en/editor-modes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/en/editor-modes/SKILL.md",
+      "webPath": "skills/audio/audition/en/editor-modes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/en/editor-modes/",
+      "assets": [
+        "skills/audio/audition/en/editor-modes/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "waveform-recording"
+    },
+    {
+      "id": "audition/en/effects-rack",
+      "slug": "effects-rack",
+      "name": "audition-effects-rack",
+      "title": "Effects Rack scope, order and pre-rendering",
+      "description": "Place a chain on samples, clips or tracks, compare bypass states and cache expensive processing.",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Effects Rack",
+        "Clip Effects",
+        "Track Effects",
+        "Pre-render"
+      ],
+      "sources": [
+        {
+          "title": "Using effects control in Audition | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/applying-effects/effects-controls.html"
+        },
+        {
+          "title": "Working with waveform editor and applying effects | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/applying-effects/applying-effects-waveform-editor.html"
+        },
+        {
+          "title": "Applying effects while working on multitrack sessions | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/applying-effects/applying-effects-multitrack-editor.html"
+        }
+      ],
+      "path": "skills/audio/audition/en/effects-rack/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/en/effects-rack/SKILL.md",
+      "webPath": "skills/audio/audition/en/effects-rack/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/en/effects-rack/",
+      "assets": [
+        "skills/audio/audition/en/effects-rack/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "effects-dynamics"
+    },
+    {
+      "id": "audition/en/equalizers",
+      "slug": "equalizers",
+      "name": "audition-equalizers",
+      "title": "Parametric Equalizer bands and FFT Filter curves",
+      "description": "Set pass filters, shelves and bell widths or draw an irregular spectral response.",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Parametric Equalizer",
+        "FFT Filter",
+        "High Pass",
+        "Q"
+      ],
+      "sources": [
+        {
+          "title": "Use filter & equalizer effects with Adobe Audition | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/effects-reference/filter-equalizer-effects.html"
+        },
+        {
+          "title": "Apply amplitude and compression effects to audio | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/effects-reference/amplitude-compression-effects.html"
+        }
+      ],
+      "path": "skills/audio/audition/en/equalizers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/en/equalizers/SKILL.md",
+      "webPath": "skills/audio/audition/en/equalizers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/en/equalizers/",
+      "assets": [
+        "skills/audio/audition/en/equalizers/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "effects-dynamics"
+    },
+    {
+      "id": "audition/en/essential-sound",
+      "slug": "essential-sound",
+      "name": "audition-essential-sound",
+      "title": "Essential Sound types and dialogue controls",
+      "description": "Tag groups of clips, match voice loudness and refine generated repair effects.",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Essential Sound",
+        "Dialogue",
+        "Music",
+        "SFX",
+        "Ambience"
+      ],
+      "sources": [
+        {
+          "title": "Understand editing audio and using essential sound panel | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/editing-audio-files/essential-sound-panel.html"
+        },
+        {
+          "title": "Applying effects while working on multitrack sessions | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/applying-effects/applying-effects-multitrack-editor.html"
+        }
+      ],
+      "path": "skills/audio/audition/en/essential-sound/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/en/essential-sound/SKILL.md",
+      "webPath": "skills/audio/audition/en/essential-sound/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/en/essential-sound/",
+      "assets": [
+        "skills/audio/audition/en/essential-sound/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "mixing-routing"
+    },
+    {
+      "id": "audition/en/favorites-batch",
+      "slug": "favorites-batch",
+      "name": "audition-favorites-batch",
+      "title": "Favorites recording and Batch Process exports",
+      "description": "Record a reusable Waveform operation and convert files from multiple folders with one export configuration.",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Favorites",
+        "Batch Process",
+        "Export Settings"
+      ],
+      "sources": [
+        {
+          "title": "Save and export audio files in Audition | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/saving-and-exporting/saving-exporting-files1.html"
+        },
+        {
+          "title": "Fixed issues in Adobe Audition | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/introduction/fixed-issues.html"
+        },
+        {
+          "title": "Adobe Audition CC Help and Tutorials (2015)",
+          "url": "https://helpx.adobe.com/archive/en/audition/cc/2015/audition_reference.pdf"
+        }
+      ],
+      "path": "skills/audio/audition/en/favorites-batch/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/en/favorites-batch/SKILL.md",
+      "webPath": "skills/audio/audition/en/favorites-batch/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/en/favorites-batch/",
+      "assets": [
+        "skills/audio/audition/en/favorites-batch/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "loudness-delivery"
+    },
+    {
+      "id": "audition/en/hardware-mapping",
+      "slug": "hardware-mapping",
+      "name": "audition-hardware-mapping",
+      "title": "Audio hardware, buffer latency and channel mapping",
+      "description": "Set the driver and clock, estimate buffer delay and assign physical ports to channels.",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Audio Hardware",
+        "CoreAudio",
+        "ASIO",
+        "Audio Channel Mapping"
+      ],
+      "sources": [
+        {
+          "title": "How to connect to audio hardware in Adobe Audition | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/workspace-and-setup/connecting-audio-hardware.html"
+        },
+        {
+          "title": "Routing and EQ controls in a multitrack session | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/mixing-multitrack-sessions/multitrack-routing-eq-controls.html"
+        },
+        {
+          "title": "Learn and understand the default keyboard shortcuts | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/keyboard-shortcuts/default-keyboard-shortcuts.html"
+        }
+      ],
+      "path": "skills/audio/audition/en/hardware-mapping/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/en/hardware-mapping/SKILL.md",
+      "webPath": "skills/audio/audition/en/hardware-mapping/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/en/hardware-mapping/",
+      "assets": [
+        "skills/audio/audition/en/hardware-mapping/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "waveform-recording"
+    },
+    {
+      "id": "audition/en/hum-sibilance",
+      "slug": "hum-sibilance",
+      "name": "audition-hum-sibilance",
+      "title": "DeHummer harmonics and DeEsser detection",
+      "description": "Remove a harmonic series with fixed notches or compress a band only when sibilance crosses threshold.",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "DeHummer",
+        "DeEsser",
+        "Harmonics"
+      ],
+      "sources": [
+        {
+          "title": "Applying noise reduction techniques and restoration effects | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/effects-reference/noise-reduction-restoration-effects.html"
+        },
+        {
+          "title": "Apply amplitude and compression effects to audio | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/effects-reference/amplitude-compression-effects.html"
+        }
+      ],
+      "path": "skills/audio/audition/en/hum-sibilance/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/en/hum-sibilance/SKILL.md",
+      "webPath": "skills/audio/audition/en/hum-sibilance/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/en/hum-sibilance/",
+      "assets": [
+        "skills/audio/audition/en/hum-sibilance/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "spectral-restoration"
+    },
+    {
+      "id": "audition/en/interchange",
+      "slug": "interchange",
+      "name": "audition-interchange",
+      "title": "OMF handles, FCP XML and AAF interchange",
+      "description": "Package timeline edits and source media with a format supported by the receiving application.",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "OMF",
+        "FCP XML",
+        "AAF",
+        "Handles"
+      ],
+      "sources": [
+        {
+          "title": "Create, open, or import audio files in Audition | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/importing-recording-and-playing/creating-opening-files.html"
+        },
+        {
+          "title": "Save and export audio files in Audition | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/saving-and-exporting/saving-exporting-files1.html"
+        },
+        {
+          "title": "Export AAF files in Premiere | Premiere",
+          "url": "https://helpx.adobe.com/premiere/desktop/render-and-export/export-files/export-aaf-files.html"
+        }
+      ],
+      "path": "skills/audio/audition/en/interchange/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/en/interchange/SKILL.md",
+      "webPath": "skills/audio/audition/en/interchange/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/en/interchange/",
+      "assets": [
+        "skills/audio/audition/en/interchange/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "loudness-delivery"
+    },
+    {
+      "id": "audition/en/keyboard-shortcuts",
+      "slug": "keyboard-shortcuts",
+      "name": "audition-keyboard-shortcuts",
+      "title": "Keyboard presets, modifier keys and command repeat",
+      "description": "Find active assignments, resolve conflicts and repeat processing with or without its dialog.",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Keyboard Shortcuts",
+        "Modifiers",
+        "Waveform",
+        "Multitrack"
+      ],
+      "sources": [
+        {
+          "title": "Using the visual keyboard shortcuts and customizing shortcuts | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/workspace-and-setup/finding-customizing-shortcuts.html"
+        },
+        {
+          "title": "Learn and understand the default keyboard shortcuts | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/keyboard-shortcuts/default-keyboard-shortcuts.html"
+        },
+        {
+          "title": "Understand how to edit and arrange clips | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/mixing-multitrack-sessions/arranging-editing-multitrack-clips.html"
+        }
+      ],
+      "path": "skills/audio/audition/en/keyboard-shortcuts/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/en/keyboard-shortcuts/SKILL.md",
+      "webPath": "skills/audio/audition/en/keyboard-shortcuts/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/en/keyboard-shortcuts/",
+      "assets": [
+        "skills/audio/audition/en/keyboard-shortcuts/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "waveform-recording"
+    },
+    {
+      "id": "audition/en/limiter",
+      "slug": "limiter",
+      "name": "audition-limiter",
+      "title": "Hard Limiter timing and true peak ceilings",
+      "description": "Drive peaks into a ceiling, set recovery time and control intersample overshoots.",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Hard Limiter",
+        "Look-Ahead",
+        "True Peak"
+      ],
+      "sources": [
+        {
+          "title": "Apply amplitude and compression effects to audio | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/effects-reference/amplitude-compression-effects.html"
+        },
+        {
+          "title": "Adjusting loudness to match across the file | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/editing-audio-files/match-loudness.html"
+        },
+        {
+          "title": "How to use special effects with Audition | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/effects-reference/special-effects.html"
+        }
+      ],
+      "path": "skills/audio/audition/en/limiter/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/en/limiter/SKILL.md",
+      "webPath": "skills/audio/audition/en/limiter/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/en/limiter/",
+      "assets": [
+        "skills/audio/audition/en/limiter/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "effects-dynamics"
+    },
+    {
+      "id": "audition/en/loudness-radar",
+      "slug": "loudness-radar",
+      "name": "audition-loudness-radar",
+      "title": "Loudness Radar history and meter scales",
+      "description": "Read the radar sweep, momentary ring and true peak display at the end of a mix.",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Loudness Radar Meter",
+        "Loudness Meter",
+        "True Peak"
+      ],
+      "sources": [
+        {
+          "title": "How to use special effects with Audition | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/effects-reference/special-effects.html"
+        },
+        {
+          "title": "Adjusting loudness to match across the file | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/editing-audio-files/match-loudness.html"
+        },
+        {
+          "title": "Applying effects while working on multitrack sessions | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/applying-effects/applying-effects-multitrack-editor.html"
+        }
+      ],
+      "path": "skills/audio/audition/en/loudness-radar/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/en/loudness-radar/SKILL.md",
+      "webPath": "skills/audio/audition/en/loudness-radar/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/en/loudness-radar/",
+      "assets": [
+        "skills/audio/audition/en/loudness-radar/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "loudness-delivery"
+    },
+    {
+      "id": "audition/en/markers-export",
+      "slug": "markers-export",
+      "name": "audition-markers-export",
+      "title": "Clip and session markers, ranges and batch export",
+      "description": "Set marker scope and export named Waveform ranges as individual files.",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Markers",
+        "Cue",
+        "Subclip",
+        "Cart Timer"
+      ],
+      "sources": [
+        {
+          "title": "Using markers in Audition | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/editing-audio-files/markers.html"
+        },
+        {
+          "title": "Clip Markers and Session Markers for Multitrack in Audition | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/editing-audio-files/clip-markers-for-multitrack-in-audition.html"
+        },
+        {
+          "title": "Removal of CD Authoring | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/introduction/removal-of-cd-authoring.html"
+        },
+        {
+          "title": "Learn and understand the default keyboard shortcuts | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/keyboard-shortcuts/default-keyboard-shortcuts.html"
+        }
+      ],
+      "path": "skills/audio/audition/en/markers-export/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/en/markers-export/SKILL.md",
+      "webPath": "skills/audio/audition/en/markers-export/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/en/markers-export/",
+      "assets": [
+        "skills/audio/audition/en/markers-export/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "waveform-recording"
+    },
+    {
+      "id": "audition/en/match-loudness",
+      "slug": "match-loudness",
+      "name": "audition-match-loudness",
+      "title": "Match Loudness batch targets and true peak limits",
+      "description": "Scan files, choose an integrated loudness target and constrain true peaks during normalization.",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Match Loudness",
+        "ITU-R BS.1770-3",
+        "EBU R128",
+        "LUFS"
+      ],
+      "sources": [
+        {
+          "title": "Adjusting loudness to match across the file | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/editing-audio-files/match-loudness.html"
+        },
+        {
+          "title": "Match, fade, & mix clip volume with Adobe Audition | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/mixing-multitrack-sessions/clip-volume-matching-fading-mixing.html"
+        },
+        {
+          "title": "How to use special effects with Audition | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/effects-reference/special-effects.html"
+        }
+      ],
+      "path": "skills/audio/audition/en/match-loudness/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/en/match-loudness/SKILL.md",
+      "webPath": "skills/audio/audition/en/match-loudness/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/en/match-loudness/",
+      "assets": [
+        "skills/audio/audition/en/match-loudness/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "loudness-delivery"
+    },
+    {
+      "id": "audition/en/mixdown-stems",
+      "slug": "mixdown-stems",
+      "name": "audition-mixdown-stems",
+      "title": "Multitrack Mixdown ranges, stems and output channels",
+      "description": "Select an export range, render separate tracks or buses and map sources to output channels.",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Multitrack Mixdown",
+        "Stems",
+        "Mixdown Options",
+        "Media Encoder"
+      ],
+      "sources": [
+        {
+          "title": "Save and export audio files in Audition | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/saving-and-exporting/saving-exporting-files1.html"
+        },
+        {
+          "title": "Using video applications alongside Adobe Audition | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/video-and-surround-sound/video-applications.html"
+        },
+        {
+          "title": "Editing multichannels files in Audition | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/importing-recording-and-playing/multichannel-audio-workflow.html"
+        },
+        {
+          "title": "Using the visual keyboard shortcuts and customizing shortcuts | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/workspace-and-setup/finding-customizing-shortcuts.html"
+        }
+      ],
+      "path": "skills/audio/audition/en/mixdown-stems/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/en/mixdown-stems/SKILL.md",
+      "webPath": "skills/audio/audition/en/mixdown-stems/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/en/mixdown-stems/",
+      "assets": [
+        "skills/audio/audition/en/mixdown-stems/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "loudness-delivery"
+    },
+    {
+      "id": "audition/en/multichannel",
+      "slug": "multichannel",
+      "name": "audition-multichannel",
+      "title": "Multichannel import and source channel routing",
+      "description": "Import grouped or split channels and remap individual sources and effect inputs.",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Source Channel Routing",
+        "Channel Map Editor",
+        "Multichannel"
+      ],
+      "sources": [
+        {
+          "title": "Editing multichannels files in Audition | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/importing-recording-and-playing/multichannel-audio-workflow.html"
+        },
+        {
+          "title": "Save and export audio files in Audition | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/saving-and-exporting/saving-exporting-files1.html"
+        }
+      ],
+      "path": "skills/audio/audition/en/multichannel/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/en/multichannel/SKILL.md",
+      "webPath": "skills/audio/audition/en/multichannel/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/en/multichannel/",
+      "assets": [
+        "skills/audio/audition/en/multichannel/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "waveform-recording"
+    },
+    {
+      "id": "audition/en/noise-print",
+      "slug": "noise-print",
+      "name": "audition-noise-print",
+      "title": "Capture Noise Print and Noise Reduction (process)",
+      "description": "Sample a steady noise floor, monitor the removed signal and balance spectral detail against transient smear.",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Capture Noise Print",
+        "Noise Reduction",
+        "FFT"
+      ],
+      "sources": [
+        {
+          "title": "Applying noise reduction techniques and restoration effects | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/effects-reference/noise-reduction-restoration-effects.html"
+        },
+        {
+          "title": "Learn and understand the default keyboard shortcuts | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/keyboard-shortcuts/default-keyboard-shortcuts.html"
+        }
+      ],
+      "path": "skills/audio/audition/en/noise-print/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/en/noise-print/SKILL.md",
+      "webPath": "skills/audio/audition/en/noise-print/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/en/noise-print/",
+      "assets": [
+        "skills/audio/audition/en/noise-print/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "spectral-restoration"
+    },
+    {
+      "id": "audition/en/phase-analysis",
+      "slug": "phase-analysis",
+      "name": "audition-phase-analysis",
+      "title": "Phase Meter and Automatic Phase Correction",
+      "description": "Distinguish polarity inversion from a channel offset and align stereo recordings.",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Phase Meter",
+        "Automatic Phase Correction",
+        "Polarity"
+      ],
+      "sources": [
+        {
+          "title": "Use Audition to analyze phase, frequency, & amplitude | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/editing-audio-files/analyzing-phase-frequency-amplitude.html"
+        },
+        {
+          "title": "Applying noise reduction techniques and restoration effects | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/effects-reference/noise-reduction-restoration-effects.html"
+        }
+      ],
+      "path": "skills/audio/audition/en/phase-analysis/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/en/phase-analysis/SKILL.md",
+      "webPath": "skills/audio/audition/en/phase-analysis/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/en/phase-analysis/",
+      "assets": [
+        "skills/audio/audition/en/phase-analysis/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "spectral-restoration"
+    },
+    {
+      "id": "audition/en/pitch-correction",
+      "slug": "pitch-correction",
+      "name": "audition-pitch-correction",
+      "title": "Spectral Pitch Display and pitch correction",
+      "description": "Trace a fundamental, draw local pitch offsets or tune monophonic material to a scale.",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Manual Pitch Correction",
+        "Automatic Pitch Correction",
+        "Spectral Pitch Display"
+      ],
+      "sources": [
+        {
+          "title": "Applying Manual Pitch Correction effect while using the waveform editor | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/applying-effects/manual-pitch-correction-effect.html"
+        },
+        {
+          "title": "Time and pitch manipulation effects | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/effects-reference/time-pitch-manipulation-effects.html"
+        }
+      ],
+      "path": "skills/audio/audition/en/pitch-correction/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/en/pitch-correction/SKILL.md",
+      "webPath": "skills/audio/audition/en/pitch-correction/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/en/pitch-correction/",
+      "assets": [
+        "skills/audio/audition/en/pitch-correction/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "multitrack-editing"
+    },
+    {
+      "id": "audition/en/plugin-manager",
+      "slug": "plugin-manager",
+      "name": "audition-plugin-manager",
+      "title": "Audio Plug-in Manager scanning and effect layouts",
+      "description": "Scan supported formats, reload an updated effect and request a compatible channel layout.",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Audio Plug-in Manager",
+        "VST3",
+        "VST",
+        "Audio Units"
+      ],
+      "sources": [
+        {
+          "title": "How to Add third-party plug-ins for Adobe Audition | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/applying-effects/adding-third-party-plug-ins.html"
+        },
+        {
+          "title": "Editing multichannels files in Audition | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/importing-recording-and-playing/multichannel-audio-workflow.html"
+        },
+        {
+          "title": "Using effects control in Audition | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/applying-effects/effects-controls.html"
+        }
+      ],
+      "path": "skills/audio/audition/en/plugin-manager/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/en/plugin-manager/SKILL.md",
+      "webPath": "skills/audio/audition/en/plugin-manager/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/en/plugin-manager/",
+      "assets": [
+        "skills/audio/audition/en/plugin-manager/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "effects-dynamics"
+    },
+    {
+      "id": "audition/en/premiere-roundtrip",
+      "slug": "premiere-roundtrip",
+      "name": "audition-premiere-roundtrip",
+      "title": "Premiere clip and sequence round-trips",
+      "description": "Send one rendered clip or an editable sequence to Audition and return a mix or aligned stems.",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Premiere",
+        "Edit in Adobe Audition",
+        "Dynamic Link",
+        "Stems"
+      ],
+      "sources": [
+        {
+          "title": "Edit Premiere audio clips in Audition | Premiere",
+          "url": "https://helpx.adobe.com/premiere/desktop/use-premiere-with-other-apps/working-with-other-adobe-applications/edit-premiere-audio-clips-in-audition.html"
+        },
+        {
+          "title": "Edit Premiere sequences in Audition | Premiere",
+          "url": "https://helpx.adobe.com/premiere/desktop/use-premiere-with-other-apps/working-with-other-adobe-applications/edit-premiere-sequences-in-audition.html"
+        },
+        {
+          "title": "Using video applications alongside Adobe Audition | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/video-and-surround-sound/video-applications.html"
+        }
+      ],
+      "path": "skills/audio/audition/en/premiere-roundtrip/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/en/premiere-roundtrip/SKILL.md",
+      "webPath": "skills/audio/audition/en/premiere-roundtrip/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/en/premiere-roundtrip/",
+      "assets": [
+        "skills/audio/audition/en/premiere-roundtrip/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "loudness-delivery"
+    },
+    {
+      "id": "audition/en/preview-editor",
+      "slug": "preview-editor",
+      "name": "audition-preview-editor",
+      "title": "Preview Editor and effect bypass",
+      "description": "Compare source and processed waveforms and audition a selection before applying effects.",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Preview Editor",
+        "Effects Rack",
+        "Apply"
+      ],
+      "sources": [
+        {
+          "title": "Using effects control in Audition | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/applying-effects/effects-controls.html"
+        },
+        {
+          "title": "Working with waveform editor and applying effects | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/applying-effects/applying-effects-waveform-editor.html"
+        },
+        {
+          "title": "Using the visual keyboard shortcuts and customizing shortcuts | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/workspace-and-setup/finding-customizing-shortcuts.html"
+        }
+      ],
+      "path": "skills/audio/audition/en/preview-editor/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/en/preview-editor/SKILL.md",
+      "webPath": "skills/audio/audition/en/preview-editor/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/en/preview-editor/",
+      "assets": [
+        "skills/audio/audition/en/preview-editor/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "effects-dynamics"
+    },
+    {
+      "id": "audition/en/punch-roll",
+      "slug": "punch-roll",
+      "name": "audition-punch-roll",
+      "title": "Punch and Roll, pre-roll and replacement takes",
+      "description": "Set a repeatable recording entry with a lead-in or confine a replacement take to a selected interval.",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Punch and Roll",
+        "Pre-roll",
+        "Punch Again"
+      ],
+      "sources": [
+        {
+          "title": "Record and edit audio files with Adobe Audition | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/importing-recording-and-playing/recording-audio.html"
+        },
+        {
+          "title": "Using the visual keyboard shortcuts and customizing shortcuts | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/workspace-and-setup/finding-customizing-shortcuts.html"
+        },
+        {
+          "title": "Import & work with video clips in Adobe Audition | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/video-and-surround-sound/importing-video-video-clips.html"
+        }
+      ],
+      "path": "skills/audio/audition/en/punch-roll/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/en/punch-roll/SKILL.md",
+      "webPath": "skills/audio/audition/en/punch-roll/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/en/punch-roll/",
+      "assets": [
+        "skills/audio/audition/en/punch-roll/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "waveform-recording"
+    },
+    {
+      "id": "audition/en/remix",
+      "slug": "remix",
+      "name": "audition-remix",
+      "title": "Remix duration and transition matching",
+      "description": "Rearrange musical sections, constrain edit density and use stretching only for the final duration difference.",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Remix",
+        "Target Duration",
+        "Timbre",
+        "Harmonic"
+      ],
+      "sources": [
+        {
+          "title": "Creating remix in a multitrack session | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/mixing-multitrack-sessions/creating-remix.html"
+        },
+        {
+          "title": "Understand editing audio and using essential sound panel | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/editing-audio-files/essential-sound-panel.html"
+        }
+      ],
+      "path": "skills/audio/audition/en/remix/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/en/remix/SKILL.md",
+      "webPath": "skills/audio/audition/en/remix/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/en/remix/",
+      "assets": [
+        "skills/audio/audition/en/remix/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "multitrack-editing"
+    },
+    {
+      "id": "audition/en/reverb",
+      "slug": "reverb",
+      "name": "audition-reverb",
+      "title": "Convolution Reverb and Studio Reverb returns",
+      "description": "Choose an impulse or a synthesized decay and balance the return independently of the dry signal.",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Convolution Reverb",
+        "Studio Reverb",
+        "Bus"
+      ],
+      "sources": [
+        {
+          "title": "How to apply reverb effects with Adobe Audition  | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/effects-reference/reverb-effects.html"
+        },
+        {
+          "title": "Routing and EQ controls in a multitrack session | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/mixing-multitrack-sessions/multitrack-routing-eq-controls.html"
+        }
+      ],
+      "path": "skills/audio/audition/en/reverb/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/en/reverb/SKILL.md",
+      "webPath": "skills/audio/audition/en/reverb/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/en/reverb/",
+      "assets": [
+        "skills/audio/audition/en/reverb/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "effects-dynamics"
+    },
+    {
+      "id": "audition/en/sample-conversion",
+      "slug": "sample-conversion",
+      "name": "audition-sample-conversion",
+      "title": "Convert Sample Type and dither shaping",
+      "description": "Resample, change channel count and dither the final reduction to integer PCM.",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Convert Sample Type",
+        "Dither",
+        "Noise Shaping",
+        "PCM"
+      ],
+      "sources": [
+        {
+          "title": "Working with sample types | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/editing-audio-files/converting-sample-types.html"
+        },
+        {
+          "title": "Learn and understand the default keyboard shortcuts | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/keyboard-shortcuts/default-keyboard-shortcuts.html"
+        },
+        {
+          "title": "Save and export audio files in Audition | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/saving-and-exporting/saving-exporting-files1.html"
+        }
+      ],
+      "path": "skills/audio/audition/en/sample-conversion/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/en/sample-conversion/SKILL.md",
+      "webPath": "skills/audio/audition/en/sample-conversion/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/en/sample-conversion/",
+      "assets": [
+        "skills/audio/audition/en/sample-conversion/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "waveform-recording"
+    },
+    {
+      "id": "audition/en/sends",
+      "slug": "sends",
+      "name": "audition-sends",
+      "title": "Parallel sends before and after the fader",
+      "description": "Split a source into a main output and a separately panned send with independent or linked gain.",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Sends",
+        "Pre-Fader",
+        "Post-Fader",
+        "Bus"
+      ],
+      "sources": [
+        {
+          "title": "Routing and EQ controls in a multitrack session | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/mixing-multitrack-sessions/multitrack-routing-eq-controls.html"
+        },
+        {
+          "title": "Applying effects while working on multitrack sessions | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/applying-effects/applying-effects-multitrack-editor.html"
+        },
+        {
+          "title": "Learn and understand the default keyboard shortcuts | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/keyboard-shortcuts/default-keyboard-shortcuts.html"
+        }
+      ],
+      "path": "skills/audio/audition/en/sends/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/en/sends/SKILL.md",
+      "webPath": "skills/audio/audition/en/sends/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/en/sends/",
+      "assets": [
+        "skills/audio/audition/en/sends/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "mixing-routing"
+    },
+    {
+      "id": "audition/en/session-archives",
+      "slug": "session-archives",
+      "name": "audition-session-archives",
+      "title": "Session templates and portable SESX archives",
+      "description": "Reuse mixer layouts and package source media with a session for transfer or later edits.",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Session as Template",
+        "Save All",
+        "Save Copies of Associated Files"
+      ],
+      "sources": [
+        {
+          "title": "Save and export audio files in Audition | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/saving-and-exporting/saving-exporting-files1.html"
+        },
+        {
+          "title": "Create, open, or import audio files in Audition | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/importing-recording-and-playing/creating-opening-files.html"
+        },
+        {
+          "title": "Using video applications alongside Adobe Audition | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/video-and-surround-sound/video-applications.html"
+        }
+      ],
+      "path": "skills/audio/audition/en/session-archives/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/en/session-archives/SKILL.md",
+      "webPath": "skills/audio/audition/en/session-archives/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/en/session-archives/",
+      "assets": [
+        "skills/audio/audition/en/session-archives/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "loudness-delivery"
+    },
+    {
+      "id": "audition/en/sidechain",
+      "slug": "sidechain",
+      "name": "audition-sidechain",
+      "title": "Sidechain sends and compressor detection",
+      "description": "Use a separate track as a compressor key while preserving both audible output paths.",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Sidechain",
+        "Dynamics Processing",
+        "Sends",
+        "Ducking"
+      ],
+      "sources": [
+        {
+          "title": "Routing and EQ controls in a multitrack session | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/mixing-multitrack-sessions/multitrack-routing-eq-controls.html"
+        },
+        {
+          "title": "Apply amplitude and compression effects to audio | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/effects-reference/amplitude-compression-effects.html"
+        },
+        {
+          "title": "Applying effects while working on multitrack sessions | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/applying-effects/applying-effects-multitrack-editor.html"
+        },
+        {
+          "title": "Adobe Audition CC Help and Tutorials (2015)",
+          "url": "https://helpx.adobe.com/archive/en/audition/cc/2015/audition_reference.pdf"
+        }
+      ],
+      "path": "skills/audio/audition/en/sidechain/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/en/sidechain/SKILL.md",
+      "webPath": "skills/audio/audition/en/sidechain/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/en/sidechain/",
+      "assets": [
+        "skills/audio/audition/en/sidechain/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "mixing-routing"
+    },
+    {
+      "id": "audition/en/silence-diagnostics",
+      "slug": "silence-diagnostics",
+      "name": "audition-silence-diagnostics",
+      "title": "Mark Audio, Delete Silence and multitrack splits",
+      "description": "Tune level and duration thresholds, then mark content, shorten gaps or split clips in place.",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Diagnostics",
+        "Delete Silence",
+        "Mark Audio",
+        "Strip Silence"
+      ],
+      "sources": [
+        {
+          "title": "Diagnostics effects in Adobe Audition | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/effects-reference/diagnostics-effects-waveform-editor-only.html"
+        },
+        {
+          "title": "Remove silences from your audio recordings | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/importing-recording-and-playing/strip-silence.html"
+        },
+        {
+          "title": "Using markers in Audition | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/editing-audio-files/markers.html"
+        }
+      ],
+      "path": "skills/audio/audition/en/silence-diagnostics/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/en/silence-diagnostics/SKILL.md",
+      "webPath": "skills/audio/audition/en/silence-diagnostics/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/en/silence-diagnostics/",
+      "assets": [
+        "skills/audio/audition/en/silence-diagnostics/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "spectral-restoration"
+    },
+    {
+      "id": "audition/en/sound-remover",
+      "slug": "sound-remover",
+      "name": "audition-sound-remover",
+      "title": "Sound Remover models and refinement passes",
+      "description": "Learn the pattern of an identifiable sound and suppress repeated occurrences in a longer selection.",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Sound Remover",
+        "Learn Sound Model",
+        "FFT"
+      ],
+      "sources": [
+        {
+          "title": "Applying noise reduction techniques and restoration effects | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/effects-reference/noise-reduction-restoration-effects.html"
+        },
+        {
+          "title": "Working with waveform editor and applying effects | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/applying-effects/applying-effects-waveform-editor.html"
+        }
+      ],
+      "path": "skills/audio/audition/en/sound-remover/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/en/sound-remover/SKILL.md",
+      "webPath": "skills/audio/audition/en/sound-remover/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/en/sound-remover/",
+      "assets": [
+        "skills/audio/audition/en/sound-remover/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "spectral-restoration"
+    },
+    {
+      "id": "audition/en/spectral-display",
+      "slug": "spectral-display",
+      "name": "audition-spectral-display",
+      "title": "Spectral Frequency Display resolution and scale",
+      "description": "Trade time detail for frequency separation and adjust the visible dynamic range.",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Spectral Frequency Display",
+        "FFT",
+        "Decibel Range"
+      ],
+      "sources": [
+        {
+          "title": "Display audio in the Waveform Editor with Adobe Audition | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/editing-audio-files/displaying-audio-waveform-editor.html"
+        },
+        {
+          "title": "Use Audition to analyze phase, frequency, & amplitude | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/editing-audio-files/analyzing-phase-frequency-amplitude.html"
+        },
+        {
+          "title": "Learn and understand the default keyboard shortcuts | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/keyboard-shortcuts/default-keyboard-shortcuts.html"
+        },
+        {
+          "title": "Using the visual keyboard shortcuts and customizing shortcuts | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/workspace-and-setup/finding-customizing-shortcuts.html"
+        }
+      ],
+      "path": "skills/audio/audition/en/spectral-display/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/en/spectral-display/SKILL.md",
+      "webPath": "skills/audio/audition/en/spectral-display/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/en/spectral-display/",
+      "assets": [
+        "skills/audio/audition/en/spectral-display/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "spectral-restoration"
+    },
+    {
+      "id": "audition/en/spectral-selection",
+      "slug": "spectral-selection",
+      "name": "audition-spectral-selection",
+      "title": "Spectral selections and harmonic masks",
+      "description": "Isolate narrow bands, follow pitch drift and weight a selection with brush opacity.",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Marquee",
+        "Lasso",
+        "Paintbrush",
+        "Auto-Selection"
+      ],
+      "sources": [
+        {
+          "title": "Selecting audio & audio ranges in Adobe audition | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/editing-audio-files/selecting-audio.html"
+        },
+        {
+          "title": "Display audio in the Waveform Editor with Adobe Audition | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/editing-audio-files/displaying-audio-waveform-editor.html"
+        },
+        {
+          "title": "Applying noise reduction techniques and restoration effects | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/effects-reference/noise-reduction-restoration-effects.html"
+        }
+      ],
+      "path": "skills/audio/audition/en/spectral-selection/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/en/spectral-selection/SKILL.md",
+      "webPath": "skills/audio/audition/en/spectral-selection/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/en/spectral-selection/",
+      "assets": [
+        "skills/audio/audition/en/spectral-selection/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "spectral-restoration"
+    },
+    {
+      "id": "audition/en/speech-alignment",
+      "slug": "speech-alignment",
+      "name": "audition-speech-alignment",
+      "title": "Automatic Speech Alignment for ADR",
+      "description": "Fit replacement dialogue to reference timing and distinguish a constant offset from changing syllable spacing.",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Automatic Speech Alignment",
+        "ADR",
+        "Reference Clip"
+      ],
+      "sources": [
+        {
+          "title": "Understand how to edit and arrange clips | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/mixing-multitrack-sessions/arranging-editing-multitrack-clips.html"
+        },
+        {
+          "title": "Import & work with video clips in Adobe Audition | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/video-and-surround-sound/importing-video-video-clips.html"
+        },
+        {
+          "title": "Adobe Audition CC Help and Tutorials (2015)",
+          "url": "https://helpx.adobe.com/archive/en/audition/cc/2015/audition_reference.pdf"
+        }
+      ],
+      "path": "skills/audio/audition/en/speech-alignment/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/en/speech-alignment/SKILL.md",
+      "webPath": "skills/audio/audition/en/speech-alignment/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/en/speech-alignment/",
+      "assets": [
+        "skills/audio/audition/en/speech-alignment/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "multitrack-editing"
+    },
+    {
+      "id": "audition/en/speech-leveler",
+      "slug": "speech-leveler",
+      "name": "audition-speech-leveler",
+      "title": "Speech Volume Leveler and the noise floor",
+      "description": "Balance quiet and loud phrases while limiting how much background the leveler lifts.",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Speech Volume Leveler",
+        "Target Dynamic Range",
+        "Noise Gate"
+      ],
+      "sources": [
+        {
+          "title": "Apply amplitude and compression effects to audio | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/effects-reference/amplitude-compression-effects.html"
+        },
+        {
+          "title": "Understand editing audio and using essential sound panel | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/editing-audio-files/essential-sound-panel.html"
+        }
+      ],
+      "path": "skills/audio/audition/en/speech-leveler/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/en/speech-leveler/SKILL.md",
+      "webPath": "skills/audio/audition/en/speech-leveler/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/en/speech-leveler/",
+      "assets": [
+        "skills/audio/audition/en/speech-leveler/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "effects-dynamics"
+    },
+    {
+      "id": "audition/en/spot-healing",
+      "slug": "spot-healing",
+      "name": "audition-spot-healing",
+      "title": "Spot Healing Brush and Auto Heal",
+      "description": "Replace isolated spectral defects with surrounding audio while preserving adjacent frequencies.",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Spot Healing Brush",
+        "Auto Heal",
+        "Spectral Frequency Display"
+      ],
+      "sources": [
+        {
+          "title": "Selecting audio & audio ranges in Adobe audition | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/editing-audio-files/selecting-audio.html"
+        },
+        {
+          "title": "Applying noise reduction techniques and restoration effects | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/effects-reference/noise-reduction-restoration-effects.html"
+        }
+      ],
+      "path": "skills/audio/audition/en/spot-healing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/en/spot-healing/SKILL.md",
+      "webPath": "skills/audio/audition/en/spot-healing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/en/spot-healing/",
+      "assets": [
+        "skills/audio/audition/en/spot-healing/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "spectral-restoration"
+    },
+    {
+      "id": "audition/en/stretch-pitch",
+      "slug": "stretch-pitch",
+      "name": "audition-stretch-pitch",
+      "title": "Stretch and Pitch processing and clip stretching",
+      "description": "Set exact duration independently of pitch or link both for a tape-speed change.",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Stretch and Pitch",
+        "iZotope Radius",
+        "Realtime",
+        "Varispeed"
+      ],
+      "sources": [
+        {
+          "title": "Time and pitch manipulation effects | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/effects-reference/time-pitch-manipulation-effects.html"
+        },
+        {
+          "title": "Stretching clips in a multitrack session using Audition | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/mixing-multitrack-sessions/multitrack-clip-stretching.html"
+        }
+      ],
+      "path": "skills/audio/audition/en/stretch-pitch/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/en/stretch-pitch/SKILL.md",
+      "webPath": "skills/audio/audition/en/stretch-pitch/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/en/stretch-pitch/",
+      "assets": [
+        "skills/audio/audition/en/stretch-pitch/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "multitrack-editing"
+    },
+    {
+      "id": "audition/en/surround-panner",
+      "slug": "surround-panner",
+      "name": "audition-surround-panner",
+      "title": "5.1 Track Panner and send placement",
+      "description": "Position a mono or stereo source in a surround mix and pan a 5.1 send separately.",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Track Panner",
+        "5.1",
+        "LFE",
+        "Stereo Spread"
+      ],
+      "sources": [
+        {
+          "title": "5.1 surround sound | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/video-and-surround-sound/5-1-surround-sound.html"
+        },
+        {
+          "title": "How to connect to audio hardware in Adobe Audition | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/workspace-and-setup/connecting-audio-hardware.html"
+        },
+        {
+          "title": "Routing and EQ controls in a multitrack session | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/mixing-multitrack-sessions/multitrack-routing-eq-controls.html"
+        }
+      ],
+      "path": "skills/audio/audition/en/surround-panner/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/en/surround-panner/SKILL.md",
+      "webPath": "skills/audio/audition/en/surround-panner/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/en/surround-panner/",
+      "assets": [
+        "skills/audio/audition/en/surround-panner/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "mixing-routing"
+    },
+    {
+      "id": "audition/en/video-sync",
+      "slug": "video-sync",
+      "name": "audition-video-sync",
+      "title": "Video reference tracks and frame-accurate spotting",
+      "description": "Align audio to picture using a matching SMPTE ruler, frame snapping and video timecode overlays.",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Video",
+        "Time Display",
+        "SMPTE",
+        "Snap To Frames"
+      ],
+      "sources": [
+        {
+          "title": "Import & work with video clips in Adobe Audition | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/video-and-surround-sound/importing-video-video-clips.html"
+        },
+        {
+          "title": "Selecting audio & audio ranges in Adobe audition | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/editing-audio-files/selecting-audio.html"
+        },
+        {
+          "title": "Record and edit audio files with Adobe Audition | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/importing-recording-and-playing/recording-audio.html"
+        }
+      ],
+      "path": "skills/audio/audition/en/video-sync/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/en/video-sync/SKILL.md",
+      "webPath": "skills/audio/audition/en/video-sync/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/en/video-sync/",
+      "assets": [
+        "skills/audio/audition/en/video-sync/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "multitrack-editing"
+    },
+    {
+      "id": "audition/en/zero-crossings",
+      "slug": "zero-crossings",
+      "name": "audition-zero-crossings",
+      "title": "Zero crossings and snap targets",
+      "description": "Place sample edits near zero amplitude and switch between marker, ruler and frame grids.",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Zero Crossings",
+        "Snapping",
+        "Time Selection"
+      ],
+      "sources": [
+        {
+          "title": "Selecting audio & audio ranges in Adobe audition | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/editing-audio-files/selecting-audio.html"
+        },
+        {
+          "title": "Using Audition to view, zoom, and navigate audio | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/workspace-and-setup/viewing-zooming-navigating-audio.html"
+        },
+        {
+          "title": "Learn and understand the default keyboard shortcuts | Audition",
+          "url": "https://helpx.adobe.com/audition/desktop/keyboard-shortcuts/default-keyboard-shortcuts.html"
+        }
+      ],
+      "path": "skills/audio/audition/en/zero-crossings/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/en/zero-crossings/SKILL.md",
+      "webPath": "skills/audio/audition/en/zero-crossings/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/en/zero-crossings/",
+      "assets": [
+        "skills/audio/audition/en/zero-crossings/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "waveform-recording"
+    },
+    {
+      "id": "audition/zh-CN/adaptive-restoration",
+      "slug": "adaptive-restoration",
+      "name": "audition-adaptive-restoration",
+      "title": "自适应降噪、降噪与减少混响",
+      "description": "针对变化的底噪、宽频噪声或过长的房间尾音选择实时修复效果。",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "自适应降噪",
+        "DeNoise",
+        "减少混响"
+      ],
+      "sources": [
+        {
+          "title": "应用降噪技术和恢复效果 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/effects-reference/noise-reduction-restoration-effects.html"
+        },
+        {
+          "title": "在处理多轨会话时应用效果 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/applying-effects/applying-effects-multitrack-editor.html"
+        }
+      ],
+      "path": "skills/audio/audition/zh-CN/adaptive-restoration/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/zh-CN/adaptive-restoration/SKILL.md",
+      "webPath": "skills/audio/audition/zh-CN/adaptive-restoration/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/zh-CN/adaptive-restoration/",
+      "assets": [
+        "skills/audio/audition/zh-CN/adaptive-restoration/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "spectral-restoration"
+    },
+    {
+      "id": "audition/zh-CN/analysis-panels",
+      "slug": "analysis-panels",
+      "name": "audition-analysis-panels",
+      "title": "频率分析与振幅统计数据",
+      "description": "对照平均频谱，检查采样峰值并读取 RMS 电平分布。",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "频率分析",
+        "振幅统计数据",
+        "RMS"
+      ],
+      "sources": [
+        {
+          "title": "使用 Audition 分析相位、频率和振幅 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/editing-audio-files/analyzing-phase-frequency-amplitude.html"
+        },
+        {
+          "title": "在 Adobe Audition 中选择音频和音频范围 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/editing-audio-files/selecting-audio.html"
+        }
+      ],
+      "path": "skills/audio/audition/zh-CN/analysis-panels/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/zh-CN/analysis-panels/SKILL.md",
+      "webPath": "skills/audio/audition/zh-CN/analysis-panels/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/zh-CN/analysis-panels/",
+      "assets": [
+        "skills/audio/audition/zh-CN/analysis-panels/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "mixing-routing"
+    },
+    {
+      "id": "audition/zh-CN/auto-ducking",
+      "slug": "auto-ducking",
+      "name": "audition-auto-ducking",
+      "title": "基本声音自动闪避包络",
+      "description": "依据已分类的触发剪辑生成音乐或环境音量变化，剪辑改动后更新包络。",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "闪避",
+        "基本声音",
+        "降低幅度",
+        "淡化"
+      ],
+      "sources": [
+        {
+          "title": "了解如何编辑音频和使用“基本声音”面板 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/editing-audio-files/essential-sound-panel.html"
+        },
+        {
+          "title": "在 Adobe Audition CC 中使用包络自动混音 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/mixing-multitrack-sessions/automating-mixes-envelopes1.html"
+        }
+      ],
+      "path": "skills/audio/audition/zh-CN/auto-ducking/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/zh-CN/auto-ducking/SKILL.md",
+      "webPath": "skills/audio/audition/zh-CN/auto-ducking/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/zh-CN/auto-ducking/",
+      "assets": [
+        "skills/audio/audition/zh-CN/auto-ducking/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "mixing-routing"
+    },
+    {
+      "id": "audition/zh-CN/automation-lanes",
+      "slug": "automation-lanes",
+      "name": "audition-automation-lanes",
+      "title": "剪辑包络与轨道自动化通道",
+      "description": "决定关键帧随剪辑移动还是固定在会话时间线上。",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "剪辑包络",
+        "自动化通道",
+        "关键帧"
+      ],
+      "sources": [
+        {
+          "title": "在 Adobe Audition CC 中使用包络自动混音 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/mixing-multitrack-sessions/automating-mixes-envelopes1.html"
+        },
+        {
+          "title": "在处理多轨会话时应用效果 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/applying-effects/applying-effects-multitrack-editor.html"
+        }
+      ],
+      "path": "skills/audio/audition/zh-CN/automation-lanes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/zh-CN/automation-lanes/SKILL.md",
+      "webPath": "skills/audio/audition/zh-CN/automation-lanes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/zh-CN/automation-lanes/",
+      "assets": [
+        "skills/audio/audition/zh-CN/automation-lanes/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "mixing-routing"
+    },
+    {
+      "id": "audition/zh-CN/automation-modes",
+      "slug": "automation-modes",
+      "name": "audition-automation-modes",
+      "title": "自动化写入模式与关键帧精简",
+      "description": "控制推子何时开始记录，以及松开后继续写入还是返回原包络。",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "读取",
+        "写入",
+        "闭锁",
+        "触动",
+        "自动化"
+      ],
+      "sources": [
+        {
+          "title": "在 Adobe Audition CC 中使用包络自动混音 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/mixing-multitrack-sessions/automating-mixes-envelopes1.html"
+        }
+      ],
+      "path": "skills/audio/audition/zh-CN/automation-modes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/zh-CN/automation-modes/SKILL.md",
+      "webPath": "skills/audio/audition/zh-CN/automation-modes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/zh-CN/automation-modes/",
+      "assets": [
+        "skills/audio/audition/zh-CN/automation-modes/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "mixing-routing"
+    },
+    {
+      "id": "audition/zh-CN/bus-routing",
+      "slug": "bus-routing",
+      "name": "audition-bus-routing",
+      "title": "轨道分组、总线推子与混音输出",
+      "description": "将多条轨道输出汇入共同的增益级，并选择轨道效果相对推子的位置。",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "总线轨道",
+        "混合器",
+        "混音轨道",
+        "推子前"
+      ],
+      "sources": [
+        {
+          "title": "使用针对 Adobe Audition 的基本多轨控件 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/mixing-multitrack-sessions/basic-multitrack-controls.html"
+        },
+        {
+          "title": "多轨会话中的路由和 EQ 控件 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/mixing-multitrack-sessions/multitrack-routing-eq-controls.html"
+        },
+        {
+          "title": "在处理多轨会话时应用效果 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/applying-effects/applying-effects-multitrack-editor.html"
+        },
+        {
+          "title": "了解默认键盘快捷键 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/keyboard-shortcuts/default-keyboard-shortcuts.html"
+        }
+      ],
+      "path": "skills/audio/audition/zh-CN/bus-routing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/zh-CN/bus-routing/SKILL.md",
+      "webPath": "skills/audio/audition/zh-CN/bus-routing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/zh-CN/bus-routing/",
+      "assets": [
+        "skills/audio/audition/zh-CN/bus-routing/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "mixing-routing"
+    },
+    {
+      "id": "audition/zh-CN/center-channel",
+      "slug": "center-channel",
+      "name": "audition-center-channel",
+      "title": "中置声道提取器的分离与渗透",
+      "description": "依据位置、频率范围和相位相似度分离或衰减立体声共有成分。",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "中置声道提取",
+        "立体声声像",
+        "相位区分"
+      ],
+      "sources": [
+        {
+          "title": "立体声声像效果 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/effects-reference/stereo-imagery-effects.html"
+        },
+        {
+          "title": "使用 Audition 分析相位、频率和振幅 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/editing-audio-files/analyzing-phase-frequency-amplitude.html"
+        }
+      ],
+      "path": "skills/audio/audition/zh-CN/center-channel/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/zh-CN/center-channel/SKILL.md",
+      "webPath": "skills/audio/audition/zh-CN/center-channel/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/zh-CN/center-channel/",
+      "assets": [
+        "skills/audio/audition/zh-CN/center-channel/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "multitrack-editing"
+    },
+    {
+      "id": "audition/zh-CN/clip-edits",
+      "slug": "clip-edits",
+      "name": "audition-clip-edits",
+      "title": "剃刀拆分、滑动编辑与波纹删除范围",
+      "description": "跨轨拆分，在固定剪辑内移动源内容，或只收拢指定轨道的间隔。",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "剃刀",
+        "拆分所有剪辑",
+        "滑动",
+        "波纹删除"
+      ],
+      "sources": [
+        {
+          "title": "了解如何编辑和排列剪辑 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/mixing-multitrack-sessions/arranging-editing-multitrack-clips.html"
+        },
+        {
+          "title": "了解默认键盘快捷键 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/keyboard-shortcuts/default-keyboard-shortcuts.html"
+        },
+        {
+          "title": "使用可视键盘快捷键和自定义快捷键 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/workspace-and-setup/finding-customizing-shortcuts.html"
+        }
+      ],
+      "path": "skills/audio/audition/zh-CN/clip-edits/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/zh-CN/clip-edits/SKILL.md",
+      "webPath": "skills/audio/audition/zh-CN/clip-edits/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/zh-CN/clip-edits/",
+      "assets": [
+        "skills/audio/audition/zh-CN/clip-edits/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "multitrack-editing"
+    },
+    {
+      "id": "audition/zh-CN/clip-fades",
+      "slug": "clip-fades",
+      "name": "audition-clip-fades",
+      "title": "剪辑增益、局部效果与交叉淡化曲线",
+      "description": "设置局部电平与效果，调整重叠区内成对淡化的形状。",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "剪辑增益",
+        "剪辑效果",
+        "交叉淡化",
+        "余弦"
+      ],
+      "sources": [
+        {
+          "title": "在 Audition 中匹配、淡化和混合剪辑的音量 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/mixing-multitrack-sessions/clip-volume-matching-fading-mixing.html"
+        },
+        {
+          "title": "在 Adobe Audition CC 中使用包络自动混音 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/mixing-multitrack-sessions/automating-mixes-envelopes1.html"
+        },
+        {
+          "title": "在处理多轨会话时应用效果 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/applying-effects/applying-effects-multitrack-editor.html"
+        },
+        {
+          "title": "了解如何编辑和排列剪辑 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/mixing-multitrack-sessions/arranging-editing-multitrack-clips.html"
+        }
+      ],
+      "path": "skills/audio/audition/zh-CN/clip-fades/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/zh-CN/clip-fades/SKILL.md",
+      "webPath": "skills/audio/audition/zh-CN/clip-fades/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/zh-CN/clip-fades/",
+      "assets": [
+        "skills/audio/audition/zh-CN/clip-fades/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "multitrack-editing"
+    },
+    {
+      "id": "audition/zh-CN/compressors",
+      "slug": "compressors",
+      "name": "audition-compressors",
+      "title": "单频段、多频段与电子管建模压缩",
+      "description": "让全频信号联动衰减，或只压缩四个频段中的指定频段。",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "单频段压缩器",
+        "多频段压缩器",
+        "电子管建模压缩器"
+      ],
+      "sources": [
+        {
+          "title": "向音频应用振幅和压缩效果 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/effects-reference/amplitude-compression-effects.html"
+        },
+        {
+          "title": "在 Audition 中使用效果控件 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/applying-effects/effects-controls.html"
+        }
+      ],
+      "path": "skills/audio/audition/zh-CN/compressors/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/zh-CN/compressors/SKILL.md",
+      "webPath": "skills/audio/audition/zh-CN/compressors/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/zh-CN/compressors/",
+      "assets": [
+        "skills/audio/audition/zh-CN/compressors/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "effects-dynamics"
+    },
+    {
+      "id": "audition/zh-CN/diagnostic-repair",
+      "slug": "diagnostic-repair",
+      "name": "audition-diagnostic-repair",
+      "title": "诊断咔嗒声与削波峰值",
+      "description": "扫描单个问题，区分脉冲移除与削波波形重建。",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "诊断",
+        "咔嗒声移除",
+        "DeClipper",
+        "自动咔嗒声移除"
+      ],
+      "sources": [
+        {
+          "title": "Adobe Audition 中的诊断效果 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/effects-reference/diagnostics-effects-waveform-editor-only.html"
+        },
+        {
+          "title": "应用降噪技术和恢复效果 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/effects-reference/noise-reduction-restoration-effects.html"
+        }
+      ],
+      "path": "skills/audio/audition/zh-CN/diagnostic-repair/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/zh-CN/diagnostic-repair/SKILL.md",
+      "webPath": "skills/audio/audition/zh-CN/diagnostic-repair/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/zh-CN/diagnostic-repair/",
+      "assets": [
+        "skills/audio/audition/zh-CN/diagnostic-repair/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "spectral-restoration"
+    },
+    {
+      "id": "audition/zh-CN/dynamics-curve",
+      "slug": "dynamics-curve",
+      "name": "audition-dynamics-curve",
+      "title": "动态处理的传输曲线与噪声门",
+      "description": "读懂输入与输出电平曲线，设置扩展、压缩与限幅。",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "动态处理",
+        "动态",
+        "自动门限",
+        "扩展器"
+      ],
+      "sources": [
+        {
+          "title": "向音频应用振幅和压缩效果 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/effects-reference/amplitude-compression-effects.html"
+        }
+      ],
+      "path": "skills/audio/audition/zh-CN/dynamics-curve/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/zh-CN/dynamics-curve/SKILL.md",
+      "webPath": "skills/audio/audition/zh-CN/dynamics-curve/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/zh-CN/dynamics-curve/",
+      "assets": [
+        "skills/audio/audition/zh-CN/dynamics-curve/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "effects-dynamics"
+    },
+    {
+      "id": "audition/zh-CN/editor-modes",
+      "slug": "editor-modes",
+      "name": "audition-editor-modes",
+      "title": "波形编辑与多轨会话的源文件引用",
+      "description": "区分源文件编辑和剪辑编辑，追踪多个剪辑共用的媒体。",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "波形",
+        "多轨",
+        "SESX"
+      ],
+      "sources": [
+        {
+          "title": "使用 Audition 查看、缩放和导航音频 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/workspace-and-setup/viewing-zooming-navigating-audio.html"
+        },
+        {
+          "title": "在 Audition 中创建、打开或导入音频文件 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/importing-recording-and-playing/creating-opening-files.html"
+        },
+        {
+          "title": "了解如何编辑和排列剪辑 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/mixing-multitrack-sessions/arranging-editing-multitrack-clips.html"
+        },
+        {
+          "title": "了解默认键盘快捷键 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/keyboard-shortcuts/default-keyboard-shortcuts.html"
+        }
+      ],
+      "path": "skills/audio/audition/zh-CN/editor-modes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/zh-CN/editor-modes/SKILL.md",
+      "webPath": "skills/audio/audition/zh-CN/editor-modes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/zh-CN/editor-modes/",
+      "assets": [
+        "skills/audio/audition/zh-CN/editor-modes/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "waveform-recording"
+    },
+    {
+      "id": "audition/zh-CN/effects-rack",
+      "slug": "effects-rack",
+      "name": "audition-effects-rack",
+      "title": "效果组的作用范围、顺序与预渲染",
+      "description": "给采样、剪辑或轨道添加效果链，比较旁路状态并缓存高负载处理。",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "效果组",
+        "剪辑效果",
+        "轨道效果",
+        "预渲染"
+      ],
+      "sources": [
+        {
+          "title": "在 Audition 中使用效果控件 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/applying-effects/effects-controls.html"
+        },
+        {
+          "title": "使用波形编辑器并应用效果 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/applying-effects/applying-effects-waveform-editor.html"
+        },
+        {
+          "title": "在处理多轨会话时应用效果 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/applying-effects/applying-effects-multitrack-editor.html"
+        }
+      ],
+      "path": "skills/audio/audition/zh-CN/effects-rack/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/zh-CN/effects-rack/SKILL.md",
+      "webPath": "skills/audio/audition/zh-CN/effects-rack/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/zh-CN/effects-rack/",
+      "assets": [
+        "skills/audio/audition/zh-CN/effects-rack/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "effects-dynamics"
+    },
+    {
+      "id": "audition/zh-CN/equalizers",
+      "slug": "equalizers",
+      "name": "audition-equalizers",
+      "title": "参数均衡器频段与 FFT 滤波器曲线",
+      "description": "设置高低通、搁架及钟形带宽，或绘制不规则频率响应。",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "参数均衡器",
+        "FFT 滤波器",
+        "高通",
+        "Q"
+      ],
+      "sources": [
+        {
+          "title": "使用 Adobe Audition 的滤波器和均衡器效果 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/effects-reference/filter-equalizer-effects.html"
+        },
+        {
+          "title": "向音频应用振幅和压缩效果 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/effects-reference/amplitude-compression-effects.html"
+        }
+      ],
+      "path": "skills/audio/audition/zh-CN/equalizers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/zh-CN/equalizers/SKILL.md",
+      "webPath": "skills/audio/audition/zh-CN/equalizers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/zh-CN/equalizers/",
+      "assets": [
+        "skills/audio/audition/zh-CN/equalizers/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "effects-dynamics"
+    },
+    {
+      "id": "audition/zh-CN/essential-sound",
+      "slug": "essential-sound",
+      "name": "audition-essential-sound",
+      "title": "基本声音分类与对话控件",
+      "description": "批量标记剪辑类型，匹配人声响度并细调生成的修复效果。",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "基本声音",
+        "对话",
+        "音乐",
+        "SFX",
+        "环境"
+      ],
+      "sources": [
+        {
+          "title": "了解如何编辑音频和使用“基本声音”面板 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/editing-audio-files/essential-sound-panel.html"
+        },
+        {
+          "title": "在处理多轨会话时应用效果 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/applying-effects/applying-effects-multitrack-editor.html"
+        }
+      ],
+      "path": "skills/audio/audition/zh-CN/essential-sound/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/zh-CN/essential-sound/SKILL.md",
+      "webPath": "skills/audio/audition/zh-CN/essential-sound/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/zh-CN/essential-sound/",
+      "assets": [
+        "skills/audio/audition/zh-CN/essential-sound/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "mixing-routing"
+    },
+    {
+      "id": "audition/zh-CN/favorites-batch",
+      "slug": "favorites-batch",
+      "name": "audition-favorites-batch",
+      "title": "收藏夹宏录制与批处理导出",
+      "description": "录制可复用的波形操作，使用同一导出设置转换多个文件夹中的素材。",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "收藏夹",
+        "批处理",
+        "导出设置"
+      ],
+      "sources": [
+        {
+          "title": "在 Audition 中保存和导出音频文件 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/saving-and-exporting/saving-exporting-files1.html"
+        },
+        {
+          "title": "Adobe Audition 中已修正的问题 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/introduction/fixed-issues.html"
+        },
+        {
+          "title": "Adobe Audition CC Help and Tutorials (2015)",
+          "url": "https://helpx.adobe.com/archive/en/audition/cc/2015/audition_reference.pdf"
+        }
+      ],
+      "path": "skills/audio/audition/zh-CN/favorites-batch/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/zh-CN/favorites-batch/SKILL.md",
+      "webPath": "skills/audio/audition/zh-CN/favorites-batch/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/zh-CN/favorites-batch/",
+      "assets": [
+        "skills/audio/audition/zh-CN/favorites-batch/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "loudness-delivery"
+    },
+    {
+      "id": "audition/zh-CN/hardware-mapping",
+      "slug": "hardware-mapping",
+      "name": "audition-hardware-mapping",
+      "title": "音频硬件、缓冲延迟与声道映射",
+      "description": "选择驱动和时钟，估算缓冲延迟并为各声道分配硬件端口。",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "音频硬件",
+        "CoreAudio",
+        "ASIO",
+        "音频声道映射"
+      ],
+      "sources": [
+        {
+          "title": "如何在 Adobe Audition 中连接音频硬件 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/workspace-and-setup/connecting-audio-hardware.html"
+        },
+        {
+          "title": "多轨会话中的路由和 EQ 控件 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/mixing-multitrack-sessions/multitrack-routing-eq-controls.html"
+        },
+        {
+          "title": "了解默认键盘快捷键 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/keyboard-shortcuts/default-keyboard-shortcuts.html"
+        }
+      ],
+      "path": "skills/audio/audition/zh-CN/hardware-mapping/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/zh-CN/hardware-mapping/SKILL.md",
+      "webPath": "skills/audio/audition/zh-CN/hardware-mapping/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/zh-CN/hardware-mapping/",
+      "assets": [
+        "skills/audio/audition/zh-CN/hardware-mapping/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "waveform-recording"
+    },
+    {
+      "id": "audition/zh-CN/hum-sibilance",
+      "slug": "hum-sibilance",
+      "name": "audition-hum-sibilance",
+      "title": "消除嗡嗡声的谐波与消除齿音的检测频段",
+      "description": "用固定陷波去除整组谐波，或在齿音超过阈值时压缩指定频带。",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "消除嗡嗡声",
+        "消除齿音",
+        "谐波"
+      ],
+      "sources": [
+        {
+          "title": "应用降噪技术和恢复效果 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/effects-reference/noise-reduction-restoration-effects.html"
+        },
+        {
+          "title": "向音频应用振幅和压缩效果 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/effects-reference/amplitude-compression-effects.html"
+        }
+      ],
+      "path": "skills/audio/audition/zh-CN/hum-sibilance/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/zh-CN/hum-sibilance/SKILL.md",
+      "webPath": "skills/audio/audition/zh-CN/hum-sibilance/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/zh-CN/hum-sibilance/",
+      "assets": [
+        "skills/audio/audition/zh-CN/hum-sibilance/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "spectral-restoration"
+    },
+    {
+      "id": "audition/zh-CN/interchange",
+      "slug": "interchange",
+      "name": "audition-interchange",
+      "title": "OMF 手柄、FCP XML 与 AAF 交换",
+      "description": "根据接收应用支持的格式打包时间线编辑与源媒体。",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "OMF",
+        "FCP XML",
+        "AAF",
+        "手柄"
+      ],
+      "sources": [
+        {
+          "title": "在 Audition 中创建、打开或导入音频文件 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/importing-recording-and-playing/creating-opening-files.html"
+        },
+        {
+          "title": "在 Audition 中保存和导出音频文件 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/saving-and-exporting/saving-exporting-files1.html"
+        },
+        {
+          "title": "在 Premiere 中导出 AAF 文件 | Premiere",
+          "url": "https://helpx.adobe.com/cn/premiere/desktop/render-and-export/export-files/export-aaf-files.html"
+        }
+      ],
+      "path": "skills/audio/audition/zh-CN/interchange/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/zh-CN/interchange/SKILL.md",
+      "webPath": "skills/audio/audition/zh-CN/interchange/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/zh-CN/interchange/",
+      "assets": [
+        "skills/audio/audition/zh-CN/interchange/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "loudness-delivery"
+    },
+    {
+      "id": "audition/zh-CN/keyboard-shortcuts",
+      "slug": "keyboard-shortcuts",
+      "name": "audition-keyboard-shortcuts",
+      "title": "键盘预设、修饰键与重复命令",
+      "description": "查找当前绑定、解决按键冲突，选择是否打开对话框重复处理。",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "键盘快捷键",
+        "修饰键",
+        "波形",
+        "多轨"
+      ],
+      "sources": [
+        {
+          "title": "使用可视键盘快捷键和自定义快捷键 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/workspace-and-setup/finding-customizing-shortcuts.html"
+        },
+        {
+          "title": "了解默认键盘快捷键 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/keyboard-shortcuts/default-keyboard-shortcuts.html"
+        },
+        {
+          "title": "了解如何编辑和排列剪辑 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/mixing-multitrack-sessions/arranging-editing-multitrack-clips.html"
+        }
+      ],
+      "path": "skills/audio/audition/zh-CN/keyboard-shortcuts/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/zh-CN/keyboard-shortcuts/SKILL.md",
+      "webPath": "skills/audio/audition/zh-CN/keyboard-shortcuts/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/zh-CN/keyboard-shortcuts/",
+      "assets": [
+        "skills/audio/audition/zh-CN/keyboard-shortcuts/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "waveform-recording"
+    },
+    {
+      "id": "audition/zh-CN/limiter",
+      "slug": "limiter",
+      "name": "audition-limiter",
+      "title": "强制限幅的时间参数与真峰值上限",
+      "description": "调节输入、峰值上限和恢复时间，控制采样间峰值。",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "强制限幅",
+        "预测时间",
+        "真峰值"
+      ],
+      "sources": [
+        {
+          "title": "向音频应用振幅和压缩效果 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/effects-reference/amplitude-compression-effects.html"
+        },
+        {
+          "title": "调整响度以在文件之间进行匹配 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/editing-audio-files/match-loudness.html"
+        },
+        {
+          "title": "如何在 Audition 中使用特殊效果 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/effects-reference/special-effects.html"
+        }
+      ],
+      "path": "skills/audio/audition/zh-CN/limiter/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/zh-CN/limiter/SKILL.md",
+      "webPath": "skills/audio/audition/zh-CN/limiter/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/zh-CN/limiter/",
+      "assets": [
+        "skills/audio/audition/zh-CN/limiter/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "effects-dynamics"
+    },
+    {
+      "id": "audition/zh-CN/loudness-radar",
+      "slug": "loudness-radar",
+      "name": "audition-loudness-radar",
+      "title": "响度雷达历史与仪表刻度",
+      "description": "在混音末端读取雷达扫描、瞬时响度环和真峰值。",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "响度雷达计",
+        "响度计",
+        "真峰值"
+      ],
+      "sources": [
+        {
+          "title": "如何在 Audition 中使用特殊效果 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/effects-reference/special-effects.html"
+        },
+        {
+          "title": "调整响度以在文件之间进行匹配 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/editing-audio-files/match-loudness.html"
+        },
+        {
+          "title": "在处理多轨会话时应用效果 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/applying-effects/applying-effects-multitrack-editor.html"
+        }
+      ],
+      "path": "skills/audio/audition/zh-CN/loudness-radar/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/zh-CN/loudness-radar/SKILL.md",
+      "webPath": "skills/audio/audition/zh-CN/loudness-radar/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/zh-CN/loudness-radar/",
+      "assets": [
+        "skills/audio/audition/zh-CN/loudness-radar/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "loudness-delivery"
+    },
+    {
+      "id": "audition/zh-CN/markers-export",
+      "slug": "markers-export",
+      "name": "audition-markers-export",
+      "title": "剪辑标记、会话标记与范围批量导出",
+      "description": "指定标记归属，把波形中命名的范围分别导出为文件。",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "标记",
+        "提示",
+        "子剪辑",
+        "Cart Timer"
+      ],
+      "sources": [
+        {
+          "title": "在 Audition 中使用标记 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/editing-audio-files/markers.html"
+        },
+        {
+          "title": "Audition 中多轨的剪辑标记和会话标记 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/editing-audio-files/clip-markers-for-multitrack-in-audition.html"
+        },
+        {
+          "title": "移除 CD 制作功能 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/introduction/removal-of-cd-authoring.html"
+        },
+        {
+          "title": "了解默认键盘快捷键 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/keyboard-shortcuts/default-keyboard-shortcuts.html"
+        }
+      ],
+      "path": "skills/audio/audition/zh-CN/markers-export/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/zh-CN/markers-export/SKILL.md",
+      "webPath": "skills/audio/audition/zh-CN/markers-export/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/zh-CN/markers-export/",
+      "assets": [
+        "skills/audio/audition/zh-CN/markers-export/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "waveform-recording"
+    },
+    {
+      "id": "audition/zh-CN/match-loudness",
+      "slug": "match-loudness",
+      "name": "audition-match-loudness",
+      "title": "批量匹配响度与真峰值限制",
+      "description": "扫描多个文件，指定综合响度目标，在标准化时限制真峰值。",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "匹配响度",
+        "ITU-R BS.1770-3",
+        "EBU R128",
+        "LUFS"
+      ],
+      "sources": [
+        {
+          "title": "调整响度以在文件之间进行匹配 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/editing-audio-files/match-loudness.html"
+        },
+        {
+          "title": "在 Audition 中匹配、淡化和混合剪辑的音量 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/mixing-multitrack-sessions/clip-volume-matching-fading-mixing.html"
+        },
+        {
+          "title": "如何在 Audition 中使用特殊效果 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/effects-reference/special-effects.html"
+        }
+      ],
+      "path": "skills/audio/audition/zh-CN/match-loudness/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/zh-CN/match-loudness/SKILL.md",
+      "webPath": "skills/audio/audition/zh-CN/match-loudness/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/zh-CN/match-loudness/",
+      "assets": [
+        "skills/audio/audition/zh-CN/match-loudness/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "loudness-delivery"
+    },
+    {
+      "id": "audition/zh-CN/mixdown-stems",
+      "slug": "mixdown-stems",
+      "name": "audition-mixdown-stems",
+      "title": "多轨混音范围、分轨与输出声道",
+      "description": "选择导出范围，分别渲染轨道或总线，将信号分配到输出声道。",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "多轨混音",
+        "分轨",
+        "混缩选项",
+        "Media Encoder"
+      ],
+      "sources": [
+        {
+          "title": "在 Audition 中保存和导出音频文件 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/saving-and-exporting/saving-exporting-files1.html"
+        },
+        {
+          "title": "将视频应用程序与 Adobe Audition 结合使用 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/video-and-surround-sound/video-applications.html"
+        },
+        {
+          "title": "在 Audition 中编辑多声道文件 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/importing-recording-and-playing/multichannel-audio-workflow.html"
+        },
+        {
+          "title": "使用可视键盘快捷键和自定义快捷键 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/workspace-and-setup/finding-customizing-shortcuts.html"
+        }
+      ],
+      "path": "skills/audio/audition/zh-CN/mixdown-stems/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/zh-CN/mixdown-stems/SKILL.md",
+      "webPath": "skills/audio/audition/zh-CN/mixdown-stems/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/zh-CN/mixdown-stems/",
+      "assets": [
+        "skills/audio/audition/zh-CN/mixdown-stems/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "loudness-delivery"
+    },
+    {
+      "id": "audition/zh-CN/multichannel",
+      "slug": "multichannel",
+      "name": "audition-multichannel",
+      "title": "多声道导入与源声道路由",
+      "description": "合并或拆分导入多个声道，重设单独的源声道及效果输入。",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "源声道路由",
+        "声道映射编辑器",
+        "多声道"
+      ],
+      "sources": [
+        {
+          "title": "在 Audition 中编辑多声道文件 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/importing-recording-and-playing/multichannel-audio-workflow.html"
+        },
+        {
+          "title": "在 Audition 中保存和导出音频文件 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/saving-and-exporting/saving-exporting-files1.html"
+        }
+      ],
+      "path": "skills/audio/audition/zh-CN/multichannel/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/zh-CN/multichannel/SKILL.md",
+      "webPath": "skills/audio/audition/zh-CN/multichannel/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/zh-CN/multichannel/",
+      "assets": [
+        "skills/audio/audition/zh-CN/multichannel/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "waveform-recording"
+    },
+    {
+      "id": "audition/zh-CN/noise-print",
+      "slug": "noise-print",
+      "name": "audition-noise-print",
+      "title": "捕捉噪声样本与降噪（处理）",
+      "description": "采集稳定底噪，监听被减去的信号，权衡频率细节与瞬态拖尾。",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "捕捉噪声样本",
+        "降噪",
+        "FFT"
+      ],
+      "sources": [
+        {
+          "title": "应用降噪技术和恢复效果 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/effects-reference/noise-reduction-restoration-effects.html"
+        },
+        {
+          "title": "了解默认键盘快捷键 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/keyboard-shortcuts/default-keyboard-shortcuts.html"
+        }
+      ],
+      "path": "skills/audio/audition/zh-CN/noise-print/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/zh-CN/noise-print/SKILL.md",
+      "webPath": "skills/audio/audition/zh-CN/noise-print/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/zh-CN/noise-print/",
+      "assets": [
+        "skills/audio/audition/zh-CN/noise-print/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "spectral-restoration"
+    },
+    {
+      "id": "audition/zh-CN/phase-analysis",
+      "slug": "phase-analysis",
+      "name": "audition-phase-analysis",
+      "title": "相位表与自动相位校正",
+      "description": "区分极性反转和声道时间差，校正立体声录音。",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "相位表",
+        "自动相位校正",
+        "极性"
+      ],
+      "sources": [
+        {
+          "title": "使用 Audition 分析相位、频率和振幅 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/editing-audio-files/analyzing-phase-frequency-amplitude.html"
+        },
+        {
+          "title": "应用降噪技术和恢复效果 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/effects-reference/noise-reduction-restoration-effects.html"
+        }
+      ],
+      "path": "skills/audio/audition/zh-CN/phase-analysis/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/zh-CN/phase-analysis/SKILL.md",
+      "webPath": "skills/audio/audition/zh-CN/phase-analysis/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/zh-CN/phase-analysis/",
+      "assets": [
+        "skills/audio/audition/zh-CN/phase-analysis/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "spectral-restoration"
+    },
+    {
+      "id": "audition/zh-CN/pitch-correction",
+      "slug": "pitch-correction",
+      "name": "audition-pitch-correction",
+      "title": "频谱音高显示与手动音高更正",
+      "description": "跟踪基频，绘制局部音高偏移，或将单音素材校正到指定音阶。",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "手动音调校正",
+        "自动音调校正",
+        "频谱音调显示"
+      ],
+      "sources": [
+        {
+          "title": "在使用波形编辑器时应用手动音调校正效果 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/applying-effects/manual-pitch-correction-effect.html"
+        },
+        {
+          "title": "时间与变调操作效果 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/effects-reference/time-pitch-manipulation-effects.html"
+        }
+      ],
+      "path": "skills/audio/audition/zh-CN/pitch-correction/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/zh-CN/pitch-correction/SKILL.md",
+      "webPath": "skills/audio/audition/zh-CN/pitch-correction/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/zh-CN/pitch-correction/",
+      "assets": [
+        "skills/audio/audition/zh-CN/pitch-correction/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "multitrack-editing"
+    },
+    {
+      "id": "audition/zh-CN/plugin-manager",
+      "slug": "plugin-manager",
+      "name": "audition-plugin-manager",
+      "title": "音频插件管理器扫描与效果布局",
+      "description": "扫描支持的格式，重新载入更新后的效果并请求兼容的声道布局。",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "音频插件管理器",
+        "VST3",
+        "VST",
+        "Audio Units"
+      ],
+      "sources": [
+        {
+          "title": "了解如何为 Adobe Audition 添加第三方增效工具 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/applying-effects/adding-third-party-plug-ins.html"
+        },
+        {
+          "title": "在 Audition 中编辑多声道文件 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/importing-recording-and-playing/multichannel-audio-workflow.html"
+        },
+        {
+          "title": "在 Audition 中使用效果控件 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/applying-effects/effects-controls.html"
+        }
+      ],
+      "path": "skills/audio/audition/zh-CN/plugin-manager/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/zh-CN/plugin-manager/SKILL.md",
+      "webPath": "skills/audio/audition/zh-CN/plugin-manager/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/zh-CN/plugin-manager/",
+      "assets": [
+        "skills/audio/audition/zh-CN/plugin-manager/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "effects-dynamics"
+    },
+    {
+      "id": "audition/zh-CN/premiere-roundtrip",
+      "slug": "premiere-roundtrip",
+      "name": "audition-premiere-roundtrip",
+      "title": "Premiere 片段与序列往返编辑",
+      "description": "发送单个渲染片段或可编辑序列到 Audition，再返回混音或对齐的分轨。",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Premiere",
+        "在 Adobe Audition 中编辑",
+        "动态链接",
+        "分轨"
+      ],
+      "sources": [
+        {
+          "title": "在 Audition 中编辑 Premiere 音频片段 | Premiere",
+          "url": "https://helpx.adobe.com/cn/premiere/desktop/use-premiere-with-other-apps/working-with-other-adobe-applications/edit-premiere-audio-clips-in-audition.html"
+        },
+        {
+          "title": "在 Audition 中编辑 Premiere 序列 | Premiere",
+          "url": "https://helpx.adobe.com/cn/premiere/desktop/use-premiere-with-other-apps/working-with-other-adobe-applications/edit-premiere-sequences-in-audition.html"
+        },
+        {
+          "title": "将视频应用程序与 Adobe Audition 结合使用 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/video-and-surround-sound/video-applications.html"
+        }
+      ],
+      "path": "skills/audio/audition/zh-CN/premiere-roundtrip/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/zh-CN/premiere-roundtrip/SKILL.md",
+      "webPath": "skills/audio/audition/zh-CN/premiere-roundtrip/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/zh-CN/premiere-roundtrip/",
+      "assets": [
+        "skills/audio/audition/zh-CN/premiere-roundtrip/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "loudness-delivery"
+    },
+    {
+      "id": "audition/zh-CN/preview-editor",
+      "slug": "preview-editor",
+      "name": "audition-preview-editor",
+      "title": "预览编辑器与效果旁路",
+      "description": "应用效果前对照原始和处理后的波形，试听选区的变化。",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "预览编辑器",
+        "效果组",
+        "应用"
+      ],
+      "sources": [
+        {
+          "title": "在 Audition 中使用效果控件 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/applying-effects/effects-controls.html"
+        },
+        {
+          "title": "使用波形编辑器并应用效果 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/applying-effects/applying-effects-waveform-editor.html"
+        },
+        {
+          "title": "使用可视键盘快捷键和自定义快捷键 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/workspace-and-setup/finding-customizing-shortcuts.html"
+        }
+      ],
+      "path": "skills/audio/audition/zh-CN/preview-editor/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/zh-CN/preview-editor/SKILL.md",
+      "webPath": "skills/audio/audition/zh-CN/preview-editor/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/zh-CN/preview-editor/",
+      "assets": [
+        "skills/audio/audition/zh-CN/preview-editor/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "effects-dynamics"
+    },
+    {
+      "id": "audition/zh-CN/punch-roll",
+      "slug": "punch-roll",
+      "name": "audition-punch-roll",
+      "title": "穿插并滚动录制、预卷与替换录音",
+      "description": "设置带预卷的固定录音切入点，或把替换录音限制在指定区间。",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "穿插与滚动",
+        "预卷",
+        "再次插入"
+      ],
+      "sources": [
+        {
+          "title": "使用 Adobe Audition 录制和编辑音频文件 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/importing-recording-and-playing/recording-audio.html"
+        },
+        {
+          "title": "使用可视键盘快捷键和自定义快捷键 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/workspace-and-setup/finding-customizing-shortcuts.html"
+        },
+        {
+          "title": "在 Adobe Audition 中导入和使用视频剪辑 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/video-and-surround-sound/importing-video-video-clips.html"
+        }
+      ],
+      "path": "skills/audio/audition/zh-CN/punch-roll/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/zh-CN/punch-roll/SKILL.md",
+      "webPath": "skills/audio/audition/zh-CN/punch-roll/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/zh-CN/punch-roll/",
+      "assets": [
+        "skills/audio/audition/zh-CN/punch-roll/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "waveform-recording"
+    },
+    {
+      "id": "audition/zh-CN/remix",
+      "slug": "remix",
+      "name": "audition-remix",
+      "title": "重新混音的目标时长与过渡匹配",
+      "description": "重排音乐段落，约束剪辑密度，用拉伸补齐剩余时长差。",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "重新混合",
+        "目标持续时间",
+        "音色",
+        "和声"
+      ],
+      "sources": [
+        {
+          "title": "在多轨会话中创建重新混合 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/mixing-multitrack-sessions/creating-remix.html"
+        },
+        {
+          "title": "了解如何编辑音频和使用“基本声音”面板 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/editing-audio-files/essential-sound-panel.html"
+        }
+      ],
+      "path": "skills/audio/audition/zh-CN/remix/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/zh-CN/remix/SKILL.md",
+      "webPath": "skills/audio/audition/zh-CN/remix/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/zh-CN/remix/",
+      "assets": [
+        "skills/audio/audition/zh-CN/remix/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "multitrack-editing"
+    },
+    {
+      "id": "audition/zh-CN/reverb",
+      "slug": "reverb",
+      "name": "audition-reverb",
+      "title": "卷积混响与室内混响的总线返回",
+      "description": "选择脉冲响应或合成衰减，独立控制混响返回与干声的比例。",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "卷积混响",
+        "室内混响",
+        "总线"
+      ],
+      "sources": [
+        {
+          "title": "如何在 Adobe Audition 中应用混响效果  | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/effects-reference/reverb-effects.html"
+        },
+        {
+          "title": "多轨会话中的路由和 EQ 控件 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/mixing-multitrack-sessions/multitrack-routing-eq-controls.html"
+        }
+      ],
+      "path": "skills/audio/audition/zh-CN/reverb/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/zh-CN/reverb/SKILL.md",
+      "webPath": "skills/audio/audition/zh-CN/reverb/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/zh-CN/reverb/",
+      "assets": [
+        "skills/audio/audition/zh-CN/reverb/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "effects-dynamics"
+    },
+    {
+      "id": "audition/zh-CN/sample-conversion",
+      "slug": "sample-conversion",
+      "name": "audition-sample-conversion",
+      "title": "转换采样类型与抖动噪声修整",
+      "description": "重采样、更改声道数量，并在最终降低至整数 PCM 位深时加入抖动。",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "转换采样类型",
+        "抖动",
+        "噪声修整",
+        "PCM"
+      ],
+      "sources": [
+        {
+          "title": "使用采样类型 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/editing-audio-files/converting-sample-types.html"
+        },
+        {
+          "title": "了解默认键盘快捷键 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/keyboard-shortcuts/default-keyboard-shortcuts.html"
+        },
+        {
+          "title": "在 Audition 中保存和导出音频文件 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/saving-and-exporting/saving-exporting-files1.html"
+        }
+      ],
+      "path": "skills/audio/audition/zh-CN/sample-conversion/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/zh-CN/sample-conversion/SKILL.md",
+      "webPath": "skills/audio/audition/zh-CN/sample-conversion/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/zh-CN/sample-conversion/",
+      "assets": [
+        "skills/audio/audition/zh-CN/sample-conversion/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "waveform-recording"
+    },
+    {
+      "id": "audition/zh-CN/sends",
+      "slug": "sends",
+      "name": "audition-sends",
+      "title": "推子前与推子后的并行发送",
+      "description": "将源信号分为主输出和独立声像的发送，决定发送量是否跟随推子。",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "发送",
+        "推子前",
+        "推子后",
+        "总线"
+      ],
+      "sources": [
+        {
+          "title": "多轨会话中的路由和 EQ 控件 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/mixing-multitrack-sessions/multitrack-routing-eq-controls.html"
+        },
+        {
+          "title": "在处理多轨会话时应用效果 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/applying-effects/applying-effects-multitrack-editor.html"
+        },
+        {
+          "title": "了解默认键盘快捷键 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/keyboard-shortcuts/default-keyboard-shortcuts.html"
+        }
+      ],
+      "path": "skills/audio/audition/zh-CN/sends/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/zh-CN/sends/SKILL.md",
+      "webPath": "skills/audio/audition/zh-CN/sends/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/zh-CN/sends/",
+      "assets": [
+        "skills/audio/audition/zh-CN/sends/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "mixing-routing"
+    },
+    {
+      "id": "audition/zh-CN/session-archives",
+      "slug": "session-archives",
+      "name": "audition-session-archives",
+      "title": "会话模板与可移植的 SESX 存档",
+      "description": "复用混合器布局，将会话与源媒体打包以迁移或继续编辑。",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "将会话导出为模板",
+        "全部保存",
+        "保存关联文件的副本"
+      ],
+      "sources": [
+        {
+          "title": "在 Audition 中保存和导出音频文件 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/saving-and-exporting/saving-exporting-files1.html"
+        },
+        {
+          "title": "在 Audition 中创建、打开或导入音频文件 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/importing-recording-and-playing/creating-opening-files.html"
+        },
+        {
+          "title": "将视频应用程序与 Adobe Audition 结合使用 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/video-and-surround-sound/video-applications.html"
+        }
+      ],
+      "path": "skills/audio/audition/zh-CN/session-archives/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/zh-CN/session-archives/SKILL.md",
+      "webPath": "skills/audio/audition/zh-CN/session-archives/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/zh-CN/session-archives/",
+      "assets": [
+        "skills/audio/audition/zh-CN/session-archives/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "loudness-delivery"
+    },
+    {
+      "id": "audition/zh-CN/sidechain",
+      "slug": "sidechain",
+      "name": "audition-sidechain",
+      "title": "侧链发送与压缩器检测",
+      "description": "用另一轨信号触发压缩器，同时保留两条可听输出路径。",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "侧链",
+        "动态处理",
+        "发送",
+        "闪避"
+      ],
+      "sources": [
+        {
+          "title": "多轨会话中的路由和 EQ 控件 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/mixing-multitrack-sessions/multitrack-routing-eq-controls.html"
+        },
+        {
+          "title": "向音频应用振幅和压缩效果 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/effects-reference/amplitude-compression-effects.html"
+        },
+        {
+          "title": "在处理多轨会话时应用效果 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/applying-effects/applying-effects-multitrack-editor.html"
+        },
+        {
+          "title": "Adobe Audition CC Help and Tutorials (2015)",
+          "url": "https://helpx.adobe.com/archive/en/audition/cc/2015/audition_reference.pdf"
+        }
+      ],
+      "path": "skills/audio/audition/zh-CN/sidechain/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/zh-CN/sidechain/SKILL.md",
+      "webPath": "skills/audio/audition/zh-CN/sidechain/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/zh-CN/sidechain/",
+      "assets": [
+        "skills/audio/audition/zh-CN/sidechain/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "mixing-routing"
+    },
+    {
+      "id": "audition/zh-CN/silence-diagnostics",
+      "slug": "silence-diagnostics",
+      "name": "audition-silence-diagnostics",
+      "title": "标记音频、删除静音与多轨拆分",
+      "description": "设定电平和时长阈值，再标记内容、缩短间隔或原位拆分剪辑。",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "诊断",
+        "删除静音",
+        "标记音频",
+        "截除静音"
+      ],
+      "sources": [
+        {
+          "title": "Adobe Audition 中的诊断效果 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/effects-reference/diagnostics-effects-waveform-editor-only.html"
+        },
+        {
+          "title": "移除录音中的静音 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/importing-recording-and-playing/strip-silence.html"
+        },
+        {
+          "title": "在 Audition 中使用标记 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/editing-audio-files/markers.html"
+        }
+      ],
+      "path": "skills/audio/audition/zh-CN/silence-diagnostics/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/zh-CN/silence-diagnostics/SKILL.md",
+      "webPath": "skills/audio/audition/zh-CN/silence-diagnostics/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/zh-CN/silence-diagnostics/",
+      "assets": [
+        "skills/audio/audition/zh-CN/silence-diagnostics/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "spectral-restoration"
+    },
+    {
+      "id": "audition/zh-CN/sound-remover",
+      "slug": "sound-remover",
+      "name": "audition-sound-remover",
+      "title": "声音移除的模型与改进遍数",
+      "description": "学习特定声音的变化规律，抑制较长选区中的同类声音。",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "声音移除",
+        "了解声音模型",
+        "FFT"
+      ],
+      "sources": [
+        {
+          "title": "应用降噪技术和恢复效果 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/effects-reference/noise-reduction-restoration-effects.html"
+        },
+        {
+          "title": "使用波形编辑器并应用效果 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/applying-effects/applying-effects-waveform-editor.html"
+        }
+      ],
+      "path": "skills/audio/audition/zh-CN/sound-remover/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/zh-CN/sound-remover/SKILL.md",
+      "webPath": "skills/audio/audition/zh-CN/sound-remover/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/zh-CN/sound-remover/",
+      "assets": [
+        "skills/audio/audition/zh-CN/sound-remover/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "spectral-restoration"
+    },
+    {
+      "id": "audition/zh-CN/spectral-display",
+      "slug": "spectral-display",
+      "name": "audition-spectral-display",
+      "title": "频谱频率显示的分辨率与刻度",
+      "description": "权衡时间细节和频率分离度，调节可见动态范围。",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "频谱频率显示",
+        "FFT",
+        "分贝范围"
+      ],
+      "sources": [
+        {
+          "title": "使用 Adobe Audition 在波形编辑器中显示音频 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/editing-audio-files/displaying-audio-waveform-editor.html"
+        },
+        {
+          "title": "使用 Audition 分析相位、频率和振幅 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/editing-audio-files/analyzing-phase-frequency-amplitude.html"
+        },
+        {
+          "title": "了解默认键盘快捷键 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/keyboard-shortcuts/default-keyboard-shortcuts.html"
+        },
+        {
+          "title": "使用可视键盘快捷键和自定义快捷键 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/workspace-and-setup/finding-customizing-shortcuts.html"
+        }
+      ],
+      "path": "skills/audio/audition/zh-CN/spectral-display/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/zh-CN/spectral-display/SKILL.md",
+      "webPath": "skills/audio/audition/zh-CN/spectral-display/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/zh-CN/spectral-display/",
+      "assets": [
+        "skills/audio/audition/zh-CN/spectral-display/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "spectral-restoration"
+    },
+    {
+      "id": "audition/zh-CN/spectral-selection",
+      "slug": "spectral-selection",
+      "name": "audition-spectral-selection",
+      "title": "频谱选区与谐波选择",
+      "description": "隔离窄频带、追踪音高变化，用画笔不透明度控制选区权重。",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "选框",
+        "套索",
+        "画笔选择",
+        "自动选择"
+      ],
+      "sources": [
+        {
+          "title": "在 Adobe Audition 中选择音频和音频范围 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/editing-audio-files/selecting-audio.html"
+        },
+        {
+          "title": "使用 Adobe Audition 在波形编辑器中显示音频 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/editing-audio-files/displaying-audio-waveform-editor.html"
+        },
+        {
+          "title": "应用降噪技术和恢复效果 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/effects-reference/noise-reduction-restoration-effects.html"
+        }
+      ],
+      "path": "skills/audio/audition/zh-CN/spectral-selection/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/zh-CN/spectral-selection/SKILL.md",
+      "webPath": "skills/audio/audition/zh-CN/spectral-selection/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/zh-CN/spectral-selection/",
+      "assets": [
+        "skills/audio/audition/zh-CN/spectral-selection/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "spectral-restoration"
+    },
+    {
+      "id": "audition/zh-CN/speech-alignment",
+      "slug": "speech-alignment",
+      "name": "audition-speech-alignment",
+      "title": "自动语音对齐与 ADR 同步",
+      "description": "将补录对白对齐参考录音，区分整体偏移与音节间距变化。",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "自动语音对齐",
+        "ADR",
+        "参考剪辑"
+      ],
+      "sources": [
+        {
+          "title": "了解如何编辑和排列剪辑 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/mixing-multitrack-sessions/arranging-editing-multitrack-clips.html"
+        },
+        {
+          "title": "在 Adobe Audition 中导入和使用视频剪辑 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/video-and-surround-sound/importing-video-video-clips.html"
+        },
+        {
+          "title": "Adobe Audition CC Help and Tutorials (2015)",
+          "url": "https://helpx.adobe.com/archive/en/audition/cc/2015/audition_reference.pdf"
+        }
+      ],
+      "path": "skills/audio/audition/zh-CN/speech-alignment/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/zh-CN/speech-alignment/SKILL.md",
+      "webPath": "skills/audio/audition/zh-CN/speech-alignment/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/zh-CN/speech-alignment/",
+      "assets": [
+        "skills/audio/audition/zh-CN/speech-alignment/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "multitrack-editing"
+    },
+    {
+      "id": "audition/zh-CN/speech-leveler",
+      "slug": "speech-leveler",
+      "name": "audition-speech-leveler",
+      "title": "语音音量均衡与底噪控制",
+      "description": "平衡轻重语句，同时限制均衡器对背景噪声的提升。",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "语音音量均衡",
+        "目标动态范围",
+        "噪声门"
+      ],
+      "sources": [
+        {
+          "title": "向音频应用振幅和压缩效果 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/effects-reference/amplitude-compression-effects.html"
+        },
+        {
+          "title": "了解如何编辑音频和使用“基本声音”面板 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/editing-audio-files/essential-sound-panel.html"
+        }
+      ],
+      "path": "skills/audio/audition/zh-CN/speech-leveler/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/zh-CN/speech-leveler/SKILL.md",
+      "webPath": "skills/audio/audition/zh-CN/speech-leveler/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/zh-CN/speech-leveler/",
+      "assets": [
+        "skills/audio/audition/zh-CN/speech-leveler/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "effects-dynamics"
+    },
+    {
+      "id": "audition/zh-CN/spot-healing",
+      "slug": "spot-healing",
+      "name": "audition-spot-healing",
+      "title": "污点修复画笔与自动修复",
+      "description": "根据周围音频修复孤立的频谱瑕疵，保留相邻频率。",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "污点修复画笔",
+        "自动修复",
+        "频谱频率显示"
+      ],
+      "sources": [
+        {
+          "title": "在 Adobe Audition 中选择音频和音频范围 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/editing-audio-files/selecting-audio.html"
+        },
+        {
+          "title": "应用降噪技术和恢复效果 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/effects-reference/noise-reduction-restoration-effects.html"
+        }
+      ],
+      "path": "skills/audio/audition/zh-CN/spot-healing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/zh-CN/spot-healing/SKILL.md",
+      "webPath": "skills/audio/audition/zh-CN/spot-healing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/zh-CN/spot-healing/",
+      "assets": [
+        "skills/audio/audition/zh-CN/spot-healing/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "spectral-restoration"
+    },
+    {
+      "id": "audition/zh-CN/stretch-pitch",
+      "slug": "stretch-pitch",
+      "name": "audition-stretch-pitch",
+      "title": "伸缩与变调处理及多轨剪辑拉伸",
+      "description": "独立设定时长和音高，或联动两者模拟磁带变速。",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "伸缩与变调",
+        "iZotope Radius",
+        "实时",
+        "变频"
+      ],
+      "sources": [
+        {
+          "title": "时间与变调操作效果 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/effects-reference/time-pitch-manipulation-effects.html"
+        },
+        {
+          "title": "使用 Audition 对多轨会话中的剪辑执行伸缩操作 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/mixing-multitrack-sessions/multitrack-clip-stretching.html"
+        }
+      ],
+      "path": "skills/audio/audition/zh-CN/stretch-pitch/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/zh-CN/stretch-pitch/SKILL.md",
+      "webPath": "skills/audio/audition/zh-CN/stretch-pitch/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/zh-CN/stretch-pitch/",
+      "assets": [
+        "skills/audio/audition/zh-CN/stretch-pitch/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "multitrack-editing"
+    },
+    {
+      "id": "audition/zh-CN/surround-panner",
+      "slug": "surround-panner",
+      "name": "audition-surround-panner",
+      "title": "5.1 轨道声像器与发送定位",
+      "description": "在环绕混音中定位单声道或立体声源，单独调整 5.1 发送的声像。",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "轨道声像器",
+        "5.1",
+        "LFE",
+        "立体声传播"
+      ],
+      "sources": [
+        {
+          "title": "5.1 环绕立体声 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/video-and-surround-sound/5-1-surround-sound.html"
+        },
+        {
+          "title": "如何在 Adobe Audition 中连接音频硬件 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/workspace-and-setup/connecting-audio-hardware.html"
+        },
+        {
+          "title": "多轨会话中的路由和 EQ 控件 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/mixing-multitrack-sessions/multitrack-routing-eq-controls.html"
+        }
+      ],
+      "path": "skills/audio/audition/zh-CN/surround-panner/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/zh-CN/surround-panner/SKILL.md",
+      "webPath": "skills/audio/audition/zh-CN/surround-panner/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/zh-CN/surround-panner/",
+      "assets": [
+        "skills/audio/audition/zh-CN/surround-panner/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "mixing-routing"
+    },
+    {
+      "id": "audition/zh-CN/video-sync",
+      "slug": "video-sync",
+      "name": "audition-video-sync",
+      "title": "视频参考轨道与逐帧定位",
+      "description": "通过匹配的 SMPTE 标尺、帧对齐和视频时间码叠加将音频对准画面。",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "视频",
+        "时间显示",
+        "SMPTE",
+        "对齐到帧"
+      ],
+      "sources": [
+        {
+          "title": "在 Adobe Audition 中导入和使用视频剪辑 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/video-and-surround-sound/importing-video-video-clips.html"
+        },
+        {
+          "title": "在 Adobe Audition 中选择音频和音频范围 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/editing-audio-files/selecting-audio.html"
+        },
+        {
+          "title": "使用 Adobe Audition 录制和编辑音频文件 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/importing-recording-and-playing/recording-audio.html"
+        }
+      ],
+      "path": "skills/audio/audition/zh-CN/video-sync/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/zh-CN/video-sync/SKILL.md",
+      "webPath": "skills/audio/audition/zh-CN/video-sync/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/zh-CN/video-sync/",
+      "assets": [
+        "skills/audio/audition/zh-CN/video-sync/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "multitrack-editing"
+    },
+    {
+      "id": "audition/zh-CN/zero-crossings",
+      "slug": "zero-crossings",
+      "name": "audition-zero-crossings",
+      "title": "过零点与对齐目标",
+      "description": "让采样剪切点靠近零振幅，并在标记、标尺与帧网格间切换。",
+      "app": "audition",
+      "appName": "Adobe Audition",
+      "appVersion": "2026",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "零交叉",
+        "对齐",
+        "时间选择"
+      ],
+      "sources": [
+        {
+          "title": "在 Adobe Audition 中选择音频和音频范围 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/editing-audio-files/selecting-audio.html"
+        },
+        {
+          "title": "使用 Audition 查看、缩放和导航音频 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/workspace-and-setup/viewing-zooming-navigating-audio.html"
+        },
+        {
+          "title": "了解默认键盘快捷键 | Audition",
+          "url": "https://helpx.adobe.com/cn/audition/desktop/keyboard-shortcuts/default-keyboard-shortcuts.html"
+        }
+      ],
+      "path": "skills/audio/audition/zh-CN/zero-crossings/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audition/zh-CN/zero-crossings/SKILL.md",
+      "webPath": "skills/audio/audition/zh-CN/zero-crossings/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audition/zh-CN/zero-crossings/",
+      "assets": [
+        "skills/audio/audition/zh-CN/zero-crossings/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "waveform-recording"
     },
     {
       "id": "logic-pro/en/automation-lanes",

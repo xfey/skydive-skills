@@ -1,0 +1,132 @@
+{
+  "id": "audition",
+  "name": "Adobe Audition",
+  "shortName": "Audition",
+  "category": "audio",
+  "aliases": [
+    "Au",
+    "Adobe Au",
+    "Audition CC",
+    "Adobe Audition CC",
+    "音频后期",
+    "音频修复",
+    "多轨混音"
+  ],
+  "description": {
+    "en": "Repair audio in the spectral display, mix multitrack sessions and deliver loudness-matched files and stems.",
+    "zh-CN": "在频谱显示中修复音频，编辑多轨会话，混音并交付响度匹配的文件和分轨。"
+  },
+  "website": "https://www.adobe.com/products/audition.html",
+  "os": [
+    "macos",
+    "windows"
+  ],
+  "brandColor": "#9999FF",
+  "sections": [
+    {
+      "id": "waveform-recording",
+      "title": {
+        "en": "Waveform & Recording",
+        "zh-CN": "波形与录音"
+      },
+      "skills": [
+        "editor-modes",
+        "hardware-mapping",
+        "keyboard-shortcuts",
+        "zero-crossings",
+        "punch-roll",
+        "markers-export",
+        "sample-conversion",
+        "multichannel"
+      ]
+    },
+    {
+      "id": "spectral-restoration",
+      "title": {
+        "en": "Spectral & Repair",
+        "zh-CN": "频谱与修复"
+      },
+      "skills": [
+        "spectral-display",
+        "spectral-selection",
+        "spot-healing",
+        "noise-print",
+        "adaptive-restoration",
+        "sound-remover",
+        "diagnostic-repair",
+        "hum-sibilance",
+        "silence-diagnostics",
+        "phase-analysis"
+      ]
+    },
+    {
+      "id": "multitrack-editing",
+      "title": {
+        "en": "Multitrack & Sync",
+        "zh-CN": "多轨与对齐"
+      },
+      "skills": [
+        "clip-edits",
+        "clip-fades",
+        "stretch-pitch",
+        "pitch-correction",
+        "remix",
+        "speech-alignment",
+        "video-sync",
+        "center-channel"
+      ]
+    },
+    {
+      "id": "effects-dynamics",
+      "title": {
+        "en": "Effects & Dynamics",
+        "zh-CN": "效果与动态"
+      },
+      "skills": [
+        "effects-rack",
+        "preview-editor",
+        "plugin-manager",
+        "equalizers",
+        "compressors",
+        "dynamics-curve",
+        "limiter",
+        "reverb",
+        "speech-leveler"
+      ]
+    },
+    {
+      "id": "mixing-routing",
+      "title": {
+        "en": "Mixing & Routing",
+        "zh-CN": "混音与路由"
+      },
+      "skills": [
+        "bus-routing",
+        "sends",
+        "sidechain",
+        "automation-lanes",
+        "automation-modes",
+        "essential-sound",
+        "auto-ducking",
+        "surround-panner",
+        "analysis-panels"
+      ]
+    },
+    {
+      "id": "loudness-delivery",
+      "title": {
+        "en": "Loudness & Delivery",
+        "zh-CN": "响度与交付"
+      },
+      "skills": [
+        "loudness-radar",
+        "match-loudness",
+        "favorites-batch",
+        "mixdown-stems",
+        "session-archives",
+        "premiere-roundtrip",
+        "interchange"
+      ]
+    }
+  ]
+}
