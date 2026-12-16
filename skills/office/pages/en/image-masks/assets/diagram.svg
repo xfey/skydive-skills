@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="280" viewBox="0 0 960 280" role="img" aria-labelledby="title desc" font-family="Arial, PingFang SC, Noto Sans CJK SC, DejaVu Sans, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<title id="title">Image masks, custom contours and reframing</title><desc id="desc">Source — Full image · Mask — Shape boundary · Reframe — Move image inside</desc>
+<rect x="0" y="0" width="960" height="280" rx="20" fill="#101a29" stroke="none" stroke-width="2"/>
+<rect x="28" y="23" width="6" height="28" rx="3" fill="#ffb758" stroke="none" stroke-width="2"/>
+<text x="50" y="46" font-size="27" text-anchor="start" font-weight="650" data-max="875" fill="#f3f6fd">Image masks, custom contours and reframing</text>
+<rect x="24" y="70" width="296" height="188" rx="14" fill="#192739" stroke="#2b3c50" stroke-width="1"/>
+<text x="172" y="106" font-size="22" text-anchor="middle" font-weight="600" data-max="274" fill="#f3f6fd">Source</text>
+<g transform="translate(82 119)"><rect x="32" y="10" width="116" height="72" rx="4" fill="#384d67" stroke="none" stroke-width="2"/><path d="M35 76L72 34 95 60 112 42 145 76Z" stroke="none" stroke-width="0" fill="#6de1d4" /><circle cx="116" cy="28" r="10" fill="#ffb758" stroke="none" stroke-width="2"/></g>
+<text x="172" y="239" font-size="19" text-anchor="middle" font-weight="500" data-max="278" fill="#ffb758">Full image</text>
+<rect x="332" y="70" width="296" height="188" rx="14" fill="#192739" stroke="#2b3c50" stroke-width="1"/>
+<text x="480" y="106" font-size="22" text-anchor="middle" font-weight="600" data-max="274" fill="#f3f6fd">Mask</text>
+<g transform="translate(390 119)"><defs><clipPath id="clip1"><circle cx="90" cy="46" r="40" fill="#ffb758" stroke="none" stroke-width="2"/></clipPath></defs><g clip-path="url(#clip1)" transform="translate(0 0)"><rect x="47" y="3" width="86" height="86" rx="5" fill="#384d67" stroke="none" stroke-width="2"/><g transform="translate(0 0)"><rect x="32" y="10" width="116" height="72" rx="4" fill="#384d67" stroke="none" stroke-width="2"/><path d="M35 76L72 34 95 60 112 42 145 76Z" stroke="none" stroke-width="0" fill="#6de1d4" /><circle cx="116" cy="28" r="10" fill="#ffb758" stroke="none" stroke-width="2"/></g></g><circle cx="90" cy="46" r="40" fill="none" stroke="#f3f6fd" stroke-width="2"/></g>
+<text x="480" y="239" font-size="19" text-anchor="middle" font-weight="500" data-max="278" fill="#6de1d4">Shape boundary</text>
+<rect x="640" y="70" width="296" height="188" rx="14" fill="#192739" stroke="#2b3c50" stroke-width="1"/>
+<text x="788" y="106" font-size="22" text-anchor="middle" font-weight="600" data-max="274" fill="#f3f6fd">Reframe</text>
+<g transform="translate(698 119)"><defs><clipPath id="clip2"><circle cx="90" cy="46" r="40" fill="#ffb758" stroke="none" stroke-width="2"/></clipPath></defs><g clip-path="url(#clip2)" transform="translate(0 0)"><rect x="47" y="3" width="86" height="86" rx="5" fill="#384d67" stroke="none" stroke-width="2"/><g transform="translate(-20 0)"><rect x="32" y="10" width="116" height="72" rx="4" fill="#384d67" stroke="none" stroke-width="2"/><path d="M35 76L72 34 95 60 112 42 145 76Z" stroke="none" stroke-width="0" fill="#6de1d4" /><circle cx="116" cy="28" r="10" fill="#ffb758" stroke="none" stroke-width="2"/></g></g><circle cx="90" cy="46" r="40" fill="none" stroke="#f3f6fd" stroke-width="2"/></g>
+<text x="788" y="239" font-size="19" text-anchor="middle" font-weight="500" data-max="278" fill="#a0bdff">Move image inside</text>
+</svg>

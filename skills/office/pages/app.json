@@ -1,0 +1,162 @@
+{
+  "id": "pages",
+  "name": "Apple Pages",
+  "shortName": "Pages",
+  "category": "office",
+  "aliases": [
+    "Pages",
+    "Apple Pages",
+    "Pages for Mac",
+    "iWork Pages",
+    "Pages 文稿",
+    "苹果 Pages",
+    ".pages"
+  ],
+  "description": {
+    "en": "Write and style long documents, lay out pages, merge records and publish books on Mac.",
+    "zh-CN": "在 Mac 上编辑长文稿、设计版面、合并邮件并出版电子书。"
+  },
+  "website": "https://www.apple.com/pages/",
+  "os": [
+    "macos"
+  ],
+  "brandColor": "#F58218",
+  "sections": [
+    {
+      "id": "structure",
+      "title": {
+        "en": "Documents",
+        "zh-CN": "文稿"
+      },
+      "skills": [
+        "document-body",
+        "facing-pages",
+        "section-breaks",
+        "headers-numbering",
+        "section-layouts",
+        "page-backgrounds",
+        "page-templates",
+        "custom-templates"
+      ]
+    },
+    {
+      "id": "styles",
+      "title": {
+        "en": "Styles",
+        "zh-CN": "样式"
+      },
+      "skills": [
+        "paragraph-styles",
+        "character-styles",
+        "list-styles",
+        "drop-caps",
+        "paragraph-borders",
+        "columns",
+        "tabs-leaders",
+        "pagination"
+      ]
+    },
+    {
+      "id": "typography",
+      "title": {
+        "en": "Typography",
+        "zh-CN": "排印"
+      },
+      "skills": [
+        "line-spacing",
+        "language-direction",
+        "cjk-typography",
+        "phonetic-guides",
+        "vertical-text",
+        "equations",
+        "substitutions",
+        "invisibles"
+      ]
+    },
+    {
+      "id": "references",
+      "title": {
+        "en": "References",
+        "zh-CN": "引用"
+      },
+      "skills": [
+        "screen-view",
+        "table-of-contents",
+        "bookmarks",
+        "link-actions",
+        "footnotes-endnotes",
+        "bibliography",
+        "find-replace"
+      ]
+    },
+    {
+      "id": "objects",
+      "title": {
+        "en": "Objects",
+        "zh-CN": "对象"
+      },
+      "skills": [
+        "object-placement",
+        "text-wrap",
+        "linked-text-boxes",
+        "thread-order",
+        "align-guides",
+        "layers-groups",
+        "boolean-shapes",
+        "bezier-paths"
+      ]
+    },
+    {
+      "id": "media",
+      "title": {
+        "en": "Media",
+        "zh-CN": "媒体"
+      },
+      "skills": [
+        "object-styles",
+        "image-masks",
+        "remove-background",
+        "adjust-image",
+        "image-gallery",
+        "captions-titles",
+        "media-playback",
+        "reduce-file-size"
+      ]
+    },
+    {
+      "id": "data",
+      "title": {
+        "en": "Data & Merge",
+        "zh-CN": "数据与合并"
+      },
+      "skills": [
+        "table-headers",
+        "table-formulas",
+        "cell-rules",
+        "chart-data",
+        "merge-fields",
+        "numbers-source",
+        "merge-output",
+        "mac-automation"
+      ]
+    },
+    {
+      "id": "publishing",
+      "title": {
+        "en": "Review & Export",
+        "zh-CN": "审阅与导出"
+      },
+      "skills": [
+        "track-changes",
+        "comments-highlights",
+        "collaboration",
+        "passwords",
+        "version-history",
+        "epub-export",
+        "apple-books",
+        "word-pdf",
+        "print-setup"
+      ]
+    }
+  ]
+}

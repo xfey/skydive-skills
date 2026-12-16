@@ -1996,6 +1996,73 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 - **[Trendline equations and R²](./skills/office/numbers/en/trendlines/SKILL.md)** — Display a fitted relationship and interpret fit quality on a selected series.
 - **[Version history and selective recovery](./skills/office/numbers/en/version-history/SKILL.md)** — Recover one object, restore a copy or replace the current spreadsheet with an earlier save.
 
+### [Apple Pages](./skills/office/pages/en/INDEX.md)
+
+- **[Adjust Image, histogram and tonal controls](./skills/office/pages/en/adjust-image/SKILL.md)** — Read the tonal distribution and distinguish exposure, contrast and color adjustments.
+- **[Position fields, distribution and ruler guides](./skills/office/pages/en/align-guides/SKILL.md)** — Place floating objects numerically and distinguish permanent guides from drag feedback.
+- **[Apple Books samples and publishing handoff](./skills/office/pages/en/apple-books/SKILL.md)** — Prepare the book, cover and sample files and distinguish local preview from submission.
+- **[Pen paths, editable points and Bézier handles](./skills/office/pages/en/bezier-paths/SKILL.md)** — Build an open or closed path and adjust its curvature independently of the bounding box.
+- **[EndNote citations and manual bibliographies](./skills/office/pages/en/bibliography/SKILL.md)** — Choose a citation output style or maintain hanging indents in a manual reference list.
+- **[Bookmark targets and suggested headings](./skills/office/pages/en/bookmarks/SKILL.md)** — Link a reference to moving body text or choose a page destination on a canvas.
+- **[Unite, Intersect, Subtract and Exclude](./skills/office/pages/en/boolean-shapes/SKILL.md)** — Predict the surviving areas of overlapping shapes and split compound outlines.
+- **[Attached titles, captions and descriptions](./skills/office/pages/en/captions-titles/SKILL.md)** — Route labels to the inspector for each object type and control their position.
+- **[Custom cell formats and conditional highlighting](./skills/office/pages/en/cell-rules/SKILL.md)** — Separate numeric display tokens from ordered rules that change a cell’s appearance.
+- **[Character styles and selective formatting transfer](./skills/office/pages/en/character-styles/SKILL.md)** — Reuse emphasis on a word range while preserving the surrounding paragraph.
+- **[Chart series, shared X values and reference lines](./skills/office/pages/en/chart-data/SKILL.md)** — Control the embedded data grid and distinguish paired observations from category series.
+- **[East Asian emphasis marks, numbering and font sizes](./skills/office/pages/en/cjk-typography/SKILL.md)** — Distinguish features controlled by the active keyboard, installed input sources and Mac region.
+- **[iCloud collaboration, access and permissions](./skills/office/pages/en/collaboration/SKILL.md)** — Control who can open a shared document, who can edit and who may invite others.
+- **[Column widths, gutters and forced column breaks](./skills/office/pages/en/columns/SKILL.md)** — Control where a column layout starts and where its text flows next.
+- **[Review highlights, comment threads and printing](./skills/office/pages/en/comments-highlights/SKILL.md)** — Attach discussion to text or objects and choose which marks survive printing.
+- **[Custom templates with replaceable media and text](./skills/office/pages/en/custom-templates/SKILL.md)** — Define reusable slots, install a template and distribute a standalone copy.
+- **[Document Body and layout conversion](./skills/office/pages/en/document-body/SKILL.md)** — Identify the page model and preserve inline content when switching to a canvas.
+- **[Drop cap depth, character span and wrap](./skills/office/pages/en/drop-caps/SKILL.md)** — Set the opening glyphs against the paragraph grid and save a custom preset.
+- **[EPUB layouts, cover and navigation metadata](./skills/office/pages/en/epub-export/SKILL.md)** — Choose reflow or fixed pages and set reading order, fonts and book metadata.
+- **[LaTeX and MathML equations in the text flow](./skills/office/pages/en/equations/SKILL.md)** — Insert editable mathematics on a baseline or as a floating page object.
+- **[Facing pages, binding margins and opening sides](./skills/office/pages/en/facing-pages/SKILL.md)** — Mirror the binding allowance and control which side starts each section.
+- **[Find and Replace with invisible characters](./skills/office/pages/en/find-replace/SKILL.md)** — Scope word matches and distinguish paragraph, line, tab, page and column breaks.
+- **[Footnotes, document endnotes and section endnotes](./skills/office/pages/en/footnotes-endnotes/SKILL.md)** — Convert the entire note stream and restart numbering at page or section boundaries.
+- **[Running heads and page number restarts](./skills/office/pages/en/headers-numbering/SKILL.md)** — Separate inherited header content, first-page visibility and number format.
+- **[Image galleries, ordering and accessible descriptions](./skills/office/pages/en/image-gallery/SKILL.md)** — Cycle through pictures in one frame and manage captions and descriptions per image.
+- **[Image masks, custom contours and reframing](./skills/office/pages/en/image-masks/SKILL.md)** — Adjust the visible frame independently of the source picture and crop with a drawn shape.
+- **[Invisibles, nonbreaking spaces and layout boundaries](./skills/office/pages/en/invisibles/SKILL.md)** — Read break symbols and anchor markers separately from the outlines of text areas.
+- **[Document language and bidirectional paragraphs](./skills/office/pages/en/language-direction/SKILL.md)** — Set date and number conventions separately from paragraph writing direction.
+- **[Layer order, nested groups and locking](./skills/office/pages/en/layers-groups/SKILL.md)** — Move overlapping objects through the stack and edit a group member in place.
+- **[Line spacing and paragraph spacing](./skills/office/pages/en/line-spacing/SKILL.md)** — Choose a proportional, minimum or exact baseline interval and control paragraph gaps separately.
+- **[Clickable objects, display text and link actions](./skills/office/pages/en/link-actions/SKILL.md)** — Bind text or a shape to a web address, a message, a phone number or an internal destination.
+- **[Linked text boxes and overflow threads](./skills/office/pages/en/linked-text-boxes/SKILL.md)** — Start a text thread, merge existing copy and extend the final frame onto another page.
+- **[Tiered numbering and reusable list styles](./skills/office/pages/en/list-styles/SKILL.md)** — Store bullets, indent spacing and number sequences independently at each depth.
+- **[Inspect Pages in Script Editor and Shortcuts](./skills/office/pages/en/mac-automation/SKILL.md)** — Discover installed automation commands and pass a Pages document through a Mac shortcut.
+- **[Media trimming, poster frames and loops](./skills/office/pages/en/media-playback/SKILL.md)** — Separate the playback interval from the still image displayed before a movie plays.
+- **[Mail Merge fields for Contacts and sender cards](./skills/office/pages/en/merge-fields/SKILL.md)** — Assign recipient and sender roles and change the data behind an existing field.
+- **[Preview records and split merged output](./skills/office/pages/en/merge-output/SKILL.md)** — Inspect substitutions and separate individual copies from Pages’ combined document.
+- **[Numbers source tables and merge column mapping](./skills/office/pages/en/numbers-source/SKILL.md)** — Expose custom column headers as fields, remap them and refresh a changed spreadsheet.
+- **[Object anchors, fixed placement and inline position](./skills/office/pages/en/object-placement/SKILL.md)** — Choose whether a graphic follows page coordinates, a paragraph anchor or the text baseline.
+- **[Object style presets and selective updates](./skills/office/pages/en/object-styles/SKILL.md)** — Reuse fills and borders while preserving a shape’s text and control the reach of a style change.
+- **[Page, section and template backgrounds](./skills/office/pages/en/page-backgrounds/SKILL.md)** — Apply a fill at the correct scope and adjust gradient stops or an image background.
+- **[Page templates and placeholder tags](./skills/office/pages/en/page-templates/SKILL.md)** — Propagate layout edits and carry content into matching placeholders on another template.
+- **[Paragraph keep options and explicit breaks](./skills/office/pages/en/pagination/SKILL.md)** — Control heading separation, split paragraphs and isolated first or last lines.
+- **[Paragraph rules, border offset and background fill](./skills/office/pages/en/paragraph-borders/SKILL.md)** — Attach decoration to flowing text and distinguish paragraph shading from a character highlight.
+- **[Paragraph styles, overrides and the following paragraph](./skills/office/pages/en/paragraph-styles/SKILL.md)** — Distinguish a local edit from a new style and a document-wide redefinition.
+- **[Document passwords, Touch ID and export copies](./skills/office/pages/en/passwords/SKILL.md)** — Distinguish encryption from editing locks and control which copies inherit a password.
+- **[Phonetic guide text and ruby readings](./skills/office/pages/en/phonetic-guides/SKILL.md)** — Attach a reading to selected characters and control which suggestions appear.
+- **[Custom paper, print scaling and booklet limits](./skills/office/pages/en/print-setup/SKILL.md)** — Separate page dimensions and facing pages from sheet scaling, imposition and crop marks.
+- **[Reduce File Size and media conversion](./skills/office/pages/en/reduce-file-size/SKILL.md)** — Balance image resolution, video compatibility and reversible trimming in an output copy.
+- **[Remove Background and Instant Alpha selection](./skills/office/pages/en/remove-background/SKILL.md)** — Remove connected colors, reach disconnected regions and restore over-selected edges.
+- **[Screen View and Presenter Mode availability](./skills/office/pages/en/screen-view/SKILL.md)** — Read a continuous Mac text flow and identify which content reaches the mobile teleprompter.
+- **[Section breaks and thumbnail reordering](./skills/office/pages/en/section-breaks/SKILL.md)** — Split flowing text at a cursor or page boundary and move the resulting unit.
+- **[Section layouts and selectable watermarks](./skills/office/pages/en/section-layouts/SKILL.md)** — Repeat a background object through a word-processing section and regain access to it.
+- **[Smart quotes, dashes and text replacements](./skills/office/pages/en/substitutions/SKILL.md)** — Separate as-you-type corrections from substitutions on existing text.
+- **[Formula Editor and preserved cell references](./skills/office/pages/en/table-formulas/SKILL.md)** — Build range expressions and keep either dimension stable when copying a formula.
+- **[Flowing tables and repeated header rows](./skills/office/pages/en/table-headers/SKILL.md)** — Anchor a table in the body, convert rows to headers and repeat labels on subsequent pages.
+- **[Table of contents scope and PDF navigation](./skills/office/pages/en/table-of-contents/SKILL.md)** — Map paragraph styles into navigable levels and choose the range for each printed contents list.
+- **[Tab alignment, leader lines and decimal characters](./skills/office/pages/en/tabs-leaders/SKILL.md)** — Align repeated fields on the ruler and fill the gap before a stop.
+- **[Text Wrap, contour fit and alpha threshold](./skills/office/pages/en/text-wrap/SKILL.md)** — Choose which sides admit text and how transparent pixels affect the wrap boundary.
+- **[Thread order, reassignment and unlinking](./skills/office/pages/en/thread-order/SKILL.md)** — Reorder flow independently of box position and predict where text goes on unlinking.
+- **[Track Changes, markup views and decisions](./skills/office/pages/en/track-changes/SKILL.md)** — Separate hidden markup from paused tracking and resolve changes individually or in bulk.
+- **[Version history, selective recovery and activity](./skills/office/pages/en/version-history/SKILL.md)** — Recover one object, restore an earlier file or open a separate historical copy.
+- **[Vertical body text and horizontal digit groups](./skills/office/pages/en/vertical-text/SKILL.md)** — Switch writing direction for a document or object and rotate short character runs together.
+- **[Word copies and accessible PDF export](./skills/office/pages/en/word-pdf/SKILL.md)** — Choose editable DOCX or fixed PDF and control image quality, comments and accessibility tags.
+
 ### [Microsoft PowerPoint](./skills/office/powerpoint/en/INDEX.md)
 
 - **[Accessibility Checker, reading order and alt text](./skills/office/powerpoint/en/accessibility-order/SKILL.md)** — Control how assistive technology announces slides, decorative shapes and meaningful graphics.

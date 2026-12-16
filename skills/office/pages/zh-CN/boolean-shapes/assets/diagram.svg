@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="280" viewBox="0 0 960 280" role="img" aria-labelledby="title desc" font-family="Arial, PingFang SC, Noto Sans CJK SC, DejaVu Sans, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<title id="title">形状的混合、交叉、减少与排除</title><desc id="desc">混合（合并两者），交叉（仅保留重叠），减少（后层减前层），排除（保留非重叠区）</desc>
+<rect x="0" y="0" width="960" height="280" rx="20" fill="#101a29" stroke="none" stroke-width="2"/>
+<rect x="28" y="23" width="6" height="28" rx="3" fill="#ffb758" stroke="none" stroke-width="2"/>
+<text x="50" y="46" font-size="27" text-anchor="start" font-weight="650" data-max="875" fill="#f3f6fd">形状的混合、交叉、减少与排除</text>
+<rect x="24" y="70" width="219" height="188" rx="14" fill="#192739" stroke="#2b3c50" stroke-width="1"/>
+<text x="133" y="106" font-size="22" text-anchor="middle" font-weight="600" data-max="197" fill="#f3f6fd">混合</text>
+<g transform="translate(43 119)"><path d="M90 17.28A35 35 0 1 0 90 74.72A35 35 0 1 0 90 17.28Z" stroke="none" stroke-width="0" fill="#ffb758" /><circle cx="70" cy="46" r="35" fill="none" stroke="#a8bad4" stroke-width="2"/><circle cx="110" cy="46" r="35" fill="none" stroke="#a8bad4" stroke-width="2"/></g>
+<text x="133" y="239" font-size="19" text-anchor="middle" font-weight="500" data-max="201" fill="#ffb758">合并两者</text>
+<rect x="255" y="70" width="219" height="188" rx="14" fill="#192739" stroke="#2b3c50" stroke-width="1"/>
+<text x="364" y="106" font-size="22" text-anchor="middle" font-weight="600" data-max="197" fill="#f3f6fd">交叉</text>
+<g transform="translate(274 119)"><path d="M90 17.28A35 35 0 0 0 90 74.72A35 35 0 0 0 90 17.28Z" stroke="none" stroke-width="0" fill="#ffb758" /><circle cx="70" cy="46" r="35" fill="none" stroke="#a8bad4" stroke-width="2"/><circle cx="110" cy="46" r="35" fill="none" stroke="#a8bad4" stroke-width="2"/></g>
+<text x="364" y="239" font-size="19" text-anchor="middle" font-weight="500" data-max="201" fill="#6de1d4">仅保留重叠</text>
+<rect x="486" y="70" width="219" height="188" rx="14" fill="#192739" stroke="#2b3c50" stroke-width="1"/>
+<text x="595" y="106" font-size="22" text-anchor="middle" font-weight="600" data-max="197" fill="#f3f6fd">减少</text>
+<g transform="translate(505 119)"><path d="M90 17.28A35 35 0 1 0 90 74.72A35 35 0 0 1 90 17.28Z" stroke="none" stroke-width="0" fill="#ffb758" /><circle cx="70" cy="46" r="35" fill="none" stroke="#a8bad4" stroke-width="2"/><circle cx="110" cy="46" r="35" fill="none" stroke="#a8bad4" stroke-width="2"/></g>
+<text x="595" y="239" font-size="19" text-anchor="middle" font-weight="500" data-max="201" fill="#a0bdff">后层减前层</text>
+<rect x="717" y="70" width="219" height="188" rx="14" fill="#192739" stroke="#2b3c50" stroke-width="1"/>
+<text x="826" y="106" font-size="22" text-anchor="middle" font-weight="600" data-max="197" fill="#f3f6fd">排除</text>
+<g transform="translate(736 119)"><path d="M90 17.28A35 35 0 1 0 90 74.72A35 35 0 0 1 90 17.28Z M90 17.28A35 35 0 0 1 90 74.72A35 35 0 1 0 90 17.28Z" stroke="none" stroke-width="0" fill="#ffb758" /><circle cx="70" cy="46" r="35" fill="none" stroke="#a8bad4" stroke-width="2"/><circle cx="110" cy="46" r="35" fill="none" stroke="#a8bad4" stroke-width="2"/></g>
+<text x="826" y="239" font-size="19" text-anchor="middle" font-weight="500" data-max="201" fill="#ffb758">保留非重叠区</text>
+</svg>

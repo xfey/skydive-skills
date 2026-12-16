@@ -1996,6 +1996,73 @@
 - **[趋势线方程与 R² 数值](./skills/office/numbers/zh-CN/trendlines/SKILL.md)** — 显示拟合关系并解读所选序列的拟合程度。
 - **[版本历史与选择性恢复](./skills/office/numbers/zh-CN/version-history/SKILL.md)** — 取回单个对象、恢复副本，或以先前存储的版本替换当前电子表格。
 
+### [Apple Pages](./skills/office/pages/zh-CN/INDEX.md)
+
+- **[图像调整、直方图与明暗控制](./skills/office/pages/zh-CN/adjust-image/SKILL.md)** — 读取明暗分布，分别控制曝光、对比度与颜色。
+- **[坐标定位、分布与标尺参考线](./skills/office/pages/zh-CN/align-guides/SKILL.md)** — 用坐标定位浮动对象，区分常驻参考线与拖移提示。
+- **[Apple Books 试读版与发布门户](./skills/office/pages/zh-CN/apple-books/SKILL.md)** — 准备电子书、封面与试读文件，区分本地预览和提交出版。
+- **[笔工具路径、可编辑节点与贝塞尔控制柄](./skills/office/pages/zh-CN/bezier-paths/SKILL.md)** — 绘制开放或闭合路径，独立调整曲率与外框。
+- **[EndNote 引文与手动参考书目](./skills/office/pages/zh-CN/bibliography/SKILL.md)** — 选择引文输出样式，或为手动维护的参考书目设置悬挂缩进。
+- **[书签目标与建议的标题](./skills/office/pages/zh-CN/bookmarks/SKILL.md)** — 让引用跟随会重排的正文，或在页面布局中指定目标页面。
+- **[形状的混合、交叉、减少与排除](./skills/office/pages/zh-CN/boolean-shapes/SKILL.md)** — 按重叠区域预判保留的轮廓，拆分复合形状。
+- **[随对象移动的标题、说明与描述](./skills/office/pages/zh-CN/captions-titles/SKILL.md)** — 按对象类型找到相应边栏，在对象上下安排文字。
+- **[自定义单元格格式与条件高亮标记](./skills/office/pages/zh-CN/cell-rules/SKILL.md)** — 区分数值显示格式与按顺序改变单元格外观的规则。
+- **[字符样式与局部格式传递](./skills/office/pages/zh-CN/character-styles/SKILL.md)** — 仅给选中的字词套用强调格式，保留所在段落的排版。
+- **[图表序列、共享 X 值与参照线](./skills/office/pages/zh-CN/chart-data/SKILL.md)** — 编辑内嵌数据网格，区分成对观测值与分类序列。
+- **[中日文着重号、东亚编号与中文标准字号](./skills/office/pages/zh-CN/cjk-typography/SKILL.md)** — 区分由当前键盘、已装输入法和 Mac 地区分别决定的排印选项。
+- **[iCloud 协作、访问范围与权限](./skills/office/pages/zh-CN/collaboration/SKILL.md)** — 分别指定可打开、编辑和邀请他人的用户。
+- **[栏宽、间隔与强制分栏](./skills/office/pages/zh-CN/columns/SKILL.md)** — 限定分栏范围并控制文字转入下一栏的位置。
+- **[审阅重点、批注对话与打印](./skills/office/pages/zh-CN/comments-highlights/SKILL.md)** — 给文字或对象添加讨论，区分可打印内容与临时审阅标记。
+- **[自定义模板与可替换的媒体和文本](./skills/office/pages/zh-CN/custom-templates/SKILL.md)** — 定义可替换区域，在本机安装模板或分发独立文件。
+- **[文稿正文与布局转换](./skills/office/pages/zh-CN/document-body/SKILL.md)** — 辨别页面类型，转为自由布局时保留随文内容。
+- **[首字下沉的行数、字符数与绕排](./skills/office/pages/zh-CN/drop-caps/SKILL.md)** — 按段落行高安排开头字符并保存为自定义预置。
+- **[EPUB 布局、封面与导览元数据](./skills/office/pages/zh-CN/epub-export/SKILL.md)** — 选择可重排或固定页面，设置阅读方式、字体与图书元数据。
+- **[LaTeX 与 MathML 方程的插入和定位](./skills/office/pages/zh-CN/equations/SKILL.md)** — 将可编辑方程放在文字基线上或作为浮动对象自由定位。
+- **[对开页、装订边与节起始页](./skills/office/pages/zh-CN/facing-pages/SKILL.md)** — 镜像设置装订空白，指定各节从左页或右页开始。
+- **[查找与替换不可见字符](./skills/office/pages/zh-CN/find-replace/SKILL.md)** — 限制字词匹配范围，区分分段、换行、制表、分页与分栏标记。
+- **[脚注、文稿尾注与节尾注](./skills/office/pages/zh-CN/footnotes-endnotes/SKILL.md)** — 统一转换注释类型，按页或按节重新编号。
+- **[分节页眉与页码重排](./skills/office/pages/zh-CN/headers-numbering/SKILL.md)** — 分别控制页眉继承、首页显隐和页码格式。
+- **[图像画廊、排序与辅助描述](./skills/office/pages/zh-CN/image-gallery/SKILL.md)** — 在同一图框内切换多张图片，为每张图片管理说明与辅助描述。
+- **[图像遮罩、自定义轮廓与取景](./skills/office/pages/zh-CN/image-masks/SKILL.md)** — 独立调整可见图框与源图像，用绘制的形状裁剪。
+- **[不可见元素、非换行空格与布局边界](./skills/office/pages/zh-CN/invisibles/SKILL.md)** — 辨认分隔符与锚点标记，区分文字区域边界。
+- **[文稿语言与双向段落](./skills/office/pages/zh-CN/language-direction/SKILL.md)** — 分别设置日期、数字的地区格式和段落书写方向。
+- **[层叠顺序、群组内选择与锁定](./skills/office/pages/zh-CN/layers-groups/SKILL.md)** — 调整重叠对象的堆叠次序，在群组内单独编辑成员。
+- **[行间距与段落间距](./skills/office/pages/zh-CN/line-spacing/SKILL.md)** — 选择比例行距、最小值或固定基线距离，单独调整段间空白。
+- **[可点按对象、显示文字与链接操作](./skills/office/pages/zh-CN/link-actions/SKILL.md)** — 把文本或形状链接到网址、邮件、电话号码或文稿内部位置。
+- **[链接文本框与溢出串连](./skills/office/pages/zh-CN/linked-text-boxes/SKILL.md)** — 开始文本串连，合并已有文字并将溢出内容延续到另一页。
+- **[多级编号与列表样式复用](./skills/office/pages/zh-CN/list-styles/SKILL.md)** — 逐级保存项目符号、缩进间距和编号序列。
+- **[在脚本编辑器与快捷指令中调用 Pages 文稿](./skills/office/pages/zh-CN/mac-automation/SKILL.md)** — 查阅本机可用的自动化命令，在 Mac 快捷指令中传递 Pages 文稿。
+- **[媒体修剪、标记帧与循环播放](./skills/office/pages/zh-CN/media-playback/SKILL.md)** — 分别设置播放区间与影片播放前显示的静帧。
+- **[通讯录邮件合并域与发件人名片](./skills/office/pages/zh-CN/merge-fields/SKILL.md)** — 区分收件人与发件人域，重新指定已有域的数据来源。
+- **[预览记录与拆分合并结果](./skills/office/pages/zh-CN/merge-output/SKILL.md)** — 逐条查看替换效果，从合并后的单份文稿中分离各份内容。
+- **[Numbers 源表格与合并列映射](./skills/office/pages/zh-CN/numbers-source/SKILL.md)** — 将列标题作为自定义域，重新映射并刷新修改后的电子表格。
+- **[对象锚点、固定位置与内联放置](./skills/office/pages/zh-CN/object-placement/SKILL.md)** — 让图形按页面坐标、段落锚点或文字基线定位。
+- **[对象样式预置与选择性更新](./skills/office/pages/zh-CN/object-styles/SKILL.md)** — 在保留形状中文字格式的同时复用填充与边框，控制更新范围。
+- **[页面、节与模板的背景填充](./skills/office/pages/zh-CN/page-backgrounds/SKILL.md)** — 在正确的范围应用填充，调整渐变色标或图像背景。
+- **[页面模板与占位符标记](./skills/office/pages/zh-CN/page-templates/SKILL.md)** — 统一修改页面布局，通过相同标记将内容转入另一模板。
+- **[段落同页选项与强制分隔](./skills/office/pages/zh-CN/pagination/SKILL.md)** — 控制标题与下文的衔接、跨页段落和页边的孤行。
+- **[段落嵌线、边框偏移与背景填充](./skills/office/pages/zh-CN/paragraph-borders/SKILL.md)** — 让装饰随段落流动，区分段落底色与字符背景。
+- **[段落样式、覆盖与后续段落](./skills/office/pages/zh-CN/paragraph-styles/SKILL.md)** — 区分局部修改、创建新样式与在全文重新定义样式。
+- **[文稿密码、触控 ID 与导出副本](./skills/office/pages/zh-CN/passwords/SKILL.md)** — 区分加密与防误改锁定，控制哪些副本沿用密码。
+- **[拼音指南文本与注音](./skills/office/pages/zh-CN/phonetic-guides/SKILL.md)** — 给选定字符添加读音并控制候选拼音的来源。
+- **[自定义纸张、打印缩放与小册子限制](./skills/office/pages/zh-CN/print-setup/SKILL.md)** — 区分页面尺寸、对开页、纸张缩放、拼版和裁切标记。
+- **[缩小文件大小与媒体转换](./skills/office/pages/zh-CN/reduce-file-size/SKILL.md)** — 在副本中兼顾图像分辨率、影片兼容性和修剪可恢复性。
+- **[移除背景与即时 Alpha 选色](./skills/office/pages/zh-CN/remove-background/SKILL.md)** — 按相近颜色去除连续或分散的区域，找回误删的边缘。
+- **[屏幕视图与演讲者模式的适用设备](./skills/office/pages/zh-CN/screen-view/SKILL.md)** — 在 Mac 上连续阅读正文，辨别移动设备提词时能显示的内容。
+- **[分节符与缩略图重排](./skills/office/pages/zh-CN/section-breaks/SKILL.md)** — 从插入点或页首拆分连续正文，以节为单位移动内容。
+- **[节布局与水印选取](./skills/office/pages/zh-CN/section-layouts/SKILL.md)** — 让背景对象在文字处理文稿的整节重复显示，并重新选取它。
+- **[智能引号、破折号与文本替换](./skills/office/pages/zh-CN/substitutions/SKILL.md)** — 分别设置键入时的自动改正与已有文本的批量替换。
+- **[公式编辑器与固定单元格引用](./skills/office/pages/zh-CN/table-formulas/SKILL.md)** — 构建区域表达式，复制公式时固定行、列或两者。
+- **[随文表格与跨页重复表头](./skills/office/pages/zh-CN/table-headers/SKILL.md)** — 在正文中插入表格，转换表头行并在后续页面重复显示。
+- **[目录范围与 PDF 导览](./skills/office/pages/zh-CN/table-of-contents/SKILL.md)** — 按段落样式生成导览层级，限定每份页内目录的收录范围。
+- **[制表位对齐、前导符与小数点字符](./skills/office/pages/zh-CN/tabs-leaders/SKILL.md)** — 用标尺对齐多行字段，在制表位前填充引导线。
+- **[文本自动换行、轮廓贴合与 Alpha 阈值](./skills/office/pages/zh-CN/text-wrap/SKILL.md)** — 控制文字可经过的边缘，以及透明像素对换行边界的影响。
+- **[串连布局顺序、重新分配与移除](./skills/office/pages/zh-CN/thread-order/SKILL.md)** — 独立调整框的位置和文字流向，判断断开链接时文字的去向。
+- **[跟踪修改、标注视图与接受拒绝](./skills/office/pages/zh-CN/track-changes/SKILL.md)** — 区分隐藏标注与暂停跟踪，逐条或批量处理修改。
+- **[版本历史、局部恢复与活动记录](./skills/office/pages/zh-CN/version-history/SKILL.md)** — 找回单个对象，恢复旧版文稿或另开历史副本。
+- **[竖排正文与数字横排](./skills/office/pages/zh-CN/vertical-text/SKILL.md)** — 切换全文或单个对象的书写方向，在竖排中横排短字符组。
+- **[Word 副本与无障碍 PDF 导出](./skills/office/pages/zh-CN/word-pdf/SKILL.md)** — 选择可编辑的 DOCX 或固定版面的 PDF，设置图像质量、批注和辅助功能标记。
+
 ### [Microsoft PowerPoint](./skills/office/powerpoint/zh-CN/INDEX.md)
 
 - **[辅助功能检查器、阅读顺序与替换文字](./skills/office/powerpoint/zh-CN/accessibility-order/SKILL.md)** — 设置辅助技术朗读页面、装饰形状及信息图形的顺序和内容。
