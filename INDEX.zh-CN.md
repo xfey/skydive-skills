@@ -746,6 +746,60 @@
 
 ## 音频与音乐制作 (`audio`)
 
+### [Audacity](./skills/audio/audacity/zh-CN/INDEX.md)
+
+- **[自动回避的轨道顺序与渐变时序](./skills/audio/audacity/zh-CN/auto-duck/SKILL.md)** — 用下方未选中的控制轨衰减上方选中轨，并跨过短暂停顿。
+- **[宏管理器与文件批处理](./skills/audio/audacity/zh-CN/batch-macros/SKILL.md)** — 建立有顺序的效果链，保存参数，逐目录处理并导出源文件。
+- **[节拍检测与等间隔标签](./skills/audio/audacity/zh-CN/beat-labels/SKILL.md)** — 比较瞬态检测标记与按固定数量或间隔生成的编号点标签和区域标签。
+- **[节拍、小节与可调片段拉伸](./skills/audio/audacity/zh-CN/beats-stretch/SKILL.md)** — 按音乐网格对齐片段长度，并单独调整音高和速度。
+- **[多声道导出的自定义映射](./skills/audio/audacity/zh-CN/channel-mapping/SKILL.md)** — 将项目轨道接入指定输出声道，复制一路信号或把多轨合入同一声道。
+- **[消除咔嚓声、采样修复与削波重建](./skills/audio/audacity/zh-CN/click-repair/SKILL.md)** — 根据波形区分散布的尖峰、局部采样损伤与削平的峰顶。
+- **[压缩器曲线、时间参数与传统模式](./skills/audio/audacity/zh-CN/compressor/SKILL.md)** — 设定新版压缩器的输入输出曲线和瞬态响应，或复现传统峰值压缩方式。
+- **[前景与背景的 RMS 电平差](./skills/audio/audacity/zh-CN/contrast/SKILL.md)** — 比较代表性选区，按 WCAG 1.4.7 的背景声音条件核对 20 dB 电平差。
+- **[可调渐变与片段、轨道交叉渐变](./skills/audio/audacity/zh-CN/crossfades/SKILL.md)** — 设置渐变端点与曲率，连接相邻片段，或混合两轨重叠部分。
+- **[延迟间距、逐次电平与音高变化](./skills/audio/audacity/zh-CN/delay/SKILL.md)** — 设置等距或渐变回声，计算逐次电平、音高与尾音长度。
+- **[包络增益与控制点](./skills/audio/audacity/zh-CN/envelope/SKILL.md)** — 绘制可调电平斜坡，限定衰减区间，并将音量变化渲染为采样。
+- **[曲线均衡、语音低频衰减与图形均衡](./skills/audio/audacity/zh-CN/equalizers/SKILL.md)** — 拖动控制点绘制频响，调用语音低频衰减预设，或调节固定频段。
+- **[导出音频、采样率与元数据](./skills/audio/audacity/zh-CN/export-audio/SKILL.md)** — 独立于可编辑项目，设置导出区间、声道布局、格式与标签。
+- **[按标签或轨道导出多个文件](./skills/audio/audacity/zh-CN/export-multiple/SKILL.md)** — 将点标签或区域标签映射为文件，分轨导出并设置编号规则。
+- **[FFmpeg 库检测与格式支持](./skills/audio/audacity/zh-CN/ffmpeg/SKILL.md)** — 连接兼容的共享库，导入更多媒体流并导出支持的编码格式。
+- **[标示声音与旧版静音检测](./skills/audio/audacity/zh-CN/label-sounds/SKILL.md)** — 用电平阈值与时长限制检测停顿，框出声音或标记空隙。
+- **[跨不连续区域编辑已标签音频](./skills/audio/audacity/zh-CN/labeled-audio/SKILL.md)** — 按多个标签批量剪切、复制或分离音频，跳过标签之间的间隙。
+- **[点标签、区域标签与文本交换](./skills/audio/audacity/zh-CN/labels/SKILL.md)** — 停止或播放时放置标记，调整边界并通过文本交换标签时间。
+- **[LUFS、RMS、峰值标准化与放大](./skills/audio/audacity/zh-CN/level-targets/SKILL.md)** — 按响度、平均能量、峰值目标或统一增益调整所选音频。
+- **[限幅器阈值与补偿目标](./skills/audio/audacity/zh-CN/limiter/SKILL.md)** — 分别控制限幅介入点与输出上限，调整峰值平滑方式。
+- **[循环区间与独立选区](./skills/audio/audacity/zh-CN/loop-region/SKILL.md)** — 从波形设定循环范围，移动循环边界并保留编辑选区。
+- **[节目响度与限峰交付](./skills/audio/audacity/zh-CN/lufs-delivery/SKILL.md)** — 按交付要求调整混音的整体 LUFS 响度，并处理增益带来的峰值变化。
+- **[混音渲染与浮点余量](./skills/audio/audacity/zh-CN/mix-render/SKILL.md)** — 将轨道设置写入混音，保留可编辑原轨，控制整数格式导出前的峰值。
+- **[多视图布局与联动选区](./skills/audio/audacity/zh-CN/multi-view/SKILL.md)** — 在同一轨上下显示波形和频谱图，交换顺序，改变时间范围时保留频率边界。
+- **[噪声门阈值与开合时间](./skills/audio/audacity/zh-CN/noise-gate/SKILL.md)** — 设定声音间隙的关门阈值、衰减量、保持时间与声道联动。
+- **[降噪特征采集与残留试听](./skills/audio/audacity/zh-CN/noise-reduction/SKILL.md)** — 采集稳定底噪，调整衰减量，试听将被移除的声音。
+- **[插件管理器与 Nyquist 提示符](./skills/audio/audacity/zh-CN/nyquist-plugins/SKILL.md)** — 重新扫描效果模块，启用 Nyquist 扩展，或对选区运行一次性处理。
+- **[配音监听与延迟补偿](./skills/audio/audacity/zh-CN/overdub-latency/SKILL.md)** — 测量参考节拍与回录信号的偏移量，校正新录音的位置。
+- **[音高、速度与滑动拉伸](./skills/audio/audacity/zh-CN/pitch-tempo/SKILL.md)** — 选择单独或联动改变音高和时长，设置连续变化或极长拉伸。
+- **[绘制频谱与 FFT 分辨率](./skills/audio/audacity/zh-CN/plot-spectrum/SKILL.md)** — 读取单音峰值，选择 FFT 长度，比较不同选区的频谱。
+- **[AUP3 备份、撤销历史与空间回收](./skills/audio/audacity/zh-CN/project-storage/SKILL.md)** — 区分另存与备份，通过压缩项目释放撤销数据占用的空间。
+- **[插卷录制的接入点与预卷](./skills/audio/audacity/zh-CN/punch-roll/SKILL.md)** — 回听接入点前的音频，重录后半段，用短交叉渐变平滑衔接。
+- **[实时效果器链、主效果器与渲染](./skills/audio/audacity/zh-CN/realtime-effects/SKILL.md)** — 将轨道处理送入总混音，按级旁通，并选择写入音频的时机。
+- **[声控录音与定时录音](./skills/audio/audacity/zh-CN/record-triggers/SKILL.md)** — 按输入电平、时钟或两者共同限定录制，并安排自动输出。
+- **[录音电平表、峰值余量与丢失标记](./skills/audio/audacity/zh-CN/recording-meter/SKILL.md)** — 录制前监看输入，区分过载采样与录音数据丢失。
+- **[混响尾音与纯湿声返回轨](./skills/audio/audacity/zh-CN/reverb/SKILL.md)** — 调节空间衰减，保留干声起音，用独立轨道混入混响。
+- **[多功能工具切换与逐点绘制](./skills/audio/audacity/zh-CN/sample-drawing/SKILL.md)** — 根据指针位置切换工具，用修饰键逐采样点修正尖峰。
+- **[轨道采样率、重采样与项目采样率](./skills/audio/audacity/zh-CN/sample-rates/SKILL.md)** — 校正标错的采样率，或在保持音高与时长的同时转换轨道采样点数。
+- **[用指针跟随播放与定位播放](./skills/audio/audacity/zh-CN/scrub-seek/SKILL.md)** — 连续正反向试听，或跳听短片段来定位转折点。
+- **[选区时间与吸附网格](./skills/audio/audacity/zh-CN/selection-snap/SKILL.md)** — 输入精确端点，按中心定位固定时长，或让片段边缘吸附到时间网格。
+- **[标准与完整快捷键集](./skills/audio/audacity/zh-CN/shortcuts/SKILL.md)** — 检索命令绑定，切换快捷键集，用 XML 保存自定义分配。
+- **[智能片段的修边、移动与剪切线](./skills/audio/audacity/zh-CN/smart-clips/SKILL.md)** — 恢复隐藏边缘，整体移动多个片段，或重新展开已保存的剪切。
+- **[频谱选区、陷波与搁架滤波](./skills/audio/audacity/zh-CN/spectral-edit/SKILL.md)** — 框选时频区域，根据频率边界的数量与位置选择滤波方式。
+- **[频谱图的分辨率、比例与对比度](./skills/audio/audacity/zh-CN/spectrogram/SKILL.md)** — 在时间细节与频率分辨率间取舍，突出较弱的频率成分。
+- **[片段分离、保留空隙与连接](./skills/audio/audacity/zh-CN/split-join/SKILL.md)** — 拆分片段边界，把选区移至新轨，或用静音填充间隙并连接。
+- **[立体声拆分、声像与声道配对](./skills/audio/audacity/zh-CN/stereo-channels/SKILL.md)** — 按需拆成左右分置或居中的单轨，再按指定声道顺序组成双轨。
+- **[同步锁定组与标签轨边界](./skills/audio/audacity/zh-CN/sync-lock/SKILL.md)** — 改变时长时让音频与标签同步，同时保持其他组独立。
+- **[系统音频与回环录音路由](./skills/audio/audacity/zh-CN/system-audio/SKILL.md)** — 通过 WASAPI、Core Audio 虚拟设备或 Linux 监听源把桌面输出送回 Audacity。
+- **[截去静音与按比例压缩停顿](./skills/audio/audacity/zh-CN/truncate-silence/SKILL.md)** — 将停顿截到固定长度，或在同步轨道中按比例保留超出部分。
+- **[可选人声消除与中央声像隔离](./skills/audio/audacity/zh-CN/vocal-isolation/SKILL.md)** — 使用另行下载的 Nyquist 效果，在指定频带内分离立体声共有成分。
+- **[编辑边界的过零点](./skills/audio/audacity/zh-CN/zero-crossings/SKILL.md)** — 将光标或选区两端对准低振幅的上行过零点，减轻接缝爆音。
+
 ### [Logic Pro](./skills/audio/logic-pro/zh-CN/INDEX.md)
 
 - **[轨道与片段自动化编辑](./skills/audio/logic-pro/zh-CN/automation-lanes/SKILL.md)** — 选择自动化存储位置，用边界点限制电平变化并转换自动化的归属。

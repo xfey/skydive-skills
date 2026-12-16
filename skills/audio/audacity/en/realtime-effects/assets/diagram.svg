@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="350" viewBox="0 0 960 350" lang="en" role="img" aria-labelledby="title desc" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">Real-time stacks, master effects and rendering</title>
+<desc id="desc">Track inserts EQ → compression · Master Effects Sum → limiter · Menu processing Selection rewritten</desc>
+<rect x="0" y="0" width="960" height="350" rx="18" fill="#101b2b" />
+<rect x="32" y="24" width="6" height="31" rx="3" fill="#60e4c3" />
+<text x="53" y="49" font-size="26" font-weight="600" fill="#edf6ff" text-anchor="start" data-max="756">Real-time stacks, master effects and rendering</text>
+<text x="927" y="48" font-size="21" font-weight="600" fill="#b8cfe5" text-anchor="end" data-max="110">Audacity</text>
+<path d="M32,73 928,73" stroke="#405c78" stroke-width="1.5" fill="none"/>
+<g transform="translate(60 147)">
+<rect x="-22" y="-54" width="284" height="233" rx="10" fill="#1a2d44" />
+<text x="120" y="-17" font-size="20" font-weight="600" fill="#60e4c3" text-anchor="middle" data-max="261">Track inserts</text>
+<rect x="40" y="10" width="160" height="38" rx="5" fill="#112238" stroke="#60e4c3"/>
+<text x="120.0" y="35.0" font-size="17" font-weight="600" fill="#60e4c3" text-anchor="middle" data-max="154">EQ</text>
+<path d="M120,50 120,75" stroke="#60e4c3" stroke-width="2.5" fill="none"/>
+<path d="M115.3,67.3 120,75 124.7,67.3" stroke="#60e4c3" stroke-width="2.5" fill="none"/>
+<rect x="40" y="78" width="160" height="38" rx="5" fill="#112238" stroke="#60e4c3"/>
+<text x="120.0" y="103.0" font-size="17" font-weight="600" fill="#60e4c3" text-anchor="middle" data-max="154">4:1</text>
+<text x="120" y="157" font-size="18" font-weight="600" fill="#b8cfe5" text-anchor="middle" data-max="261">EQ → compression</text>
+</g>
+<g transform="translate(360 147)">
+<rect x="-22" y="-54" width="284" height="233" rx="10" fill="#1a2d44" />
+<text x="120" y="-17" font-size="20" font-weight="600" fill="#78bdff" text-anchor="middle" data-max="261">Master Effects</text>
+<rect x="11" y="15" width="54" height="36" rx="5" fill="#112238" stroke="#78bdff"/>
+<text x="38.0" y="39.0" font-size="17" font-weight="600" fill="#78bdff" text-anchor="middle" data-max="48">A</text>
+<rect x="11" y="76" width="54" height="36" rx="5" fill="#112238" stroke="#78bdff"/>
+<text x="38.0" y="100.0" font-size="17" font-weight="600" fill="#78bdff" text-anchor="middle" data-max="48">B</text>
+<rect x="175" y="45" width="54" height="36" rx="5" fill="#112238" stroke="#edf6ff"/>
+<text x="202.0" y="69.0" font-size="17" font-weight="600" fill="#edf6ff" text-anchor="middle" data-max="48">1</text>
+<path d="M70,33 169,63" stroke="#78bdff" stroke-width="2.5" fill="none"/>
+<path d="M160.3,65.3 169,63 163,56.3" stroke="#78bdff" stroke-width="2.5" fill="none"/>
+<path d="M70,94 169,63" stroke="#78bdff" stroke-width="2.5" fill="none"/>
+<path d="M163.1,69.8 169,63 160.3,60.8" stroke="#78bdff" stroke-width="2.5" fill="none"/>
+<text x="120" y="157" font-size="18" font-weight="600" fill="#b8cfe5" text-anchor="middle" data-max="261">Sum → limiter</text>
+</g>
+<g transform="translate(660 147)">
+<rect x="-22" y="-54" width="284" height="233" rx="10" fill="#1a2d44" />
+<text x="120" y="-17" font-size="20" font-weight="600" fill="#ffbf75" text-anchor="middle" data-max="261">Menu processing</text>
+<path d="M6,67 234,67" stroke="#405c78" stroke-width="2" fill="none"/>
+<path d="M6 62.7V81.3M11 60.1V83.9M16 55.5V88.5M21 50.8V93.2M26 46.3V97.7M31 42.4V101.6M36 39.6V104.4M41 38V106M46 38V106M51 39.4V104.6M56 42.2V101.8M61 46V98M66 50.6V93.4M71 55.4V88.6M76 60.1V83.9M81 64.2V79.8M86 63.9V80.1M91 59.6V84.4M96 55V89M101 50.2V93.8M106 45.7V98.3M111 41.9V102.1M116 39.2V104.8M121 37.9V106.1M126 38.1V105.9M131 39.7V104.3M136 42.7V101.3M141 46.6V97.4M146 51.2V92.8M151 55.9V88.1M156 60.4V83.6M161 63.2V80.8M166 64V80M171 59.7V84.3M176 54.9V89.1M181 50.1V93.9M186 45.7V98.3M191 42V102M196 39.6V104.4M201 38.5V105.5M206 38.9V105.1M211 40.7V103.3M216 43.8V100.2M221 47.8V96.2M226 52.3V91.7M231 56.9V87.1" stroke="#405c78" stroke-width="3" fill="none"/>
+<path d="M53 63.3V80.7M58 57.7V86.3M63 51.5V92.5M68 46V98M73 42.1V101.9M78 40.6V103.4M83 42V102M88 46.2V97.8M93 52.5V91.5M98 60V84M103 55.3V88.7M108 50.3V93.7M113 47.6V96.4M118 47.5V96.5M123 49.7V94.3M128 53.6V90.4M133 53.6V90.4M138 54.6V89.4M143 57.9V86.1M148 61.4V82.6M153 53.9V90.1M158 46.9V97.1M163 41.4V102.6M168 38.4V105.6M173 38.3V105.7M178 41.2V102.8M183 46.4V97.6M188 53.1V90.9" stroke="#ffbf75" stroke-width="3" fill="none"/>
+<rect x="52" y="31" width="136" height="82" rx="1" fill="#ffbf75" opacity="0.16"/>
+<path d="M52,31 52,113" stroke="#ffbf75" stroke-width="2" fill="none"/>
+<path d="M188,31 188,113" stroke="#ffbf75" stroke-width="2" fill="none"/>
+<text x="120" y="157" font-size="18" font-weight="600" fill="#b8cfe5" text-anchor="middle" data-max="261">Selection rewritten</text>
+</g>
+</svg>

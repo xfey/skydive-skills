@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="350" viewBox="0 0 960 350" lang="zh-CN" role="img" aria-labelledby="title desc" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">录音电平表、峰值余量与丢失标记</title>
+<desc id="desc">输入峰值 −6 dBFS，过载 峰顶削平，丢失 缺失时段</desc>
+<rect x="0" y="0" width="960" height="350" rx="18" fill="#101b2b" />
+<rect x="32" y="24" width="6" height="31" rx="3" fill="#60e4c3" />
+<text x="53" y="49" font-size="26" font-weight="600" fill="#edf6ff" text-anchor="start" data-max="756">录音电平表、峰值余量与丢失标记</text>
+<text x="927" y="48" font-size="21" font-weight="600" fill="#b8cfe5" text-anchor="end" data-max="110">Audacity</text>
+<path d="M32,73 928,73" stroke="#405c78" stroke-width="1.5" fill="none"/>
+<g transform="translate(60 147)">
+<rect x="-22" y="-54" width="284" height="233" rx="10" fill="#1a2d44" />
+<text x="120" y="-17" font-size="20" font-weight="600" fill="#60e4c3" text-anchor="middle" data-max="261">输入峰值</text>
+<rect x="12" y="32" width="215" height="14" rx="4" fill="#405c78" />
+<rect x="12" y="32" width="179" height="14" rx="4" fill="#60e4c3" />
+<path d="M192,27 192,52" stroke="#edf6ff" stroke-width="2" fill="none"/>
+<path d="M227,27 227,52" stroke="#ff808b" stroke-width="2" fill="none"/>
+<rect x="12" y="73" width="215" height="14" rx="4" fill="#405c78" />
+<rect x="12" y="73" width="167" height="14" rx="4" fill="#60e4c3" />
+<path d="M192,68 192,93" stroke="#edf6ff" stroke-width="2" fill="none"/>
+<path d="M227,68 227,93" stroke="#ff808b" stroke-width="2" fill="none"/>
+<text x="190" y="111" font-size="15" font-weight="600" fill="#edf6ff" text-anchor="middle" data-max="32">−6</text>
+<text x="226" y="111" font-size="15" font-weight="600" fill="#edf6ff" text-anchor="middle" data-max="20">0</text>
+<text x="120" y="157" font-size="18" font-weight="600" fill="#b8cfe5" text-anchor="middle" data-max="261">−6 dBFS</text>
+</g>
+<g transform="translate(360 147)">
+<rect x="-22" y="-54" width="284" height="233" rx="10" fill="#1a2d44" />
+<text x="120" y="-17" font-size="20" font-weight="600" fill="#78bdff" text-anchor="middle" data-max="261">过载</text>
+<path d="M6,64 9,60.1 12,56.3 15,52.5 18,48.7 21,45.1 24,41.6 27,38.3 30,35.1 33,32.2 36,29.4 39,26.9 42,24.7 45,22.7 48,21 51,19.5 54,18.4 57,17.6 60,17.2 63,17 66,17.2 69,17.6 72,18.4 75,19.5 78,21 81,22.7 84,24.7 87,26.9 90,29.4 93,32.2 96,35.1 99,38.3 102,41.6 105,45.1 108,48.7 111,52.5 114,56.3 117,60.1 120,64 123,67.9 126,71.7 129,75.5 132,79.3 135,82.9 138,86.4 141,89.7 144,92.9 147,95.8 150,98.6 153,101.1 156,103.3 159,105.3 162,107 165,108.5 168,109.6 171,110.4 174,110.8 177,111 180,110.8 183,110.4 186,109.6 189,108.5 192,107 195,105.3 198,103.3 201,101.1 204,98.6 207,95.8 210,92.9 213,89.7 216,86.4 219,82.9 222,79.3 225,75.5 228,71.7 231,67.9 234,64" stroke="#b8cfe5" stroke-width="2" fill="none" stroke-dasharray="4 4"/>
+<path d="M6,64 9,60.1 12,56.3 15,52.5 18,48.7 21,45.1 24,41.6 27,38.3 30,35.1 33,32.2 36,31 39,31 42,31 45,31 48,31 51,31 54,31 57,31 60,31 63,31 66,31 69,31 72,31 75,31 78,31 81,31 84,31 87,31 90,31 93,32.2 96,35.1 99,38.3 102,41.6 105,45.1 108,48.7 111,52.5 114,56.3 117,60.1 120,64 123,67.9 126,71.7 129,75.5 132,79.3 135,82.9 138,86.4 141,89.7 144,92.9 147,95.8 150,97 153,97 156,97 159,97 162,97 165,97 168,97 171,97 174,97 177,97 180,97 183,97 186,97 189,97 192,97 195,97 198,97 201,97 204,97 207,95.8 210,92.9 213,89.7 216,86.4 219,82.9 222,79.3 225,75.5 228,71.7 231,67.9 234,64" stroke="#78bdff" stroke-width="3" fill="none"/>
+<text x="120" y="157" font-size="18" font-weight="600" fill="#b8cfe5" text-anchor="middle" data-max="261">峰顶削平</text>
+</g>
+<g transform="translate(660 147)">
+<rect x="-22" y="-54" width="284" height="233" rx="10" fill="#1a2d44" />
+<text x="120" y="-17" font-size="20" font-weight="600" fill="#ffbf75" text-anchor="middle" data-max="261">丢失</text>
+<path d="M6 55V73M11 48.6V79.4M16 41.8V86.2M21 38.7V89.3M26 41.1V86.9M31 48.8V79.2M36 47.5V80.5M41 37V91M46 31.2V96.8M51 32.2V95.8M56 39.4V88.6M61 50.4V77.6M66 48V80M71 42.1V85.9M76 41.4V86.6M81 45.4V82.6M86 49.8V78.2" stroke="#ffbf75" stroke-width="3" fill="none"/>
+<path d="M137 53.6V74.4M142 49.9V78.1M147 45.5V82.5M152 40.9V87.1M157 39.6V88.4M162 42.3V85.7M167 48.8V79.2M172 49.2V78.8M177 39.8V88.2M182 33.2V94.8M187 31.1V96.9M192 34V94M197 40.9V87.1M202 50V78M207 52.3V75.7M212 47.5V80.5M217 46V82M222 44.2V83.8M227 42.4V85.6M232 44.3V83.7" stroke="#ffbf75" stroke-width="3" fill="none"/>
+<rect x="92" y="12" width="40" height="102" rx="1" fill="#ff808b" opacity="0.16"/>
+<path d="M92,12 92,114" stroke="#ff808b" stroke-width="2" fill="none"/>
+<path d="M132,12 132,114" stroke="#ff808b" stroke-width="2" fill="none"/>
+<path d="M92,64 132,64" stroke="#edf6ff" stroke-width="2" fill="none"/>
+<text x="120" y="157" font-size="18" font-weight="600" fill="#b8cfe5" text-anchor="middle" data-max="261">缺失时段</text>
+</g>
+</svg>

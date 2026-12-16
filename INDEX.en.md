@@ -746,6 +746,60 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 
 ## Audio & Music (`audio`)
 
+### [Audacity](./skills/audio/audacity/en/INDEX.md)
+
+- **[Auto Duck track order and fade timing](./skills/audio/audacity/en/auto-duck/SKILL.md)** — Use an unselected lower track to attenuate selected tracks above it and bridge short pauses.
+- **[Macro Manager and batch file processing](./skills/audio/audacity/en/batch-macros/SKILL.md)** — Build an ordered effects chain, save its parameters and export successive folders of source files.
+- **[Beat detection and regular interval labels](./skills/audio/audacity/en/beat-labels/SKILL.md)** — Compare transient-based markers with a fixed count or spacing of numbered point and region labels.
+- **[Beats, measures and editable clip stretching](./skills/audio/audacity/en/beats-stretch/SKILL.md)** — Align clip length to the musical grid and change pitch independently of speed.
+- **[Custom channel mapping for multichannel export](./skills/audio/audacity/en/channel-mapping/SKILL.md)** — Route project tracks to specific output slots, duplicate a feed or combine several tracks into one channel.
+- **[Click Removal, sample Repair and Clip Fix](./skills/audio/audacity/en/click-repair/SKILL.md)** — Distinguish scattered spikes, a short damaged interval and flattened peaks by waveform shape.
+- **[Compressor curve, timing and legacy mode](./skills/audio/audacity/en/compressor/SKILL.md)** — Set the modern compressor’s transfer curve and transient response or reproduce the older peak-based behavior.
+- **[Foreground and background RMS contrast](./skills/audio/audacity/en/contrast/SKILL.md)** — Compare representative selections with the 20 dB background-audio criterion in WCAG 1.4.7.
+- **[Adjustable fades and clip or track crossfades](./skills/audio/audacity/en/crossfades/SKILL.md)** — Set fade endpoints and curvature, join adjacent clips or blend an overlap between tracks.
+- **[Delay spacing, level and pitch per repeat](./skills/audio/audacity/en/delay/SKILL.md)** — Space echoes evenly or progressively and calculate their level, pitch and total tail length.
+- **[Envelope gain and control points](./skills/audio/audacity/en/envelope/SKILL.md)** — Shape reversible level ramps, isolate a dip and render volume automation into samples.
+- **[Filter Curve EQ, speech rolloff and Graphic EQ](./skills/audio/audacity/en/equalizers/SKILL.md)** — Shape a custom response with movable points, recall speech rolloff or adjust fixed bands.
+- **[Export Audio, sample rate and metadata](./skills/audio/audacity/en/export-audio/SKILL.md)** — Choose the export range, channel layout, format and tags independently of the editable project.
+- **[Export Multiple by labels or tracks](./skills/audio/audacity/en/export-multiple/SKILL.md)** — Map point or region labels to files, export individual tracks and choose a numbering rule.
+- **[FFmpeg library detection and format support](./skills/audio/audacity/en/ffmpeg/SKILL.md)** — Connect a compatible shared library to import additional media streams and export supported codecs.
+- **[Label Sounds and legacy silence detection](./skills/audio/audacity/en/label-sounds/SKILL.md)** — Detect pauses, bracket sounds or mark gaps using threshold and duration limits.
+- **[Labeled Audio edits across disjoint regions](./skills/audio/audacity/en/labeled-audio/SKILL.md)** — Cut, copy or split the audio enclosed by several labels while excluding intervening gaps.
+- **[Point labels, regions and text interchange](./skills/audio/audacity/en/labels/SKILL.md)** — Place markers while stopped or playing, adjust their bounds and exchange label timings as text.
+- **[LUFS, RMS, peak normalization and Amplify](./skills/audio/audacity/en/level-targets/SKILL.md)** — Choose a loudness, average energy, peak ceiling or common gain change for selected audio.
+- **[Limiter threshold and make-up target](./skills/audio/audacity/en/limiter/SKILL.md)** — Separate the onset of limiting from the output ceiling and tune peak smoothing.
+- **[Loop regions and independent selections](./skills/audio/audacity/en/loop-region/SKILL.md)** — Set a repeat range from the waveform and move its boundaries without disturbing the edit selection.
+- **[Program loudness and peak-limited delivery](./skills/audio/audacity/en/lufs-delivery/SKILL.md)** — Target a specified integrated LUFS level on a rendered mix and account for peaks introduced by the gain change.
+- **[Mix and Render with float headroom](./skills/audio/audacity/en/mix-render/SKILL.md)** — Print track settings into a mix, retain editable originals and manage peaks before integer export.
+- **[Multi-view layout and linked selections](./skills/audio/audacity/en/multi-view/SKILL.md)** — Stack waveform and spectrogram views of one track, swap their order and retain frequency bounds while moving in time.
+- **[Noise Gate threshold and timing](./skills/audio/audacity/en/noise-gate/SKILL.md)** — Set the closing level, attenuation, hold time and stereo linkage for gaps between sounds.
+- **[Noise Reduction profile and residue preview](./skills/audio/audacity/en/noise-reduction/SKILL.md)** — Sample stationary noise, tune attenuation and preview the audio that would be removed.
+- **[Plugin Manager and Nyquist Prompt](./skills/audio/audacity/en/nyquist-plugins/SKILL.md)** — Rescan effect modules, enable a Nyquist extension or run a one-off selection processor.
+- **[Overdub monitoring and latency compensation](./skills/audio/audacity/en/overdub-latency/SKILL.md)** — Measure the offset between a reference click and a recorded return and correct new overdubs.
+- **[Pitch, tempo, speed and progressive stretching](./skills/audio/audacity/en/pitch-tempo/SKILL.md)** — Choose independent or coupled pitch and duration changes, a continuous ramp or extreme time expansion.
+- **[Plot Spectrum and FFT resolution](./skills/audio/audacity/en/plot-spectrum/SKILL.md)** — Read tonal peaks, choose the FFT length and compare spectra from different selections.
+- **[AUP3 backups, undo history and compaction](./skills/audio/audacity/en/project-storage/SKILL.md)** — Distinguish saving under a new name from making a backup and reclaim the storage held by undo data.
+- **[Punch and Roll recording at a splice](./skills/audio/audacity/en/punch-roll/SKILL.md)** — Audition the lead-in, replace the tail of a take and smooth the splice with a short crossfade.
+- **[Real-time stacks, master effects and rendering](./skills/audio/audacity/en/realtime-effects/SKILL.md)** — Route track processing into the master mix, bypass stages and choose when to write effects to audio.
+- **[Sound activation and Timer Record](./skills/audio/audacity/en/record-triggers/SKILL.md)** — Limit capture by input level, clock time or both and schedule automatic output.
+- **[Recording meters, headroom and dropout labels](./skills/audio/audacity/en/recording-meter/SKILL.md)** — Monitor input before capture and distinguish overloaded samples from missing audio blocks.
+- **[Reverb tails and a wet-only return](./skills/audio/audacity/en/reverb/SKILL.md)** — Control room decay, preserve the dry attack and mix a separate reverb track.
+- **[Multi-Tool switching and sample drawing](./skills/audio/audacity/en/sample-drawing/SKILL.md)** — Switch by pointer position and redraw spikes at sample resolution with modifier keys.
+- **[Track rate, resampling and project rate](./skills/audio/audacity/en/sample-rates/SKILL.md)** — Correct a misdeclared sample clock or convert a track’s sample count while preserving pitch and duration.
+- **[Scrubbing and seeking by pointer](./skills/audio/audacity/en/scrub-seek/SKILL.md)** — Scan forward or backward continuously or skip between short excerpts to locate a transition.
+- **[Selection times and snap grids](./skills/audio/audacity/en/selection-snap/SKILL.md)** — Enter exact endpoints, center a duration or snap clip edges to a time grid.
+- **[Standard and Full shortcut sets](./skills/audio/audacity/en/shortcuts/SKILL.md)** — Search command bindings, switch presets and preserve custom assignments in XML.
+- **[Smart Clips and recoverable cut lines](./skills/audio/audacity/en/smart-clips/SKILL.md)** — Recover hidden edges, shift several clips together or reopen a saved cut.
+- **[Spectral selection, notches and shelves](./skills/audio/audacity/en/spectral-edit/SKILL.md)** — Bound a time-frequency region and choose a filter by the number and position of frequency limits.
+- **[Spectrogram resolution, scale and contrast](./skills/audio/audacity/en/spectrogram/SKILL.md)** — Trade time detail for frequency separation and tune the visibility of quiet components.
+- **[Splits, gaps and joins across clips](./skills/audio/audacity/en/split-join/SKILL.md)** — Separate clip boundaries, lift audio to another track or close a gap with rendered silence.
+- **[Stereo splits, panning and channel pairing](./skills/audio/audacity/en/stereo-channels/SKILL.md)** — Choose hard-panned or centered splits and rebuild a stereo track in the intended channel order.
+- **[Sync-Lock groups and label boundaries](./skills/audio/audacity/en/sync-lock/SKILL.md)** — Keep audio and labels aligned through duration changes while leaving other groups independent.
+- **[System audio and loopback routing](./skills/audio/audacity/en/system-audio/SKILL.md)** — Route desktop output into Audacity through WASAPI, a Core Audio virtual device or a Linux monitor source.
+- **[Truncate Silence and proportional pause compression](./skills/audio/audacity/en/truncate-silence/SKILL.md)** — Shorten detected pauses to a fixed limit or preserve a fraction of the excess across synchronized tracks.
+- **[Optional vocal reduction and center isolation](./skills/audio/audacity/en/vocal-isolation/SKILL.md)** — Use the downloadable Nyquist effect to separate shared stereo content within a frequency band.
+- **[Zero crossings at edit boundaries](./skills/audio/audacity/en/zero-crossings/SKILL.md)** — Align a cursor or both selection edges with low-amplitude rising crossings to reduce clicks.
+
 ### [Logic Pro](./skills/audio/logic-pro/en/INDEX.md)
 
 - **[Track and region automation editing](./skills/audio/logic-pro/en/automation-lanes/SKILL.md)** — Choose where automation is stored, isolate a level change with boundary points and convert between scopes.

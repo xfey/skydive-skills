@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Audacity">
+  <defs>
+    <linearGradient id="case" x2="0" y2="1">
+      <stop stop-color="#fff"/><stop offset="1" stop-color="#ddeaff"/>
+    </linearGradient>
+    <linearGradient id="band" x2=".22" y2="1">
+      <stop stop-color="#3288ff"/><stop offset=".48" stop-color="#1040ee"/><stop offset="1" stop-color="#061689"/>
+    </linearGradient>
+    <linearGradient id="signal" x2="0" y2="1">
+      <stop stop-color="#e8331a"/><stop offset=".37" stop-color="#ff7816"/><stop offset=".5" stop-color="#ffd622"/><stop offset=".63" stop-color="#ff7816"/><stop offset="1" stop-color="#e52514"/>
+    </linearGradient>
+    <g id="ear">
+      <rect x="12" y="65" width="21" height="35" rx="9" fill="url(#band)"/>
+      <rect x="24" y="57" width="13" height="49" rx="6.5" fill="url(#band)"/>
+      <path d="M28 66v31" stroke="#65a8ff" stroke-linecap="round" stroke-width="2"/>
+    </g>
+  </defs>
+  <rect x="2" y="2" width="124" height="124" rx="28" fill="url(#case)" stroke="#bfcff0" stroke-width="2"/>
+  <path d="M17 78V63a47 47 0 0 1 94 0v15" stroke="url(#band)" stroke-width="9" fill="none"/>
+  <use href="#ear"/><use href="#ear" transform="translate(128 0) scale(-1 1)"/>
+  <path d="M38 78v6m6-16v26m6-37v48m7-38v28m7-51v73m7-56v40m7-50v60m6-43v26m6-16v6" fill="none" stroke="url(#signal)" stroke-width="5" stroke-linecap="round"/>
+</svg>

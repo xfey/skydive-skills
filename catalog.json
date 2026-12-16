@@ -118,6 +118,40 @@
       "indexPath": "skills/3d/blender/INDEX.md"
     },
     {
+      "id": "audacity",
+      "name": "Audacity",
+      "shortName": "Audacity",
+      "category": "audio",
+      "aliases": [
+        "Audacity 3",
+        "Audacity 3.x",
+        "Audacity 音频编辑器",
+        "Audacity 录音"
+      ],
+      "description": {
+        "en": "Record multitrack audio, edit clips and spectra, mix with real-time effects and automate file exports.",
+        "zh-CN": "录制多轨音频，编辑片段与频谱，用实时效果混音并自动批量导出。"
+      },
+      "website": "https://www.audacityteam.org/",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "brandColor": "#1357D8",
+      "icon": "skills/audio/audacity/icon.svg",
+      "languages": [
+        "en",
+        "zh-CN"
+      ],
+      "skillCounts": {
+        "en": 51,
+        "zh-CN": 51
+      },
+      "uniqueSkillCount": 51,
+      "indexPath": "skills/audio/audacity/INDEX.md"
+    },
+    {
       "id": "logic-pro",
       "name": "Logic Pro",
       "shortName": "Logic Pro",
@@ -7404,6 +7438,5006 @@
       "webUrl": "https://xfey.github.io/skydive-skills/skills/3d/blender/zh-CN/volume-scatter/",
       "assets": [
         "skills/3d/blender/zh-CN/volume-scatter/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/en/auto-duck",
+      "slug": "auto-duck",
+      "name": "audacity-auto-duck",
+      "title": "Auto Duck track order and fade timing",
+      "description": "Use an unselected lower track to attenuate selected tracks above it and bridge short pauses.",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Auto Duck",
+        "Duck amount",
+        "Maximum pause"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Auto Duck",
+          "url": "https://manual.audacityteam.org/man/auto_duck.html"
+        },
+        {
+          "title": "Audacity Manual · Effect Menu",
+          "url": "https://manual.audacityteam.org/man/effect_menu.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/en/auto-duck/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/en/auto-duck/SKILL.md",
+      "webPath": "skills/audio/audacity/en/auto-duck/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/en/auto-duck/",
+      "assets": [
+        "skills/audio/audacity/en/auto-duck/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/en/batch-macros",
+      "slug": "batch-macros",
+      "name": "audacity-batch-macros",
+      "title": "Macro Manager and batch file processing",
+      "description": "Build an ordered effects chain, save its parameters and export successive folders of source files.",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Macro Manager",
+        "Apply macro to files",
+        "Macro output"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Macros",
+          "url": "https://manual.audacityteam.org/man/macros.html"
+        },
+        {
+          "title": "Audacity Manual · Tools Menu: Apply Macro",
+          "url": "https://manual.audacityteam.org/man/tools_menu_apply_macro.html"
+        },
+        {
+          "title": "Audacity Manual · Directories Preferences",
+          "url": "https://manual.audacityteam.org/man/directories_preferences.html"
+        },
+        {
+          "title": "Audacity Manual · Tools Menu",
+          "url": "https://manual.audacityteam.org/man/tools_menu.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/en/batch-macros/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/en/batch-macros/SKILL.md",
+      "webPath": "skills/audio/audacity/en/batch-macros/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/en/batch-macros/",
+      "assets": [
+        "skills/audio/audacity/en/batch-macros/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/en/beat-labels",
+      "slug": "beat-labels",
+      "name": "audacity-beat-labels",
+      "title": "Beat detection and regular interval labels",
+      "description": "Compare transient-based markers with a fixed count or spacing of numbered point and region labels.",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Beat Finder",
+        "Regular Interval Labels",
+        "Label Interval"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Beat Finder",
+          "url": "https://manual.audacityteam.org/man/beat_finder.html"
+        },
+        {
+          "title": "Audacity Manual · Regular Interval Labels",
+          "url": "https://manual.audacityteam.org/man/regular_interval_labels.html"
+        },
+        {
+          "title": "Audacity Manual · Label Tracks",
+          "url": "https://manual.audacityteam.org/man/label_tracks.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/en/beat-labels/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/en/beat-labels/SKILL.md",
+      "webPath": "skills/audio/audacity/en/beat-labels/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/en/beat-labels/",
+      "assets": [
+        "skills/audio/audacity/en/beat-labels/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/en/beats-stretch",
+      "slug": "beats-stretch",
+      "name": "audacity-beats-stretch",
+      "title": "Beats, measures and editable clip stretching",
+      "description": "Align clip length to the musical grid and change pitch independently of speed.",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Beats and Measures",
+        "Pitch and Speed",
+        "Time Signature Toolbar",
+        "Pitch Shift"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Timeline",
+          "url": "https://manual.audacityteam.org/man/timeline.html"
+        },
+        {
+          "title": "Audacity Manual · Time Signature Toolbar",
+          "url": "https://manual.audacityteam.org/man/time_signature_toolbar.html"
+        },
+        {
+          "title": "Audacity Manual · Audio Clips",
+          "url": "https://manual.audacityteam.org/man/audacity_tracks_and_clips.html"
+        },
+        {
+          "title": "Audacity Manual · Snapping Toolbar",
+          "url": "https://manual.audacityteam.org/man/snapping_toolbar.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/en/beats-stretch/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/en/beats-stretch/SKILL.md",
+      "webPath": "skills/audio/audacity/en/beats-stretch/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/en/beats-stretch/",
+      "assets": [
+        "skills/audio/audacity/en/beats-stretch/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/en/channel-mapping",
+      "slug": "channel-mapping",
+      "name": "audacity-channel-mapping",
+      "title": "Custom channel mapping for multichannel export",
+      "description": "Route project tracks to specific output slots, duplicate a feed or combine several tracks into one channel.",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Custom mapping",
+        "Channels",
+        "Export Audio"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Advanced Mixing Options",
+          "url": "https://manual.audacityteam.org/man/advanced_mixing_options.html"
+        },
+        {
+          "title": "Audacity Manual · Export Audio",
+          "url": "https://manual.audacityteam.org/man/file_export_dialog.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/en/channel-mapping/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/en/channel-mapping/SKILL.md",
+      "webPath": "skills/audio/audacity/en/channel-mapping/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/en/channel-mapping/",
+      "assets": [
+        "skills/audio/audacity/en/channel-mapping/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/en/click-repair",
+      "slug": "click-repair",
+      "name": "audacity-click-repair",
+      "title": "Click Removal, sample Repair and Clip Fix",
+      "description": "Distinguish scattered spikes, a short damaged interval and flattened peaks by waveform shape.",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Click Removal",
+        "Repair",
+        "Clip Fix"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Click Removal",
+          "url": "https://manual.audacityteam.org/man/click_removal.html"
+        },
+        {
+          "title": "Audacity Manual · Repair",
+          "url": "https://manual.audacityteam.org/man/repair.html"
+        },
+        {
+          "title": "Audacity Manual · Clip Fix",
+          "url": "https://manual.audacityteam.org/man/clip_fix.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/en/click-repair/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/en/click-repair/SKILL.md",
+      "webPath": "skills/audio/audacity/en/click-repair/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/en/click-repair/",
+      "assets": [
+        "skills/audio/audacity/en/click-repair/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/en/compressor",
+      "slug": "compressor",
+      "name": "audacity-compressor",
+      "title": "Compressor curve, timing and legacy mode",
+      "description": "Set the modern compressor’s transfer curve and transient response or reproduce the older peak-based behavior.",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Compressor",
+        "Ratio",
+        "Lookahead (ms)",
+        "Legacy Compressor"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Compressor",
+          "url": "https://manual.audacityteam.org/man/compressor.html"
+        },
+        {
+          "title": "Audacity Manual · Legacy Compressor",
+          "url": "https://manual.audacityteam.org/man/legacy_compressor.html"
+        },
+        {
+          "title": "Audacity Manual · Effect Menu",
+          "url": "https://manual.audacityteam.org/man/effect_menu.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/en/compressor/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/en/compressor/SKILL.md",
+      "webPath": "skills/audio/audacity/en/compressor/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/en/compressor/",
+      "assets": [
+        "skills/audio/audacity/en/compressor/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/en/contrast",
+      "slug": "contrast",
+      "name": "audacity-contrast",
+      "title": "Foreground and background RMS contrast",
+      "description": "Compare representative selections with the 20 dB background-audio criterion in WCAG 1.4.7.",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Contrast",
+        "RMS",
+        "WCAG 1.4.7"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Contrast",
+          "url": "https://manual.audacityteam.org/man/contrast.html"
+        },
+        {
+          "title": "Audacity Manual · Analyze Menu",
+          "url": "https://manual.audacityteam.org/man/analyze_menu.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/en/contrast/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/en/contrast/SKILL.md",
+      "webPath": "skills/audio/audacity/en/contrast/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/en/contrast/",
+      "assets": [
+        "skills/audio/audacity/en/contrast/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/en/crossfades",
+      "slug": "crossfades",
+      "name": "audacity-crossfades",
+      "title": "Adjustable fades and clip or track crossfades",
+      "description": "Set fade endpoints and curvature, join adjacent clips or blend an overlap between tracks.",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Adjustable Fade",
+        "Crossfade Clips",
+        "Crossfade Tracks"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Adjustable Fade",
+          "url": "https://manual.audacityteam.org/man/adjustable_fade.html"
+        },
+        {
+          "title": "Audacity Manual · Crossfade Clips",
+          "url": "https://manual.audacityteam.org/man/crossfade_clips.html"
+        },
+        {
+          "title": "Audacity Manual · Crossfade Tracks",
+          "url": "https://manual.audacityteam.org/man/crossfade_tracks.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/en/crossfades/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/en/crossfades/SKILL.md",
+      "webPath": "skills/audio/audacity/en/crossfades/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/en/crossfades/",
+      "assets": [
+        "skills/audio/audacity/en/crossfades/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/en/delay",
+      "slug": "delay",
+      "name": "audacity-delay",
+      "title": "Delay spacing, level and pitch per repeat",
+      "description": "Space echoes evenly or progressively and calculate their level, pitch and total tail length.",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Delay",
+        "Delay type",
+        "Number of echoes"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Delay",
+          "url": "https://manual.audacityteam.org/man/delay.html"
+        },
+        {
+          "title": "Audacity Manual · Reverb",
+          "url": "https://manual.audacityteam.org/man/reverb.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/en/delay/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/en/delay/SKILL.md",
+      "webPath": "skills/audio/audacity/en/delay/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/en/delay/",
+      "assets": [
+        "skills/audio/audacity/en/delay/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/en/envelope",
+      "slug": "envelope",
+      "name": "audacity-envelope",
+      "title": "Envelope gain and control points",
+      "description": "Shape reversible level ramps, isolate a dip and render volume automation into samples.",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Envelope Tool",
+        "Gain",
+        "Mix and Render"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Envelope Tool",
+          "url": "https://manual.audacityteam.org/man/envelope_tool.html"
+        },
+        {
+          "title": "Audacity Manual · Tracks Menu: Mix",
+          "url": "https://manual.audacityteam.org/man/tracks_menu_mix.html"
+        },
+        {
+          "title": "Audacity Manual · Commands and Keyboard Shortcut Reference",
+          "url": "https://manual.audacityteam.org/man/keyboard_shortcut_reference.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/en/envelope/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/en/envelope/SKILL.md",
+      "webPath": "skills/audio/audacity/en/envelope/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/en/envelope/",
+      "assets": [
+        "skills/audio/audacity/en/envelope/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/en/equalizers",
+      "slug": "equalizers",
+      "name": "audacity-equalizers",
+      "title": "Filter Curve EQ, speech rolloff and Graphic EQ",
+      "description": "Shape a custom response with movable points, recall speech rolloff or adjust fixed bands.",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Filter Curve EQ",
+        "Graphic EQ",
+        "Low rolloff for speech",
+        "High-Pass Filter"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Filter Curve EQ",
+          "url": "https://manual.audacityteam.org/man/filter_curve_eq.html"
+        },
+        {
+          "title": "Audacity Manual · Graphic EQ",
+          "url": "https://manual.audacityteam.org/man/graphic_eq.html"
+        },
+        {
+          "title": "Audacity Manual · High-Pass Filter",
+          "url": "https://manual.audacityteam.org/man/high_pass_filter1.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/en/equalizers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/en/equalizers/SKILL.md",
+      "webPath": "skills/audio/audacity/en/equalizers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/en/equalizers/",
+      "assets": [
+        "skills/audio/audacity/en/equalizers/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/en/export-audio",
+      "slug": "export-audio",
+      "name": "audacity-export-audio",
+      "title": "Export Audio, sample rate and metadata",
+      "description": "Choose the export range, channel layout, format and tags independently of the editable project.",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Export Audio",
+        "Sample Rate",
+        "Channels",
+        "Metadata Editor"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Export Audio",
+          "url": "https://manual.audacityteam.org/man/file_export_dialog.html"
+        },
+        {
+          "title": "Audacity Manual · Metadata Tags Editor",
+          "url": "https://manual.audacityteam.org/man/metadata_editor.html"
+        },
+        {
+          "title": "Audacity Manual · Advanced Mixing Options",
+          "url": "https://manual.audacityteam.org/man/advanced_mixing_options.html"
+        },
+        {
+          "title": "Audacity Manual · Commands and Keyboard Shortcut Reference",
+          "url": "https://manual.audacityteam.org/man/keyboard_shortcut_reference.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/en/export-audio/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/en/export-audio/SKILL.md",
+      "webPath": "skills/audio/audacity/en/export-audio/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/en/export-audio/",
+      "assets": [
+        "skills/audio/audacity/en/export-audio/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/en/export-multiple",
+      "slug": "export-multiple",
+      "name": "audacity-export-multiple",
+      "title": "Export Multiple by labels or tracks",
+      "description": "Map point or region labels to files, export individual tracks and choose a numbering rule.",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Multiple Files",
+        "Labels",
+        "Tracks",
+        "Export Audio"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Exporting multiple audio files",
+          "url": "https://manual.audacityteam.org/man/export_multiple.html"
+        },
+        {
+          "title": "Audacity Manual · Export Audio",
+          "url": "https://manual.audacityteam.org/man/file_export_dialog.html"
+        },
+        {
+          "title": "Audacity Manual · Label Tracks",
+          "url": "https://manual.audacityteam.org/man/label_tracks.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/en/export-multiple/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/en/export-multiple/SKILL.md",
+      "webPath": "skills/audio/audacity/en/export-multiple/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/en/export-multiple/",
+      "assets": [
+        "skills/audio/audacity/en/export-multiple/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/en/ffmpeg",
+      "slug": "ffmpeg",
+      "name": "audacity-ffmpeg",
+      "title": "FFmpeg library detection and format support",
+      "description": "Connect a compatible shared library to import additional media streams and export supported codecs.",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "FFmpeg Library Version",
+        "Import",
+        "Export Audio"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Libraries Preferences",
+          "url": "https://manual.audacityteam.org/man/libraries_preferences.html"
+        },
+        {
+          "title": "Audacity Manual · File Menu: Import",
+          "url": "https://manual.audacityteam.org/man/file_menu_import.html"
+        },
+        {
+          "title": "Audacity Manual · Export Audio",
+          "url": "https://manual.audacityteam.org/man/file_export_dialog.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/en/ffmpeg/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/en/ffmpeg/SKILL.md",
+      "webPath": "skills/audio/audacity/en/ffmpeg/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/en/ffmpeg/",
+      "assets": [
+        "skills/audio/audacity/en/ffmpeg/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/en/label-sounds",
+      "slug": "label-sounds",
+      "name": "audacity-label-sounds",
+      "title": "Label Sounds and legacy silence detection",
+      "description": "Detect pauses, bracket sounds or mark gaps using threshold and duration limits.",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Label Sounds",
+        "Minimum silence duration",
+        "Label type"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Label Sounds",
+          "url": "https://manual.audacityteam.org/man/label_sounds.html"
+        },
+        {
+          "title": "Audacity Manual · Silence Finder",
+          "url": "https://manual.audacityteam.org/man/silence_finder.html"
+        },
+        {
+          "title": "Audacity Manual · Sound Finder",
+          "url": "https://manual.audacityteam.org/man/sound_finder.html"
+        },
+        {
+          "title": "Audacity Manual · Analyze Menu",
+          "url": "https://manual.audacityteam.org/man/analyze_menu.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/en/label-sounds/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/en/label-sounds/SKILL.md",
+      "webPath": "skills/audio/audacity/en/label-sounds/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/en/label-sounds/",
+      "assets": [
+        "skills/audio/audacity/en/label-sounds/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/en/labeled-audio",
+      "slug": "labeled-audio",
+      "name": "audacity-labeled-audio",
+      "title": "Labeled Audio edits across disjoint regions",
+      "description": "Cut, copy or split the audio enclosed by several labels while excluding intervening gaps.",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Labeled Audio",
+        "Label Track",
+        "Split"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Edit Menu: Labeled Audio",
+          "url": "https://manual.audacityteam.org/man/edit_menu_labeled_audio.html"
+        },
+        {
+          "title": "Audacity Manual · Commands and Keyboard Shortcut Reference",
+          "url": "https://manual.audacityteam.org/man/keyboard_shortcut_reference.html"
+        },
+        {
+          "title": "Audacity Manual · Sync-Locked Track Groups",
+          "url": "https://manual.audacityteam.org/man/sync_locked_track_groups.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/en/labeled-audio/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/en/labeled-audio/SKILL.md",
+      "webPath": "skills/audio/audacity/en/labeled-audio/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/en/labeled-audio/",
+      "assets": [
+        "skills/audio/audacity/en/labeled-audio/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/en/labels",
+      "slug": "labels",
+      "name": "audacity-labels",
+      "title": "Point labels, regions and text interchange",
+      "description": "Place markers while stopped or playing, adjust their bounds and exchange label timings as text.",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Label Track",
+        "Label Editor",
+        "Export Labels",
+        "TXT"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Label Tracks",
+          "url": "https://manual.audacityteam.org/man/label_tracks.html"
+        },
+        {
+          "title": "Audacity Manual · Label Editor",
+          "url": "https://manual.audacityteam.org/man/labels_editor.html"
+        },
+        {
+          "title": "Audacity Manual · Edit Menu: Labels",
+          "url": "https://manual.audacityteam.org/man/edit_menu_labels.html"
+        },
+        {
+          "title": "Audacity Manual · File Menu: Export Other",
+          "url": "https://manual.audacityteam.org/man/file_menu_export_other.html"
+        },
+        {
+          "title": "Audacity Manual · File Menu: Import",
+          "url": "https://manual.audacityteam.org/man/file_menu_import.html"
+        },
+        {
+          "title": "Audacity Manual · Commands and Keyboard Shortcut Reference",
+          "url": "https://manual.audacityteam.org/man/keyboard_shortcut_reference.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/en/labels/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/en/labels/SKILL.md",
+      "webPath": "skills/audio/audacity/en/labels/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/en/labels/",
+      "assets": [
+        "skills/audio/audacity/en/labels/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/en/level-targets",
+      "slug": "level-targets",
+      "name": "audacity-level-targets",
+      "title": "LUFS, RMS, peak normalization and Amplify",
+      "description": "Choose a loudness, average energy, peak ceiling or common gain change for selected audio.",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Loudness Normalization",
+        "Normalize",
+        "Amplify",
+        "RMS",
+        "LUFS"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Loudness Normalization",
+          "url": "https://manual.audacityteam.org/man/loudness_normalization.html"
+        },
+        {
+          "title": "Audacity Manual · Normalize",
+          "url": "https://manual.audacityteam.org/man/normalize.html"
+        },
+        {
+          "title": "Audacity Manual · Amplify",
+          "url": "https://manual.audacityteam.org/man/amplify.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/en/level-targets/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/en/level-targets/SKILL.md",
+      "webPath": "skills/audio/audacity/en/level-targets/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/en/level-targets/",
+      "assets": [
+        "skills/audio/audacity/en/level-targets/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/en/limiter",
+      "slug": "limiter",
+      "name": "audacity-limiter",
+      "title": "Limiter threshold and make-up target",
+      "description": "Separate the onset of limiting from the output ceiling and tune peak smoothing.",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Limiter",
+        "Make-up target (dB)",
+        "Legacy Limiter"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Limiter",
+          "url": "https://manual.audacityteam.org/man/limiter.html"
+        },
+        {
+          "title": "Audacity Manual · Legacy Limiter",
+          "url": "https://manual.audacityteam.org/man/legacy_limiter.html"
+        },
+        {
+          "title": "Audacity Manual · Compressor",
+          "url": "https://manual.audacityteam.org/man/compressor.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/en/limiter/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/en/limiter/SKILL.md",
+      "webPath": "skills/audio/audacity/en/limiter/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/en/limiter/",
+      "assets": [
+        "skills/audio/audacity/en/limiter/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/en/loop-region",
+      "slug": "loop-region",
+      "name": "audacity-loop-region",
+      "title": "Loop regions and independent selections",
+      "description": "Set a repeat range from the waveform and move its boundaries without disturbing the edit selection.",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Looping",
+        "Set Loop to Selection",
+        "Clear Loop"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Timeline",
+          "url": "https://manual.audacityteam.org/man/timeline.html"
+        },
+        {
+          "title": "Audacity Manual · Transport Menu",
+          "url": "https://manual.audacityteam.org/man/transport_menu.html"
+        },
+        {
+          "title": "Audacity Manual · Commands and Keyboard Shortcut Reference",
+          "url": "https://manual.audacityteam.org/man/keyboard_shortcut_reference.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/en/loop-region/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/en/loop-region/SKILL.md",
+      "webPath": "skills/audio/audacity/en/loop-region/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/en/loop-region/",
+      "assets": [
+        "skills/audio/audacity/en/loop-region/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/en/lufs-delivery",
+      "slug": "lufs-delivery",
+      "name": "audacity-lufs-delivery",
+      "title": "Program loudness and peak-limited delivery",
+      "description": "Target a specified integrated LUFS level on a rendered mix and account for peaks introduced by the gain change.",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "LUFS",
+        "Loudness Normalization",
+        "Limiter",
+        "EBU R128"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Mixing Audio Tracks",
+          "url": "https://manual.audacityteam.org/man/mixing.html"
+        },
+        {
+          "title": "Audacity Manual · Loudness Normalization",
+          "url": "https://manual.audacityteam.org/man/loudness_normalization.html"
+        },
+        {
+          "title": "Audacity Manual · Limiter",
+          "url": "https://manual.audacityteam.org/man/limiter.html"
+        },
+        {
+          "title": "Audacity Manual · Perceived Loudness (EBU R 128)",
+          "url": "https://manual.audacityteam.org/man/perceived_loudness_ebu_r_128.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/en/lufs-delivery/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/en/lufs-delivery/SKILL.md",
+      "webPath": "skills/audio/audacity/en/lufs-delivery/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/en/lufs-delivery/",
+      "assets": [
+        "skills/audio/audacity/en/lufs-delivery/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/en/mix-render",
+      "slug": "mix-render",
+      "name": "audacity-mix-render",
+      "title": "Mix and Render with float headroom",
+      "description": "Print track settings into a mix, retain editable originals and manage peaks before integer export.",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Mix and Render",
+        "Mix and Render to New Track",
+        "32-bit float"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Mixing Audio Tracks",
+          "url": "https://manual.audacityteam.org/man/mixing.html"
+        },
+        {
+          "title": "Audacity Manual · Tracks Menu: Mix",
+          "url": "https://manual.audacityteam.org/man/tracks_menu_mix.html"
+        },
+        {
+          "title": "Audacity Manual · Sample Format - Bit Depth",
+          "url": "https://manual.audacityteam.org/man/sample_format_bit_depth.html"
+        },
+        {
+          "title": "Audacity Manual · Commands and Keyboard Shortcut Reference",
+          "url": "https://manual.audacityteam.org/man/keyboard_shortcut_reference.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/en/mix-render/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/en/mix-render/SKILL.md",
+      "webPath": "skills/audio/audacity/en/mix-render/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/en/mix-render/",
+      "assets": [
+        "skills/audio/audacity/en/mix-render/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/en/multi-view",
+      "slug": "multi-view",
+      "name": "audacity-multi-view",
+      "title": "Multi-view layout and linked selections",
+      "description": "Stack waveform and spectrogram views of one track, swap their order and retain frequency bounds while moving in time.",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Multi-view",
+        "Spectrogram",
+        "Waveform"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Multi-view",
+          "url": "https://manual.audacityteam.org/man/multi_view.html"
+        },
+        {
+          "title": "Audacity Manual · Spectrogram View",
+          "url": "https://manual.audacityteam.org/man/spectrogram_view.html"
+        },
+        {
+          "title": "Audacity Manual · Spectral Selection and Editing",
+          "url": "https://manual.audacityteam.org/man/spectral_selection.html"
+        },
+        {
+          "title": "Audacity Manual · Commands and Keyboard Shortcut Reference",
+          "url": "https://manual.audacityteam.org/man/keyboard_shortcut_reference.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/en/multi-view/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/en/multi-view/SKILL.md",
+      "webPath": "skills/audio/audacity/en/multi-view/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/en/multi-view/",
+      "assets": [
+        "skills/audio/audacity/en/multi-view/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/en/noise-gate",
+      "slug": "noise-gate",
+      "name": "audacity-noise-gate",
+      "title": "Noise Gate threshold and timing",
+      "description": "Set the closing level, attenuation, hold time and stereo linkage for gaps between sounds.",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Noise Gate",
+        "Analyze Noise Level",
+        "Stereo Linking"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Noise Gate",
+          "url": "https://manual.audacityteam.org/man/noise_gate.html"
+        },
+        {
+          "title": "Audacity Manual · Noise Reduction",
+          "url": "https://manual.audacityteam.org/man/noise_reduction.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/en/noise-gate/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/en/noise-gate/SKILL.md",
+      "webPath": "skills/audio/audacity/en/noise-gate/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/en/noise-gate/",
+      "assets": [
+        "skills/audio/audacity/en/noise-gate/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/en/noise-reduction",
+      "slug": "noise-reduction",
+      "name": "audacity-noise-reduction",
+      "title": "Noise Reduction profile and residue preview",
+      "description": "Sample stationary noise, tune attenuation and preview the audio that would be removed.",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Noise Reduction",
+        "Get Noise Profile",
+        "Residue"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Noise Reduction",
+          "url": "https://manual.audacityteam.org/man/noise_reduction.html"
+        },
+        {
+          "title": "Audacity Manual · Effect Menu",
+          "url": "https://manual.audacityteam.org/man/effect_menu.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/en/noise-reduction/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/en/noise-reduction/SKILL.md",
+      "webPath": "skills/audio/audacity/en/noise-reduction/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/en/noise-reduction/",
+      "assets": [
+        "skills/audio/audacity/en/noise-reduction/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/en/nyquist-plugins",
+      "slug": "nyquist-plugins",
+      "name": "audacity-nyquist-plugins",
+      "title": "Plugin Manager and Nyquist Prompt",
+      "description": "Rescan effect modules, enable a Nyquist extension or run a one-off selection processor.",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Plugin Manager",
+        "Nyquist Prompt",
+        "Nyquist Plugin Installer"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Plugin Manager - Add / Remove Effects, Generators and Analyzers",
+          "url": "https://manual.audacityteam.org/man/manage_effects_generators_and_analyzers.html"
+        },
+        {
+          "title": "Audacity Manual · Nyquist Plugin Installer",
+          "url": "https://manual.audacityteam.org/man/nyquist_plug_in_installer.html"
+        },
+        {
+          "title": "Audacity Manual · Nyquist Prompt",
+          "url": "https://manual.audacityteam.org/man/nyquist_prompt.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/en/nyquist-plugins/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/en/nyquist-plugins/SKILL.md",
+      "webPath": "skills/audio/audacity/en/nyquist-plugins/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/en/nyquist-plugins/",
+      "assets": [
+        "skills/audio/audacity/en/nyquist-plugins/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/en/overdub-latency",
+      "slug": "overdub-latency",
+      "name": "audacity-overdub-latency",
+      "title": "Overdub monitoring and latency compensation",
+      "description": "Measure the offset between a reference click and a recorded return and correct new overdubs.",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Latency compensation",
+        "Audible input monitoring",
+        "Buffer length"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Audio Settings Preferences",
+          "url": "https://manual.audacityteam.org/man/audio_settings_preferences.html"
+        },
+        {
+          "title": "Audacity Manual · Transport Menu: Transport Options",
+          "url": "https://manual.audacityteam.org/man/transport_menu_transport_options.html"
+        },
+        {
+          "title": "Audacity Support · Latency Compensation",
+          "url": "https://support.audacityteam.org/troubleshooting/solving-recording-problems/latency-compensation"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/en/overdub-latency/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/en/overdub-latency/SKILL.md",
+      "webPath": "skills/audio/audacity/en/overdub-latency/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/en/overdub-latency/",
+      "assets": [
+        "skills/audio/audacity/en/overdub-latency/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/en/pitch-tempo",
+      "slug": "pitch-tempo",
+      "name": "audacity-pitch-tempo",
+      "title": "Pitch, tempo, speed and progressive stretching",
+      "description": "Choose independent or coupled pitch and duration changes, a continuous ramp or extreme time expansion.",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Change Pitch",
+        "Change Tempo",
+        "Change Speed and Pitch",
+        "Sliding Stretch",
+        "Paulstretch"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Change Pitch",
+          "url": "https://manual.audacityteam.org/man/change_pitch.html"
+        },
+        {
+          "title": "Audacity Manual · Change Speed and Pitch",
+          "url": "https://manual.audacityteam.org/man/change_speed.html"
+        },
+        {
+          "title": "Audacity Manual · Change Tempo",
+          "url": "https://manual.audacityteam.org/man/change_tempo.html"
+        },
+        {
+          "title": "Audacity Manual · Sliding Stretch",
+          "url": "https://manual.audacityteam.org/man/sliding_stretch.html"
+        },
+        {
+          "title": "Audacity Manual · Paulstretch",
+          "url": "https://manual.audacityteam.org/man/paulstretch.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/en/pitch-tempo/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/en/pitch-tempo/SKILL.md",
+      "webPath": "skills/audio/audacity/en/pitch-tempo/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/en/pitch-tempo/",
+      "assets": [
+        "skills/audio/audacity/en/pitch-tempo/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/en/plot-spectrum",
+      "slug": "plot-spectrum",
+      "name": "audacity-plot-spectrum",
+      "title": "Plot Spectrum and FFT resolution",
+      "description": "Read tonal peaks, choose the FFT length and compare spectra from different selections.",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Plot Spectrum",
+        "FFT",
+        "Spectrum"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Plot Spectrum",
+          "url": "https://manual.audacityteam.org/man/plot_spectrum.html"
+        },
+        {
+          "title": "Audacity Manual · Spectrogram View",
+          "url": "https://manual.audacityteam.org/man/spectrogram_view.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/en/plot-spectrum/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/en/plot-spectrum/SKILL.md",
+      "webPath": "skills/audio/audacity/en/plot-spectrum/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/en/plot-spectrum/",
+      "assets": [
+        "skills/audio/audacity/en/plot-spectrum/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/en/project-storage",
+      "slug": "project-storage",
+      "name": "audacity-project-storage",
+      "title": "AUP3 backups, undo history and compaction",
+      "description": "Distinguish saving under a new name from making a backup and reclaim the storage held by undo data.",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "AUP3",
+        "Backup Project",
+        "History",
+        "Compacting project"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Managing Audacity Projects",
+          "url": "https://manual.audacityteam.org/man/audacity_projects.html"
+        },
+        {
+          "title": "Audacity Manual · File Menu: Save Project",
+          "url": "https://manual.audacityteam.org/man/file_menu_save_project.html"
+        },
+        {
+          "title": "Audacity Manual · History - Undo and Redo",
+          "url": "https://manual.audacityteam.org/man/undo_redo_and_history.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/en/project-storage/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/en/project-storage/SKILL.md",
+      "webPath": "skills/audio/audacity/en/project-storage/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/en/project-storage/",
+      "assets": [
+        "skills/audio/audacity/en/project-storage/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/en/punch-roll",
+      "slug": "punch-roll",
+      "name": "audacity-punch-roll",
+      "title": "Punch and Roll recording at a splice",
+      "description": "Audition the lead-in, replace the tail of a take and smooth the splice with a short crossfade.",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Punch and Roll Record",
+        "Pre-roll",
+        "Crossfade"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Punch and Roll Record",
+          "url": "https://manual.audacityteam.org/man/punch_and_roll_record.html"
+        },
+        {
+          "title": "Audacity Manual · Recording Preferences",
+          "url": "https://manual.audacityteam.org/man/recording_preferences.html"
+        },
+        {
+          "title": "Audacity Manual · Commands and Keyboard Shortcut Reference",
+          "url": "https://manual.audacityteam.org/man/keyboard_shortcut_reference.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/en/punch-roll/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/en/punch-roll/SKILL.md",
+      "webPath": "skills/audio/audacity/en/punch-roll/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/en/punch-roll/",
+      "assets": [
+        "skills/audio/audacity/en/punch-roll/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/en/realtime-effects",
+      "slug": "realtime-effects",
+      "name": "audacity-realtime-effects",
+      "title": "Real-time stacks, master effects and rendering",
+      "description": "Route track processing into the master mix, bypass stages and choose when to write effects to audio.",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Realtime Effects",
+        "Master Effects",
+        "VST3",
+        "AU",
+        "LV2"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Track Control Panel and Vertical Scale",
+          "url": "https://manual.audacityteam.org/man/track_control_panel_and_vertical_scale.html"
+        },
+        {
+          "title": "Audacity Manual · Effect Menu",
+          "url": "https://manual.audacityteam.org/man/effect_menu.html"
+        },
+        {
+          "title": "Audacity Support · Using master effects & realtime effects",
+          "url": "https://support.audacityteam.org/audio-editing/using-realtime-effects"
+        },
+        {
+          "title": "Audacity Manual · Tracks Menu: Mix",
+          "url": "https://manual.audacityteam.org/man/tracks_menu_mix.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/en/realtime-effects/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/en/realtime-effects/SKILL.md",
+      "webPath": "skills/audio/audacity/en/realtime-effects/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/en/realtime-effects/",
+      "assets": [
+        "skills/audio/audacity/en/realtime-effects/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/en/record-triggers",
+      "slug": "record-triggers",
+      "name": "audacity-record-triggers",
+      "title": "Sound activation and Timer Record",
+      "description": "Limit capture by input level, clock time or both and schedule automatic output.",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Sound Activated Recording",
+        "Timer Record",
+        "Set sound activation level"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Transport Menu: Transport Options",
+          "url": "https://manual.audacityteam.org/man/transport_menu_transport_options.html"
+        },
+        {
+          "title": "Audacity Manual · Timer Record",
+          "url": "https://manual.audacityteam.org/man/timer_record.html"
+        },
+        {
+          "title": "Audacity Manual · Commands and Keyboard Shortcut Reference",
+          "url": "https://manual.audacityteam.org/man/keyboard_shortcut_reference.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/en/record-triggers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/en/record-triggers/SKILL.md",
+      "webPath": "skills/audio/audacity/en/record-triggers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/en/record-triggers/",
+      "assets": [
+        "skills/audio/audacity/en/record-triggers/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/en/recording-meter",
+      "slug": "recording-meter",
+      "name": "audacity-recording-meter",
+      "title": "Recording meters, headroom and dropout labels",
+      "description": "Monitor input before capture and distinguish overloaded samples from missing audio blocks.",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Recording Meter",
+        "Enable Silent Monitoring",
+        "Detect dropouts"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Meter Toolbars",
+          "url": "https://manual.audacityteam.org/man/meter_toolbar.html"
+        },
+        {
+          "title": "Audacity Manual · Audio Setup Toolbar",
+          "url": "https://manual.audacityteam.org/man/audio_setup_toolbar.html"
+        },
+        {
+          "title": "Audacity Manual · Recording Preferences",
+          "url": "https://manual.audacityteam.org/man/recording_preferences.html"
+        },
+        {
+          "title": "Audacity Manual · Audio Settings Preferences",
+          "url": "https://manual.audacityteam.org/man/audio_settings_preferences.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/en/recording-meter/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/en/recording-meter/SKILL.md",
+      "webPath": "skills/audio/audacity/en/recording-meter/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/en/recording-meter/",
+      "assets": [
+        "skills/audio/audacity/en/recording-meter/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/en/reverb",
+      "slug": "reverb",
+      "name": "audacity-reverb",
+      "title": "Reverb tails and a wet-only return",
+      "description": "Control room decay, preserve the dry attack and mix a separate reverb track.",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Reverb",
+        "Wet Only",
+        "Pre-delay (ms)"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Reverb",
+          "url": "https://manual.audacityteam.org/man/reverb.html"
+        },
+        {
+          "title": "Audacity Manual · Edit Menu",
+          "url": "https://manual.audacityteam.org/man/edit_menu.html"
+        },
+        {
+          "title": "Audacity Manual · Commands and Keyboard Shortcut Reference",
+          "url": "https://manual.audacityteam.org/man/keyboard_shortcut_reference.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/en/reverb/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/en/reverb/SKILL.md",
+      "webPath": "skills/audio/audacity/en/reverb/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/en/reverb/",
+      "assets": [
+        "skills/audio/audacity/en/reverb/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/en/sample-drawing",
+      "slug": "sample-drawing",
+      "name": "audacity-sample-drawing",
+      "title": "Multi-Tool switching and sample drawing",
+      "description": "Switch by pointer position and redraw spikes at sample resolution with modifier keys.",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Draw Tool",
+        "Multi-Tool",
+        "Waveform"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Multi-Tool",
+          "url": "https://manual.audacityteam.org/man/multi_tool.html"
+        },
+        {
+          "title": "Audacity Manual · Draw Tool",
+          "url": "https://manual.audacityteam.org/man/draw_tool.html"
+        },
+        {
+          "title": "Audacity Manual · Commands and Keyboard Shortcut Reference",
+          "url": "https://manual.audacityteam.org/man/keyboard_shortcut_reference.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/en/sample-drawing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/en/sample-drawing/SKILL.md",
+      "webPath": "skills/audio/audacity/en/sample-drawing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/en/sample-drawing/",
+      "assets": [
+        "skills/audio/audacity/en/sample-drawing/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/en/sample-rates",
+      "slug": "sample-rates",
+      "name": "audacity-sample-rates",
+      "title": "Track rate, resampling and project rate",
+      "description": "Correct a misdeclared sample clock or convert a track’s sample count while preserving pitch and duration.",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Rate",
+        "Resample",
+        "Project Sample Rate"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Audio Track Dropdown Menu",
+          "url": "https://manual.audacityteam.org/man/audio_track_dropdown_menu.html"
+        },
+        {
+          "title": "Audacity Manual · Tracks Menu",
+          "url": "https://manual.audacityteam.org/man/tracks_menu.html"
+        },
+        {
+          "title": "Audacity Manual · Audio Settings Preferences",
+          "url": "https://manual.audacityteam.org/man/audio_settings_preferences.html"
+        },
+        {
+          "title": "Audacity Manual · Export Audio",
+          "url": "https://manual.audacityteam.org/man/file_export_dialog.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/en/sample-rates/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/en/sample-rates/SKILL.md",
+      "webPath": "skills/audio/audacity/en/sample-rates/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/en/sample-rates/",
+      "assets": [
+        "skills/audio/audacity/en/sample-rates/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/en/scrub-seek",
+      "slug": "scrub-seek",
+      "name": "audacity-scrub-seek",
+      "title": "Scrubbing and seeking by pointer",
+      "description": "Scan forward or backward continuously or skip between short excerpts to locate a transition.",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Scrub Ruler",
+        "Scrub",
+        "Seek"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Scrubbing and Seeking",
+          "url": "https://manual.audacityteam.org/man/scrubbing_and_seeking.html"
+        },
+        {
+          "title": "Audacity Manual · Transport Menu: Scrubbing",
+          "url": "https://manual.audacityteam.org/man/transport_menu_scrubbing.html"
+        },
+        {
+          "title": "Audacity Manual · Playback Preferences",
+          "url": "https://manual.audacityteam.org/man/playback_preferences.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/en/scrub-seek/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/en/scrub-seek/SKILL.md",
+      "webPath": "skills/audio/audacity/en/scrub-seek/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/en/scrub-seek/",
+      "assets": [
+        "skills/audio/audacity/en/scrub-seek/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/en/selection-snap",
+      "slug": "selection-snap",
+      "name": "audacity-selection-snap",
+      "title": "Selection times and snap grids",
+      "description": "Enter exact endpoints, center a duration or snap clip edges to a time grid.",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Selection Toolbar",
+        "Snapping Toolbar",
+        "Snap"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Selection Toolbar",
+          "url": "https://manual.audacityteam.org/man/selection_toolbar.html"
+        },
+        {
+          "title": "Audacity Manual · Snapping Toolbar",
+          "url": "https://manual.audacityteam.org/man/snapping_toolbar.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/en/selection-snap/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/en/selection-snap/SKILL.md",
+      "webPath": "skills/audio/audacity/en/selection-snap/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/en/selection-snap/",
+      "assets": [
+        "skills/audio/audacity/en/selection-snap/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/en/shortcuts",
+      "slug": "shortcuts",
+      "name": "audacity-shortcuts",
+      "title": "Standard and Full shortcut sets",
+      "description": "Search command bindings, switch presets and preserve custom assignments in XML.",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Shortcuts",
+        "Standard",
+        "Full"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Shortcuts Preferences",
+          "url": "https://manual.audacityteam.org/man/keyboard_preferences.html"
+        },
+        {
+          "title": "Audacity Manual · Commands and Keyboard Shortcut Reference",
+          "url": "https://manual.audacityteam.org/man/keyboard_shortcut_reference.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/en/shortcuts/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/en/shortcuts/SKILL.md",
+      "webPath": "skills/audio/audacity/en/shortcuts/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/en/shortcuts/",
+      "assets": [
+        "skills/audio/audacity/en/shortcuts/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/en/smart-clips",
+      "slug": "smart-clips",
+      "name": "audacity-smart-clips",
+      "title": "Smart Clips and recoverable cut lines",
+      "description": "Recover hidden edges, shift several clips together or reopen a saved cut.",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Audio Clips",
+        "Trim Audio",
+        "Enable cut lines"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Audio Clips",
+          "url": "https://manual.audacityteam.org/man/audacity_tracks_and_clips.html"
+        },
+        {
+          "title": "Audacity Manual · Preferences settings that affect Edit behavior",
+          "url": "https://manual.audacityteam.org/man/preferences_settings_that_affect_edit_behavior.html"
+        },
+        {
+          "title": "Audacity Manual · Tracks Behaviors Preferences",
+          "url": "https://manual.audacityteam.org/man/tracks_behaviors_preferences.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/en/smart-clips/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/en/smart-clips/SKILL.md",
+      "webPath": "skills/audio/audacity/en/smart-clips/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/en/smart-clips/",
+      "assets": [
+        "skills/audio/audacity/en/smart-clips/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/en/spectral-edit",
+      "slug": "spectral-edit",
+      "name": "audacity-spectral-edit",
+      "title": "Spectral selection, notches and shelves",
+      "description": "Bound a time-frequency region and choose a filter by the number and position of frequency limits.",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Spectral Selection",
+        "Spectral Delete",
+        "Spectral Edit Multi Tool",
+        "Spectral Edit Parametric EQ",
+        "Spectral Edit Shelves"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Spectral Selection and Editing",
+          "url": "https://manual.audacityteam.org/man/spectral_selection.html"
+        },
+        {
+          "title": "Audacity Manual · Spectral Selection Toolbar",
+          "url": "https://manual.audacityteam.org/man/spectral_selection_toolbar.html"
+        },
+        {
+          "title": "Audacity Manual · Spectral Edit Multi Tool",
+          "url": "https://manual.audacityteam.org/man/spectral_edit_multi_tool.html"
+        },
+        {
+          "title": "Audacity Manual · Spectral Edit Parametric EQ",
+          "url": "https://manual.audacityteam.org/man/spectral_edit_parametric_eq.html"
+        },
+        {
+          "title": "Audacity Manual · Spectral Edit Shelves",
+          "url": "https://manual.audacityteam.org/man/spectral_edit_shelves.html"
+        },
+        {
+          "title": "Audacity Manual · Spectral Delete",
+          "url": "https://manual.audacityteam.org/man/spectral_delete.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/en/spectral-edit/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/en/spectral-edit/SKILL.md",
+      "webPath": "skills/audio/audacity/en/spectral-edit/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/en/spectral-edit/",
+      "assets": [
+        "skills/audio/audacity/en/spectral-edit/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/en/spectrogram",
+      "slug": "spectrogram",
+      "name": "audacity-spectrogram",
+      "title": "Spectrogram resolution, scale and contrast",
+      "description": "Trade time detail for frequency separation and tune the visibility of quiet components.",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Spectrogram Settings",
+        "Window size",
+        "Reassignment",
+        "Pitch (EAC)"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Spectrogram View",
+          "url": "https://manual.audacityteam.org/man/spectrogram_view.html"
+        },
+        {
+          "title": "Audacity Manual · Spectrogram Settings",
+          "url": "https://manual.audacityteam.org/man/spectrogram_settings.html"
+        },
+        {
+          "title": "Audacity Manual · Spectral Selection and Editing",
+          "url": "https://manual.audacityteam.org/man/spectral_selection.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/en/spectrogram/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/en/spectrogram/SKILL.md",
+      "webPath": "skills/audio/audacity/en/spectrogram/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/en/spectrogram/",
+      "assets": [
+        "skills/audio/audacity/en/spectrogram/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/en/split-join",
+      "slug": "split-join",
+      "name": "audacity-split-join",
+      "title": "Splits, gaps and joins across clips",
+      "description": "Separate clip boundaries, lift audio to another track or close a gap with rendered silence.",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Split",
+        "Split New",
+        "Join",
+        "Cut and leave gap",
+        "Delete and leave gap"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Edit Menu: Audio Clips",
+          "url": "https://manual.audacityteam.org/man/edit_menu_clip_boundaries.html"
+        },
+        {
+          "title": "Audacity Manual · Edit Menu: Remove Special",
+          "url": "https://manual.audacityteam.org/man/edit_menu_remove_special.html"
+        },
+        {
+          "title": "Audacity Manual · Commands and Keyboard Shortcut Reference",
+          "url": "https://manual.audacityteam.org/man/keyboard_shortcut_reference.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/en/split-join/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/en/split-join/SKILL.md",
+      "webPath": "skills/audio/audacity/en/split-join/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/en/split-join/",
+      "assets": [
+        "skills/audio/audacity/en/split-join/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/en/stereo-channels",
+      "slug": "stereo-channels",
+      "name": "audacity-stereo-channels",
+      "title": "Stereo splits, panning and channel pairing",
+      "description": "Choose hard-panned or centered splits and rebuild a stereo track in the intended channel order.",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Split Stereo Track",
+        "Split Stereo to Mono",
+        "Make Stereo Track"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Splitting and Joining Stereo Tracks",
+          "url": "https://manual.audacityteam.org/man/splitting_and_joining_stereo_tracks.html"
+        },
+        {
+          "title": "Audacity Manual · Tracks Menu: Mix",
+          "url": "https://manual.audacityteam.org/man/tracks_menu_mix.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/en/stereo-channels/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/en/stereo-channels/SKILL.md",
+      "webPath": "skills/audio/audacity/en/stereo-channels/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/en/stereo-channels/",
+      "assets": [
+        "skills/audio/audacity/en/stereo-channels/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/en/sync-lock",
+      "slug": "sync-lock",
+      "name": "audacity-sync-lock",
+      "title": "Sync-Lock groups and label boundaries",
+      "description": "Keep audio and labels aligned through duration changes while leaving other groups independent.",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Sync-Lock Tracks",
+        "Label Track",
+        "Tracks"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Tracks Menu",
+          "url": "https://manual.audacityteam.org/man/tracks_menu.html"
+        },
+        {
+          "title": "Audacity Manual · Sync-Locked Track Groups",
+          "url": "https://manual.audacityteam.org/man/sync_locked_track_groups.html"
+        },
+        {
+          "title": "Audacity Manual · Sync-Locked Track Groups - Time Stretching",
+          "url": "https://manual.audacityteam.org/man/sync_locked_track_groups_time_stretching.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/en/sync-lock/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/en/sync-lock/SKILL.md",
+      "webPath": "skills/audio/audacity/en/sync-lock/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/en/sync-lock/",
+      "assets": [
+        "skills/audio/audacity/en/sync-lock/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/en/system-audio",
+      "slug": "system-audio",
+      "name": "audacity-system-audio",
+      "title": "System audio and loopback routing",
+      "description": "Route desktop output into Audacity through WASAPI, a Core Audio virtual device or a Linux monitor source.",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Core Audio",
+        "Windows WASAPI",
+        "PipeWire",
+        "PulseAudio"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Tutorial - Recording Computer Playback on Mac",
+          "url": "https://manual.audacityteam.org/man/tutorial_recording_computer_playback_on_mac.html"
+        },
+        {
+          "title": "Audacity Manual · Tutorial - Recording Computer Playback on Windows",
+          "url": "https://manual.audacityteam.org/man/tutorial_recording_computer_playback_on_windows.html"
+        },
+        {
+          "title": "Audacity Manual · Tutorial - Recording Computer Playback on Linux",
+          "url": "https://manual.audacityteam.org/man/tutorial_recording_computer_playback_on_linux.html"
+        },
+        {
+          "title": "Audacity Support · Recording desktop audio",
+          "url": "https://support.audacityteam.org/basics/recording-desktop-audio"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/en/system-audio/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/en/system-audio/SKILL.md",
+      "webPath": "skills/audio/audacity/en/system-audio/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/en/system-audio/",
+      "assets": [
+        "skills/audio/audacity/en/system-audio/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/en/truncate-silence",
+      "slug": "truncate-silence",
+      "name": "audacity-truncate-silence",
+      "title": "Truncate Silence and proportional pause compression",
+      "description": "Shorten detected pauses to a fixed limit or preserve a fraction of the excess across synchronized tracks.",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Truncate Silence",
+        "Truncate Detected Silence",
+        "Compress Excess Silence"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Truncate Silence",
+          "url": "https://manual.audacityteam.org/man/truncate_silence.html"
+        },
+        {
+          "title": "Audacity Manual · Sync-Locked Track Groups",
+          "url": "https://manual.audacityteam.org/man/sync_locked_track_groups.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/en/truncate-silence/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/en/truncate-silence/SKILL.md",
+      "webPath": "skills/audio/audacity/en/truncate-silence/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/en/truncate-silence/",
+      "assets": [
+        "skills/audio/audacity/en/truncate-silence/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/en/vocal-isolation",
+      "slug": "vocal-isolation",
+      "name": "audacity-vocal-isolation",
+      "title": "Optional vocal reduction and center isolation",
+      "description": "Use the downloadable Nyquist effect to separate shared stereo content within a frequency band.",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Vocal Reduction and Isolation",
+        "Nyquist Plugin Installer",
+        "Stereo"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Vocal Reduction and Isolation",
+          "url": "https://manual.audacityteam.org/man/vocal_reduction_and_isolation.html"
+        },
+        {
+          "title": "Audacity Manual · Nyquist Plugin Installer",
+          "url": "https://manual.audacityteam.org/man/nyquist_plug_in_installer.html"
+        },
+        {
+          "title": "Audacity Manual · Plugin Manager - Add / Remove Effects, Generators and Analyzers",
+          "url": "https://manual.audacityteam.org/man/manage_effects_generators_and_analyzers.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/en/vocal-isolation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/en/vocal-isolation/SKILL.md",
+      "webPath": "skills/audio/audacity/en/vocal-isolation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/en/vocal-isolation/",
+      "assets": [
+        "skills/audio/audacity/en/vocal-isolation/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/en/zero-crossings",
+      "slug": "zero-crossings",
+      "name": "audacity-zero-crossings",
+      "title": "Zero crossings at edit boundaries",
+      "description": "Align a cursor or both selection edges with low-amplitude rising crossings to reduce clicks.",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "At Zero Crossings",
+        "Waveform",
+        "Split"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Select Menu",
+          "url": "https://manual.audacityteam.org/man/select_menu.html"
+        },
+        {
+          "title": "Audacity Manual · Audio Clips",
+          "url": "https://manual.audacityteam.org/man/audacity_tracks_and_clips.html"
+        },
+        {
+          "title": "Audacity Manual · Commands and Keyboard Shortcut Reference",
+          "url": "https://manual.audacityteam.org/man/keyboard_shortcut_reference.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/en/zero-crossings/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/en/zero-crossings/SKILL.md",
+      "webPath": "skills/audio/audacity/en/zero-crossings/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/en/zero-crossings/",
+      "assets": [
+        "skills/audio/audacity/en/zero-crossings/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/zh-CN/auto-duck",
+      "slug": "auto-duck",
+      "name": "audacity-auto-duck",
+      "title": "自动回避的轨道顺序与渐变时序",
+      "description": "用下方未选中的控制轨衰减上方选中轨，并跨过短暂停顿。",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "自动回避",
+        "回避量",
+        "最大停顿"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Auto Duck",
+          "url": "https://manual.audacityteam.org/man/auto_duck.html"
+        },
+        {
+          "title": "Audacity Manual · Effect Menu",
+          "url": "https://manual.audacityteam.org/man/effect_menu.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/zh-CN/auto-duck/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/zh-CN/auto-duck/SKILL.md",
+      "webPath": "skills/audio/audacity/zh-CN/auto-duck/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/zh-CN/auto-duck/",
+      "assets": [
+        "skills/audio/audacity/zh-CN/auto-duck/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/zh-CN/batch-macros",
+      "slug": "batch-macros",
+      "name": "audacity-batch-macros",
+      "title": "宏管理器与文件批处理",
+      "description": "建立有顺序的效果链，保存参数，逐目录处理并导出源文件。",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "宏管理器",
+        "应用宏到文件",
+        "宏输出"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Macros",
+          "url": "https://manual.audacityteam.org/man/macros.html"
+        },
+        {
+          "title": "Audacity Manual · Tools Menu: Apply Macro",
+          "url": "https://manual.audacityteam.org/man/tools_menu_apply_macro.html"
+        },
+        {
+          "title": "Audacity Manual · Directories Preferences",
+          "url": "https://manual.audacityteam.org/man/directories_preferences.html"
+        },
+        {
+          "title": "Audacity Manual · Tools Menu",
+          "url": "https://manual.audacityteam.org/man/tools_menu.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/zh-CN/batch-macros/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/zh-CN/batch-macros/SKILL.md",
+      "webPath": "skills/audio/audacity/zh-CN/batch-macros/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/zh-CN/batch-macros/",
+      "assets": [
+        "skills/audio/audacity/zh-CN/batch-macros/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/zh-CN/beat-labels",
+      "slug": "beat-labels",
+      "name": "audacity-beat-labels",
+      "title": "节拍检测与等间隔标签",
+      "description": "比较瞬态检测标记与按固定数量或间隔生成的编号点标签和区域标签。",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "节拍寻找",
+        "常规间隔标签",
+        "标签间隔"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Beat Finder",
+          "url": "https://manual.audacityteam.org/man/beat_finder.html"
+        },
+        {
+          "title": "Audacity Manual · Regular Interval Labels",
+          "url": "https://manual.audacityteam.org/man/regular_interval_labels.html"
+        },
+        {
+          "title": "Audacity Manual · Label Tracks",
+          "url": "https://manual.audacityteam.org/man/label_tracks.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/zh-CN/beat-labels/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/zh-CN/beat-labels/SKILL.md",
+      "webPath": "skills/audio/audacity/zh-CN/beat-labels/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/zh-CN/beat-labels/",
+      "assets": [
+        "skills/audio/audacity/zh-CN/beat-labels/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/zh-CN/beats-stretch",
+      "slug": "beats-stretch",
+      "name": "audacity-beats-stretch",
+      "title": "节拍、小节与可调片段拉伸",
+      "description": "按音乐网格对齐片段长度，并单独调整音高和速度。",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "节拍与小节",
+        "音高和速度",
+        "节拍工具栏",
+        "变调"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Timeline",
+          "url": "https://manual.audacityteam.org/man/timeline.html"
+        },
+        {
+          "title": "Audacity Manual · Time Signature Toolbar",
+          "url": "https://manual.audacityteam.org/man/time_signature_toolbar.html"
+        },
+        {
+          "title": "Audacity Manual · Audio Clips",
+          "url": "https://manual.audacityteam.org/man/audacity_tracks_and_clips.html"
+        },
+        {
+          "title": "Audacity Manual · Snapping Toolbar",
+          "url": "https://manual.audacityteam.org/man/snapping_toolbar.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/zh-CN/beats-stretch/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/zh-CN/beats-stretch/SKILL.md",
+      "webPath": "skills/audio/audacity/zh-CN/beats-stretch/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/zh-CN/beats-stretch/",
+      "assets": [
+        "skills/audio/audacity/zh-CN/beats-stretch/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/zh-CN/channel-mapping",
+      "slug": "channel-mapping",
+      "name": "audacity-channel-mapping",
+      "title": "多声道导出的自定义映射",
+      "description": "将项目轨道接入指定输出声道，复制一路信号或把多轨合入同一声道。",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "自定义映射",
+        "声道",
+        "导出音频"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Advanced Mixing Options",
+          "url": "https://manual.audacityteam.org/man/advanced_mixing_options.html"
+        },
+        {
+          "title": "Audacity Manual · Export Audio",
+          "url": "https://manual.audacityteam.org/man/file_export_dialog.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/zh-CN/channel-mapping/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/zh-CN/channel-mapping/SKILL.md",
+      "webPath": "skills/audio/audacity/zh-CN/channel-mapping/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/zh-CN/channel-mapping/",
+      "assets": [
+        "skills/audio/audacity/zh-CN/channel-mapping/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/zh-CN/click-repair",
+      "slug": "click-repair",
+      "name": "audacity-click-repair",
+      "title": "消除咔嚓声、采样修复与削波重建",
+      "description": "根据波形区分散布的尖峰、局部采样损伤与削平的峰顶。",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "消除咔嚓声",
+        "修复",
+        "削波失真修复"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Click Removal",
+          "url": "https://manual.audacityteam.org/man/click_removal.html"
+        },
+        {
+          "title": "Audacity Manual · Repair",
+          "url": "https://manual.audacityteam.org/man/repair.html"
+        },
+        {
+          "title": "Audacity Manual · Clip Fix",
+          "url": "https://manual.audacityteam.org/man/clip_fix.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/zh-CN/click-repair/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/zh-CN/click-repair/SKILL.md",
+      "webPath": "skills/audio/audacity/zh-CN/click-repair/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/zh-CN/click-repair/",
+      "assets": [
+        "skills/audio/audacity/zh-CN/click-repair/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/zh-CN/compressor",
+      "slug": "compressor",
+      "name": "audacity-compressor",
+      "title": "压缩器曲线、时间参数与传统模式",
+      "description": "设定新版压缩器的输入输出曲线和瞬态响应，或复现传统峰值压缩方式。",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "压缩器",
+        "比率",
+        "超前(毫秒)",
+        "传统压缩器"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Compressor",
+          "url": "https://manual.audacityteam.org/man/compressor.html"
+        },
+        {
+          "title": "Audacity Manual · Legacy Compressor",
+          "url": "https://manual.audacityteam.org/man/legacy_compressor.html"
+        },
+        {
+          "title": "Audacity Manual · Effect Menu",
+          "url": "https://manual.audacityteam.org/man/effect_menu.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/zh-CN/compressor/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/zh-CN/compressor/SKILL.md",
+      "webPath": "skills/audio/audacity/zh-CN/compressor/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/zh-CN/compressor/",
+      "assets": [
+        "skills/audio/audacity/zh-CN/compressor/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/zh-CN/contrast",
+      "slug": "contrast",
+      "name": "audacity-contrast",
+      "title": "前景与背景的 RMS 电平差",
+      "description": "比较代表性选区，按 WCAG 1.4.7 的背景声音条件核对 20 dB 电平差。",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "对照",
+        "方均根",
+        "WCAG 1.4.7"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Contrast",
+          "url": "https://manual.audacityteam.org/man/contrast.html"
+        },
+        {
+          "title": "Audacity Manual · Analyze Menu",
+          "url": "https://manual.audacityteam.org/man/analyze_menu.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/zh-CN/contrast/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/zh-CN/contrast/SKILL.md",
+      "webPath": "skills/audio/audacity/zh-CN/contrast/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/zh-CN/contrast/",
+      "assets": [
+        "skills/audio/audacity/zh-CN/contrast/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/zh-CN/crossfades",
+      "slug": "crossfades",
+      "name": "audacity-crossfades",
+      "title": "可调渐变与片段、轨道交叉渐变",
+      "description": "设置渐变端点与曲率，连接相邻片段，或混合两轨重叠部分。",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "可调整的渐变",
+        "交叉渐变片段",
+        "交叉渐变轨道"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Adjustable Fade",
+          "url": "https://manual.audacityteam.org/man/adjustable_fade.html"
+        },
+        {
+          "title": "Audacity Manual · Crossfade Clips",
+          "url": "https://manual.audacityteam.org/man/crossfade_clips.html"
+        },
+        {
+          "title": "Audacity Manual · Crossfade Tracks",
+          "url": "https://manual.audacityteam.org/man/crossfade_tracks.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/zh-CN/crossfades/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/zh-CN/crossfades/SKILL.md",
+      "webPath": "skills/audio/audacity/zh-CN/crossfades/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/zh-CN/crossfades/",
+      "assets": [
+        "skills/audio/audacity/zh-CN/crossfades/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/zh-CN/delay",
+      "slug": "delay",
+      "name": "audacity-delay",
+      "title": "延迟间距、逐次电平与音高变化",
+      "description": "设置等距或渐变回声，计算逐次电平、音高与尾音长度。",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "延迟",
+        "延迟类型",
+        "回响次数"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Delay",
+          "url": "https://manual.audacityteam.org/man/delay.html"
+        },
+        {
+          "title": "Audacity Manual · Reverb",
+          "url": "https://manual.audacityteam.org/man/reverb.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/zh-CN/delay/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/zh-CN/delay/SKILL.md",
+      "webPath": "skills/audio/audacity/zh-CN/delay/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/zh-CN/delay/",
+      "assets": [
+        "skills/audio/audacity/zh-CN/delay/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/zh-CN/envelope",
+      "slug": "envelope",
+      "name": "audacity-envelope",
+      "title": "包络增益与控制点",
+      "description": "绘制可调电平斜坡，限定衰减区间，并将音量变化渲染为采样。",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "包络工具",
+        "音量增强",
+        "混音并渲染"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Envelope Tool",
+          "url": "https://manual.audacityteam.org/man/envelope_tool.html"
+        },
+        {
+          "title": "Audacity Manual · Tracks Menu: Mix",
+          "url": "https://manual.audacityteam.org/man/tracks_menu_mix.html"
+        },
+        {
+          "title": "Audacity Manual · Commands and Keyboard Shortcut Reference",
+          "url": "https://manual.audacityteam.org/man/keyboard_shortcut_reference.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/zh-CN/envelope/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/zh-CN/envelope/SKILL.md",
+      "webPath": "skills/audio/audacity/zh-CN/envelope/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/zh-CN/envelope/",
+      "assets": [
+        "skills/audio/audacity/zh-CN/envelope/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/zh-CN/equalizers",
+      "slug": "equalizers",
+      "name": "audacity-equalizers",
+      "title": "曲线均衡、语音低频衰减与图形均衡",
+      "description": "拖动控制点绘制频响，调用语音低频衰减预设，或调节固定频段。",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "过滤曲线 EQ",
+        "图形均衡器",
+        "语音低滚降",
+        "高通滤波器"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Filter Curve EQ",
+          "url": "https://manual.audacityteam.org/man/filter_curve_eq.html"
+        },
+        {
+          "title": "Audacity Manual · Graphic EQ",
+          "url": "https://manual.audacityteam.org/man/graphic_eq.html"
+        },
+        {
+          "title": "Audacity Manual · High-Pass Filter",
+          "url": "https://manual.audacityteam.org/man/high_pass_filter1.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/zh-CN/equalizers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/zh-CN/equalizers/SKILL.md",
+      "webPath": "skills/audio/audacity/zh-CN/equalizers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/zh-CN/equalizers/",
+      "assets": [
+        "skills/audio/audacity/zh-CN/equalizers/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/zh-CN/export-audio",
+      "slug": "export-audio",
+      "name": "audacity-export-audio",
+      "title": "导出音频、采样率与元数据",
+      "description": "独立于可编辑项目，设置导出区间、声道布局、格式与标签。",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "导出音频",
+        "采样率",
+        "声道",
+        "元数据编辑器"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Export Audio",
+          "url": "https://manual.audacityteam.org/man/file_export_dialog.html"
+        },
+        {
+          "title": "Audacity Manual · Metadata Tags Editor",
+          "url": "https://manual.audacityteam.org/man/metadata_editor.html"
+        },
+        {
+          "title": "Audacity Manual · Advanced Mixing Options",
+          "url": "https://manual.audacityteam.org/man/advanced_mixing_options.html"
+        },
+        {
+          "title": "Audacity Manual · Commands and Keyboard Shortcut Reference",
+          "url": "https://manual.audacityteam.org/man/keyboard_shortcut_reference.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/zh-CN/export-audio/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/zh-CN/export-audio/SKILL.md",
+      "webPath": "skills/audio/audacity/zh-CN/export-audio/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/zh-CN/export-audio/",
+      "assets": [
+        "skills/audio/audacity/zh-CN/export-audio/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/zh-CN/export-multiple",
+      "slug": "export-multiple",
+      "name": "audacity-export-multiple",
+      "title": "按标签或轨道导出多个文件",
+      "description": "将点标签或区域标签映射为文件，分轨导出并设置编号规则。",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "多个文件",
+        "标签",
+        "轨道",
+        "导出音频"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Exporting multiple audio files",
+          "url": "https://manual.audacityteam.org/man/export_multiple.html"
+        },
+        {
+          "title": "Audacity Manual · Export Audio",
+          "url": "https://manual.audacityteam.org/man/file_export_dialog.html"
+        },
+        {
+          "title": "Audacity Manual · Label Tracks",
+          "url": "https://manual.audacityteam.org/man/label_tracks.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/zh-CN/export-multiple/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/zh-CN/export-multiple/SKILL.md",
+      "webPath": "skills/audio/audacity/zh-CN/export-multiple/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/zh-CN/export-multiple/",
+      "assets": [
+        "skills/audio/audacity/zh-CN/export-multiple/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/zh-CN/ffmpeg",
+      "slug": "ffmpeg",
+      "name": "audacity-ffmpeg",
+      "title": "FFmpeg 库检测与格式支持",
+      "description": "连接兼容的共享库，导入更多媒体流并导出支持的编码格式。",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "FFmpeg 库版本",
+        "导入",
+        "导出音频"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Libraries Preferences",
+          "url": "https://manual.audacityteam.org/man/libraries_preferences.html"
+        },
+        {
+          "title": "Audacity Manual · File Menu: Import",
+          "url": "https://manual.audacityteam.org/man/file_menu_import.html"
+        },
+        {
+          "title": "Audacity Manual · Export Audio",
+          "url": "https://manual.audacityteam.org/man/file_export_dialog.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/zh-CN/ffmpeg/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/zh-CN/ffmpeg/SKILL.md",
+      "webPath": "skills/audio/audacity/zh-CN/ffmpeg/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/zh-CN/ffmpeg/",
+      "assets": [
+        "skills/audio/audacity/zh-CN/ffmpeg/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/zh-CN/label-sounds",
+      "slug": "label-sounds",
+      "name": "audacity-label-sounds",
+      "title": "标示声音与旧版静音检测",
+      "description": "用电平阈值与时长限制检测停顿，框出声音或标记空隙。",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "标示声音",
+        "最小无声时长",
+        "标签类型"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Label Sounds",
+          "url": "https://manual.audacityteam.org/man/label_sounds.html"
+        },
+        {
+          "title": "Audacity Manual · Silence Finder",
+          "url": "https://manual.audacityteam.org/man/silence_finder.html"
+        },
+        {
+          "title": "Audacity Manual · Sound Finder",
+          "url": "https://manual.audacityteam.org/man/sound_finder.html"
+        },
+        {
+          "title": "Audacity Manual · Analyze Menu",
+          "url": "https://manual.audacityteam.org/man/analyze_menu.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/zh-CN/label-sounds/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/zh-CN/label-sounds/SKILL.md",
+      "webPath": "skills/audio/audacity/zh-CN/label-sounds/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/zh-CN/label-sounds/",
+      "assets": [
+        "skills/audio/audacity/zh-CN/label-sounds/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/zh-CN/labeled-audio",
+      "slug": "labeled-audio",
+      "name": "audacity-labeled-audio",
+      "title": "跨不连续区域编辑已标签音频",
+      "description": "按多个标签批量剪切、复制或分离音频，跳过标签之间的间隙。",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "已标签音频",
+        "标签轨",
+        "分离"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Edit Menu: Labeled Audio",
+          "url": "https://manual.audacityteam.org/man/edit_menu_labeled_audio.html"
+        },
+        {
+          "title": "Audacity Manual · Commands and Keyboard Shortcut Reference",
+          "url": "https://manual.audacityteam.org/man/keyboard_shortcut_reference.html"
+        },
+        {
+          "title": "Audacity Manual · Sync-Locked Track Groups",
+          "url": "https://manual.audacityteam.org/man/sync_locked_track_groups.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/zh-CN/labeled-audio/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/zh-CN/labeled-audio/SKILL.md",
+      "webPath": "skills/audio/audacity/zh-CN/labeled-audio/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/zh-CN/labeled-audio/",
+      "assets": [
+        "skills/audio/audacity/zh-CN/labeled-audio/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/zh-CN/labels",
+      "slug": "labels",
+      "name": "audacity-labels",
+      "title": "点标签、区域标签与文本交换",
+      "description": "停止或播放时放置标记，调整边界并通过文本交换标签时间。",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "标签轨",
+        "标签编辑器",
+        "导出标签",
+        "TXT"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Label Tracks",
+          "url": "https://manual.audacityteam.org/man/label_tracks.html"
+        },
+        {
+          "title": "Audacity Manual · Label Editor",
+          "url": "https://manual.audacityteam.org/man/labels_editor.html"
+        },
+        {
+          "title": "Audacity Manual · Edit Menu: Labels",
+          "url": "https://manual.audacityteam.org/man/edit_menu_labels.html"
+        },
+        {
+          "title": "Audacity Manual · File Menu: Export Other",
+          "url": "https://manual.audacityteam.org/man/file_menu_export_other.html"
+        },
+        {
+          "title": "Audacity Manual · File Menu: Import",
+          "url": "https://manual.audacityteam.org/man/file_menu_import.html"
+        },
+        {
+          "title": "Audacity Manual · Commands and Keyboard Shortcut Reference",
+          "url": "https://manual.audacityteam.org/man/keyboard_shortcut_reference.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/zh-CN/labels/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/zh-CN/labels/SKILL.md",
+      "webPath": "skills/audio/audacity/zh-CN/labels/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/zh-CN/labels/",
+      "assets": [
+        "skills/audio/audacity/zh-CN/labels/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/zh-CN/level-targets",
+      "slug": "level-targets",
+      "name": "audacity-level-targets",
+      "title": "LUFS、RMS、峰值标准化与放大",
+      "description": "按响度、平均能量、峰值目标或统一增益调整所选音频。",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "响度标准化",
+        "标准化",
+        "增幅（放大）",
+        "方均根",
+        "LUFS"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Loudness Normalization",
+          "url": "https://manual.audacityteam.org/man/loudness_normalization.html"
+        },
+        {
+          "title": "Audacity Manual · Normalize",
+          "url": "https://manual.audacityteam.org/man/normalize.html"
+        },
+        {
+          "title": "Audacity Manual · Amplify",
+          "url": "https://manual.audacityteam.org/man/amplify.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/zh-CN/level-targets/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/zh-CN/level-targets/SKILL.md",
+      "webPath": "skills/audio/audacity/zh-CN/level-targets/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/zh-CN/level-targets/",
+      "assets": [
+        "skills/audio/audacity/zh-CN/level-targets/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/zh-CN/limiter",
+      "slug": "limiter",
+      "name": "audacity-limiter",
+      "title": "限幅器阈值与补偿目标",
+      "description": "分别控制限幅介入点与输出上限，调整峰值平滑方式。",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "限幅器",
+        "补偿目标(dB)",
+        "传统限制器"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Limiter",
+          "url": "https://manual.audacityteam.org/man/limiter.html"
+        },
+        {
+          "title": "Audacity Manual · Legacy Limiter",
+          "url": "https://manual.audacityteam.org/man/legacy_limiter.html"
+        },
+        {
+          "title": "Audacity Manual · Compressor",
+          "url": "https://manual.audacityteam.org/man/compressor.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/zh-CN/limiter/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/zh-CN/limiter/SKILL.md",
+      "webPath": "skills/audio/audacity/zh-CN/limiter/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/zh-CN/limiter/",
+      "assets": [
+        "skills/audio/audacity/zh-CN/limiter/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/zh-CN/loop-region",
+      "slug": "loop-region",
+      "name": "audacity-loop-region",
+      "title": "循环区间与独立选区",
+      "description": "从波形设定循环范围，移动循环边界并保留编辑选区。",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "循环播放",
+        "设置所选区为循环",
+        "清除循环区间"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Timeline",
+          "url": "https://manual.audacityteam.org/man/timeline.html"
+        },
+        {
+          "title": "Audacity Manual · Transport Menu",
+          "url": "https://manual.audacityteam.org/man/transport_menu.html"
+        },
+        {
+          "title": "Audacity Manual · Commands and Keyboard Shortcut Reference",
+          "url": "https://manual.audacityteam.org/man/keyboard_shortcut_reference.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/zh-CN/loop-region/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/zh-CN/loop-region/SKILL.md",
+      "webPath": "skills/audio/audacity/zh-CN/loop-region/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/zh-CN/loop-region/",
+      "assets": [
+        "skills/audio/audacity/zh-CN/loop-region/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/zh-CN/lufs-delivery",
+      "slug": "lufs-delivery",
+      "name": "audacity-lufs-delivery",
+      "title": "节目响度与限峰交付",
+      "description": "按交付要求调整混音的整体 LUFS 响度，并处理增益带来的峰值变化。",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "LUFS",
+        "响度标准化",
+        "限幅器",
+        "EBU R128"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Mixing Audio Tracks",
+          "url": "https://manual.audacityteam.org/man/mixing.html"
+        },
+        {
+          "title": "Audacity Manual · Loudness Normalization",
+          "url": "https://manual.audacityteam.org/man/loudness_normalization.html"
+        },
+        {
+          "title": "Audacity Manual · Limiter",
+          "url": "https://manual.audacityteam.org/man/limiter.html"
+        },
+        {
+          "title": "Audacity Manual · Perceived Loudness (EBU R 128)",
+          "url": "https://manual.audacityteam.org/man/perceived_loudness_ebu_r_128.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/zh-CN/lufs-delivery/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/zh-CN/lufs-delivery/SKILL.md",
+      "webPath": "skills/audio/audacity/zh-CN/lufs-delivery/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/zh-CN/lufs-delivery/",
+      "assets": [
+        "skills/audio/audacity/zh-CN/lufs-delivery/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/zh-CN/mix-render",
+      "slug": "mix-render",
+      "name": "audacity-mix-render",
+      "title": "混音渲染与浮点余量",
+      "description": "将轨道设置写入混音，保留可编辑原轨，控制整数格式导出前的峰值。",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "混音并渲染",
+        "混音并渲染到新轨道",
+        "32 位浮点"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Mixing Audio Tracks",
+          "url": "https://manual.audacityteam.org/man/mixing.html"
+        },
+        {
+          "title": "Audacity Manual · Tracks Menu: Mix",
+          "url": "https://manual.audacityteam.org/man/tracks_menu_mix.html"
+        },
+        {
+          "title": "Audacity Manual · Sample Format - Bit Depth",
+          "url": "https://manual.audacityteam.org/man/sample_format_bit_depth.html"
+        },
+        {
+          "title": "Audacity Manual · Commands and Keyboard Shortcut Reference",
+          "url": "https://manual.audacityteam.org/man/keyboard_shortcut_reference.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/zh-CN/mix-render/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/zh-CN/mix-render/SKILL.md",
+      "webPath": "skills/audio/audacity/zh-CN/mix-render/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/zh-CN/mix-render/",
+      "assets": [
+        "skills/audio/audacity/zh-CN/mix-render/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/zh-CN/multi-view",
+      "slug": "multi-view",
+      "name": "audacity-multi-view",
+      "title": "多视图布局与联动选区",
+      "description": "在同一轨上下显示波形和频谱图，交换顺序，改变时间范围时保留频率边界。",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "多视图",
+        "频谱图",
+        "波形"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Multi-view",
+          "url": "https://manual.audacityteam.org/man/multi_view.html"
+        },
+        {
+          "title": "Audacity Manual · Spectrogram View",
+          "url": "https://manual.audacityteam.org/man/spectrogram_view.html"
+        },
+        {
+          "title": "Audacity Manual · Spectral Selection and Editing",
+          "url": "https://manual.audacityteam.org/man/spectral_selection.html"
+        },
+        {
+          "title": "Audacity Manual · Commands and Keyboard Shortcut Reference",
+          "url": "https://manual.audacityteam.org/man/keyboard_shortcut_reference.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/zh-CN/multi-view/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/zh-CN/multi-view/SKILL.md",
+      "webPath": "skills/audio/audacity/zh-CN/multi-view/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/zh-CN/multi-view/",
+      "assets": [
+        "skills/audio/audacity/zh-CN/multi-view/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/zh-CN/noise-gate",
+      "slug": "noise-gate",
+      "name": "audacity-noise-gate",
+      "title": "噪声门阈值与开合时间",
+      "description": "设定声音间隙的关门阈值、衰减量、保持时间与声道联动。",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "噪声门",
+        "分析噪声电平",
+        "立体声链接"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Noise Gate",
+          "url": "https://manual.audacityteam.org/man/noise_gate.html"
+        },
+        {
+          "title": "Audacity Manual · Noise Reduction",
+          "url": "https://manual.audacityteam.org/man/noise_reduction.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/zh-CN/noise-gate/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/zh-CN/noise-gate/SKILL.md",
+      "webPath": "skills/audio/audacity/zh-CN/noise-gate/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/zh-CN/noise-gate/",
+      "assets": [
+        "skills/audio/audacity/zh-CN/noise-gate/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/zh-CN/noise-reduction",
+      "slug": "noise-reduction",
+      "name": "audacity-noise-reduction",
+      "title": "降噪特征采集与残留试听",
+      "description": "采集稳定底噪，调整衰减量，试听将被移除的声音。",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "降噪",
+        "取得噪声特征",
+        "保留噪音"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Noise Reduction",
+          "url": "https://manual.audacityteam.org/man/noise_reduction.html"
+        },
+        {
+          "title": "Audacity Manual · Effect Menu",
+          "url": "https://manual.audacityteam.org/man/effect_menu.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/zh-CN/noise-reduction/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/zh-CN/noise-reduction/SKILL.md",
+      "webPath": "skills/audio/audacity/zh-CN/noise-reduction/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/zh-CN/noise-reduction/",
+      "assets": [
+        "skills/audio/audacity/zh-CN/noise-reduction/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/zh-CN/nyquist-plugins",
+      "slug": "nyquist-plugins",
+      "name": "audacity-nyquist-plugins",
+      "title": "插件管理器与 Nyquist 提示符",
+      "description": "重新扫描效果模块，启用 Nyquist 扩展，或对选区运行一次性处理。",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "插件管理器",
+        "Nyquist 提示符",
+        "Nyquist 插件安装程序"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Plugin Manager - Add / Remove Effects, Generators and Analyzers",
+          "url": "https://manual.audacityteam.org/man/manage_effects_generators_and_analyzers.html"
+        },
+        {
+          "title": "Audacity Manual · Nyquist Plugin Installer",
+          "url": "https://manual.audacityteam.org/man/nyquist_plug_in_installer.html"
+        },
+        {
+          "title": "Audacity Manual · Nyquist Prompt",
+          "url": "https://manual.audacityteam.org/man/nyquist_prompt.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/zh-CN/nyquist-plugins/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/zh-CN/nyquist-plugins/SKILL.md",
+      "webPath": "skills/audio/audacity/zh-CN/nyquist-plugins/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/zh-CN/nyquist-plugins/",
+      "assets": [
+        "skills/audio/audacity/zh-CN/nyquist-plugins/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/zh-CN/overdub-latency",
+      "slug": "overdub-latency",
+      "name": "audacity-overdub-latency",
+      "title": "配音监听与延迟补偿",
+      "description": "测量参考节拍与回录信号的偏移量，校正新录音的位置。",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "延迟补偿",
+        "声音输入监控",
+        "缓冲大小"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Audio Settings Preferences",
+          "url": "https://manual.audacityteam.org/man/audio_settings_preferences.html"
+        },
+        {
+          "title": "Audacity Manual · Transport Menu: Transport Options",
+          "url": "https://manual.audacityteam.org/man/transport_menu_transport_options.html"
+        },
+        {
+          "title": "Audacity Support · Latency Compensation",
+          "url": "https://support.audacityteam.org/troubleshooting/solving-recording-problems/latency-compensation"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/zh-CN/overdub-latency/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/zh-CN/overdub-latency/SKILL.md",
+      "webPath": "skills/audio/audacity/zh-CN/overdub-latency/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/zh-CN/overdub-latency/",
+      "assets": [
+        "skills/audio/audacity/zh-CN/overdub-latency/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/zh-CN/pitch-tempo",
+      "slug": "pitch-tempo",
+      "name": "audacity-pitch-tempo",
+      "title": "音高、速度与滑动拉伸",
+      "description": "选择单独或联动改变音高和时长，设置连续变化或极长拉伸。",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "改变音高",
+        "改变速度",
+        "变速并变调",
+        "滑动拉伸",
+        "Paulstretch"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Change Pitch",
+          "url": "https://manual.audacityteam.org/man/change_pitch.html"
+        },
+        {
+          "title": "Audacity Manual · Change Speed and Pitch",
+          "url": "https://manual.audacityteam.org/man/change_speed.html"
+        },
+        {
+          "title": "Audacity Manual · Change Tempo",
+          "url": "https://manual.audacityteam.org/man/change_tempo.html"
+        },
+        {
+          "title": "Audacity Manual · Sliding Stretch",
+          "url": "https://manual.audacityteam.org/man/sliding_stretch.html"
+        },
+        {
+          "title": "Audacity Manual · Paulstretch",
+          "url": "https://manual.audacityteam.org/man/paulstretch.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/zh-CN/pitch-tempo/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/zh-CN/pitch-tempo/SKILL.md",
+      "webPath": "skills/audio/audacity/zh-CN/pitch-tempo/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/zh-CN/pitch-tempo/",
+      "assets": [
+        "skills/audio/audacity/zh-CN/pitch-tempo/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/zh-CN/plot-spectrum",
+      "slug": "plot-spectrum",
+      "name": "audacity-plot-spectrum",
+      "title": "绘制频谱与 FFT 分辨率",
+      "description": "读取单音峰值，选择 FFT 长度，比较不同选区的频谱。",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "绘制频谱",
+        "FFT",
+        "频谱"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Plot Spectrum",
+          "url": "https://manual.audacityteam.org/man/plot_spectrum.html"
+        },
+        {
+          "title": "Audacity Manual · Spectrogram View",
+          "url": "https://manual.audacityteam.org/man/spectrogram_view.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/zh-CN/plot-spectrum/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/zh-CN/plot-spectrum/SKILL.md",
+      "webPath": "skills/audio/audacity/zh-CN/plot-spectrum/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/zh-CN/plot-spectrum/",
+      "assets": [
+        "skills/audio/audacity/zh-CN/plot-spectrum/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/zh-CN/project-storage",
+      "slug": "project-storage",
+      "name": "audacity-project-storage",
+      "title": "AUP3 备份、撤销历史与空间回收",
+      "description": "区分另存与备份，通过压缩项目释放撤销数据占用的空间。",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "AUP3",
+        "备份项目",
+        "历史",
+        "正在压缩项目"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Managing Audacity Projects",
+          "url": "https://manual.audacityteam.org/man/audacity_projects.html"
+        },
+        {
+          "title": "Audacity Manual · File Menu: Save Project",
+          "url": "https://manual.audacityteam.org/man/file_menu_save_project.html"
+        },
+        {
+          "title": "Audacity Manual · History - Undo and Redo",
+          "url": "https://manual.audacityteam.org/man/undo_redo_and_history.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/zh-CN/project-storage/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/zh-CN/project-storage/SKILL.md",
+      "webPath": "skills/audio/audacity/zh-CN/project-storage/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/zh-CN/project-storage/",
+      "assets": [
+        "skills/audio/audacity/zh-CN/project-storage/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/zh-CN/punch-roll",
+      "slug": "punch-roll",
+      "name": "audacity-punch-roll",
+      "title": "插卷录制的接入点与预卷",
+      "description": "回听接入点前的音频，重录后半段，用短交叉渐变平滑衔接。",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "插卷录制",
+        "预卷",
+        "交叉渐变"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Punch and Roll Record",
+          "url": "https://manual.audacityteam.org/man/punch_and_roll_record.html"
+        },
+        {
+          "title": "Audacity Manual · Recording Preferences",
+          "url": "https://manual.audacityteam.org/man/recording_preferences.html"
+        },
+        {
+          "title": "Audacity Manual · Commands and Keyboard Shortcut Reference",
+          "url": "https://manual.audacityteam.org/man/keyboard_shortcut_reference.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/zh-CN/punch-roll/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/zh-CN/punch-roll/SKILL.md",
+      "webPath": "skills/audio/audacity/zh-CN/punch-roll/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/zh-CN/punch-roll/",
+      "assets": [
+        "skills/audio/audacity/zh-CN/punch-roll/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/zh-CN/realtime-effects",
+      "slug": "realtime-effects",
+      "name": "audacity-realtime-effects",
+      "title": "实时效果器链、主效果器与渲染",
+      "description": "将轨道处理送入总混音，按级旁通，并选择写入音频的时机。",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "实时效果器",
+        "主效果器",
+        "VST3",
+        "AU",
+        "LV2"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Track Control Panel and Vertical Scale",
+          "url": "https://manual.audacityteam.org/man/track_control_panel_and_vertical_scale.html"
+        },
+        {
+          "title": "Audacity Manual · Effect Menu",
+          "url": "https://manual.audacityteam.org/man/effect_menu.html"
+        },
+        {
+          "title": "Audacity Support · Using master effects & realtime effects",
+          "url": "https://support.audacityteam.org/audio-editing/using-realtime-effects"
+        },
+        {
+          "title": "Audacity Manual · Tracks Menu: Mix",
+          "url": "https://manual.audacityteam.org/man/tracks_menu_mix.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/zh-CN/realtime-effects/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/zh-CN/realtime-effects/SKILL.md",
+      "webPath": "skills/audio/audacity/zh-CN/realtime-effects/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/zh-CN/realtime-effects/",
+      "assets": [
+        "skills/audio/audacity/zh-CN/realtime-effects/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/zh-CN/record-triggers",
+      "slug": "record-triggers",
+      "name": "audacity-record-triggers",
+      "title": "声控录音与定时录音",
+      "description": "按输入电平、时钟或两者共同限定录制，并安排自动输出。",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "声控录音",
+        "定时录音",
+        "设置声音激活电平"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Transport Menu: Transport Options",
+          "url": "https://manual.audacityteam.org/man/transport_menu_transport_options.html"
+        },
+        {
+          "title": "Audacity Manual · Timer Record",
+          "url": "https://manual.audacityteam.org/man/timer_record.html"
+        },
+        {
+          "title": "Audacity Manual · Commands and Keyboard Shortcut Reference",
+          "url": "https://manual.audacityteam.org/man/keyboard_shortcut_reference.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/zh-CN/record-triggers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/zh-CN/record-triggers/SKILL.md",
+      "webPath": "skills/audio/audacity/zh-CN/record-triggers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/zh-CN/record-triggers/",
+      "assets": [
+        "skills/audio/audacity/zh-CN/record-triggers/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/zh-CN/recording-meter",
+      "slug": "recording-meter",
+      "name": "audacity-recording-meter",
+      "title": "录音电平表、峰值余量与丢失标记",
+      "description": "录制前监看输入，区分过载采样与录音数据丢失。",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "录制指示",
+        "启用静默监听",
+        "侦测丢失"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Meter Toolbars",
+          "url": "https://manual.audacityteam.org/man/meter_toolbar.html"
+        },
+        {
+          "title": "Audacity Manual · Audio Setup Toolbar",
+          "url": "https://manual.audacityteam.org/man/audio_setup_toolbar.html"
+        },
+        {
+          "title": "Audacity Manual · Recording Preferences",
+          "url": "https://manual.audacityteam.org/man/recording_preferences.html"
+        },
+        {
+          "title": "Audacity Manual · Audio Settings Preferences",
+          "url": "https://manual.audacityteam.org/man/audio_settings_preferences.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/zh-CN/recording-meter/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/zh-CN/recording-meter/SKILL.md",
+      "webPath": "skills/audio/audacity/zh-CN/recording-meter/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/zh-CN/recording-meter/",
+      "assets": [
+        "skills/audio/audacity/zh-CN/recording-meter/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/zh-CN/reverb",
+      "slug": "reverb",
+      "name": "audacity-reverb",
+      "title": "混响尾音与纯湿声返回轨",
+      "description": "调节空间衰减，保留干声起音，用独立轨道混入混响。",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "混响",
+        "仅湿",
+        "预延迟 (ms)"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Reverb",
+          "url": "https://manual.audacityteam.org/man/reverb.html"
+        },
+        {
+          "title": "Audacity Manual · Edit Menu",
+          "url": "https://manual.audacityteam.org/man/edit_menu.html"
+        },
+        {
+          "title": "Audacity Manual · Commands and Keyboard Shortcut Reference",
+          "url": "https://manual.audacityteam.org/man/keyboard_shortcut_reference.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/zh-CN/reverb/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/zh-CN/reverb/SKILL.md",
+      "webPath": "skills/audio/audacity/zh-CN/reverb/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/zh-CN/reverb/",
+      "assets": [
+        "skills/audio/audacity/zh-CN/reverb/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/zh-CN/sample-drawing",
+      "slug": "sample-drawing",
+      "name": "audacity-sample-drawing",
+      "title": "多功能工具切换与逐点绘制",
+      "description": "根据指针位置切换工具，用修饰键逐采样点修正尖峰。",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "绘制工具",
+        "多功能工具",
+        "波形"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Multi-Tool",
+          "url": "https://manual.audacityteam.org/man/multi_tool.html"
+        },
+        {
+          "title": "Audacity Manual · Draw Tool",
+          "url": "https://manual.audacityteam.org/man/draw_tool.html"
+        },
+        {
+          "title": "Audacity Manual · Commands and Keyboard Shortcut Reference",
+          "url": "https://manual.audacityteam.org/man/keyboard_shortcut_reference.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/zh-CN/sample-drawing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/zh-CN/sample-drawing/SKILL.md",
+      "webPath": "skills/audio/audacity/zh-CN/sample-drawing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/zh-CN/sample-drawing/",
+      "assets": [
+        "skills/audio/audacity/zh-CN/sample-drawing/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/zh-CN/sample-rates",
+      "slug": "sample-rates",
+      "name": "audacity-sample-rates",
+      "title": "轨道采样率、重采样与项目采样率",
+      "description": "校正标错的采样率，或在保持音高与时长的同时转换轨道采样点数。",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "采样率",
+        "重采样",
+        "项目采样率"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Audio Track Dropdown Menu",
+          "url": "https://manual.audacityteam.org/man/audio_track_dropdown_menu.html"
+        },
+        {
+          "title": "Audacity Manual · Tracks Menu",
+          "url": "https://manual.audacityteam.org/man/tracks_menu.html"
+        },
+        {
+          "title": "Audacity Manual · Audio Settings Preferences",
+          "url": "https://manual.audacityteam.org/man/audio_settings_preferences.html"
+        },
+        {
+          "title": "Audacity Manual · Export Audio",
+          "url": "https://manual.audacityteam.org/man/file_export_dialog.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/zh-CN/sample-rates/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/zh-CN/sample-rates/SKILL.md",
+      "webPath": "skills/audio/audacity/zh-CN/sample-rates/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/zh-CN/sample-rates/",
+      "assets": [
+        "skills/audio/audacity/zh-CN/sample-rates/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/zh-CN/scrub-seek",
+      "slug": "scrub-seek",
+      "name": "audacity-scrub-seek",
+      "title": "用指针跟随播放与定位播放",
+      "description": "连续正反向试听，或跳听短片段来定位转折点。",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "跟随播放标尺",
+        "跟随播放",
+        "定位播放"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Scrubbing and Seeking",
+          "url": "https://manual.audacityteam.org/man/scrubbing_and_seeking.html"
+        },
+        {
+          "title": "Audacity Manual · Transport Menu: Scrubbing",
+          "url": "https://manual.audacityteam.org/man/transport_menu_scrubbing.html"
+        },
+        {
+          "title": "Audacity Manual · Playback Preferences",
+          "url": "https://manual.audacityteam.org/man/playback_preferences.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/zh-CN/scrub-seek/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/zh-CN/scrub-seek/SKILL.md",
+      "webPath": "skills/audio/audacity/zh-CN/scrub-seek/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/zh-CN/scrub-seek/",
+      "assets": [
+        "skills/audio/audacity/zh-CN/scrub-seek/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/zh-CN/selection-snap",
+      "slug": "selection-snap",
+      "name": "audacity-selection-snap",
+      "title": "选区时间与吸附网格",
+      "description": "输入精确端点，按中心定位固定时长，或让片段边缘吸附到时间网格。",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "选择工具栏",
+        "吸附工具栏",
+        "吸附"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Selection Toolbar",
+          "url": "https://manual.audacityteam.org/man/selection_toolbar.html"
+        },
+        {
+          "title": "Audacity Manual · Snapping Toolbar",
+          "url": "https://manual.audacityteam.org/man/snapping_toolbar.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/zh-CN/selection-snap/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/zh-CN/selection-snap/SKILL.md",
+      "webPath": "skills/audio/audacity/zh-CN/selection-snap/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/zh-CN/selection-snap/",
+      "assets": [
+        "skills/audio/audacity/zh-CN/selection-snap/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/zh-CN/shortcuts",
+      "slug": "shortcuts",
+      "name": "audacity-shortcuts",
+      "title": "标准与完整快捷键集",
+      "description": "检索命令绑定，切换快捷键集，用 XML 保存自定义分配。",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "快捷键",
+        "标准",
+        "完整"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Shortcuts Preferences",
+          "url": "https://manual.audacityteam.org/man/keyboard_preferences.html"
+        },
+        {
+          "title": "Audacity Manual · Commands and Keyboard Shortcut Reference",
+          "url": "https://manual.audacityteam.org/man/keyboard_shortcut_reference.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/zh-CN/shortcuts/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/zh-CN/shortcuts/SKILL.md",
+      "webPath": "skills/audio/audacity/zh-CN/shortcuts/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/zh-CN/shortcuts/",
+      "assets": [
+        "skills/audio/audacity/zh-CN/shortcuts/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/zh-CN/smart-clips",
+      "slug": "smart-clips",
+      "name": "audacity-smart-clips",
+      "title": "智能片段的修边、移动与剪切线",
+      "description": "恢复隐藏边缘，整体移动多个片段，或重新展开已保存的剪切。",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "音频片段",
+        "修剪音频",
+        "打开剪切线"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Audio Clips",
+          "url": "https://manual.audacityteam.org/man/audacity_tracks_and_clips.html"
+        },
+        {
+          "title": "Audacity Manual · Preferences settings that affect Edit behavior",
+          "url": "https://manual.audacityteam.org/man/preferences_settings_that_affect_edit_behavior.html"
+        },
+        {
+          "title": "Audacity Manual · Tracks Behaviors Preferences",
+          "url": "https://manual.audacityteam.org/man/tracks_behaviors_preferences.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/zh-CN/smart-clips/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/zh-CN/smart-clips/SKILL.md",
+      "webPath": "skills/audio/audacity/zh-CN/smart-clips/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/zh-CN/smart-clips/",
+      "assets": [
+        "skills/audio/audacity/zh-CN/smart-clips/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/zh-CN/spectral-edit",
+      "slug": "spectral-edit",
+      "name": "audacity-spectral-edit",
+      "title": "频谱选区、陷波与搁架滤波",
+      "description": "框选时频区域，根据频率边界的数量与位置选择滤波方式。",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "频谱选区",
+        "频谱删除",
+        "频谱编辑多功能工具",
+        "频谱编辑参量 EQ",
+        "频谱编辑搁架"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Spectral Selection and Editing",
+          "url": "https://manual.audacityteam.org/man/spectral_selection.html"
+        },
+        {
+          "title": "Audacity Manual · Spectral Selection Toolbar",
+          "url": "https://manual.audacityteam.org/man/spectral_selection_toolbar.html"
+        },
+        {
+          "title": "Audacity Manual · Spectral Edit Multi Tool",
+          "url": "https://manual.audacityteam.org/man/spectral_edit_multi_tool.html"
+        },
+        {
+          "title": "Audacity Manual · Spectral Edit Parametric EQ",
+          "url": "https://manual.audacityteam.org/man/spectral_edit_parametric_eq.html"
+        },
+        {
+          "title": "Audacity Manual · Spectral Edit Shelves",
+          "url": "https://manual.audacityteam.org/man/spectral_edit_shelves.html"
+        },
+        {
+          "title": "Audacity Manual · Spectral Delete",
+          "url": "https://manual.audacityteam.org/man/spectral_delete.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/zh-CN/spectral-edit/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/zh-CN/spectral-edit/SKILL.md",
+      "webPath": "skills/audio/audacity/zh-CN/spectral-edit/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/zh-CN/spectral-edit/",
+      "assets": [
+        "skills/audio/audacity/zh-CN/spectral-edit/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/zh-CN/spectrogram",
+      "slug": "spectrogram",
+      "name": "audacity-spectrogram",
+      "title": "频谱图的分辨率、比例与对比度",
+      "description": "在时间细节与频率分辨率间取舍，突出较弱的频率成分。",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "频谱图设置",
+        "窗口大小",
+        "重新分配",
+        "音高 (EAC)"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Spectrogram View",
+          "url": "https://manual.audacityteam.org/man/spectrogram_view.html"
+        },
+        {
+          "title": "Audacity Manual · Spectrogram Settings",
+          "url": "https://manual.audacityteam.org/man/spectrogram_settings.html"
+        },
+        {
+          "title": "Audacity Manual · Spectral Selection and Editing",
+          "url": "https://manual.audacityteam.org/man/spectral_selection.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/zh-CN/spectrogram/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/zh-CN/spectrogram/SKILL.md",
+      "webPath": "skills/audio/audacity/zh-CN/spectrogram/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/zh-CN/spectrogram/",
+      "assets": [
+        "skills/audio/audacity/zh-CN/spectrogram/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/zh-CN/split-join",
+      "slug": "split-join",
+      "name": "audacity-split-join",
+      "title": "片段分离、保留空隙与连接",
+      "description": "拆分片段边界，把选区移至新轨，或用静音填充间隙并连接。",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "分离",
+        "分离并新建",
+        "连接",
+        "剪切并留下间隙",
+        "删除并留下间隙"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Edit Menu: Audio Clips",
+          "url": "https://manual.audacityteam.org/man/edit_menu_clip_boundaries.html"
+        },
+        {
+          "title": "Audacity Manual · Edit Menu: Remove Special",
+          "url": "https://manual.audacityteam.org/man/edit_menu_remove_special.html"
+        },
+        {
+          "title": "Audacity Manual · Commands and Keyboard Shortcut Reference",
+          "url": "https://manual.audacityteam.org/man/keyboard_shortcut_reference.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/zh-CN/split-join/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/zh-CN/split-join/SKILL.md",
+      "webPath": "skills/audio/audacity/zh-CN/split-join/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/zh-CN/split-join/",
+      "assets": [
+        "skills/audio/audacity/zh-CN/split-join/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/zh-CN/stereo-channels",
+      "slug": "stereo-channels",
+      "name": "audacity-stereo-channels",
+      "title": "立体声拆分、声像与声道配对",
+      "description": "按需拆成左右分置或居中的单轨，再按指定声道顺序组成双轨。",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "分离立体声轨",
+        "分离立体声到单声道",
+        "制作立体声轨"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Splitting and Joining Stereo Tracks",
+          "url": "https://manual.audacityteam.org/man/splitting_and_joining_stereo_tracks.html"
+        },
+        {
+          "title": "Audacity Manual · Tracks Menu: Mix",
+          "url": "https://manual.audacityteam.org/man/tracks_menu_mix.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/zh-CN/stereo-channels/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/zh-CN/stereo-channels/SKILL.md",
+      "webPath": "skills/audio/audacity/zh-CN/stereo-channels/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/zh-CN/stereo-channels/",
+      "assets": [
+        "skills/audio/audacity/zh-CN/stereo-channels/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/zh-CN/sync-lock",
+      "slug": "sync-lock",
+      "name": "audacity-sync-lock",
+      "title": "同步锁定组与标签轨边界",
+      "description": "改变时长时让音频与标签同步，同时保持其他组独立。",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "同步锁定轨道",
+        "标签轨",
+        "轨道"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Tracks Menu",
+          "url": "https://manual.audacityteam.org/man/tracks_menu.html"
+        },
+        {
+          "title": "Audacity Manual · Sync-Locked Track Groups",
+          "url": "https://manual.audacityteam.org/man/sync_locked_track_groups.html"
+        },
+        {
+          "title": "Audacity Manual · Sync-Locked Track Groups - Time Stretching",
+          "url": "https://manual.audacityteam.org/man/sync_locked_track_groups_time_stretching.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/zh-CN/sync-lock/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/zh-CN/sync-lock/SKILL.md",
+      "webPath": "skills/audio/audacity/zh-CN/sync-lock/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/zh-CN/sync-lock/",
+      "assets": [
+        "skills/audio/audacity/zh-CN/sync-lock/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/zh-CN/system-audio",
+      "slug": "system-audio",
+      "name": "audacity-system-audio",
+      "title": "系统音频与回环录音路由",
+      "description": "通过 WASAPI、Core Audio 虚拟设备或 Linux 监听源把桌面输出送回 Audacity。",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Core Audio",
+        "Windows WASAPI",
+        "PipeWire",
+        "PulseAudio"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Tutorial - Recording Computer Playback on Mac",
+          "url": "https://manual.audacityteam.org/man/tutorial_recording_computer_playback_on_mac.html"
+        },
+        {
+          "title": "Audacity Manual · Tutorial - Recording Computer Playback on Windows",
+          "url": "https://manual.audacityteam.org/man/tutorial_recording_computer_playback_on_windows.html"
+        },
+        {
+          "title": "Audacity Manual · Tutorial - Recording Computer Playback on Linux",
+          "url": "https://manual.audacityteam.org/man/tutorial_recording_computer_playback_on_linux.html"
+        },
+        {
+          "title": "Audacity Support · Recording desktop audio",
+          "url": "https://support.audacityteam.org/basics/recording-desktop-audio"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/zh-CN/system-audio/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/zh-CN/system-audio/SKILL.md",
+      "webPath": "skills/audio/audacity/zh-CN/system-audio/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/zh-CN/system-audio/",
+      "assets": [
+        "skills/audio/audacity/zh-CN/system-audio/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/zh-CN/truncate-silence",
+      "slug": "truncate-silence",
+      "name": "audacity-truncate-silence",
+      "title": "截去静音与按比例压缩停顿",
+      "description": "将停顿截到固定长度，或在同步轨道中按比例保留超出部分。",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "截去静音",
+        "截去检测到的静音",
+        "压缩多余的静音"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Truncate Silence",
+          "url": "https://manual.audacityteam.org/man/truncate_silence.html"
+        },
+        {
+          "title": "Audacity Manual · Sync-Locked Track Groups",
+          "url": "https://manual.audacityteam.org/man/sync_locked_track_groups.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/zh-CN/truncate-silence/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/zh-CN/truncate-silence/SKILL.md",
+      "webPath": "skills/audio/audacity/zh-CN/truncate-silence/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/zh-CN/truncate-silence/",
+      "assets": [
+        "skills/audio/audacity/zh-CN/truncate-silence/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/zh-CN/vocal-isolation",
+      "slug": "vocal-isolation",
+      "name": "audacity-vocal-isolation",
+      "title": "可选人声消除与中央声像隔离",
+      "description": "使用另行下载的 Nyquist 效果，在指定频带内分离立体声共有成分。",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "人声消除和隔离",
+        "Nyquist 插件安装程序",
+        "立体声"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Vocal Reduction and Isolation",
+          "url": "https://manual.audacityteam.org/man/vocal_reduction_and_isolation.html"
+        },
+        {
+          "title": "Audacity Manual · Nyquist Plugin Installer",
+          "url": "https://manual.audacityteam.org/man/nyquist_plug_in_installer.html"
+        },
+        {
+          "title": "Audacity Manual · Plugin Manager - Add / Remove Effects, Generators and Analyzers",
+          "url": "https://manual.audacityteam.org/man/manage_effects_generators_and_analyzers.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/zh-CN/vocal-isolation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/zh-CN/vocal-isolation/SKILL.md",
+      "webPath": "skills/audio/audacity/zh-CN/vocal-isolation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/zh-CN/vocal-isolation/",
+      "assets": [
+        "skills/audio/audacity/zh-CN/vocal-isolation/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "audacity/zh-CN/zero-crossings",
+      "slug": "zero-crossings",
+      "name": "audacity-zero-crossings",
+      "title": "编辑边界的过零点",
+      "description": "将光标或选区两端对准低振幅的上行过零点，减轻接缝爆音。",
+      "app": "audacity",
+      "appName": "Audacity",
+      "appVersion": "3.6–3.7.x",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "寻找过零点",
+        "波形",
+        "分离"
+      ],
+      "sources": [
+        {
+          "title": "Audacity Manual · Select Menu",
+          "url": "https://manual.audacityteam.org/man/select_menu.html"
+        },
+        {
+          "title": "Audacity Manual · Audio Clips",
+          "url": "https://manual.audacityteam.org/man/audacity_tracks_and_clips.html"
+        },
+        {
+          "title": "Audacity Manual · Commands and Keyboard Shortcut Reference",
+          "url": "https://manual.audacityteam.org/man/keyboard_shortcut_reference.html"
+        },
+        {
+          "title": "Audacity 3.7.3 · zh_CN.po",
+          "url": "https://github.com/audacity/audacity/blob/Audacity-3.7.3/locale/zh_CN.po"
+        }
+      ],
+      "path": "skills/audio/audacity/zh-CN/zero-crossings/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/audacity/zh-CN/zero-crossings/SKILL.md",
+      "webPath": "skills/audio/audacity/zh-CN/zero-crossings/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/audacity/zh-CN/zero-crossings/",
+      "assets": [
+        "skills/audio/audacity/zh-CN/zero-crossings/assets/diagram.svg"
       ],
       "imageCount": 1
     },

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="350" viewBox="0 0 960 350" lang="en" role="img" aria-labelledby="title desc" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">System audio and loopback routing</title>
+<desc id="desc">Core Audio Virtual input · Windows WASAPI Endpoint loopback · PulseAudio / PipeWire Sink monitor</desc>
+<rect x="0" y="0" width="960" height="350" rx="18" fill="#101b2b" />
+<rect x="32" y="24" width="6" height="31" rx="3" fill="#60e4c3" />
+<text x="53" y="49" font-size="26" font-weight="600" fill="#edf6ff" text-anchor="start" data-max="756">System audio and loopback routing</text>
+<text x="927" y="48" font-size="21" font-weight="600" fill="#b8cfe5" text-anchor="end" data-max="110">Audacity</text>
+<path d="M32,73 928,73" stroke="#405c78" stroke-width="1.5" fill="none"/>
+<g transform="translate(60 147)">
+<rect x="-22" y="-54" width="284" height="233" rx="10" fill="#1a2d44" />
+<text x="120" y="-17" font-size="20" font-weight="600" fill="#60e4c3" text-anchor="middle" data-max="261">Core Audio</text>
+<rect x="11" y="45" width="54" height="36" rx="5" fill="#112238" stroke="#60e4c3"/>
+<text x="38.0" y="69.0" font-size="17" font-weight="600" fill="#60e4c3" text-anchor="middle" data-max="48">A</text>
+<rect x="175" y="15" width="54" height="36" rx="5" fill="#112238" stroke="#edf6ff"/>
+<text x="202.0" y="39.0" font-size="17" font-weight="600" fill="#edf6ff" text-anchor="middle" data-max="48">1</text>
+<rect x="175" y="76" width="54" height="36" rx="5" fill="#112238" stroke="#edf6ff"/>
+<text x="202.0" y="100.0" font-size="17" font-weight="600" fill="#edf6ff" text-anchor="middle" data-max="48">2</text>
+<path d="M70,63 169,33" stroke="#60e4c3" stroke-width="2.5" fill="none"/>
+<path d="M163,39.7 169,33 160.3,30.7" stroke="#60e4c3" stroke-width="2.5" fill="none"/>
+<path d="M70,63 169,94" stroke="#60e4c3" stroke-width="2.5" fill="none"/>
+<path d="M160.3,96.2 169,94 163.1,87.2" stroke="#60e4c3" stroke-width="2.5" fill="none"/>
+<text x="120" y="157" font-size="18" font-weight="600" fill="#b8cfe5" text-anchor="middle" data-max="261">Virtual input</text>
+</g>
+<g transform="translate(360 147)">
+<rect x="-22" y="-54" width="284" height="233" rx="10" fill="#1a2d44" />
+<text x="120" y="-17" font-size="20" font-weight="600" fill="#78bdff" text-anchor="middle" data-max="261">Windows WASAPI</text>
+<path d="M18 24.6V45.4M23 21.7V48.3M28 19.5V50.5M33 18.3V51.7M38 18.1V51.9M43 18.9V51.1M48 20.5V49.5M53 22.7V47.3M58 21.5V48.5M63 20.7V49.3M68 20.7V49.3M73 21.7V48.3M78 23.6V46.4M83 26.3V43.7M88 25.8V44.2M93 22.6V47.4M98 19.9V50.1M103 18V52M108 17.1V52.9M113 17.3V52.7M118 18.4V51.6M123 20.4V49.6M128 22.8V47.2M133 22.2V47.8M138 21.7V48.3M143 22.1V47.9M148 23.4V46.6M153 25.6V44.4M158 27.2V42.8M163 23.8V46.2M168 20.7V49.3M173 18.2V51.8M178 16.6V53.4M183 16.1V53.9M188 16.7V53.3M193 18.2V51.8M198 20.4V49.6M203 23.1V46.9M208 23.1V46.9M213 22.9V47.1" stroke="#78bdff" stroke-width="3" fill="none"/>
+<path d="M221 34 Q247 90 203 90 H33" stroke="#78bdff" stroke-width="3" fill="none"/>
+<path d="M56,90 33,90" stroke="#78bdff" stroke-width="2.5" fill="none"/>
+<path d="M40.7,85.3 33,90 40.7,94.7" stroke="#78bdff" stroke-width="2.5" fill="none"/>
+<text x="120" y="157" font-size="18" font-weight="600" fill="#b8cfe5" text-anchor="middle" data-max="261">Endpoint loopback</text>
+</g>
+<g transform="translate(660 147)">
+<rect x="-22" y="-54" width="284" height="233" rx="10" fill="#1a2d44" />
+<text x="120" y="-17" font-size="20" font-weight="600" fill="#ffbf75" text-anchor="middle" data-max="261">PulseAudio / PipeWire</text>
+<path d="M18 24.6V45.4M23 21.7V48.3M28 19.5V50.5M33 18.3V51.7M38 18.1V51.9M43 18.9V51.1M48 20.5V49.5M53 22.7V47.3M58 21.5V48.5M63 20.7V49.3M68 20.7V49.3M73 21.7V48.3M78 23.6V46.4M83 26.3V43.7M88 25.8V44.2M93 22.6V47.4M98 19.9V50.1M103 18V52M108 17.1V52.9M113 17.3V52.7M118 18.4V51.6M123 20.4V49.6M128 22.8V47.2M133 22.2V47.8M138 21.7V48.3M143 22.1V47.9M148 23.4V46.6M153 25.6V44.4M158 27.2V42.8M163 23.8V46.2M168 20.7V49.3M173 18.2V51.8M178 16.6V53.4M183 16.1V53.9M188 16.7V53.3M193 18.2V51.8M198 20.4V49.6M203 23.1V46.9M208 23.1V46.9M213 22.9V47.1" stroke="#ffbf75" stroke-width="3" fill="none"/>
+<path d="M119,39 119,92" stroke="#ffbf75" stroke-width="3" fill="none"/>
+<circle cx="119" cy="39" r="4" fill="#edf6ff"/>
+<path d="M119,92 220,92" stroke="#ffbf75" stroke-width="2.5" fill="none"/>
+<path d="M212.3,96.7 220,92 212.3,87.3" stroke="#ffbf75" stroke-width="2.5" fill="none"/>
+<text x="120" y="157" font-size="18" font-weight="600" fill="#b8cfe5" text-anchor="middle" data-max="261">Sink monitor</text>
+</g>
+</svg>
