@@ -4317,6 +4317,154 @@
       ]
     },
     {
+      "id": "civilization-6",
+      "name": "Sid Meier’s Civilization VI",
+      "shortName": "Civilization VI",
+      "category": "games",
+      "aliases": [
+        "Civilization 6",
+        "Civ VI",
+        "Civ6",
+        "文明 VI",
+        "文明6",
+        "席德·梅尔的文明 VI",
+        "文明帝国VI",
+        "Gathering Storm",
+        "风云变幻"
+      ],
+      "description": {
+        "en": "Plan cities on the hex map, calculate district bonuses, manage policy and diplomacy, and track every victory in Gathering Storm.",
+        "zh-CN": "在风云变幻规则下规划城市与区域，计算相邻加成，管理政策和外交，追踪各类胜利进度。"
+      },
+      "website": "https://civilization.2k.com/civ-vi/",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "brandColor": "#DFAF58",
+      "icon": "skills/games/civilization-6/icon.svg",
+      "languages": [
+        "en",
+        "zh-CN"
+      ],
+      "skillCounts": {
+        "en": 44,
+        "zh-CN": 44
+      },
+      "uniqueSkillCount": 44,
+      "indexPath": "skills/games/civilization-6/INDEX.md",
+      "sections": [
+        {
+          "id": "map",
+          "title": {
+            "en": "Map & HUD",
+            "zh-CN": "地图界面"
+          },
+          "skills": [
+            "hud",
+            "map-search",
+            "lenses",
+            "map-tacks",
+            "turns"
+          ]
+        },
+        {
+          "id": "cities",
+          "title": {
+            "en": "Cities",
+            "zh-CN": "城市发展"
+          },
+          "skills": [
+            "settling",
+            "production",
+            "citizens",
+            "housing",
+            "amenities",
+            "builders",
+            "resources"
+          ]
+        },
+        {
+          "id": "districts",
+          "title": {
+            "en": "Districts",
+            "zh-CN": "区域规划"
+          },
+          "skills": [
+            "district-cost",
+            "campus-holy-site",
+            "commerce-theater",
+            "industrial-zone",
+            "water-districts",
+            "wonders",
+            "power"
+          ]
+        },
+        {
+          "id": "empire",
+          "title": {
+            "en": "Government",
+            "zh-CN": "帝国管理"
+          },
+          "skills": [
+            "research",
+            "policies",
+            "governments",
+            "governors",
+            "ages",
+            "great-people"
+          ]
+        },
+        {
+          "id": "combat",
+          "title": {
+            "en": "Combat",
+            "zh-CN": "战斗编队"
+          },
+          "skills": [
+            "movement",
+            "combat-strength",
+            "promotions",
+            "city-siege",
+            "pillaging"
+          ]
+        },
+        {
+          "id": "diplomacy",
+          "title": {
+            "en": "Diplomacy",
+            "zh-CN": "外交贸易"
+          },
+          "skills": [
+            "trade-routes",
+            "city-states",
+            "deals",
+            "alliances",
+            "espionage",
+            "loyalty",
+            "world-congress"
+          ]
+        },
+        {
+          "id": "victory",
+          "title": {
+            "en": "Victory",
+            "zh-CN": "胜利条件"
+          },
+          "skills": [
+            "world-rankings",
+            "science-victory",
+            "culture-victory",
+            "theming",
+            "appeal",
+            "religious-victory",
+            "diplomatic-victory"
+          ]
+        }
+      ]
+    },
+    {
       "id": "league-of-legends",
       "name": "League of Legends",
       "shortName": "LoL",
@@ -148722,6 +148870,3936 @@
       ],
       "imageCount": 1,
       "section": "shop"
+    },
+    {
+      "id": "civilization-6/en/ages",
+      "slug": "ages",
+      "name": "civ6-ages",
+      "title": "Era Score, age thresholds and Dedications",
+      "description": "Read the era deadline, compare citizen pressure and trigger a Heroic Age.",
+      "app": "civilization-6",
+      "appName": "Civilization VI",
+      "appVersion": "Gathering Storm",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Era Score",
+        "Historic Moments",
+        "Golden Age",
+        "Dark Age"
+      ],
+      "sources": [
+        {
+          "title": "Civilopedia · Golden and Dark Ages",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/golden_ages_1/"
+        },
+        {
+          "title": "Civilopedia · Dedications",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/dedications/"
+        },
+        {
+          "title": "Civilopedia · Loyalty",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/loyalty_1/"
+        }
+      ],
+      "path": "skills/games/civilization-6/en/ages/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/en/ages/SKILL.md",
+      "webPath": "skills/games/civilization-6/en/ages/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/en/ages/",
+      "assets": [
+        "skills/games/civilization-6/en/ages/assets/ages.svg"
+      ],
+      "imageCount": 1,
+      "section": "empire"
+    },
+    {
+      "id": "civilization-6/en/alliances",
+      "slug": "alliances",
+      "name": "civ6-alliances",
+      "title": "Alliances, Grievances and Casus Belli",
+      "description": "Compare alliance types, read the grievance balance and inspect declaration costs.",
+      "app": "civilization-6",
+      "appName": "Civilization VI",
+      "appVersion": "Gathering Storm",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Alliances",
+        "Grievances",
+        "Casus Belli",
+        "Friendship"
+      ],
+      "sources": [
+        {
+          "title": "Civilopedia · Alliances",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/alliances_1/"
+        },
+        {
+          "title": "Civilopedia · Grievances",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/grievances/"
+        },
+        {
+          "title": "Civilopedia · Casus Belli",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/diplo_3/"
+        }
+      ],
+      "path": "skills/games/civilization-6/en/alliances/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/en/alliances/SKILL.md",
+      "webPath": "skills/games/civilization-6/en/alliances/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/en/alliances/",
+      "assets": [
+        "skills/games/civilization-6/en/alliances/assets/alliances.svg"
+      ],
+      "imageCount": 1,
+      "section": "diplomacy"
+    },
+    {
+      "id": "civilization-6/en/amenities",
+      "slug": "amenities",
+      "name": "civ6-amenities",
+      "title": "Amenities, happiness and luxury distribution",
+      "description": "Read local surplus thresholds and decide whether another luxury copy helps.",
+      "app": "civilization-6",
+      "appName": "Civilization VI",
+      "appVersion": "Gathering Storm",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Amenities",
+        "Luxuries",
+        "War Weariness",
+        "Happiness"
+      ],
+      "sources": [
+        {
+          "title": "Civilopedia · Amenity Sources",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/cities_17/"
+        },
+        {
+          "title": "Civilopedia · Happiness",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/cities_16/"
+        }
+      ],
+      "path": "skills/games/civilization-6/en/amenities/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/en/amenities/SKILL.md",
+      "webPath": "skills/games/civilization-6/en/amenities/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/en/amenities/",
+      "assets": [
+        "skills/games/civilization-6/en/amenities/assets/amenities.svg"
+      ],
+      "imageCount": 1,
+      "section": "cities"
+    },
+    {
+      "id": "civilization-6/en/appeal",
+      "slug": "appeal",
+      "name": "civ6-appeal",
+      "title": "National Park diamonds, Preserves and resorts",
+      "description": "Check Appeal thresholds, tile ownership and legal Naturalist positions.",
+      "app": "civilization-6",
+      "appName": "Civilization VI",
+      "appVersion": "Gathering Storm",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Appeal",
+        "National Park",
+        "Preserve",
+        "Seaside Resort"
+      ],
+      "sources": [
+        {
+          "title": "Civilopedia · National Parks",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/tourism_4/"
+        },
+        {
+          "title": "Civilopedia · Seaside Resort",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/improvements/improvement_beach_resort/"
+        },
+        {
+          "title": "Civilopedia · Preserve",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/districts/district_preserve/"
+        }
+      ],
+      "path": "skills/games/civilization-6/en/appeal/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/en/appeal/SKILL.md",
+      "webPath": "skills/games/civilization-6/en/appeal/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/en/appeal/",
+      "assets": [
+        "skills/games/civilization-6/en/appeal/assets/appeal.svg"
+      ],
+      "imageCount": 1,
+      "section": "victory"
+    },
+    {
+      "id": "civilization-6/en/builders",
+      "slug": "builders",
+      "name": "civ6-builders",
+      "title": "Builder charges, chopping and harvesting",
+      "description": "Route one-time yields to the intended city before placing a district.",
+      "app": "civilization-6",
+      "appName": "Civilization VI",
+      "appVersion": "Gathering Storm",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Builder",
+        "Harvest",
+        "Magnus",
+        "Remove Feature"
+      ],
+      "sources": [
+        {
+          "title": "Civilopedia · Builder",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/units/unit_builder/"
+        },
+        {
+          "title": "Civilopedia · Groundbreaker",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/governors/governor_promotion_resource_manager_groundbreaker/"
+        }
+      ],
+      "path": "skills/games/civilization-6/en/builders/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/en/builders/SKILL.md",
+      "webPath": "skills/games/civilization-6/en/builders/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/en/builders/",
+      "assets": [
+        "skills/games/civilization-6/en/builders/assets/builders.svg"
+      ],
+      "imageCount": 1,
+      "section": "cities"
+    },
+    {
+      "id": "civilization-6/en/campus-holy-site",
+      "slug": "campus-holy-site",
+      "name": "civ6-campus-holy-site",
+      "title": "Campus and Holy Site adjacency",
+      "description": "Score mountains, reefs, fissures, natural wonders and pairs of features.",
+      "app": "civilization-6",
+      "appName": "Civilization VI",
+      "appVersion": "Gathering Storm",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Campus",
+        "Holy Site",
+        "Adjacency Bonus",
+        "Reef"
+      ],
+      "sources": [
+        {
+          "title": "Civilopedia · Campus",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/districts/district_campus/"
+        },
+        {
+          "title": "Civilopedia · Holy Site",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/districts/district_holy_site/"
+        }
+      ],
+      "path": "skills/games/civilization-6/en/campus-holy-site/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/en/campus-holy-site/SKILL.md",
+      "webPath": "skills/games/civilization-6/en/campus-holy-site/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/en/campus-holy-site/",
+      "assets": [
+        "skills/games/civilization-6/en/campus-holy-site/assets/campus-holy-site.svg"
+      ],
+      "imageCount": 1,
+      "section": "districts"
+    },
+    {
+      "id": "civilization-6/en/citizens",
+      "slug": "citizens",
+      "name": "civ6-citizens",
+      "title": "Citizen locks, tile swaps and yield focus",
+      "description": "Assign overlapping tiles, release forced jobs and compare specialists with terrain.",
+      "app": "civilization-6",
+      "appName": "Civilization VI",
+      "appVersion": "Gathering Storm",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Manage Citizens",
+        "Swap",
+        "Specialists",
+        "Focus"
+      ],
+      "sources": [
+        {
+          "title": "Civilopedia · Citizens",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/cities_8/"
+        },
+        {
+          "title": "Civilopedia · Specialists",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/cities_9/"
+        }
+      ],
+      "path": "skills/games/civilization-6/en/citizens/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/en/citizens/SKILL.md",
+      "webPath": "skills/games/civilization-6/en/citizens/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/en/citizens/",
+      "assets": [
+        "skills/games/civilization-6/en/citizens/assets/citizens.svg"
+      ],
+      "imageCount": 1,
+      "section": "cities"
+    },
+    {
+      "id": "civilization-6/en/city-siege",
+      "slug": "city-siege",
+      "name": "civ6-city-siege",
+      "title": "City siege, outer defenses and capture",
+      "description": "Read the siege indicator and match support effects to the current wall tier.",
+      "app": "civilization-6",
+      "appName": "Civilization VI",
+      "appVersion": "Gathering Storm",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Siege",
+        "City Center",
+        "Ancient Walls",
+        "Siege Tower"
+      ],
+      "sources": [
+        {
+          "title": "Civilopedia · City Combat",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/combat_9/"
+        },
+        {
+          "title": "Civilopedia · Battering Ram",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/units/unit_battering_ram/"
+        },
+        {
+          "title": "Civilopedia · Siege Tower",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/units/unit_siege_tower/"
+        }
+      ],
+      "path": "skills/games/civilization-6/en/city-siege/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/en/city-siege/SKILL.md",
+      "webPath": "skills/games/civilization-6/en/city-siege/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/en/city-siege/",
+      "assets": [
+        "skills/games/civilization-6/en/city-siege/assets/city-siege.svg"
+      ],
+      "imageCount": 1,
+      "section": "combat"
+    },
+    {
+      "id": "civilization-6/en/city-states",
+      "slug": "city-states",
+      "name": "civ6-city-states",
+      "title": "Envoy thresholds, Suzerains and levies",
+      "description": "Separate cumulative city-state bonuses from the exclusive lead required to levy units.",
+      "app": "civilization-6",
+      "appName": "Civilization VI",
+      "appVersion": "Gathering Storm",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "City-States",
+        "Envoys",
+        "Suzerain",
+        "Levy Military"
+      ],
+      "sources": [
+        {
+          "title": "Civilopedia · Envoys",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/citystates_4/"
+        },
+        {
+          "title": "Civilopedia · Suzerain",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/citystates_5/"
+        },
+        {
+          "title": "Civilopedia · Geneva",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/citystates/civilization_geneva/"
+        }
+      ],
+      "path": "skills/games/civilization-6/en/city-states/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/en/city-states/SKILL.md",
+      "webPath": "skills/games/civilization-6/en/city-states/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/en/city-states/",
+      "assets": [
+        "skills/games/civilization-6/en/city-states/assets/city-states.svg"
+      ],
+      "imageCount": 1,
+      "section": "diplomacy"
+    },
+    {
+      "id": "civilization-6/en/combat-strength",
+      "slug": "combat-strength",
+      "name": "civ6-combat-strength",
+      "title": "Combat preview and exponential damage",
+      "description": "Calculate damage from effective strength and locate terrain, flanking and support modifiers.",
+      "app": "civilization-6",
+      "appName": "Civilization VI",
+      "appVersion": "Gathering Storm",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Combat Strength",
+        "Flanking",
+        "Support",
+        "Damage"
+      ],
+      "sources": [
+        {
+          "title": "Civilopedia · Unit Combat Statistics",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/combat_5/"
+        },
+        {
+          "title": "Civilopedia · Combat Bonuses",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/combat_7/"
+        }
+      ],
+      "path": "skills/games/civilization-6/en/combat-strength/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/en/combat-strength/SKILL.md",
+      "webPath": "skills/games/civilization-6/en/combat-strength/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/en/combat-strength/",
+      "assets": [
+        "skills/games/civilization-6/en/combat-strength/assets/combat-strength.svg"
+      ],
+      "imageCount": 1,
+      "section": "combat"
+    },
+    {
+      "id": "civilization-6/en/commerce-theater",
+      "slug": "commerce-theater",
+      "name": "civ6-commerce-theater",
+      "title": "Commercial Hub, Harbor and Theater Square",
+      "description": "Plan river and coast triangles or cluster culture around entertainment and wonders.",
+      "app": "civilization-6",
+      "appName": "Civilization VI",
+      "appVersion": "Gathering Storm",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Commercial Hub",
+        "Harbor",
+        "Theater Square",
+        "Adjacency"
+      ],
+      "sources": [
+        {
+          "title": "Civilopedia · Commercial Hub",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/districts/district_commercial_hub/"
+        },
+        {
+          "title": "Civilopedia · Harbor",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/districts/district_harbor/"
+        },
+        {
+          "title": "Civilopedia · Theater Square",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/districts/district_theater/"
+        }
+      ],
+      "path": "skills/games/civilization-6/en/commerce-theater/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/en/commerce-theater/SKILL.md",
+      "webPath": "skills/games/civilization-6/en/commerce-theater/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/en/commerce-theater/",
+      "assets": [
+        "skills/games/civilization-6/en/commerce-theater/assets/commerce-theater.svg"
+      ],
+      "imageCount": 1,
+      "section": "districts"
+    },
+    {
+      "id": "civilization-6/en/culture-victory",
+      "slug": "culture-victory",
+      "name": "civ6-culture-victory",
+      "title": "Visiting Tourists, modifiers and Rock Bands",
+      "description": "Identify the opposing domestic total to beat and target Tourism bonuses by civilization.",
+      "app": "civilization-6",
+      "appName": "Civilization VI",
+      "appVersion": "Gathering Storm",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Culture Victory",
+        "Tourism",
+        "Rock Band",
+        "Open Borders"
+      ],
+      "sources": [
+        {
+          "title": "Civilopedia · Culture Victory",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/victory_4/"
+        },
+        {
+          "title": "Civilopedia · Introduction",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/tourism_1/"
+        },
+        {
+          "title": "Civilopedia · Rock Band",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/units/unit_rock_band/"
+        }
+      ],
+      "path": "skills/games/civilization-6/en/culture-victory/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/en/culture-victory/SKILL.md",
+      "webPath": "skills/games/civilization-6/en/culture-victory/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/en/culture-victory/",
+      "assets": [
+        "skills/games/civilization-6/en/culture-victory/assets/culture-victory.svg"
+      ],
+      "imageCount": 1,
+      "section": "victory"
+    },
+    {
+      "id": "civilization-6/en/deals",
+      "slug": "deals",
+      "name": "civ6-deals",
+      "title": "Delegations, deal terms and Open Borders",
+      "description": "Read payment direction, separate stockpiles from timed access and renew border rights.",
+      "app": "civilization-6",
+      "appName": "Civilization VI",
+      "appVersion": "Gathering Storm",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Delegation",
+        "Open Borders",
+        "Make Deal",
+        "Diplomatic Favor"
+      ],
+      "sources": [
+        {
+          "title": "Civilopedia · Trade, Demand, and Discuss",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/diplo_7/"
+        },
+        {
+          "title": "Civilopedia · Delegations and Embassies",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/diplo_8/"
+        },
+        {
+          "title": "Civilopedia · Open Borders",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/diplo_9/"
+        }
+      ],
+      "path": "skills/games/civilization-6/en/deals/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/en/deals/SKILL.md",
+      "webPath": "skills/games/civilization-6/en/deals/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/en/deals/",
+      "assets": [
+        "skills/games/civilization-6/en/deals/assets/deals.svg"
+      ],
+      "imageCount": 1,
+      "section": "diplomacy"
+    },
+    {
+      "id": "civilization-6/en/diplomatic-victory",
+      "slug": "diplomatic-victory",
+      "name": "civ6-diplomatic-victory",
+      "title": "Diplomatic Victory points and competitions",
+      "description": "Budget the final points from resolutions, awards, wonders and research.",
+      "app": "civilization-6",
+      "appName": "Civilization VI",
+      "appVersion": "Gathering Storm",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Diplomatic Victory",
+        "World Congress",
+        "Aid Request",
+        "Statue of Liberty"
+      ],
+      "sources": [
+        {
+          "title": "Civilopedia · Diplomatic Victory",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/diplomatic_victory/"
+        },
+        {
+          "title": "Civilopedia · Statue of Liberty",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/wonders/building_statue_liberty/"
+        },
+        {
+          "title": "Civilopedia · World Congress",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/world_congress/"
+        }
+      ],
+      "path": "skills/games/civilization-6/en/diplomatic-victory/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/en/diplomatic-victory/SKILL.md",
+      "webPath": "skills/games/civilization-6/en/diplomatic-victory/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/en/diplomatic-victory/",
+      "assets": [
+        "skills/games/civilization-6/en/diplomatic-victory/assets/diplomatic-victory.svg"
+      ],
+      "imageCount": 1,
+      "section": "victory"
+    },
+    {
+      "id": "civilization-6/en/district-cost",
+      "slug": "district-cost",
+      "name": "civ6-district-cost",
+      "title": "District slots, cost locks and discounts",
+      "description": "Check population gates and compare the price of placing a district now or later.",
+      "app": "civilization-6",
+      "appName": "Civilization VI",
+      "appVersion": "Gathering Storm",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Specialty District",
+        "Production",
+        "Discount",
+        "Population"
+      ],
+      "sources": [
+        {
+          "title": "Civilopedia · Districts",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/cities_10/"
+        },
+        {
+          "title": "Civilopedia · Campus",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/districts/district_campus/"
+        }
+      ],
+      "path": "skills/games/civilization-6/en/district-cost/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/en/district-cost/SKILL.md",
+      "webPath": "skills/games/civilization-6/en/district-cost/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/en/district-cost/",
+      "assets": [
+        "skills/games/civilization-6/en/district-cost/assets/district-cost.svg"
+      ],
+      "imageCount": 1,
+      "section": "districts"
+    },
+    {
+      "id": "civilization-6/en/espionage",
+      "slug": "espionage",
+      "name": "civ6-espionage",
+      "title": "Spy missions, Gain Sources and Counterspy coverage",
+      "description": "Match missions to districts and cover several adjacent targets with one spy.",
+      "app": "civilization-6",
+      "appName": "Civilization VI",
+      "appVersion": "Gathering Storm",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Spy",
+        "Gain Sources",
+        "Siphon Funds",
+        "Counterspy"
+      ],
+      "sources": [
+        {
+          "title": "Civilopedia · Spies and Espionage",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/diplo_5/"
+        },
+        {
+          "title": "Civilopedia · Spy",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/units/unit_spy/"
+        }
+      ],
+      "path": "skills/games/civilization-6/en/espionage/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/en/espionage/SKILL.md",
+      "webPath": "skills/games/civilization-6/en/espionage/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/en/espionage/",
+      "assets": [
+        "skills/games/civilization-6/en/espionage/assets/espionage.svg"
+      ],
+      "imageCount": 1,
+      "section": "diplomacy"
+    },
+    {
+      "id": "civilization-6/en/governments",
+      "slug": "governments",
+      "name": "civ6-governments",
+      "title": "Government tiers, legacy cards and anarchy",
+      "description": "Compare four tiers and time Government Plaza buildings for the desired legacy.",
+      "app": "civilization-6",
+      "appName": "Civilization VI",
+      "appVersion": "Gathering Storm",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Government",
+        "Legacy",
+        "Anarchy",
+        "Government Plaza"
+      ],
+      "sources": [
+        {
+          "title": "Civilopedia · Governments",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/govt_1/"
+        },
+        {
+          "title": "Civilopedia · Policy Types",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/govt_4/"
+        },
+        {
+          "title": "Civilopedia · Anarchy",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/govt_5/"
+        }
+      ],
+      "path": "skills/games/civilization-6/en/governments/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/en/governments/SKILL.md",
+      "webPath": "skills/games/civilization-6/en/governments/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/en/governments/",
+      "assets": [
+        "skills/games/civilization-6/en/governments/assets/governments.svg"
+      ],
+      "imageCount": 1,
+      "section": "empire"
+    },
+    {
+      "id": "civilization-6/en/governors",
+      "slug": "governors",
+      "name": "civ6-governors",
+      "title": "Governor titles, establishment and reassignment",
+      "description": "Choose promotions by city role and account for delayed abilities after a move.",
+      "app": "civilization-6",
+      "appName": "Civilization VI",
+      "appVersion": "Gathering Storm",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Governors",
+        "Magnus",
+        "Pingala",
+        "Amani"
+      ],
+      "sources": [
+        {
+          "title": "Civilopedia · Governors",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/governors_1/"
+        },
+        {
+          "title": "Civilopedia · Provision",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/governors/governor_promotion_resource_manager_expedition/"
+        },
+        {
+          "title": "Civilopedia · Researcher",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/governors/governor_promotion_educator_researcher/"
+        }
+      ],
+      "path": "skills/games/civilization-6/en/governors/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/en/governors/SKILL.md",
+      "webPath": "skills/games/civilization-6/en/governors/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/en/governors/",
+      "assets": [
+        "skills/games/civilization-6/en/governors/assets/governors.svg"
+      ],
+      "imageCount": 1,
+      "section": "empire"
+    },
+    {
+      "id": "civilization-6/en/great-people",
+      "slug": "great-people",
+      "name": "civ6-great-people",
+      "title": "Great Person races, patronage and activation",
+      "description": "Estimate recruitment time, close a points gap and locate an activation tile.",
+      "app": "civilization-6",
+      "appName": "Civilization VI",
+      "appVersion": "Gathering Storm",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Great People",
+        "Patronage",
+        "Great Scientist",
+        "Projects"
+      ],
+      "sources": [
+        {
+          "title": "Civilopedia · Earning Great People",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/greatpeople_2/"
+        },
+        {
+          "title": "Civilopedia · Using Great People",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/greatpeople_3/"
+        },
+        {
+          "title": "Civilopedia · Campus Research Grants",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/wonders/project_enhance_district_campus/"
+        }
+      ],
+      "path": "skills/games/civilization-6/en/great-people/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/en/great-people/SKILL.md",
+      "webPath": "skills/games/civilization-6/en/great-people/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/en/great-people/",
+      "assets": [
+        "skills/games/civilization-6/en/great-people/assets/great-people.svg"
+      ],
+      "imageCount": 1,
+      "section": "empire"
+    },
+    {
+      "id": "civilization-6/en/housing",
+      "slug": "housing",
+      "name": "civ6-housing",
+      "title": "Food surplus and Housing thresholds",
+      "description": "Calculate usable growth and distinguish a Housing slowdown from starvation.",
+      "app": "civilization-6",
+      "appName": "Civilization VI",
+      "appVersion": "Gathering Storm",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Housing",
+        "Food",
+        "Growth",
+        "Granary"
+      ],
+      "sources": [
+        {
+          "title": "Civilopedia · Growth",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/cities_12/"
+        },
+        {
+          "title": "Civilopedia · Housing",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/cities_14/"
+        }
+      ],
+      "path": "skills/games/civilization-6/en/housing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/en/housing/SKILL.md",
+      "webPath": "skills/games/civilization-6/en/housing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/en/housing/",
+      "assets": [
+        "skills/games/civilization-6/en/housing/assets/housing.svg"
+      ],
+      "imageCount": 1,
+      "section": "cities"
+    },
+    {
+      "id": "civilization-6/en/hud",
+      "slug": "hud",
+      "name": "civ6-hud",
+      "title": "Yield bar and leader ribbons",
+      "description": "Compare per-turn income, stockpiles and rival yields without leaving the map.",
+      "app": "civilization-6",
+      "appName": "Civilization VI",
+      "appVersion": "Gathering Storm",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "HUD",
+        "Science",
+        "Gold",
+        "Reports"
+      ],
+      "sources": [
+        {
+          "title": "Civilopedia · Lenses",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/world_7/"
+        },
+        {
+          "title": "Civilopedia · Consumable Resources",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/consumeable_resources/"
+        }
+      ],
+      "path": "skills/games/civilization-6/en/hud/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/en/hud/SKILL.md",
+      "webPath": "skills/games/civilization-6/en/hud/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/en/hud/",
+      "assets": [
+        "skills/games/civilization-6/en/hud/assets/hud.svg"
+      ],
+      "imageCount": 1,
+      "section": "map"
+    },
+    {
+      "id": "civilization-6/en/industrial-zone",
+      "slug": "industrial-zone",
+      "name": "civ6-industrial-zone",
+      "title": "Industrial Zone triangles and regional output",
+      "description": "Stack infrastructure adjacency and distinguish local Production from Factory reach.",
+      "app": "civilization-6",
+      "appName": "Civilization VI",
+      "appVersion": "Gathering Storm",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Industrial Zone",
+        "Factory",
+        "Coal Power Plant",
+        "Craftsmen"
+      ],
+      "sources": [
+        {
+          "title": "Civilopedia · Industrial Zone",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/districts/district_industrial_zone/"
+        },
+        {
+          "title": "Civilopedia · Coal Power Plant",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/buildings/building_coal_power_plant/"
+        }
+      ],
+      "path": "skills/games/civilization-6/en/industrial-zone/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/en/industrial-zone/SKILL.md",
+      "webPath": "skills/games/civilization-6/en/industrial-zone/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/en/industrial-zone/",
+      "assets": [
+        "skills/games/civilization-6/en/industrial-zone/assets/industrial-zone.svg"
+      ],
+      "imageCount": 1,
+      "section": "districts"
+    },
+    {
+      "id": "civilization-6/en/lenses",
+      "slug": "lenses",
+      "name": "civ6-lenses",
+      "title": "Map lenses and number keys",
+      "description": "Separate ownership, adjacency, appeal, settlement pressure and electricity overlays.",
+      "app": "civilization-6",
+      "appName": "Civilization VI",
+      "appVersion": "Gathering Storm",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Lenses",
+        "Settler",
+        "Appeal",
+        "Power"
+      ],
+      "sources": [
+        {
+          "title": "Civilopedia · Lenses",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/world_7/"
+        },
+        {
+          "title": "Civilopedia · Power",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/power/"
+        }
+      ],
+      "path": "skills/games/civilization-6/en/lenses/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/en/lenses/SKILL.md",
+      "webPath": "skills/games/civilization-6/en/lenses/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/en/lenses/",
+      "assets": [
+        "skills/games/civilization-6/en/lenses/assets/lenses.svg"
+      ],
+      "imageCount": 1,
+      "section": "map"
+    },
+    {
+      "id": "civilization-6/en/loyalty",
+      "slug": "loyalty",
+      "name": "civ6-loyalty",
+      "title": "Loyalty pressure, rebellion and Free Cities",
+      "description": "Estimate turns to rebellion and isolate pressure, occupation and governor effects.",
+      "app": "civilization-6",
+      "appName": "Civilization VI",
+      "appVersion": "Gathering Storm",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Loyalty",
+        "Free City",
+        "Governor",
+        "Pressure"
+      ],
+      "sources": [
+        {
+          "title": "Civilopedia · Loyalty",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/loyalty_1/"
+        },
+        {
+          "title": "Civilopedia · Free Cities",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/free_cities_1/"
+        },
+        {
+          "title": "Civilopedia · Governors",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/governors_1/"
+        }
+      ],
+      "path": "skills/games/civilization-6/en/loyalty/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/en/loyalty/SKILL.md",
+      "webPath": "skills/games/civilization-6/en/loyalty/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/en/loyalty/",
+      "assets": [
+        "skills/games/civilization-6/en/loyalty/assets/loyalty.svg"
+      ],
+      "imageCount": 1,
+      "section": "diplomacy"
+    },
+    {
+      "id": "civilization-6/en/map-search",
+      "slug": "map-search",
+      "name": "civ6-map-search",
+      "title": "Map search, yield icons and grid",
+      "description": "Find revealed resources, wonders, districts and units, then inspect their tiles.",
+      "app": "civilization-6",
+      "appName": "Civilization VI",
+      "appVersion": "Gathering Storm",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Map Search",
+        "Yields",
+        "Grid",
+        "Y",
+        "G"
+      ],
+      "sources": [
+        {
+          "title": "Civilopedia · Lenses",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/world_7/"
+        },
+        {
+          "title": "Civilopedia · Resources",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/world_2/"
+        }
+      ],
+      "path": "skills/games/civilization-6/en/map-search/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/en/map-search/SKILL.md",
+      "webPath": "skills/games/civilization-6/en/map-search/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/en/map-search/",
+      "assets": [
+        "skills/games/civilization-6/en/map-search/assets/map-search.svg"
+      ],
+      "imageCount": 1,
+      "section": "map"
+    },
+    {
+      "id": "civilization-6/en/map-tacks",
+      "slug": "map-tacks",
+      "name": "civ6-map-tacks",
+      "title": "Map Tacks and district footprints",
+      "description": "Reserve legal river edges and shared neighbors before committing Production.",
+      "app": "civilization-6",
+      "appName": "Civilization VI",
+      "appVersion": "Gathering Storm",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Map Tacks",
+        "Dam",
+        "Aqueduct",
+        "Industrial Zone"
+      ],
+      "sources": [
+        {
+          "title": "Civilopedia · Lenses",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/world_7/"
+        },
+        {
+          "title": "Civilopedia · Districts",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/cities_10/"
+        }
+      ],
+      "path": "skills/games/civilization-6/en/map-tacks/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/en/map-tacks/SKILL.md",
+      "webPath": "skills/games/civilization-6/en/map-tacks/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/en/map-tacks/",
+      "assets": [
+        "skills/games/civilization-6/en/map-tacks/assets/map-tacks.svg"
+      ],
+      "imageCount": 1,
+      "section": "map"
+    },
+    {
+      "id": "civilization-6/en/movement",
+      "slug": "movement",
+      "name": "civ6-movement",
+      "title": "Movement costs, rivers and zones of control",
+      "description": "Read reachable hexes and predict stops on rough terrain or beside hostile units.",
+      "app": "civilization-6",
+      "appName": "Civilization VI",
+      "appVersion": "Gathering Storm",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Movement",
+        "Zone of Control",
+        "River",
+        "Roads"
+      ],
+      "sources": [
+        {
+          "title": "Civilopedia · Movement Points",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/movement_1/"
+        },
+        {
+          "title": "Civilopedia · Roads",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/movement_2/"
+        },
+        {
+          "title": "Civilopedia · Zone of Control",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/movement_3/"
+        }
+      ],
+      "path": "skills/games/civilization-6/en/movement/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/en/movement/SKILL.md",
+      "webPath": "skills/games/civilization-6/en/movement/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/en/movement/",
+      "assets": [
+        "skills/games/civilization-6/en/movement/assets/movement.svg"
+      ],
+      "imageCount": 1,
+      "section": "combat"
+    },
+    {
+      "id": "civilization-6/en/pillaging",
+      "slug": "pillaging",
+      "name": "civ6-pillaging",
+      "title": "Pillage costs, rewards and repairs",
+      "description": "Separate Raid rewards from movement reductions and repair each damaged layer.",
+      "app": "civilization-6",
+      "appName": "Civilization VI",
+      "appVersion": "Gathering Storm",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Pillage",
+        "Depredation",
+        "Raid",
+        "Repair"
+      ],
+      "sources": [
+        {
+          "title": "Civilopedia · Pillaging",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/combat_13/"
+        },
+        {
+          "title": "Civilopedia · Raid",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/governments/policy_raid/"
+        },
+        {
+          "title": "Civilopedia · Depredation",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/unitpromotions/promotion_depredation/"
+        }
+      ],
+      "path": "skills/games/civilization-6/en/pillaging/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/en/pillaging/SKILL.md",
+      "webPath": "skills/games/civilization-6/en/pillaging/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/en/pillaging/",
+      "assets": [
+        "skills/games/civilization-6/en/pillaging/assets/pillaging.svg"
+      ],
+      "imageCount": 1,
+      "section": "combat"
+    },
+    {
+      "id": "civilization-6/en/policies",
+      "slug": "policies",
+      "name": "civ6-policies",
+      "title": "Policy slots and free replacement windows",
+      "description": "Fit cards by color and time changes around civic and unit completion.",
+      "app": "civilization-6",
+      "appName": "Civilization VI",
+      "appVersion": "Gathering Storm",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Policy Cards",
+        "Wildcard",
+        "Serfdom",
+        "Colonization"
+      ],
+      "sources": [
+        {
+          "title": "Civilopedia · Policies",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/govt_2/"
+        },
+        {
+          "title": "Civilopedia · Policy Types",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/govt_4/"
+        },
+        {
+          "title": "Civilopedia · Serfdom",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/governments/policy_serfdom/"
+        }
+      ],
+      "path": "skills/games/civilization-6/en/policies/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/en/policies/SKILL.md",
+      "webPath": "skills/games/civilization-6/en/policies/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/en/policies/",
+      "assets": [
+        "skills/games/civilization-6/en/policies/assets/policies.svg"
+      ],
+      "imageCount": 1,
+      "section": "empire"
+    },
+    {
+      "id": "civilization-6/en/power",
+      "slug": "power",
+      "name": "civ6-power",
+      "title": "Power coverage, fuel and coastal flooding",
+      "description": "Trace unmet demand to plant range, fuel reserves and sea-level exposure.",
+      "app": "civilization-6",
+      "appName": "Civilization VI",
+      "appVersion": "Gathering Storm",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Power",
+        "Coal",
+        "Climate",
+        "Flood Barrier"
+      ],
+      "sources": [
+        {
+          "title": "Civilopedia · Power",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/power/"
+        },
+        {
+          "title": "Civilopedia · Global Temperature",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/global_temperature/"
+        },
+        {
+          "title": "Civilopedia · Hydroelectric Dam",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/buildings/building_hydroelectric_dam/"
+        }
+      ],
+      "path": "skills/games/civilization-6/en/power/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/en/power/SKILL.md",
+      "webPath": "skills/games/civilization-6/en/power/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/en/power/",
+      "assets": [
+        "skills/games/civilization-6/en/power/assets/power.svg"
+      ],
+      "imageCount": 1,
+      "section": "districts"
+    },
+    {
+      "id": "civilization-6/en/production",
+      "slug": "production",
+      "name": "civ6-production",
+      "title": "Production queue, purchases and projects",
+      "description": "Reorder city builds, identify immediate purchases and schedule a repeatable project.",
+      "app": "civilization-6",
+      "appName": "Civilization VI",
+      "appVersion": "Gathering Storm",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Production",
+        "Queue",
+        "Gold",
+        "Faith"
+      ],
+      "sources": [
+        {
+          "title": "Civilopedia · Buildings",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/cities_5/"
+        },
+        {
+          "title": "Civilopedia · Spending Gold",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/gold_3/"
+        },
+        {
+          "title": "Civilopedia · Campus Research Grants",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/wonders/project_enhance_district_campus/"
+        }
+      ],
+      "path": "skills/games/civilization-6/en/production/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/en/production/SKILL.md",
+      "webPath": "skills/games/civilization-6/en/production/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/en/production/",
+      "assets": [
+        "skills/games/civilization-6/en/production/assets/production.svg"
+      ],
+      "imageCount": 1,
+      "section": "cities"
+    },
+    {
+      "id": "civilization-6/en/promotions",
+      "slug": "promotions",
+      "name": "civ6-promotions",
+      "title": "Promotion trees, Corps and Armies",
+      "description": "Use a promotion heal and combine matching units without miscounting strength or HP.",
+      "app": "civilization-6",
+      "appName": "Civilization VI",
+      "appVersion": "Gathering Storm",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Promotions",
+        "Experience",
+        "Corps",
+        "Army"
+      ],
+      "sources": [
+        {
+          "title": "Civilopedia · Experience and Promotions",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/combat_8/"
+        },
+        {
+          "title": "Civilopedia · Formations",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/combat_12/"
+        },
+        {
+          "title": "Civilopedia · Tortoise",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/unitpromotions/promotion_tortoise/"
+        }
+      ],
+      "path": "skills/games/civilization-6/en/promotions/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/en/promotions/SKILL.md",
+      "webPath": "skills/games/civilization-6/en/promotions/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/en/promotions/",
+      "assets": [
+        "skills/games/civilization-6/en/promotions/assets/promotions.svg"
+      ],
+      "imageCount": 1,
+      "section": "combat"
+    },
+    {
+      "id": "civilization-6/en/religious-victory",
+      "slug": "religious-victory",
+      "name": "civ6-religious-victory",
+      "title": "Religious majorities, spreads and theological combat",
+      "description": "Count converted cities in each civilization and preserve an Apostle’s last charge.",
+      "app": "civilization-6",
+      "appName": "Civilization VI",
+      "appVersion": "Gathering Storm",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Religious Victory",
+        "Apostle",
+        "Theological Combat",
+        "Spread Religion"
+      ],
+      "sources": [
+        {
+          "title": "Civilopedia · Founding Your Religion",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/faith_5/"
+        },
+        {
+          "title": "Civilopedia · Theological Combat",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/faith_7/"
+        },
+        {
+          "title": "Civilopedia · Religious Victory",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/victory_5/"
+        }
+      ],
+      "path": "skills/games/civilization-6/en/religious-victory/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/en/religious-victory/SKILL.md",
+      "webPath": "skills/games/civilization-6/en/religious-victory/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/en/religious-victory/",
+      "assets": [
+        "skills/games/civilization-6/en/religious-victory/assets/religious-victory.svg"
+      ],
+      "imageCount": 1,
+      "section": "victory"
+    },
+    {
+      "id": "civilization-6/en/research",
+      "slug": "research",
+      "name": "civ6-research",
+      "title": "Tech and Civics trees, Eurekas and Inspirations",
+      "description": "Time research switches around the standard 40% boost and prerequisite paths.",
+      "app": "civilization-6",
+      "appName": "Civilization VI",
+      "appVersion": "Gathering Storm",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Technology Tree",
+        "Civics Tree",
+        "Eureka",
+        "Inspiration"
+      ],
+      "sources": [
+        {
+          "title": "Civilopedia · Eureka Moments",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/science_3/"
+        },
+        {
+          "title": "Civilopedia · Inspiration Moments",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/culture_3/"
+        },
+        {
+          "title": "Civilopedia · The Technology Tree",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/science_4/"
+        }
+      ],
+      "path": "skills/games/civilization-6/en/research/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/en/research/SKILL.md",
+      "webPath": "skills/games/civilization-6/en/research/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/en/research/",
+      "assets": [
+        "skills/games/civilization-6/en/research/assets/research.svg"
+      ],
+      "imageCount": 1,
+      "section": "empire"
+    },
+    {
+      "id": "civilization-6/en/resources",
+      "slug": "resources",
+      "name": "civ6-resources",
+      "title": "Resource connections and strategic reserves",
+      "description": "Diagnose missing stockpiles, check extraction and separate consumables from luxuries.",
+      "app": "civilization-6",
+      "appName": "Civilization VI",
+      "appVersion": "Gathering Storm",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Strategic Resources",
+        "Iron",
+        "Luxuries",
+        "Stockpile"
+      ],
+      "sources": [
+        {
+          "title": "Civilopedia · Resources",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/world_2/"
+        },
+        {
+          "title": "Civilopedia · Consumable Resources",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/consumeable_resources/"
+        }
+      ],
+      "path": "skills/games/civilization-6/en/resources/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/en/resources/SKILL.md",
+      "webPath": "skills/games/civilization-6/en/resources/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/en/resources/",
+      "assets": [
+        "skills/games/civilization-6/en/resources/assets/resources.svg"
+      ],
+      "imageCount": 1,
+      "section": "cities"
+    },
+    {
+      "id": "civilization-6/en/science-victory",
+      "slug": "science-victory",
+      "name": "civ6-science-victory",
+      "title": "Spaceport projects and Exoplanet travel",
+      "description": "Track sequential launches and calculate arrival time with powered or orbital lasers.",
+      "app": "civilization-6",
+      "appName": "Civilization VI",
+      "appVersion": "Gathering Storm",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Science Victory",
+        "Spaceport",
+        "Exoplanet Expedition",
+        "Laser Station"
+      ],
+      "sources": [
+        {
+          "title": "Civilopedia · Exoplanet Expedition",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/wonders/project_launch_exoplanet_expedition/"
+        },
+        {
+          "title": "Civilopedia · Lagrange Laser Station",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/wonders/project_orbital_laser/"
+        },
+        {
+          "title": "Civilopedia · Terrestrial Laser Station",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/wonders/project_terrestrial_laser/"
+        }
+      ],
+      "path": "skills/games/civilization-6/en/science-victory/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/en/science-victory/SKILL.md",
+      "webPath": "skills/games/civilization-6/en/science-victory/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/en/science-victory/",
+      "assets": [
+        "skills/games/civilization-6/en/science-victory/assets/science-victory.svg"
+      ],
+      "imageCount": 1,
+      "section": "victory"
+    },
+    {
+      "id": "civilization-6/en/settling",
+      "slug": "settling",
+      "name": "civ6-settling",
+      "title": "Founding distance, water and center yields",
+      "description": "Count the gap between centers and predict which yields survive founding.",
+      "app": "civilization-6",
+      "appName": "Civilization VI",
+      "appVersion": "Gathering Storm",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Settler",
+        "Housing",
+        "Fresh Water",
+        "City Center"
+      ],
+      "sources": [
+        {
+          "title": "Civilopedia · Where to Construct Cities",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/cities_3/"
+        },
+        {
+          "title": "Civilopedia · Water",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/cities_15/"
+        }
+      ],
+      "path": "skills/games/civilization-6/en/settling/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/en/settling/SKILL.md",
+      "webPath": "skills/games/civilization-6/en/settling/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/en/settling/",
+      "assets": [
+        "skills/games/civilization-6/en/settling/assets/settling.svg"
+      ],
+      "imageCount": 1,
+      "section": "cities"
+    },
+    {
+      "id": "civilization-6/en/theming",
+      "slug": "theming",
+      "name": "civ6-theming",
+      "title": "Great Work slots and museum theming",
+      "description": "Move works between compatible slots and qualify both museum types for doubled output.",
+      "app": "civilization-6",
+      "appName": "Civilization VI",
+      "appVersion": "Gathering Storm",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Great Works",
+        "Theming",
+        "Artifact",
+        "Art Museum"
+      ],
+      "sources": [
+        {
+          "title": "Civilopedia · Great Works, Relics, and Artifacts",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/tourism_2/"
+        },
+        {
+          "title": "Civilopedia · Themes and Theming",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/tourism_5/"
+        },
+        {
+          "title": "Civilopedia · Art Museum",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/buildings/building_museum_art/"
+        }
+      ],
+      "path": "skills/games/civilization-6/en/theming/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/en/theming/SKILL.md",
+      "webPath": "skills/games/civilization-6/en/theming/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/en/theming/",
+      "assets": [
+        "skills/games/civilization-6/en/theming/assets/theming.svg"
+      ],
+      "imageCount": 1,
+      "section": "victory"
+    },
+    {
+      "id": "civilization-6/en/trade-routes",
+      "slug": "trade-routes",
+      "name": "civ6-trade-routes",
+      "title": "Trade Route yields, roads and Trading Posts",
+      "description": "Compare destination yields, move the origin and extend range through completed routes.",
+      "app": "civilization-6",
+      "appName": "Civilization VI",
+      "appVersion": "Gathering Storm",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Trader",
+        "Trading Post",
+        "Roads",
+        "Trade Route"
+      ],
+      "sources": [
+        {
+          "title": "Civilopedia · Trade Range",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/trade_3/"
+        },
+        {
+          "title": "Civilopedia · Trading Posts",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/trade_4/"
+        },
+        {
+          "title": "Civilopedia · Yields for Trade Route Owner",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/trade_5/"
+        }
+      ],
+      "path": "skills/games/civilization-6/en/trade-routes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/en/trade-routes/SKILL.md",
+      "webPath": "skills/games/civilization-6/en/trade-routes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/en/trade-routes/",
+      "assets": [
+        "skills/games/civilization-6/en/trade-routes/assets/trade-routes.svg"
+      ],
+      "imageCount": 1,
+      "section": "diplomacy"
+    },
+    {
+      "id": "civilization-6/en/turns",
+      "slug": "turns",
+      "name": "civ6-turns",
+      "title": "Turn queue, quick actions and Civilopedia",
+      "description": "Clear pending orders, force a turn boundary and shorten animation time.",
+      "app": "civilization-6",
+      "appName": "Civilization VI",
+      "appVersion": "Gathering Storm",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Next Turn",
+        "Shift+Enter",
+        "Quick Combat",
+        "F9"
+      ],
+      "sources": [
+        {
+          "title": "Civilopedia · Civilization VI",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/intro/"
+        },
+        {
+          "title": "Civilopedia · Movement Points",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/movement_1/"
+        },
+        {
+          "title": "Further reading · Civilization VI Wiki",
+          "url": "https://civilization.fandom.com/wiki/Civilization_VI"
+        }
+      ],
+      "path": "skills/games/civilization-6/en/turns/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/en/turns/SKILL.md",
+      "webPath": "skills/games/civilization-6/en/turns/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/en/turns/",
+      "assets": [
+        "skills/games/civilization-6/en/turns/assets/turns.svg"
+      ],
+      "imageCount": 1,
+      "section": "map"
+    },
+    {
+      "id": "civilization-6/en/water-districts",
+      "slug": "water-districts",
+      "name": "civ6-water-districts",
+      "title": "Aqueduct, Dam and Canal placement",
+      "description": "Test water sources, river edges and legal shipping connections.",
+      "app": "civilization-6",
+      "appName": "Civilization VI",
+      "appVersion": "Gathering Storm",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Aqueduct",
+        "Dam",
+        "Canal",
+        "Floodplains"
+      ],
+      "sources": [
+        {
+          "title": "Civilopedia · Aqueduct",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/districts/district_aqueduct/"
+        },
+        {
+          "title": "Civilopedia · Dam",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/districts/district_dam/"
+        },
+        {
+          "title": "Civilopedia · Canal",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/districts/district_canal/"
+        }
+      ],
+      "path": "skills/games/civilization-6/en/water-districts/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/en/water-districts/SKILL.md",
+      "webPath": "skills/games/civilization-6/en/water-districts/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/en/water-districts/",
+      "assets": [
+        "skills/games/civilization-6/en/water-districts/assets/water-districts.svg"
+      ],
+      "imageCount": 1,
+      "section": "districts"
+    },
+    {
+      "id": "civilization-6/en/wonders",
+      "slug": "wonders",
+      "name": "civ6-wonders",
+      "title": "Wonder footprints and construction races",
+      "description": "Separate tile constraints, required buildings and completion effects.",
+      "app": "civilization-6",
+      "appName": "Civilization VI",
+      "appVersion": "Gathering Storm",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Wonders",
+        "Pyramids",
+        "Colosseum",
+        "Ruhr Valley"
+      ],
+      "sources": [
+        {
+          "title": "Civilopedia · Wonders",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/cities_6/"
+        },
+        {
+          "title": "Civilopedia · Colosseum",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/wonders/building_colosseum/"
+        },
+        {
+          "title": "Civilopedia · Ruhr Valley",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/wonders/building_ruhr_valley/"
+        }
+      ],
+      "path": "skills/games/civilization-6/en/wonders/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/en/wonders/SKILL.md",
+      "webPath": "skills/games/civilization-6/en/wonders/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/en/wonders/",
+      "assets": [
+        "skills/games/civilization-6/en/wonders/assets/wonders.svg"
+      ],
+      "imageCount": 1,
+      "section": "districts"
+    },
+    {
+      "id": "civilization-6/en/world-congress",
+      "slug": "world-congress",
+      "name": "civ6-world-congress",
+      "title": "World Congress votes and Diplomatic Favor",
+      "description": "Budget escalating vote costs and distinguish a passed outcome from its target.",
+      "app": "civilization-6",
+      "appName": "Civilization VI",
+      "appVersion": "Gathering Storm",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "World Congress",
+        "Diplomatic Favor",
+        "Resolution",
+        "Emergency"
+      ],
+      "sources": [
+        {
+          "title": "Civilopedia · World Congress",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/world_congress/"
+        },
+        {
+          "title": "Civilopedia · Diplomatic Victory",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/diplomatic_victory/"
+        }
+      ],
+      "path": "skills/games/civilization-6/en/world-congress/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/en/world-congress/SKILL.md",
+      "webPath": "skills/games/civilization-6/en/world-congress/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/en/world-congress/",
+      "assets": [
+        "skills/games/civilization-6/en/world-congress/assets/world-congress.svg"
+      ],
+      "imageCount": 1,
+      "section": "diplomacy"
+    },
+    {
+      "id": "civilization-6/en/world-rankings",
+      "slug": "world-rankings",
+      "name": "civ6-world-rankings",
+      "title": "World Rankings, original capitals and Score",
+      "description": "Identify unfinished victory conditions, trace capital ownership and read the turn limit.",
+      "app": "civilization-6",
+      "appName": "Civilization VI",
+      "appVersion": "Gathering Storm",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "World Rankings",
+        "Domination Victory",
+        "Score Victory",
+        "Capital"
+      ],
+      "sources": [
+        {
+          "title": "Civilopedia · Introduction",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/victory_1/"
+        },
+        {
+          "title": "Civilopedia · Domination Victory",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/victory_2/"
+        },
+        {
+          "title": "Civilopedia · Score Victory",
+          "url": "https://www.civilopedia.net/en-US/gathering-storm/concepts/victory_6/"
+        },
+        {
+          "title": "Further reading · Civilization VI Wiki",
+          "url": "https://civilization.fandom.com/wiki/Civilization_VI"
+        }
+      ],
+      "path": "skills/games/civilization-6/en/world-rankings/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/en/world-rankings/SKILL.md",
+      "webPath": "skills/games/civilization-6/en/world-rankings/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/en/world-rankings/",
+      "assets": [
+        "skills/games/civilization-6/en/world-rankings/assets/world-rankings.svg"
+      ],
+      "imageCount": 1,
+      "section": "victory"
+    },
+    {
+      "id": "civilization-6/zh-CN/ages",
+      "slug": "ages",
+      "name": "civ6-ages",
+      "title": "时代得分、时代门槛与着力点",
+      "description": "查看时代截止时间，对比公民压力并触发英雄时代。",
+      "app": "civilization-6",
+      "appName": "文明 VI",
+      "appVersion": "风云变幻",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "时代得分",
+        "历史时刻",
+        "黄金时代",
+        "黑暗时代"
+      ],
+      "sources": [
+        {
+          "title": "文明百科 · 黄金时代和黑暗时代",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/golden_ages_1/"
+        },
+        {
+          "title": "文明百科 · 着力点",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/dedications/"
+        },
+        {
+          "title": "文明百科 · 忠诚度",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/loyalty_1/"
+        }
+      ],
+      "path": "skills/games/civilization-6/zh-CN/ages/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/zh-CN/ages/SKILL.md",
+      "webPath": "skills/games/civilization-6/zh-CN/ages/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/zh-CN/ages/",
+      "assets": [
+        "skills/games/civilization-6/zh-CN/ages/assets/ages.svg"
+      ],
+      "imageCount": 1,
+      "section": "empire"
+    },
+    {
+      "id": "civilization-6/zh-CN/alliances",
+      "slug": "alliances",
+      "name": "civ6-alliances",
+      "title": "同盟、不满与战争借口",
+      "description": "比较同盟种类，查看不满差额和宣战代价。",
+      "app": "civilization-6",
+      "appName": "文明 VI",
+      "appVersion": "风云变幻",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "同盟",
+        "不满",
+        "战争借口",
+        "友谊"
+      ],
+      "sources": [
+        {
+          "title": "文明百科 · 同盟",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/alliances_1/"
+        },
+        {
+          "title": "文明百科 · 不满",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/grievances/"
+        },
+        {
+          "title": "文明百科 · 战争借口",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/diplo_3/"
+        }
+      ],
+      "path": "skills/games/civilization-6/zh-CN/alliances/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/zh-CN/alliances/SKILL.md",
+      "webPath": "skills/games/civilization-6/zh-CN/alliances/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/zh-CN/alliances/",
+      "assets": [
+        "skills/games/civilization-6/zh-CN/alliances/assets/alliances.svg"
+      ],
+      "imageCount": 1,
+      "section": "diplomacy"
+    },
+    {
+      "id": "civilization-6/zh-CN/amenities",
+      "slug": "amenities",
+      "name": "civ6-amenities",
+      "title": "宜居度、幸福度与奢侈品分配",
+      "description": "按城市核算盈余，判断额外奢侈品能否提升宜居度。",
+      "app": "civilization-6",
+      "appName": "文明 VI",
+      "appVersion": "风云变幻",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "宜居度",
+        "奢侈品资源",
+        "厌战情绪",
+        "幸福度"
+      ],
+      "sources": [
+        {
+          "title": "文明百科 · 宜居度来源",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/cities_17/"
+        },
+        {
+          "title": "文明百科 · 幸福度",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/cities_16/"
+        }
+      ],
+      "path": "skills/games/civilization-6/zh-CN/amenities/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/zh-CN/amenities/SKILL.md",
+      "webPath": "skills/games/civilization-6/zh-CN/amenities/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/zh-CN/amenities/",
+      "assets": [
+        "skills/games/civilization-6/zh-CN/amenities/assets/amenities.svg"
+      ],
+      "imageCount": 1,
+      "section": "cities"
+    },
+    {
+      "id": "civilization-6/zh-CN/appeal",
+      "slug": "appeal",
+      "name": "civ6-appeal",
+      "title": "国家公园菱形、保护区与海滨度假区",
+      "description": "检查魅力门槛、地块归属和自然学家可用位置。",
+      "app": "civilization-6",
+      "appName": "文明 VI",
+      "appVersion": "风云变幻",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "魅力",
+        "国家公园",
+        "保护区",
+        "海滨度假区"
+      ],
+      "sources": [
+        {
+          "title": "文明百科 · 国家公园",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/tourism_4/"
+        },
+        {
+          "title": "文明百科 · 海滨度假区",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/improvements/improvement_beach_resort/"
+        },
+        {
+          "title": "文明百科 · 保护区",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/districts/district_preserve/"
+        }
+      ],
+      "path": "skills/games/civilization-6/zh-CN/appeal/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/zh-CN/appeal/SKILL.md",
+      "webPath": "skills/games/civilization-6/zh-CN/appeal/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/zh-CN/appeal/",
+      "assets": [
+        "skills/games/civilization-6/zh-CN/appeal/assets/appeal.svg"
+      ],
+      "imageCount": 1,
+      "section": "victory"
+    },
+    {
+      "id": "civilization-6/zh-CN/builders",
+      "slug": "builders",
+      "name": "civ6-builders",
+      "title": "建造次数、砍伐与收获",
+      "description": "在区域落位前让一次性产出进入目标城市。",
+      "app": "civilization-6",
+      "appName": "文明 VI",
+      "appVersion": "风云变幻",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "建造者",
+        "收获",
+        "马格努斯",
+        "移除地貌"
+      ],
+      "sources": [
+        {
+          "title": "文明百科 · 建造者",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/units/unit_builder/"
+        },
+        {
+          "title": "文明百科 · 破土者",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/governors/governor_promotion_resource_manager_groundbreaker/"
+        }
+      ],
+      "path": "skills/games/civilization-6/zh-CN/builders/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/zh-CN/builders/SKILL.md",
+      "webPath": "skills/games/civilization-6/zh-CN/builders/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/zh-CN/builders/",
+      "assets": [
+        "skills/games/civilization-6/zh-CN/builders/assets/builders.svg"
+      ],
+      "imageCount": 1,
+      "section": "cities"
+    },
+    {
+      "id": "civilization-6/zh-CN/campus-holy-site",
+      "slug": "campus-holy-site",
+      "name": "civ6-campus-holy-site",
+      "title": "学院与圣地相邻加成",
+      "description": "计算山脉、礁石、地热裂缝、自然奇观与成对地貌的贡献。",
+      "app": "civilization-6",
+      "appName": "文明 VI",
+      "appVersion": "风云变幻",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "学院",
+        "圣地",
+        "相邻加成",
+        "礁石"
+      ],
+      "sources": [
+        {
+          "title": "文明百科 · 学院",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/districts/district_campus/"
+        },
+        {
+          "title": "文明百科 · 圣地",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/districts/district_holy_site/"
+        }
+      ],
+      "path": "skills/games/civilization-6/zh-CN/campus-holy-site/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/zh-CN/campus-holy-site/SKILL.md",
+      "webPath": "skills/games/civilization-6/zh-CN/campus-holy-site/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/zh-CN/campus-holy-site/",
+      "assets": [
+        "skills/games/civilization-6/zh-CN/campus-holy-site/assets/campus-holy-site.svg"
+      ],
+      "imageCount": 1,
+      "section": "districts"
+    },
+    {
+      "id": "civilization-6/zh-CN/citizens",
+      "slug": "citizens",
+      "name": "civ6-citizens",
+      "title": "锁定公民、交换单元格与产出偏好",
+      "description": "分配重叠地块，解除锁定，对比专家与地块收益。",
+      "app": "civilization-6",
+      "appName": "文明 VI",
+      "appVersion": "风云变幻",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "管理公民",
+        "交换",
+        "专家",
+        "产出偏好"
+      ],
+      "sources": [
+        {
+          "title": "文明百科 · 公民",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/cities_8/"
+        },
+        {
+          "title": "文明百科 · 专家",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/cities_9/"
+        }
+      ],
+      "path": "skills/games/civilization-6/zh-CN/citizens/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/zh-CN/citizens/SKILL.md",
+      "webPath": "skills/games/civilization-6/zh-CN/citizens/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/zh-CN/citizens/",
+      "assets": [
+        "skills/games/civilization-6/zh-CN/citizens/assets/citizens.svg"
+      ],
+      "imageCount": 1,
+      "section": "cities"
+    },
+    {
+      "id": "civilization-6/zh-CN/city-siege",
+      "slug": "city-siege",
+      "name": "civ6-city-siege",
+      "title": "城市围攻、外围防线与占领",
+      "description": "查看围攻标志，按城墙等级判断支援效果。",
+      "app": "civilization-6",
+      "appName": "文明 VI",
+      "appVersion": "风云变幻",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "围攻",
+        "市中心",
+        "远古城墙",
+        "攻城塔"
+      ],
+      "sources": [
+        {
+          "title": "文明百科 · 城市战斗",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/combat_9/"
+        },
+        {
+          "title": "文明百科 · 破城槌",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/units/unit_battering_ram/"
+        },
+        {
+          "title": "文明百科 · 攻城塔",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/units/unit_siege_tower/"
+        }
+      ],
+      "path": "skills/games/civilization-6/zh-CN/city-siege/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/zh-CN/city-siege/SKILL.md",
+      "webPath": "skills/games/civilization-6/zh-CN/city-siege/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/zh-CN/city-siege/",
+      "assets": [
+        "skills/games/civilization-6/zh-CN/city-siege/assets/city-siege.svg"
+      ],
+      "imageCount": 1,
+      "section": "combat"
+    },
+    {
+      "id": "civilization-6/zh-CN/city-states",
+      "slug": "city-states",
+      "name": "civ6-city-states",
+      "title": "使者门槛、宗主国与征兵",
+      "description": "区分累积城邦加成与征用军队所需的独占领先条件。",
+      "app": "civilization-6",
+      "appName": "文明 VI",
+      "appVersion": "风云变幻",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "城邦",
+        "使者",
+        "宗主国",
+        "征用军队"
+      ],
+      "sources": [
+        {
+          "title": "文明百科 · 使者",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/citystates_4/"
+        },
+        {
+          "title": "文明百科 · 宗主国",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/citystates_5/"
+        },
+        {
+          "title": "文明百科 · 日内瓦",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/citystates/civilization_geneva/"
+        }
+      ],
+      "path": "skills/games/civilization-6/zh-CN/city-states/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/zh-CN/city-states/SKILL.md",
+      "webPath": "skills/games/civilization-6/zh-CN/city-states/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/zh-CN/city-states/",
+      "assets": [
+        "skills/games/civilization-6/zh-CN/city-states/assets/city-states.svg"
+      ],
+      "imageCount": 1,
+      "section": "diplomacy"
+    },
+    {
+      "id": "civilization-6/zh-CN/combat-strength",
+      "slug": "combat-strength",
+      "name": "civ6-combat-strength",
+      "title": "战斗预览与指数伤害",
+      "description": "由有效战斗力估算伤害，核对地形、夹击与支援修正。",
+      "app": "civilization-6",
+      "appName": "文明 VI",
+      "appVersion": "风云变幻",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "战斗力",
+        "夹击",
+        "支援",
+        "伤害"
+      ],
+      "sources": [
+        {
+          "title": "文明百科 · 单位战斗数据",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/combat_5/"
+        },
+        {
+          "title": "文明百科 · 战斗加成",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/combat_7/"
+        }
+      ],
+      "path": "skills/games/civilization-6/zh-CN/combat-strength/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/zh-CN/combat-strength/SKILL.md",
+      "webPath": "skills/games/civilization-6/zh-CN/combat-strength/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/zh-CN/combat-strength/",
+      "assets": [
+        "skills/games/civilization-6/zh-CN/combat-strength/assets/combat-strength.svg"
+      ],
+      "imageCount": 1,
+      "section": "combat"
+    },
+    {
+      "id": "civilization-6/zh-CN/commerce-theater",
+      "slug": "commerce-theater",
+      "name": "civ6-commerce-theater",
+      "title": "商业中心、港口与剧院广场",
+      "description": "规划沿河港口三角，或围绕娱乐设施与奇观布局文化区域。",
+      "app": "civilization-6",
+      "appName": "文明 VI",
+      "appVersion": "风云变幻",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "商业中心",
+        "港口",
+        "剧院广场",
+        "相邻加成"
+      ],
+      "sources": [
+        {
+          "title": "文明百科 · 商业中心",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/districts/district_commercial_hub/"
+        },
+        {
+          "title": "文明百科 · 港口",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/districts/district_harbor/"
+        },
+        {
+          "title": "文明百科 · 剧院广场",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/districts/district_theater/"
+        }
+      ],
+      "path": "skills/games/civilization-6/zh-CN/commerce-theater/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/zh-CN/commerce-theater/SKILL.md",
+      "webPath": "skills/games/civilization-6/zh-CN/commerce-theater/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/zh-CN/commerce-theater/",
+      "assets": [
+        "skills/games/civilization-6/zh-CN/commerce-theater/assets/commerce-theater.svg"
+      ],
+      "imageCount": 1,
+      "section": "districts"
+    },
+    {
+      "id": "civilization-6/zh-CN/culture-victory",
+      "slug": "culture-victory",
+      "name": "civ6-culture-victory",
+      "title": "国际游客、旅游业绩修正与摇滚乐队",
+      "description": "找出必须超过的国内游客数，针对不同文明提高旅游业绩。",
+      "app": "civilization-6",
+      "appName": "文明 VI",
+      "appVersion": "风云变幻",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "文化胜利",
+        "旅游业绩",
+        "摇滚乐队",
+        "开放边界"
+      ],
+      "sources": [
+        {
+          "title": "文明百科 · 文化胜利",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/victory_4/"
+        },
+        {
+          "title": "文明百科 · 介绍",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/tourism_1/"
+        },
+        {
+          "title": "文明百科 · 摇滚乐队",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/units/unit_rock_band/"
+        }
+      ],
+      "path": "skills/games/civilization-6/zh-CN/culture-victory/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/zh-CN/culture-victory/SKILL.md",
+      "webPath": "skills/games/civilization-6/zh-CN/culture-victory/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/zh-CN/culture-victory/",
+      "assets": [
+        "skills/games/civilization-6/zh-CN/culture-victory/assets/culture-victory.svg"
+      ],
+      "imageCount": 1,
+      "section": "victory"
+    },
+    {
+      "id": "civilization-6/zh-CN/deals",
+      "slug": "deals",
+      "name": "civ6-deals",
+      "title": "代表团、交易条款与开放边界",
+      "description": "核对付款方向，区分库存与限时使用权并续签开放边界。",
+      "app": "civilization-6",
+      "appName": "文明 VI",
+      "appVersion": "风云变幻",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "代表团",
+        "开放边界",
+        "交易",
+        "外交支持"
+      ],
+      "sources": [
+        {
+          "title": "文明百科 · 交易、索取和讨论",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/diplo_7/"
+        },
+        {
+          "title": "文明百科 · 代表团和大使馆",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/diplo_8/"
+        },
+        {
+          "title": "文明百科 · 开放边界",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/diplo_9/"
+        }
+      ],
+      "path": "skills/games/civilization-6/zh-CN/deals/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/zh-CN/deals/SKILL.md",
+      "webPath": "skills/games/civilization-6/zh-CN/deals/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/zh-CN/deals/",
+      "assets": [
+        "skills/games/civilization-6/zh-CN/deals/assets/deals.svg"
+      ],
+      "imageCount": 1,
+      "section": "diplomacy"
+    },
+    {
+      "id": "civilization-6/zh-CN/diplomatic-victory",
+      "slug": "diplomatic-victory",
+      "name": "civ6-diplomatic-victory",
+      "title": "外交胜利点数与积分竞赛",
+      "description": "汇总决议、竞赛奖励、奇观与研究提供的剩余点数。",
+      "app": "civilization-6",
+      "appName": "文明 VI",
+      "appVersion": "风云变幻",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "外交胜利",
+        "世界议会",
+        "请求援助",
+        "自由女神像"
+      ],
+      "sources": [
+        {
+          "title": "文明百科 · 外交胜利",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/diplomatic_victory/"
+        },
+        {
+          "title": "文明百科 · 自由女神像",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/wonders/building_statue_liberty/"
+        },
+        {
+          "title": "文明百科 · 世界议会",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/world_congress/"
+        }
+      ],
+      "path": "skills/games/civilization-6/zh-CN/diplomatic-victory/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/zh-CN/diplomatic-victory/SKILL.md",
+      "webPath": "skills/games/civilization-6/zh-CN/diplomatic-victory/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/zh-CN/diplomatic-victory/",
+      "assets": [
+        "skills/games/civilization-6/zh-CN/diplomatic-victory/assets/diplomatic-victory.svg"
+      ],
+      "imageCount": 1,
+      "section": "victory"
+    },
+    {
+      "id": "civilization-6/zh-CN/district-cost",
+      "slug": "district-cost",
+      "name": "civ6-district-cost",
+      "title": "区域名额、锁定成本与折扣",
+      "description": "核对人口限制，比较现在落位与稍后建造的成本。",
+      "app": "civilization-6",
+      "appName": "文明 VI",
+      "appVersion": "风云变幻",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "特色区域",
+        "生产力",
+        "折扣",
+        "人口"
+      ],
+      "sources": [
+        {
+          "title": "文明百科 · 区域",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/cities_10/"
+        },
+        {
+          "title": "文明百科 · 学院",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/districts/district_campus/"
+        }
+      ],
+      "path": "skills/games/civilization-6/zh-CN/district-cost/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/zh-CN/district-cost/SKILL.md",
+      "webPath": "skills/games/civilization-6/zh-CN/district-cost/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/zh-CN/district-cost/",
+      "assets": [
+        "skills/games/civilization-6/zh-CN/district-cost/assets/district-cost.svg"
+      ],
+      "imageCount": 1,
+      "section": "districts"
+    },
+    {
+      "id": "civilization-6/zh-CN/espionage",
+      "slug": "espionage",
+      "name": "civ6-espionage",
+      "title": "间谍任务、获取信息源与反间谍覆盖",
+      "description": "按区域匹配任务，用一名间谍保护多个相邻目标。",
+      "app": "civilization-6",
+      "appName": "文明 VI",
+      "appVersion": "风云变幻",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "间谍",
+        "获取信息源",
+        "抽取资金",
+        "反间谍"
+      ],
+      "sources": [
+        {
+          "title": "文明百科 · 间谍和间谍活动",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/diplo_5/"
+        },
+        {
+          "title": "文明百科 · 间谍",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/units/unit_spy/"
+        }
+      ],
+      "path": "skills/games/civilization-6/zh-CN/espionage/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/zh-CN/espionage/SKILL.md",
+      "webPath": "skills/games/civilization-6/zh-CN/espionage/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/zh-CN/espionage/",
+      "assets": [
+        "skills/games/civilization-6/zh-CN/espionage/assets/espionage.svg"
+      ],
+      "imageCount": 1,
+      "section": "diplomacy"
+    },
+    {
+      "id": "civilization-6/zh-CN/governments",
+      "slug": "governments",
+      "name": "civ6-governments",
+      "title": "政体等级、传承政策与无政府状态",
+      "description": "比较四级政体，根据所需传承安排市政广场建筑。",
+      "app": "civilization-6",
+      "appName": "文明 VI",
+      "appVersion": "风云变幻",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "政体",
+        "传承",
+        "无政府状态",
+        "市政广场"
+      ],
+      "sources": [
+        {
+          "title": "文明百科 · 政体",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/govt_1/"
+        },
+        {
+          "title": "文明百科 · 政策类型",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/govt_4/"
+        },
+        {
+          "title": "文明百科 · 无政府状态",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/govt_5/"
+        }
+      ],
+      "path": "skills/games/civilization-6/zh-CN/governments/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/zh-CN/governments/SKILL.md",
+      "webPath": "skills/games/civilization-6/zh-CN/governments/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/zh-CN/governments/",
+      "assets": [
+        "skills/games/civilization-6/zh-CN/governments/assets/governments.svg"
+      ],
+      "imageCount": 1,
+      "section": "empire"
+    },
+    {
+      "id": "civilization-6/zh-CN/governors",
+      "slug": "governors",
+      "name": "civ6-governors",
+      "title": "总督头衔、就职与调职",
+      "description": "按城市用途选升级，计入调职后能力生效的等待时间。",
+      "app": "civilization-6",
+      "appName": "文明 VI",
+      "appVersion": "风云变幻",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "总督",
+        "马格努斯",
+        "平伽拉",
+        "阿玛妮"
+      ],
+      "sources": [
+        {
+          "title": "文明百科 · 总督",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/governors_1/"
+        },
+        {
+          "title": "文明百科 · 给养保障",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/governors/governor_promotion_resource_manager_expedition/"
+        },
+        {
+          "title": "文明百科 · 研究员",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/governors/governor_promotion_educator_researcher/"
+        }
+      ],
+      "path": "skills/games/civilization-6/zh-CN/governors/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/zh-CN/governors/SKILL.md",
+      "webPath": "skills/games/civilization-6/zh-CN/governors/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/zh-CN/governors/",
+      "assets": [
+        "skills/games/civilization-6/zh-CN/governors/assets/governors.svg"
+      ],
+      "imageCount": 1,
+      "section": "empire"
+    },
+    {
+      "id": "civilization-6/zh-CN/great-people",
+      "slug": "great-people",
+      "name": "civ6-great-people",
+      "title": "伟人竞争、资助与激活",
+      "description": "估算招募时间，补齐点数并寻找能力激活位置。",
+      "app": "civilization-6",
+      "appName": "文明 VI",
+      "appVersion": "风云变幻",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "伟人",
+        "资助",
+        "大科学家",
+        "项目"
+      ],
+      "sources": [
+        {
+          "title": "文明百科 · 获得伟人",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/greatpeople_2/"
+        },
+        {
+          "title": "文明百科 · 使用伟人",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/greatpeople_3/"
+        },
+        {
+          "title": "文明百科 · 学院研究补助金",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/wonders/project_enhance_district_campus/"
+        }
+      ],
+      "path": "skills/games/civilization-6/zh-CN/great-people/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/zh-CN/great-people/SKILL.md",
+      "webPath": "skills/games/civilization-6/zh-CN/great-people/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/zh-CN/great-people/",
+      "assets": [
+        "skills/games/civilization-6/zh-CN/great-people/assets/great-people.svg"
+      ],
+      "imageCount": 1,
+      "section": "empire"
+    },
+    {
+      "id": "civilization-6/zh-CN/housing",
+      "slug": "housing",
+      "name": "civ6-housing",
+      "title": "剩余食物与住房门槛",
+      "description": "计算有效增长，分辨住房限制和饥荒。",
+      "app": "civilization-6",
+      "appName": "文明 VI",
+      "appVersion": "风云变幻",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "住房",
+        "食物",
+        "发展",
+        "粮仓"
+      ],
+      "sources": [
+        {
+          "title": "文明百科 · 发展",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/cities_12/"
+        },
+        {
+          "title": "文明百科 · 住房",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/cities_14/"
+        }
+      ],
+      "path": "skills/games/civilization-6/zh-CN/housing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/zh-CN/housing/SKILL.md",
+      "webPath": "skills/games/civilization-6/zh-CN/housing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/zh-CN/housing/",
+      "assets": [
+        "skills/games/civilization-6/zh-CN/housing/assets/housing.svg"
+      ],
+      "imageCount": 1,
+      "section": "cities"
+    },
+    {
+      "id": "civilization-6/zh-CN/hud",
+      "slug": "hud",
+      "name": "civ6-hud",
+      "title": "产出栏与领袖信息栏",
+      "description": "在地图上对比每回合收入、库存和其他文明的产出。",
+      "app": "civilization-6",
+      "appName": "文明 VI",
+      "appVersion": "风云变幻",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "信息栏",
+        "科技值",
+        "金币",
+        "报告"
+      ],
+      "sources": [
+        {
+          "title": "文明百科 · 滤镜",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/world_7/"
+        },
+        {
+          "title": "文明百科 · 消耗性资源",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/consumeable_resources/"
+        }
+      ],
+      "path": "skills/games/civilization-6/zh-CN/hud/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/zh-CN/hud/SKILL.md",
+      "webPath": "skills/games/civilization-6/zh-CN/hud/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/zh-CN/hud/",
+      "assets": [
+        "skills/games/civilization-6/zh-CN/hud/assets/hud.svg"
+      ],
+      "imageCount": 1,
+      "section": "map"
+    },
+    {
+      "id": "civilization-6/zh-CN/industrial-zone",
+      "slug": "industrial-zone",
+      "name": "civ6-industrial-zone",
+      "title": "工业区三角与区域辐射",
+      "description": "叠加水利设施的相邻加成，区分本地生产力与工厂覆盖。",
+      "app": "civilization-6",
+      "appName": "文明 VI",
+      "appVersion": "风云变幻",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "工业区",
+        "工厂",
+        "燃煤发电厂",
+        "工匠"
+      ],
+      "sources": [
+        {
+          "title": "文明百科 · 工业区",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/districts/district_industrial_zone/"
+        },
+        {
+          "title": "文明百科 · 燃煤发电厂",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/buildings/building_coal_power_plant/"
+        }
+      ],
+      "path": "skills/games/civilization-6/zh-CN/industrial-zone/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/zh-CN/industrial-zone/SKILL.md",
+      "webPath": "skills/games/civilization-6/zh-CN/industrial-zone/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/zh-CN/industrial-zone/",
+      "assets": [
+        "skills/games/civilization-6/zh-CN/industrial-zone/assets/industrial-zone.svg"
+      ],
+      "imageCount": 1,
+      "section": "districts"
+    },
+    {
+      "id": "civilization-6/zh-CN/lenses",
+      "slug": "lenses",
+      "name": "civ6-lenses",
+      "title": "地图滤镜与数字键",
+      "description": "切换领土、相邻加成、魅力、定居压力与电力视图。",
+      "app": "civilization-6",
+      "appName": "文明 VI",
+      "appVersion": "风云变幻",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "滤镜",
+        "开拓者",
+        "魅力",
+        "电力"
+      ],
+      "sources": [
+        {
+          "title": "文明百科 · 滤镜",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/world_7/"
+        },
+        {
+          "title": "文明百科 · 电力",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/power/"
+        }
+      ],
+      "path": "skills/games/civilization-6/zh-CN/lenses/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/zh-CN/lenses/SKILL.md",
+      "webPath": "skills/games/civilization-6/zh-CN/lenses/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/zh-CN/lenses/",
+      "assets": [
+        "skills/games/civilization-6/zh-CN/lenses/assets/lenses.svg"
+      ],
+      "imageCount": 1,
+      "section": "map"
+    },
+    {
+      "id": "civilization-6/zh-CN/loyalty",
+      "slug": "loyalty",
+      "name": "civ6-loyalty",
+      "title": "忠诚度压力、叛乱与自由城市",
+      "description": "估算叛乱时间，分辨压力、占领与总督效果。",
+      "app": "civilization-6",
+      "appName": "文明 VI",
+      "appVersion": "风云变幻",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "忠诚度",
+        "自由城市",
+        "总督",
+        "压力"
+      ],
+      "sources": [
+        {
+          "title": "文明百科 · 忠诚度",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/loyalty_1/"
+        },
+        {
+          "title": "文明百科 · 自由城市",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/free_cities_1/"
+        },
+        {
+          "title": "文明百科 · 总督",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/governors_1/"
+        }
+      ],
+      "path": "skills/games/civilization-6/zh-CN/loyalty/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/zh-CN/loyalty/SKILL.md",
+      "webPath": "skills/games/civilization-6/zh-CN/loyalty/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/zh-CN/loyalty/",
+      "assets": [
+        "skills/games/civilization-6/zh-CN/loyalty/assets/loyalty.svg"
+      ],
+      "imageCount": 1,
+      "section": "diplomacy"
+    },
+    {
+      "id": "civilization-6/zh-CN/map-search",
+      "slug": "map-search",
+      "name": "civ6-map-search",
+      "title": "地图搜索、产出图标与网格",
+      "description": "查找已揭示的资源、奇观、区域与单位，核对所在单元格。",
+      "app": "civilization-6",
+      "appName": "文明 VI",
+      "appVersion": "风云变幻",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "地图搜索",
+        "产出",
+        "网格",
+        "Y",
+        "G"
+      ],
+      "sources": [
+        {
+          "title": "文明百科 · 滤镜",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/world_7/"
+        },
+        {
+          "title": "文明百科 · 资源",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/world_2/"
+        }
+      ],
+      "path": "skills/games/civilization-6/zh-CN/map-search/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/zh-CN/map-search/SKILL.md",
+      "webPath": "skills/games/civilization-6/zh-CN/map-search/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/zh-CN/map-search/",
+      "assets": [
+        "skills/games/civilization-6/zh-CN/map-search/assets/map-search.svg"
+      ],
+      "imageCount": 1,
+      "section": "map"
+    },
+    {
+      "id": "civilization-6/zh-CN/map-tacks",
+      "slug": "map-tacks",
+      "name": "civ6-map-tacks",
+      "title": "地图图钉与区域占地",
+      "description": "投入生产力前规划可用河岸和共用相邻格。",
+      "app": "civilization-6",
+      "appName": "文明 VI",
+      "appVersion": "风云变幻",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "地图图钉",
+        "堤坝",
+        "水渠",
+        "工业区"
+      ],
+      "sources": [
+        {
+          "title": "文明百科 · 滤镜",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/world_7/"
+        },
+        {
+          "title": "文明百科 · 区域",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/cities_10/"
+        }
+      ],
+      "path": "skills/games/civilization-6/zh-CN/map-tacks/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/zh-CN/map-tacks/SKILL.md",
+      "webPath": "skills/games/civilization-6/zh-CN/map-tacks/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/zh-CN/map-tacks/",
+      "assets": [
+        "skills/games/civilization-6/zh-CN/map-tacks/assets/map-tacks.svg"
+      ],
+      "imageCount": 1,
+      "section": "map"
+    },
+    {
+      "id": "civilization-6/zh-CN/movement",
+      "slug": "movement",
+      "name": "civ6-movement",
+      "title": "移动消耗、河流与控制区",
+      "description": "从可达范围判断复杂地形与敌方单位造成的停步位置。",
+      "app": "civilization-6",
+      "appName": "文明 VI",
+      "appVersion": "风云变幻",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "移动力",
+        "控制区",
+        "河流",
+        "道路"
+      ],
+      "sources": [
+        {
+          "title": "文明百科 · 移动力",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/movement_1/"
+        },
+        {
+          "title": "文明百科 · 道路",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/movement_2/"
+        },
+        {
+          "title": "文明百科 · 控制区",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/movement_3/"
+        }
+      ],
+      "path": "skills/games/civilization-6/zh-CN/movement/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/zh-CN/movement/SKILL.md",
+      "webPath": "skills/games/civilization-6/zh-CN/movement/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/zh-CN/movement/",
+      "assets": [
+        "skills/games/civilization-6/zh-CN/movement/assets/movement.svg"
+      ],
+      "imageCount": 1,
+      "section": "combat"
+    },
+    {
+      "id": "civilization-6/zh-CN/pillaging",
+      "slug": "pillaging",
+      "name": "civ6-pillaging",
+      "title": "掠夺消耗、收益与修复",
+      "description": "区分扫荡收益与移动力减免，逐层修复损坏项目。",
+      "app": "civilization-6",
+      "appName": "文明 VI",
+      "appVersion": "风云变幻",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "掠夺",
+        "扫荡",
+        "移动力",
+        "修复"
+      ],
+      "sources": [
+        {
+          "title": "文明百科 · 掠夺",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/combat_13/"
+        },
+        {
+          "title": "文明百科 · 扫荡",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/governments/policy_raid/"
+        },
+        {
+          "title": "文明百科 · 掠夺",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/unitpromotions/promotion_depredation/"
+        }
+      ],
+      "path": "skills/games/civilization-6/zh-CN/pillaging/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/zh-CN/pillaging/SKILL.md",
+      "webPath": "skills/games/civilization-6/zh-CN/pillaging/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/zh-CN/pillaging/",
+      "assets": [
+        "skills/games/civilization-6/zh-CN/pillaging/assets/pillaging.svg"
+      ],
+      "imageCount": 1,
+      "section": "combat"
+    },
+    {
+      "id": "civilization-6/zh-CN/policies",
+      "slug": "policies",
+      "name": "civ6-policies",
+      "title": "政策槽位与免费更换时机",
+      "description": "按颜色装入政策卡，结合市政与单位完成时间换卡。",
+      "app": "civilization-6",
+      "appName": "文明 VI",
+      "appVersion": "风云变幻",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "政策卡",
+        "通配符",
+        "农奴制",
+        "殖民"
+      ],
+      "sources": [
+        {
+          "title": "文明百科 · 政策",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/govt_2/"
+        },
+        {
+          "title": "文明百科 · 政策类型",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/govt_4/"
+        },
+        {
+          "title": "文明百科 · 农奴制",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/governments/policy_serfdom/"
+        }
+      ],
+      "path": "skills/games/civilization-6/zh-CN/policies/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/zh-CN/policies/SKILL.md",
+      "webPath": "skills/games/civilization-6/zh-CN/policies/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/zh-CN/policies/",
+      "assets": [
+        "skills/games/civilization-6/zh-CN/policies/assets/policies.svg"
+      ],
+      "imageCount": 1,
+      "section": "empire"
+    },
+    {
+      "id": "civilization-6/zh-CN/power",
+      "slug": "power",
+      "name": "civ6-power",
+      "title": "电力覆盖、燃料与沿海淹没",
+      "description": "从电厂范围、燃料储备与海平面风险排查供电缺口。",
+      "app": "civilization-6",
+      "appName": "文明 VI",
+      "appVersion": "风云变幻",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "电力",
+        "煤",
+        "气候",
+        "拦洪坝"
+      ],
+      "sources": [
+        {
+          "title": "文明百科 · 电力",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/power/"
+        },
+        {
+          "title": "文明百科 · 全球气温",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/global_temperature/"
+        },
+        {
+          "title": "文明百科 · 水电站坝",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/buildings/building_hydroelectric_dam/"
+        }
+      ],
+      "path": "skills/games/civilization-6/zh-CN/power/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/zh-CN/power/SKILL.md",
+      "webPath": "skills/games/civilization-6/zh-CN/power/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/zh-CN/power/",
+      "assets": [
+        "skills/games/civilization-6/zh-CN/power/assets/power.svg"
+      ],
+      "imageCount": 1,
+      "section": "districts"
+    },
+    {
+      "id": "civilization-6/zh-CN/production",
+      "slug": "production",
+      "name": "civ6-production",
+      "title": "生产队列、购买与项目",
+      "description": "调整城市建造顺序，辨认即时购买项目并安排可重复项目。",
+      "app": "civilization-6",
+      "appName": "文明 VI",
+      "appVersion": "风云变幻",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "生产力",
+        "队列",
+        "金币",
+        "信仰值"
+      ],
+      "sources": [
+        {
+          "title": "文明百科 · 建筑",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/cities_5/"
+        },
+        {
+          "title": "文明百科 · 花费金币",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/gold_3/"
+        },
+        {
+          "title": "文明百科 · 学院研究补助金",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/wonders/project_enhance_district_campus/"
+        }
+      ],
+      "path": "skills/games/civilization-6/zh-CN/production/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/zh-CN/production/SKILL.md",
+      "webPath": "skills/games/civilization-6/zh-CN/production/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/zh-CN/production/",
+      "assets": [
+        "skills/games/civilization-6/zh-CN/production/assets/production.svg"
+      ],
+      "imageCount": 1,
+      "section": "cities"
+    },
+    {
+      "id": "civilization-6/zh-CN/promotions",
+      "slug": "promotions",
+      "name": "civ6-promotions",
+      "title": "强化路线、军团与军队",
+      "description": "利用强化恢复生命，合并同类单位并核对战斗力与生命上限。",
+      "app": "civilization-6",
+      "appName": "文明 VI",
+      "appVersion": "风云变幻",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "强化",
+        "经验值",
+        "军团",
+        "军队"
+      ],
+      "sources": [
+        {
+          "title": "文明百科 · 经验值和强化",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/combat_8/"
+        },
+        {
+          "title": "文明百科 · 编队",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/combat_12/"
+        },
+        {
+          "title": "文明百科 · 龟形盾",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/unitpromotions/promotion_tortoise/"
+        }
+      ],
+      "path": "skills/games/civilization-6/zh-CN/promotions/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/zh-CN/promotions/SKILL.md",
+      "webPath": "skills/games/civilization-6/zh-CN/promotions/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/zh-CN/promotions/",
+      "assets": [
+        "skills/games/civilization-6/zh-CN/promotions/assets/promotions.svg"
+      ],
+      "imageCount": 1,
+      "section": "combat"
+    },
+    {
+      "id": "civilization-6/zh-CN/religious-victory",
+      "slug": "religious-victory",
+      "name": "civ6-religious-victory",
+      "title": "宗教多数、传播次数与神学战斗",
+      "description": "逐文明统计已转化城市，保留使徒最后一次传播次数。",
+      "app": "civilization-6",
+      "appName": "文明 VI",
+      "appVersion": "风云变幻",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "宗教胜利",
+        "使徒",
+        "神学战斗",
+        "传播宗教"
+      ],
+      "sources": [
+        {
+          "title": "文明百科 · 创建您的宗教",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/faith_5/"
+        },
+        {
+          "title": "文明百科 · 神学战斗",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/faith_7/"
+        },
+        {
+          "title": "文明百科 · 宗教胜利",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/victory_5/"
+        }
+      ],
+      "path": "skills/games/civilization-6/zh-CN/religious-victory/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/zh-CN/religious-victory/SKILL.md",
+      "webPath": "skills/games/civilization-6/zh-CN/religious-victory/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/zh-CN/religious-victory/",
+      "assets": [
+        "skills/games/civilization-6/zh-CN/religious-victory/assets/religious-victory.svg"
+      ],
+      "imageCount": 1,
+      "section": "victory"
+    },
+    {
+      "id": "civilization-6/zh-CN/research",
+      "slug": "research",
+      "name": "civ6-research",
+      "title": "科技树、市政树、尤里卡与鼓舞",
+      "description": "结合40%提升与前置路线安排研究切换。",
+      "app": "civilization-6",
+      "appName": "文明 VI",
+      "appVersion": "风云变幻",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "科技树",
+        "市政树",
+        "尤里卡",
+        "鼓舞"
+      ],
+      "sources": [
+        {
+          "title": "文明百科 · 尤里卡时刻",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/science_3/"
+        },
+        {
+          "title": "文明百科 · 鼓舞时刻",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/culture_3/"
+        },
+        {
+          "title": "文明百科 · 科技树",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/science_4/"
+        }
+      ],
+      "path": "skills/games/civilization-6/zh-CN/research/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/zh-CN/research/SKILL.md",
+      "webPath": "skills/games/civilization-6/zh-CN/research/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/zh-CN/research/",
+      "assets": [
+        "skills/games/civilization-6/zh-CN/research/assets/research.svg"
+      ],
+      "imageCount": 1,
+      "section": "empire"
+    },
+    {
+      "id": "civilization-6/zh-CN/resources",
+      "slug": "resources",
+      "name": "civ6-resources",
+      "title": "接通资源与战略储备",
+      "description": "排查库存缺口，核对开采量并区分消耗品与奢侈品。",
+      "app": "civilization-6",
+      "appName": "文明 VI",
+      "appVersion": "风云变幻",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "战略资源",
+        "铁",
+        "奢侈品资源",
+        "库存"
+      ],
+      "sources": [
+        {
+          "title": "文明百科 · 资源",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/world_2/"
+        },
+        {
+          "title": "文明百科 · 消耗性资源",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/consumeable_resources/"
+        }
+      ],
+      "path": "skills/games/civilization-6/zh-CN/resources/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/zh-CN/resources/SKILL.md",
+      "webPath": "skills/games/civilization-6/zh-CN/resources/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/zh-CN/resources/",
+      "assets": [
+        "skills/games/civilization-6/zh-CN/resources/assets/resources.svg"
+      ],
+      "imageCount": 1,
+      "section": "cities"
+    },
+    {
+      "id": "civilization-6/zh-CN/science-victory",
+      "slug": "science-victory",
+      "name": "civ6-science-victory",
+      "title": "宇航中心项目与系外行星航程",
+      "description": "追踪发射顺序，用地面或拉格朗日激光站估算抵达时间。",
+      "app": "civilization-6",
+      "appName": "文明 VI",
+      "appVersion": "风云变幻",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "科技胜利",
+        "宇航中心",
+        "系外行星探索",
+        "激光站"
+      ],
+      "sources": [
+        {
+          "title": "文明百科 · 系外行星探索",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/wonders/project_launch_exoplanet_expedition/"
+        },
+        {
+          "title": "文明百科 · 拉格朗日激光站",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/wonders/project_orbital_laser/"
+        },
+        {
+          "title": "文明百科 · 地面激光站",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/wonders/project_terrestrial_laser/"
+        }
+      ],
+      "path": "skills/games/civilization-6/zh-CN/science-victory/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/zh-CN/science-victory/SKILL.md",
+      "webPath": "skills/games/civilization-6/zh-CN/science-victory/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/zh-CN/science-victory/",
+      "assets": [
+        "skills/games/civilization-6/zh-CN/science-victory/assets/science-victory.svg"
+      ],
+      "imageCount": 1,
+      "section": "victory"
+    },
+    {
+      "id": "civilization-6/zh-CN/settling",
+      "slug": "settling",
+      "name": "civ6-settling",
+      "title": "建城间距、水源与市中心产出",
+      "description": "计算市中心间距，判断建城后能保留哪些产出。",
+      "app": "civilization-6",
+      "appName": "文明 VI",
+      "appVersion": "风云变幻",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "开拓者",
+        "住房",
+        "淡水",
+        "市中心"
+      ],
+      "sources": [
+        {
+          "title": "文明百科 · 在哪里建造城市",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/cities_3/"
+        },
+        {
+          "title": "文明百科 · 水",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/cities_15/"
+        }
+      ],
+      "path": "skills/games/civilization-6/zh-CN/settling/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/zh-CN/settling/SKILL.md",
+      "webPath": "skills/games/civilization-6/zh-CN/settling/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/zh-CN/settling/",
+      "assets": [
+        "skills/games/civilization-6/zh-CN/settling/assets/settling.svg"
+      ],
+      "imageCount": 1,
+      "section": "cities"
+    },
+    {
+      "id": "civilization-6/zh-CN/theming",
+      "slug": "theming",
+      "name": "civ6-theming",
+      "title": "巨作槽位与博物馆主题设置",
+      "description": "在兼容槽位间移动巨作，让两类博物馆满足双倍产出条件。",
+      "app": "civilization-6",
+      "appName": "文明 VI",
+      "appVersion": "风云变幻",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "巨作",
+        "主题设置",
+        "文物",
+        "艺术博物馆"
+      ],
+      "sources": [
+        {
+          "title": "文明百科 · 巨作、遗物和文物",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/tourism_2/"
+        },
+        {
+          "title": "文明百科 · 主题与主题设置",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/tourism_5/"
+        },
+        {
+          "title": "文明百科 · 艺术博物馆",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/buildings/building_museum_art/"
+        }
+      ],
+      "path": "skills/games/civilization-6/zh-CN/theming/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/zh-CN/theming/SKILL.md",
+      "webPath": "skills/games/civilization-6/zh-CN/theming/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/zh-CN/theming/",
+      "assets": [
+        "skills/games/civilization-6/zh-CN/theming/assets/theming.svg"
+      ],
+      "imageCount": 1,
+      "section": "victory"
+    },
+    {
+      "id": "civilization-6/zh-CN/trade-routes",
+      "slug": "trade-routes",
+      "name": "civ6-trade-routes",
+      "title": "贸易路线收益、道路与贸易站",
+      "description": "对比目的地收益，更换起点并利用已完成路线延伸范围。",
+      "app": "civilization-6",
+      "appName": "文明 VI",
+      "appVersion": "风云变幻",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "商人",
+        "贸易站",
+        "道路",
+        "贸易路线"
+      ],
+      "sources": [
+        {
+          "title": "文明百科 · 贸易范围",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/trade_3/"
+        },
+        {
+          "title": "文明百科 · 贸易站",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/trade_4/"
+        },
+        {
+          "title": "文明百科 · 贸易路线拥有者的收益",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/trade_5/"
+        }
+      ],
+      "path": "skills/games/civilization-6/zh-CN/trade-routes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/zh-CN/trade-routes/SKILL.md",
+      "webPath": "skills/games/civilization-6/zh-CN/trade-routes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/zh-CN/trade-routes/",
+      "assets": [
+        "skills/games/civilization-6/zh-CN/trade-routes/assets/trade-routes.svg"
+      ],
+      "imageCount": 1,
+      "section": "diplomacy"
+    },
+    {
+      "id": "civilization-6/zh-CN/turns",
+      "slug": "turns",
+      "name": "civ6-turns",
+      "title": "回合队列、快速播放与文明百科",
+      "description": "处理待办命令、强制结束回合并缩短动画时间。",
+      "app": "civilization-6",
+      "appName": "文明 VI",
+      "appVersion": "风云变幻",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "下一回合",
+        "Shift+Enter",
+        "快速战斗",
+        "文明百科"
+      ],
+      "sources": [
+        {
+          "title": "文明百科 · 文明VI",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/intro/"
+        },
+        {
+          "title": "文明百科 · 移动力",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/movement_1/"
+        },
+        {
+          "title": "延伸阅读 · 文明 VI 维基",
+          "url": "https://civilization.fandom.com/wiki/Civilization_VI"
+        }
+      ],
+      "path": "skills/games/civilization-6/zh-CN/turns/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/zh-CN/turns/SKILL.md",
+      "webPath": "skills/games/civilization-6/zh-CN/turns/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/zh-CN/turns/",
+      "assets": [
+        "skills/games/civilization-6/zh-CN/turns/assets/turns.svg"
+      ],
+      "imageCount": 1,
+      "section": "map"
+    },
+    {
+      "id": "civilization-6/zh-CN/water-districts",
+      "slug": "water-districts",
+      "name": "civ6-water-districts",
+      "title": "水渠、堤坝与运河选址",
+      "description": "检查引水来源、河流边线和可通航连接。",
+      "app": "civilization-6",
+      "appName": "文明 VI",
+      "appVersion": "风云变幻",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "水渠",
+        "堤坝",
+        "运河",
+        "泛滥平原"
+      ],
+      "sources": [
+        {
+          "title": "文明百科 · 水渠",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/districts/district_aqueduct/"
+        },
+        {
+          "title": "文明百科 · 堤坝",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/districts/district_dam/"
+        },
+        {
+          "title": "文明百科 · 运河",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/districts/district_canal/"
+        }
+      ],
+      "path": "skills/games/civilization-6/zh-CN/water-districts/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/zh-CN/water-districts/SKILL.md",
+      "webPath": "skills/games/civilization-6/zh-CN/water-districts/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/zh-CN/water-districts/",
+      "assets": [
+        "skills/games/civilization-6/zh-CN/water-districts/assets/water-districts.svg"
+      ],
+      "imageCount": 1,
+      "section": "districts"
+    },
+    {
+      "id": "civilization-6/zh-CN/wonders",
+      "slug": "wonders",
+      "name": "civ6-wonders",
+      "title": "奇观占地与建造竞争",
+      "description": "区分地块限制、前置建筑与完工效果。",
+      "app": "civilization-6",
+      "appName": "文明 VI",
+      "appVersion": "风云变幻",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "奇观",
+        "金字塔",
+        "罗马斗兽场",
+        "鲁尔山谷"
+      ],
+      "sources": [
+        {
+          "title": "文明百科 · 奇观",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/cities_6/"
+        },
+        {
+          "title": "文明百科 · 罗马斗兽场",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/wonders/building_colosseum/"
+        },
+        {
+          "title": "文明百科 · 鲁尔山谷",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/wonders/building_ruhr_valley/"
+        }
+      ],
+      "path": "skills/games/civilization-6/zh-CN/wonders/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/zh-CN/wonders/SKILL.md",
+      "webPath": "skills/games/civilization-6/zh-CN/wonders/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/zh-CN/wonders/",
+      "assets": [
+        "skills/games/civilization-6/zh-CN/wonders/assets/wonders.svg"
+      ],
+      "imageCount": 1,
+      "section": "districts"
+    },
+    {
+      "id": "civilization-6/zh-CN/world-congress",
+      "slug": "world-congress",
+      "name": "civ6-world-congress",
+      "title": "世界议会投票与外交支持",
+      "description": "计算递增票价，区分通过的方案与具体目标。",
+      "app": "civilization-6",
+      "appName": "文明 VI",
+      "appVersion": "风云变幻",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "世界议会",
+        "外交支持",
+        "决议",
+        "紧急状况"
+      ],
+      "sources": [
+        {
+          "title": "文明百科 · 世界议会",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/world_congress/"
+        },
+        {
+          "title": "文明百科 · 外交胜利",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/diplomatic_victory/"
+        }
+      ],
+      "path": "skills/games/civilization-6/zh-CN/world-congress/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/zh-CN/world-congress/SKILL.md",
+      "webPath": "skills/games/civilization-6/zh-CN/world-congress/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/zh-CN/world-congress/",
+      "assets": [
+        "skills/games/civilization-6/zh-CN/world-congress/assets/world-congress.svg"
+      ],
+      "imageCount": 1,
+      "section": "diplomacy"
+    },
+    {
+      "id": "civilization-6/zh-CN/world-rankings",
+      "slug": "world-rankings",
+      "name": "civ6-world-rankings",
+      "title": "世界排名、原始首都与分数",
+      "description": "定位未完成的胜利条件，追踪原始首都归属与回合上限。",
+      "app": "civilization-6",
+      "appName": "文明 VI",
+      "appVersion": "风云变幻",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "世界排名",
+        "统治胜利",
+        "分数胜利",
+        "首都"
+      ],
+      "sources": [
+        {
+          "title": "文明百科 · 介绍",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/victory_1/"
+        },
+        {
+          "title": "文明百科 · 统治胜利",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/victory_2/"
+        },
+        {
+          "title": "文明百科 · 分数胜利",
+          "url": "https://www.civilopedia.net/zh-CN/gathering-storm/concepts/victory_6/"
+        },
+        {
+          "title": "延伸阅读 · 文明 VI 维基",
+          "url": "https://civilization.fandom.com/wiki/Civilization_VI"
+        }
+      ],
+      "path": "skills/games/civilization-6/zh-CN/world-rankings/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/civilization-6/zh-CN/world-rankings/SKILL.md",
+      "webPath": "skills/games/civilization-6/zh-CN/world-rankings/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/civilization-6/zh-CN/world-rankings/",
+      "assets": [
+        "skills/games/civilization-6/zh-CN/world-rankings/assets/world-rankings.svg"
+      ],
+      "imageCount": 1,
+      "section": "victory"
     },
     {
       "id": "league-of-legends/en/ability-keys",

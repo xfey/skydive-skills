@@ -3643,6 +3643,53 @@
 - **[按目标选择增强塔罗牌](./skills/games/balatro/zh-CN/tarot-upgrades/SKILL.md)** — 对照八张塔罗牌的计分、留手与花色作用，避免覆盖有用增强。
 - **[优惠券升级与 Boss 重掷](./skills/games/balatro/zh-CN/vouchers/SKILL.md)** — 掌握每底注刷新、永久次数加成及反物质出现的两个条件。
 
+### [Sid Meier’s Civilization VI](./skills/games/civilization-6/zh-CN/INDEX.md)
+
+- **[时代得分、时代门槛与着力点](./skills/games/civilization-6/zh-CN/ages/SKILL.md)** — 查看时代截止时间，对比公民压力并触发英雄时代。
+- **[同盟、不满与战争借口](./skills/games/civilization-6/zh-CN/alliances/SKILL.md)** — 比较同盟种类，查看不满差额和宣战代价。
+- **[宜居度、幸福度与奢侈品分配](./skills/games/civilization-6/zh-CN/amenities/SKILL.md)** — 按城市核算盈余，判断额外奢侈品能否提升宜居度。
+- **[国家公园菱形、保护区与海滨度假区](./skills/games/civilization-6/zh-CN/appeal/SKILL.md)** — 检查魅力门槛、地块归属和自然学家可用位置。
+- **[建造次数、砍伐与收获](./skills/games/civilization-6/zh-CN/builders/SKILL.md)** — 在区域落位前让一次性产出进入目标城市。
+- **[学院与圣地相邻加成](./skills/games/civilization-6/zh-CN/campus-holy-site/SKILL.md)** — 计算山脉、礁石、地热裂缝、自然奇观与成对地貌的贡献。
+- **[锁定公民、交换单元格与产出偏好](./skills/games/civilization-6/zh-CN/citizens/SKILL.md)** — 分配重叠地块，解除锁定，对比专家与地块收益。
+- **[城市围攻、外围防线与占领](./skills/games/civilization-6/zh-CN/city-siege/SKILL.md)** — 查看围攻标志，按城墙等级判断支援效果。
+- **[使者门槛、宗主国与征兵](./skills/games/civilization-6/zh-CN/city-states/SKILL.md)** — 区分累积城邦加成与征用军队所需的独占领先条件。
+- **[战斗预览与指数伤害](./skills/games/civilization-6/zh-CN/combat-strength/SKILL.md)** — 由有效战斗力估算伤害，核对地形、夹击与支援修正。
+- **[商业中心、港口与剧院广场](./skills/games/civilization-6/zh-CN/commerce-theater/SKILL.md)** — 规划沿河港口三角，或围绕娱乐设施与奇观布局文化区域。
+- **[国际游客、旅游业绩修正与摇滚乐队](./skills/games/civilization-6/zh-CN/culture-victory/SKILL.md)** — 找出必须超过的国内游客数，针对不同文明提高旅游业绩。
+- **[代表团、交易条款与开放边界](./skills/games/civilization-6/zh-CN/deals/SKILL.md)** — 核对付款方向，区分库存与限时使用权并续签开放边界。
+- **[外交胜利点数与积分竞赛](./skills/games/civilization-6/zh-CN/diplomatic-victory/SKILL.md)** — 汇总决议、竞赛奖励、奇观与研究提供的剩余点数。
+- **[区域名额、锁定成本与折扣](./skills/games/civilization-6/zh-CN/district-cost/SKILL.md)** — 核对人口限制，比较现在落位与稍后建造的成本。
+- **[间谍任务、获取信息源与反间谍覆盖](./skills/games/civilization-6/zh-CN/espionage/SKILL.md)** — 按区域匹配任务，用一名间谍保护多个相邻目标。
+- **[政体等级、传承政策与无政府状态](./skills/games/civilization-6/zh-CN/governments/SKILL.md)** — 比较四级政体，根据所需传承安排市政广场建筑。
+- **[总督头衔、就职与调职](./skills/games/civilization-6/zh-CN/governors/SKILL.md)** — 按城市用途选升级，计入调职后能力生效的等待时间。
+- **[伟人竞争、资助与激活](./skills/games/civilization-6/zh-CN/great-people/SKILL.md)** — 估算招募时间，补齐点数并寻找能力激活位置。
+- **[剩余食物与住房门槛](./skills/games/civilization-6/zh-CN/housing/SKILL.md)** — 计算有效增长，分辨住房限制和饥荒。
+- **[产出栏与领袖信息栏](./skills/games/civilization-6/zh-CN/hud/SKILL.md)** — 在地图上对比每回合收入、库存和其他文明的产出。
+- **[工业区三角与区域辐射](./skills/games/civilization-6/zh-CN/industrial-zone/SKILL.md)** — 叠加水利设施的相邻加成，区分本地生产力与工厂覆盖。
+- **[地图滤镜与数字键](./skills/games/civilization-6/zh-CN/lenses/SKILL.md)** — 切换领土、相邻加成、魅力、定居压力与电力视图。
+- **[忠诚度压力、叛乱与自由城市](./skills/games/civilization-6/zh-CN/loyalty/SKILL.md)** — 估算叛乱时间，分辨压力、占领与总督效果。
+- **[地图搜索、产出图标与网格](./skills/games/civilization-6/zh-CN/map-search/SKILL.md)** — 查找已揭示的资源、奇观、区域与单位，核对所在单元格。
+- **[地图图钉与区域占地](./skills/games/civilization-6/zh-CN/map-tacks/SKILL.md)** — 投入生产力前规划可用河岸和共用相邻格。
+- **[移动消耗、河流与控制区](./skills/games/civilization-6/zh-CN/movement/SKILL.md)** — 从可达范围判断复杂地形与敌方单位造成的停步位置。
+- **[掠夺消耗、收益与修复](./skills/games/civilization-6/zh-CN/pillaging/SKILL.md)** — 区分扫荡收益与移动力减免，逐层修复损坏项目。
+- **[政策槽位与免费更换时机](./skills/games/civilization-6/zh-CN/policies/SKILL.md)** — 按颜色装入政策卡，结合市政与单位完成时间换卡。
+- **[电力覆盖、燃料与沿海淹没](./skills/games/civilization-6/zh-CN/power/SKILL.md)** — 从电厂范围、燃料储备与海平面风险排查供电缺口。
+- **[生产队列、购买与项目](./skills/games/civilization-6/zh-CN/production/SKILL.md)** — 调整城市建造顺序，辨认即时购买项目并安排可重复项目。
+- **[强化路线、军团与军队](./skills/games/civilization-6/zh-CN/promotions/SKILL.md)** — 利用强化恢复生命，合并同类单位并核对战斗力与生命上限。
+- **[宗教多数、传播次数与神学战斗](./skills/games/civilization-6/zh-CN/religious-victory/SKILL.md)** — 逐文明统计已转化城市，保留使徒最后一次传播次数。
+- **[科技树、市政树、尤里卡与鼓舞](./skills/games/civilization-6/zh-CN/research/SKILL.md)** — 结合40%提升与前置路线安排研究切换。
+- **[接通资源与战略储备](./skills/games/civilization-6/zh-CN/resources/SKILL.md)** — 排查库存缺口，核对开采量并区分消耗品与奢侈品。
+- **[宇航中心项目与系外行星航程](./skills/games/civilization-6/zh-CN/science-victory/SKILL.md)** — 追踪发射顺序，用地面或拉格朗日激光站估算抵达时间。
+- **[建城间距、水源与市中心产出](./skills/games/civilization-6/zh-CN/settling/SKILL.md)** — 计算市中心间距，判断建城后能保留哪些产出。
+- **[巨作槽位与博物馆主题设置](./skills/games/civilization-6/zh-CN/theming/SKILL.md)** — 在兼容槽位间移动巨作，让两类博物馆满足双倍产出条件。
+- **[贸易路线收益、道路与贸易站](./skills/games/civilization-6/zh-CN/trade-routes/SKILL.md)** — 对比目的地收益，更换起点并利用已完成路线延伸范围。
+- **[回合队列、快速播放与文明百科](./skills/games/civilization-6/zh-CN/turns/SKILL.md)** — 处理待办命令、强制结束回合并缩短动画时间。
+- **[水渠、堤坝与运河选址](./skills/games/civilization-6/zh-CN/water-districts/SKILL.md)** — 检查引水来源、河流边线和可通航连接。
+- **[奇观占地与建造竞争](./skills/games/civilization-6/zh-CN/wonders/SKILL.md)** — 区分地块限制、前置建筑与完工效果。
+- **[世界议会投票与外交支持](./skills/games/civilization-6/zh-CN/world-congress/SKILL.md)** — 计算递增票价，区分通过的方案与具体目标。
+- **[世界排名、原始首都与分数](./skills/games/civilization-6/zh-CN/world-rankings/SKILL.md)** — 定位未完成的胜利条件，追踪原始首都归属与回合上限。
+
 ### [League of Legends](./skills/games/league-of-legends/zh-CN/INDEX.md)
 
 - **[技能加点、说明与自我施法](./skills/games/league-of-legends/zh-CN/ability-keys/SKILL.md)** — 用组合键加点，区分学习技能和对自己施法。

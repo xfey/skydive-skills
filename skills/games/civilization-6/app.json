@@ -1,0 +1,137 @@
+{
+  "id": "civilization-6",
+  "name": "Sid Meier’s Civilization VI",
+  "shortName": "Civilization VI",
+  "category": "games",
+  "aliases": [
+    "Civilization 6",
+    "Civ VI",
+    "Civ6",
+    "文明 VI",
+    "文明6",
+    "席德·梅尔的文明 VI",
+    "文明帝国VI",
+    "Gathering Storm",
+    "风云变幻"
+  ],
+  "description": {
+    "en": "Plan cities on the hex map, calculate district bonuses, manage policy and diplomacy, and track every victory in Gathering Storm.",
+    "zh-CN": "在风云变幻规则下规划城市与区域，计算相邻加成，管理政策和外交，追踪各类胜利进度。"
+  },
+  "website": "https://civilization.2k.com/civ-vi/",
+  "os": [
+    "macos",
+    "windows",
+    "linux"
+  ],
+  "brandColor": "#DFAF58",
+  "sections": [
+    {
+      "id": "map",
+      "title": {
+        "en": "Map & HUD",
+        "zh-CN": "地图界面"
+      },
+      "skills": [
+        "hud",
+        "map-search",
+        "lenses",
+        "map-tacks",
+        "turns"
+      ]
+    },
+    {
+      "id": "cities",
+      "title": {
+        "en": "Cities",
+        "zh-CN": "城市发展"
+      },
+      "skills": [
+        "settling",
+        "production",
+        "citizens",
+        "housing",
+        "amenities",
+        "builders",
+        "resources"
+      ]
+    },
+    {
+      "id": "districts",
+      "title": {
+        "en": "Districts",
+        "zh-CN": "区域规划"
+      },
+      "skills": [
+        "district-cost",
+        "campus-holy-site",
+        "commerce-theater",
+        "industrial-zone",
+        "water-districts",
+        "wonders",
+        "power"
+      ]
+    },
+    {
+      "id": "empire",
+      "title": {
+        "en": "Government",
+        "zh-CN": "帝国管理"
+      },
+      "skills": [
+        "research",
+        "policies",
+        "governments",
+        "governors",
+        "ages",
+        "great-people"
+      ]
+    },
+    {
+      "id": "combat",
+      "title": {
+        "en": "Combat",
+        "zh-CN": "战斗编队"
+      },
+      "skills": [
+        "movement",
+        "combat-strength",
+        "promotions",
+        "city-siege",
+        "pillaging"
+      ]
+    },
+    {
+      "id": "diplomacy",
+      "title": {
+        "en": "Diplomacy",
+        "zh-CN": "外交贸易"
+      },
+      "skills": [
+        "trade-routes",
+        "city-states",
+        "deals",
+        "alliances",
+        "espionage",
+        "loyalty",
+        "world-congress"
+      ]
+    },
+    {
+      "id": "victory",
+      "title": {
+        "en": "Victory",
+        "zh-CN": "胜利条件"
+      },
+      "skills": [
+        "world-rankings",
+        "science-victory",
+        "culture-victory",
+        "theming",
+        "appeal",
+        "religious-victory",
+        "diplomatic-victory"
+      ]
+    }
+  ]
+}

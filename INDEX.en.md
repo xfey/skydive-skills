@@ -3643,6 +3643,53 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 - **[Tarot enhancements by target](./skills/games/balatro/en/tarot-upgrades/SKILL.md)** — Match eight Tarots to scoring, held and suit effects without losing a valuable enhancement.
 - **[Voucher upgrades and Boss rerolls](./skills/games/balatro/en/vouchers/SKILL.md)** — Track Ante refreshes, permanent allowances and the two requirements for Antimatter.
 
+### [Sid Meier’s Civilization VI](./skills/games/civilization-6/en/INDEX.md)
+
+- **[Era Score, age thresholds and Dedications](./skills/games/civilization-6/en/ages/SKILL.md)** — Read the era deadline, compare citizen pressure and trigger a Heroic Age.
+- **[Alliances, Grievances and Casus Belli](./skills/games/civilization-6/en/alliances/SKILL.md)** — Compare alliance types, read the grievance balance and inspect declaration costs.
+- **[Amenities, happiness and luxury distribution](./skills/games/civilization-6/en/amenities/SKILL.md)** — Read local surplus thresholds and decide whether another luxury copy helps.
+- **[National Park diamonds, Preserves and resorts](./skills/games/civilization-6/en/appeal/SKILL.md)** — Check Appeal thresholds, tile ownership and legal Naturalist positions.
+- **[Builder charges, chopping and harvesting](./skills/games/civilization-6/en/builders/SKILL.md)** — Route one-time yields to the intended city before placing a district.
+- **[Campus and Holy Site adjacency](./skills/games/civilization-6/en/campus-holy-site/SKILL.md)** — Score mountains, reefs, fissures, natural wonders and pairs of features.
+- **[Citizen locks, tile swaps and yield focus](./skills/games/civilization-6/en/citizens/SKILL.md)** — Assign overlapping tiles, release forced jobs and compare specialists with terrain.
+- **[City siege, outer defenses and capture](./skills/games/civilization-6/en/city-siege/SKILL.md)** — Read the siege indicator and match support effects to the current wall tier.
+- **[Envoy thresholds, Suzerains and levies](./skills/games/civilization-6/en/city-states/SKILL.md)** — Separate cumulative city-state bonuses from the exclusive lead required to levy units.
+- **[Combat preview and exponential damage](./skills/games/civilization-6/en/combat-strength/SKILL.md)** — Calculate damage from effective strength and locate terrain, flanking and support modifiers.
+- **[Commercial Hub, Harbor and Theater Square](./skills/games/civilization-6/en/commerce-theater/SKILL.md)** — Plan river and coast triangles or cluster culture around entertainment and wonders.
+- **[Visiting Tourists, modifiers and Rock Bands](./skills/games/civilization-6/en/culture-victory/SKILL.md)** — Identify the opposing domestic total to beat and target Tourism bonuses by civilization.
+- **[Delegations, deal terms and Open Borders](./skills/games/civilization-6/en/deals/SKILL.md)** — Read payment direction, separate stockpiles from timed access and renew border rights.
+- **[Diplomatic Victory points and competitions](./skills/games/civilization-6/en/diplomatic-victory/SKILL.md)** — Budget the final points from resolutions, awards, wonders and research.
+- **[District slots, cost locks and discounts](./skills/games/civilization-6/en/district-cost/SKILL.md)** — Check population gates and compare the price of placing a district now or later.
+- **[Spy missions, Gain Sources and Counterspy coverage](./skills/games/civilization-6/en/espionage/SKILL.md)** — Match missions to districts and cover several adjacent targets with one spy.
+- **[Government tiers, legacy cards and anarchy](./skills/games/civilization-6/en/governments/SKILL.md)** — Compare four tiers and time Government Plaza buildings for the desired legacy.
+- **[Governor titles, establishment and reassignment](./skills/games/civilization-6/en/governors/SKILL.md)** — Choose promotions by city role and account for delayed abilities after a move.
+- **[Great Person races, patronage and activation](./skills/games/civilization-6/en/great-people/SKILL.md)** — Estimate recruitment time, close a points gap and locate an activation tile.
+- **[Food surplus and Housing thresholds](./skills/games/civilization-6/en/housing/SKILL.md)** — Calculate usable growth and distinguish a Housing slowdown from starvation.
+- **[Yield bar and leader ribbons](./skills/games/civilization-6/en/hud/SKILL.md)** — Compare per-turn income, stockpiles and rival yields without leaving the map.
+- **[Industrial Zone triangles and regional output](./skills/games/civilization-6/en/industrial-zone/SKILL.md)** — Stack infrastructure adjacency and distinguish local Production from Factory reach.
+- **[Map lenses and number keys](./skills/games/civilization-6/en/lenses/SKILL.md)** — Separate ownership, adjacency, appeal, settlement pressure and electricity overlays.
+- **[Loyalty pressure, rebellion and Free Cities](./skills/games/civilization-6/en/loyalty/SKILL.md)** — Estimate turns to rebellion and isolate pressure, occupation and governor effects.
+- **[Map search, yield icons and grid](./skills/games/civilization-6/en/map-search/SKILL.md)** — Find revealed resources, wonders, districts and units, then inspect their tiles.
+- **[Map Tacks and district footprints](./skills/games/civilization-6/en/map-tacks/SKILL.md)** — Reserve legal river edges and shared neighbors before committing Production.
+- **[Movement costs, rivers and zones of control](./skills/games/civilization-6/en/movement/SKILL.md)** — Read reachable hexes and predict stops on rough terrain or beside hostile units.
+- **[Pillage costs, rewards and repairs](./skills/games/civilization-6/en/pillaging/SKILL.md)** — Separate Raid rewards from movement reductions and repair each damaged layer.
+- **[Policy slots and free replacement windows](./skills/games/civilization-6/en/policies/SKILL.md)** — Fit cards by color and time changes around civic and unit completion.
+- **[Power coverage, fuel and coastal flooding](./skills/games/civilization-6/en/power/SKILL.md)** — Trace unmet demand to plant range, fuel reserves and sea-level exposure.
+- **[Production queue, purchases and projects](./skills/games/civilization-6/en/production/SKILL.md)** — Reorder city builds, identify immediate purchases and schedule a repeatable project.
+- **[Promotion trees, Corps and Armies](./skills/games/civilization-6/en/promotions/SKILL.md)** — Use a promotion heal and combine matching units without miscounting strength or HP.
+- **[Religious majorities, spreads and theological combat](./skills/games/civilization-6/en/religious-victory/SKILL.md)** — Count converted cities in each civilization and preserve an Apostle’s last charge.
+- **[Tech and Civics trees, Eurekas and Inspirations](./skills/games/civilization-6/en/research/SKILL.md)** — Time research switches around the standard 40% boost and prerequisite paths.
+- **[Resource connections and strategic reserves](./skills/games/civilization-6/en/resources/SKILL.md)** — Diagnose missing stockpiles, check extraction and separate consumables from luxuries.
+- **[Spaceport projects and Exoplanet travel](./skills/games/civilization-6/en/science-victory/SKILL.md)** — Track sequential launches and calculate arrival time with powered or orbital lasers.
+- **[Founding distance, water and center yields](./skills/games/civilization-6/en/settling/SKILL.md)** — Count the gap between centers and predict which yields survive founding.
+- **[Great Work slots and museum theming](./skills/games/civilization-6/en/theming/SKILL.md)** — Move works between compatible slots and qualify both museum types for doubled output.
+- **[Trade Route yields, roads and Trading Posts](./skills/games/civilization-6/en/trade-routes/SKILL.md)** — Compare destination yields, move the origin and extend range through completed routes.
+- **[Turn queue, quick actions and Civilopedia](./skills/games/civilization-6/en/turns/SKILL.md)** — Clear pending orders, force a turn boundary and shorten animation time.
+- **[Aqueduct, Dam and Canal placement](./skills/games/civilization-6/en/water-districts/SKILL.md)** — Test water sources, river edges and legal shipping connections.
+- **[Wonder footprints and construction races](./skills/games/civilization-6/en/wonders/SKILL.md)** — Separate tile constraints, required buildings and completion effects.
+- **[World Congress votes and Diplomatic Favor](./skills/games/civilization-6/en/world-congress/SKILL.md)** — Budget escalating vote costs and distinguish a passed outcome from its target.
+- **[World Rankings, original capitals and Score](./skills/games/civilization-6/en/world-rankings/SKILL.md)** — Identify unfinished victory conditions, trace capital ownership and read the turn limit.
+
 ### [League of Legends](./skills/games/league-of-legends/en/INDEX.md)
 
 - **[Ability ranks, tooltips and self-cast](./skills/games/league-of-legends/en/ability-keys/SKILL.md)** — Spend a skill point without casting and apply eligible spells to yourself.

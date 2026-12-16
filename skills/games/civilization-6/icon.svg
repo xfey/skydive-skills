@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Civilization VI">
+  <defs>
+    <linearGradient id="sea" x2="0" y2="1">
+      <stop stop-color="#245674"/>
+      <stop offset="1" stop-color="#091930"/>
+    </linearGradient>
+    <linearGradient id="gold" x2="0" y2="1">
+      <stop stop-color="#fff2ba"/>
+      <stop offset="1" stop-color="#e2a64d"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="26" fill="url(#sea)"/>
+  <path d="M64 8 113 36V92L64 120 15 92V36Z" fill="none" stroke="#d7ad64" stroke-width="3"/>
+  <path d="m64 18 7 10-7 9-7-9zM64 93l7 8-7 9-7-9z" fill="#79dbcf"/>
+  <path fill="url(#gold)" d="M22 41h28v4l-7 1 14 34 13-34-7-1v-4h20v4l-6 1-19 45h-8L30 46l-8-1zm61 0h22v4l-5 1v39l5 1v4H80v-4l7-1V46l-4-1z"/>
+</svg>
