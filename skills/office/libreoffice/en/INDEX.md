@@ -1,0 +1,354 @@
+# LibreOffice Skills Index (English)
+
+Structure documents in Writer, analyze data in Calc, present with Impress and edit drawings and PDFs in Draw.
+
+## Workspace
+
+- **[Toolbar layouts and command search](./ui-layout/SKILL.md)**
+  - Switch between menus and tabs per module and find commands by name.
+  - `LibreOffice` · `User Interface` · `Tabbed` · `Search Commands`
+- **[Sidebar decks and docking](./sidebar/SKILL.md)**
+  - Control deck visibility and reveal selection-specific panels.
+  - `LibreOffice` · `Sidebar` · `Decks` · `Docking`
+- **[Style Inspector and formatting overrides](./writer-style-inspector/SKILL.md)**
+  - Trace a Writer property to an inherited style or a local override.
+  - `LibreOffice Writer` · `Style Inspector` · `Inheritance` · `Direct Formatting`
+- **[Keyboard bindings and scope](./keyboard/SKILL.md)**
+  - Assign menu commands or macros and resolve module overrides.
+  - `LibreOffice` · `Customize` · `Keyboard` · `Shortcut Keys`
+- **[Template Manager and defaults](./templates/SKILL.md)**
+  - Save reusable documents, set a module default and edit the template itself.
+  - `LibreOffice` · `Template Manager` · `Default Template` · `OTT`
+- **[Extension scope and updates](./extensions/SKILL.md)**
+  - Manage OXT packages and distinguish user, shared and bundled extensions.
+  - `LibreOffice` · `Extensions` · `OXT` · `Updates`
+- **[Macro security and trusted locations](./macro-security/SKILL.md)**
+  - Distinguish signature trust, directory trust and document prompts.
+  - `LibreOffice` · `Macro Security` · `Trusted Sources` · `Certificates`
+- **[Basic libraries and Python scripts](./macro-organizer/SKILL.md)**
+  - Locate document and profile macros and distinguish the two organizers.
+  - `LibreOffice` · `Organize Macros` · `Basic` · `Python`
+
+## Writer Layout
+
+- **[Paragraph and character styles](./writer-text-styles/SKILL.md)**
+  - Separate paragraph structure from inline emphasis and update shared definitions.
+  - `LibreOffice Writer` · `Paragraph Styles` · `Character Styles` · `Next Style`
+- **[Import styles and handle name conflicts](./writer-style-import/SKILL.md)**
+  - Copy selected style families from a template or another document.
+  - `LibreOffice Writer` · `Load Styles` · `Templates` · `Overwrite`
+- **[Page styles and orientation breaks](./writer-page-styles/SKILL.md)**
+  - Isolate landscape pages and define which layout follows a page break.
+  - `LibreOffice Writer` · `Page Styles` · `Manual Break` · `Landscape`
+- **[Headers, footers and page numbering](./writer-page-numbers/SKILL.md)**
+  - Control shared header text and restart a page sequence at a styled break.
+  - `LibreOffice Writer` · `Header` · `Footer` · `Page Number`
+- **[Paragraph breaks and widow control](./writer-pagination/SKILL.md)**
+  - Keep headings with text and set minimum lines around a break.
+  - `LibreOffice Writer` · `Text Flow` · `Widows` · `Orphans`
+- **[List styles and numbering restarts](./writer-list-styles/SKILL.md)**
+  - Control nested markers independently of heading numbers.
+  - `LibreOffice Writer` · `List Styles` · `Numbering` · `Indent`
+- **[Frame styles and linked text flow](./writer-frame-styles/SKILL.md)**
+  - Reuse frame geometry and send overflow into another frame.
+  - `LibreOffice Writer` · `Frame Styles` · `Link Frames` · `Overflow`
+- **[Object anchors and text wrapping](./writer-anchor-wrap/SKILL.md)**
+  - Choose what moves an image and how surrounding lines clear it.
+  - `LibreOffice Writer` · `Anchor` · `Wrap` · `Contour`
+- **[Sections, local columns and linked text](./writer-sections/SKILL.md)**
+  - Apply columns or protection to only part of a page and manage source links.
+  - `LibreOffice Writer` · `Section` · `Columns` · `Linked Text`
+- **[AutoText entries and shortcuts](./writer-autotext/SKILL.md)**
+  - Store rich fragments with fields or expand a plain-text variant.
+  - `LibreOffice Writer` · `AutoText` · `Shortcut` · `F3`
+- **[Regular expressions in Find and Replace](./writer-regex/SKILL.md)**
+  - Distinguish manual line breaks, paragraph boundaries and replacement groups.
+  - `LibreOffice Writer` · `Find and Replace` · `Regular Expressions` · `Capture Groups`
+- **[Writer table formulas and cell references](./writer-table-formulas/SKILL.md)**
+  - Calculate across table cells with angle-bracket references and named tables.
+  - `LibreOffice Writer` · `Table` · `Formula Bar` · `SUM`
+- **[Repeating table headers and row breaks](./writer-table-flow/SKILL.md)**
+  - Control pagination at table, heading and row level.
+  - `LibreOffice Writer` · `Repeat Heading` · `Row Break` · `Text Flow`
+
+## References
+
+- **[Navigator and outline moves](./writer-navigator/SKILL.md)**
+  - Jump to named objects and move headings with or without subordinate text.
+  - `LibreOffice Writer` · `Navigator` · `F5` · `Outline Level`
+- **[Master documents and linked subdocuments](./writer-master-documents/SKILL.md)**
+  - Assemble ODT files in an ODM and update shared indexes and styles.
+  - `LibreOffice Writer` · `Master Document` · `Subdocuments` · `ODM`
+- **[Heading numbering across chapter levels](./writer-heading-numbering/SKILL.md)**
+  - Map paragraph styles to outline levels and include parent numbers.
+  - `LibreOffice Writer` · `Heading Numbering` · `Chapter Numbering` · `Outline Levels`
+- **[Table of contents sources and entries](./writer-contents/SKILL.md)**
+  - Set outline depth, arrange entry tokens and regenerate page numbers.
+  - `LibreOffice Writer` · `Table of Contents` · `Entries` · `Update Index`
+- **[Alphabetical indexes and entry keys](./writer-index/SKILL.md)**
+  - Mark terms, nest subentries and generate a sorted page index.
+  - `LibreOffice Writer` · `Alphabetical Index` · `Index Entry` · `Keys`
+- **[Caption sequences and figure references](./writer-captions/SKILL.md)**
+  - Maintain separate counters for figures and tables and reuse their numbers.
+  - `LibreOffice Writer` · `Caption` · `Category` · `Numbering`
+- **[Cross-reference targets and field results](./writer-cross-references/SKILL.md)**
+  - Point to headings, bookmarks or named ranges of text and display different results.
+  - `LibreOffice Writer` · `Cross-reference` · `Bookmark` · `Set Reference`
+- **[Fixed and live document fields](./writer-fields/SKILL.md)**
+  - Insert date and document properties and distinguish field names from values.
+  - `LibreOffice Writer` · `Fields` · `Date` · `Document Information`
+- **[Footnotes and endnotes](./writer-notes/SKILL.md)**
+  - Choose note placement, numbering and formatting independently.
+  - `LibreOffice Writer` · `Footnote` · `Endnote` · `Numbering`
+- **[Citations and bibliography records](./writer-bibliography/SKILL.md)**
+  - Choose a citation source and generate a formatted bibliography from cited entries.
+  - `LibreOffice Writer` · `Citation` · `Bibliography` · `Database`
+- **[Content controls and list properties](./writer-content-controls/SKILL.md)**
+  - Define editable placeholders, fixed choices and typed alternatives.
+  - `LibreOffice Writer` · `Content Controls` · `Drop-Down List` · `Combo Box`
+- **[Tracked changes and review filters](./writer-track-changes/SKILL.md)**
+  - Record edits, separate display from recording and resolve selected revisions.
+  - `LibreOffice Writer` · `Track Changes` · `Accept` · `Reject`
+- **[Compare Document and Merge Document](./writer-compare-merge/SKILL.md)**
+  - Recover untracked differences or collect revisions from matching copies.
+  - `LibreOffice Writer` · `Compare Document` · `Merge Document` · `Track Changes`
+- **[Mail Merge Wizard and address mapping](./writer-mail-merge/SKILL.md)**
+  - Map data columns to address fields and generate per-record documents.
+  - `LibreOffice Writer` · `Mail Merge Wizard` · `Match Fields` · `Address List`
+
+## Calc Data
+
+- **[CSV encoding and fixed-width import](./calc-csv-import/SKILL.md)**
+  - Choose decoding, split boundaries and column types before Calc converts data.
+  - `LibreOffice Calc` · `CSV` · `Character Set` · `Fixed Width`
+- **[External data links and refresh](./calc-external-links/SKILL.md)**
+  - Import linked ranges, set refresh timing and repair a moved source.
+  - `LibreOffice Calc` · `External Links` · `Refresh` · `Web Query`
+- **[Paste Special and arithmetic updates](./calc-paste-special/SKILL.md)**
+  - Transfer values or formats, transpose ranges and combine numbers in place.
+  - `LibreOffice Calc` · `Paste Special` · `Transpose` · `Skip Empty Cells`
+- **[Custom number formats and elapsed time](./calc-number-formats/SKILL.md)**
+  - Display padding, signs and durations without changing stored values.
+  - `LibreOffice Calc` · `Number Formats` · `Format Code` · `Elapsed Time`
+- **[Multi-key sorting and natural order](./calc-sort/SKILL.md)**
+  - Keep records together while sorting by several fields or embedded digits.
+  - `LibreOffice Calc` · `Sort` · `Sort Keys` · `Natural Sort`
+- **[Duplicate detection and unique extracts](./calc-duplicates/SKILL.md)**
+  - Control which fields define a duplicate and preserve a source range.
+  - `LibreOffice Calc` · `Duplicates` · `Unique Rows` · `Standard Filter`
+- **[Database ranges and saved operations](./calc-database-ranges/SKILL.md)**
+  - Define a record block with headers and reapply its sort and filter settings.
+  - `LibreOffice Calc` · `Database Ranges` · `Define Range` · `Refresh Range`
+- **[AutoFilter lists and visible rows](./calc-autofilter/SKILL.md)**
+  - Combine column selections and calculate a visible subtotal.
+  - `LibreOffice Calc` · `AutoFilter` · `Visible Rows` · `SUBTOTAL`
+- **[Standard Filter and pattern tests](./calc-standard-filter/SKILL.md)**
+  - Combine comparisons, exact text patterns and copy destinations.
+  - `LibreOffice Calc` · `Standard Filter` · `Regular Expressions` · `Criteria`
+- **[Advanced Filter criteria grids](./calc-advanced-filter/SKILL.md)**
+  - Express grouped AND and OR tests in a separate cell range.
+  - `LibreOffice Calc` · `Advanced Filter` · `Criteria Range` · `AND and OR`
+- **[Validity criteria and error actions](./calc-validity/SKILL.md)**
+  - Restrict typed input, show choices and locate existing violations.
+  - `LibreOffice Calc` · `Validity` · `Selection List` · `Invalid Data`
+- **[Dependent drop-downs with INDIRECT](./calc-dependent-lists/SKILL.md)**
+  - Resolve a parent selection into a named source range for each row.
+  - `LibreOffice Calc` · `Dependent Lists` · `Named Ranges` · `INDIRECT`
+- **[Conditional styles and visual scales](./calc-conditional-format/SKILL.md)**
+  - Order style rules and set thresholds for bars, color scales and icons.
+  - `LibreOffice Calc` · `Conditional Formatting` · `Data Bar` · `Color Scale`
+- **[Formula-based conditional formatting](./calc-formula-rules/SKILL.md)**
+  - Anchor the test column while formatting entire matching rows.
+  - `LibreOffice Calc` · `Formula is` · `Mixed References` · `COUNTIF`
+- **[Frozen headers and split panes](./calc-freeze-split/SKILL.md)**
+  - Keep headings visible or scroll distant regions independently.
+  - `LibreOffice Calc` · `Freeze Rows and Columns` · `Split Window` · `Panes`
+- **[Editable cells and sheet protection](./calc-sheet-protection/SKILL.md)**
+  - Separate cell locks, hidden formulas and workbook structure protection.
+  - `LibreOffice Calc` · `Cell Protection` · `Protect Sheet` · `Spreadsheet Structure`
+- **[Print ranges and Page Break preview](./calc-print-ranges/SKILL.md)**
+  - Define printable blocks, repeat headings and move page boundaries.
+  - `LibreOffice Calc` · `Print Ranges` · `Page Break Preview` · `Repeated Rows`
+
+## Analysis
+
+- **[Function Wizard and nested arguments](./calc-function-wizard/SKILL.md)**
+  - Build expressions with range pickers and inspect intermediate results.
+  - `LibreOffice Calc` · `Function Wizard` · `Nested Functions` · `Arguments`
+- **[Named ranges, expressions and scope](./calc-named-ranges/SKILL.md)**
+  - Define reusable references and control how copied formulas resolve them.
+  - `LibreOffice Calc` · `Named Ranges` · `Scope` · `Absolute References`
+- **[Array results and matrix entry](./calc-array-formulas/SKILL.md)**
+  - Enter multi-cell formulas, size FILTER results and edit a matrix as a unit.
+  - `LibreOffice Calc` · `Array Formulas` · `Matrix Entry` · `FILTER`
+- **[XLOOKUP match and search modes](./calc-xlookup/SKILL.md)**
+  - Select parallel arrays, handle missing keys and search from the last row.
+  - `LibreOffice Calc` · `XLOOKUP` · `Match Mode` · `Search Mode`
+- **[SUMIFS criteria and interval boundaries](./calc-sumifs/SKILL.md)**
+  - Combine tests over aligned ranges and build dynamic comparison strings.
+  - `LibreOffice Calc` · `SUMIFS` · `Criteria` · `Date Range`
+- **[REGEX extraction and replacement](./calc-regex/SKILL.md)**
+  - Use ICU patterns explicitly and distinguish criteria search settings.
+  - `LibreOffice Calc` · `REGEX` · `Regular Expressions` · `Wildcards`
+- **[Detective arrows and recalculation](./calc-audit/SKILL.md)**
+  - Follow formula dependencies and distinguish a normal refresh from a full one.
+  - `LibreOffice Calc` · `Detective` · `Trace Precedents` · `Recalculate Hard`
+- **[Subtotals and nested outlines](./calc-subtotals/SKILL.md)**
+  - Insert grouped summary formulas and collapse detail rows.
+  - `LibreOffice Calc` · `Subtotals` · `Group By` · `Outline`
+- **[Consolidate by position or labels](./calc-consolidate/SKILL.md)**
+  - Aggregate several ranges into a new block and optionally retain links.
+  - `LibreOffice Calc` · `Consolidate` · `Row Labels` · `Source Links`
+- **[Pivot Table layout and aggregation](./calc-pivot-layout/SKILL.md)**
+  - Place fields on axes, choose measures and control output placement.
+  - `LibreOffice Calc` · `Pivot Table` · `DataPilot` · `Data Fields`
+- **[Pivot grouping, percentages and refresh](./calc-pivot-grouping/SKILL.md)**
+  - Group dates and numbers, change the value basis and refresh source records.
+  - `LibreOffice Calc` · `Pivot Table` · `Grouping` · `Drill-down`
+- **[Pivot charts and field buttons](./calc-pivot-chart/SKILL.md)**
+  - Link a chart to a pivot table and filter its displayed series.
+  - `LibreOffice Calc` · `Pivot Chart` · `Pivot Table` · `Field Buttons`
+- **[Goal Seek with one variable](./calc-goal-seek/SKILL.md)**
+  - Solve backward from a desired result to one input cell.
+  - `LibreOffice Calc` · `Goal Seek` · `Target Value` · `Variable Cell`
+- **[Solver objectives and constraints](./calc-solver/SKILL.md)**
+  - Optimize several variables subject to bounds, integrality or binary choices.
+  - `LibreOffice Calc` · `Solver` · `Constraints` · `Optimization`
+- **[Scenarios and input snapshots](./calc-scenarios/SKILL.md)**
+  - Store alternate values for the same cells and switch between them.
+  - `LibreOffice Calc` · `Scenarios` · `Copy Back` · `Navigator`
+- **[Multiple Operations and sensitivity grids](./calc-multiple-operations/SKILL.md)**
+  - Substitute row and column inputs into a formula without duplicating the model.
+  - `LibreOffice Calc` · `Multiple Operations` · `Data Table` · `Sensitivity Analysis`
+- **[Chart series, XY axes and scaling](./calc-chart-series/SKILL.md)**
+  - Map separate X and Y values and set numeric axis bounds.
+  - `LibreOffice Calc` · `Chart Wizard` · `XY Scatter` · `Axis Scale`
+- **[Sparkline groups and axis scales](./calc-sparklines/SKILL.md)**
+  - Plot in-cell trends and compare rows using a common scale.
+  - `LibreOffice Calc` · `Sparklines` · `Markers` · `Axis Scale`
+- **[Regression inputs and diagnostics](./calc-regression/SKILL.md)**
+  - Set explanatory ranges, response values and residual output.
+  - `LibreOffice Calc` · `Regression` · `Residuals` · `Statistics`
+
+## Impress
+
+- **[Master slides and inherited objects](./impress-master-slides/SKILL.md)**
+  - Edit shared backgrounds, text styles and graphics across selected slides.
+  - `LibreOffice Impress` · `Master Slides` · `Background` · `Master Objects`
+- **[Layouts, placeholders and footer fields](./impress-layouts/SKILL.md)**
+  - Choose content slots and control when master fields appear.
+  - `LibreOffice Impress` · `Slide Layout` · `Placeholders` · `Footer`
+- **[Fontwork shape and character spacing](./impress-fontwork/SKILL.md)**
+  - Edit live display text, alter its envelope and convert it to outlines.
+  - `LibreOffice Impress` · `Fontwork` · `Shape` · `Character Spacing`
+- **[Gallery themes and reusable graphics](./impress-gallery/SKILL.md)**
+  - Store custom graphics, place copies and replace existing objects.
+  - `LibreOffice Impress` · `Gallery` · `Themes` · `Graphics`
+- **[Photo Album layout and image links](./impress-photo-album/SKILL.md)**
+  - Insert ordered image slides with aspect ratio and storage controls.
+  - `LibreOffice Impress` · `Photo Album` · `Aspect Ratio` · `Link Images`
+- **[Linked and embedded media](./impress-media/SKILL.md)**
+  - Control playback and account for file dependencies when moving a presentation.
+  - `LibreOffice Impress` · `Audio` · `Video` · `Media Player`
+- **[Slide transitions and automatic advance](./impress-transitions/SKILL.md)**
+  - Separate visual transition duration from time spent on each slide.
+  - `LibreOffice Impress` · `Slide Transition` · `Duration` · `Automatic Advance`
+- **[Custom animation order and timing](./impress-animation/SKILL.md)**
+  - Sequence entrance, emphasis and exit effects with click and delay controls.
+  - `LibreOffice Impress` · `Custom Animation` · `Effect Options` · `Delay`
+- **[Motion paths and Morph alternatives](./impress-motion-paths/SKILL.md)**
+  - Move objects along editable paths and distinguish motion from shape interpolation.
+  - `LibreOffice Impress` · `Motion Paths` · `Morph` · `Animation`
+- **[Interaction actions and named targets](./impress-interaction/SKILL.md)**
+  - Assign slide jumps, document links or exit actions to objects.
+  - `LibreOffice Impress` · `Interaction` · `Slide Show` · `Click Action`
+- **[Custom shows and hidden slides](./impress-custom-show/SKILL.md)**
+  - Reuse one presentation with alternative orders and subsets.
+  - `LibreOffice Impress` · `Custom Slide Show` · `Slide Sorter` · `Hide Slide`
+- **[Presenter Console and display routing](./impress-presenter/SKILL.md)**
+  - Separate audience output from notes, timing and slide previews.
+  - `LibreOffice Impress` · `Presenter Console` · `Notes` · `Displays`
+- **[Rehearsed timings and repeat playback](./impress-rehearsal/SKILL.md)**
+  - Record per-slide intervals and configure automatic replay.
+  - `LibreOffice Impress` · `Rehearse Timings` · `Loop` · `Slide Show`
+- **[Notes pages and PDF handouts](./impress-notes-pdf/SKILL.md)**
+  - Export speaker notes or print multiple slides per PDF page.
+  - `LibreOffice Impress` · `Notes Pages` · `Handouts` · `PDF`
+
+## Draw
+
+- **[Layers, visibility and printing](./draw-layers/SKILL.md)**
+  - Separate object editing, display and print access from stacking order.
+  - `LibreOffice Draw` · `Layers` · `Lock` · `Printable`
+- **[Master pages and background objects](./draw-master-pages/SKILL.md)**
+  - Share recurring graphics across pages while keeping foregrounds editable.
+  - `LibreOffice Draw` · `Master Page` · `Background` · `Page Objects`
+- **[Snap guides, points and grid](./draw-snap-guides/SKILL.md)**
+  - Position precise guides and control which targets attract moving objects.
+  - `LibreOffice Draw` · `Snap Guides` · `Grid` · `Rulers`
+- **[Alignment and equal spacing](./draw-align-distribute/SKILL.md)**
+  - Distinguish common edges, evenly spaced centers and uniform gaps.
+  - `LibreOffice Draw` · `Align Objects` · `Distribute Selection` · `Spacing`
+- **[Position, resize anchors and rotation](./draw-position-rotation/SKILL.md)**
+  - Set exact object coordinates and move the pivot for angled transforms.
+  - `LibreOffice Draw` · `Position and Size` · `Rotation` · `Pivot`
+- **[Connector routing and endpoint attachment](./draw-connectors/SKILL.md)**
+  - Attach lines to movable shapes and adjust orthogonal routing.
+  - `LibreOffice Draw` · `Connectors` · `Gluepoints` · `Routing`
+- **[Custom gluepoints and exit directions](./draw-gluepoints/SKILL.md)**
+  - Set connector ports and decide how they move on resize.
+  - `LibreOffice Draw` · `Gluepoints` · `Exit Direction` · `Relative Position`
+- **[Boolean Merge, Subtract and Intersect](./draw-boolean-shapes/SKILL.md)**
+  - Construct a single shape from overlapping areas and stacking order.
+  - `LibreOffice Draw` · `Merge` · `Subtract` · `Intersect`
+- **[Groups, Combine and Split](./draw-combine-split/SKILL.md)**
+  - Choose between editable groups and compound shapes with holes.
+  - `LibreOffice Draw` · `Group` · `Combine` · `Split`
+- **[Bézier points and tangent handles](./draw-bezier/SKILL.md)**
+  - Convert primitives to curves and edit individual segments.
+  - `LibreOffice Draw` · `Bézier` · `Edit Points` · `Handles`
+- **[Cross-fading and incremental duplicates](./draw-cross-fading/SKILL.md)**
+  - Interpolate two shapes or repeat one with incremental transformations.
+  - `LibreOffice Draw` · `Cross-fading` · `Duplicate` · `Increments`
+- **[Gradient fills and transparency](./draw-gradients/SKILL.md)**
+  - Change gradient geometry and fade opacity separately from color.
+  - `LibreOffice Draw` · `Area` · `Gradient` · `Transparency`
+- **[Bitmap color reduction and vectorization](./draw-vectorize/SKILL.md)**
+  - Control polygon detail and remove unwanted color regions.
+  - `LibreOffice Draw` · `Color Replacer` · `To Polygon` · `Vectorization`
+- **[Dimension lines and measurement labels](./draw-dimensions/SKILL.md)**
+  - Control measured spans, extension lines, units and arrow appearance.
+  - `LibreOffice Draw` · `Dimension Lines` · `Units` · `Precision`
+
+## Delivery
+
+- **[PDF import and text consolidation in Draw](./draw-pdf-edit/SKILL.md)**
+  - Edit imported page objects, join fragmented lines and preserve an ODG source.
+  - `LibreOffice Draw` · `PDF` · `Consolidate Text` · `ODG`
+- **[Draw comments and visible PDF markup](./draw-pdf-annotation/SKILL.md)**
+  - Separate review comments in a drawing from annotations printed on the page.
+  - `LibreOffice Draw` · `Comments` · `PDF Annotations` · `Callouts`
+- **[Form controls and fillable PDF export](./draw-pdf-forms/SKILL.md)**
+  - Configure interactive fields in Draw and retain them on export.
+  - `LibreOffice Draw` · `Form Controls` · `Design Mode` · `PDF Forms`
+- **[PDF page ranges, images and outlines](./pdf-export/SKILL.md)**
+  - Choose pages, compress images and preserve document navigation.
+  - `LibreOffice PDF` · `Export as PDF` · `Image Compression` · `Bookmarks`
+- **[Hybrid PDF and embedded ODF source](./pdf-hybrid/SKILL.md)**
+  - Publish a readable PDF that reopens with native document structure.
+  - `LibreOffice PDF` · `Hybrid PDF` · `Embedded ODF` · `Editable PDF`
+- **[PDF/A, tagged PDF and PDF/UA](./pdf-standards/SKILL.md)**
+  - Choose archival conformance and export accessible document structure.
+  - `LibreOffice PDF` · `PDF/A` · `Tagged PDF` · `PDF/UA`
+- **[Redaction marks and final PDF output](./pdf-redaction/SKILL.md)**
+  - Mark text or areas, distinguish previews and finalize pixel-based removal.
+  - `LibreOffice PDF` · `Redact` · `Auto-Redact` · `PDF`
+- **[Open passwords, read-only mode and PDF permissions](./passwords/SKILL.md)**
+  - Distinguish encrypted documents from editing preferences and PDF restrictions.
+  - `LibreOffice` · `Encryption` · `Read-only` · `PDF Permissions`
+- **[Digital signatures for documents and PDFs](./digital-signatures/SKILL.md)**
+  - Sign a saved document, an exported PDF or an existing PDF file.
+  - `LibreOffice` · `Digital Signatures` · `Certificate` · `Sign Existing PDF`
+- **[Versions, backups and AutoRecovery](./versions-recovery/SKILL.md)**
+  - Distinguish internal snapshots, the previous save and crash recovery data.
+  - `LibreOffice` · `Versions` · `Backup` · `AutoRecovery`

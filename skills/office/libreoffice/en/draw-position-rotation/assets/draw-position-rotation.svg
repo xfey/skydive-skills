@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="222" viewBox="0 0 960 222" xml:lang="en" role="img" aria-labelledby="title desc">
+<title id="title">Position, resize anchors and rotation</title><desc id="desc">Position — X · Y · Size — Fixed base · Rotation — Pivot + angle</desc>
+<rect width="960" height="222" rx="20" fill="#0c1422"/>
+<g transform="translate(16 16)" font-family="Liberation Sans, Arial, Noto Sans CJK SC, sans-serif" text-anchor="middle">
+<rect x="0" y="0" width="300" height="190" rx="14" fill="#18283c" stroke="#344960"/>
+<text x="150" y="36" font-weight="700" font-size="22" fill="#79caff">Position</text>
+<g transform="translate(70 59)" color="#79caff" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6">
+<path d="M80 3V67M24 35H136" fill="none" stroke="currentColor"/><circle cx="80" cy="35" r="6" fill="currentColor"/>
+</g>
+<text x="150" y="167" font-size="21" fill="#f1f6ff">X · Y</text>
+</g>
+<g transform="translate(330 16)" font-family="Liberation Sans, Arial, Noto Sans CJK SC, sans-serif" text-anchor="middle">
+<rect x="0" y="0" width="300" height="190" rx="14" fill="#18283c" stroke="#344960"/>
+<text x="150" y="36" font-weight="700" font-size="22" fill="#73e4c4">Size</text>
+<g transform="translate(70 59)" color="#73e4c4" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6">
+<rect x="31" y="7" width="98" height="56" rx="3" fill="none" stroke="currentColor"/><rect x="26" y="3" width="9" height="9" rx="3" fill="currentColor" stroke="currentColor"/><rect x="124" y="58" width="9" height="9" rx="3" fill="currentColor" stroke="currentColor"/><path d="M48 17L113 53" fill="none" stroke="currentColor"/>
+</g>
+<text x="150" y="167" font-size="21" fill="#f1f6ff">Fixed base</text>
+</g>
+<g transform="translate(644 16)" font-family="Liberation Sans, Arial, Noto Sans CJK SC, sans-serif" text-anchor="middle">
+<rect x="0" y="0" width="300" height="190" rx="14" fill="#18283c" stroke="#344960"/>
+<text x="150" y="36" font-weight="700" font-size="22" fill="#ffc486">Rotation</text>
+<g transform="translate(70 59)" color="#ffc486" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6">
+<path d="M42 54L86 9L113 36L69 63ZM92 57Q124 49 119 14L107 24M119 14L130 23" fill="none" stroke="currentColor"/><circle cx="42" cy="54" r="5" fill="currentColor"/>
+</g>
+<text x="150" y="167" font-size="21" fill="#f1f6ff">Pivot + angle</text>
+</g>
+</svg>

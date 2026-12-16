@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="222" viewBox="0 0 960 222" xml:lang="zh-CN" role="img" aria-labelledby="title desc">
+<title id="title">尺寸标注线与测量标签</title><desc id="desc">端点 — 测量跨度 · 偏移 — 辅助线距离 · 标签 — 单位与精度</desc>
+<rect width="960" height="222" rx="20" fill="#0c1422"/>
+<g transform="translate(16 16)" font-family="Liberation Sans, Arial, Noto Sans CJK SC, sans-serif" text-anchor="middle">
+<rect x="0" y="0" width="300" height="190" rx="14" fill="#18283c" stroke="#344960"/>
+<text x="150" y="36" font-weight="700" font-size="22" fill="#79caff">端点</text>
+<g transform="translate(70 59)" color="#79caff" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6">
+<path d="M23 34H137M23 21V47M137 21V47" fill="none" stroke="currentColor"/><circle cx="23" cy="34" r="4" fill="currentColor"/><circle cx="137" cy="34" r="4" fill="currentColor"/>
+</g>
+<text x="150" y="167" font-size="21" fill="#f1f6ff">测量跨度</text>
+</g>
+<g transform="translate(330 16)" font-family="Liberation Sans, Arial, Noto Sans CJK SC, sans-serif" text-anchor="middle">
+<rect x="0" y="0" width="300" height="190" rx="14" fill="#18283c" stroke="#344960"/>
+<text x="150" y="36" font-weight="700" font-size="22" fill="#73e4c4">偏移</text>
+<g transform="translate(70 59)" color="#73e4c4" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6">
+<path d="M31 7V60H129V7M31 19H129M43 9L31 19L43 29M117 9L129 19L117 29" fill="none" stroke="currentColor"/>
+</g>
+<text x="150" y="167" font-size="21" fill="#f1f6ff">辅助线距离</text>
+</g>
+<g transform="translate(644 16)" font-family="Liberation Sans, Arial, Noto Sans CJK SC, sans-serif" text-anchor="middle">
+<rect x="0" y="0" width="300" height="190" rx="14" fill="#18283c" stroke="#344960"/>
+<text x="150" y="36" font-weight="700" font-size="22" fill="#ffc486">标签</text>
+<g transform="translate(70 59)" color="#ffc486" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6">
+<path d="M23 12V58M137 12V58M23 35H56M104 35H137M35 25L23 35L35 45M125 25L137 35L125 45" fill="none" stroke="currentColor"/><rect x="62" y="24" width="36" height="22" rx="3" fill="#304b66" stroke="currentColor"/>
+</g>
+<text x="150" y="167" font-size="21" fill="#f1f6ff">单位与精度</text>
+</g>
+</svg>

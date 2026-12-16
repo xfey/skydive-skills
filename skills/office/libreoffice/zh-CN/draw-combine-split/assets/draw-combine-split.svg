@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="222" viewBox="0 0 960 222" xml:lang="zh-CN" role="img" aria-labelledby="title desc">
+<title id="title">组合、联合与分离</title><desc id="desc">组合 — 保留样式 · 联合 — 重叠处镂空 · 分离 — 独立路径</desc>
+<rect width="960" height="222" rx="20" fill="#0c1422"/>
+<g transform="translate(16 16)" font-family="Liberation Sans, Arial, Noto Sans CJK SC, sans-serif" text-anchor="middle">
+<rect x="0" y="0" width="300" height="190" rx="14" fill="#18283c" stroke="#344960"/>
+<text x="150" y="36" font-weight="700" font-size="22" fill="#79caff">组合</text>
+<g transform="translate(70 59)" color="#79caff" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6">
+<circle cx="62" cy="35" r="26" fill="#304b66"/><circle cx="98" cy="35" r="26" fill="#18283c"/><rect x="28" y="3" width="104" height="64" rx="3" fill="none" stroke="currentColor"/>
+</g>
+<text x="150" y="167" font-size="21" fill="#f1f6ff">保留样式</text>
+</g>
+<g transform="translate(330 16)" font-family="Liberation Sans, Arial, Noto Sans CJK SC, sans-serif" text-anchor="middle">
+<rect x="0" y="0" width="300" height="190" rx="14" fill="#18283c" stroke="#344960"/>
+<text x="150" y="36" font-weight="700" font-size="22" fill="#73e4c4">联合</text>
+<g transform="translate(70 59)" color="#73e4c4" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6">
+<circle cx="62" cy="35" r="26" fill="currentColor"/><circle cx="98" cy="35" r="26" fill="currentColor"/><path d="M80 15.8A26 26 0 0 1 80 54.2A26 26 0 0 1 80 15.8Z" fill="#18283c" stroke="currentColor"/>
+</g>
+<text x="150" y="167" font-size="21" fill="#f1f6ff">重叠处镂空</text>
+</g>
+<g transform="translate(644 16)" font-family="Liberation Sans, Arial, Noto Sans CJK SC, sans-serif" text-anchor="middle">
+<rect x="0" y="0" width="300" height="190" rx="14" fill="#18283c" stroke="#344960"/>
+<text x="150" y="36" font-weight="700" font-size="22" fill="#ffc486">分离</text>
+<g transform="translate(70 59)" color="#ffc486" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6">
+<circle cx="45" cy="35" r="25" fill="#304b66"/><circle cx="115" cy="35" r="25" fill="#304b66"/>
+</g>
+<text x="150" y="167" font-size="21" fill="#f1f6ff">独立路径</text>
+</g>
+</svg>

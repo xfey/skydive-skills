@@ -1,0 +1,216 @@
+{
+  "id": "libreoffice",
+  "name": "LibreOffice",
+  "shortName": "LibreOffice",
+  "category": "office",
+  "aliases": [
+    "LibreOffice Writer",
+    "LibreOffice Calc",
+    "LibreOffice Impress",
+    "LibreOffice Draw",
+    "Writer",
+    "Calc",
+    "Impress",
+    "Draw",
+    "LibreOffice 办公套件",
+    "LibreOffice 文字处理",
+    "LibreOffice 电子表格",
+    "LibreOffice 演示文稿",
+    "LibreOffice 绘图"
+  ],
+  "description": {
+    "en": "Structure documents in Writer, analyze data in Calc, present with Impress and edit drawings and PDFs in Draw.",
+    "zh-CN": "使用 Writer 编排文档、Calc 分析数据、Impress 制作演示文稿，并用 Draw 绘图及编辑 PDF。"
+  },
+  "website": "https://www.libreoffice.org/",
+  "os": [
+    "macos",
+    "windows",
+    "linux"
+  ],
+  "brandColor": "#18A303",
+  "icon": "icon.svg",
+  "sections": [
+    {
+      "id": "workspace",
+      "title": {
+        "en": "Workspace",
+        "zh-CN": "工作区"
+      },
+      "skills": [
+        "ui-layout",
+        "sidebar",
+        "writer-style-inspector",
+        "keyboard",
+        "templates",
+        "extensions",
+        "macro-security",
+        "macro-organizer"
+      ]
+    },
+    {
+      "id": "writer-layout",
+      "title": {
+        "en": "Writer Layout",
+        "zh-CN": "文字排版"
+      },
+      "skills": [
+        "writer-text-styles",
+        "writer-style-import",
+        "writer-page-styles",
+        "writer-page-numbers",
+        "writer-pagination",
+        "writer-list-styles",
+        "writer-frame-styles",
+        "writer-anchor-wrap",
+        "writer-sections",
+        "writer-autotext",
+        "writer-regex",
+        "writer-table-formulas",
+        "writer-table-flow"
+      ]
+    },
+    {
+      "id": "writer-references",
+      "title": {
+        "en": "References",
+        "zh-CN": "引用审阅"
+      },
+      "skills": [
+        "writer-navigator",
+        "writer-master-documents",
+        "writer-heading-numbering",
+        "writer-contents",
+        "writer-index",
+        "writer-captions",
+        "writer-cross-references",
+        "writer-fields",
+        "writer-notes",
+        "writer-bibliography",
+        "writer-content-controls",
+        "writer-track-changes",
+        "writer-compare-merge",
+        "writer-mail-merge"
+      ]
+    },
+    {
+      "id": "calc-data",
+      "title": {
+        "en": "Calc Data",
+        "zh-CN": "表格数据"
+      },
+      "skills": [
+        "calc-csv-import",
+        "calc-external-links",
+        "calc-paste-special",
+        "calc-number-formats",
+        "calc-sort",
+        "calc-duplicates",
+        "calc-database-ranges",
+        "calc-autofilter",
+        "calc-standard-filter",
+        "calc-advanced-filter",
+        "calc-validity",
+        "calc-dependent-lists",
+        "calc-conditional-format",
+        "calc-formula-rules",
+        "calc-freeze-split",
+        "calc-sheet-protection",
+        "calc-print-ranges"
+      ]
+    },
+    {
+      "id": "calc-analysis",
+      "title": {
+        "en": "Analysis",
+        "zh-CN": "公式分析"
+      },
+      "skills": [
+        "calc-function-wizard",
+        "calc-named-ranges",
+        "calc-array-formulas",
+        "calc-xlookup",
+        "calc-sumifs",
+        "calc-regex",
+        "calc-audit",
+        "calc-subtotals",
+        "calc-consolidate",
+        "calc-pivot-layout",
+        "calc-pivot-grouping",
+        "calc-pivot-chart",
+        "calc-goal-seek",
+        "calc-solver",
+        "calc-scenarios",
+        "calc-multiple-operations",
+        "calc-chart-series",
+        "calc-sparklines",
+        "calc-regression"
+      ]
+    },
+    {
+      "id": "impress",
+      "title": {
+        "en": "Impress",
+        "zh-CN": "幻灯演示"
+      },
+      "skills": [
+        "impress-master-slides",
+        "impress-layouts",
+        "impress-fontwork",
+        "impress-gallery",
+        "impress-photo-album",
+        "impress-media",
+        "impress-transitions",
+        "impress-animation",
+        "impress-motion-paths",
+        "impress-interaction",
+        "impress-custom-show",
+        "impress-presenter",
+        "impress-rehearsal",
+        "impress-notes-pdf"
+      ]
+    },
+    {
+      "id": "draw",
+      "title": {
+        "en": "Draw",
+        "zh-CN": "绘图"
+      },
+      "skills": [
+        "draw-layers",
+        "draw-master-pages",
+        "draw-snap-guides",
+        "draw-align-distribute",
+        "draw-position-rotation",
+        "draw-connectors",
+        "draw-gluepoints",
+        "draw-boolean-shapes",
+        "draw-combine-split",
+        "draw-bezier",
+        "draw-cross-fading",
+        "draw-gradients",
+        "draw-vectorize",
+        "draw-dimensions"
+      ]
+    },
+    {
+      "id": "output",
+      "title": {
+        "en": "Delivery",
+        "zh-CN": "文件交付"
+      },
+      "skills": [
+        "draw-pdf-edit",
+        "draw-pdf-annotation",
+        "draw-pdf-forms",
+        "pdf-export",
+        "pdf-hybrid",
+        "pdf-standards",
+        "pdf-redaction",
+        "passwords",
+        "digital-signatures",
+        "versions-recovery"
+      ]
+    }
+  ]
+}

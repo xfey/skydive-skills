@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="222" viewBox="0 0 960 222" xml:lang="en" role="img" aria-labelledby="title desc">
+<title id="title">Bézier points and tangent handles</title><desc id="desc">Corner — Independent · Smooth — Collinear · Symmetric — Equal handles</desc>
+<rect width="960" height="222" rx="20" fill="#0c1422"/>
+<g transform="translate(16 16)" font-family="Liberation Sans, Arial, Noto Sans CJK SC, sans-serif" text-anchor="middle">
+<rect x="0" y="0" width="300" height="190" rx="14" fill="#18283c" stroke="#344960"/>
+<text x="150" y="36" font-weight="700" font-size="22" fill="#79caff">Corner</text>
+<g transform="translate(70 59)" color="#79caff" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6">
+<path d="M17 56 Q28 9 80 35 Q118 13 145 14" fill="none" stroke="#daedff"/><path d="M28 9 L80 35 L118 13" fill="none" stroke="currentColor"/><circle cx="28" cy="9" r="4" fill="currentColor"/><rect x="76" y="31" width="8" height="8" rx="3" fill="currentColor" stroke="currentColor"/><circle cx="118" cy="13" r="4" fill="currentColor"/>
+</g>
+<text x="150" y="167" font-size="21" fill="#f1f6ff">Independent</text>
+</g>
+<g transform="translate(330 16)" font-family="Liberation Sans, Arial, Noto Sans CJK SC, sans-serif" text-anchor="middle">
+<rect x="0" y="0" width="300" height="190" rx="14" fill="#18283c" stroke="#344960"/>
+<text x="150" y="36" font-weight="700" font-size="22" fill="#73e4c4">Smooth</text>
+<g transform="translate(70 59)" color="#73e4c4" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6">
+<path d="M17 56 Q28 9 80 35 Q106 48 145 14" fill="none" stroke="#daedff"/><path d="M28 9 L80 35 L106 48" fill="none" stroke="currentColor"/><circle cx="28" cy="9" r="4" fill="currentColor"/><rect x="76" y="31" width="8" height="8" rx="3" fill="currentColor" stroke="currentColor"/><circle cx="106" cy="48" r="4" fill="currentColor"/>
+</g>
+<text x="150" y="167" font-size="21" fill="#f1f6ff">Collinear</text>
+</g>
+<g transform="translate(644 16)" font-family="Liberation Sans, Arial, Noto Sans CJK SC, sans-serif" text-anchor="middle">
+<rect x="0" y="0" width="300" height="190" rx="14" fill="#18283c" stroke="#344960"/>
+<text x="150" y="36" font-weight="700" font-size="22" fill="#ffc486">Symmetric</text>
+<g transform="translate(70 59)" color="#ffc486" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6">
+<path d="M17 56 Q28 9 80 35 Q132 61 145 14" fill="none" stroke="#daedff"/><path d="M28 9 L80 35 L132 61" fill="none" stroke="currentColor"/><circle cx="28" cy="9" r="4" fill="currentColor"/><rect x="76" y="31" width="8" height="8" rx="3" fill="currentColor" stroke="currentColor"/><circle cx="132" cy="61" r="4" fill="currentColor"/>
+</g>
+<text x="150" y="167" font-size="21" fill="#f1f6ff">Equal handles</text>
+</g>
+</svg>

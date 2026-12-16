@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="222" viewBox="0 0 960 222" xml:lang="zh-CN" role="img" aria-labelledby="title desc">
+<title id="title">渐变填充与透明度</title><desc id="desc">线性 — 角度 · 径向 — 中心 X 与 Y · 透明度 — 0% → 100%</desc>
+<defs><linearGradient id="fade"><stop stop-color="#66dafa"/><stop offset="1" stop-color="#66dafa" stop-opacity="0"/></linearGradient><radialGradient id="radial"><stop stop-color="#aaffee"/><stop offset="1" stop-color="#275666"/></radialGradient></defs>
+<rect width="960" height="222" rx="20" fill="#0c1422"/>
+<g transform="translate(16 16)" font-family="Liberation Sans, Arial, Noto Sans CJK SC, sans-serif" text-anchor="middle">
+<rect x="0" y="0" width="300" height="190" rx="14" fill="#18283c" stroke="#344960"/>
+<text x="150" y="36" font-weight="700" font-size="22" fill="#79caff">线性</text>
+<g transform="translate(70 59)" color="#79caff" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6">
+<rect x="29" y="9" width="102" height="52" rx="3" fill="url(#fade)" stroke="currentColor"/>
+</g>
+<text x="150" y="167" font-size="21" fill="#f1f6ff">角度</text>
+</g>
+<g transform="translate(330 16)" font-family="Liberation Sans, Arial, Noto Sans CJK SC, sans-serif" text-anchor="middle">
+<rect x="0" y="0" width="300" height="190" rx="14" fill="#18283c" stroke="#344960"/>
+<text x="150" y="36" font-weight="700" font-size="22" fill="#73e4c4">径向</text>
+<g transform="translate(70 59)" color="#73e4c4" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6">
+<circle cx="80" cy="35" r="30" fill="url(#radial)"/>
+</g>
+<text x="150" y="167" font-size="21" fill="#f1f6ff">中心 X 与 Y</text>
+</g>
+<g transform="translate(644 16)" font-family="Liberation Sans, Arial, Noto Sans CJK SC, sans-serif" text-anchor="middle">
+<rect x="0" y="0" width="300" height="190" rx="14" fill="#18283c" stroke="#344960"/>
+<text x="150" y="36" font-weight="700" font-size="22" fill="#ffc486">透明度</text>
+<g transform="translate(70 59)" color="#ffc486" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6">
+<rect x="30" y="9" width="20" height="52" rx="1" fill="#304b66" stroke="none"/><rect x="50" y="9" width="20" height="52" rx="1" fill="#daedff" stroke="none"/><rect x="70" y="9" width="20" height="52" rx="1" fill="#304b66" stroke="none"/><rect x="90" y="9" width="20" height="52" rx="1" fill="#daedff" stroke="none"/><rect x="110" y="9" width="20" height="52" rx="1" fill="#304b66" stroke="none"/><rect x="30" y="9" width="100" height="52" rx="3" fill="url(#fade)" stroke="currentColor"/>
+</g>
+<text x="150" y="167" font-size="21" fill="#f1f6ff">0% → 100%</text>
+</g>
+</svg>

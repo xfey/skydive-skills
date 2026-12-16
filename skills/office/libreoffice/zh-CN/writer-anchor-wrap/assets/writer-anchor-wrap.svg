@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="222" viewBox="0 0 960 222" xml:lang="zh-CN" role="img" aria-labelledby="title desc">
+<title id="title">对象锚点与文字环绕</title><desc id="desc">行内 — 基线 · 浮动 — 锚点 · 环绕 — 轮廓与间距</desc>
+<rect width="960" height="222" rx="20" fill="#0c1422"/>
+<g transform="translate(16 16)" font-family="Liberation Sans, Arial, Noto Sans CJK SC, sans-serif" text-anchor="middle">
+<rect x="0" y="0" width="300" height="190" rx="14" fill="#18283c" stroke="#344960"/>
+<text x="150" y="36" font-weight="700" font-size="22" fill="#79caff">行内</text>
+<g transform="translate(70 59)" color="#79caff" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6">
+<path d="M19 48H141M24 24H54M103 24H136" fill="none" stroke="#daedff"/><rect x="64" y="12" width="30" height="36" rx="3" fill="#304b66" stroke="currentColor"/>
+</g>
+<text x="150" y="167" font-size="21" fill="#f1f6ff">基线</text>
+</g>
+<g transform="translate(330 16)" font-family="Liberation Sans, Arial, Noto Sans CJK SC, sans-serif" text-anchor="middle">
+<rect x="0" y="0" width="300" height="190" rx="14" fill="#18283c" stroke="#344960"/>
+<text x="150" y="36" font-weight="700" font-size="22" fill="#73e4c4">浮动</text>
+<g transform="translate(70 59)" color="#73e4c4" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6">
+<rect x="85" y="12" width="49" height="46" rx="3" fill="#304b66" stroke="currentColor"/><path d="M49 22V55M29 38Q49 71 69 38M39 32H59" fill="none" stroke="currentColor"/><circle cx="49" cy="15" r="7" fill="none"/>
+</g>
+<text x="150" y="167" font-size="21" fill="#f1f6ff">锚点</text>
+</g>
+<g transform="translate(644 16)" font-family="Liberation Sans, Arial, Noto Sans CJK SC, sans-serif" text-anchor="middle">
+<rect x="0" y="0" width="300" height="190" rx="14" fill="#18283c" stroke="#344960"/>
+<text x="150" y="36" font-weight="700" font-size="22" fill="#ffc486">环绕</text>
+<g transform="translate(70 59)" color="#ffc486" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6">
+<rect x="62" y="21" width="36" height="29" rx="3" fill="#304b66" stroke="currentColor"/><path d="M25 11H135M25 25H53M25 39H53M107 25H135M107 39H135M25 60H135" fill="none" stroke="currentColor"/>
+</g>
+<text x="150" y="167" font-size="21" fill="#f1f6ff">轮廓与间距</text>
+</g>
+</svg>

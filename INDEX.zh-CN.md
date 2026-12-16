@@ -2560,6 +2560,118 @@
 - **[按段落、项目符号组或表格行播放构件](./skills/office/keynote/zh-CN/text-table-builds/SKILL.md)** — 将一个文本框或表格拆成可单独计时的出现或消失步骤。
 - **[用 Apple ProRes 4444 导出透明背景影片](./skills/office/keynote/zh-CN/transparent-prores/SKILL.md)** — 为动画对象保留 Alpha 通道，便于叠加到其他视频画面上。
 
+### [LibreOffice](./skills/office/libreoffice/zh-CN/INDEX.md)
+
+- **[高级筛选条件区域](./skills/office/libreoffice/zh-CN/calc-advanced-filter/SKILL.md)** — 用独立单元格区域表达多组与、或条件。
+- **[数组结果与矩阵输入](./skills/office/libreoffice/zh-CN/calc-array-formulas/SKILL.md)** — 输入多单元格公式，为 FILTER 结果分配范围并整体编辑矩阵。
+- **[侦探追踪与重新计算](./skills/office/libreoffice/zh-CN/calc-audit/SKILL.md)** — 追踪公式依赖关系，区分常规重算和强制重算。
+- **[自动筛选与可见行](./skills/office/libreoffice/zh-CN/calc-autofilter/SKILL.md)** — 组合多列筛选条件，计算可见记录的汇总值。
+- **[图表系列、XY 轴与刻度](./skills/office/libreoffice/zh-CN/calc-chart-series/SKILL.md)** — 分别映射 X 与 Y 数值并指定数值轴边界。
+- **[条件样式与可视化色阶](./skills/office/libreoffice/zh-CN/calc-conditional-format/SKILL.md)** — 调整样式规则顺序，设置数据条、色阶和图标阈值。
+- **[按位置或标签合并计算](./skills/office/libreoffice/zh-CN/calc-consolidate/SKILL.md)** — 将多个区域汇总到新位置，可保留源数据链接。
+- **[CSV 编码与固定列宽导入](./skills/office/libreoffice/zh-CN/calc-csv-import/SKILL.md)** — 在 Calc 转换数据前设置字符编码、切分边界和列类型。
+- **[数据库区域与已保存操作](./skills/office/libreoffice/zh-CN/calc-database-ranges/SKILL.md)** — 定义带标题的记录区域，重新应用其排序和筛选设置。
+- **[用 INDIRECT 建立联动下拉列表](./skills/office/libreoffice/zh-CN/calc-dependent-lists/SKILL.md)** — 将上级选项解析成命名区域，为各行提供对应列表。
+- **[识别重复记录与提取唯一项](./skills/office/libreoffice/zh-CN/calc-duplicates/SKILL.md)** — 指定判断重复的字段，保留原始数据区域。
+- **[外部数据链接与刷新](./skills/office/libreoffice/zh-CN/calc-external-links/SKILL.md)** — 引入链接区域，设置刷新间隔，修复源文件路径。
+- **[基于公式的条件格式](./skills/office/libreoffice/zh-CN/calc-formula-rules/SKILL.md)** — 锁定判断列，让整行随条件改变样式。
+- **[冻结表头与拆分窗格](./skills/office/libreoffice/zh-CN/calc-freeze-split/SKILL.md)** — 固定行列标题或独立滚动相距较远的区域。
+- **[函数向导与嵌套参数](./skills/office/libreoffice/zh-CN/calc-function-wizard/SKILL.md)** — 用区域选择器组合表达式，查看中间结果。
+- **[单变量求解与目标值](./skills/office/libreoffice/zh-CN/calc-goal-seek/SKILL.md)** — 由期望的公式结果反推一个输入单元格。
+- **[多重计算与敏感性表](./skills/office/libreoffice/zh-CN/calc-multiple-operations/SKILL.md)** — 将行列候选值代入同一公式，无需复制计算模型。
+- **[命名区域、表达式与作用域](./skills/office/libreoffice/zh-CN/calc-named-ranges/SKILL.md)** — 定义可复用引用，控制复制公式后的解析方式。
+- **[自定义数值格式与累计时间](./skills/office/libreoffice/zh-CN/calc-number-formats/SKILL.md)** — 设置补零、正负号和累计时长，保留存储值。
+- **[选择性粘贴与批量运算](./skills/office/libreoffice/zh-CN/calc-paste-special/SKILL.md)** — 按需粘贴数值或格式，转置区域，原位合并数值。
+- **[数据透视图与字段按钮](./skills/office/libreoffice/zh-CN/calc-pivot-chart/SKILL.md)** — 让图表跟随数据透视表并筛选显示的系列。
+- **[透视表分组、百分比与更新](./skills/office/libreoffice/zh-CN/calc-pivot-grouping/SKILL.md)** — 对日期和数值分组，调整显示基准并更新记录。
+- **[数据透视表布局与汇总函数](./skills/office/libreoffice/zh-CN/calc-pivot-layout/SKILL.md)** — 布置行列字段，指定汇总方式与输出位置。
+- **[打印区域与分页预览](./skills/office/libreoffice/zh-CN/calc-print-ranges/SKILL.md)** — 定义要打印的区域，重复行列标题并移动分页边界。
+- **[REGEX 提取与替换](./skills/office/libreoffice/zh-CN/calc-regex/SKILL.md)** — 显式使用 ICU 模式，区分条件函数的搜索设置。
+- **[回归分析输入与诊断](./skills/office/libreoffice/zh-CN/calc-regression/SKILL.md)** — 设置解释变量、响应值与残差输出。
+- **[方案与输入值快照](./skills/office/libreoffice/zh-CN/calc-scenarios/SKILL.md)** — 为同一批单元格保存多组输入值并随时切换。
+- **[可编辑单元格与工作表保护](./skills/office/libreoffice/zh-CN/calc-sheet-protection/SKILL.md)** — 区分单元格锁定、隐藏公式和工作簿结构保护。
+- **[求解器目标与约束条件](./skills/office/libreoffice/zh-CN/calc-solver/SKILL.md)** — 在边界、整数或二元约束下优化多个变量。
+- **[多关键字排序与自然排序](./skills/office/libreoffice/zh-CN/calc-sort/SKILL.md)** — 按多个字段或内嵌数字排序，保持记录完整。
+- **[迷你图组与坐标轴范围](./skills/office/libreoffice/zh-CN/calc-sparklines/SKILL.md)** — 在单元格中绘制趋势，按统一刻度比较多行。
+- **[标准筛选与模式匹配](./skills/office/libreoffice/zh-CN/calc-standard-filter/SKILL.md)** — 组合比较条件、精确文字模式及结果复制位置。
+- **[分类汇总与嵌套分级显示](./skills/office/libreoffice/zh-CN/calc-subtotals/SKILL.md)** — 按组插入汇总公式，分级折叠明细行。
+- **[SUMIFS 多条件与区间边界](./skills/office/libreoffice/zh-CN/calc-sumifs/SKILL.md)** — 对齐多组范围并拼接随单元格变化的比较条件。
+- **[数据有效性与出错操作](./skills/office/libreoffice/zh-CN/calc-validity/SKILL.md)** — 限制键入值，提供选择列表并找出已有的无效数据。
+- **[XLOOKUP 匹配与搜索方式](./skills/office/libreoffice/zh-CN/calc-xlookup/SKILL.md)** — 选择对应数组，处理未匹配的键，支持从末行开始搜索。
+- **[文档与 PDF 数字签名](./skills/office/libreoffice/zh-CN/digital-signatures/SKILL.md)** — 签署已保存文档、导出的 PDF 或现有 PDF 文件。
+- **[对象对齐与等距分布](./skills/office/libreoffice/zh-CN/draw-align-distribute/SKILL.md)** — 区分边缘对齐、中心等距和间隙相等。
+- **[贝塞尔节点与切线手柄](./skills/office/libreoffice/zh-CN/draw-bezier/SKILL.md)** — 将基本形状转换为曲线，逐段调整路径。
+- **[形状的合并、剪除与相交](./skills/office/libreoffice/zh-CN/draw-boolean-shapes/SKILL.md)** — 根据重叠面积及叠放顺序构造单一形状。
+- **[组合、联合与分离](./skills/office/libreoffice/zh-CN/draw-combine-split/SKILL.md)** — 在可编辑组合与带孔的复合形状之间选择。
+- **[连接符布线与端点吸附](./skills/office/libreoffice/zh-CN/draw-connectors/SKILL.md)** — 让线条随形状移动，调整直角连接线路径。
+- **[交叉淡出淡入与渐变副本](./skills/office/libreoffice/zh-CN/draw-cross-fading/SKILL.md)** — 在两个形状之间插值，或按增量重复变换同一对象。
+- **[尺寸标注线与测量标签](./skills/office/libreoffice/zh-CN/draw-dimensions/SKILL.md)** — 控制测量跨度、辅助线、单位及箭头外观。
+- **[自定义粘结点与引出方向](./skills/office/libreoffice/zh-CN/draw-gluepoints/SKILL.md)** — 指定连接符的粘合点及其随形状缩放的方式。
+- **[渐变填充与透明度](./skills/office/libreoffice/zh-CN/draw-gradients/SKILL.md)** — 控制渐变几何形态，分别调整颜色与透明度。
+- **[图层的可见性与打印控制](./skills/office/libreoffice/zh-CN/draw-layers/SKILL.md)** — 分别控制对象编辑、显示与打印，区分图层和叠放顺序。
+- **[母版页面与背景对象](./skills/office/libreoffice/zh-CN/draw-master-pages/SKILL.md)** — 跨页共享重复图形，保留各页独立的前景内容。
+- **[Draw 批注与 PDF 页面标记](./skills/office/libreoffice/zh-CN/draw-pdf-annotation/SKILL.md)** — 区分绘图中的审阅批注与输出在页面上的可见标记。
+- **[在 Draw 导入 PDF 与合并文本](./skills/office/libreoffice/zh-CN/draw-pdf-edit/SKILL.md)** — 编辑导入的页面对象，合并零散文本并保留 ODG 源稿。
+- **[表单控件与可填写 PDF](./skills/office/libreoffice/zh-CN/draw-pdf-forms/SKILL.md)** — 在 Draw 中设置交互字段，在导出时保留填写功能。
+- **[位置、缩放基点与旋转中心](./skills/office/libreoffice/zh-CN/draw-position-rotation/SKILL.md)** — 精确设置对象坐标，移动旋转中心并指定角度。
+- **[参考线、吸附点与网格](./skills/office/libreoffice/zh-CN/draw-snap-guides/SKILL.md)** — 精确设置参考线位置，控制移动时的吸附目标。
+- **[位图减色与矢量化](./skills/office/libreoffice/zh-CN/draw-vectorize/SKILL.md)** — 控制转换后的多边形细节，清理多余色块。
+- **[扩展的安装范围与更新](./skills/office/libreoffice/zh-CN/extensions/SKILL.md)** — 管理 OXT 扩展包，区分个人、共享和内置扩展。
+- **[自定义动画顺序与计时](./skills/office/libreoffice/zh-CN/impress-animation/SKILL.md)** — 编排进入、强调和退出效果，调整点击触发与延迟。
+- **[自定义放映与隐藏幻灯片](./skills/office/libreoffice/zh-CN/impress-custom-show/SKILL.md)** — 在同一文稿中建立多种放映顺序与页面子集。
+- **[艺术字形状与字符间距](./skills/office/libreoffice/zh-CN/impress-fontwork/SKILL.md)** — 编辑艺术字原文，调整外形，按需转成轮廓。
+- **[图库主题与图形复用](./skills/office/libreoffice/zh-CN/impress-gallery/SKILL.md)** — 存放自定义图形，插入副本或替换已有对象。
+- **[互动动作与命名目标](./skills/office/libreoffice/zh-CN/impress-interaction/SKILL.md)** — 给对象指定跳页、打开文档或结束放映等操作。
+- **[版式、占位符与页脚字段](./skills/office/libreoffice/zh-CN/impress-layouts/SKILL.md)** — 选择内容占位布局，控制母版字段何时显示。
+- **[母版幻灯片与继承对象](./skills/office/libreoffice/zh-CN/impress-master-slides/SKILL.md)** — 在多张幻灯片中统一背景、文字样式和图形。
+- **[链接与嵌入音视频](./skills/office/libreoffice/zh-CN/impress-media/SKILL.md)** — 控制播放方式，识别演示文稿移动时依赖的外部文件。
+- **[动作路径与平滑变形替代方法](./skills/office/libreoffice/zh-CN/impress-motion-paths/SKILL.md)** — 沿可编辑路径移动对象，区分位置运动与形状插值。
+- **[备注页与 PDF 讲义](./skills/office/libreoffice/zh-CN/impress-notes-pdf/SKILL.md)** — 导出演讲备注，或将多张幻灯片排到一张 PDF 页面。
+- **[相册布局与图像链接](./skills/office/libreoffice/zh-CN/impress-photo-album/SKILL.md)** — 按顺序批量插入图像页，指定纵横比与保存方式。
+- **[演讲者控制台与显示器分配](./skills/office/libreoffice/zh-CN/impress-presenter/SKILL.md)** — 将观众画面与备注、计时及幻灯片预览分开。
+- **[排练计时与循环放映](./skills/office/libreoffice/zh-CN/impress-rehearsal/SKILL.md)** — 逐页记录停留时间，配置自动循环。
+- **[幻灯片过渡与自动换页](./skills/office/libreoffice/zh-CN/impress-transitions/SKILL.md)** — 分别控制过渡效果时长与页面停留时间。
+- **[快捷键与作用范围](./skills/office/libreoffice/zh-CN/keyboard/SKILL.md)** — 为命令或宏分配快捷键，处理模块内的覆盖关系。
+- **[Basic 程序库与 Python 脚本](./skills/office/libreoffice/zh-CN/macro-organizer/SKILL.md)** — 定位文档宏和用户宏，区分两种宏管理界面。
+- **[宏安全性与可信位置](./skills/office/libreoffice/zh-CN/macro-security/SKILL.md)** — 区分签名信任、目录信任和打开文档时的提示。
+- **[打开密码、只读模式与 PDF 权限](./skills/office/libreoffice/zh-CN/passwords/SKILL.md)** — 区分文档加密、只读偏好及 PDF 权限限制。
+- **[PDF 页码范围、图像与大纲](./skills/office/libreoffice/zh-CN/pdf-export/SKILL.md)** — 指定输出页，压缩图像并保留文档导航。
+- **[混合 PDF 与内嵌 ODF 源文件](./skills/office/libreoffice/zh-CN/pdf-hybrid/SKILL.md)** — 生成可阅读的 PDF，在 LibreOffice 中重新打开原生文档结构。
+- **[遮盖保密内容与最终 PDF 输出](./skills/office/libreoffice/zh-CN/pdf-redaction/SKILL.md)** — 标记文字或区域，区分预览与最终像素化遮盖。
+- **[PDF/A、加标签的 PDF 与 PDF/UA](./skills/office/libreoffice/zh-CN/pdf-standards/SKILL.md)** — 选择归档规范并导出无障碍文档结构。
+- **[侧边栏面板与停靠](./skills/office/libreoffice/zh-CN/sidebar/SKILL.md)** — 控制面板的可见性，按选中对象调出对应设置。
+- **[模板管理与默认模板](./skills/office/libreoffice/zh-CN/templates/SKILL.md)** — 将文档保存为模板，设置模块默认值并编辑模板本身。
+- **[工具栏布局与命令搜索](./skills/office/libreoffice/zh-CN/ui-layout/SKILL.md)** — 按模块切换菜单和选项卡布局，按名称查找命令。
+- **[版本、备份与自动恢复](./skills/office/libreoffice/zh-CN/versions-recovery/SKILL.md)** — 区分文件内历史版本、上次保存的副本与崩溃恢复数据。
+- **[对象锚点与文字环绕](./skills/office/libreoffice/zh-CN/writer-anchor-wrap/SKILL.md)** — 指定图像跟随的位置及周围文字避让方式。
+- **[自动图文集与缩写展开](./skills/office/libreoffice/zh-CN/writer-autotext/SKILL.md)** — 保存带字段的富文本片段，或用缩写插入纯文本。
+- **[文献引用与参考文献记录](./skills/office/libreoffice/zh-CN/writer-bibliography/SKILL.md)** — 选择引用来源，按已引用条目生成参考文献表。
+- **[题注序列与图表引用](./skills/office/libreoffice/zh-CN/writer-captions/SKILL.md)** — 分别维护图与表的计数序列，复用自动生成的编号。
+- **[比较文档与合并文档](./skills/office/libreoffice/zh-CN/writer-compare-merge/SKILL.md)** — 找回未追踪的差异，或汇集同源副本中的修订。
+- **[内容控件与列表属性](./skills/office/libreoffice/zh-CN/writer-content-controls/SKILL.md)** — 定义可编辑占位符、固定选项和允许自填的列表。
+- **[目录来源与条目结构](./skills/office/libreoffice/zh-CN/writer-contents/SKILL.md)** — 指定目录深度，排列条目元素并重新生成页码。
+- **[交叉引用目标与字段结果](./skills/office/libreoffice/zh-CN/writer-cross-references/SKILL.md)** — 指向标题、书签或命名文字，选择显示文字、编号或页码。
+- **[固定字段与动态字段](./skills/office/libreoffice/zh-CN/writer-fields/SKILL.md)** — 插入日期与文档属性，切换字段名称与结果显示。
+- **[框架样式与文字续排](./skills/office/libreoffice/zh-CN/writer-frame-styles/SKILL.md)** — 复用框架尺寸与边框，将溢出文字续排至下一框架。
+- **[多级标题与章节编号](./skills/office/libreoffice/zh-CN/writer-heading-numbering/SKILL.md)** — 将段落样式映射到大纲级别，组合上级编号。
+- **[字母顺序索引与条目关键字](./skills/office/libreoffice/zh-CN/writer-index/SKILL.md)** — 标记术语，建立子条目并生成带页码的排序索引。
+- **[列表样式与重新编号](./skills/office/libreoffice/zh-CN/writer-list-styles/SKILL.md)** — 单独设置嵌套列表的标记与编号起点。
+- **[邮件合并向导与地址字段匹配](./skills/office/libreoffice/zh-CN/writer-mail-merge/SKILL.md)** — 将数据列映射到地址字段，按记录生成文档。
+- **[主控文档与子文档链接](./skills/office/libreoffice/zh-CN/writer-master-documents/SKILL.md)** — 在 ODM 中组织 ODT 文件，更新总目录与统一样式。
+- **[导航器与大纲重排](./skills/office/libreoffice/zh-CN/writer-navigator/SKILL.md)** — 跳转至命名对象，选择是否连同下级内容移动标题。
+- **[脚注与尾注](./skills/office/libreoffice/zh-CN/writer-notes/SKILL.md)** — 分别控制注释的位置、编号与格式。
+- **[页眉页脚与页码重排](./skills/office/libreoffice/zh-CN/writer-page-numbers/SKILL.md)** — 控制页眉内容的共享范围，在指定样式的分页符处重排页码。
+- **[页面样式与纸张方向切换](./skills/office/libreoffice/zh-CN/writer-page-styles/SKILL.md)** — 单独设置横向页，指定分页后使用的版式。
+- **[段落分页与孤行控制](./skills/office/libreoffice/zh-CN/writer-pagination/SKILL.md)** — 让标题与下文同页，限制分页前后最少行数。
+- **[查找与替换中的正则表达式](./skills/office/libreoffice/zh-CN/writer-regex/SKILL.md)** — 区分手动换行、段落边界及替换时的捕获组。
+- **[区域、局部分栏与链接文字](./skills/office/libreoffice/zh-CN/writer-sections/SKILL.md)** — 局部设置分栏或保护，管理外部文字链接。
+- **[导入样式与同名冲突](./skills/office/libreoffice/zh-CN/writer-style-import/SKILL.md)** — 从模板或其他文档复制指定类别的样式。
+- **[样式检视器与格式覆盖](./skills/office/libreoffice/zh-CN/writer-style-inspector/SKILL.md)** — 在 Writer 中追溯属性来自继承样式还是直接格式。
+- **[跨页重复表头与断行](./skills/office/libreoffice/zh-CN/writer-table-flow/SKILL.md)** — 分别控制整表、表头和单行的跨页方式。
+- **[Writer 表格公式与单元格引用](./skills/office/libreoffice/zh-CN/writer-table-formulas/SKILL.md)** — 用尖括号引用单元格，在同一表格或不同表格间运算。
+- **[段落样式与字符样式](./skills/office/libreoffice/zh-CN/writer-text-styles/SKILL.md)** — 分别控制整段结构与局部强调，集中更新样式定义。
+- **[追踪修订与审阅筛选](./skills/office/libreoffice/zh-CN/writer-track-changes/SKILL.md)** — 记录修改，分别控制修订的显示与记录，逐项处理修订。
+
 ### [Apple Numbers](./skills/office/numbers/zh-CN/INDEX.md)
 
 - **[保留行和列引用](./skills/office/numbers/zh-CN/absolute-references/SKILL.md)** — 控制向下或横向填充公式时随位置变化的坐标。
