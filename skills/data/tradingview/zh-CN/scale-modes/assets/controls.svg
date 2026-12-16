@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 238" role="img" xml:lang="zh-CN" font-family="Arial, Noto Sans CJK SC, sans-serif">
+<title>自动、对数、百分比与反转坐标</title>
+<rect x="0" y="0" width="960" height="238" rx="18" fill="#0b1425" stroke="none" stroke-width="2"/>
+<g transform="translate(16 14)">
+<rect x="0" y="0" width="300" height="210" rx="14" fill="#111f36" stroke="#354969" stroke-width="2"/>
+<text x="150" y="34" text-anchor="middle" fill="#76acff" font-weight="600" font-size="21">常规坐标</text>
+<rect x="11" y="49" width="278" height="114" rx="9" fill="#0b1425" stroke="none" stroke-width="2"/>
+<g transform="translate(18 51)">
+<path d="M23 18L178 18" fill="none" stroke="#354969" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="215" y="24" text-anchor="middle" fill="#eff5ff" font-weight="600" font-size="18">30</text>
+<circle cx="156" cy="18" r="4" fill="#42d6c0" stroke="#42d6c0" stroke-width="3"/>
+<path d="M23 54L178 54" fill="none" stroke="#354969" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="215" y="60" text-anchor="middle" fill="#eff5ff" font-weight="600" font-size="18">20</text>
+<circle cx="104" cy="54" r="4" fill="#42d6c0" stroke="#42d6c0" stroke-width="3"/>
+<path d="M23 90L178 90" fill="none" stroke="#354969" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="215" y="96" text-anchor="middle" fill="#eff5ff" font-weight="600" font-size="18">10</text>
+<circle cx="52" cy="90" r="4" fill="#42d6c0" stroke="#42d6c0" stroke-width="3"/>
+<path d="M52 90L156 18" fill="none" stroke="#42d6c0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="150" y="192" text-anchor="middle" fill="#eff5ff" font-weight="600" font-size="18">10 · 20 · 30</text>
+</g>
+<g transform="translate(330 14)">
+<rect x="0" y="0" width="300" height="210" rx="14" fill="#111f36" stroke="#354969" stroke-width="2"/>
+<text x="150" y="34" text-anchor="middle" fill="#42d6c0" font-weight="600" font-size="21">对数坐标</text>
+<rect x="11" y="49" width="278" height="114" rx="9" fill="#0b1425" stroke="none" stroke-width="2"/>
+<g transform="translate(18 51)">
+<path d="M23 18L178 18" fill="none" stroke="#354969" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="215" y="24" text-anchor="middle" fill="#eff5ff" font-weight="600" font-size="18">40</text>
+<circle cx="156" cy="18" r="4" fill="#42d6c0" stroke="#42d6c0" stroke-width="3"/>
+<path d="M23 54L178 54" fill="none" stroke="#354969" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="215" y="60" text-anchor="middle" fill="#eff5ff" font-weight="600" font-size="18">20</text>
+<circle cx="104" cy="54" r="4" fill="#42d6c0" stroke="#42d6c0" stroke-width="3"/>
+<path d="M23 90L178 90" fill="none" stroke="#354969" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="215" y="96" text-anchor="middle" fill="#eff5ff" font-weight="600" font-size="18">10</text>
+<circle cx="52" cy="90" r="4" fill="#42d6c0" stroke="#42d6c0" stroke-width="3"/>
+<path d="M52 90L156 18" fill="none" stroke="#42d6c0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="150" y="192" text-anchor="middle" fill="#eff5ff" font-weight="600" font-size="18">10 · 20 · 40</text>
+</g>
+<g transform="translate(644 14)">
+<rect x="0" y="0" width="300" height="210" rx="14" fill="#111f36" stroke="#354969" stroke-width="2"/>
+<text x="150" y="34" text-anchor="middle" fill="#ffc571" font-weight="600" font-size="21">基准为 100</text>
+<rect x="11" y="49" width="278" height="114" rx="9" fill="#0b1425" stroke="none" stroke-width="2"/>
+<g transform="translate(18 51)">
+<path d="M23 18L178 18" fill="none" stroke="#354969" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="215" y="24" text-anchor="middle" fill="#eff5ff" font-weight="600" font-size="18">125</text>
+<circle cx="156" cy="18" r="4" fill="#42d6c0" stroke="#42d6c0" stroke-width="3"/>
+<path d="M23 61L178 61" fill="none" stroke="#354969" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="215" y="67" text-anchor="middle" fill="#eff5ff" font-weight="600" font-size="18">110</text>
+<path d="M23 90L178 90" fill="none" stroke="#354969" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="215" y="96" text-anchor="middle" fill="#eff5ff" font-weight="600" font-size="18">100</text>
+<circle cx="52" cy="90" r="4" fill="#42d6c0" stroke="#42d6c0" stroke-width="3"/>
+<path d="M52 90L156 18" fill="none" stroke="#42d6c0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="150" y="192" text-anchor="middle" fill="#eff5ff" font-weight="600" font-size="18">100 → 125</text>
+</g>
+</svg>

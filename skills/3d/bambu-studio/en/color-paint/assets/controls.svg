@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="292" viewBox="0 0 960 292" lang="en" role="img" aria-labelledby="title">
+  <title id="title">Triangle / Fill · edge detection</title>
+  <rect width="960" height="292" fill="#0c131d" rx="20"/>
+  <g transform="translate(16 16)">
+    <rect width="456" height="260" rx="14" fill="#162334"/>
+    <text x="228" y="39" fill="#f4f9ff" text-anchor="middle" font-family="Arial, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="bold">Triangle</text>
+    <path d="M24 59H432" stroke="#304459" stroke-width="2"/>
+    <g transform="translate(28 68) scale(2)" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="24" y="12" width="152" height="66" rx="1.6" fill="none" stroke="#77b6ff" stroke-width="2.2"/>
+      <path d="M24 12L100 78 176 12M24 78L100 12 176 78M100 12V78" fill="none" stroke="#77b6ff" stroke-width="2.2"/>
+      <path d="M24 12L100 12 62 45Z" fill="#42ebad"/>
+    </g>
+  </g>
+  <g transform="translate(488 16)">
+    <rect width="456" height="260" rx="14" fill="#162334"/>
+    <text x="228" y="39" fill="#f4f9ff" text-anchor="middle" font-family="Arial, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="bold">Fill · edge detection</text>
+    <path d="M24 59H432" stroke="#304459" stroke-width="2"/>
+    <g transform="translate(28 68) scale(2)" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="24" y="12" width="76" height="66" rx="1.6" fill="#42ebad"/>
+      <rect x="100" y="12" width="76" height="66" rx="1.6" fill="none" stroke="#77b6ff" stroke-width="2.2"/>
+      <path d="M24 12L100 78 176 12M24 78L100 12 176 78" fill="none" stroke="#77b6ff" stroke-width="2.2"/>
+      <path d="M100 12V78" fill="none" stroke="#ffb967" stroke-width="2.2"/>
+    </g>
+  </g>
+</svg>

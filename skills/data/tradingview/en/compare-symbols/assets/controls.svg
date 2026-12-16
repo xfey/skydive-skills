@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 238" role="img" xml:lang="en" font-family="Arial, Noto Sans CJK SC, sans-serif">
+<title>Comparison overlays and separate panes</title>
+<rect x="0" y="0" width="960" height="238" rx="18" fill="#0b1425" stroke="none" stroke-width="2"/>
+<g transform="translate(16 14)">
+<rect x="0" y="0" width="300" height="210" rx="14" fill="#111f36" stroke="#354969" stroke-width="2"/>
+<text x="150" y="34" text-anchor="middle" fill="#76acff" font-weight="600" font-size="21">Same % scale</text>
+<rect x="11" y="49" width="278" height="114" rx="9" fill="#0b1425" stroke="none" stroke-width="2"/>
+<g transform="translate(18 51)">
+<path d="M10 80L40 48L68 66L102 30L135 62L155 38L179 48L208 18L228 42L254 25" fill="none" stroke="#42d6c0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M10 80L40 70L68 82L102 67L135 79L155 60L179 69L208 47L228 70L254 61" fill="none" stroke="#76acff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="150" y="192" text-anchor="middle" fill="#eff5ff" font-weight="600" font-size="18">0% · first visible</text>
+</g>
+<g transform="translate(330 14)">
+<rect x="0" y="0" width="300" height="210" rx="14" fill="#111f36" stroke="#354969" stroke-width="2"/>
+<text x="150" y="34" text-anchor="middle" fill="#42d6c0" font-weight="600" font-size="21">New price scale</text>
+<rect x="11" y="49" width="278" height="114" rx="9" fill="#0b1425" stroke="none" stroke-width="2"/>
+<g transform="translate(18 51)">
+<path d="M10 80L40 48L68 66L102 30L135 62L155 38L179 48L208 18L228 42L254 25" fill="none" stroke="#42d6c0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M10 80L40 70L68 82L102 67L135 79L155 60L179 69L208 47L228 70L254 61" fill="none" stroke="#76acff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M4 6L4 103" fill="none" stroke="#76acff" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M261 6L261 103" fill="none" stroke="#ffc571" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="150" y="192" text-anchor="middle" fill="#eff5ff" font-weight="600" font-size="18">Left + right</text>
+</g>
+<g transform="translate(644 14)">
+<rect x="0" y="0" width="300" height="210" rx="14" fill="#111f36" stroke="#354969" stroke-width="2"/>
+<text x="150" y="34" text-anchor="middle" fill="#ffc571" font-weight="600" font-size="21">New pane</text>
+<rect x="11" y="49" width="278" height="114" rx="9" fill="#0b1425" stroke="none" stroke-width="2"/>
+<g transform="translate(18 51)">
+<rect x="8" y="5" width="242" height="44" rx="5" fill="#1d3454" stroke="#76acff" stroke-width="2"/>
+<path d="M15 40l60 -14l48 7L242 13" fill="none" stroke="#42d6c0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="8" y="55" width="242" height="44" rx="5" fill="#1d3454" stroke="#354969" stroke-width="2"/>
+<path d="M15 90l60 -14l48 7L242 63" fill="none" stroke="#76acff" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="150" y="192" text-anchor="middle" fill="#eff5ff" font-weight="600" font-size="18">Shared time</text>
+</g>
+</svg>

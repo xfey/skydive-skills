@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 238" role="img" xml:lang="zh-CN" font-family="Arial, Noto Sans CJK SC, sans-serif">
+<title>对象树分组、锁定与显示层级</title>
+<rect x="0" y="0" width="960" height="238" rx="18" fill="#0b1425" stroke="none" stroke-width="2"/>
+<g transform="translate(16 14)">
+<rect x="0" y="0" width="300" height="210" rx="14" fill="#111f36" stroke="#354969" stroke-width="2"/>
+<text x="150" y="34" text-anchor="middle" fill="#76acff" font-weight="600" font-size="21">对象树</text>
+<rect x="11" y="49" width="278" height="114" rx="9" fill="#0b1425" stroke="none" stroke-width="2"/>
+<g transform="translate(18 51)">
+<path d="M43 9h20l8 8h48v41h-76Z" fill="none" stroke="#76acff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M58 36L100 36" fill="none" stroke="#76acff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M70 66v20h51" fill="none" stroke="#91a6c6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M134 49h20l8 8h48v41h-76Z" fill="none" stroke="#42d6c0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M149 76L191 76" fill="none" stroke="#42d6c0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="150" y="192" text-anchor="middle" fill="#eff5ff" font-weight="600" font-size="18">多选</text>
+</g>
+<g transform="translate(330 14)">
+<rect x="0" y="0" width="300" height="210" rx="14" fill="#111f36" stroke="#354969" stroke-width="2"/>
+<text x="150" y="34" text-anchor="middle" fill="#42d6c0" font-weight="600" font-size="21">绘图组</text>
+<rect x="11" y="49" width="278" height="114" rx="9" fill="#0b1425" stroke="none" stroke-width="2"/>
+<g transform="translate(18 51)">
+<path d="M43 9h20l8 8h48v41h-76Z" fill="none" stroke="#76acff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M58 36L100 36" fill="none" stroke="#76acff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M70 66v20h51" fill="none" stroke="#91a6c6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="135" y="70" width="84" height="24" rx="5" fill="#1d3454" stroke="#42d6c0" stroke-width="2"/>
+<path d="M148 82L206 82" fill="none" stroke="#42d6c0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="150" y="192" text-anchor="middle" fill="#eff5ff" font-weight="600" font-size="18">隐藏 · 锁定</text>
+</g>
+<g transform="translate(644 14)">
+<rect x="0" y="0" width="300" height="210" rx="14" fill="#111f36" stroke="#354969" stroke-width="2"/>
+<text x="150" y="34" text-anchor="middle" fill="#ffc571" font-weight="600" font-size="21">视觉顺序</text>
+<rect x="11" y="49" width="278" height="114" rx="9" fill="#0b1425" stroke="none" stroke-width="2"/>
+<g transform="translate(18 51)">
+<path d="M50 79l82 -23l82 23l-82 23Z" fill="none" stroke="#76acff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M50 55l82 -23l82 23l-82 23Z" fill="none" stroke="#42d6c0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M50 31l82 -23l82 23l-82 23Z" fill="none" stroke="#ffc571" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="150" y="192" text-anchor="middle" fill="#eff5ff" font-weight="600" font-size="18">前后层级</text>
+</g>
+</svg>

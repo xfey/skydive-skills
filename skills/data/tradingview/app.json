@@ -1,0 +1,161 @@
+{
+  "id": "tradingview",
+  "name": "TradingView",
+  "shortName": "TradingView",
+  "category": "data",
+  "aliases": [
+    "TradingView Desktop",
+    "TradingView Web",
+    "Supercharts",
+    "TradingView 电脑版",
+    "超级图表"
+  ],
+  "description": {
+    "en": "Chart symbols, organize drawings and indicators, configure alerts, screen lists and replay historical data on desktop and web.",
+    "zh-CN": "在电脑版与网页版中查看商品图表、管理绘图与指标、设置警报、筛选自选表并回放历史数据。"
+  },
+  "website": "https://www.tradingview.com/",
+  "os": [
+    "macos",
+    "windows",
+    "linux"
+  ],
+  "brandColor": "#2962FF",
+  "sections": [
+    {
+      "id": "symbols",
+      "title": {
+        "en": "Symbols",
+        "zh-CN": "商品周期"
+      },
+      "skills": [
+        "symbol-search",
+        "compare-symbols",
+        "spread-formulas",
+        "intervals",
+        "seconds-ticks",
+        "sessions",
+        "adjustments"
+      ]
+    },
+    {
+      "id": "charts",
+      "title": {
+        "en": "Charts",
+        "zh-CN": "图表坐标"
+      },
+      "skills": [
+        "scale-modes",
+        "pin-scales",
+        "chart-navigation",
+        "candle-types",
+        "renko-range",
+        "reversal-charts",
+        "tpo-profile",
+        "volume-footprint"
+      ]
+    },
+    {
+      "id": "workspace",
+      "title": {
+        "en": "Workspace",
+        "zh-CN": "工作区"
+      },
+      "skills": [
+        "quick-search",
+        "named-layouts",
+        "chart-themes",
+        "chart-grid",
+        "layout-sync",
+        "drawing-sync",
+        "desktop-links",
+        "chart-snapshot",
+        "chart-csv"
+      ]
+    },
+    {
+      "id": "drawings",
+      "title": {
+        "en": "Drawings",
+        "zh-CN": "绘图"
+      },
+      "skills": [
+        "drawing-toolbar",
+        "magnet-mode",
+        "trend-lines",
+        "parallel-channel",
+        "fibonacci",
+        "position-drawing",
+        "range-measure",
+        "anchored-vwap",
+        "fixed-volume-profile",
+        "object-tree",
+        "interval-visibility"
+      ]
+    },
+    {
+      "id": "studies",
+      "title": {
+        "en": "Indicators",
+        "zh-CN": "指标脚本"
+      },
+      "skills": [
+        "indicator-settings",
+        "indicator-timeframe",
+        "indicator-source",
+        "indicator-templates",
+        "data-window",
+        "pine-editor",
+        "pine-publishing"
+      ]
+    },
+    {
+      "id": "alerts",
+      "title": {
+        "en": "Alerts",
+        "zh-CN": "警报"
+      },
+      "skills": [
+        "alert-conditions",
+        "alert-frequency",
+        "alert-combinations",
+        "alert-actions",
+        "alerts-manager"
+      ]
+    },
+    {
+      "id": "screeners",
+      "title": {
+        "en": "Screeners",
+        "zh-CN": "自选筛选"
+      },
+      "skills": [
+        "watchlist-sections",
+        "color-flags",
+        "watchlist-data",
+        "screener-filters",
+        "screener-columns",
+        "screener-export",
+        "pine-screener"
+      ]
+    },
+    {
+      "id": "simulation",
+      "title": {
+        "en": "Simulation",
+        "zh-CN": "回放模拟"
+      },
+      "skills": [
+        "strategy-report",
+        "strategy-properties",
+        "deep-backtesting",
+        "bar-replay",
+        "replay-sync",
+        "paper-account",
+        "order-panel",
+        "order-brackets",
+        "market-depth"
+      ]
+    }
+  ]
+}

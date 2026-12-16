@@ -1,0 +1,167 @@
+{
+  "id": "bambu-studio",
+  "name": "Bambu Studio",
+  "shortName": "Bambu Studio",
+  "category": "3d",
+  "aliases": [
+    "BambuStudio",
+    "Bambu Lab Studio",
+    "拓竹",
+    "拓竹切片",
+    "AMS",
+    "3MF"
+  ],
+  "description": {
+    "en": "Prepare multi-plate 3D prints, tune FDM toolpaths, map AMS filaments and control Bambu Lab printers.",
+    "zh-CN": "拓竹多盘模型准备、FDM 切片调优、AMS 耗材匹配与打印机控制。"
+  },
+  "website": "https://bambulab.com/en/download/studio",
+  "os": [
+    "macos",
+    "windows",
+    "linux"
+  ],
+  "brandColor": "#00AE42",
+  "sections": [
+    {
+      "id": "prepare",
+      "title": {
+        "en": "Prepare",
+        "zh-CN": "准备"
+      },
+      "skills": [
+        "project-files",
+        "step-import",
+        "plates",
+        "arrange",
+        "bed-type",
+        "orient-face",
+        "move-rotate",
+        "scale-size",
+        "measure"
+      ]
+    },
+    {
+      "id": "mesh",
+      "title": {
+        "en": "Geometry",
+        "zh-CN": "模型编辑"
+      },
+      "skills": [
+        "split-merge",
+        "assemble",
+        "planar-cut",
+        "cut-connectors",
+        "dovetail",
+        "mesh-boolean",
+        "negative-parts",
+        "modifiers",
+        "text-shape",
+        "svg-shapes",
+        "mesh-repair"
+      ]
+    },
+    {
+      "id": "quality",
+      "title": {
+        "en": "Quality",
+        "zh-CN": "质量"
+      },
+      "skills": [
+        "process-scope",
+        "layer-profile",
+        "variable-layers",
+        "wall-generator",
+        "wall-order",
+        "seam-placement",
+        "scarf-seams",
+        "ironing",
+        "xy-compensation"
+      ]
+    },
+    {
+      "id": "structure",
+      "title": {
+        "en": "Strength",
+        "zh-CN": "强度速度"
+      },
+      "skills": [
+        "shells",
+        "infill-patterns",
+        "combine-infill",
+        "speed-acceleration",
+        "overhang-speed",
+        "spiral-vase",
+        "sequence",
+        "fuzzy-skin"
+      ]
+    },
+    {
+      "id": "support",
+      "title": {
+        "en": "Supports",
+        "zh-CN": "支撑粘接"
+      },
+      "skills": [
+        "support-types",
+        "tree-styles",
+        "support-paint",
+        "support-gap",
+        "support-filament",
+        "brim-ears",
+        "skirt-raft"
+      ]
+    },
+    {
+      "id": "color",
+      "title": {
+        "en": "AMS",
+        "zh-CN": "多色换料"
+      },
+      "skills": [
+        "color-paint",
+        "ams-mapping",
+        "filament-order",
+        "flush-matrix",
+        "flush-options",
+        "prime-tower",
+        "layer-events"
+      ]
+    },
+    {
+      "id": "filament",
+      "title": {
+        "en": "Filament",
+        "zh-CN": "材料校准"
+      },
+      "skills": [
+        "custom-printer",
+        "preset-library",
+        "temperatures",
+        "volumetric-speed",
+        "cooling",
+        "retraction",
+        "flow-dynamics",
+        "flow-rate"
+      ]
+    },
+    {
+      "id": "output",
+      "title": {
+        "en": "Output",
+        "zh-CN": "预览设备"
+      },
+      "skills": [
+        "preview-sliders",
+        "path-inspection",
+        "color-schemes",
+        "slice-estimates",
+        "export-job",
+        "lan-only",
+        "device-controls",
+        "camera-timelapse",
+        "skip-objects"
+      ]
+    }
+  ]
+}

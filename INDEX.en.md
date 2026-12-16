@@ -1074,6 +1074,77 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 - **[Bind versus Insert for xref names](./skills/3d/autocad/en/xref-bind/SKILL.md)** — Embed a DWG while preserving or merging dependent names.
 - **[Xref attachments, overlays and saved paths](./skills/3d/autocad/en/xref-paths/SKILL.md)** — Control nested DWG propagation and repair links after moving a drawing tree.
 
+### [Bambu Studio](./skills/3d/bambu-studio/en/INDEX.md)
+
+- **[AMS synchronization and print mapping](./skills/3d/bambu-studio/en/ams-mapping/SKILL.md)** — Bring physical spool data into a project and map sliced material IDs to loaded slots.
+- **[Auto-arrange scope, spacing and rotation](./skills/3d/bambu-studio/en/arrange/SKILL.md)** — Pack one plate or redistribute unlocked objects while controlling separation.
+- **[Assemble by points or faces](./skills/3d/bambu-studio/en/assemble/SKILL.md)** — Constrain relative distance, face alignment and center coincidence between parts.
+- **[Build plate type and temperature lookup](./skills/3d/bambu-studio/en/bed-type/SKILL.md)** — Match the working surface to the filament temperature row and per-plate override.
+- **[Outer, inner and mouse-ear brims](./skills/3d/bambu-studio/en/brim-ears/SKILL.md)** — Extend adhesion around a perimeter or add removable pads to selected corners.
+- **[Live camera and timelapse modes](./skills/3d/bambu-studio/en/camera-timelapse/SKILL.md)** — Start a live view and account for the extra travel and tower in smooth capture.
+- **[Color brushes, facets and edge-aware fill](./skills/3d/bambu-studio/en/color-paint/SKILL.md)** — Paint visible or hidden facets, fill connected faces and clean gaps.
+- **[Speed, flow and thermal color schemes](./skills/3d/bambu-studio/en/color-schemes/SKILL.md)** — Correlate material, extrusion dimensions and cooling at one location on a layer.
+- **[Infill combination and wall contact](./skills/3d/bambu-studio/en/combine-infill/SKILL.md)** — Print thicker sparse layers while preserving fine perimeter steps.
+- **[Cooling thresholds, overhangs and auxiliary air](./skills/3d/bambu-studio/en/cooling/SKILL.md)** — Map layer duration to fan speed and separate bridge cooling from auxiliary airflow.
+- **[Custom printer and nozzle profiles](./skills/3d/bambu-studio/en/custom-printer/SKILL.md)** — Define the printable envelope and generate matching material and process choices.
+- **[Plug, dowel and snap connectors](./skills/3d/bambu-studio/en/cut-connectors/SKILL.md)** — Lay out connector holes and tune lateral clearance separately from seating depth.
+- **[Device status, speed and temperature overrides](./skills/3d/bambu-studio/en/device-controls/SKILL.md)** — Read live temperatures and AMS status and apply a runtime speed level.
+- **[Dovetail groove and sliding clearance](./skills/3d/bambu-studio/en/dovetail/SKILL.md)** — Shape an interlocking cut and reserve enough material around the socket.
+- **[Sliced 3MF, G-code, Send and Print plate](./skills/3d/bambu-studio/en/export-job/SKILL.md)** — Choose an editable project, local machine instructions, queued transfer or immediate print.
+- **[Filament order by layer range](./skills/3d/bambu-studio/en/filament-order/SKILL.md)** — Set first-layer priority and change color order within selected later intervals.
+- **[Flow Dynamics and pressure advance K](./skills/3d/bambu-studio/en/flow-dynamics/SKILL.md)** — Select a K factor from line or corner transitions and bind it to the correct filament.
+- **[Flow Rate calibration and ratio refinement](./skills/3d/bambu-studio/en/flow-rate/SKILL.md)** — Read coarse and fine top-surface samples and save a calibrated filament preset.
+- **[Directional flushing volumes and multiplier](./skills/3d/bambu-studio/en/flush-matrix/SKILL.md)** — Read each source-to-destination transition and scale calculated purge volumes.
+- **[Flush into infill, supports or a selected object](./skills/3d/bambu-studio/en/flush-options/SKILL.md)** — Redirect transition material to usable paths and estimate what remains as waste.
+- **[Fuzzy skin texture and dimensional limits](./skills/3d/bambu-studio/en/fuzzy-skin/SKILL.md)** — Restrict surface noise to selected outlines and control the scale of texture.
+- **[Sparse infill density and pattern geometry](./skills/3d/bambu-studio/en/infill-patterns/SKILL.md)** — Compare continuous, crossing and branching paths under a solid roof.
+- **[Ironing scope, flow and pass spacing](./skills/3d/bambu-studio/en/ironing/SKILL.md)** — Smooth exposed horizontal faces while controlling material buildup and extra time.
+- **[LAN-only printer connection and storage](./skills/3d/bambu-studio/en/lan-only/SKILL.md)** — Connect by local discovery or access code and distinguish local transfers from cloud jobs.
+- **[Pause and change filament at a layer](./skills/3d/bambu-studio/en/layer-events/SKILL.md)** — Place a manual intervention or an automatic material switch before the chosen layer.
+- **[Layer height and extrusion width](./skills/3d/bambu-studio/en/layer-profile/SKILL.md)** — Separate vertical sampling from the width of each type of extrusion.
+- **[Measure edges, diameters and offsets](./skills/3d/bambu-studio/en/measure/SKILL.md)** — Read geometric features and separate true distance from its XYZ components.
+- **[Mesh Boolean operands and results](./skills/3d/bambu-studio/en/mesh-boolean/SKILL.md)** — Control operand order for difference and distinguish union from intersection.
+- **[Non-manifold repair and mesh simplification](./skills/3d/bambu-studio/en/mesh-repair/SKILL.md)** — Resolve open boundaries and reduce triangle count without losing critical edges.
+- **[Local infill, wall and speed modifiers](./skills/3d/bambu-studio/en/modifiers/SKILL.md)** — Override process values inside an overlap or across a band of heights.
+- **[Move and rotate in local or world axes](./skills/3d/bambu-studio/en/move-rotate/SKILL.md)** — Position a part relative to its parent and distinguish translation from rotation.
+- **[Editable cavities with negative parts](./skills/3d/bambu-studio/en/negative-parts/SKILL.md)** — Subtract a primitive or imported mesh only from its parent at slice time.
+- **[Auto orientation and Lay on face](./skills/3d/bambu-studio/en/orient-face/SKILL.md)** — Compare automatic orientation with placing a specific planar face on the bed.
+- **[Overhang speed bands and bridges](./skills/3d/bambu-studio/en/overhang-speed/SKILL.md)** — Read unsupported line percentages and tune complete spans separately.
+- **[Line types, floating regions and thin features](./skills/3d/bambu-studio/en/path-inspection/SKILL.md)** — Separate travel moves from printed paths and trace missing support one layer down.
+- **[Planar cut and output orientation](./skills/3d/bambu-studio/en/planar-cut/SKILL.md)** — Position the plane, retain selected sides and choose separate objects or registered parts.
+- **[Plate selection, locking and slicing](./skills/3d/bambu-studio/en/plates/SKILL.md)** — Move objects across plates and control which layout participates in global operations.
+- **[User presets and project settings](./skills/3d/bambu-studio/en/preset-library/SKILL.md)** — Keep printer, material and process copies distinct from settings embedded in a 3MF.
+- **[Layer isolation and toolpath playback](./skills/3d/bambu-studio/en/preview-sliders/SKILL.md)** — Use the vertical layer window and horizontal move slider to locate a specific extrusion.
+- **[Prime tower width, ribs and material volume](./skills/3d/bambu-studio/en/prime-tower/SKILL.md)** — Reserve tower space and separate nozzle priming from color flushing.
+- **[Global process and object overrides](./skills/3d/bambu-studio/en/process-scope/SKILL.md)** — Apply shared defaults, edit several objects and trace an unexpected local value.
+- **[3MF projects and geometry import](./skills/3d/bambu-studio/en/project-files/SKILL.md)** — Choose what survives a transfer between projects and save a reusable plate layout.
+- **[Retraction overrides and Z hop](./skills/3d/bambu-studio/en/retraction/SKILL.md)** — Set filament pullback, travel threshold and nozzle lift independently.
+- **[Uniform scale, axis ratios and exact size](./skills/3d/bambu-studio/en/scale-size/SKILL.md)** — Set a bounding dimension in millimetres or rescale independent axes by percentage.
+- **[Scarf seam ramps and corner selection](./skills/3d/bambu-studio/en/scarf-seams/SKILL.md)** — Set the material ramp and let the process decide where to use it.
+- **[Seam position and painted constraints](./skills/3d/bambu-studio/en/seam-placement/SKILL.md)** — Steer layer starts with automatic placement, enforced regions and blockers.
+- **[By layer or by object and head clearance](./skills/3d/bambu-studio/en/sequence/SKILL.md)** — Order complete objects and interpret the XY and height limits of sequential printing.
+- **[Wall loops and solid shell thickness](./skills/3d/bambu-studio/en/shells/SKILL.md)** — Size perimeter bands and maintain a minimum roof or floor thickness.
+- **[Skip a failed object during printing](./skills/3d/bambu-studio/en/skip-objects/SKILL.md)** — Exclude selected footprints from the remaining job while continuing other objects.
+- **[Skirt loops and raft separation](./skills/3d/bambu-studio/en/skirt-raft/SKILL.md)** — Distinguish a detached priming outline from a foundation under the model.
+- **[Time and filament estimates by plate](./skills/3d/bambu-studio/en/slice-estimates/SKILL.md)** — Compare path costs and separate model material, flushing and tower overhead.
+- **[Feature speeds and acceleration limits](./skills/3d/bambu-studio/en/speed-acceleration/SKILL.md)** — Set wall and travel targets and understand speed loss on short segments.
+- **[Spiral vase and continuous Z motion](./skills/3d/bambu-studio/en/spiral-vase/SKILL.md)** — Convert a single outline into a continuous wall while retaining a solid base.
+- **[Split shells and merge objects](./skills/3d/bambu-studio/en/split-merge/SKILL.md)** — Keep multipart registration for coloring or separate shells for independent placement.
+- **[STEP tessellation and assembly positions](./skills/3d/bambu-studio/en/step-import/SKILL.md)** — Balance chord error and triangle count when converting CAD surfaces for slicing.
+- **[Dedicated support interface filament](./skills/3d/bambu-studio/en/support-filament/SKILL.md)** — Assign a release material only to contact layers and control zero-gap support.
+- **[Support gaps and dense interface layers](./skills/3d/bambu-studio/en/support-gap/SKILL.md)** — Tune separation vertically and laterally while supporting the first model lines.
+- **[Support painting and angle-limited fill](./skills/3d/bambu-studio/en/support-paint/SKILL.md)** — Paint enforcers and blockers on connected facets and isolate hidden faces.
+- **[Normal or tree supports and automatic detection](./skills/3d/bambu-studio/en/support-types/SKILL.md)** — Choose support geometry, overhang threshold and allowed contact origins.
+- **[SVG relief, cutouts and surface projection](./skills/3d/bambu-studio/en/svg-shapes/SKILL.md)** — Scale vector outlines, place them on curved faces and switch volume roles.
+- **[Nozzle and bed temperatures by layer](./skills/3d/bambu-studio/en/temperatures/SKILL.md)** — Edit the active surface row and distinguish recommendations from actual targets.
+- **[Raised, engraved and flush text](./skills/3d/bambu-studio/en/text-shape/SKILL.md)** — Control font, surface wrap and how glyphs intersect a model.
+- **[Tree styles and branch geometry](./skills/3d/bambu-studio/en/tree-styles/SKILL.md)** — Choose Slim, Strong, Organic or Hybrid and adjust reach and stiffness.
+- **[Adaptive layer height and Z curve editing](./skills/3d/bambu-studio/en/variable-layers/SKILL.md)** — Concentrate thin layers on slopes, brush a height band and smooth transitions.
+- **[Maximum volumetric speed and feed limits](./skills/3d/bambu-studio/en/volumetric-speed/SKILL.md)** — Estimate achievable linear speed from bead size and the material flow ceiling.
+- **[Classic and Arachne thin walls](./skills/3d/bambu-studio/en/wall-generator/SKILL.md)** — Compare fixed extrusion widths and variable-width paths at tapered edges.
+- **[Wall order and overhang anchoring](./skills/3d/bambu-studio/en/wall-order/SKILL.md)** — Choose which perimeter prints first and where the outside line finds support.
+- **[Hole, contour and elephant foot compensation](./skills/3d/bambu-studio/en/xy-compensation/SKILL.md)** — Correct measured radial errors separately from first-layer spread.
+
 ### [Blender](./skills/3d/blender/en/INDEX.md)
 
 - **[Asset Browser catalogs, packed resources and import methods](./skills/3d/blender/en/asset-library-packaging/SKILL.md)** — Map catalog IDs to paths and choose how linked, appended and reused data respond to source edits.
@@ -2952,6 +3023,72 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 - **[Manual and wildcard unions](./skills/data/tableau/en/wildcard-union/SKILL.md)** — Append rows across matching files or sheets and reconcile columns with different headers.
 - **[LOOKUP offsets and moving windows](./skills/data/tableau/en/window-offsets/SKILL.md)** — Locate a neighbor, sum a bounded frame or average the last three marks in partition order.
 - **[Dynamic Zone Visibility and sheet swapping](./skills/data/tableau/en/zone-visibility/SKILL.md)** — Switch entire sheets or containers with complementary Boolean fields and a single parameter.
+
+### [TradingView](./skills/data/tradingview/en/INDEX.md)
+
+- **[Dividends, splits and futures back-adjustment](./skills/data/tradingview/en/adjustments/SKILL.md)** — Distinguish corporate event markers from changes to historical price data.
+- **[Alert notifications, placeholders and webhook JSON](./skills/data/tradingview/en/alert-actions/SKILL.md)** — Configure notification channels and send substituted alert fields as a JSON body.
+- **[Multi-condition and watchlist alerts](./skills/data/tradingview/en/alert-combinations/SKILL.md)** — Combine conditions for one symbol or evaluate one rule across a changing list.
+- **[Price, indicator and drawing alerts](./skills/data/tradingview/en/alert-conditions/SKILL.md)** — Select a series, operator and boundary for a server-side alert.
+- **[Alert frequency, confirmation and expiration](./skills/data/tradingview/en/alert-frequency/SKILL.md)** — Control repeated triggers and distinguish intrabar events from confirmed closes.
+- **[Alerts Manager, clones, presets and log](./skills/data/tradingview/en/alerts-manager/SKILL.md)** — Pause rules, reuse conditions and separate current status from recorded triggers.
+- **[Anchored VWAP start point and weighting](./skills/data/tradingview/en/anchored-vwap/SKILL.md)** — Move the calculation origin and read the cumulative volume-weighted line.
+- **[Bar Replay start point, speed and stepping](./skills/data/tradingview/en/bar-replay/SKILL.md)** — Cut a chart at a historical bar and control playback at two independent rates.
+- **[Hollow, volume and Heikin Ashi candles](./skills/data/tradingview/en/candle-types/SKILL.md)** — Decode body fill, width and synthetic open and close values.
+- **[Export chart data and indicator values to CSV](./skills/data/tradingview/en/chart-csv/SKILL.md)** — Control loaded history and select the chart to download in a grid.
+- **[Multi-chart grids and pane sizing](./skills/data/tradingview/en/chart-grid/SKILL.md)** — Resize linked borders and switch focus between charts and indicator panes.
+- **[Go to date, focused zoom and reset](./skills/data/tradingview/en/chart-navigation/SKILL.md)** — Navigate to a timestamp or custom window and recover the latest bars.
+- **[Chart snapshots, image links and local copies](./skills/data/tradingview/en/chart-snapshot/SKILL.md)** — Choose between a hosted snapshot link, clipboard image and saved image file.
+- **[Chart themes and settings templates](./skills/data/tradingview/en/chart-themes/SKILL.md)** — Save canvas, candle and axis styles and apply them across a grid.
+- **[Color flags and shared flagged lists](./skills/data/tradingview/en/color-flags/SKILL.md)** — Collect symbols by flag color across watchlists and screener results.
+- **[Comparison overlays and separate panes](./skills/data/tradingview/en/compare-symbols/SKILL.md)** — Choose a shared percentage base, independent prices or a second plot area.
+- **[Data Window and chart table view](./skills/data/tradingview/en/data-window/SKILL.md)** — Inspect one bar’s OHLC and indicator values or compare adjacent rows.
+- **[Deep Backtesting date range and updates](./skills/data/tradingview/en/deep-backtesting/SKILL.md)** — Run a report beyond loaded chart history and return to the chart session.
+- **[Desktop tab linking across monitors](./skills/data/tradingview/en/desktop-links/SKILL.md)** — Use color tags to pass symbol changes between windows and screeners.
+- **[Drawing sync within a layout and globally](./skills/data/tradingview/en/drawing-sync/SKILL.md)** — Set the default scope for new objects and change an existing drawing’s scope.
+- **[Drawing favorites, repeat mode and locks](./skills/data/tradingview/en/drawing-toolbar/SKILL.md)** — Keep frequently used tools on a floating bar and protect placed geometry.
+- **[Fib retracement and trend-based extension](./skills/data/tradingview/en/fibonacci/SKILL.md)** — Place two or three anchors and calculate custom levels on linear or log scales.
+- **[Fixed Range Volume Profile and value area](./skills/data/tradingview/en/fixed-volume-profile/SKILL.md)** — Define the FRVP sample, bin volume by price and locate POC, VAH and VAL.
+- **[Indicator library, inputs and pane placement](./skills/data/tradingview/en/indicator-settings/SKILL.md)** — Add a study, adjust individual plots and move it between panes.
+- **[Indicator on indicator and plot sources](./skills/data/tradingview/en/indicator-source/SKILL.md)** — Connect one plot to another study and identify the active source.
+- **[Save and replace indicator templates](./skills/data/tradingview/en/indicator-templates/SKILL.md)** — Capture indicator parameters and understand what applying a bundle replaces.
+- **[Multi-timeframe indicator calculations](./skills/data/tradingview/en/indicator-timeframe/SKILL.md)** — Map higher-timeframe values onto chart bars and control when updates appear.
+- **[Drawing and indicator visibility by timeframe](./skills/data/tradingview/en/interval-visibility/SKILL.md)** — Show objects only on selected interval families or numeric ranges.
+- **[Typed timeframes and favorite intervals](./skills/data/tradingview/en/intervals/SKILL.md)** — Switch bar duration from the keyboard and pin custom intervals to the toolbar.
+- **[Sync in Layout and chart groups](./skills/data/tradingview/en/layout-sync/SKILL.md)** — Link symbols, intervals, cursors or visible dates independently.
+- **[Magnet Mode and OHLC snapping](./skills/data/tradingview/en/magnet-mode/SKILL.md)** — Control snapping while placing an anchor or editing an existing point.
+- **[Depth of Market ladder and price step](./skills/data/tradingview/en/market-depth/SKILL.md)** — Read bid and ask columns and distinguish ladder controls from the order ticket.
+- **[Save, copy and open named layouts](./skills/data/tradingview/en/named-layouts/SKILL.md)** — Keep chart state in separate workspaces and distinguish autosave from copying.
+- **[Object Tree folders, locks and visual order](./skills/data/tradingview/en/object-tree/SKILL.md)** — Organize nested drawing groups and move objects in front of or behind plots.
+- **[Simulated brackets and draggable order lines](./skills/data/tradingview/en/order-brackets/SKILL.md)** — Attach TP and SL legs, move projected levels and inspect their linked state.
+- **[Paper order panel and order types](./skills/data/tradingview/en/order-panel/SKILL.md)** — Compare market, limit, stop and stop-limit ticket fields and status changes.
+- **[Paper Trading accounts and balance reset](./skills/data/tradingview/en/paper-account/SKILL.md)** — Switch simulator accounts and identify the records cleared by a reset.
+- **[Parallel Channel and drawing templates](./skills/data/tradingview/en/parallel-channel/SKILL.md)** — Set a baseline and offset, then reuse the same visual settings on matching tools.
+- **[Pin, merge and lock price scales](./skills/data/tradingview/en/pin-scales/SKILL.md)** — Assign series to axes and preserve the price-to-bar ratio during zoom.
+- **[Pine Editor versions, chart updates and logs](./skills/data/tradingview/en/pine-editor/SKILL.md)** — Manage script versions, update a chart instance and trace logged messages to bars.
+- **[Script publication and access modes](./skills/data/tradingview/en/pine-publishing/SKILL.md)** — Separate publication discovery from source visibility and permission to run a script.
+- **[Pine Screener sources, plots and rescans](./skills/data/tradingview/en/pine-screener/SKILL.md)** — Scan a watchlist or index with a compatible indicator through the GUI.
+- **[Long and Short Position drawing inputs](./skills/data/tradingview/en/position-drawing/SKILL.md)** — Read entry, target, stop, risk/reward and calculated quantity on a chart drawing.
+- **[Quick Search for chart commands](./skills/data/tradingview/en/quick-search/SKILL.md)** — Find tools, settings and repeat commands without navigating nested menus.
+- **[Measure and persistent date and price ranges](./skills/data/tradingview/en/range-measure/SKILL.md)** — Read ticks, percentages, elapsed time and bars between two points.
+- **[Renko bricks and Range bars](./skills/data/tradingview/en/renko-range/SKILL.md)** — Set a brick size or tick range and distinguish projections from completed bars.
+- **[All-chart replay and historical simulation](./skills/data/tradingview/en/replay-sync/SKILL.md)** — Coordinate mixed intervals and distinguish Replay Trading from current-feed controls.
+- **[Kagi, Point & Figure and Line Break](./skills/data/tradingview/en/reversal-charts/SKILL.md)** — Identify what triggers a turn, a new column or a new line.
+- **[Auto, logarithmic, percentage and inverted scales](./skills/data/tradingview/en/scale-modes/SKILL.md)** — Choose how prices map to vertical distance and where relative scales start.
+- **[Column sets, timeframes and auto-refresh](./skills/data/tradingview/en/screener-columns/SKILL.md)** — Compare the same field over multiple intervals and control table refresh timing.
+- **[Saved screens, result lists and CSV export](./skills/data/tradingview/en/screener-export/SKILL.md)** — Keep a reusable query separate from a fixed selection or downloaded table.
+- **[Stock, crypto and forex screener filters](./skills/data/tradingview/en/screener-filters/SKILL.md)** — Select the instrument universe and combine numeric and technical conditions.
+- **[Seconds and tick-based bars](./skills/data/tradingview/en/seconds-ticks/SKILL.md)** — Separate elapsed time, transaction count and minimum price movement.
+- **[Session hours, breaks and time zones](./skills/data/tradingview/en/sessions/SKILL.md)** — Control which intraday bars load and how the time axis labels them.
+- **[Spread charts and formula symbols](./skills/data/tradingview/en/spread-formulas/SKILL.md)** — Combine symbols arithmetically and account for intraday reconstruction.
+- **[Strategy properties and simulated fills](./skills/data/tradingview/en/strategy-properties/SKILL.md)** — Set initial capital, order size, costs and historical fill resolution.
+- **[Strategy Tester metrics and List of Trades](./skills/data/tradingview/en/strategy-report/SKILL.md)** — Open the Strategy Report, inspect an equity point and export individual report tabs.
+- **[Symbol Search and exchange prefixes](./skills/data/tradingview/en/symbol-search/SKILL.md)** — Resolve duplicate tickers and distinguish dated futures from rolling series.
+- **[Time Price Opportunity profiles](./skills/data/tradingview/en/tpo-profile/SKILL.md)** — Control the time blocks and price rows that make up a TPO distribution.
+- **[Trend lines, rays and constrained clones](./skills/data/tradingview/en/trend-lines/SKILL.md)** — Control endpoint extension, angle snapping and parallel copies.
+- **[Volume Footprint cells and imbalances](./skills/data/tradingview/en/volume-footprint/SKILL.md)** — Read volume at each price inside a bar and adjust aggregation and highlighting.
+- **[Advanced watchlist view and TXT exchange](./skills/data/tradingview/en/watchlist-data/SKILL.md)** — Configure quote columns and transfer exchange-qualified symbol lists.
+- **[Watchlist sections and manual order](./skills/data/tradingview/en/watchlist-sections/SKILL.md)** — Insert section headers, move rows and recover a custom sequence after sorting.
 
 ## OS & Utilities (`system`)
 

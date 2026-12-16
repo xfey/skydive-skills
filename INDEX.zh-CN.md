@@ -1074,6 +1074,77 @@
 - **[外部参照绑定与插入的命名规则](./skills/3d/autocad/zh-CN/xref-bind/SKILL.md)** — 嵌入 DWG 并选择保留或合并依赖名称。
 - **[外部参照附着、覆盖与路径](./skills/3d/autocad/zh-CN/xref-paths/SKILL.md)** — 控制嵌套 DWG 传递，修复目录迁移后的链接。
 
+### [Bambu Studio](./skills/3d/bambu-studio/zh-CN/INDEX.md)
+
+- **[AMS 同步与发送匹配](./skills/3d/bambu-studio/zh-CN/ams-mapping/SKILL.md)** — 将料槽数据同步至项目，把切片耗材编号映射到实际槽位。
+- **[自动摆放范围、间距与旋转](./skills/3d/bambu-studio/zh-CN/arrange/SKILL.md)** — 整理单盘或重新分配未锁定的对象，控制间距。
+- **[点对点与面对面装配](./skills/3d/bambu-studio/zh-CN/assemble/SKILL.md)** — 控制零件间距、面向与中心重合关系。
+- **[打印板类型与温度对应](./skills/3d/bambu-studio/zh-CN/bed-type/SKILL.md)** — 按实际工作面选择耗材温度行与单盘覆盖值。
+- **[内外 Brim 与耳状 Brim](./skills/3d/bambu-studio/zh-CN/brim-ears/SKILL.md)** — 沿轮廓扩展附着面，或只在指定角落加防翘圆片。
+- **[实时画面与延时摄影模式](./skills/3d/bambu-studio/zh-CN/camera-timelapse/SKILL.md)** — 开启实时画面，判断平滑拍摄增加的空驶与擦料塔需求。
+- **[涂色画笔、面片与边沿检测](./skills/3d/bambu-studio/zh-CN/color-paint/SKILL.md)** — 绘制可见或隐藏面片，填充连通面并清理缝隙。
+- **[速度、流量与温度颜色方案](./skills/3d/bambu-studio/zh-CN/color-schemes/SKILL.md)** — 在同一层同一位置对照材料、挤出尺寸与冷却状态。
+- **[合并填充与墙体搭接](./skills/3d/bambu-studio/zh-CN/combine-infill/SKILL.md)** — 保持精细外墙层高，按多层厚度打印稀疏填充。
+- **[冷却阈值、悬垂与辅助风扇](./skills/3d/bambu-studio/zh-CN/cooling/SKILL.md)** — 按层时间调整风扇转速，区分桥接冷却与辅助送风。
+- **[自定义打印机与喷嘴预设](./skills/3d/bambu-studio/zh-CN/custom-printer/SKILL.md)** — 定义可打印范围，生成匹配的材料及工艺选项。
+- **[插销、销钉与按扣配合](./skills/3d/bambu-studio/zh-CN/cut-connectors/SKILL.md)** — 布置连接孔，分别调节侧向余量与插入深度。
+- **[设备状态、速度档位与温度调整](./skills/3d/bambu-studio/zh-CN/device-controls/SKILL.md)** — 读取实时温度及 AMS 状态，切换当前任务速度档。
+- **[燕尾榫凹槽与滑入间隙](./skills/3d/bambu-studio/zh-CN/dovetail/SKILL.md)** — 设置咬合切面，在榫槽周围保留足够的实体厚度。
+- **[切片文件、G-code、发送与打印单盘](./skills/3d/bambu-studio/zh-CN/export-job/SKILL.md)** — 区分可编辑项目、本地机器指令、仅传文件与立即打印。
+- **[分层指定耗材打印顺序](./skills/3d/bambu-studio/zh-CN/filament-order/SKILL.md)** — 指定首层耗材优先级，在后续层区间调整颜色顺序。
+- **[动态流量与压力提前系数 K](./skills/3d/bambu-studio/zh-CN/flow-dynamics/SKILL.md)** — 按线宽变化或转角选择 K 值，关联对应耗材。
+- **[流量比例校准与精调](./skills/3d/bambu-studio/zh-CN/flow-rate/SKILL.md)** — 比较粗调和精调样片顶面，保存校准后的耗材预设。
+- **[换色冲刷矩阵与乘数](./skills/3d/bambu-studio/zh-CN/flush-matrix/SKILL.md)** — 按换出与换入方向读取每组数据，缩放计算出的冲刷量。
+- **[冲刷到填充、支撑或指定对象](./skills/3d/bambu-studio/zh-CN/flush-options/SKILL.md)** — 让过渡料进入可用路径，判断剩余废料量。
+- **[绒毛表面纹理与尺寸边界](./skills/3d/bambu-studio/zh-CN/fuzzy-skin/SKILL.md)** — 限制扰动的轮廓范围，控制纹理尺度。
+- **[稀疏填充密度与图案结构](./skills/3d/bambu-studio/zh-CN/infill-patterns/SKILL.md)** — 对比实心顶层下方连续、交叉与分支路径。
+- **[熨烫范围、流量与间距](./skills/3d/bambu-studio/zh-CN/ironing/SKILL.md)** — 平整外露水平面，控制积料与额外耗时。
+- **[仅局域网连接与存储介质](./skills/3d/bambu-studio/zh-CN/lan-only/SKILL.md)** — 通过局域网发现或访问码连接，区分本地传输与云端任务。
+- **[按层暂停与更换耗材丝](./skills/3d/bambu-studio/zh-CN/layer-events/SKILL.md)** — 在指定层开始之前插入人工操作或自动换料。
+- **[层高与挤出线宽](./skills/3d/bambu-studio/zh-CN/layer-profile/SKILL.md)** — 区分垂直分层精度与各种走线的横向宽度。
+- **[测量边长、直径与偏移](./skills/3d/bambu-studio/zh-CN/measure/SKILL.md)** — 读取几何特征，区分直线距离与 XYZ 分量。
+- **[布尔运算的运算体与结果](./skills/3d/bambu-studio/zh-CN/mesh-boolean/SKILL.md)** — 安排差集的先后顺序，区分并集与交集。
+- **[非流形修复与网格简化](./skills/3d/bambu-studio/zh-CN/mesh-repair/SKILL.md)** — 修复开边，减少三角面并保留关键轮廓。
+- **[局部填充、墙与速度修改器](./skills/3d/bambu-studio/zh-CN/modifiers/SKILL.md)** — 按重叠体积或高度区间覆盖工艺参数。
+- **[世界坐标与物体坐标下的移动旋转](./skills/3d/bambu-studio/zh-CN/move-rotate/SKILL.md)** — 相对父对象定位零件，区分平移与旋转。
+- **[用负零件制作可调空腔](./skills/3d/bambu-studio/zh-CN/negative-parts/SKILL.md)** — 切片时仅从父对象减去基础形状或导入的网格。
+- **[自动朝向与选择底面](./skills/3d/bambu-studio/zh-CN/orient-face/SKILL.md)** — 比较自动朝向与手动指定贴板面。
+- **[悬垂分档降速与桥接速度](./skills/3d/bambu-studio/zh-CN/overhang-speed/SKILL.md)** — 读懂料线悬空百分比并单独调节完整跨桥。
+- **[走线类型、浮空区域与薄壁](./skills/3d/bambu-studio/zh-CN/path-inspection/SKILL.md)** — 区分空驶和挤出，向下追查一层判断承托是否缺失。
+- **[平面剪切与切后朝向](./skills/3d/bambu-studio/zh-CN/planar-cut/SKILL.md)** — 定位切割面、选择保留侧，决定独立落盘还是保留零件位置。
+- **[多盘选择、锁定与切片](./skills/3d/bambu-studio/zh-CN/plates/SKILL.md)** — 跨盘移动对象，指定参与全局整理的盘。
+- **[用户预设与项目参数](./skills/3d/bambu-studio/zh-CN/preset-library/SKILL.md)** — 区分机器、材料、工艺预设副本与 3MF 内嵌参数。
+- **[单层隔离与路径回放](./skills/3d/bambu-studio/zh-CN/preview-sliders/SKILL.md)** — 配合纵向层范围与横向移动滑块定位指定挤出路径。
+- **[擦料塔宽度、斜肋与材料清理量](./skills/3d/bambu-studio/zh-CN/prime-tower/SKILL.md)** — 预留擦料塔空间，区分恢复挤出和颜色冲刷。
+- **[全局工艺与对象覆盖](./skills/3d/bambu-studio/zh-CN/process-scope/SKILL.md)** — 设置共享默认值，批量修改对象并追溯局部参数。
+- **[3MF 项目与模型导入](./skills/3d/bambu-studio/zh-CN/project-files/SKILL.md)** — 区分项目与模型数据，保留可复用的多盘布局。
+- **[回抽覆盖与 Z 抬升](./skills/3d/bambu-studio/zh-CN/retraction/SKILL.md)** — 分别设置耗材回抽量、空驶触发距离与喷嘴抬升量。
+- **[等比例缩放、单轴比例与精确尺寸](./skills/3d/bambu-studio/zh-CN/scale-size/SKILL.md)** — 用毫米指定包围尺寸，或按百分比分别缩放各轴。
+- **[斜拼接缝的斜坡与角点选择](./skills/3d/bambu-studio/zh-CN/scarf-seams/SKILL.md)** — 按材料设置斜坡形状，由工艺控制应用位置。
+- **[接缝位置与 Z 缝绘制](./skills/3d/bambu-studio/zh-CN/seam-placement/SKILL.md)** — 用自动选点、指定区域与屏蔽区控制各层起点。
+- **[逐层、逐件与机头避让](./skills/3d/bambu-studio/zh-CN/sequence/SKILL.md)** — 调整整件打印顺序，判断逐件打印的平面与高度限制。
+- **[墙层数与实心壳体厚度](./skills/3d/bambu-studio/zh-CN/shells/SKILL.md)** — 控制侧壁圈数并保留顶底最小实心厚度。
+- **[打印中跳过失败对象](./skills/3d/bambu-studio/zh-CN/skip-objects/SKILL.md)** — 按盘面位置跳过指定对象，让其余对象继续打印。
+- **[Skirt 圈数与筏层分离](./skills/3d/bambu-studio/zh-CN/skirt-raft/SKILL.md)** — 区分外围独立引料线与模型下方的承托底座。
+- **[分盘时间与耗材估算](./skills/3d/bambu-studio/zh-CN/slice-estimates/SKILL.md)** — 比较路径成本并分开核算模型、冲刷与擦料塔用料。
+- **[分区速度与加速度限制](./skills/3d/bambu-studio/zh-CN/speed-acceleration/SKILL.md)** — 设置墙与空驶目标速度，理解短线段的速度限制。
+- **[旋转花瓶与连续抬升](./skills/3d/bambu-studio/zh-CN/spiral-vase/SKILL.md)** — 把单一轮廓转为连续上升的单墙并保留实心底部。
+- **[拆分壳体与组合对象](./skills/3d/bambu-studio/zh-CN/split-merge/SKILL.md)** — 保留多零件配准用于涂色，或拆开壳体独立摆放。
+- **[STEP 网格精度与装配位置](./skills/3d/bambu-studio/zh-CN/step-import/SKILL.md)** — 将 CAD 曲面转为切片网格时平衡弦高误差与三角形数量。
+- **[专用支撑界面耗材](./skills/3d/bambu-studio/zh-CN/support-filament/SKILL.md)** — 仅为接触层分配易分离材料，设置零间隙支撑。
+- **[支撑间隙与致密接触层](./skills/3d/bambu-studio/zh-CN/support-gap/SKILL.md)** — 分别调节上下与侧向间隙，承托悬空首道线。
+- **[支撑绘制与角度限制填充](./skills/3d/bambu-studio/zh-CN/support-paint/SKILL.md)** — 在相连面片上绘制强制与屏蔽区域，处理隐藏面。
+- **[普通与树状支撑的自动识别](./skills/3d/bambu-studio/zh-CN/support-types/SKILL.md)** — 选择支撑形态、悬空阈值与允许的起始位置。
+- **[SVG 浮雕、镂空与表面投影](./skills/3d/bambu-studio/zh-CN/svg-shapes/SKILL.md)** — 缩放矢量轮廓，贴合曲面并切换零件用途。
+- **[按层设置喷嘴与热床温度](./skills/3d/bambu-studio/zh-CN/temperatures/SKILL.md)** — 编辑当前板面温度行，区分建议范围与实际目标温度。
+- **[凸字、凹字与平面文字](./skills/3d/bambu-studio/zh-CN/text-shape/SKILL.md)** — 控制字体、曲面环绕与字形相交方式。
+- **[树状支撑样式与分支几何](./skills/3d/bambu-studio/zh-CN/tree-styles/SKILL.md)** — 比较苗条树、粗壮树、有机树和混合树，调整延伸与刚度。
+- **[自适应层高与 Z 曲线编辑](./skills/3d/bambu-studio/zh-CN/variable-layers/SKILL.md)** — 将薄层集中在斜面，按高度刷选并平滑过渡。
+- **[最大体积速度与走线限速](./skills/3d/bambu-studio/zh-CN/volumetric-speed/SKILL.md)** — 按料线尺寸与材料流量上限估算可达线速度。
+- **[经典与 Arachne 薄壁生成](./skills/3d/bambu-studio/zh-CN/wall-generator/SKILL.md)** — 比较固定线宽与变线宽在渐窄边缘的路径。
+- **[墙顺序与悬垂搭接](./skills/3d/bambu-studio/zh-CN/wall-order/SKILL.md)** — 指定墙的先后顺序，判断外侧料线的支撑来源。
+- **[内外轮廓尺寸与象脚补偿](./skills/3d/bambu-studio/zh-CN/xy-compensation/SKILL.md)** — 分别校正测得的径向误差和首层外扩。
+
 ### [Blender](./skills/3d/blender/zh-CN/INDEX.md)
 
 - **[资产浏览器的目录、资源打包与导入方式](./skills/3d/blender/zh-CN/asset-library-packaging/SKILL.md)** — 用目录标识关联分类路径，按源文件更新与本地复用需求选择导入方式。
@@ -2952,6 +3023,72 @@
 - **[手动并集与通配符并集](./skills/data/tableau/zh-CN/wildcard-union/SKILL.md)** — 按名称模式追加文件或工作表中的行，并合并表头不一致的列。
 - **[LOOKUP 偏移与移动窗口](./skills/data/tableau/zh-CN/window-offsets/SKILL.md)** — 按分区顺序查找相邻值、求指定区间的和或计算最近三个标记的平均值。
 - **[动态区域可见性与工作表切换](./skills/data/tableau/zh-CN/zone-visibility/SKILL.md)** — 用一个参数和互补的布尔字段切换整张工作表或整个容器。
+
+### [TradingView](./skills/data/tradingview/zh-CN/INDEX.md)
+
+- **[股息调整、拆分与连续期货向后调整](./skills/data/tradingview/zh-CN/adjustments/SKILL.md)** — 区分公司事件标记与历史价格数据调整。
+- **[警报通知、占位符与 Webhook JSON](./skills/data/tradingview/zh-CN/alert-actions/SKILL.md)** — 配置通知渠道，将替换后的警报字段作为 JSON 正文发送。
+- **[多条件警报与自选表警报](./skills/data/tradingview/zh-CN/alert-combinations/SKILL.md)** — 为单个商品组合条件，或对动态自选表逐项计算同一条件。
+- **[价格、指标与绘图警报](./skills/data/tradingview/zh-CN/alert-conditions/SKILL.md)** — 为服务器警报选择序列、运算符与边界。
+- **[警报频率、收盘确认与到期](./skills/data/tradingview/zh-CN/alert-frequency/SKILL.md)** — 控制重复触发，区分K线内事件与收盘确认。
+- **[警报管理器、克隆、预设与日志](./skills/data/tradingview/zh-CN/alerts-manager/SKILL.md)** — 暂停规则、复用条件，区分当前状态与历史触发记录。
+- **[锚定 VWAP 的起点与加权](./skills/data/tradingview/zh-CN/anchored-vwap/SKILL.md)** — 移动计算起点，读取从锚点开始的累计成交量加权均价线。
+- **[K线回放起点、速度与步进](./skills/data/tradingview/zh-CN/bar-replay/SKILL.md)** — 在历史K线处截断图表，分别控制回放速度和步长。
+- **[空心K线、成交量蜡烛图与平均K线](./skills/data/tradingview/zh-CN/candle-types/SKILL.md)** — 解读实体填充、宽度与合成开收盘价。
+- **[导出图表数据与指标值到 CSV](./skills/data/tradingview/zh-CN/chart-csv/SKILL.md)** — 控制已载入的历史范围，选择网格中需要下载的图表。
+- **[多图表网格与窗格大小](./skills/data/tradingview/zh-CN/chart-grid/SKILL.md)** — 联动调整分隔线，在图表和指标窗格之间切换焦点。
+- **[前往日期、定点缩放与重置视图](./skills/data/tradingview/zh-CN/chart-navigation/SKILL.md)** — 定位指定时刻或自定义区间，快速返回最近的K线。
+- **[图表快照、图片链接与本地副本](./skills/data/tradingview/zh-CN/chart-snapshot/SKILL.md)** — 在快照链接、剪贴板图片与本地图片文件之间选择。
+- **[图表主题与设置模板](./skills/data/tradingview/zh-CN/chart-themes/SKILL.md)** — 保存画布、K线和坐标样式，并应用到同一布局的多个图表。
+- **[彩色标记与共享标记列表](./skills/data/tradingview/zh-CN/color-flags/SKILL.md)** — 将自选表与筛选器中的商品按标记颜色汇集到列表。
+- **[比较商品叠加与独立窗格](./skills/data/tradingview/zh-CN/compare-symbols/SKILL.md)** — 选择共用百分比基准、独立价格坐标或单独的绘图区。
+- **[数据窗口与图表表格视图](./skills/data/tradingview/zh-CN/data-window/SKILL.md)** — 读取单根K线的开高低收与指标值，或逐行比较相邻数据。
+- **[深度回测日期范围与更新](./skills/data/tradingview/zh-CN/deep-backtesting/SKILL.md)** — 将报告计算范围扩展到已载入历史之外，再恢复图表时段。
+- **[电脑版跨显示器标签页联动](./skills/data/tradingview/zh-CN/desktop-links/SKILL.md)** — 通过彩色标签在不同窗口与筛选器间同步商品切换。
+- **[绘图的布局内同步与全局同步](./skills/data/tradingview/zh-CN/drawing-sync/SKILL.md)** — 设定新绘图的默认同步范围，单独更改已有对象。
+- **[绘图收藏栏、连续绘制与锁定](./skills/data/tradingview/zh-CN/drawing-toolbar/SKILL.md)** — 将常用工具放入浮动栏，控制连续绘制并保护图形位置。
+- **[斐波那契回撤与趋势扩展](./skills/data/tradingview/zh-CN/fibonacci/SKILL.md)** — 用两点或三点定位，在常规或对数坐标上计算自定义层级。
+- **[固定范围成交量分布图与价值区域](./skills/data/tradingview/zh-CN/fixed-volume-profile/SKILL.md)** — 指定 FRVP 样本，按价格汇总成交量并定位 POC、VAH、VAL。
+- **[指标库、输入参数与窗格位置](./skills/data/tradingview/zh-CN/indicator-settings/SKILL.md)** — 添加指标，调整各条曲线并在窗格间移动。
+- **[将指标应用于另一指标的输出](./skills/data/tradingview/zh-CN/indicator-source/SKILL.md)** — 连接两项指标的输入输出，确认实际使用的来源。
+- **[保存与替换指标模板](./skills/data/tradingview/zh-CN/indicator-templates/SKILL.md)** — 保存整组指标参数，识别应用模板时被替换的内容。
+- **[指标的多时间周期计算](./skills/data/tradingview/zh-CN/indicator-timeframe/SKILL.md)** — 将高周期数值映射到图表K线，控制更新时机。
+- **[按时间周期控制绘图和指标可见性](./skills/data/tradingview/zh-CN/interval-visibility/SKILL.md)** — 仅在选定周期类别或数值范围内显示对象。
+- **[键入时间周期与收藏栏](./skills/data/tradingview/zh-CN/intervals/SKILL.md)** — 用键盘切换K线时长，将自定义周期固定到工具栏。
+- **[布局内同步与图表分组](./skills/data/tradingview/zh-CN/layout-sync/SKILL.md)** — 分别联动商品、周期、十字光标与可见日期范围。
+- **[磁铁模式与开高低收吸附](./skills/data/tradingview/zh-CN/magnet-mode/SKILL.md)** — 在放置锚点或编辑已有节点时临时切换吸附。
+- **[市场深度阶梯与价格步长](./skills/data/tradingview/zh-CN/market-depth/SKILL.md)** — 读取买卖盘列，区分价格阶梯操作与普通订单面板。
+- **[保存、复制与打开命名布局](./skills/data/tradingview/zh-CN/named-layouts/SKILL.md)** — 将图表状态保存在独立工作区，区分自动保存与创建副本。
+- **[对象树分组、锁定与显示层级](./skills/data/tradingview/zh-CN/object-tree/SKILL.md)** — 建立嵌套绘图组，调整图形与曲线的前后顺序。
+- **[模拟包围单与图上订单线拖动](./skills/data/tradingview/zh-CN/order-brackets/SKILL.md)** — 附加止盈与止损子单，移动投影价位并查看联动状态。
+- **[模拟订单面板与订单类型](./skills/data/tradingview/zh-CN/order-panel/SKILL.md)** — 对比市价、限价、止损及止损限价单的表单与状态变化。
+- **[模拟交易账户与余额重置](./skills/data/tradingview/zh-CN/paper-account/SKILL.md)** — 切换模拟账户，明确重置余额时会清除哪些记录。
+- **[平行通道与绘图模板](./skills/data/tradingview/zh-CN/parallel-channel/SKILL.md)** — 设定基线与偏移量，在同类工具间复用外观设置。
+- **[固定、合并与锁定价格坐标](./skills/data/tradingview/zh-CN/pin-scales/SKILL.md)** — 为序列分配坐标，缩放时保持价格与K线的比例。
+- **[Pine 编辑器版本、图表更新与日志](./skills/data/tradingview/zh-CN/pine-editor/SKILL.md)** — 管理脚本版本，更新图表实例，从日志跳转到对应K线。
+- **[脚本发布范围与访问权限](./skills/data/tradingview/zh-CN/pine-publishing/SKILL.md)** — 区分发布可见范围、源码可见性与脚本使用权限。
+- **[Pine 筛选器来源、输出与重新扫描](./skills/data/tradingview/zh-CN/pine-screener/SKILL.md)** — 在图形界面用兼容指标扫描自选表或指数成分。
+- **[多头与空头仓位绘图参数](./skills/data/tradingview/zh-CN/position-drawing/SKILL.md)** — 读取图上入场、目标、止损、风险回报比与估算数量。
+- **[快速搜索图表命令](./skills/data/tradingview/zh-CN/quick-search/SKILL.md)** — 直接查找工具和设置，通过历史记录再次调用命令。
+- **[临时测量与日期、价格范围绘图](./skills/data/tradingview/zh-CN/range-measure/SKILL.md)** — 读取两点间的跳动数、百分比、经过时间与K线数。
+- **[砖形图与范围K线](./skills/data/tradingview/zh-CN/renko-range/SKILL.md)** — 设定砖块大小或价格跳动范围，区分投影与已完成K线。
+- **[多图同步回放与历史模拟](./skills/data/tradingview/zh-CN/replay-sync/SKILL.md)** — 协调不同周期的回放，区分回放交易与使用当前行情的控件。
+- **[卡吉图、点数图与新价线](./skills/data/tradingview/zh-CN/reversal-charts/SKILL.md)** — 辨别转向、换列与新增线条各自的触发条件。
+- **[自动、对数、百分比与反转坐标](./skills/data/tradingview/zh-CN/scale-modes/SKILL.md)** — 选择价格到纵向距离的映射方式，定位相对坐标的起算点。
+- **[筛选器列集、周期与自动刷新](./skills/data/tradingview/zh-CN/screener-columns/SKILL.md)** — 在多个周期并列同一字段，控制表格更新频率。
+- **[保存滤网、转入自选表与导出 CSV](./skills/data/tradingview/zh-CN/screener-export/SKILL.md)** — 分别保存可重复运行的条件、选定商品列表和表格快照。
+- **[股票、加密货币与外汇筛选条件](./skills/data/tradingview/zh-CN/screener-filters/SKILL.md)** — 选择商品范围，组合数值与技术条件。
+- **[秒级周期与逐笔K线](./skills/data/tradingview/zh-CN/seconds-ticks/SKILL.md)** — 区分经过时间、成交笔数和最小价格变动。
+- **[交易时段、分隔线与时区](./skills/data/tradingview/zh-CN/sessions/SKILL.md)** — 指定载入的日内K线范围，并调整时间轴的标注方式。
+- **[价差图表与公式商品](./skills/data/tradingview/zh-CN/spread-formulas/SKILL.md)** — 用算术运算组合商品，区分实时成图与日内历史重建。
+- **[策略属性与模拟成交参数](./skills/data/tradingview/zh-CN/strategy-properties/SKILL.md)** — 设置初始资金、订单大小、费用和历史成交精度。
+- **[策略测试器指标与交易列表](./skills/data/tradingview/zh-CN/strategy-report/SKILL.md)** — 打开策略报告，查看权益曲线单点并按标签页导出。
+- **[商品代码搜索与交易所前缀](./skills/data/tradingview/zh-CN/symbol-search/SKILL.md)** — 用交易所前缀区分同名代码，识别到期合约与连续期货。
+- **[时间价格机会分布图](./skills/data/tradingview/zh-CN/tpo-profile/SKILL.md)** — 设置 TPO 分布的时间块和价格行，读取字母密度。
+- **[趋势线、射线与约束克隆](./skills/data/tradingview/zh-CN/trend-lines/SKILL.md)** — 控制端点延伸、角度约束与平行副本。
+- **[成交量轨迹图的单元格与失衡](./skills/data/tradingview/zh-CN/volume-footprint/SKILL.md)** — 读取单根K线内各价位的成交量，设置聚合粒度与高亮条件。
+- **[自选表高级视图与 TXT 导入导出](./skills/data/tradingview/zh-CN/watchlist-data/SKILL.md)** — 配置报价列，导入导出带交易所前缀的商品列表。
+- **[自选表板块与手动排序](./skills/data/tradingview/zh-CN/watchlist-sections/SKILL.md)** — 插入板块标题，移动商品行并在排序后恢复自定义顺序。
 
 ## 系统与效率工具 (`system`)
 
