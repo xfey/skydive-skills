@@ -10,5 +10,121 @@
   },
   "website": "https://www.audacityteam.org/",
   "os": ["macos", "windows", "linux"],
-  "brandColor": "#1357D8"
+  "brandColor": "#1357D8",
+  "sections": [
+    {
+      "id": "recording",
+      "title": {
+        "en": "Recording",
+        "zh-CN": "录音"
+      },
+      "skills": [
+        "sample-rates",
+        "recording-meter",
+        "system-audio",
+        "overdub-latency",
+        "record-triggers",
+        "punch-roll"
+      ]
+    },
+    {
+      "id": "clip-editing",
+      "title": {
+        "en": "Clip Editing",
+        "zh-CN": "片段编辑"
+      },
+      "skills": [
+        "shortcuts",
+        "scrub-seek",
+        "selection-snap",
+        "loop-region",
+        "smart-clips",
+        "split-join",
+        "zero-crossings",
+        "crossfades",
+        "beats-stretch",
+        "pitch-tempo",
+        "stereo-channels"
+      ]
+    },
+    {
+      "id": "labels-sync",
+      "title": {
+        "en": "Labels & Sync",
+        "zh-CN": "标签与同步"
+      },
+      "skills": [
+        "labels",
+        "labeled-audio",
+        "sync-lock",
+        "beat-labels",
+        "label-sounds",
+        "truncate-silence"
+      ]
+    },
+    {
+      "id": "spectral-analysis",
+      "title": {
+        "en": "Spectral Analysis",
+        "zh-CN": "频谱分析"
+      },
+      "skills": [
+        "multi-view",
+        "spectrogram",
+        "plot-spectrum",
+        "spectral-edit",
+        "contrast"
+      ]
+    },
+    {
+      "id": "audio-repair",
+      "title": {
+        "en": "Audio Repair",
+        "zh-CN": "音频修复"
+      },
+      "skills": [
+        "noise-reduction",
+        "noise-gate",
+        "click-repair",
+        "sample-drawing",
+        "vocal-isolation"
+      ]
+    },
+    {
+      "id": "mixing-effects",
+      "title": {
+        "en": "Mixing & Effects",
+        "zh-CN": "混音与效果"
+      },
+      "skills": [
+        "realtime-effects",
+        "envelope",
+        "auto-duck",
+        "equalizers",
+        "compressor",
+        "limiter",
+        "delay",
+        "reverb",
+        "level-targets",
+        "mix-render"
+      ]
+    },
+    {
+      "id": "macros-export",
+      "title": {
+        "en": "Macros & Export",
+        "zh-CN": "宏与导出"
+      },
+      "skills": [
+        "project-storage",
+        "nyquist-plugins",
+        "batch-macros",
+        "ffmpeg",
+        "export-audio",
+        "channel-mapping",
+        "export-multiple",
+        "lufs-delivery"
+      ]
+    }
+  ]
 }

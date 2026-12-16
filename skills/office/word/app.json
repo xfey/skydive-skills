@@ -10,5 +10,124 @@
   },
   "website": "https://www.microsoft.com/microsoft-365/word",
   "os": ["macos", "windows"],
-  "brandColor": "#185ABD"
+  "brandColor": "#185ABD",
+  "sections": [
+    {
+      "id": "styles-formatting",
+      "title": {
+        "en": "Styles & Formatting",
+        "zh-CN": "样式与格式"
+      },
+      "skills": [
+        "formatting-diagnostics",
+        "themes-style-sets",
+        "style-types",
+        "multilevel-headings",
+        "outline-navigation",
+        "spacing-grid",
+        "tabs-leaders",
+        "paragraph-pagination",
+        "format-style-replace",
+        "special-replace",
+        "wildcard-groups"
+      ]
+    },
+    {
+      "id": "page-layout",
+      "title": {
+        "en": "Page Layout",
+        "zh-CN": "页面布局"
+      },
+      "skills": [
+        "mirror-margins",
+        "section-breaks",
+        "mixed-orientation",
+        "columns-breaks",
+        "header-footer-links",
+        "page-number-formats",
+        "styleref-headers",
+        "line-numbering",
+        "watermark-page-borders"
+      ]
+    },
+    {
+      "id": "tables",
+      "title": {
+        "en": "Tables",
+        "zh-CN": "表格"
+      },
+      "skills": [
+        "text-table-conversion",
+        "table-widths",
+        "three-line-tables",
+        "table-pagination",
+        "table-formulas",
+        "paste-special-excel"
+      ]
+    },
+    {
+      "id": "illustrations-equations",
+      "title": {
+        "en": "Illustrations & Equations",
+        "zh-CN": "插图与公式"
+      },
+      "skills": [
+        "wrap-anchors",
+        "drawing-selection",
+        "linked-text-boxes",
+        "equation-input",
+        "equation-numbering"
+      ]
+    },
+    {
+      "id": "references",
+      "title": {
+        "en": "References",
+        "zh-CN": "引用"
+      },
+      "skills": [
+        "custom-toc",
+        "captions-figures",
+        "bookmarks-cross-references",
+        "note-separators",
+        "citations-bibliography",
+        "index-entries"
+      ]
+    },
+    {
+      "id": "fields-merge",
+      "title": {
+        "en": "Fields & Merge",
+        "zh-CN": "域与邮件合并"
+      },
+      "skills": [
+        "template-organizer",
+        "autotext-building-blocks",
+        "content-controls",
+        "field-controls",
+        "nested-if-fields",
+        "excel-mail-merge",
+        "merge-field-switches",
+        "label-merge"
+      ]
+    },
+    {
+      "id": "review-export",
+      "title": {
+        "en": "Review & Export",
+        "zh-CN": "审阅与导出"
+      },
+      "skills": [
+        "split-compare-windows",
+        "comment-threads",
+        "track-changes",
+        "compare-combine",
+        "restrict-editing",
+        "accessibility-checker",
+        "document-inspector",
+        "font-embedding",
+        "pdf-bookmarks"
+      ]
+    }
+  ]
 }

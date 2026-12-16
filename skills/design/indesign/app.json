@@ -10,5 +10,137 @@
   },
   "website": "https://www.adobe.com/products/indesign.html",
   "os": ["macos", "windows"],
-  "brandColor": "#FF3366"
+  "brandColor": "#FF3366",
+  "sections": [
+    {
+      "id": "page-layout",
+      "title": {
+        "en": "Page Layout",
+        "zh-CN": "页面布局"
+      },
+      "skills": [
+        "bleed-slug",
+        "spread-shuffling",
+        "parent-pages",
+        "section-numbering",
+        "layout-grids",
+        "baseline-grid",
+        "alternate-layouts",
+        "screen-modes"
+      ]
+    },
+    {
+      "id": "text-flow",
+      "title": {
+        "en": "Text Flow",
+        "zh-CN": "文本排布"
+      },
+      "skills": [
+        "text-threading",
+        "autoflow",
+        "smart-text-reflow",
+        "keep-options",
+        "span-split-columns",
+        "anchored-objects",
+        "text-wrap"
+      ]
+    },
+    {
+      "id": "typography",
+      "title": {
+        "en": "Typography",
+        "zh-CN": "文字排版"
+      },
+      "skills": [
+        "opentype-glyphs",
+        "kerning-tracking",
+        "composition",
+        "cjk-composition",
+        "optical-margins",
+        "tabs-indents"
+      ]
+    },
+    {
+      "id": "styles-grep",
+      "title": {
+        "en": "Styles & GREP",
+        "zh-CN": "样式与正则"
+      },
+      "skills": [
+        "paragraph-styles",
+        "character-styles",
+        "nested-styles",
+        "grep-styles",
+        "numbered-lists",
+        "quick-apply",
+        "grep-find-change"
+      ]
+    },
+    {
+      "id": "graphics-frames",
+      "title": {
+        "en": "Graphics & Frames",
+        "zh-CN": "图形与框架"
+      },
+      "skills": [
+        "import-layers",
+        "links-relink",
+        "display-performance",
+        "frame-fitting",
+        "compound-paths",
+        "effects-transparency",
+        "object-styles",
+        "metadata-captions"
+      ]
+    },
+    {
+      "id": "tables-merge",
+      "title": {
+        "en": "Tables & Merge",
+        "zh-CN": "表格与合并"
+      },
+      "skills": [
+        "table-styles",
+        "table-pagination",
+        "data-merge-fields",
+        "data-merge-layout",
+        "conditional-text"
+      ]
+    },
+    {
+      "id": "books-links",
+      "title": {
+        "en": "Books & Links",
+        "zh-CN": "书籍与引用"
+      },
+      "skills": [
+        "book-sync",
+        "running-headers",
+        "footnotes-endnotes",
+        "cross-references",
+        "table-of-contents",
+        "indexing",
+        "hyperlinks"
+      ]
+    },
+    {
+      "id": "print-export",
+      "title": {
+        "en": "Print & Export",
+        "zh-CN": "印刷与导出"
+      },
+      "skills": [
+        "color-swatches",
+        "black-overprint",
+        "separations-preview",
+        "live-preflight",
+        "package",
+        "booklet-imposition",
+        "print-pdf",
+        "tagged-pdf",
+        "epub-layout",
+        "idml-exchange"
+      ]
+    }
+  ]
 }

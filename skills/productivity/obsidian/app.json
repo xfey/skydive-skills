@@ -10,5 +10,124 @@
   },
   "website": "https://obsidian.md/",
   "os": ["macos", "windows", "linux"],
-  "brandColor": "#7C3AED"
+  "brandColor": "#7C3AED",
+  "sections": [
+    {
+      "id": "workspace",
+      "title": {
+        "en": "Workspace",
+        "zh-CN": "工作区"
+      },
+      "skills": [
+        "vault-switcher",
+        "quick-switcher",
+        "command-palette",
+        "hotkeys-ribbon",
+        "tab-groups",
+        "linked-views",
+        "workspace-layouts",
+        "bookmarks",
+        "plugin-management",
+        "appearance-snippets"
+      ]
+    },
+    {
+      "id": "note-editing",
+      "title": {
+        "en": "Note Editing",
+        "zh-CN": "笔记编辑"
+      },
+      "skills": [
+        "editing-modes",
+        "outline-folding",
+        "find-replace",
+        "multiple-cursors",
+        "callouts",
+        "markdown-tables",
+        "math-mermaid",
+        "footnotes-comments",
+        "note-composer"
+      ]
+    },
+    {
+      "id": "links-search",
+      "title": {
+        "en": "Links & Search",
+        "zh-CN": "链接与搜索"
+      },
+      "skills": [
+        "internal-links",
+        "heading-block-links",
+        "embeds",
+        "link-mentions",
+        "nested-tags",
+        "search-scope",
+        "search-tasks-properties",
+        "embedded-query"
+      ]
+    },
+    {
+      "id": "bases",
+      "title": {
+        "en": "Bases",
+        "zh-CN": "数据库"
+      },
+      "skills": [
+        "property-types",
+        "properties-sidebar",
+        "bases-embeds",
+        "bases-filters",
+        "bases-table",
+        "bases-cards",
+        "bases-kanban",
+        "bases-formulas"
+      ]
+    },
+    {
+      "id": "canvas-graph",
+      "title": {
+        "en": "Canvas & Graph",
+        "zh-CN": "白板与图谱"
+      },
+      "skills": [
+        "canvas-cards",
+        "canvas-connections",
+        "canvas-layout",
+        "graph-filters",
+        "graph-forces"
+      ]
+    },
+    {
+      "id": "capture-templates",
+      "title": {
+        "en": "Capture & Templates",
+        "zh-CN": "采集与模板"
+      },
+      "skills": [
+        "templates",
+        "daily-notes",
+        "unique-notes",
+        "audio-recorder",
+        "web-viewer",
+        "web-clipper",
+        "uri-actions"
+      ]
+    },
+    {
+      "id": "files-sync",
+      "title": {
+        "en": "Files & Sync",
+        "zh-CN": "文件与同步"
+      },
+      "skills": [
+        "attachment-paths",
+        "pdf-navigation",
+        "pdf-export",
+        "slides",
+        "sync-setup",
+        "sync-history",
+        "file-recovery"
+      ]
+    }
+  ]
 }

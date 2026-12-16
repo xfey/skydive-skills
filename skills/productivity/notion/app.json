@@ -10,5 +10,124 @@
   },
   "website": "https://www.notion.com/",
   "os": ["macos", "windows"],
-  "brandColor": "#191919"
+  "brandColor": "#191919",
+  "sections": [
+    {
+      "id": "pages-blocks",
+      "title": {
+        "en": "Pages & Blocks",
+        "zh-CN": "页面与区块"
+      },
+      "skills": [
+        "block-actions",
+        "markdown-shortcuts",
+        "headings-and-callouts",
+        "column-layouts",
+        "page-style-lock",
+        "simple-tables",
+        "equations",
+        "mermaid-diagrams",
+        "mentions-backlinks",
+        "synced-blocks"
+      ]
+    },
+    {
+      "id": "databases",
+      "title": {
+        "en": "Databases",
+        "zh-CN": "数据库"
+      },
+      "skills": [
+        "database-placement",
+        "table-columns",
+        "database-layouts",
+        "unique-id",
+        "status-and-color",
+        "sub-items",
+        "database-templates",
+        "template-linked-filters",
+        "csv-merge"
+      ]
+    },
+    {
+      "id": "views-charts",
+      "title": {
+        "en": "Views & Charts",
+        "zh-CN": "视图与图表"
+      },
+      "skills": [
+        "linked-views",
+        "filters-sorts",
+        "list-gallery-feed",
+        "board-groups",
+        "calendar-timeline",
+        "timeline-dependencies",
+        "map-view",
+        "chart-axes",
+        "donut-charts",
+        "dashboard-views"
+      ]
+    },
+    {
+      "id": "relations-formulas",
+      "title": {
+        "en": "Relations & Formulas",
+        "zh-CN": "关联与公式"
+      },
+      "skills": [
+        "relations",
+        "rollups",
+        "formula-editor",
+        "formula-dates",
+        "formula-progress",
+        "formula-relation-lists"
+      ]
+    },
+    {
+      "id": "forms-automations",
+      "title": {
+        "en": "Forms & Automations",
+        "zh-CN": "表单与自动化"
+      },
+      "skills": [
+        "form-builder",
+        "form-access",
+        "button-blocks",
+        "database-buttons",
+        "database-automations",
+        "webhook-actions"
+      ]
+    },
+    {
+      "id": "teamspaces",
+      "title": {
+        "en": "Teamspaces",
+        "zh-CN": "团队协作区"
+      },
+      "skills": [
+        "teamspaces",
+        "sharing-guests",
+        "database-access",
+        "comment-threads",
+        "wiki-verification",
+        "version-history"
+      ]
+    },
+    {
+      "id": "workspace-sites",
+      "title": {
+        "en": "Workspace & Sites",
+        "zh-CN": "工作区与网站"
+      },
+      "skills": [
+        "desktop-navigation",
+        "quick-find",
+        "offline-pages",
+        "document-import",
+        "page-export",
+        "site-publishing",
+        "site-customization"
+      ]
+    }
+  ]
 }

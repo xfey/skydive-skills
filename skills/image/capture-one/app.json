@@ -10,5 +10,127 @@
   },
   "website": "https://www.captureone.com/",
   "os": ["macos", "windows"],
-  "brandColor": "#00D7F5"
+  "brandColor": "#00D7F5",
+  "sections": [
+    {
+      "id": "library",
+      "title": {
+        "en": "Library",
+        "zh-CN": "资源库"
+      },
+      "skills": [
+        "workspace-shortcuts",
+        "catalog-storage",
+        "session-folders",
+        "import-naming",
+        "collections",
+        "cull-focus",
+        "ratings-filters",
+        "keywords-xmp",
+        "variants-edit-selected",
+        "eip-packaging"
+      ]
+    },
+    {
+      "id": "tethered-capture",
+      "title": {
+        "en": "Tethered Capture",
+        "zh-CN": "联机拍摄"
+      },
+      "skills": [
+        "tether-routing",
+        "next-capture-adjustments",
+        "live-view-focus",
+        "overlay-guides",
+        "ai-crop",
+        "retether-preview",
+        "live-review"
+      ]
+    },
+    {
+      "id": "lens-composition",
+      "title": {
+        "en": "Lens & Composition",
+        "zh-CN": "镜头与构图"
+      },
+      "skills": [
+        "lens-corrections",
+        "lcc-calibration",
+        "crop-rotation",
+        "keystone",
+        "panorama",
+        "hdr-merge"
+      ]
+    },
+    {
+      "id": "exposure-color",
+      "title": {
+        "en": "Exposure & Color",
+        "zh-CN": "曝光与颜色"
+      },
+      "skills": [
+        "base-characteristics",
+        "white-balance-readouts",
+        "exposure-hdr",
+        "levels",
+        "curve-channels",
+        "clarity-dehaze",
+        "color-editor-range",
+        "color-balance",
+        "skin-uniformity",
+        "black-white",
+        "normalize"
+      ]
+    },
+    {
+      "id": "layers-masks",
+      "title": {
+        "en": "Layers & Masks",
+        "zh-CN": "图层与蒙版"
+      },
+      "skills": [
+        "layer-types",
+        "brush-edges",
+        "gradient-handles",
+        "ai-masking",
+        "luma-range",
+        "combine-masks",
+        "mask-refinement",
+        "style-brushes"
+      ]
+    },
+    {
+      "id": "details-retouch",
+      "title": {
+        "en": "Details & Retouch",
+        "zh-CN": "细节与修饰"
+      },
+      "skills": [
+        "dust-spots",
+        "retouch-faces",
+        "noise-reduction",
+        "sharpening",
+        "moire-grain"
+      ]
+    },
+    {
+      "id": "styles-recipes",
+      "title": {
+        "en": "Styles & Recipes",
+        "zh-CN": "样式与配方"
+      },
+      "skills": [
+        "layered-styles",
+        "reference-matching",
+        "speed-edit",
+        "clipboard-layers",
+        "photoshop-roundtrip",
+        "export-recipes",
+        "recipe-destinations",
+        "recipe-proofing",
+        "contact-sheets",
+        "print-layout"
+      ]
+    }
+  ]
 }

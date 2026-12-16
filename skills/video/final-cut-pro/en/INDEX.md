@@ -2,273 +2,296 @@
 
 Organize media, edit magnetic storylines and multicam angles, grade HDR video and deliver mixes by role on Mac.
 
-- **[Reframe 360° video in a flat project](./360-reframe/SKILL.md)**
-  - Animate a virtual view inside spherical footage for a standard export.
-  - `360° video` · `Orientation` · `Field of View`
-- **[Adjustment clip coverage and version switches](./adjustment-clips/SKILL.md)**
-  - Apply one treatment across a sequence and exclude selected overlays.
-  - `Adjustment Clip` · `Roles` · `compositing`
-- **[Angle Editor monitoring and sync repair](./angle-editor/SKILL.md)**
-  - Realign a complete angle or a single recording against a reference frame.
-  - `Angle Editor` · `Monitoring Angle` · `multicam`
-- **[Stereo, dual mono and audio components](./audio-components/SKILL.md)**
-  - Split independent microphones into components and trim them without detaching.
-  - `Audio Configuration` · `Dual Mono` · `components`
-- **[Fade handles, curves and audio crossfades](./audio-fades/SKILL.md)**
-  - Smooth an audio edit using hidden source handles or overlapping expanded audio.
-  - `Crossfade` · `fade handles` · `media handles`
-- **[Audition alternatives, picks and finalization](./audition-picks/SKILL.md)**
-  - Compare cuts or effect versions in a single timeline position.
-  - `Audition` · `Duplicate as Audition` · `preview`
-- **[Auto Mask types and boundary controls](./auto-mask/SKILL.md)**
-  - Select a recognized region or facial feature and refine its boundary.
-  - `Auto Mask` · `smart mask` · `facial features`
-- **[Batch sharing and destination bundles](./batch-destinations/SKILL.md)**
-  - Combine several source items with several delivery presets.
-  - `Batch Share` · `Bundle` · `Destinations`
-- **[Beat Detection grid and magnetic trims](./beat-detection/SKILL.md)**
-  - Align edit points to musical sections, bars and beats.
-  - `Beat Detection` · `snapping` · `music`
-- **[Blade selection, through edits and Join Clips](./blade-through-edits/SKILL.md)**
-  - Split one layer or every intersecting layer and remove continuous cuts.
-  - `Blade All` · `through edit` · `Join Clips`
-- **[Blend modes, opacity and alpha compositing](./blend-alpha/SKILL.md)**
-  - Choose a blend by its neutral value and preserve transparency for delivery.
-  - `Blend Mode` · `Opacity` · `alpha`
-- **[MotionVFX 3D camera tracking and title anchors](./camera-tracking/SKILL.md)**
-  - Transfer solved camera movement to a compatible 3D title.
-  - `mTracker 3D` · `Copy Track` · `MotionVFX`
-- **[Caption sidecars, start times and burn-in](./caption-delivery/SKILL.md)**
-  - Keep timecode references consistent when importing or exporting timed text.
-  - `SRT` · `sidecar` · `closed captions` · `burn-in`
-- **[Transcribe to Captions and styled subtitles](./caption-generation/SKILL.md)**
-  - Choose timed text for delivery or connected titles for styled on-screen speech.
-  - `Transcribe to Captions` · `Generate Captions` · `SRT`
-- **[Caption roles, language copies and format validation](./caption-languages/SKILL.md)**
-  - Keep translations aligned and create separate deliverables by caption format.
-  - `Closed Captions` · `caption roles` · `iTT` · `CEA-608`
-- **[Channel EQ bands, Q and analyzer](./channel-eq/SKILL.md)**
-  - Use the spectrum display to separate rumble, resonances and broad tonal balance.
-  - `Channel EQ` · `high-pass filter` · `analyzer`
-- **[To-do markers, chapters and poster frames](./chapter-markers/SKILL.md)**
-  - Track review points and set navigation chapters with independent thumbnails.
-  - `chapter marker` · `to-do` · `Timeline Index`
-- **[Cinematic mode focus points and depth](./cinematic-focus/SKILL.md)**
-  - Override recorded focus decisions on compatible iPhone Cinematic clips.
-  - `Cinematic mode` · `focus tracking` · `depth of field`
-- **[Color Adjustments and animated exposure](./color-adjustments/SKILL.md)**
-  - Set an editable automatic correction and interpolate a lighting change.
-  - `Color Adjustments` · `Enhance Light and Color` · `keyframes`
-- **[Color Board pucks and tonal ranges](./color-board/SKILL.md)**
-  - Adjust exposure, saturation and color by tonal range.
-  - `Color Board` · `Exposure` · `Saturation`
-- **[Color Curves for luma contrast and channel bias](./color-curves/SKILL.md)**
-  - Anchor tonal ranges and adjust individual RGB channels.
-  - `Color Curves` · `Luma` · `Preserve Luma`
-- **[Intersect Color and Shape Masks](./color-shape-masks/SKILL.md)**
-  - Restrict a sampled color to a spatial region inside one correction.
-  - `Color Mask` · `Shape Mask` · `Intersect`
-- **[Color Wheels, brightness and saturation](./color-wheels/SKILL.md)**
-  - Balance tonal zones using wheel centers and independent side sliders.
-  - `Color Wheels` · `Temperature` · `Tint`
-- **[Command Editor search and custom shortcut sets](./command-editor/SKILL.md)**
-  - Locate an unassigned command, resolve a keyboard collision and transfer a custom set.
-  - `Command Editor` · `keyboard shortcuts` · `command sets`
-- **[Compound clip parents, instances and break apart](./compound-parents/SKILL.md)**
-  - Choose the scope of nested edits and isolate a single instance.
-  - `Compound Clip` · `parent clip` · `Open Clip`
-- **[Compressor presets and editable batches](./compressor-handoff/SKILL.md)**
-  - Use a saved encoding preset from Final Cut Pro or open an adjustable job in Compressor.
-  - `Send to Compressor` · `Compressor Presets` · `batch`
-- **[Compressor gain reduction and Limiter ceiling](./compressor-limiter/SKILL.md)**
-  - Control sustained dynamics before catching brief peaks.
-  - `Compressor` · `Limiter` · `True Peak`
-- **[Trim, Crop and Ken Burns framing](./crop-ken-burns/SKILL.md)**
-  - Choose between revealing lower layers, enlarging a selection and animating a crop.
-  - `Crop` · `Ken Burns` · `Trim`
-- **[Custom LUT input, output and effect order](./custom-lut/SKILL.md)**
-  - Insert a LUT at a deliberate point in the clip effect stack.
-  - `Custom LUT` · `Mix` · `effect order`
-- **[Draw Mask points, tangents and animation](./draw-mask/SKILL.md)**
-  - Build a closed matte and animate its contour separately from overall motion.
-  - `Draw Mask` · `Bézier` · `control points`
-- **[FCPXML versioning, metadata and round trips](./fcpxml-exchange/SKILL.md)**
-  - Choose the interchange scope, metadata view and XML version for another application.
-  - `FCPXML` · `fcpxmld` · `metadata view`
-- **[Green Screen Keyer matte and spill controls](./green-screen-keyer/SKILL.md)**
-  - Refine a chroma key by separating background selection, matte edges and reflected color.
-  - `Green Screen Keyer` · `Sample Color` · `spill`
-- **[Wide Gamut HDR projects and Color Conform](./hdr-color-conform/SKILL.md)**
-  - Coordinate library processing, project color space and clip tone mapping.
-  - `Wide Gamut HDR` · `Color Conform` · `HLG` · `PQ`
-- **[Hold segments, freeze frames and reverse motion](./hold-freeze/SKILL.md)**
-  - Pause inside a retime or insert a separately trimmable still.
-  - `Hold` · `Freeze Frame` · `Reverse Clip`
-- **[Hue/Saturation Curves and sampled ranges](./hue-saturation-curves/SKILL.md)**
-  - Change a sampled hue, its saturation or its brightness without shifting unrelated colors.
-  - `Hue vs Hue` · `Hue vs Sat` · `Luma vs Sat`
-- **[Import storage, folder keywords and camera archives](./import-storage/SKILL.md)**
-  - Preserve camera card structure or link organized files while importing their metadata.
-  - `Media Import` · `Leave files in place` · `camera archive`
+## Libraries & Media
+
 - **[Library storage, consolidation and database backups](./library-storage/SKILL.md)**
   - Move external media into managed storage and distinguish cache files from backups.
   - `Library Properties` · `Consolidate` · `cache`
-- **[Camera LUTs and a Log to Rec. 709 grade](./log-camera-lut/SKILL.md)**
-  - Normalize Log at source and grade the converted image in an SDR project.
-  - `Camera LUT` · `Log` · `Rec. 709`
-- **[Luma Keyer thresholds and transparency](./luma-keyer/SKILL.md)**
-  - Build transparency from brightness when a color sample cannot separate layers.
-  - `Luma Keyer` · `Matte Tools` · `luminance`
-- **[Magnetic Timeline connections and overrides](./magnetic-connections/SKILL.md)**
-  - Move an attachment point or hold a connected clip in project time during an edit.
-  - `Primary Storyline` · `Connected Clips` · `Override Connections`
-- **[Magnetic Mask reference frames and edge repair](./magnetic-mask/SKILL.md)**
-  - Isolate a moving region with positive and negative samples, then correct drift.
-  - `Magnetic Mask` · `reference frame` · `rotoscoping`
-- **[Master files, HDR metadata and export ranges](./master-export/SKILL.md)**
-  - Set the output range, master codec and color space for a deliverable.
-  - `Export File` · `ProRes` · `HDR10` · `HEVC`
+- **[Import storage, folder keywords and camera archives](./import-storage/SKILL.md)**
+  - Preserve camera card structure or link organized files while importing their metadata.
+  - `Media Import` · `Leave files in place` · `camera archive`
 - **[Metadata views and batch naming tokens](./metadata-renaming/SKILL.md)**
   - Build readable browser names from camera metadata and reusable separators.
   - `Apply Custom Name` · `metadata` · `Name Presets`
-- **[Motion title templates and published controls](./motion-templates/SKILL.md)**
-  - Expose reusable title controls and protect the opening and closing animation.
-  - `Motion Templates` · `Publish` · `Build In`
-- **[Multicam angle assembly and synchronization](./multicam-assembly/SKILL.md)**
-  - Group interrupted takes by camera and align angles by timecode, marker or sound.
-  - `Multicam Clip` · `Camera Angle` · `Angle Synchronization`
-- **[Multicam cuts, switches and continuous audio](./multicam-switching/SKILL.md)**
-  - Cut live between pictures while leaving one audio angle running.
-  - `Angle Viewer` · `video only` · `multicam`
-- **[Video Noise Reduction and detail retention](./noise-reduction/SKILL.md)**
-  - Control noise and edge definition before contrast amplification.
-  - `Noise Reduction` · `Sharpness` · `effect order`
-- **[Object Tracker analysis and overlay offsets](./object-tracker/SKILL.md)**
-  - Attach an effect or overlay to motion and offset it without moving the tracked region.
-  - `Object Tracker` · `Point Cloud` · `Transform`
-- **[Automatic Speed, Optical Flow and Smooth Slo-Mo](./optical-flow/SKILL.md)**
-  - Choose between using captured frames and generating intermediate frames.
-  - `Optical Flow` · `Rate Conform` · `frame sampling`
-- **[Optimized media, proxies and viewer quality](./optimized-proxy/SKILL.md)**
-  - Choose editing media and distinguish file switching from reduced viewer resolution.
-  - `Transcode Media` · `Proxy Preferred` · `ProRes`
-- **[Paste Attributes, keyframe timing and presets](./paste-attributes/SKILL.md)**
-  - Transfer selected parameters to clips of different lengths.
-  - `Paste Attributes` · `Stretch to Fit` · `video effects preset`
-- **[Position tool, magnetic moves and gap clips](./position-gaps/SKILL.md)**
-  - Control whether rearranging a storyline ripples neighbors or overwrites frames.
-  - `Position` · `Insert Gap` · `Replace with Gap`
-- **[Precision Editor and unused media handles](./precision-editor/SKILL.md)**
-  - Expose both sides of an edit and trim against the unused source frames.
-  - `Precision Editor` · `handles` · `roll`
-- **[Program loudness with MultiMeter and true peaks](./program-loudness/SKILL.md)**
-  - Measure an entire mix and calculate a gain change against a delivery target.
-  - `MultiMeter` · `LUFS` · `LU-I` · `true peak`
-- **[Project snapshots and independent versions](./project-snapshots/SKILL.md)**
-  - Choose how a project copy responds to later compound or multicam edits.
-  - `Snapshot` · `project settings` · `multicam`
-- **[ProRes RAW decoding before color correction](./prores-raw/SKILL.md)**
-  - Set RAW interpretation, white balance and the conversion path before grading.
-  - `ProRes RAW` · `RAW to Log` · `ISO`
-- **[Proxy-only library handoff and reconnection](./proxy-handoff/SKILL.md)**
-  - Transfer a lightweight project and return its edit decisions to the original library.
-  - `proxy-only` · `Copy Project to Library` · `offline editing`
 - **[Browser ranges, ratings and keyword shortcuts](./range-keywords/SKILL.md)**
   - Index several usable sections of a single source without splitting the file.
   - `Favorites` · `Keyword Editor` · `ranges`
+- **[Event and library Smart Collections](./smart-collections/SKILL.md)**
+  - Save a live search over one event or across a library.
+  - `Smart Collections` · `Filter` · `metadata`
+- **[Transcript Search and Visual Search filters](./transcript-visual-search/SKILL.md)**
+  - Find spoken phrases and visible actions across analyzed media.
+  - `Transcript Search` · `Visual Search` · `analysis`
+- **[Optimized media, proxies and viewer quality](./optimized-proxy/SKILL.md)**
+  - Choose editing media and distinguish file switching from reduced viewer resolution.
+  - `Transcode Media` · `Proxy Preferred` · `ProRes`
 - **[Relink moved originals and replacement proxies](./relink-media/SKILL.md)**
   - Repair broken file references while keeping original and proxy paths separate.
   - `Relink Files` · `Locate All` · `missing media`
 - **[Background rendering and generated file cleanup](./render-cache/SKILL.md)**
   - Render demanding sections on demand and reclaim cache space by scope.
   - `Render Selection` · `Background Tasks` · `cache`
+- **[Project snapshots and independent versions](./project-snapshots/SKILL.md)**
+  - Choose how a project copy responds to later compound or multicam edits.
+  - `Snapshot` · `project settings` · `multicam`
+- **[Proxy-only library handoff and reconnection](./proxy-handoff/SKILL.md)**
+  - Transfer a lightweight project and return its edit decisions to the original library.
+  - `proxy-only` · `Copy Project to Library` · `offline editing`
+
+## Timeline
+
+- **[Command Editor search and custom shortcut sets](./command-editor/SKILL.md)**
+  - Locate an unassigned command, resolve a keyboard collision and transfer a custom set.
+  - `Command Editor` · `keyboard shortcuts` · `command sets`
+- **[Magnetic Timeline connections and overrides](./magnetic-connections/SKILL.md)**
+  - Move an attachment point or hold a connected clip in project time during an edit.
+  - `Primary Storyline` · `Connected Clips` · `Override Connections`
+- **[Secondary storylines and grouped connections](./storyline-groups/SKILL.md)**
+  - Edit a connected sequence magnetically while retaining one connection to the primary storyline.
+  - `Create Storyline` · `connected clips` · `transitions`
+- **[Position tool, magnetic moves and gap clips](./position-gaps/SKILL.md)**
+  - Control whether rearranging a storyline ripples neighbors or overwrites frames.
+  - `Position` · `Insert Gap` · `Replace with Gap`
+- **[Three-point edits and backtimed overwrites](./three-point-edits/SKILL.md)**
+  - Anchor an edit by its first or last frame and route only video or audio.
+  - `Overwrite` · `source media` · `backtiming`
+- **[Blade selection, through edits and Join Clips](./blade-through-edits/SKILL.md)**
+  - Split one layer or every intersecting layer and remove continuous cuts.
+  - `Blade All` · `through edit` · `Join Clips`
+- **[Ripple, roll and extend edits by frame](./ripple-roll/SKILL.md)**
+  - Select one side of a cut to ripple or both sides to exchange frames.
+  - `Trim` · `roll` · `Extend Edit`
+- **[Slip source frames or slide a clip](./slip-slide/SKILL.md)**
+  - Change the content inside a fixed slot or move that content between its neighbors.
+  - `Trim` · `slip` · `slide`
+- **[Precision Editor and unused media handles](./precision-editor/SKILL.md)**
+  - Expose both sides of an edit and trim against the unused source frames.
+  - `Precision Editor` · `handles` · `roll`
+- **[J and L cuts with expanded audio](./split-edits/SKILL.md)**
+  - Offset sound edits from picture edits while retaining the clip relationship.
+  - `Expand Audio` · `split edit` · `Detach Audio`
+- **[Transition overlap and trim handles](./transition-handles/SKILL.md)**
+  - Change a transition’s duration, center or underlying source boundaries separately.
+  - `Cross Dissolve` · `handles` · `transition`
+- **[Audition alternatives, picks and finalization](./audition-picks/SKILL.md)**
+  - Compare cuts or effect versions in a single timeline position.
+  - `Audition` · `Duplicate as Audition` · `preview`
+- **[Compound clip parents, instances and break apart](./compound-parents/SKILL.md)**
+  - Choose the scope of nested edits and isolate a single instance.
+  - `Compound Clip` · `parent clip` · `Open Clip`
+- **[Timeline Index, duplicate ranges and source frames](./timeline-index/SKILL.md)**
+  - Locate repeated source frames and navigate the cut by clip name or tag.
+  - `Timeline Index` · `duplicate ranges` · `Reveal in Browser`
+
+## Multicam & Retiming
+
+- **[Synchronized clips and dual-system sound](./synchronized-clips/SKILL.md)**
+  - Align separately recorded audio and suppress the camera reference track.
+  - `Synchronize Clips` · `waveform` · `timecode`
+- **[Multicam angle assembly and synchronization](./multicam-assembly/SKILL.md)**
+  - Group interrupted takes by camera and align angles by timecode, marker or sound.
+  - `Multicam Clip` · `Camera Angle` · `Angle Synchronization`
+- **[Angle Editor monitoring and sync repair](./angle-editor/SKILL.md)**
+  - Realign a complete angle or a single recording against a reference frame.
+  - `Angle Editor` · `Monitoring Angle` · `multicam`
+- **[Multicam cuts, switches and continuous audio](./multicam-switching/SKILL.md)**
+  - Cut live between pictures while leaving one audio angle running.
+  - `Angle Viewer` · `video only` · `multicam`
+- **[Beat Detection grid and magnetic trims](./beat-detection/SKILL.md)**
+  - Align edit points to musical sections, bars and beats.
+  - `Beat Detection` · `snapping` · `music`
 - **[Replace edits and Retime to Fit](./replace-retime/SKILL.md)**
   - Exchange a whole clip while preserving either source timing or target duration.
   - `Replace` · `Replace from Start` · `Retime to Fit`
 - **[Custom speed, ripple and pitch preservation](./retime-rate/SKILL.md)**
   - Calculate a constant retime and control downstream clip movement.
   - `Retime Editor` · `Custom Speed` · `Preserve Pitch`
-- **[Ripple, roll and extend edits by frame](./ripple-roll/SKILL.md)**
-  - Select one side of a cut to ripple or both sides to exchange frames.
-  - `Trim` · `roll` · `Extend Edit`
-- **[Process a role mix inside a compound clip](./role-component-mix/SKILL.md)**
-  - Apply one processor across clips with a shared audio role.
-  - `role components` · `compound clip` · `submix`
-- **[Role stems and multitrack QuickTime export](./roles-stems/SKILL.md)**
-  - Map dialogue, music and effects to files or tracks with discrete channel layouts.
-  - `Roles as` · `stems` · `multitrack QuickTime`
-- **[Audio roles, subroles and timeline lanes](./roles-subroles/SKILL.md)**
-  - Classify audio by function and group related components across the timeline.
-  - `Roles` · `subroles` · `audio lanes`
-- **[Scene Removal Mask and clean reference frames](./scene-removal/SKILL.md)**
-  - Remove a stationary background using an unobstructed frame from the same shot.
-  - `Scene Removal Mask` · `Reference` · `composite`
-- **[Slip source frames or slide a clip](./slip-slide/SKILL.md)**
-  - Change the content inside a fixed slot or move that content between its neighbors.
-  - `Trim` · `slip` · `slide`
-- **[Event and library Smart Collections](./smart-collections/SKILL.md)**
-  - Save a live search over one event or across a library.
-  - `Smart Collections` · `Filter` · `metadata`
-- **[Solo monitoring, disabled clips and role switches](./solo-disable/SKILL.md)**
-  - Separate a listening comparison from a change to program output.
-  - `Solo` · `Disable` · `Roles`
-- **[Spatial Conform and vertical Smart Conform](./spatial-conform/SKILL.md)**
-  - Choose a scaling rule and reframe off-center content for a new aspect ratio.
-  - `Spatial Conform` · `Smart Conform` · `Fill`
+- **[Hold segments, freeze frames and reverse motion](./hold-freeze/SKILL.md)**
+  - Pause inside a retime or insert a separately trimmable still.
+  - `Hold` · `Freeze Frame` · `Reverse Clip`
 - **[Blade Speed segments and speed ramps](./speed-ramps/SKILL.md)**
   - Build a variable-speed clip with independently adjustable transitions.
   - `Blade Speed` · `Speed Transitions` · `Retime Editor`
-- **[J and L cuts with expanded audio](./split-edits/SKILL.md)**
-  - Offset sound edits from picture edits while retaining the clip relationship.
-  - `Expand Audio` · `split edit` · `Detach Audio`
-- **[Stabilization methods and rolling shutter](./stabilization/SKILL.md)**
-  - Separate unwanted camera motion from intentional movement and sensor skew.
-  - `InertiaCam` · `SmoothCam` · `Rolling Shutter`
+- **[Automatic Speed, Optical Flow and Smooth Slo-Mo](./optical-flow/SKILL.md)**
+  - Choose between using captured frames and generating intermediate frames.
+  - `Optical Flow` · `Rate Conform` · `frame sampling`
+
+## Video Effects
+
+- **[Spatial Conform and vertical Smart Conform](./spatial-conform/SKILL.md)**
+  - Choose a scaling rule and reframe off-center content for a new aspect ratio.
+  - `Spatial Conform` · `Smart Conform` · `Fill`
+- **[Trim, Crop and Ken Burns framing](./crop-ken-burns/SKILL.md)**
+  - Choose between revealing lower layers, enlarging a selection and animating a crop.
+  - `Crop` · `Ken Burns` · `Trim`
+- **[Reframe 360° video in a flat project](./360-reframe/SKILL.md)**
+  - Animate a virtual view inside spherical footage for a standard export.
+  - `360° video` · `Orientation` · `Field of View`
 - **[Spatial video and stereoscopic convergence](./stereo-convergence/SKILL.md)**
   - Place picture detail or titles at a chosen depth in a stereoscopic project.
   - `spatial video` · `Convergence` · `Anaglyph Monochrome`
-- **[Secondary storylines and grouped connections](./storyline-groups/SKILL.md)**
-  - Edit a connected sequence magnetically while retaining one connection to the primary storyline.
-  - `Create Storyline` · `connected clips` · `transitions`
-- **[MotionVFX surface tracking and corner pinning](./surface-tracking/SKILL.md)**
-  - Attach a replacement layer to a moving plane with perspective changes.
-  - `mTracker Surface` · `Corner Pin` · `MotionVFX`
-- **[Stereo balance and surround panning](./surround-panning/SKILL.md)**
-  - Position a source in the mix and automate a move between speakers.
-  - `Pan Mode` · `5.1 surround` · `keyframes`
-- **[Synchronized clips and dual-system sound](./synchronized-clips/SKILL.md)**
-  - Align separately recorded audio and suppress the camera reference track.
-  - `Synchronize Clips` · `waveform` · `timecode`
-- **[Three-point edits and backtimed overwrites](./three-point-edits/SKILL.md)**
-  - Anchor an edit by its first or last frame and route only video or audio.
-  - `Overwrite` · `source media` · `backtiming`
-- **[Timeline Index, duplicate ranges and source frames](./timeline-index/SKILL.md)**
-  - Locate repeated source frames and navigate the cut by clip name or tag.
-  - `Timeline Index` · `duplicate ranges` · `Reveal in Browser`
-- **[Title defaults, text styling and safe areas](./title-controls/SKILL.md)**
-  - Separate template animation, text formatting and whole-title placement.
-  - `Titles` · `Lower Third` · `Text inspector`
-- **[Transcript Search and Visual Search filters](./transcript-visual-search/SKILL.md)**
-  - Find spoken phrases and visible actions across analyzed media.
-  - `Transcript Search` · `Visual Search` · `analysis`
-- **[Transition overlap and trim handles](./transition-handles/SKILL.md)**
-  - Change a transition’s duration, center or underlying source boundaries separately.
-  - `Cross Dissolve` · `handles` · `transition`
+- **[Cinematic mode focus points and depth](./cinematic-focus/SKILL.md)**
+  - Override recorded focus decisions on compatible iPhone Cinematic clips.
+  - `Cinematic mode` · `focus tracking` · `depth of field`
+- **[Stabilization methods and rolling shutter](./stabilization/SKILL.md)**
+  - Separate unwanted camera motion from intentional movement and sensor skew.
+  - `InertiaCam` · `SmoothCam` · `Rolling Shutter`
+- **[Video Noise Reduction and detail retention](./noise-reduction/SKILL.md)**
+  - Control noise and edge definition before contrast amplification.
+  - `Noise Reduction` · `Sharpness` · `effect order`
+- **[Adjustment clip coverage and version switches](./adjustment-clips/SKILL.md)**
+  - Apply one treatment across a sequence and exclude selected overlays.
+  - `Adjustment Clip` · `Roles` · `compositing`
+- **[Paste Attributes, keyframe timing and presets](./paste-attributes/SKILL.md)**
+  - Transfer selected parameters to clips of different lengths.
+  - `Paste Attributes` · `Stretch to Fit` · `video effects preset`
 - **[Video Animation curves and keyframe timing](./video-animation/SKILL.md)**
   - Move keyframes in time and reshape how values change between them.
   - `Video Animation` · `keyframe` · `easing`
+
+## Masks & Tracking
+
+- **[Blend modes, opacity and alpha compositing](./blend-alpha/SKILL.md)**
+  - Choose a blend by its neutral value and preserve transparency for delivery.
+  - `Blend Mode` · `Opacity` · `alpha`
+- **[Draw Mask points, tangents and animation](./draw-mask/SKILL.md)**
+  - Build a closed matte and animate its contour separately from overall motion.
+  - `Draw Mask` · `Bézier` · `control points`
+- **[Auto Mask types and boundary controls](./auto-mask/SKILL.md)**
+  - Select a recognized region or facial feature and refine its boundary.
+  - `Auto Mask` · `smart mask` · `facial features`
+- **[Magnetic Mask reference frames and edge repair](./magnetic-mask/SKILL.md)**
+  - Isolate a moving region with positive and negative samples, then correct drift.
+  - `Magnetic Mask` · `reference frame` · `rotoscoping`
+- **[Green Screen Keyer matte and spill controls](./green-screen-keyer/SKILL.md)**
+  - Refine a chroma key by separating background selection, matte edges and reflected color.
+  - `Green Screen Keyer` · `Sample Color` · `spill`
+- **[Luma Keyer thresholds and transparency](./luma-keyer/SKILL.md)**
+  - Build transparency from brightness when a color sample cannot separate layers.
+  - `Luma Keyer` · `Matte Tools` · `luminance`
+- **[Scene Removal Mask and clean reference frames](./scene-removal/SKILL.md)**
+  - Remove a stationary background using an unobstructed frame from the same shot.
+  - `Scene Removal Mask` · `Reference` · `composite`
+- **[Object Tracker analysis and overlay offsets](./object-tracker/SKILL.md)**
+  - Attach an effect or overlay to motion and offset it without moving the tracked region.
+  - `Object Tracker` · `Point Cloud` · `Transform`
+- **[MotionVFX surface tracking and corner pinning](./surface-tracking/SKILL.md)**
+  - Attach a replacement layer to a moving plane with perspective changes.
+  - `mTracker Surface` · `Corner Pin` · `MotionVFX`
+- **[MotionVFX 3D camera tracking and title anchors](./camera-tracking/SKILL.md)**
+  - Transfer solved camera movement to a compatible 3D title.
+  - `mTracker 3D` · `Copy Track` · `MotionVFX`
+
+## Color Correction
+
+- **[Wide Gamut HDR projects and Color Conform](./hdr-color-conform/SKILL.md)**
+  - Coordinate library processing, project color space and clip tone mapping.
+  - `Wide Gamut HDR` · `Color Conform` · `HLG` · `PQ`
+- **[ProRes RAW decoding before color correction](./prores-raw/SKILL.md)**
+  - Set RAW interpretation, white balance and the conversion path before grading.
+  - `ProRes RAW` · `RAW to Log` · `ISO`
+- **[Camera LUTs and a Log to Rec. 709 grade](./log-camera-lut/SKILL.md)**
+  - Normalize Log at source and grade the converted image in an SDR project.
+  - `Camera LUT` · `Log` · `Rec. 709`
 - **[Waveform, RGB Parade and vectorscope](./video-scopes/SKILL.md)**
   - Read exposure, channel balance and chroma on separate displays.
   - `Video Scopes` · `IRE` · `vectorscope`
-- **[Voice Isolation, noise and hum removal](./voice-isolation/SKILL.md)**
-  - Choose the appropriate enhancement for background sound, steady noise or mains hum.
-  - `Voice Isolation` · `Audio Enhancements` · `Loudness`
-- **[Voiceover monitoring and take auditions](./voiceover-takes/SKILL.md)**
-  - Route a microphone and group repeat recordings at the same cue.
-  - `Record Voiceover` · `monitoring` · `Audition`
-- **[Range ducking and volume keyframes](./volume-ducking/SKILL.md)**
-  - Lower a music bed for a defined interval with four editable keyframes.
-  - `Range Selection` · `ducking` · `volume`
 - **[Manual white balance and shot matching](./white-balance-match/SKILL.md)**
   - Neutralize a cast or transfer the appearance of a reference frame.
   - `Balance Color` · `Match Color` · `Comparison Viewer`
+- **[Color Adjustments and animated exposure](./color-adjustments/SKILL.md)**
+  - Set an editable automatic correction and interpolate a lighting change.
+  - `Color Adjustments` · `Enhance Light and Color` · `keyframes`
+- **[Color Board pucks and tonal ranges](./color-board/SKILL.md)**
+  - Adjust exposure, saturation and color by tonal range.
+  - `Color Board` · `Exposure` · `Saturation`
+- **[Color Wheels, brightness and saturation](./color-wheels/SKILL.md)**
+  - Balance tonal zones using wheel centers and independent side sliders.
+  - `Color Wheels` · `Temperature` · `Tint`
+- **[Color Curves for luma contrast and channel bias](./color-curves/SKILL.md)**
+  - Anchor tonal ranges and adjust individual RGB channels.
+  - `Color Curves` · `Luma` · `Preserve Luma`
+- **[Hue/Saturation Curves and sampled ranges](./hue-saturation-curves/SKILL.md)**
+  - Change a sampled hue, its saturation or its brightness without shifting unrelated colors.
+  - `Hue vs Hue` · `Hue vs Sat` · `Luma vs Sat`
+- **[Intersect Color and Shape Masks](./color-shape-masks/SKILL.md)**
+  - Restrict a sampled color to a spatial region inside one correction.
+  - `Color Mask` · `Shape Mask` · `Intersect`
+- **[Custom LUT input, output and effect order](./custom-lut/SKILL.md)**
+  - Insert a LUT at a deliberate point in the clip effect stack.
+  - `Custom LUT` · `Mix` · `effect order`
+
+## Audio
+
+- **[Audio roles, subroles and timeline lanes](./roles-subroles/SKILL.md)**
+  - Classify audio by function and group related components across the timeline.
+  - `Roles` · `subroles` · `audio lanes`
+- **[Stereo, dual mono and audio components](./audio-components/SKILL.md)**
+  - Split independent microphones into components and trim them without detaching.
+  - `Audio Configuration` · `Dual Mono` · `components`
+- **[Solo monitoring, disabled clips and role switches](./solo-disable/SKILL.md)**
+  - Separate a listening comparison from a change to program output.
+  - `Solo` · `Disable` · `Roles`
+- **[Voiceover monitoring and take auditions](./voiceover-takes/SKILL.md)**
+  - Route a microphone and group repeat recordings at the same cue.
+  - `Record Voiceover` · `monitoring` · `Audition`
+- **[Fade handles, curves and audio crossfades](./audio-fades/SKILL.md)**
+  - Smooth an audio edit using hidden source handles or overlapping expanded audio.
+  - `Crossfade` · `fade handles` · `media handles`
+- **[Range ducking and volume keyframes](./volume-ducking/SKILL.md)**
+  - Lower a music bed for a defined interval with four editable keyframes.
+  - `Range Selection` · `ducking` · `volume`
+- **[Voice Isolation, noise and hum removal](./voice-isolation/SKILL.md)**
+  - Choose the appropriate enhancement for background sound, steady noise or mains hum.
+  - `Voice Isolation` · `Audio Enhancements` · `Loudness`
+- **[Channel EQ bands, Q and analyzer](./channel-eq/SKILL.md)**
+  - Use the spectrum display to separate rumble, resonances and broad tonal balance.
+  - `Channel EQ` · `high-pass filter` · `analyzer`
+- **[Compressor gain reduction and Limiter ceiling](./compressor-limiter/SKILL.md)**
+  - Control sustained dynamics before catching brief peaks.
+  - `Compressor` · `Limiter` · `True Peak`
+- **[Stereo balance and surround panning](./surround-panning/SKILL.md)**
+  - Position a source in the mix and automate a move between speakers.
+  - `Pan Mode` · `5.1 surround` · `keyframes`
+- **[Process a role mix inside a compound clip](./role-component-mix/SKILL.md)**
+  - Apply one processor across clips with a shared audio role.
+  - `role components` · `compound clip` · `submix`
+- **[Program loudness with MultiMeter and true peaks](./program-loudness/SKILL.md)**
+  - Measure an entire mix and calculate a gain change against a delivery target.
+  - `MultiMeter` · `LUFS` · `LU-I` · `true peak`
+
+## Titles & Sharing
+
+- **[Title defaults, text styling and safe areas](./title-controls/SKILL.md)**
+  - Separate template animation, text formatting and whole-title placement.
+  - `Titles` · `Lower Third` · `Text inspector`
+- **[Motion title templates and published controls](./motion-templates/SKILL.md)**
+  - Expose reusable title controls and protect the opening and closing animation.
+  - `Motion Templates` · `Publish` · `Build In`
+- **[Transcribe to Captions and styled subtitles](./caption-generation/SKILL.md)**
+  - Choose timed text for delivery or connected titles for styled on-screen speech.
+  - `Transcribe to Captions` · `Generate Captions` · `SRT`
+- **[Caption roles, language copies and format validation](./caption-languages/SKILL.md)**
+  - Keep translations aligned and create separate deliverables by caption format.
+  - `Closed Captions` · `caption roles` · `iTT` · `CEA-608`
+- **[Caption sidecars, start times and burn-in](./caption-delivery/SKILL.md)**
+  - Keep timecode references consistent when importing or exporting timed text.
+  - `SRT` · `sidecar` · `closed captions` · `burn-in`
+- **[To-do markers, chapters and poster frames](./chapter-markers/SKILL.md)**
+  - Track review points and set navigation chapters with independent thumbnails.
+  - `chapter marker` · `to-do` · `Timeline Index`
+- **[Master files, HDR metadata and export ranges](./master-export/SKILL.md)**
+  - Set the output range, master codec and color space for a deliverable.
+  - `Export File` · `ProRes` · `HDR10` · `HEVC`
+- **[Batch sharing and destination bundles](./batch-destinations/SKILL.md)**
+  - Combine several source items with several delivery presets.
+  - `Batch Share` · `Bundle` · `Destinations`
+- **[Compressor presets and editable batches](./compressor-handoff/SKILL.md)**
+  - Use a saved encoding preset from Final Cut Pro or open an adjustable job in Compressor.
+  - `Send to Compressor` · `Compressor Presets` · `batch`
+- **[Role stems and multitrack QuickTime export](./roles-stems/SKILL.md)**
+  - Map dialogue, music and effects to files or tracks with discrete channel layouts.
+  - `Roles as` · `stems` · `multitrack QuickTime`
+- **[FCPXML versioning, metadata and round trips](./fcpxml-exchange/SKILL.md)**
+  - Choose the interchange scope, metadata view and XML version for another application.
+  - `FCPXML` · `fcpxmld` · `metadata view`

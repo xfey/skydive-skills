@@ -10,5 +10,142 @@
   },
   "website": "https://www.apple.com/logic-pro/",
   "os": ["macos"],
-  "brandColor": "#607DA3"
+  "brandColor": "#607DA3",
+  "sections": [
+    {
+      "id": "projects-tracks",
+      "title": {
+        "en": "Projects & Tracks",
+        "zh-CN": "项目与轨道"
+      },
+      "skills": [
+        "features-key-commands",
+        "screensets",
+        "project-alternatives",
+        "track-import",
+        "track-stacks",
+        "track-alternatives",
+        "track-freeze",
+        "project-consolidation"
+      ]
+    },
+    {
+      "id": "recording-editing",
+      "title": {
+        "en": "Recording & Editing",
+        "zh-CN": "录音与编辑"
+      },
+      "skills": [
+        "low-latency-monitoring",
+        "autopunch-recording",
+        "flashback-capture",
+        "quick-swipe-comping",
+        "snap-drag-modes",
+        "marquee-selections",
+        "strip-silence",
+        "region-fades",
+        "selection-processing",
+        "stem-splitter",
+        "drum-replacement"
+      ]
+    },
+    {
+      "id": "tempo-flex",
+      "title": {
+        "en": "Tempo & Flex",
+        "zh-CN": "速度与伸缩"
+      },
+      "skills": [
+        "tempo-curves",
+        "smart-tempo",
+        "smart-tempo-hints",
+        "beat-mapping",
+        "flex-time",
+        "flex-pitch",
+        "groove-quantization",
+        "phase-locked-editing",
+        "varispeed"
+      ]
+    },
+    {
+      "id": "arrangement",
+      "title": {
+        "en": "Arrangement",
+        "zh-CN": "编配"
+      },
+      "skills": [
+        "global-arrangement",
+        "chord-track",
+        "chord-id",
+        "session-players",
+        "live-loops",
+        "step-sequencer"
+      ]
+    },
+    {
+      "id": "midi-instruments",
+      "title": {
+        "en": "MIDI & Instruments",
+        "zh-CN": "音符与乐器"
+      },
+      "skills": [
+        "piano-roll-brush",
+        "piano-roll-quantize",
+        "midi-controller-events",
+        "midi-transform",
+        "midi-fx-routing",
+        "quick-sampler-slicing",
+        "sampler-key-mapping",
+        "drum-machine-designer",
+        "multi-output-instruments",
+        "smart-controls"
+      ]
+    },
+    {
+      "id": "audio-effects",
+      "title": {
+        "en": "Audio Effects",
+        "zh-CN": "音频效果"
+      },
+      "skills": [
+        "channel-eq",
+        "match-eq",
+        "compressor-dynamics",
+        "sidechain-ducking",
+        "chromaglow",
+        "beat-breaker",
+        "space-designer"
+      ]
+    },
+    {
+      "id": "mixing-automation",
+      "title": {
+        "en": "Mixer",
+        "zh-CN": "混音与自动化"
+      },
+      "skills": [
+        "send-modes",
+        "parallel-compression",
+        "vca-faders",
+        "automation-lanes",
+        "automation-modes",
+        "dolby-atmos"
+      ]
+    },
+    {
+      "id": "mastering-bounce",
+      "title": {
+        "en": "Mastering & Bounce",
+        "zh-CN": "母带与并轨"
+      },
+      "skills": [
+        "bounce-in-place",
+        "mastering-assistant",
+        "loudness-targeting",
+        "bounce-project",
+        "multitrack-export",
+        "stem-bounces"
+      ]
+    }
+  ]
 }

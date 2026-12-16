@@ -10,5 +10,145 @@
   },
   "website": "https://www.adobe.com/products/photoshop-lightroom-classic.html",
   "os": ["macos", "windows"],
-  "brandColor": "#31A8FF"
+  "brandColor": "#31A8FF",
+  "sections": [
+    {
+      "id": "import-catalog",
+      "title": {
+        "en": "Import & Catalog",
+        "zh-CN": "导入与目录"
+      },
+      "skills": [
+        "import-destination",
+        "auto-import",
+        "tethered-capture",
+        "dng-conversion",
+        "previews-performance",
+        "smart-previews",
+        "relink-folders",
+        "catalog-backup",
+        "history-cleanup",
+        "transfer-catalog"
+      ]
+    },
+    {
+      "id": "library",
+      "title": {
+        "en": "Library",
+        "zh-CN": "图库"
+      },
+      "skills": [
+        "compare-survey",
+        "secondary-display",
+        "assisted-culling",
+        "stacks-duplicates",
+        "color-label-sets",
+        "library-filter",
+        "keywords-people",
+        "metadata-sidecars",
+        "capture-time-gpx",
+        "smart-collections",
+        "sync-collections",
+        "video-trim-frames"
+      ]
+    },
+    {
+      "id": "develop",
+      "title": {
+        "en": "Develop",
+        "zh-CN": "修改照片"
+      },
+      "skills": [
+        "raw-defaults-iso",
+        "profiles-presets",
+        "histogram-clipping",
+        "tone-curve",
+        "presence-controls",
+        "reference-view",
+        "virtual-copies-snapshots",
+        "quick-develop",
+        "match-total-exposures",
+        "sync-develop-settings"
+      ]
+    },
+    {
+      "id": "color",
+      "title": {
+        "en": "Color",
+        "zh-CN": "颜色"
+      },
+      "skills": [
+        "white-balance",
+        "calibration-primaries",
+        "color-mixer-bw",
+        "point-color",
+        "vectorscope",
+        "color-grading",
+        "hdr-output"
+      ]
+    },
+    {
+      "id": "lens-detail",
+      "title": {
+        "en": "Lens & Detail",
+        "zh-CN": "镜头与细节"
+      },
+      "skills": [
+        "lens-corrections",
+        "flat-field-correction",
+        "guided-upright",
+        "crop-overlays",
+        "ai-denoise",
+        "detail-sharpening",
+        "lens-blur",
+        "glow-grain-vignette"
+      ]
+    },
+    {
+      "id": "masking-retouch",
+      "title": {
+        "en": "Masking & Retouch",
+        "zh-CN": "蒙版与修饰"
+      },
+      "skills": [
+        "ai-selections",
+        "brush-gradients",
+        "range-masks",
+        "mask-algebra",
+        "remove-heal-clone",
+        "distraction-removal"
+      ]
+    },
+    {
+      "id": "merge-export",
+      "title": {
+        "en": "Merge & Export",
+        "zh-CN": "合并与导出"
+      },
+      "skills": [
+        "hdr-merge",
+        "panorama-merge",
+        "external-editing",
+        "export-sizing",
+        "watermark-editor",
+        "export-presets",
+        "publish-hard-drive"
+      ]
+    },
+    {
+      "id": "print-publish",
+      "title": {
+        "en": "Print & Publish",
+        "zh-CN": "打印与发布"
+      },
+      "skills": [
+        "soft-proofing",
+        "print-layouts",
+        "print-color",
+        "book-layout",
+        "slideshow-timing",
+        "web-gallery"
+      ]
+    }
+  ]
 }

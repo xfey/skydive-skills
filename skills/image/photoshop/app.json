@@ -10,5 +10,145 @@
   },
   "website": "https://www.adobe.com/products/photoshop.html",
   "os": ["macos", "windows"],
-  "brandColor": "#31A8FF"
+  "brandColor": "#31A8FF",
+  "sections": [
+    {
+      "id": "selections-masking",
+      "title": {
+        "en": "Selections & Masking",
+        "zh-CN": "选区与蒙版"
+      },
+      "skills": [
+        "color-range-cutout",
+        "pen-tool-product-mask",
+        "select-and-mask-hair",
+        "extract-ink-channels",
+        "luminosity-masks",
+        "camera-raw-mask-intersections",
+        "glass-product-retouch"
+      ]
+    },
+    {
+      "id": "layers-compositing",
+      "title": {
+        "en": "Compositing",
+        "zh-CN": "图层与合成"
+      },
+      "skills": [
+        "smart-object-mockups",
+        "blend-if-compositing",
+        "double-exposure-portrait",
+        "composite-lighting-and-shadows",
+        "product-reflection",
+        "sky-replacement-edges",
+        "group-portrait-blink",
+        "focus-stacking",
+        "photomerge-panorama",
+        "hdr-pro-brackets",
+        "median-stack-cleanup",
+        "star-trails-lighten"
+      ]
+    },
+    {
+      "id": "color-tone",
+      "title": {
+        "en": "Color & Tone",
+        "zh-CN": "颜色与色调"
+      },
+      "skills": [
+        "curves-neutral-balance",
+        "product-color-replacement",
+        "selective-color-skin",
+        "match-color-reference",
+        "black-white-toning",
+        "japanese-airy-tone",
+        "teal-orange-grading",
+        "cinematic-film-look",
+        "export-color-lut"
+      ]
+    },
+    {
+      "id": "retouching",
+      "title": {
+        "en": "Retouching",
+        "zh-CN": "照片修饰"
+      },
+      "skills": [
+        "camera-raw-detail",
+        "window-reflection-removal",
+        "remove-distractions",
+        "content-aware-cleanup",
+        "generative-expand-fill",
+        "liquify-face-contours",
+        "dodge-and-burn-curves",
+        "frequency-separation",
+        "portrait-eyes-teeth",
+        "photo-restoration-colorize",
+        "high-pass-output-sharpening"
+      ]
+    },
+    {
+      "id": "transforms-filters",
+      "title": {
+        "en": "Transforms & Filters",
+        "zh-CN": "变换与滤镜"
+      },
+      "skills": [
+        "radial-repeat-transform",
+        "protected-content-aware-scale",
+        "architecture-perspective-warp",
+        "vanishing-point-wrap",
+        "puppet-warp-pins",
+        "fabric-displacement-map",
+        "lens-blur-depth-map",
+        "motion-path-spin-blur",
+        "orton-effect-glow"
+      ]
+    },
+    {
+      "id": "brushes-type",
+      "title": {
+        "en": "Brushes & Type",
+        "zh-CN": "画笔与文字"
+      },
+      "skills": [
+        "scattered-brush-preset",
+        "mixer-brush-painting",
+        "seamless-pattern",
+        "circular-badge-type",
+        "metallic-type-styles",
+        "knockout-type"
+      ]
+    },
+    {
+      "id": "animation-export",
+      "title": {
+        "en": "Animation & Export",
+        "zh-CN": "动画与导出"
+      },
+      "skills": [
+        "frame-animation-gif",
+        "cinemagraph-timeline",
+        "artboard-asset-export",
+        "generator-image-assets",
+        "print-soft-proof",
+        "bitmap-halftone",
+        "spot-varnish-channel"
+      ]
+    },
+    {
+      "id": "automation",
+      "title": {
+        "en": "Automation",
+        "zh-CN": "自动化"
+      },
+      "skills": [
+        "camera-raw-series",
+        "actions-image-processor",
+        "conditional-batch-actions",
+        "layer-comps-variants",
+        "variables-data-sets"
+      ]
+    }
+  ]
 }

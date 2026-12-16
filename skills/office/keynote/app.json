@@ -10,5 +10,122 @@
   },
   "website": "https://www.apple.com/keynote/",
   "os": ["macos"],
-  "brandColor": "#1686E9"
+  "brandColor": "#1686E9",
+  "sections": [
+    {
+      "id": "slides-themes",
+      "title": {
+        "en": "Slides & Themes",
+        "zh-CN": "幻灯片与主题"
+      },
+      "skills": [
+        "outline-light-table",
+        "slide-size",
+        "slide-layouts",
+        "placeholder-tags",
+        "custom-themes",
+        "dynamic-backgrounds"
+      ]
+    },
+    {
+      "id": "text-objects",
+      "title": {
+        "en": "Text & Objects",
+        "zh-CN": "文本与对象"
+      },
+      "skills": [
+        "object-list",
+        "alignment-guides",
+        "align-distribute",
+        "group-lock",
+        "copy-paste-style",
+        "text-styles",
+        "equations",
+        "connection-lines",
+        "pen-bezier",
+        "boolean-shapes",
+        "shape-library"
+      ]
+    },
+    {
+      "id": "tables-charts",
+      "title": {
+        "en": "Tables & Charts",
+        "zh-CN": "表格与图表"
+      },
+      "skills": [
+        "cell-formats",
+        "table-formulas",
+        "conditional-highlighting",
+        "chart-data",
+        "chart-markings",
+        "interactive-charts"
+      ]
+    },
+    {
+      "id": "images-media",
+      "title": {
+        "en": "Images & Media",
+        "zh-CN": "图像与媒体"
+      },
+      "skills": [
+        "image-masks",
+        "remove-background",
+        "image-gallery",
+        "movie-trim-loop",
+        "media-across-slides",
+        "media-optimization",
+        "live-video",
+        "model-rotation"
+      ]
+    },
+    {
+      "id": "animation",
+      "title": {
+        "en": "Animation",
+        "zh-CN": "动画"
+      },
+      "skills": [
+        "magic-move",
+        "action-builds",
+        "motion-paths",
+        "build-order",
+        "text-table-builds",
+        "chart-builds"
+      ]
+    },
+    {
+      "id": "presenting",
+      "title": {
+        "en": "Presenting",
+        "zh-CN": "放映"
+      },
+      "skills": [
+        "playback-modes",
+        "presenter-display",
+        "rehearse-notes",
+        "keynote-remote",
+        "multi-presenter",
+        "slide-links",
+        "self-playing",
+        "record-slideshow"
+      ]
+    },
+    {
+      "id": "sharing-export",
+      "title": {
+        "en": "Sharing & Export",
+        "zh-CN": "共享与导出"
+      },
+      "skills": [
+        "collaboration",
+        "reduce-file-size",
+        "pdf-builds",
+        "powerpoint-html",
+        "movie-export",
+        "transparent-prores",
+        "animated-gif"
+      ]
+    }
+  ]
 }

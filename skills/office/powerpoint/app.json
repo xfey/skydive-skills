@@ -10,5 +10,107 @@
   },
   "website": "https://www.microsoft.com/microsoft-365/powerpoint",
   "os": ["macos", "windows"],
-  "brandColor": "#D24726"
+  "brandColor": "#D24726",
+  "sections": [
+    {
+      "id": "slides-masters",
+      "title": {
+        "en": "Slides & Masters",
+        "zh-CN": "幻灯片与母版"
+      },
+      "skills": [
+        "keyboard-quick-access",
+        "slide-size",
+        "theme-variants",
+        "master-layouts",
+        "footer-fields",
+        "handout-master",
+        "sections-reuse"
+      ]
+    },
+    {
+      "id": "text-graphics",
+      "title": {
+        "en": "Text & Graphics",
+        "zh-CN": "文本与图形"
+      },
+      "skills": [
+        "guides-grid",
+        "align-distribute",
+        "selection-pane",
+        "eyedropper-painter",
+        "text-box-fit",
+        "edit-points",
+        "merge-shapes",
+        "svg-icons",
+        "smartart-shapes",
+        "table-layout",
+        "excel-chart-links",
+        "equation-input"
+      ]
+    },
+    {
+      "id": "pictures-media",
+      "title": {
+        "en": "Pictures & Media",
+        "zh-CN": "图片与媒体"
+      },
+      "skills": [
+        "crop-fill-fit",
+        "remove-background",
+        "transparency-mask",
+        "picture-compression",
+        "model-rotation",
+        "audio-playback",
+        "video-bookmarks",
+        "media-captions",
+        "media-compression"
+      ]
+    },
+    {
+      "id": "animations",
+      "title": {
+        "en": "Animations",
+        "zh-CN": "动画与切换"
+      },
+      "skills": [
+        "morph-matching",
+        "animation-timing",
+        "animation-painter",
+        "motion-paths",
+        "chart-animation",
+        "animation-triggers"
+      ]
+    },
+    {
+      "id": "slide-show",
+      "title": {
+        "en": "Slide Show",
+        "zh-CN": "幻灯片放映"
+      },
+      "skills": [
+        "zoom-navigation",
+        "custom-shows",
+        "kiosk-actions",
+        "presenter-view",
+        "rehearse-timings",
+        "cameo-recording"
+      ]
+    },
+    {
+      "id": "review-export",
+      "title": {
+        "en": "Review & Export",
+        "zh-CN": "审阅与导出"
+      },
+      "skills": [
+        "accessibility-order",
+        "font-portability",
+        "inspect-presentation",
+        "high-resolution-images",
+        "pdf-export",
+        "mp4-export"
+      ]
+    }
+  ]
 }

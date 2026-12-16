@@ -10,5 +10,147 @@
   },
   "website": "https://qgis.org/",
   "os": ["macos", "windows", "linux"],
-  "brandColor": "#589632"
+  "brandColor": "#589632",
+  "sections": [
+    {
+      "id": "projects-layers",
+      "title": {
+        "en": "Projects & Layers",
+        "zh-CN": "工程与图层"
+      },
+      "skills": [
+        "project-paths",
+        "data-source-manager",
+        "delimited-text",
+        "web-map-services",
+        "crs-assignment",
+        "datum-transformations",
+        "layer-order-groups",
+        "navigation-bookmarks",
+        "locator-shortcuts",
+        "identify-features",
+        "measurements",
+        "map-themes"
+      ]
+    },
+    {
+      "id": "attributes",
+      "title": {
+        "en": "Attributes",
+        "zh-CN": "属性表"
+      },
+      "skills": [
+        "attribute-table",
+        "filters-selection",
+        "expression-context",
+        "expression-spatial-selection",
+        "field-calculator",
+        "attribute-forms",
+        "joins-relations",
+        "virtual-layers",
+        "refactor-fields"
+      ]
+    },
+    {
+      "id": "digitizing",
+      "title": {
+        "en": "Digitizing",
+        "zh-CN": "数字化"
+      },
+      "skills": [
+        "scratch-geopackage",
+        "feature-capture",
+        "advanced-digitizing",
+        "snapping-tracing",
+        "vertex-editing",
+        "reshape-rings-offset",
+        "split-merge",
+        "topology-repair",
+        "vector-export"
+      ]
+    },
+    {
+      "id": "symbology-labels",
+      "title": {
+        "en": "Symbology & Labels",
+        "zh-CN": "符号与标注"
+      },
+      "skills": [
+        "categorized-graduated",
+        "rule-rendering",
+        "symbol-levels",
+        "data-defined-overrides",
+        "geometry-generator",
+        "blending-effects",
+        "style-transfer",
+        "label-rules-placement",
+        "label-positioning",
+        "label-masks-callouts"
+      ]
+    },
+    {
+      "id": "vector-processing",
+      "title": {
+        "en": "Vector Processing",
+        "zh-CN": "矢量处理"
+      },
+      "skills": [
+        "processing-toolbox",
+        "buffer-dissolve",
+        "vector-overlay",
+        "spatial-joins",
+        "grouped-statistics",
+        "network-analysis",
+        "batch-processing",
+        "model-designer"
+      ]
+    },
+    {
+      "id": "raster-analysis",
+      "title": {
+        "en": "Raster Analysis",
+        "zh-CN": "栅格分析"
+      },
+      "skills": [
+        "georeferencer",
+        "raster-warp",
+        "raster-mosaics",
+        "raster-clipping",
+        "raster-renderers",
+        "raster-calculator",
+        "zonal-sampling",
+        "surface-interpolation",
+        "terrain-derivatives"
+      ]
+    },
+    {
+      "id": "3d-temporal",
+      "title": {
+        "en": "3D & Temporal",
+        "zh-CN": "三维与时态"
+      },
+      "skills": [
+        "elevation-profile",
+        "terrain-3d",
+        "mesh-datasets",
+        "point-cloud-rendering",
+        "temporal-controller"
+      ]
+    },
+    {
+      "id": "print-layouts",
+      "title": {
+        "en": "Print Layouts",
+        "zh-CN": "打印布局"
+      },
+      "skills": [
+        "layout-map",
+        "layout-legend-grid",
+        "layout-map-furniture",
+        "layout-atlas",
+        "report-sections",
+        "layout-export"
+      ]
+    }
+  ]
 }

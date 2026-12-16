@@ -10,5 +10,143 @@
   },
   "website": "https://www.adobe.com/products/aftereffects.html",
   "os": ["macos", "windows"],
-  "brandColor": "#9999FF"
+  "brandColor": "#9999FF",
+  "sections": [
+    {
+      "id": "motion-keyframes",
+      "title": {
+        "en": "Animation",
+        "zh-CN": "关键帧与动效"
+      },
+      "skills": [
+        "precomp-null-rig",
+        "collapse-vector-pipeline",
+        "graph-editor-easing",
+        "path-follow-controller",
+        "puppet-arm-overlap",
+        "shutter-angle-blur",
+        "time-remap-speed-ramp",
+        "posterize-motion-cadence",
+        "slit-scan-time-map",
+        "echo-motion-trail"
+      ]
+    },
+    {
+      "id": "text-shapes",
+      "title": {
+        "en": "Text & Shapes",
+        "zh-CN": "文字与形状"
+      },
+      "skills": [
+        "type-range-reveal",
+        "type-wiggly-accent",
+        "character-wave-selector",
+        "type-3d-flip",
+        "type-path-loop",
+        "text-auto-background",
+        "route-stroke-styling",
+        "radial-trim-paths",
+        "merge-paths-cutout",
+        "shape-path-morph",
+        "mask-write-on"
+      ]
+    },
+    {
+      "id": "masks-keying",
+      "title": {
+        "en": "Masks & Keying",
+        "zh-CN": "蒙版与抠像"
+      },
+      "skills": [
+        "variable-mask-feather",
+        "shared-track-mattes",
+        "set-matte-order",
+        "keylight-green-screen",
+        "roto-brush-foreground",
+        "clone-clean-frame",
+        "remove-object-fill"
+      ]
+    },
+    {
+      "id": "motion-tracking",
+      "title": {
+        "en": "Tracking",
+        "zh-CN": "运动跟踪"
+      },
+      "skills": [
+        "point-track-attach",
+        "stabilize-motion-lock",
+        "warp-stabilizer-framing",
+        "tracked-mosaic",
+        "face-landmark-attach",
+        "mocha-screen-replacement",
+        "camera-tracked-title"
+      ]
+    },
+    {
+      "id": "3d-cameras",
+      "title": {
+        "en": "3D & Cameras",
+        "zh-CN": "三维与摄像机"
+      },
+      "skills": [
+        "photo-depth-parallax",
+        "camera-orbit-rig",
+        "camera-rack-focus",
+        "spotlight-cast-shadow",
+        "extruded-type-bevel",
+        "model-shadow-catcher"
+      ]
+    },
+    {
+      "id": "color-effects",
+      "title": {
+        "en": "Color & Effects",
+        "zh-CN": "颜色与效果"
+      },
+      "skills": [
+        "managed-rec709",
+        "ocio-aces-exr",
+        "lumetri-adjustment-grade",
+        "match-plate-grain",
+        "neon-glow-pass",
+        "liquify-melt",
+        "water-displacement-map",
+        "loop-turbulent-displace",
+        "particle-spark-burst",
+        "spectrum-ring"
+      ]
+    },
+    {
+      "id": "expressions-templates",
+      "title": {
+        "en": "Expressions & Templates",
+        "zh-CN": "表达式与模板"
+      },
+      "skills": [
+        "expression-motion-rig",
+        "audio-pulse-rig",
+        "dropdown-theme-control",
+        "data-driven-score",
+        "template-media-overrides",
+        "mogrt-protected-time"
+      ]
+    },
+    {
+      "id": "render-handoff",
+      "title": {
+        "en": "Render & Handoff",
+        "zh-CN": "渲染与交付"
+      },
+      "skills": [
+        "profile-disk-cache",
+        "proxy-render-switch",
+        "resume-image-sequence",
+        "transparent-video-export",
+        "lottie-bodymovin",
+        "premiere-dynamic-link",
+        "collect-project-handoff"
+      ]
+    }
+  ]
 }

@@ -10,5 +10,141 @@
   },
   "website": "https://affinity.help/photo2/en-US.lproj/index.html",
   "os": ["macos", "windows"],
-  "brandColor": "#B17BFF"
+  "brandColor": "#B17BFF",
+  "sections": [
+    {
+      "id": "personas-studio",
+      "title": {
+        "en": "Personas & Studio",
+        "zh-CN": "角色与工作室"
+      },
+      "skills": [
+        "personas-studio",
+        "custom-shortcuts",
+        "document-canvas-resize",
+        "crop-straighten",
+        "isometric-grid-planes",
+        "snapshots-history",
+        "resource-manager"
+      ]
+    },
+    {
+      "id": "raw-hdr",
+      "title": {
+        "en": "RAW & HDR",
+        "zh-CN": "显影与映射"
+      },
+      "skills": [
+        "raw-output-round-trip",
+        "develop-lens-detail",
+        "develop-overlays",
+        "hdr-merge-deghost",
+        "tone-mapping",
+        "hdr-ocio-preview"
+      ]
+    },
+    {
+      "id": "selections-masks",
+      "title": {
+        "en": "Selections & Masks",
+        "zh-CN": "选区与蒙版"
+      },
+      "skills": [
+        "selection-brush-flood",
+        "object-subject-selection",
+        "refine-selection",
+        "quick-vector-masks",
+        "channels-spare-alpha",
+        "compound-masks",
+        "live-range-masks"
+      ]
+    },
+    {
+      "id": "layers-blending",
+      "title": {
+        "en": "Layers & Blending",
+        "zh-CN": "图层与混合"
+      },
+      "skills": [
+        "image-rasterize-trim",
+        "layer-drop-zones",
+        "linked-layer-attributes",
+        "layer-states-queries",
+        "blend-modes-fill-opacity",
+        "blend-ranges",
+        "layer-effects-instances",
+        "apply-image-equations"
+      ]
+    },
+    {
+      "id": "adjustments",
+      "title": {
+        "en": "Adjustments",
+        "zh-CN": "调整"
+      },
+      "skills": [
+        "scopes-info",
+        "adjustment-masks-presets",
+        "curves-levels",
+        "haze-shadow-recovery",
+        "white-balance-vibrance",
+        "hsl-color-wheels",
+        "selective-color-balance",
+        "channel-mixer",
+        "gradient-map-toning",
+        "lut-adjustment-export"
+      ]
+    },
+    {
+      "id": "retouching",
+      "title": {
+        "en": "Retouching",
+        "zh-CN": "修饰"
+      },
+      "skills": [
+        "brush-dynamics",
+        "inpainting-healing-patch",
+        "clone-global-sources",
+        "frequency-separation",
+        "dodge-burn-sponge",
+        "liquify-mesh",
+        "blur-denoise",
+        "sharpen-high-pass"
+      ]
+    },
+    {
+      "id": "filters-merging",
+      "title": {
+        "en": "Filters & Merging",
+        "zh-CN": "滤镜与合并"
+      },
+      "skills": [
+        "live-filter-scope",
+        "lighting-vignette",
+        "displace-maps",
+        "perspective-mesh-warp",
+        "live-projections",
+        "procedural-texture-equations",
+        "symmetry-patterns",
+        "live-stack-operators",
+        "focus-merge-sources",
+        "panorama-stitch",
+        "astrophotography-stack"
+      ]
+    },
+    {
+      "id": "macros-export",
+      "title": {
+        "en": "Macros & Export",
+        "zh-CN": "宏与导出"
+      },
+      "skills": [
+        "macro-parameters",
+        "batch-job",
+        "icc-soft-proof",
+        "psd-smart-objects",
+        "export-slices"
+      ]
+    }
+  ]
 }

@@ -10,5 +10,122 @@
   },
   "website": "https://obsproject.com/",
   "os": ["macos", "windows", "linux"],
-  "brandColor": "#302E31"
+  "brandColor": "#302E31",
+  "sections": [
+    {
+      "id": "studio-setup",
+      "title": {
+        "en": "Studio Setup",
+        "zh-CN": "工作室设置"
+      },
+      "skills": [
+        "configuration-wizard",
+        "profiles-scene-collections",
+        "docks-browser-panels",
+        "hotkey-focus-talk",
+        "websocket-sessions",
+        "stats-lag-diagnosis",
+        "safe-mode-logs"
+      ]
+    },
+    {
+      "id": "scenes-sources",
+      "title": {
+        "en": "Scenes & Sources",
+        "zh-CN": "场景与源"
+      },
+      "skills": [
+        "screen-window-capture",
+        "game-capture",
+        "capture-device-timing",
+        "browser-source",
+        "media-vlc-playback",
+        "source-references",
+        "nested-scenes-groups",
+        "alignment-snapping",
+        "transform-bounds",
+        "crop-pad"
+      ]
+    },
+    {
+      "id": "video-filters",
+      "title": {
+        "en": "Video Filters",
+        "zh-CN": "视频滤镜"
+      },
+      "skills": [
+        "source-scaling-delay",
+        "scroll-viewport",
+        "color-correction-lut",
+        "chroma-color-luma-key",
+        "image-mask-blend"
+      ]
+    },
+    {
+      "id": "transitions",
+      "title": {
+        "en": "Transitions",
+        "zh-CN": "转场"
+      },
+      "skills": [
+        "studio-mode",
+        "multiview-projectors",
+        "scene-transition-overrides",
+        "source-visibility-transitions",
+        "stinger-transition-point",
+        "stinger-track-matte"
+      ]
+    },
+    {
+      "id": "audio-mixer",
+      "title": {
+        "en": "Audio Mixer",
+        "zh-CN": "混音器"
+      },
+      "skills": [
+        "application-audio-routing",
+        "mixer-mono-sync",
+        "audio-monitoring",
+        "noise-suppression",
+        "noise-gate",
+        "expander-detection",
+        "equalizer-vst",
+        "compressor-dynamics",
+        "sidechain-ducking",
+        "limiter-headroom"
+      ]
+    },
+    {
+      "id": "streaming-encoding",
+      "title": {
+        "en": "Streaming & Encoding",
+        "zh-CN": "推流与编码"
+      },
+      "skills": [
+        "canvas-output-scaling",
+        "color-format-hdr",
+        "output-modes",
+        "encoder-selection",
+        "rate-control",
+        "stream-service-reconnect",
+        "multitrack-video",
+        "twitch-vod-track",
+        "virtual-camera-routing"
+      ]
+    },
+    {
+      "id": "recording",
+      "title": {
+        "en": "Recording",
+        "zh-CN": "录像"
+      },
+      "skills": [
+        "multitrack-recording",
+        "hybrid-mp4-remux",
+        "recording-splits-chapters",
+        "replay-buffer",
+        "custom-ffmpeg-output"
+      ]
+    }
+  ]
 }

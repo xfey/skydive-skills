@@ -10,5 +10,151 @@
   },
   "website": "https://www.blender.org/",
   "os": ["macos", "windows", "linux"],
-  "brandColor": "#E87D0D"
+  "brandColor": "#E87D0D",
+  "sections": [
+    {
+      "id": "modeling",
+      "title": {
+        "en": "Modeling",
+        "zh-CN": "建模"
+      },
+      "skills": [
+        "pivot-transform-orientation",
+        "transform-snapping",
+        "proportional-editing",
+        "mirror-array-curve",
+        "solidify-thickness",
+        "boolean-panel-cutouts",
+        "subdivision-holding-loops",
+        "bevel-weighted-normals",
+        "data-transfer-normals"
+      ]
+    },
+    {
+      "id": "sculpting-topology",
+      "title": {
+        "en": "Sculpting & Topology",
+        "zh-CN": "雕刻与拓扑"
+      },
+      "skills": [
+        "multires-face-sets",
+        "dyntopo-detail",
+        "remesh-voxel-quadriflow",
+        "shrinkwrap-retopology",
+        "decimate-modes",
+        "hair-curves-groom"
+      ]
+    },
+    {
+      "id": "uv-shading",
+      "title": {
+        "en": "UV & Shading",
+        "zh-CN": "UV与着色"
+      },
+      "skills": [
+        "uv-seams-texel-density",
+        "uv-pin-relax",
+        "uv-udim-tiles",
+        "texture-paint-seam-repair",
+        "principled-pbr-maps",
+        "triplanar-box-mapping",
+        "procedural-edge-wear",
+        "shader-displacement",
+        "glass-transmission",
+        "subsurface-scattering",
+        "volume-scatter",
+        "high-low-normal-ao-bake"
+      ]
+    },
+    {
+      "id": "geometry-nodes",
+      "title": {
+        "en": "Geometry Nodes",
+        "zh-CN": "几何节点"
+      },
+      "skills": [
+        "geometry-nodes-capture-attribute",
+        "geometry-nodes-surface-sampling",
+        "geometry-nodes-instance-realization",
+        "geometry-nodes-scatter",
+        "geometry-nodes-tapered-cable",
+        "geometry-nodes-repeat-zone",
+        "geometry-nodes-simulation-zone"
+      ]
+    },
+    {
+      "id": "physics",
+      "title": {
+        "en": "Physics",
+        "zh-CN": "物理模拟"
+      },
+      "skills": [
+        "rigid-body-stack",
+        "cloth-pinned-drape",
+        "dynamic-paint-waves",
+        "fluid-domain-flow",
+        "fluid-modular-cache"
+      ]
+    },
+    {
+      "id": "rigging-animation",
+      "title": {
+        "en": "Rigging & Animation",
+        "zh-CN": "绑定与动画"
+      },
+      "skills": [
+        "rigify-weight-cleanup",
+        "ik-pole-target",
+        "copy-transforms-spaces",
+        "child-of-space-switch",
+        "follow-path-timing",
+        "drivers-custom-properties",
+        "shape-keys-drivers",
+        "graph-editor-cycles",
+        "nla-action-blending",
+        "bake-action-visual-keying"
+      ]
+    },
+    {
+      "id": "lighting-rendering",
+      "title": {
+        "en": "Rendering",
+        "zh-CN": "灯光与渲染"
+      },
+      "skills": [
+        "camera-projection-shift",
+        "camera-track-focus",
+        "hdri-world-rotation",
+        "studio-light-linking",
+        "eevee-volume-probes",
+        "eevee-reflections-shadows",
+        "cycles-agx-denoise",
+        "view-layer-holdout",
+        "shader-aov-passes",
+        "cycles-shadow-catcher",
+        "mist-pass-depth",
+        "grease-pencil-line-art"
+      ]
+    },
+    {
+      "id": "compositing-pipeline",
+      "title": {
+        "en": "Compositing & Pipeline",
+        "zh-CN": "合成与管线"
+      },
+      "skills": [
+        "camera-motion-solve",
+        "compositor-color-balance",
+        "cryptomatte-selective-grade",
+        "compositor-glare",
+        "compositor-file-output",
+        "sequencer-proxy-retime",
+        "asset-library-packaging",
+        "library-overrides",
+        "gltf-export-pbr",
+        "fbx-scale-animation",
+        "usd-stage-units"
+      ]
+    }
+  ]
 }

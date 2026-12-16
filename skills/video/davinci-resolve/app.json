@@ -10,5 +10,134 @@
   },
   "website": "https://www.blackmagicdesign.com/products/davinciresolve",
   "os": ["macos", "windows"],
-  "brandColor": "#137FA8"
+  "brandColor": "#137FA8",
+  "sections": [
+    {
+      "id": "media",
+      "title": {
+        "en": "Media",
+        "zh-CN": "媒体"
+      },
+      "skills": [
+        "clone-tool-checksums",
+        "smart-bin-keywords",
+        "scene-cut-detection",
+        "dual-system-sync",
+        "proxy-smart-cache",
+        "relink-source-folders",
+        "media-management-trim",
+        "project-timeline-backups",
+        "project-archive-dra"
+      ]
+    },
+    {
+      "id": "cut-edit",
+      "title": {
+        "en": "Cut & Edit",
+        "zh-CN": "快编与剪辑"
+      },
+      "skills": [
+        "cut-source-tape-edits",
+        "cut-sync-bin",
+        "replace-fit-to-fill",
+        "split-slip-slide-trims",
+        "take-selector",
+        "audio-transcription-editing",
+        "multicam-audio-lock",
+        "adjustment-compound-clips",
+        "edit-keyframe-curves",
+        "paste-attributes-timing",
+        "clip-speed-freeze",
+        "retime-speed-ramp",
+        "stabilization-modes"
+      ]
+    },
+    {
+      "id": "color",
+      "title": {
+        "en": "Color",
+        "zh-CN": "调色"
+      },
+      "skills": [
+        "resolve-color-management",
+        "camera-raw-decode",
+        "log-cst-node-tree",
+        "custom-curve-channels",
+        "hdr-wheel-zones",
+        "hsl-curves",
+        "color-warper-web",
+        "color-slice-density",
+        "film-look-creator",
+        "kodak-2383-halation"
+      ]
+    },
+    {
+      "id": "nodes-masks",
+      "title": {
+        "en": "Nodes & Masks",
+        "zh-CN": "节点与遮罩"
+      },
+      "skills": [
+        "parallel-layer-mixers",
+        "group-scene-grade",
+        "shot-match-shared-nodes",
+        "skin-tone-outside-node",
+        "tracked-window-relight",
+        "magic-mask-title",
+        "key-mixer-mattes",
+        "dynamic-exposure-trim",
+        "temporal-spatial-denoise"
+      ]
+    },
+    {
+      "id": "fusion",
+      "title": {
+        "en": "Fusion",
+        "zh-CN": "特效合成"
+      },
+      "skills": [
+        "fusion-merge-pipeline",
+        "fusion-polygon-masks",
+        "fusion-spline-handles",
+        "text-plus-follower",
+        "extruded-title-lighting",
+        "fusion-point-tracker",
+        "planar-screen-replacement",
+        "steady-clone-paint",
+        "delta-keyer-hair"
+      ]
+    },
+    {
+      "id": "fairlight",
+      "title": {
+        "en": "Fairlight",
+        "zh-CN": "音频后期"
+      },
+      "skills": [
+        "fairlight-input-patching",
+        "adr-cues-recording",
+        "elastic-wave-retiming",
+        "voice-isolation-leveler",
+        "dialogue-eq-de-ess",
+        "voice-sidechain-ducking",
+        "fairlight-mix-minus",
+        "fairlight-mix-automation",
+        "audio-normalization"
+      ]
+    },
+    {
+      "id": "deliver",
+      "title": {
+        "en": "Deliver",
+        "zh-CN": "交付"
+      },
+      "skills": [
+        "data-levels-tags",
+        "individual-clip-handles",
+        "alpha-graphics-master",
+        "bilingual-subtitle-delivery",
+        "xml-aaf-roundtrip"
+      ]
+    }
+  ]
 }

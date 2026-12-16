@@ -10,5 +10,141 @@
   },
   "website": "https://www.autodesk.com/products/fusion-360/overview",
   "os": ["macos", "windows"],
-  "brandColor": "#F18B21"
+  "brandColor": "#F18B21",
+  "sections": [
+    {
+      "id": "design-setup",
+      "title": {
+        "en": "Design Setup",
+        "zh-CN": "设计设置"
+      },
+      "skills": [
+        "workspace-shortcuts",
+        "viewcube-navigation",
+        "selection-depth",
+        "modeling-modes",
+        "timeline-rollback",
+        "user-parameters",
+        "configuration-table",
+        "construction-geometry",
+        "canvas-svg-dxf"
+      ]
+    },
+    {
+      "id": "sketch",
+      "title": {
+        "en": "Sketch",
+        "zh-CN": "草图"
+      },
+      "skills": [
+        "sketch-profiles",
+        "sketch-constraints",
+        "sketch-dimensions",
+        "project-include",
+        "sketch-offset-trim",
+        "sketch-repetition",
+        "sketch-splines",
+        "sketch-3d"
+      ]
+    },
+    {
+      "id": "solid",
+      "title": {
+        "en": "Solid",
+        "zh-CN": "实体"
+      },
+      "skills": [
+        "extrude",
+        "revolve",
+        "press-pull-move",
+        "combine-bodies",
+        "split-body-face",
+        "pattern-mirror",
+        "fillet-chamfer",
+        "shell-draft",
+        "rib-web",
+        "hole-thread",
+        "emboss"
+      ]
+    },
+    {
+      "id": "surface-form",
+      "title": {
+        "en": "Surface & Form",
+        "zh-CN": "曲面与造型"
+      },
+      "skills": [
+        "surface-boundaries",
+        "sweep-guides",
+        "loft-continuity",
+        "surface-solid",
+        "surface-analysis",
+        "form-edit",
+        "form-topology"
+      ]
+    },
+    {
+      "id": "fabrication",
+      "title": {
+        "en": "Fabrication",
+        "zh-CN": "网格与钣金"
+      },
+      "skills": [
+        "mesh-cleanup",
+        "mesh-section",
+        "mesh-convert",
+        "mesh-print",
+        "sheet-metal-rules",
+        "sheet-metal-flange",
+        "sheet-metal-flat-pattern"
+      ]
+    },
+    {
+      "id": "assembly",
+      "title": {
+        "en": "Assembly",
+        "zh-CN": "装配"
+      },
+      "skills": [
+        "component-ownership",
+        "linked-components",
+        "ground-rigid-group",
+        "joint-origins",
+        "joint-types",
+        "joint-limits-links",
+        "contact-interference"
+      ]
+    },
+    {
+      "id": "drawing-render",
+      "title": {
+        "en": "Drawing & Render",
+        "zh-CN": "工程图与渲染"
+      },
+      "skills": [
+        "appearance-material",
+        "render-scene",
+        "drawing-views",
+        "drawing-dimensions",
+        "drawing-parts-list",
+        "cad-export"
+      ]
+    },
+    {
+      "id": "manufacture",
+      "title": {
+        "en": "Manufacture",
+        "zh-CN": "制造"
+      },
+      "skills": [
+        "cam-setup-wcs",
+        "cam-tool-library",
+        "cam-2d-milling",
+        "cam-3d-milling",
+        "cam-drilling",
+        "cam-simulate",
+        "cam-post-process"
+      ]
+    }
+  ]
 }

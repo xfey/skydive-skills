@@ -10,5 +10,132 @@
   },
   "website": "https://www.microsoft.com/microsoft-365/excel",
   "os": ["macos", "windows"],
-  "brandColor": "#107C41"
+  "brandColor": "#107C41",
+  "sections": [
+    {
+      "id": "data-preparation",
+      "title": {
+        "en": "Data Preparation",
+        "zh-CN": "数据准备"
+      },
+      "skills": [
+        "structured-table-totals",
+        "utf8-csv-identifiers",
+        "text-columns-flash-fill",
+        "fill-blank-labels",
+        "advanced-filter-extract",
+        "copy-visible-summary",
+        "outline-nested-subtotals",
+        "consolidate-by-label",
+        "reconcile-list-counts",
+        "dependent-dropdowns",
+        "validate-unique-codes"
+      ]
+    },
+    {
+      "id": "formulas-arrays",
+      "title": {
+        "en": "Formulas & Arrays",
+        "zh-CN": "公式与数组"
+      },
+      "skills": [
+        "monthly-criteria-report",
+        "weighted-unit-cost",
+        "multi-criteria-lookup",
+        "overnight-timesheet",
+        "workday-custom-calendar",
+        "monthly-calendar-grid",
+        "filter-ranked-orders",
+        "stack-branch-tables",
+        "groupby-pivotby-sales",
+        "split-clean-rejoin-tags",
+        "regex-order-codes",
+        "let-lambda-tier-fee",
+        "scan-running-balance",
+        "trace-evaluate-formula"
+      ]
+    },
+    {
+      "id": "power-query",
+      "title": {
+        "en": "Power Query",
+        "zh-CN": "获取和转换"
+      },
+      "skills": [
+        "power-query-folder-combine",
+        "power-query-locale-errors",
+        "power-query-unpivot-append",
+        "power-query-merge-audit",
+        "power-query-latest-record"
+      ]
+    },
+    {
+      "id": "pivottables",
+      "title": {
+        "en": "PivotTables",
+        "zh-CN": "数据透视表"
+      },
+      "skills": [
+        "pivot-group-dates-bands",
+        "pivot-parent-running-total",
+        "pivot-year-over-year",
+        "pivot-report-filter-pages",
+        "pivotchart-top-products",
+        "pivot-slicer-dashboard",
+        "pivot-timeline-kpi",
+        "data-model-relationships",
+        "power-pivot-margin-measure"
+      ]
+    },
+    {
+      "id": "charts-formatting",
+      "title": {
+        "en": "Charts & Formatting",
+        "zh-CN": "图表与格式"
+      },
+      "skills": [
+        "custom-number-units",
+        "conditional-formatting-rows",
+        "sparklines-shared-scale",
+        "secondary-axis-combo",
+        "dynamic-named-chart",
+        "gantt-stacked-bars",
+        "waterfall-profit-bridge",
+        "histogram-bin-limits"
+      ]
+    },
+    {
+      "id": "what-if-analysis",
+      "title": {
+        "en": "What-If Analysis",
+        "zh-CN": "模拟分析"
+      },
+      "skills": [
+        "loan-amortization",
+        "irregular-cash-flows",
+        "goal-seek-break-even",
+        "what-if-data-tables",
+        "scenario-comparison",
+        "solver-production-mix",
+        "regression-analysis-toolpak",
+        "seasonal-forecast-sheet"
+      ]
+    },
+    {
+      "id": "workbook-tools",
+      "title": {
+        "en": "Workbook Tools",
+        "zh-CN": "工作簿工具"
+      },
+      "skills": [
+        "freeze-compare-views",
+        "shared-sheet-views",
+        "grouped-sheet-formulas",
+        "repair-workbook-links",
+        "protect-input-cells",
+        "record-relative-macro",
+        "print-repeating-headers"
+      ]
+    }
+  ]
 }

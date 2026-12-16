@@ -10,5 +10,169 @@
   },
   "website": "https://www.apple.com/final-cut-pro/",
   "os": ["macos"],
-  "brandColor": "#8055E5"
+  "brandColor": "#8055E5",
+  "sections": [
+    {
+      "id": "libraries-media",
+      "title": {
+        "en": "Libraries & Media",
+        "zh-CN": "资源库与媒体"
+      },
+      "skills": [
+        "library-storage",
+        "import-storage",
+        "metadata-renaming",
+        "range-keywords",
+        "smart-collections",
+        "transcript-visual-search",
+        "optimized-proxy",
+        "relink-media",
+        "render-cache",
+        "project-snapshots",
+        "proxy-handoff"
+      ]
+    },
+    {
+      "id": "timeline-editing",
+      "title": {
+        "en": "Timeline",
+        "zh-CN": "时间线剪辑"
+      },
+      "skills": [
+        "command-editor",
+        "magnetic-connections",
+        "storyline-groups",
+        "position-gaps",
+        "three-point-edits",
+        "blade-through-edits",
+        "ripple-roll",
+        "slip-slide",
+        "precision-editor",
+        "split-edits",
+        "transition-handles",
+        "audition-picks",
+        "compound-parents",
+        "timeline-index"
+      ]
+    },
+    {
+      "id": "multicam-retiming",
+      "title": {
+        "en": "Multicam & Retiming",
+        "zh-CN": "多机位与变速"
+      },
+      "skills": [
+        "synchronized-clips",
+        "multicam-assembly",
+        "angle-editor",
+        "multicam-switching",
+        "beat-detection",
+        "replace-retime",
+        "retime-rate",
+        "hold-freeze",
+        "speed-ramps",
+        "optical-flow"
+      ]
+    },
+    {
+      "id": "video-effects",
+      "title": {
+        "en": "Video Effects",
+        "zh-CN": "视频效果"
+      },
+      "skills": [
+        "spatial-conform",
+        "crop-ken-burns",
+        "360-reframe",
+        "stereo-convergence",
+        "cinematic-focus",
+        "stabilization",
+        "noise-reduction",
+        "adjustment-clips",
+        "paste-attributes",
+        "video-animation"
+      ]
+    },
+    {
+      "id": "masks-tracking",
+      "title": {
+        "en": "Masks & Tracking",
+        "zh-CN": "蒙版与跟踪"
+      },
+      "skills": [
+        "blend-alpha",
+        "draw-mask",
+        "auto-mask",
+        "magnetic-mask",
+        "green-screen-keyer",
+        "luma-keyer",
+        "scene-removal",
+        "object-tracker",
+        "surface-tracking",
+        "camera-tracking"
+      ]
+    },
+    {
+      "id": "color-correction",
+      "title": {
+        "en": "Color Correction",
+        "zh-CN": "色彩校正"
+      },
+      "skills": [
+        "hdr-color-conform",
+        "prores-raw",
+        "log-camera-lut",
+        "video-scopes",
+        "white-balance-match",
+        "color-adjustments",
+        "color-board",
+        "color-wheels",
+        "color-curves",
+        "hue-saturation-curves",
+        "color-shape-masks",
+        "custom-lut"
+      ]
+    },
+    {
+      "id": "audio",
+      "title": {
+        "en": "Audio",
+        "zh-CN": "音频"
+      },
+      "skills": [
+        "roles-subroles",
+        "audio-components",
+        "solo-disable",
+        "voiceover-takes",
+        "audio-fades",
+        "volume-ducking",
+        "voice-isolation",
+        "channel-eq",
+        "compressor-limiter",
+        "surround-panning",
+        "role-component-mix",
+        "program-loudness"
+      ]
+    },
+    {
+      "id": "titles-sharing",
+      "title": {
+        "en": "Titles & Sharing",
+        "zh-CN": "字幕与共享"
+      },
+      "skills": [
+        "title-controls",
+        "motion-templates",
+        "caption-generation",
+        "caption-languages",
+        "caption-delivery",
+        "chapter-markers",
+        "master-export",
+        "batch-destinations",
+        "compressor-handoff",
+        "roles-stems",
+        "fcpxml-exchange"
+      ]
+    }
+  ]
 }

@@ -10,5 +10,158 @@
   },
   "website": "https://www.adobe.com/products/premiere.html",
   "os": ["macos", "windows"],
-  "brandColor": "#9999FF"
+  "brandColor": "#9999FF",
+  "sections": [
+    {
+      "id": "projects-media",
+      "title": {
+        "en": "Projects & Media",
+        "zh-CN": "项目与媒体"
+      },
+      "skills": [
+        "workspace-layouts",
+        "keyboard-shortcut-presets",
+        "productions-project-locks",
+        "search-bins-metadata",
+        "media-intelligence-search",
+        "image-sequence-interpretation",
+        "proxy-reconnect",
+        "relink-offline-media",
+        "subclip-boundaries",
+        "scene-edit-detection",
+        "synchronize-clips"
+      ]
+    },
+    {
+      "id": "timeline-editing",
+      "title": {
+        "en": "Timeline",
+        "zh-CN": "时间轴剪辑"
+      },
+      "skills": [
+        "sequence-presets",
+        "clip-sequence-markers",
+        "source-patching-track-targeting",
+        "three-point-overwrite",
+        "lift-extract",
+        "ripple-roll-split-edits",
+        "slip-slide-beat",
+        "trim-mode-dynamic",
+        "pancake-timelines",
+        "transcript-rough-cut",
+        "multicam-interview",
+        "transition-handles",
+        "morph-cut"
+      ]
+    },
+    {
+      "id": "motion-effects",
+      "title": {
+        "en": "Motion & Effects",
+        "zh-CN": "运动与效果"
+      },
+      "skills": [
+        "program-monitor-guides",
+        "keyframe-interpolation",
+        "paste-attributes",
+        "anchored-effect-presets",
+        "auto-reframe-vertical",
+        "warp-stabilizer-tuning",
+        "freeze-frame-hold",
+        "slow-motion-interpolation",
+        "speed-ramp-curves"
+      ]
+    },
+    {
+      "id": "compositing",
+      "title": {
+        "en": "Compositing",
+        "zh-CN": "合成"
+      },
+      "skills": [
+        "nested-picture-in-picture",
+        "blend-modes",
+        "track-matte-key",
+        "ultra-key-spill",
+        "tracked-blur",
+        "object-mask-title-reveal",
+        "dynamic-link-render-replace"
+      ]
+    },
+    {
+      "id": "graphics-captions",
+      "title": {
+        "en": "Graphics & Captions",
+        "zh-CN": "图形与字幕"
+      },
+      "skills": [
+        "vector-motion",
+        "responsive-lower-third",
+        "graphic-layer-masks",
+        "graphic-roll",
+        "mogrt-media-replacement",
+        "caption-track-styling",
+        "translate-caption-tracks",
+        "caption-streams"
+      ]
+    },
+    {
+      "id": "lumetri-color",
+      "title": {
+        "en": "Lumetri Color",
+        "zh-CN": "颜色校正"
+      },
+      "skills": [
+        "log-rec709-color-management",
+        "color-mode-comparison",
+        "color-mode-groups",
+        "lumetri-scope-balance",
+        "lumetri-color-wheels",
+        "lumetri-rgb-curves",
+        "lumetri-hue-curves",
+        "hsl-skin-tone",
+        "lumetri-lut-stack",
+        "color-match-adjustment-layer",
+        "source-clip-color",
+        "hdr-output"
+      ]
+    },
+    {
+      "id": "audio-mixing",
+      "title": {
+        "en": "Audio Mixing",
+        "zh-CN": "音频混合"
+      },
+      "skills": [
+        "dual-mono-interviews",
+        "audio-gain-volume",
+        "audio-crossfades",
+        "dialogue-repair",
+        "enhance-speech",
+        "dialogue-submix-eq",
+        "multiband-compressor",
+        "remix-music-duration",
+        "music-auto-ducking",
+        "track-mixer-automation",
+        "loudness-meter-limiter",
+        "multichannel-stems"
+      ]
+    },
+    {
+      "id": "export-exchange",
+      "title": {
+        "en": "Export & Exchange",
+        "zh-CN": "导出与交换"
+      },
+      "skills": [
+        "preview-smart-render",
+        "export-bitrate",
+        "alpha-export",
+        "media-encoder-batch",
+        "aaf-audio-interchange",
+        "xml-edl-interchange",
+        "project-manager-archive"
+      ]
+    }
+  ]
 }

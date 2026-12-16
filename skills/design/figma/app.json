@@ -10,5 +10,128 @@
   },
   "website": "https://www.figma.com/",
   "os": ["macos", "windows"],
-  "brandColor": "#A259FF"
+  "brandColor": "#A259FF",
+  "sections": [
+    {
+      "id": "vector-design",
+      "title": {
+        "en": "Vector Design",
+        "zh-CN": "矢量绘制"
+      },
+      "skills": [
+        "vector-junctions",
+        "arc-donut",
+        "boolean-search-icon",
+        "shape-builder",
+        "offset-sticker",
+        "route-strokes",
+        "radial-repeat",
+        "curved-label"
+      ]
+    },
+    {
+      "id": "type-effects",
+      "title": {
+        "en": "Type & Effects",
+        "zh-CN": "文字与效果"
+      },
+      "skills": [
+        "variable-type",
+        "tabular-prices",
+        "truncate-titles",
+        "pattern-source",
+        "alpha-mask",
+        "blend-isolation",
+        "glass-panel",
+        "perspective-cards",
+        "motion-stroke"
+      ]
+    },
+    {
+      "id": "auto-layout",
+      "title": {
+        "en": "Auto Layout",
+        "zh-CN": "自动布局"
+      },
+      "skills": [
+        "pixel-distribution",
+        "responsive-columns",
+        "suggest-layout",
+        "responsive-card",
+        "avatar-stack",
+        "wrap-cards",
+        "grid-dashboard"
+      ]
+    },
+    {
+      "id": "components-libraries",
+      "title": {
+        "en": "Components & Libraries",
+        "zh-CN": "组件与库"
+      },
+      "skills": [
+        "button-properties",
+        "expose-nested",
+        "component-slots",
+        "batch-edit-variants",
+        "library-handoff",
+        "move-library-components",
+        "swap-libraries"
+      ]
+    },
+    {
+      "id": "variables",
+      "title": {
+        "en": "Variables",
+        "zh-CN": "变量"
+      },
+      "skills": [
+        "variable-themes",
+        "selection-recolor",
+        "breakpoint-modes",
+        "validation-modes",
+        "variable-code-syntax",
+        "token-json"
+      ]
+    },
+    {
+      "id": "prototyping",
+      "title": {
+        "en": "Prototyping",
+        "zh-CN": "原型设计"
+      },
+      "skills": [
+        "prototype-flows",
+        "section-returns",
+        "carousel-overflow",
+        "sticky-anchors",
+        "overlay-dialogs",
+        "popover-menu",
+        "interactive-switch",
+        "swipe-reveal",
+        "cart-conditionals",
+        "locale-prototype",
+        "video-player",
+        "screen-reader"
+      ]
+    },
+    {
+      "id": "collaboration-handoff",
+      "title": {
+        "en": "Collaboration & Handoff",
+        "zh-CN": "协作与交付"
+      },
+      "skills": [
+        "figjam-flow",
+        "figjam-voting",
+        "branch-review",
+        "recover-layer",
+        "handoff-annotations",
+        "focus-inspection",
+        "compare-changes",
+        "color-profiles",
+        "export-presets"
+      ]
+    }
+  ]
 }

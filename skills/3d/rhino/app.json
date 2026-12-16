@@ -10,5 +10,124 @@
   },
   "website": "https://www.rhino3d.com/",
   "os": ["macos", "windows"],
-  "brandColor": "#C53E40"
+  "brandColor": "#C53E40",
+  "sections": [
+    {
+      "id": "modeling-setup",
+      "title": {
+        "en": "Modeling Setup",
+        "zh-CN": "建模设置"
+      },
+      "skills": [
+        "units-tolerances",
+        "command-aliases",
+        "viewport-navigation",
+        "layer-hierarchy",
+        "selection-filters",
+        "construction-planes",
+        "object-snaps",
+        "tracking-constraints",
+        "gumball-handles",
+        "block-definitions",
+        "grasshopper-geometry"
+      ]
+    },
+    {
+      "id": "curves",
+      "title": {
+        "en": "Curves",
+        "zh-CN": "曲线"
+      },
+      "skills": [
+        "curve-construction",
+        "curve-corners",
+        "offset-regions",
+        "curve-rebuild",
+        "curve-continuity",
+        "blend-curves",
+        "project-pull",
+        "surface-curve-extraction"
+      ]
+    },
+    {
+      "id": "surfaces",
+      "title": {
+        "en": "Surfaces",
+        "zh-CN": "曲面"
+      },
+      "skills": [
+        "boundary-surfaces",
+        "loft-seams",
+        "sweep-rails",
+        "network-patch",
+        "trimmed-surfaces",
+        "surface-matching",
+        "surface-blends",
+        "surface-fillets",
+        "surface-flattening"
+      ]
+    },
+    {
+      "id": "solid-modeling",
+      "title": {
+        "en": "Solid Modeling",
+        "zh-CN": "实体建模"
+      },
+      "skills": [
+        "extrude-pushpull",
+        "boolean-solids",
+        "offset-shell",
+        "solid-face-editing",
+        "flow-cage",
+        "edge-diagnostics"
+      ]
+    },
+    {
+      "id": "subd-meshes",
+      "title": {
+        "en": "SubD & Meshes",
+        "zh-CN": "细分与网格"
+      },
+      "skills": [
+        "subd-form",
+        "subd-edge-loops",
+        "subd-creases",
+        "subd-bridge-stitch",
+        "subd-to-nurbs",
+        "quad-remesh",
+        "shrinkwrap-mesh",
+        "mesh-repair",
+        "mesh-export"
+      ]
+    },
+    {
+      "id": "display-rendering",
+      "title": {
+        "en": "Display & Rendering",
+        "zh-CN": "显示与渲染"
+      },
+      "skills": [
+        "display-modes",
+        "surface-reflections",
+        "curvature-draft",
+        "texture-mapping",
+        "render-materials"
+      ]
+    },
+    {
+      "id": "drafting-layouts",
+      "title": {
+        "en": "Drafting & Layouts",
+        "zh-CN": "制图与布局"
+      },
+      "skills": [
+        "clipping-sections",
+        "make2d-projection",
+        "layout-detail-scale",
+        "annotation-print",
+        "vector-export",
+        "cad-exchange"
+      ]
+    }
+  ]
 }

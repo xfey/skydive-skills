@@ -10,5 +10,87 @@
   },
   "website": "https://www.adobe.com/products/illustrator.html",
   "os": ["macos", "windows"],
-  "brandColor": "#FF9A00"
+  "brandColor": "#FF9A00",
+  "sections": [
+    {
+      "id": "paths-brushes",
+      "title": {
+        "en": "Paths & Brushes",
+        "zh-CN": "路径与画笔"
+      },
+      "skills": [
+        "pen-curvature",
+        "trace-cleanup",
+        "compound-logo",
+        "align-key-object",
+        "intertwine-rings",
+        "width-profile",
+        "art-brush",
+        "pattern-brush",
+        "scatter-texture"
+      ]
+    },
+    {
+      "id": "color-appearance",
+      "title": {
+        "en": "Color & Appearance",
+        "zh-CN": "颜色与外观"
+      },
+      "skills": [
+        "appearance-depth",
+        "mask-fade",
+        "live-paint-gaps",
+        "freeform-gradient",
+        "gradient-mesh",
+        "brick-pattern",
+        "brand-recolor",
+        "blend-spine"
+      ]
+    },
+    {
+      "id": "type-layout",
+      "title": {
+        "en": "Type & Layout",
+        "zh-CN": "文字与排版"
+      },
+      "skills": [
+        "touch-type",
+        "circular-type",
+        "envelope-lettering",
+        "threaded-panels",
+        "vertical-cjk",
+        "combo-graph"
+      ]
+    },
+    {
+      "id": "transforms-3d",
+      "title": {
+        "en": "Transforms & 3D",
+        "zh-CN": "变换与三维"
+      },
+      "skills": [
+        "radial-repeat",
+        "isometric-ssr",
+        "perspective-signage",
+        "inflated-icon",
+        "map-packaging",
+        "photo-mockup"
+      ]
+    },
+    {
+      "id": "assets-output",
+      "title": {
+        "en": "Assets & Output",
+        "zh-CN": "资源与输出"
+      },
+      "skills": [
+        "dynamic-symbols",
+        "variable-badges",
+        "dimension-sheet",
+        "spot-dieline",
+        "pdfx-bleed",
+        "icon-export"
+      ]
+    }
+  ]
 }

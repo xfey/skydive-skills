@@ -10,5 +10,125 @@
   },
   "website": "https://www.capcut.com/tools/desktop-video-editor",
   "os": ["macos", "windows"],
-  "brandColor": "#00C9BF"
+  "brandColor": "#00C9BF",
+  "sections": [
+    {
+      "id": "timeline-editing",
+      "title": {
+        "en": "Timeline Editing",
+        "zh-CN": "时间线剪辑"
+      },
+      "skills": [
+        "magnetic-timeline",
+        "scene-detection-selects",
+        "transcript-rough-cut",
+        "split-edits",
+        "multicam-interview",
+        "beat-marker-montage",
+        "beat-speed-ramp",
+        "optical-flow-slow-motion",
+        "seamless-video-loop"
+      ]
+    },
+    {
+      "id": "motion-transitions",
+      "title": {
+        "en": "Motion & Transitions",
+        "zh-CN": "动效与转场"
+      },
+      "skills": [
+        "compound-clip-zoom",
+        "impact-shake",
+        "tracked-callout",
+        "moving-mosaic",
+        "foreground-mask-wipe",
+        "whip-pan-transition",
+        "zoom-match-transition",
+        "stabilize-handheld",
+        "auto-reframe-vertical"
+      ]
+    },
+    {
+      "id": "masks-cutouts",
+      "title": {
+        "en": "Masks & Cutouts",
+        "zh-CN": "蒙版与抠像"
+      },
+      "skills": [
+        "blend-light-overlays",
+        "framed-picture-in-picture",
+        "pen-mask-window",
+        "three-panel-split",
+        "clone-yourself",
+        "clean-plate-repair",
+        "green-screen-key",
+        "cutout-parallax",
+        "freeze-cutout-reveal",
+        "text-behind-subject",
+        "video-inside-text"
+      ]
+    },
+    {
+      "id": "text-captions",
+      "title": {
+        "en": "Text & Captions",
+        "zh-CN": "文本与字幕"
+      },
+      "skills": [
+        "lower-third-preset",
+        "caption-highlights",
+        "bilingual-captions",
+        "srt-round-trip",
+        "karaoke-lyrics"
+      ]
+    },
+    {
+      "id": "audio",
+      "title": {
+        "en": "Audio",
+        "zh-CN": "音频"
+      },
+      "skills": [
+        "sync-external-audio",
+        "repair-one-sided-audio",
+        "record-clean-voiceover",
+        "timed-text-to-speech",
+        "dialogue-music-ducking",
+        "voice-effect-echo",
+        "loop-music-bed",
+        "layer-transition-sfx"
+      ]
+    },
+    {
+      "id": "color-retouch",
+      "title": {
+        "en": "Color & Retouch",
+        "zh-CN": "调色与美颜"
+      },
+      "skills": [
+        "low-light-denoise",
+        "color-wheel-balance",
+        "hsl-curve-grade",
+        "lut-adjustment-layer",
+        "match-camera-color",
+        "selective-recolor",
+        "portrait-retouch"
+      ]
+    },
+    {
+      "id": "media-export",
+      "title": {
+        "en": "Media & Export",
+        "zh-CN": "媒体与导出"
+      },
+      "skills": [
+        "relink-moved-media",
+        "proxy-4k-playback",
+        "reusable-project-template",
+        "cover-still-frame",
+        "export-bitrate-test",
+        "transparent-overlay-export"
+      ]
+    }
+  ]
 }

@@ -10,5 +10,123 @@
   },
   "website": "https://www.ableton.com/live/",
   "os": ["macos", "windows"],
-  "brandColor": "#FF764D"
+  "brandColor": "#FF764D",
+  "sections": [
+    {
+      "id": "session-view",
+      "title": {
+        "en": "Session View",
+        "zh-CN": "会话视图"
+      },
+      "skills": [
+        "views",
+        "clip-launch",
+        "follow-actions",
+        "clip-envelopes",
+        "remote-mapping"
+      ]
+    },
+    {
+      "id": "recording-editing",
+      "title": {
+        "en": "Recording & Editing",
+        "zh-CN": "录音与编辑"
+      },
+      "skills": [
+        "audio-buffer",
+        "track-routing",
+        "monitoring-latency",
+        "take-lanes",
+        "linked-editing",
+        "clip-fades",
+        "consolidate-crop",
+        "warp-markers",
+        "warp-modes",
+        "resampling"
+      ]
+    },
+    {
+      "id": "midi-editing",
+      "title": {
+        "en": "MIDI Editing",
+        "zh-CN": "MIDI编辑"
+      },
+      "skills": [
+        "capture-midi",
+        "audio-to-midi",
+        "piano-roll",
+        "midi-timing",
+        "groove-pool",
+        "note-probability",
+        "mpe-expression",
+        "tuning-systems",
+        "midi-articulation",
+        "recombine-strum",
+        "rhythm-seed",
+        "shape-stacks"
+      ]
+    },
+    {
+      "id": "instruments-racks",
+      "title": {
+        "en": "Instruments & Racks",
+        "zh-CN": "乐器与机架"
+      },
+      "skills": [
+        "simpler-playback",
+        "sampler-zones",
+        "drum-routing",
+        "rack-zones",
+        "parallel-rack",
+        "rack-macros",
+        "modulators"
+      ]
+    },
+    {
+      "id": "audio-effects",
+      "title": {
+        "en": "Audio Effects",
+        "zh-CN": "音频效果器"
+      },
+      "skills": [
+        "eq-eight",
+        "auto-filter",
+        "sidechain",
+        "multiband-dynamics",
+        "roar",
+        "delay",
+        "hybrid-reverb"
+      ]
+    },
+    {
+      "id": "mixing-automation",
+      "title": {
+        "en": "Mixing & Automation",
+        "zh-CN": "混音与自动化"
+      },
+      "skills": [
+        "arrangement-mixer",
+        "group-tracks",
+        "return-sends",
+        "utility",
+        "automation",
+        "limiter"
+      ]
+    },
+    {
+      "id": "sets-export",
+      "title": {
+        "en": "Sets & Export",
+        "zh-CN": "工程与导出"
+      },
+      "skills": [
+        "browser-search",
+        "set-templates",
+        "collect-files",
+        "freeze-bounce",
+        "export-stems",
+        "export-format"
+      ]
+    }
+  ]
 }
