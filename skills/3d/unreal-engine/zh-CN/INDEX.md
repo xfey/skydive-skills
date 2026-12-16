@@ -1,0 +1,282 @@
+# Unreal Engine Editor 技能索引（简体中文）
+
+虚幻引擎5编辑器功能参考，涵盖世界构建、网格体与材质、光照特效、影视动画、蓝图界面、性能分析与打包。
+
+## 世界
+
+- **[视口飞行、环绕与摄像机书签](./viewport-navigation/SKILL.md)**
+  - 在精确构图与远距离导航之间切换，保持场景Actor的位置不变。
+  - `世界` · `Viewport` · `Camera Speed` · `Bookmarks`
+- **[通过视口操控Actor](./pilot-actor/SKILL.md)**
+  - 透过摄像机构图，或沿光源朝向调整其位置。
+  - `世界` · `Pilot Actor` · `Camera View` · `Realtime`
+- **[网格步长、表面对齐与落地](./transform-snapping/SKILL.md)**
+  - 分别设置平移、旋转、缩放步长，并控制沿表面的摆放方式。
+  - `世界` · `Grid Snapping` · `Surface Snapping` · `End`
+- **[临时枢轴点与顶点对顶点摆放](./vertex-pivot/SKILL.md)**
+  - 指定平移的起始角点，决定重新选择后是否保留该枢轴点。
+  - `世界` · `Pivot Offset` · `Vertex Snapping` · `MMB`
+- **[分离几何体、光照与GBuffer通道](./viewport-buffers/SKILL.md)**
+  - 在同一视角下逐项排除输入，定位着色问题。
+  - `世界` · `View Mode` · `Lighting Only` · `Buffer Visualization`
+- **[解读优化视图模式](./optimization-views/SKILL.md)**
+  - 区分光源重叠、像素着色开销与三角形覆盖效率。
+  - `世界` · `Shader Complexity` · `Quad Overdraw` · `Light Complexity`
+- **[大纲视图文件夹、附加与组锁定](./outliner-groups/SKILL.md)**
+  - 区分目录整理、父子变换关系与共用编辑枢轴点。
+  - `世界` · `Outliner` · `Group` · `Allow Group Selection`
+- **[关卡实例、打包型关卡Actor与OFPA](./level-instances/SKILL.md)**
+  - 为重复组合选择编辑范围，并控制多人协作时的文件粒度。
+  - `世界` · `Level Instance` · `Packed Level Actor` · `OFPA`
+- **[World Partition 区域与流送源](./partition-streaming/SKILL.md)**
+  - 加载待编辑单元，并设置运行时随视点流送的范围。
+  - `世界` · `World Partition` · `Loading Range` · `Streaming Source`
+- **[编辑器与运行时数据层状态](./data-layers/SKILL.md)**
+  - 分别控制成员归属、编辑器可见性和运行时激活状态。
+  - `世界` · `Data Layers Outliner` · `Runtime` · `Activated`
+- **[世界分区HLOD代理层](./partition-hlod/SKILL.md)**
+  - 源单元卸载后，继续显示远处静态几何体的代理。
+  - `世界` · `HLOD Layer` · `Instancing` · `Build HLODs`
+
+## 资产
+
+- **[筛选器、集合与依赖大小](./asset-discovery/SKILL.md)**
+  - 聚合同类资产，追踪选定资产的空间占用来自哪些依赖。
+  - `资产` · `Content Browser` · `Collections` · `Reference Viewer` · `Size Map`
+- **[修复重定向器与迁移依赖](./redirectors-migrate/SKILL.md)**
+  - 移动资产后更新引用，并将选定的资产及其依赖转入另一项目。
+  - `资产` · `Redirectors` · `Fix Up Redirectors` · `Migrate`
+- **[Interchange管线与FBX导入选项](./mesh-import/SKILL.md)**
+  - 导入和重新导入时控制网格拆分、着色与骨架复用。
+  - `资产` · `Interchange` · `FBX` · `Reimport`
+- **[USD舞台合成与资产导入](./usd-stage/SKILL.md)**
+  - 检查合成后的图元，决定何时生成虚幻资产。
+  - `资产` · `USD Stage` · `Prim` · `Layers`
+- **[简单碰撞体与自动凸包分解](./mesh-collision/SKILL.md)**
+  - 用低开销碰撞体贴合凹形静态网格体，同时保留重要开口。
+  - `资产` · `Auto Convex Collision` · `Simple Collision` · `Hull Count`
+- **[静态网格体LOD减面与切换阈值](./mesh-lods/SKILL.md)**
+  - 根据屏幕投影尺寸控制每一级保留的几何量。
+  - `资产` · `LOD Group` · `Screen Size` · `Percent Triangles`
+- **[重新打包静态光照贴图UV](./lightmap-uv/SKILL.md)**
+  - 为烘焙静态光照建立独占且留有间距的UV通道。
+  - `资产` · `Lightmap UVs` · `Build Settings` · `Lightmap Coordinate Index`
+- **[静态网格体、骨架与网格体专属插槽](./mesh-sockets/SKILL.md)**
+  - 选择附加变换的保存位置，并预览局部偏移。
+  - `资产` · `Socket Manager` · `Skeleton Tree` · `Mesh Socket`
+- **[Nanite构建设置与回退几何体](./nanite-fallback/SKILL.md)**
+  - 单独设置回退三角形预算，保留Nanite流送细节。
+  - `资产` · `Nanite` · `Fallback Triangle Percent` · `Preserve Area`
+- **[Nanite簇与过度绘制诊断](./nanite-views/SKILL.md)**
+  - 在视口中识别Nanite覆盖范围、自适应细节与重叠层。
+  - `资产` · `Nanite Visualization` · `Clusters` · `Overdraw`
+- **[多边形组编辑与网格体布尔运算](./modeling-polygroups/SKILL.md)**
+  - 在关卡中编辑面区域并组合相交网格体。
+  - `资产` · `Modeling Mode` · `PolyGroup Edit` · `Boolean`
+- **[重新网格化、简化与UV投射](./modeling-remesh/SKILL.md)**
+  - 重新分布三角面、控制面数预算并重建投射纹理坐标。
+  - `资产` · `Remesh` · `Simplify` · `Project UVs`
+- **[烘焙枢轴点、转换网格体与合并Actor](./mesh-transform/SKILL.md)**
+  - 区分网格体空间调整、表示形式转换与绘制几何体合并。
+  - `资产` · `Edit Pivot` · `Bake Transform` · `Convert` · `Merge Actors`
+
+## 材质
+
+- **[材质图表输入与PBR通道打包](./material-inputs/SKILL.md)**
+  - 将颜色、线性遮罩与法线接入默认光照表面。
+  - `材质` · `Material Editor` · `Base Color` · `ORM` · `Normal`
+- **[表面混合模式与着色模型](./material-blending/SKILL.md)**
+  - 在材质设置中分别选择像素覆盖方式与光照响应。
+  - `材质` · `Blend Mode` · `Opacity Mask` · `Shading Model`
+- **[材质实例覆盖与着色器排列](./material-instances/SKILL.md)**
+  - 在母材质中开放控件，让多级实例继承默认值。
+  - `材质` · `Material Instance` · `Scalar Parameter` · `Static Switch`
+- **[用蓝图驱动动态材质实例](./dynamic-materials/SKILL.md)**
+  - 运行时改变一个网格体插槽的参数，让其他实例保留默认值。
+  - `材质` · `Dynamic Material Instance` · `MID` · `Set Vector Parameter Value`
+- **[复用材质函数与全局参数集合](./material-functions/SKILL.md)**
+  - 通过函数引脚复用图表逻辑，用集合跨材质同步数值。
+  - `材质` · `Material Function` · `CollectionParameter` · `MPC`
+- **[材质图层堆栈、混合资产与Substrate板层](./material-layers/SKILL.md)**
+  - 区分可在实例中编辑的图层堆栈与Substrate散射运算。
+  - `材质` · `Material Layers` · `Material Attributes` · `Substrate`
+- **[材质预览、着色器统计与平台开销](./material-statistics/SKILL.md)**
+  - 在指定目标上比较着色器变体，区分编译错误与场景过度绘制。
+  - `材质` · `Material Editor` · `Platform Stats` · `Shader Complexity`
+- **[纹理色彩空间、压缩与Mip生成](./texture-compression/SKILL.md)**
+  - 保留线性数据，通过纹理构建设置控制远处细节。
+  - `材质` · `sRGB` · `BC7` · `DXT5` · `Normalmap` · `Mip Gen Settings`
+- **[流送虚拟纹理转换与采样器](./virtual-textures/SKILL.md)**
+  - 按可见区域流送纹理图块，保持材质采样器类型一致。
+  - `材质` · `Virtual Texture Streaming` · `Virtual Color` · `Convert to Virtual Texture`
+
+## 光照
+
+- **[光源移动性与烘焙贡献](./light-mobility/SKILL.md)**
+  - 确定运行时可变的光源属性及需要重新构建的光照。
+  - `光照` · `Mobility` · `Static` · `Stationary` · `Movable`
+- **[环境光源混合器与天空捕获](./environment-mixer/SKILL.md)**
+  - 统一调节定向日光、大气、云层着色与天空环境光更新。
+  - `光照` · `Environment Light Mixer` · `Sky Atmosphere` · `Real Time Capture`
+- **[Lumen全局光照、反射与追踪后端](./lumen-tracing/SKILL.md)**
+  - 在支持的平台上权衡距离场开销与三角形追踪精度。
+  - `光照` · `Lumen` · `Software Ray Tracing` · `Hardware Ray Tracing`
+- **[诊断Lumen场景与表面缓存缺口](./lumen-cache/SKILL.md)**
+  - 区分几何体缺失、卡片覆盖不足和间接光噪点。
+  - `光照` · `Lumen Scene` · `Surface Cache` · `Final Gather Quality`
+- **[虚拟阴影贴图与定向光级联](./shadow-maps/SKILL.md)**
+  - 调节缓存页复用，或按距离分配传统阴影分辨率。
+  - `光照` · `Virtual Shadow Maps` · `CSM` · `Shadow Map Method`
+- **[矩形光源形状、光照通道与光源函数](./light-shaping/SKILL.md)**
+  - 控制发光面尺寸、受光对象与投射强度遮罩。
+  - `光照` · `Rect Light` · `Lighting Channels` · `Light Function`
+- **[后期处理体积混合、渲染覆盖与TSR](./post-process-volumes/SKILL.md)**
+  - 在全局默认值上叠加局部后期效果，并定位时间上采样设置。
+  - `光照` · `Post Process Volume` · `Infinite Extent` · `TSR`
+- **[手动EV100与自动曝光测光](./exposure/SKILL.md)**
+  - 锁定亮度或限制场景亮度驱动的自动适应范围。
+  - `光照` · `Auto Exposure` · `EV100` · `Metering Mode`
+- **[颜色分级色轮与胶片色调曲线](./color-grading/SKILL.md)**
+  - 分别控制白平衡、分区调色与输出高光压缩。
+  - `光照` · `Color Grading` · `Film` · `Tone Curve Amount`
+
+## 地形特效
+
+- **[高度图尺寸与地形Z缩放](./landscape-import/SKILL.md)**
+  - 让地形采样匹配组件边界和实际高程范围。
+  - `地形` · `Landscape` · `Heightmap` · `Section Size` · `Z Scale`
+- **[地形编辑层与雕刻笔刷](./landscape-sculpt/SKILL.md)**
+  - 分开调节整体起伏、侵蚀与局部修整。
+  - `地形` · `Landscape Sculpt` · `Edit Layers` · `Erosion`
+- **[坡度自动混合与绘制图层信息](./landscape-material/SKILL.md)**
+  - 把程序化坡度遮罩与归一化或独立绘制权重结合。
+  - `地形` · `LandscapeLayerBlend` · `Layer Info` · `WorldAlignedBlend`
+- **[地形样条与连续道路网格体](./landscape-splines/SKILL.md)**
+  - 让地形与重复网格段跟随可编辑样条控制点。
+  - `地形` · `Landscape Splines` · `Reserve for Splines` · `Spline Meshes`
+- **[植被密度、放置筛选与距离淡出](./foliage-placement/SKILL.md)**
+  - 按表面分布实例化网格体并控制显示距离。
+  - `地形` · `Foliage Mode` · `Align to Normal` · `Cull Distance`
+- **[水体样条与地形切割](./water-bodies/SKILL.md)**
+  - 分别控制岸线形状、河流深度与水面覆盖范围。
+  - `地形` · `Water Body` · `Water Zone` · `Affects Landscape`
+- **[PCG表面采样、点变换与生成](./pcg-graph/SKILL.md)**
+  - 追踪PCG图表如何把限定范围的地形数据转为网格体实例。
+  - `地形` · `PCG Graph` · `Surface Sampler` · `Static Mesh Spawner`
+- **[Niagara发射器堆栈与粒子生命周期](./niagara-stack/SKILL.md)**
+  - 按运行时机和属性归属选择模块所在的执行组。
+  - `地形` · `Niagara System` · `Emitter Update` · `Particle Spawn` · `Renderer`
+- **[Niagara用户参数、GPU模拟与固定边界](./niagara-gpu/SKILL.md)**
+  - 开放实例参数，避免GPU粒子仍可见时系统被剔除。
+  - `地形` · `Niagara` · `User Parameters` · `GPUCompute Sim` · `Fixed Bounds`
+
+## 影视动画
+
+- **[IK Rig链、重定向根骨骼与目标](./ik-rig/SKILL.md)**
+  - 划分功能骨骼链并设置末端目标以复用动作。
+  - `动画` · `IK Rig` · `Retarget Root` · `IK Goals`
+- **[IK重定向器映射、姿势对齐与导出](./ik-retarget/SKILL.md)**
+  - 在关节数量与参考姿势不同的骨架间传递动画。
+  - `动画` · `IK Retargeter` · `Chain Mapping` · `Retarget Pose`
+- **[Control Rig打帧、烘焙与分层轨道](./control-rig/SKILL.md)**
+  - 在Sequencer直接编辑控制点，或在已有动画上叠加修正。
+  - `动画` · `Control Rig` · `Sequencer` · `Backwards Solve`
+- **[动画蓝图状态与转换规则](./anim-state-machines/SKILL.md)**
+  - 按状态切换动画姿势，控制开始混合的条件。
+  - `动画` · `Animation Blueprint` · `AnimGraph` · `State Machine`
+- **[混合空间采样与输入平滑](./blend-spaces/SKILL.md)**
+  - 根据一个或两个连续输入在兼容动画间插值。
+  - `动画` · `Blend Space` · `Axis Settings` · `Smoothing Time`
+- **[按骨骼分层混合与蒙太奇插槽](./bone-blending/SKILL.md)**
+  - 将插槽动画限制在骨骼分支内，其他区域保留基础姿势。
+  - `动画` · `Layered Blend per Bone` · `Slot` · `Branch Filter`
+- **[蒙太奇分段、播放插槽与动画通知](./montage-notifies/SKILL.md)**
+  - 组织可复用动画分段，区分瞬时事件与持续事件。
+  - `动画` · `Anim Montage` · `Sections` · `Anim Notify` · `Notify State`
+- **[关卡序列绑定与Actor生命周期](./sequence-bindings/SKILL.md)**
+  - 为已有Actor制作动画，或让Sequencer管理临时Actor。
+  - `影视` · `Level Sequence` · `Possessable` · `Spawnable`
+- **[主序列、镜头与子序列分层](./sequence-shots/SKILL.md)**
+  - 把镜头剪辑与同时播放的动画或特效时间轴分开。
+  - `影视` · `Shots Track` · `Master Sequence` · `Subsequences` · `Takes`
+- **[摄像机镜头切换、混合与视口锁定](./camera-cuts/SKILL.md)**
+  - 按时间指定活动摄像机，预览渲染时使用的剪辑。
+  - `影视` · `Camera Cuts` · `Can Blend` · `Lock Viewport`
+- **[变换打帧、插值与切线手柄](./sequence-curves/SKILL.md)**
+  - 为指定变换通道打帧并控制帧间加速度。
+  - `影视` · `Auto Key` · `Curve Editor` · `Tangents`
+- **[胶片背板、焦距与跟踪对焦](./cine-camera/SKILL.md)**
+  - 明确传感器尺寸，匹配镜头构图与对焦距离。
+  - `影视` · `Cine Camera Actor` · `Filmback` · `Tracking Focus`
+
+## 蓝图界面
+
+- **[蓝图组件层级与图表执行时机](./blueprint-components/SKILL.md)**
+  - 区分组件默认值、构造时更新与运行时事件。
+  - `蓝图界面` · `Blueprint Editor` · `Components` · `Construction Script` · `Event Graph`
+- **[蓝图默认值、实例编辑与生成引脚](./blueprint-variables/SKILL.md)**
+  - 选择变量的初值来源与覆盖方式。
+  - `蓝图界面` · `Instance Editable` · `Expose on Spawn` · `Class Defaults`
+- **[蓝图函数、宏与折叠图表](./blueprint-functions/SKILL.md)**
+  - 选择可调用的函数、展开的宏或局部嵌套图表。
+  - `蓝图界面` · `Blueprint Function` · `Macro` · `Pure` · `Collapse Nodes`
+- **[蓝图接口签名与消息目标](./blueprint-interfaces/SKILL.md)**
+  - 通过共享接口向不同蓝图类发送类型明确的请求。
+  - `蓝图界面` · `Blueprint Interface` · `Implemented Interfaces` · `Message`
+- **[事件分发器绑定与监听生命周期](./event-dispatchers/SKILL.md)**
+  - 从单个对象向当前已绑定的监听者广播状态变化。
+  - `蓝图界面` · `Event Dispatcher` · `Bind Event` · `Unbind Event`
+- **[蓝图断点、观察值与执行追踪](./blueprint-debug/SKILL.md)**
+  - 在可执行节点暂停，检查指定运行实例的值。
+  - `蓝图界面` · `Breakpoint` · `Blueprint Debugger` · `Watch Values`
+- **[增强输入动作、映射上下文与触发状态](./enhanced-input/SKILL.md)**
+  - 将设备按键映射到带类型的蓝图事件，按本地玩家切换映射。
+  - `蓝图界面` · `Enhanced Input` · `Input Action` · `Mapping Context`
+- **[画布锚点、对齐与Z顺序](./umg-anchors/SKILL.md)**
+  - 相对父控件定位子控件，控制插槽拉伸方式。
+  - `蓝图界面` · `Widget Blueprint` · `Canvas Panel` · `Anchors` · `Alignment`
+- **[UMG流式面板、网格与尺寸约束](./umg-layout/SKILL.md)**
+  - 通过父级插槽与单子项容器分配可用空间。
+  - `蓝图界面` · `Horizontal Box` · `Vertical Box` · `Overlay` · `Grid Panel` · `Size Box`
+- **[控件创建、输入模式与焦点恢复](./widget-input/SKILL.md)**
+  - 显示控件蓝图，分配键盘输入，并在关闭时恢复游戏控制。
+  - `蓝图界面` · `Create Widget` · `Add to Viewport` · `Set Input Mode` · `Remove from Parent`
+- **[控件动画轨道与播放](./widget-animation/SKILL.md)**
+  - 为视觉属性制作动画，同时保持面板布局。
+  - `蓝图界面` · `UMG` · `Widget Animation` · `Play Animation`
+- **[DPI缩放曲线与Common UI样式](./ui-scaling/SKILL.md)**
+  - 全局缩放视口布局并在控件间复用样式定义。
+  - `蓝图界面` · `DPI Scaling` · `Common UI` · `CommonButtonStyle`
+
+## 输出分析
+
+- **[影片渲染队列作业、预设与输出路径](./render-queue/SKILL.md)**
+  - 用可复用设置排队渲染关卡序列，为各帧生成独立文件名。
+  - `影视` · `Movie Render Queue` · `Output` · `Console Variables`
+- **[MRQ空间采样、时间切片与预热](./render-sampling/SKILL.md)**
+  - 权衡抗锯齿、运动模糊及首帧所需的模拟历史。
+  - `影视` · `MRQ` · `Temporal Sample Count` · `Engine Warm Up Count`
+- **[MRQ线性EXR、OCIO与Cryptomatte通道](./render-passes/SKILL.md)**
+  - 输出场景线性颜色和可分离对象ID供合成使用。
+  - `影视` · `EXR` · `OCIO` · `ACEScg` · `Cryptomatte`
+- **[帧预算、线程耗时与渲染计数](./frame-stats/SKILL.md)**
+  - 先识别限制帧率的线程或GPU，再深入各渲染通道。
+  - `交付` · `stat unit` · `stat fps` · `stat gpu` · `stat rhi` · `stat scenerendering`
+- **[GPU可视化工具与UE 5.6 GPU分析](./gpu-profile/SKILL.md)**
+  - 捕获单帧GPU工作，解读分层通道与异步耗时。
+  - `交付` · `GPU Visualizer` · `ProfileGPU` · `GPU Profiler 2.0`
+- **[捕获Unreal Insights追踪并分析计时器](./insights-trace/SKILL.md)**
+  - 录制短时间运行片段，将帧耗时峰值定位到嵌套事件。
+  - `交付` · `Unreal Insights` · `Trace Store` · `Timing Insights`
+- **[场景统计与烘焙资产审计](./scene-statistics/SKILL.md)**
+  - 区分已加载场景资源、光照构建开销与打包资产大小。
+  - `交付` · `Statistics` · `Texture Stats` · `Primitive Stats` · `Lighting Build Info` · `Asset Audit`
+- **[启动地图、游戏模式默认值与关卡覆盖](./project-maps/SKILL.md)**
+  - 定位编辑器启动、编辑器内运行与打包启动之间的差异。
+  - `交付` · `Maps & Modes` · `Game Default Map` · `GameMode Override`
+- **[渲染默认值与可伸缩性组](./render-scalability/SKILL.md)**
+  - 区分项目渲染功能、预览质量与运行时分辨率。
+  - `交付` · `Engine Scalability Settings` · `Screen Percentage` · `Rendering Defaults`
+- **[烘焙内容、打包构建与容器选择](./platform-packaging/SKILL.md)**
+  - 准备平台专用内容并生成开发或发布版本。
+  - `交付` · `Platforms` · `Cook Content` · `Shipping` · `Pak` · `IoStore`

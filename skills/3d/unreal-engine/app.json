@@ -1,0 +1,190 @@
+{
+  "id": "unreal-engine",
+  "name": "Unreal Engine Editor",
+  "shortName": "Unreal Engine",
+  "category": "3d",
+  "aliases": [
+    "Unreal Engine",
+    "UE5",
+    "UE 5",
+    "Unreal Editor",
+    "虚幻引擎",
+    "虚幻编辑器",
+    "虚幻5",
+    "Nanite",
+    "Lumen",
+    "Niagara",
+    "Sequencer",
+    "UMG",
+    "Movie Render Queue"
+  ],
+  "description": {
+    "en": "Unreal Engine 5 Editor reference for world building, mesh and material authoring, lighting, effects, cinematics, animation, visual scripting, profiling and packaging.",
+    "zh-CN": "虚幻引擎5编辑器功能参考，涵盖世界构建、网格体与材质、光照特效、影视动画、蓝图界面、性能分析与打包。"
+  },
+  "website": "https://www.unrealengine.com/",
+  "os": [
+    "macos",
+    "windows"
+  ],
+  "brandColor": "#151E2C",
+  "sections": [
+    {
+      "id": "world",
+      "title": {
+        "en": "World",
+        "zh-CN": "世界"
+      },
+      "skills": [
+        "viewport-navigation",
+        "pilot-actor",
+        "transform-snapping",
+        "vertex-pivot",
+        "viewport-buffers",
+        "optimization-views",
+        "outliner-groups",
+        "level-instances",
+        "partition-streaming",
+        "data-layers",
+        "partition-hlod"
+      ]
+    },
+    {
+      "id": "assets",
+      "title": {
+        "en": "Assets",
+        "zh-CN": "资产"
+      },
+      "skills": [
+        "asset-discovery",
+        "redirectors-migrate",
+        "mesh-import",
+        "usd-stage",
+        "mesh-collision",
+        "mesh-lods",
+        "lightmap-uv",
+        "mesh-sockets",
+        "nanite-fallback",
+        "nanite-views",
+        "modeling-polygroups",
+        "modeling-remesh",
+        "mesh-transform"
+      ]
+    },
+    {
+      "id": "materials",
+      "title": {
+        "en": "Materials",
+        "zh-CN": "材质"
+      },
+      "skills": [
+        "material-inputs",
+        "material-blending",
+        "material-instances",
+        "dynamic-materials",
+        "material-functions",
+        "material-layers",
+        "material-statistics",
+        "texture-compression",
+        "virtual-textures"
+      ]
+    },
+    {
+      "id": "lighting",
+      "title": {
+        "en": "Lighting",
+        "zh-CN": "光照"
+      },
+      "skills": [
+        "light-mobility",
+        "environment-mixer",
+        "lumen-tracing",
+        "lumen-cache",
+        "shadow-maps",
+        "light-shaping",
+        "post-process-volumes",
+        "exposure",
+        "color-grading"
+      ]
+    },
+    {
+      "id": "terrain",
+      "title": {
+        "en": "Terrain & FX",
+        "zh-CN": "地形特效"
+      },
+      "skills": [
+        "landscape-import",
+        "landscape-sculpt",
+        "landscape-material",
+        "landscape-splines",
+        "foliage-placement",
+        "water-bodies",
+        "pcg-graph",
+        "niagara-stack",
+        "niagara-gpu"
+      ]
+    },
+    {
+      "id": "animation",
+      "title": {
+        "en": "Animation",
+        "zh-CN": "影视动画"
+      },
+      "skills": [
+        "ik-rig",
+        "ik-retarget",
+        "control-rig",
+        "anim-state-machines",
+        "blend-spaces",
+        "bone-blending",
+        "montage-notifies",
+        "sequence-bindings",
+        "sequence-shots",
+        "camera-cuts",
+        "sequence-curves",
+        "cine-camera"
+      ]
+    },
+    {
+      "id": "blueprints",
+      "title": {
+        "en": "Blueprints",
+        "zh-CN": "蓝图界面"
+      },
+      "skills": [
+        "blueprint-components",
+        "blueprint-variables",
+        "blueprint-functions",
+        "blueprint-interfaces",
+        "event-dispatchers",
+        "blueprint-debug",
+        "enhanced-input",
+        "umg-anchors",
+        "umg-layout",
+        "widget-input",
+        "widget-animation",
+        "ui-scaling"
+      ]
+    },
+    {
+      "id": "delivery",
+      "title": {
+        "en": "Output",
+        "zh-CN": "输出分析"
+      },
+      "skills": [
+        "render-queue",
+        "render-sampling",
+        "render-passes",
+        "frame-stats",
+        "gpu-profile",
+        "insights-trace",
+        "scene-statistics",
+        "project-maps",
+        "render-scalability",
+        "platform-packaging"
+      ]
+    }
+  ]
+}

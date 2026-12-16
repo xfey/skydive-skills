@@ -1435,6 +1435,94 @@
 - **[场景可见性、隔离与拾取锁定](./skills/3d/unity/zh-CN/visibility-picking/SKILL.md)** — 隐藏层级分支、防止误选可见几何体，并穿透重叠网格选择对象。
 - **[URP 全局与局部体积混合](./skills/3d/unity/zh-CN/volume-blending/SKILL.md)** — 按摄像机遮罩、距离、权重和优先级解析后期处理覆盖。
 
+### [Unreal Engine Editor](./skills/3d/unreal-engine/zh-CN/INDEX.md)
+
+- **[动画蓝图状态与转换规则](./skills/3d/unreal-engine/zh-CN/anim-state-machines/SKILL.md)** — 按状态切换动画姿势，控制开始混合的条件。
+- **[筛选器、集合与依赖大小](./skills/3d/unreal-engine/zh-CN/asset-discovery/SKILL.md)** — 聚合同类资产，追踪选定资产的空间占用来自哪些依赖。
+- **[混合空间采样与输入平滑](./skills/3d/unreal-engine/zh-CN/blend-spaces/SKILL.md)** — 根据一个或两个连续输入在兼容动画间插值。
+- **[蓝图组件层级与图表执行时机](./skills/3d/unreal-engine/zh-CN/blueprint-components/SKILL.md)** — 区分组件默认值、构造时更新与运行时事件。
+- **[蓝图断点、观察值与执行追踪](./skills/3d/unreal-engine/zh-CN/blueprint-debug/SKILL.md)** — 在可执行节点暂停，检查指定运行实例的值。
+- **[蓝图函数、宏与折叠图表](./skills/3d/unreal-engine/zh-CN/blueprint-functions/SKILL.md)** — 选择可调用的函数、展开的宏或局部嵌套图表。
+- **[蓝图接口签名与消息目标](./skills/3d/unreal-engine/zh-CN/blueprint-interfaces/SKILL.md)** — 通过共享接口向不同蓝图类发送类型明确的请求。
+- **[蓝图默认值、实例编辑与生成引脚](./skills/3d/unreal-engine/zh-CN/blueprint-variables/SKILL.md)** — 选择变量的初值来源与覆盖方式。
+- **[按骨骼分层混合与蒙太奇插槽](./skills/3d/unreal-engine/zh-CN/bone-blending/SKILL.md)** — 将插槽动画限制在骨骼分支内，其他区域保留基础姿势。
+- **[摄像机镜头切换、混合与视口锁定](./skills/3d/unreal-engine/zh-CN/camera-cuts/SKILL.md)** — 按时间指定活动摄像机，预览渲染时使用的剪辑。
+- **[胶片背板、焦距与跟踪对焦](./skills/3d/unreal-engine/zh-CN/cine-camera/SKILL.md)** — 明确传感器尺寸，匹配镜头构图与对焦距离。
+- **[颜色分级色轮与胶片色调曲线](./skills/3d/unreal-engine/zh-CN/color-grading/SKILL.md)** — 分别控制白平衡、分区调色与输出高光压缩。
+- **[Control Rig打帧、烘焙与分层轨道](./skills/3d/unreal-engine/zh-CN/control-rig/SKILL.md)** — 在Sequencer直接编辑控制点，或在已有动画上叠加修正。
+- **[编辑器与运行时数据层状态](./skills/3d/unreal-engine/zh-CN/data-layers/SKILL.md)** — 分别控制成员归属、编辑器可见性和运行时激活状态。
+- **[用蓝图驱动动态材质实例](./skills/3d/unreal-engine/zh-CN/dynamic-materials/SKILL.md)** — 运行时改变一个网格体插槽的参数，让其他实例保留默认值。
+- **[增强输入动作、映射上下文与触发状态](./skills/3d/unreal-engine/zh-CN/enhanced-input/SKILL.md)** — 将设备按键映射到带类型的蓝图事件，按本地玩家切换映射。
+- **[环境光源混合器与天空捕获](./skills/3d/unreal-engine/zh-CN/environment-mixer/SKILL.md)** — 统一调节定向日光、大气、云层着色与天空环境光更新。
+- **[事件分发器绑定与监听生命周期](./skills/3d/unreal-engine/zh-CN/event-dispatchers/SKILL.md)** — 从单个对象向当前已绑定的监听者广播状态变化。
+- **[手动EV100与自动曝光测光](./skills/3d/unreal-engine/zh-CN/exposure/SKILL.md)** — 锁定亮度或限制场景亮度驱动的自动适应范围。
+- **[植被密度、放置筛选与距离淡出](./skills/3d/unreal-engine/zh-CN/foliage-placement/SKILL.md)** — 按表面分布实例化网格体并控制显示距离。
+- **[帧预算、线程耗时与渲染计数](./skills/3d/unreal-engine/zh-CN/frame-stats/SKILL.md)** — 先识别限制帧率的线程或GPU，再深入各渲染通道。
+- **[GPU可视化工具与UE 5.6 GPU分析](./skills/3d/unreal-engine/zh-CN/gpu-profile/SKILL.md)** — 捕获单帧GPU工作，解读分层通道与异步耗时。
+- **[IK重定向器映射、姿势对齐与导出](./skills/3d/unreal-engine/zh-CN/ik-retarget/SKILL.md)** — 在关节数量与参考姿势不同的骨架间传递动画。
+- **[IK Rig链、重定向根骨骼与目标](./skills/3d/unreal-engine/zh-CN/ik-rig/SKILL.md)** — 划分功能骨骼链并设置末端目标以复用动作。
+- **[捕获Unreal Insights追踪并分析计时器](./skills/3d/unreal-engine/zh-CN/insights-trace/SKILL.md)** — 录制短时间运行片段，将帧耗时峰值定位到嵌套事件。
+- **[高度图尺寸与地形Z缩放](./skills/3d/unreal-engine/zh-CN/landscape-import/SKILL.md)** — 让地形采样匹配组件边界和实际高程范围。
+- **[坡度自动混合与绘制图层信息](./skills/3d/unreal-engine/zh-CN/landscape-material/SKILL.md)** — 把程序化坡度遮罩与归一化或独立绘制权重结合。
+- **[地形编辑层与雕刻笔刷](./skills/3d/unreal-engine/zh-CN/landscape-sculpt/SKILL.md)** — 分开调节整体起伏、侵蚀与局部修整。
+- **[地形样条与连续道路网格体](./skills/3d/unreal-engine/zh-CN/landscape-splines/SKILL.md)** — 让地形与重复网格段跟随可编辑样条控制点。
+- **[关卡实例、打包型关卡Actor与OFPA](./skills/3d/unreal-engine/zh-CN/level-instances/SKILL.md)** — 为重复组合选择编辑范围，并控制多人协作时的文件粒度。
+- **[光源移动性与烘焙贡献](./skills/3d/unreal-engine/zh-CN/light-mobility/SKILL.md)** — 确定运行时可变的光源属性及需要重新构建的光照。
+- **[矩形光源形状、光照通道与光源函数](./skills/3d/unreal-engine/zh-CN/light-shaping/SKILL.md)** — 控制发光面尺寸、受光对象与投射强度遮罩。
+- **[重新打包静态光照贴图UV](./skills/3d/unreal-engine/zh-CN/lightmap-uv/SKILL.md)** — 为烘焙静态光照建立独占且留有间距的UV通道。
+- **[诊断Lumen场景与表面缓存缺口](./skills/3d/unreal-engine/zh-CN/lumen-cache/SKILL.md)** — 区分几何体缺失、卡片覆盖不足和间接光噪点。
+- **[Lumen全局光照、反射与追踪后端](./skills/3d/unreal-engine/zh-CN/lumen-tracing/SKILL.md)** — 在支持的平台上权衡距离场开销与三角形追踪精度。
+- **[表面混合模式与着色模型](./skills/3d/unreal-engine/zh-CN/material-blending/SKILL.md)** — 在材质设置中分别选择像素覆盖方式与光照响应。
+- **[复用材质函数与全局参数集合](./skills/3d/unreal-engine/zh-CN/material-functions/SKILL.md)** — 通过函数引脚复用图表逻辑，用集合跨材质同步数值。
+- **[材质图表输入与PBR通道打包](./skills/3d/unreal-engine/zh-CN/material-inputs/SKILL.md)** — 将颜色、线性遮罩与法线接入默认光照表面。
+- **[材质实例覆盖与着色器排列](./skills/3d/unreal-engine/zh-CN/material-instances/SKILL.md)** — 在母材质中开放控件，让多级实例继承默认值。
+- **[材质图层堆栈、混合资产与Substrate板层](./skills/3d/unreal-engine/zh-CN/material-layers/SKILL.md)** — 区分可在实例中编辑的图层堆栈与Substrate散射运算。
+- **[材质预览、着色器统计与平台开销](./skills/3d/unreal-engine/zh-CN/material-statistics/SKILL.md)** — 在指定目标上比较着色器变体，区分编译错误与场景过度绘制。
+- **[简单碰撞体与自动凸包分解](./skills/3d/unreal-engine/zh-CN/mesh-collision/SKILL.md)** — 用低开销碰撞体贴合凹形静态网格体，同时保留重要开口。
+- **[Interchange管线与FBX导入选项](./skills/3d/unreal-engine/zh-CN/mesh-import/SKILL.md)** — 导入和重新导入时控制网格拆分、着色与骨架复用。
+- **[静态网格体LOD减面与切换阈值](./skills/3d/unreal-engine/zh-CN/mesh-lods/SKILL.md)** — 根据屏幕投影尺寸控制每一级保留的几何量。
+- **[静态网格体、骨架与网格体专属插槽](./skills/3d/unreal-engine/zh-CN/mesh-sockets/SKILL.md)** — 选择附加变换的保存位置，并预览局部偏移。
+- **[烘焙枢轴点、转换网格体与合并Actor](./skills/3d/unreal-engine/zh-CN/mesh-transform/SKILL.md)** — 区分网格体空间调整、表示形式转换与绘制几何体合并。
+- **[多边形组编辑与网格体布尔运算](./skills/3d/unreal-engine/zh-CN/modeling-polygroups/SKILL.md)** — 在关卡中编辑面区域并组合相交网格体。
+- **[重新网格化、简化与UV投射](./skills/3d/unreal-engine/zh-CN/modeling-remesh/SKILL.md)** — 重新分布三角面、控制面数预算并重建投射纹理坐标。
+- **[蒙太奇分段、播放插槽与动画通知](./skills/3d/unreal-engine/zh-CN/montage-notifies/SKILL.md)** — 组织可复用动画分段，区分瞬时事件与持续事件。
+- **[Nanite构建设置与回退几何体](./skills/3d/unreal-engine/zh-CN/nanite-fallback/SKILL.md)** — 单独设置回退三角形预算，保留Nanite流送细节。
+- **[Nanite簇与过度绘制诊断](./skills/3d/unreal-engine/zh-CN/nanite-views/SKILL.md)** — 在视口中识别Nanite覆盖范围、自适应细节与重叠层。
+- **[Niagara用户参数、GPU模拟与固定边界](./skills/3d/unreal-engine/zh-CN/niagara-gpu/SKILL.md)** — 开放实例参数，避免GPU粒子仍可见时系统被剔除。
+- **[Niagara发射器堆栈与粒子生命周期](./skills/3d/unreal-engine/zh-CN/niagara-stack/SKILL.md)** — 按运行时机和属性归属选择模块所在的执行组。
+- **[解读优化视图模式](./skills/3d/unreal-engine/zh-CN/optimization-views/SKILL.md)** — 区分光源重叠、像素着色开销与三角形覆盖效率。
+- **[大纲视图文件夹、附加与组锁定](./skills/3d/unreal-engine/zh-CN/outliner-groups/SKILL.md)** — 区分目录整理、父子变换关系与共用编辑枢轴点。
+- **[世界分区HLOD代理层](./skills/3d/unreal-engine/zh-CN/partition-hlod/SKILL.md)** — 源单元卸载后，继续显示远处静态几何体的代理。
+- **[World Partition 区域与流送源](./skills/3d/unreal-engine/zh-CN/partition-streaming/SKILL.md)** — 加载待编辑单元，并设置运行时随视点流送的范围。
+- **[PCG表面采样、点变换与生成](./skills/3d/unreal-engine/zh-CN/pcg-graph/SKILL.md)** — 追踪PCG图表如何把限定范围的地形数据转为网格体实例。
+- **[通过视口操控Actor](./skills/3d/unreal-engine/zh-CN/pilot-actor/SKILL.md)** — 透过摄像机构图，或沿光源朝向调整其位置。
+- **[烘焙内容、打包构建与容器选择](./skills/3d/unreal-engine/zh-CN/platform-packaging/SKILL.md)** — 准备平台专用内容并生成开发或发布版本。
+- **[后期处理体积混合、渲染覆盖与TSR](./skills/3d/unreal-engine/zh-CN/post-process-volumes/SKILL.md)** — 在全局默认值上叠加局部后期效果，并定位时间上采样设置。
+- **[启动地图、游戏模式默认值与关卡覆盖](./skills/3d/unreal-engine/zh-CN/project-maps/SKILL.md)** — 定位编辑器启动、编辑器内运行与打包启动之间的差异。
+- **[修复重定向器与迁移依赖](./skills/3d/unreal-engine/zh-CN/redirectors-migrate/SKILL.md)** — 移动资产后更新引用，并将选定的资产及其依赖转入另一项目。
+- **[MRQ线性EXR、OCIO与Cryptomatte通道](./skills/3d/unreal-engine/zh-CN/render-passes/SKILL.md)** — 输出场景线性颜色和可分离对象ID供合成使用。
+- **[影片渲染队列作业、预设与输出路径](./skills/3d/unreal-engine/zh-CN/render-queue/SKILL.md)** — 用可复用设置排队渲染关卡序列，为各帧生成独立文件名。
+- **[MRQ空间采样、时间切片与预热](./skills/3d/unreal-engine/zh-CN/render-sampling/SKILL.md)** — 权衡抗锯齿、运动模糊及首帧所需的模拟历史。
+- **[渲染默认值与可伸缩性组](./skills/3d/unreal-engine/zh-CN/render-scalability/SKILL.md)** — 区分项目渲染功能、预览质量与运行时分辨率。
+- **[场景统计与烘焙资产审计](./skills/3d/unreal-engine/zh-CN/scene-statistics/SKILL.md)** — 区分已加载场景资源、光照构建开销与打包资产大小。
+- **[关卡序列绑定与Actor生命周期](./skills/3d/unreal-engine/zh-CN/sequence-bindings/SKILL.md)** — 为已有Actor制作动画，或让Sequencer管理临时Actor。
+- **[变换打帧、插值与切线手柄](./skills/3d/unreal-engine/zh-CN/sequence-curves/SKILL.md)** — 为指定变换通道打帧并控制帧间加速度。
+- **[主序列、镜头与子序列分层](./skills/3d/unreal-engine/zh-CN/sequence-shots/SKILL.md)** — 把镜头剪辑与同时播放的动画或特效时间轴分开。
+- **[虚拟阴影贴图与定向光级联](./skills/3d/unreal-engine/zh-CN/shadow-maps/SKILL.md)** — 调节缓存页复用，或按距离分配传统阴影分辨率。
+- **[纹理色彩空间、压缩与Mip生成](./skills/3d/unreal-engine/zh-CN/texture-compression/SKILL.md)** — 保留线性数据，通过纹理构建设置控制远处细节。
+- **[网格步长、表面对齐与落地](./skills/3d/unreal-engine/zh-CN/transform-snapping/SKILL.md)** — 分别设置平移、旋转、缩放步长，并控制沿表面的摆放方式。
+- **[DPI缩放曲线与Common UI样式](./skills/3d/unreal-engine/zh-CN/ui-scaling/SKILL.md)** — 全局缩放视口布局并在控件间复用样式定义。
+- **[画布锚点、对齐与Z顺序](./skills/3d/unreal-engine/zh-CN/umg-anchors/SKILL.md)** — 相对父控件定位子控件，控制插槽拉伸方式。
+- **[UMG流式面板、网格与尺寸约束](./skills/3d/unreal-engine/zh-CN/umg-layout/SKILL.md)** — 通过父级插槽与单子项容器分配可用空间。
+- **[USD舞台合成与资产导入](./skills/3d/unreal-engine/zh-CN/usd-stage/SKILL.md)** — 检查合成后的图元，决定何时生成虚幻资产。
+- **[临时枢轴点与顶点对顶点摆放](./skills/3d/unreal-engine/zh-CN/vertex-pivot/SKILL.md)** — 指定平移的起始角点，决定重新选择后是否保留该枢轴点。
+- **[分离几何体、光照与GBuffer通道](./skills/3d/unreal-engine/zh-CN/viewport-buffers/SKILL.md)** — 在同一视角下逐项排除输入，定位着色问题。
+- **[视口飞行、环绕与摄像机书签](./skills/3d/unreal-engine/zh-CN/viewport-navigation/SKILL.md)** — 在精确构图与远距离导航之间切换，保持场景Actor的位置不变。
+- **[流送虚拟纹理转换与采样器](./skills/3d/unreal-engine/zh-CN/virtual-textures/SKILL.md)** — 按可见区域流送纹理图块，保持材质采样器类型一致。
+- **[水体样条与地形切割](./skills/3d/unreal-engine/zh-CN/water-bodies/SKILL.md)** — 分别控制岸线形状、河流深度与水面覆盖范围。
+- **[控件动画轨道与播放](./skills/3d/unreal-engine/zh-CN/widget-animation/SKILL.md)** — 为视觉属性制作动画，同时保持面板布局。
+- **[控件创建、输入模式与焦点恢复](./skills/3d/unreal-engine/zh-CN/widget-input/SKILL.md)** — 显示控件蓝图，分配键盘输入，并在关闭时恢复游戏控制。
+
 ## 音频与音乐制作 (`audio`)
 
 ### [Ableton Live](./skills/audio/ableton-live/zh-CN/INDEX.md)

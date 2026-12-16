@@ -1,0 +1,282 @@
+# Unreal Engine Editor Skills Index (English)
+
+Unreal Engine 5 Editor reference for world building, mesh and material authoring, lighting, effects, cinematics, animation, visual scripting, profiling and packaging.
+
+## World
+
+- **[Viewport flight, orbit and camera bookmarks](./viewport-navigation/SKILL.md)**
+  - Move between precise framing and long-distance navigation without moving scene actors.
+  - `Viewport` · `Camera Speed` · `Bookmarks`
+- **[Pilot an actor through the viewport](./pilot-actor/SKILL.md)**
+  - Frame through a camera or position a light while looking along its axis.
+  - `Pilot Actor` · `Camera View` · `Realtime`
+- **[Grid increments, surface alignment and floor snapping](./transform-snapping/SKILL.md)**
+  - Control translation, rotation and scale increments independently of surface placement.
+  - `Grid Snapping` · `Surface Snapping` · `End`
+- **[Temporary pivots and vertex-to-vertex placement](./vertex-pivot/SKILL.md)**
+  - Choose the source corner for translation and decide whether its pivot follows later selections.
+  - `Pivot Offset` · `Vertex Snapping` · `MMB`
+- **[Isolate geometry, lighting and GBuffer channels](./viewport-buffers/SKILL.md)**
+  - Locate a shading problem by comparing the same view with different inputs removed.
+  - `View Mode` · `Lighting Only` · `Buffer Visualization`
+- **[Read optimization view modes](./optimization-views/SKILL.md)**
+  - Distinguish overlapping lights, fragment shader work and inefficient triangle coverage.
+  - `Shader Complexity` · `Quad Overdraw` · `Light Complexity`
+- **[Outliner folders, attachment and locked groups](./outliner-groups/SKILL.md)**
+  - Separate organizational folders from parenting and shared editing pivots.
+  - `Outliner` · `Group` · `Allow Group Selection`
+- **[Reusable Level Instances, packed actors and OFPA](./level-instances/SKILL.md)**
+  - Choose the editing boundary for repeated assemblies and the storage boundary for collaborators.
+  - `Level Instance` · `Packed Level Actor` · `OFPA`
+- **[World Partition regions and streaming sources](./partition-streaming/SKILL.md)**
+  - Load cells for editing and configure which cells follow a runtime viewpoint.
+  - `World Partition` · `Loading Range` · `Streaming Source`
+- **[Editor and Runtime Data Layer states](./data-layers/SKILL.md)**
+  - Control membership, editor visibility and runtime activation separately.
+  - `Data Layers Outliner` · `Runtime` · `Activated`
+- **[World Partition HLOD proxy layers](./partition-hlod/SKILL.md)**
+  - Keep distant static geometry visible after its source cells unload.
+  - `HLOD Layer` · `Instancing` · `Build HLODs`
+
+## Assets
+
+- **[Filters, collections and dependency size](./asset-discovery/SKILL.md)**
+  - Find related assets and trace which dependencies account for the selected asset's footprint.
+  - `Content Browser` · `Collections` · `Reference Viewer` · `Size Map`
+- **[Repair redirectors and migrate dependencies](./redirectors-migrate/SKILL.md)**
+  - Resave references after moves and transfer the selected asset tree between projects.
+  - `Redirectors` · `Fix Up Redirectors` · `Migrate`
+- **[Interchange pipelines and FBX import options](./mesh-import/SKILL.md)**
+  - Control mesh splitting, shading and skeleton reuse at import and reimport.
+  - `Interchange` · `FBX` · `Reimport`
+- **[USD Stage composition and asset import](./usd-stage/SKILL.md)**
+  - Inspect composed prims and choose when to create native Unreal assets.
+  - `USD Stage` · `Prim` · `Layers`
+- **[Simple collision primitives and convex decomposition](./mesh-collision/SKILL.md)**
+  - Fit inexpensive collision around concave static meshes without sealing important openings.
+  - `Auto Convex Collision` · `Simple Collision` · `Hull Count`
+- **[Static mesh LOD reduction and switch thresholds](./mesh-lods/SKILL.md)**
+  - Control how much geometry survives at each projected screen size.
+  - `LOD Group` · `Screen Size` · `Percent Triangles`
+- **[Repack static lightmap UV charts](./lightmap-uv/SKILL.md)**
+  - Set up a unique, padded UV channel for baked static lighting.
+  - `Lightmap UVs` · `Build Settings` · `Lightmap Coordinate Index`
+- **[Static mesh, skeleton and mesh-specific sockets](./mesh-sockets/SKILL.md)**
+  - Choose where attachment transforms are stored and preview their local offsets.
+  - `Socket Manager` · `Skeleton Tree` · `Mesh Socket`
+- **[Nanite build settings and fallback geometry](./nanite-fallback/SKILL.md)**
+  - Budget fallback triangles independently of Nanite's streamed detail.
+  - `Nanite` · `Fallback Triangle Percent` · `Preserve Area`
+- **[Nanite cluster and overdraw diagnostics](./nanite-views/SKILL.md)**
+  - Read Nanite coverage, adaptive detail and overlapping layers in the viewport.
+  - `Nanite Visualization` · `Clusters` · `Overdraw`
+- **[PolyGroup editing and mesh Booleans](./modeling-polygroups/SKILL.md)**
+  - Edit face regions and combine intersecting mesh volumes directly in the level.
+  - `Modeling Mode` · `PolyGroup Edit` · `Boolean`
+- **[Remeshing, simplification and UV projection](./modeling-remesh/SKILL.md)**
+  - Redistribute triangles, reduce a mesh budget and rebuild projected texture coordinates.
+  - `Remesh` · `Simplify` · `Project UVs`
+- **[Bake pivots, convert meshes and merge actors](./mesh-transform/SKILL.md)**
+  - Choose between changing mesh space, changing representation and combining draw geometry.
+  - `Edit Pivot` · `Bake Transform` · `Convert` · `Merge Actors`
+
+## Materials
+
+- **[Material graph inputs and packed PBR channels](./material-inputs/SKILL.md)**
+  - Route color, linear masks and normals into the Default Lit surface model.
+  - `Material Editor` · `Base Color` · `ORM` · `Normal`
+- **[Surface blend modes and shading models](./material-blending/SKILL.md)**
+  - Choose pixel coverage and lighting response independently in material settings.
+  - `Blend Mode` · `Opacity Mask` · `Shading Model`
+- **[Material Instance overrides and shader permutations](./material-instances/SKILL.md)**
+  - Expose artist controls once and inherit defaults through a parent chain.
+  - `Material Instance` · `Scalar Parameter` · `Static Switch`
+- **[Drive a Dynamic Material Instance from Blueprint](./dynamic-materials/SKILL.md)**
+  - Change a parameter on one mesh slot at runtime while other instances keep their defaults.
+  - `Dynamic Material Instance` · `MID` · `Set Vector Parameter Value`
+- **[Reusable Material Functions and global collections](./material-functions/SKILL.md)**
+  - Share graph logic with function pins and synchronize values across separate materials.
+  - `Material Function` · `CollectionParameter` · `MPC`
+- **[Layer stacks, blend assets and Substrate slabs](./material-layers/SKILL.md)**
+  - Distinguish editable instance stacks from Substrate scattering operators.
+  - `Material Layers` · `Material Attributes` · `Substrate`
+- **[Material preview, shader statistics and platform costs](./material-statistics/SKILL.md)**
+  - Compare shader variants on a specific target and separate compile errors from scene overdraw.
+  - `Material Editor` · `Platform Stats` · `Shader Complexity`
+- **[Texture color space, compression and mip generation](./texture-compression/SKILL.md)**
+  - Preserve linear data and control distant detail through texture build settings.
+  - `sRGB` · `BC7` · `DXT5` · `Normalmap` · `Mip Gen Settings`
+- **[Streaming Virtual Texture conversion and samplers](./virtual-textures/SKILL.md)**
+  - Stream visible texture tiles and keep material sampler types consistent.
+  - `Virtual Texture Streaming` · `Virtual Color` · `Convert to Virtual Texture`
+
+## Lighting
+
+- **[Light mobility and baked contributions](./light-mobility/SKILL.md)**
+  - Choose which light properties may change during play and which need a lighting build.
+  - `Mobility` · `Static` · `Stationary` · `Movable`
+- **[Environment Light Mixer and sky capture](./environment-mixer/SKILL.md)**
+  - Coordinate directional sunlight, atmosphere, cloud shading and ambient sky updates.
+  - `Environment Light Mixer` · `Sky Atmosphere` · `Real Time Capture`
+- **[Lumen GI, reflections and tracing backends](./lumen-tracing/SKILL.md)**
+  - Balance distance-field cost against triangle accuracy on supported hardware.
+  - `Lumen` · `Software Ray Tracing` · `Hardware Ray Tracing`
+- **[Diagnose Lumen Scene and Surface Cache gaps](./lumen-cache/SKILL.md)**
+  - Identify missing geometry, card coverage gaps and noisy indirect illumination.
+  - `Lumen Scene` · `Surface Cache` · `Final Gather Quality`
+- **[Virtual Shadow Maps and directional cascades](./shadow-maps/SKILL.md)**
+  - Tune cached page reuse or distribute conventional shadow resolution over distance.
+  - `Virtual Shadow Maps` · `CSM` · `Shadow Map Method`
+- **[Rect Light shape, lighting channels and functions](./light-shaping/SKILL.md)**
+  - Control emitter dimensions, receiver selection and projected intensity masks.
+  - `Rect Light` · `Lighting Channels` · `Light Function`
+- **[Volume blending, rendering overrides and TSR](./post-process-volumes/SKILL.md)**
+  - Layer local post effects over global defaults and locate temporal upscaling settings.
+  - `Post Process Volume` · `Infinite Extent` · `TSR`
+- **[Manual EV100 and automatic exposure metering](./exposure/SKILL.md)**
+  - Lock brightness or bound adaptation to measured scene luminance.
+  - `Auto Exposure` · `EV100` · `Metering Mode`
+- **[Color wheels and the filmic tone curve](./color-grading/SKILL.md)**
+  - Separate white balance, tonal corrections and output highlight compression.
+  - `Color Grading` · `Film` · `Tone Curve Amount`
+
+## Terrain & FX
+
+- **[Heightmap dimensions and Landscape Z scale](./landscape-import/SKILL.md)**
+  - Match terrain samples to component boundaries and physical elevation range.
+  - `Landscape` · `Heightmap` · `Section Size` · `Z Scale`
+- **[Landscape Edit Layers and sculpt brushes](./landscape-sculpt/SKILL.md)**
+  - Keep large relief, erosion and local corrections independently adjustable.
+  - `Landscape Sculpt` · `Edit Layers` · `Erosion`
+- **[Slope-driven materials and painted Layer Info](./landscape-material/SKILL.md)**
+  - Combine procedural slope masks with normalized or independent paint weights.
+  - `LandscapeLayerBlend` · `Layer Info` · `WorldAlignedBlend`
+- **[Landscape splines and continuous road meshes](./landscape-splines/SKILL.md)**
+  - Fit terrain and repeated mesh segments to editable spline control points.
+  - `Landscape Splines` · `Reserve for Splines` · `Spline Meshes`
+- **[Foliage density, placement filters and distance fade](./foliage-placement/SKILL.md)**
+  - Distribute instanced meshes by surface and control their visible distance.
+  - `Foliage Mode` · `Align to Normal` · `Cull Distance`
+- **[Water Body splines and Landscape carving](./water-bodies/SKILL.md)**
+  - Control shore shape, river depth and surface coverage independently.
+  - `Water Body` · `Water Zone` · `Affects Landscape`
+- **[PCG surface sampling, point transforms and spawning](./pcg-graph/SKILL.md)**
+  - Trace how PCG Graph nodes convert bounded landscape data into mesh instances.
+  - `PCG Graph` · `Surface Sampler` · `Static Mesh Spawner`
+- **[Niagara emitter stacks and particle lifetime](./niagara-stack/SKILL.md)**
+  - Place modules in the execution group that owns their timing and attributes.
+  - `Niagara System` · `Emitter Update` · `Particle Spawn` · `Renderer`
+- **[Niagara user bindings, GPU simulation and bounds](./niagara-gpu/SKILL.md)**
+  - Expose instance controls and prevent off-screen culling of visible GPU particles.
+  - `Niagara` · `User Parameters` · `GPUCompute Sim` · `Fixed Bounds`
+
+## Animation
+
+- **[IK Rig chains, roots and solver goals](./ik-rig/SKILL.md)**
+  - Define functional bone ranges and end-effector targets for reusable motion.
+  - `IK Rig` · `Retarget Root` · `IK Goals`
+- **[IK Retargeter mapping, pose alignment and export](./ik-retarget/SKILL.md)**
+  - Transfer animation between skeletons with different joint counts and reference poses.
+  - `IK Retargeter` · `Chain Mapping` · `Retarget Pose`
+- **[Control Rig keys, baking and layered tracks](./control-rig/SKILL.md)**
+  - Edit controls directly in Sequencer or add corrections over animation playback.
+  - `Control Rig` · `Sequencer` · `Backwards Solve`
+- **[Animation Blueprint states and transition rules](./anim-state-machines/SKILL.md)**
+  - Route animation poses through states and control when they blend.
+  - `Animation Blueprint` · `AnimGraph` · `State Machine`
+- **[Blend Space sampling and input smoothing](./blend-spaces/SKILL.md)**
+  - Interpolate compatible animation clips over one or two measured inputs.
+  - `Blend Space` · `Axis Settings` · `Smoothing Time`
+- **[Layered Blend per Bone and montage slots](./bone-blending/SKILL.md)**
+  - Limit a slot animation to a bone branch while preserving the base pose elsewhere.
+  - `Layered Blend per Bone` · `Slot` · `Branch Filter`
+- **[Montage sections, playback slots and Notifies](./montage-notifies/SKILL.md)**
+  - Arrange reusable animation sections and distinguish instantaneous from timed events.
+  - `Anim Montage` · `Sections` · `Anim Notify` · `Notify State`
+- **[Level Sequence bindings and actor lifetime](./sequence-bindings/SKILL.md)**
+  - Animate existing level actors or let Sequencer manage temporary ones.
+  - `Level Sequence` · `Possessable` · `Spawnable`
+- **[Master sequences, shots and layered subsequences](./sequence-shots/SKILL.md)**
+  - Separate editorial cuts from simultaneous animation or effects timelines.
+  - `Shots Track` · `Master Sequence` · `Subsequences` · `Takes`
+- **[Camera Cut sections, blends and viewport lock](./camera-cuts/SKILL.md)**
+  - Define the active camera over time and preview the cut used by the renderer.
+  - `Camera Cuts` · `Can Blend` · `Lock Viewport`
+- **[Transform keying, interpolation and tangent handles](./sequence-curves/SKILL.md)**
+  - Key selected transform channels and shape acceleration between frames.
+  - `Auto Key` · `Curve Editor` · `Tangents`
+- **[Filmback, focal length and tracking focus](./cine-camera/SKILL.md)**
+  - Match lens framing and focus distance while keeping sensor dimensions explicit.
+  - `Cine Camera Actor` · `Filmback` · `Tracking Focus`
+
+## Blueprints
+
+- **[Blueprint component hierarchy and graph execution](./blueprint-components/SKILL.md)**
+  - Separate component defaults, construction-time updates and runtime events.
+  - `Blueprint Editor` · `Components` · `Construction Script` · `Event Graph`
+- **[Blueprint defaults, instance edits and spawn pins](./blueprint-variables/SKILL.md)**
+  - Choose where a variable receives its initial value and how it is overridden.
+  - `Instance Editable` · `Expose on Spawn` · `Class Defaults`
+- **[Blueprint functions, macros and collapsed graphs](./blueprint-functions/SKILL.md)**
+  - Choose a callable function, an expanded macro or a local nested graph.
+  - `Blueprint Function` · `Macro` · `Pure` · `Collapse Nodes`
+- **[Blueprint Interface signatures and message targets](./blueprint-interfaces/SKILL.md)**
+  - Send a typed request to different Blueprint classes through a shared interface.
+  - `Blueprint Interface` · `Implemented Interfaces` · `Message`
+- **[Event Dispatcher binding and listener lifetime](./event-dispatchers/SKILL.md)**
+  - Broadcast state changes from one object to its currently subscribed listeners.
+  - `Event Dispatcher` · `Bind Event` · `Unbind Event`
+- **[Blueprint breakpoints, watches and execution traces](./blueprint-debug/SKILL.md)**
+  - Pause on an executable node and inspect values for the correct live instance.
+  - `Breakpoint` · `Blueprint Debugger` · `Watch Values`
+- **[Enhanced Input actions, contexts and trigger states](./enhanced-input/SKILL.md)**
+  - Map device controls to typed Blueprint events and switch active mappings per local player.
+  - `Enhanced Input` · `Input Action` · `Mapping Context`
+- **[Canvas anchors, alignment and Z order](./umg-anchors/SKILL.md)**
+  - Position widgets relative to their parent and control how slots stretch.
+  - `Widget Blueprint` · `Canvas Panel` · `Anchors` · `Alignment`
+- **[UMG flow panels, grids and size constraints](./umg-layout/SKILL.md)**
+  - Allocate available space through parent slots and single-child wrappers.
+  - `Horizontal Box` · `Vertical Box` · `Overlay` · `Grid Panel` · `Size Box` · `Scale Box`
+- **[Widget creation, input modes and focus return](./widget-input/SKILL.md)**
+  - Display a Widget Blueprint, route keyboard input and restore gameplay control on close.
+  - `Create Widget` · `Add to Viewport` · `Set Input Mode` · `Remove from Parent`
+- **[Widget animation tracks and playback](./widget-animation/SKILL.md)**
+  - Animate visual properties without changing the underlying panel layout.
+  - `UMG` · `Widget Animation` · `Play Animation`
+- **[DPI scaling curves and Common UI styles](./ui-scaling/SKILL.md)**
+  - Scale the viewport layout globally and share style definitions across controls.
+  - `DPI Scaling` · `Common UI` · `CommonButtonStyle`
+
+## Output
+
+- **[Movie Render Queue jobs, presets and output paths](./render-queue/SKILL.md)**
+  - Queue Level Sequences with repeatable settings and distinct frame filenames.
+  - `Movie Render Queue` · `Output` · `Console Variables`
+- **[MRQ spatial samples, temporal slices and warm-up](./render-sampling/SKILL.md)**
+  - Balance antialiasing, motion blur and the simulation history required by the first frame.
+  - `MRQ` · `Temporal Sample Count` · `Engine Warm Up Count`
+- **[MRQ linear EXR, OCIO and Cryptomatte passes](./render-passes/SKILL.md)**
+  - Export scene-linear color and separable object IDs for compositing.
+  - `EXR` · `OCIO` · `ACEScg` · `Cryptomatte`
+- **[Frame budgets, thread times and rendering counters](./frame-stats/SKILL.md)**
+  - Identify the limiting thread or GPU before drilling into individual passes.
+  - `stat unit` · `stat fps` · `stat gpu` · `stat rhi` · `stat scenerendering`
+- **[GPU Visualizer and UE 5.6 GPU profiling](./gpu-profile/SKILL.md)**
+  - Capture a single GPU frame and interpret hierarchical or asynchronous pass timing.
+  - `GPU Visualizer` · `ProfileGPU` · `GPU Profiler 2.0`
+- **[Capture an Unreal Insights trace and inspect timers](./insights-trace/SKILL.md)**
+  - Record a short play interval and attribute a frame spike to nested events.
+  - `Unreal Insights` · `Trace Store` · `Timing Insights`
+- **[Scene statistics and cooked asset audits](./scene-statistics/SKILL.md)**
+  - Distinguish loaded scene resources, lighting build cost and packaged asset size.
+  - `Statistics` · `Texture Stats` · `Primitive Stats` · `Lighting Build Info` · `Asset Audit`
+- **[Startup maps, GameMode defaults and level overrides](./project-maps/SKILL.md)**
+  - Resolve differences between editor startup, Play In Editor and packaged startup.
+  - `Maps & Modes` · `Game Default Map` · `GameMode Override`
+- **[Rendering defaults and scalability groups](./render-scalability/SKILL.md)**
+  - Separate project rendering features from preview quality and runtime resolution.
+  - `Engine Scalability Settings` · `Screen Percentage` · `Rendering Defaults`
+- **[Cook content, package builds and choose containers](./platform-packaging/SKILL.md)**
+  - Prepare platform-specific content and assemble Development or Shipping output.
+  - `Platforms` · `Cook Content` · `Shipping` · `Pak` · `IoStore`

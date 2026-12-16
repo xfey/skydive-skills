@@ -1435,6 +1435,94 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 - **[Scene Visibility, isolation and picking locks](./skills/3d/unity/en/visibility-picking/SKILL.md)** — Hide branches, protect visible geometry from clicks and select through overlapping meshes.
 - **[Global and Local Volume blending in URP](./skills/3d/unity/en/volume-blending/SKILL.md)** — Resolve post-processing overrides by camera mask, distance, weight and priority.
 
+### [Unreal Engine Editor](./skills/3d/unreal-engine/en/INDEX.md)
+
+- **[Animation Blueprint states and transition rules](./skills/3d/unreal-engine/en/anim-state-machines/SKILL.md)** — Route animation poses through states and control when they blend.
+- **[Filters, collections and dependency size](./skills/3d/unreal-engine/en/asset-discovery/SKILL.md)** — Find related assets and trace which dependencies account for the selected asset's footprint.
+- **[Blend Space sampling and input smoothing](./skills/3d/unreal-engine/en/blend-spaces/SKILL.md)** — Interpolate compatible animation clips over one or two measured inputs.
+- **[Blueprint component hierarchy and graph execution](./skills/3d/unreal-engine/en/blueprint-components/SKILL.md)** — Separate component defaults, construction-time updates and runtime events.
+- **[Blueprint breakpoints, watches and execution traces](./skills/3d/unreal-engine/en/blueprint-debug/SKILL.md)** — Pause on an executable node and inspect values for the correct live instance.
+- **[Blueprint functions, macros and collapsed graphs](./skills/3d/unreal-engine/en/blueprint-functions/SKILL.md)** — Choose a callable function, an expanded macro or a local nested graph.
+- **[Blueprint Interface signatures and message targets](./skills/3d/unreal-engine/en/blueprint-interfaces/SKILL.md)** — Send a typed request to different Blueprint classes through a shared interface.
+- **[Blueprint defaults, instance edits and spawn pins](./skills/3d/unreal-engine/en/blueprint-variables/SKILL.md)** — Choose where a variable receives its initial value and how it is overridden.
+- **[Layered Blend per Bone and montage slots](./skills/3d/unreal-engine/en/bone-blending/SKILL.md)** — Limit a slot animation to a bone branch while preserving the base pose elsewhere.
+- **[Camera Cut sections, blends and viewport lock](./skills/3d/unreal-engine/en/camera-cuts/SKILL.md)** — Define the active camera over time and preview the cut used by the renderer.
+- **[Filmback, focal length and tracking focus](./skills/3d/unreal-engine/en/cine-camera/SKILL.md)** — Match lens framing and focus distance while keeping sensor dimensions explicit.
+- **[Color wheels and the filmic tone curve](./skills/3d/unreal-engine/en/color-grading/SKILL.md)** — Separate white balance, tonal corrections and output highlight compression.
+- **[Control Rig keys, baking and layered tracks](./skills/3d/unreal-engine/en/control-rig/SKILL.md)** — Edit controls directly in Sequencer or add corrections over animation playback.
+- **[Editor and Runtime Data Layer states](./skills/3d/unreal-engine/en/data-layers/SKILL.md)** — Control membership, editor visibility and runtime activation separately.
+- **[Drive a Dynamic Material Instance from Blueprint](./skills/3d/unreal-engine/en/dynamic-materials/SKILL.md)** — Change a parameter on one mesh slot at runtime while other instances keep their defaults.
+- **[Enhanced Input actions, contexts and trigger states](./skills/3d/unreal-engine/en/enhanced-input/SKILL.md)** — Map device controls to typed Blueprint events and switch active mappings per local player.
+- **[Environment Light Mixer and sky capture](./skills/3d/unreal-engine/en/environment-mixer/SKILL.md)** — Coordinate directional sunlight, atmosphere, cloud shading and ambient sky updates.
+- **[Event Dispatcher binding and listener lifetime](./skills/3d/unreal-engine/en/event-dispatchers/SKILL.md)** — Broadcast state changes from one object to its currently subscribed listeners.
+- **[Manual EV100 and automatic exposure metering](./skills/3d/unreal-engine/en/exposure/SKILL.md)** — Lock brightness or bound adaptation to measured scene luminance.
+- **[Foliage density, placement filters and distance fade](./skills/3d/unreal-engine/en/foliage-placement/SKILL.md)** — Distribute instanced meshes by surface and control their visible distance.
+- **[Frame budgets, thread times and rendering counters](./skills/3d/unreal-engine/en/frame-stats/SKILL.md)** — Identify the limiting thread or GPU before drilling into individual passes.
+- **[GPU Visualizer and UE 5.6 GPU profiling](./skills/3d/unreal-engine/en/gpu-profile/SKILL.md)** — Capture a single GPU frame and interpret hierarchical or asynchronous pass timing.
+- **[IK Retargeter mapping, pose alignment and export](./skills/3d/unreal-engine/en/ik-retarget/SKILL.md)** — Transfer animation between skeletons with different joint counts and reference poses.
+- **[IK Rig chains, roots and solver goals](./skills/3d/unreal-engine/en/ik-rig/SKILL.md)** — Define functional bone ranges and end-effector targets for reusable motion.
+- **[Capture an Unreal Insights trace and inspect timers](./skills/3d/unreal-engine/en/insights-trace/SKILL.md)** — Record a short play interval and attribute a frame spike to nested events.
+- **[Heightmap dimensions and Landscape Z scale](./skills/3d/unreal-engine/en/landscape-import/SKILL.md)** — Match terrain samples to component boundaries and physical elevation range.
+- **[Slope-driven materials and painted Layer Info](./skills/3d/unreal-engine/en/landscape-material/SKILL.md)** — Combine procedural slope masks with normalized or independent paint weights.
+- **[Landscape Edit Layers and sculpt brushes](./skills/3d/unreal-engine/en/landscape-sculpt/SKILL.md)** — Keep large relief, erosion and local corrections independently adjustable.
+- **[Landscape splines and continuous road meshes](./skills/3d/unreal-engine/en/landscape-splines/SKILL.md)** — Fit terrain and repeated mesh segments to editable spline control points.
+- **[Reusable Level Instances, packed actors and OFPA](./skills/3d/unreal-engine/en/level-instances/SKILL.md)** — Choose the editing boundary for repeated assemblies and the storage boundary for collaborators.
+- **[Light mobility and baked contributions](./skills/3d/unreal-engine/en/light-mobility/SKILL.md)** — Choose which light properties may change during play and which need a lighting build.
+- **[Rect Light shape, lighting channels and functions](./skills/3d/unreal-engine/en/light-shaping/SKILL.md)** — Control emitter dimensions, receiver selection and projected intensity masks.
+- **[Repack static lightmap UV charts](./skills/3d/unreal-engine/en/lightmap-uv/SKILL.md)** — Set up a unique, padded UV channel for baked static lighting.
+- **[Diagnose Lumen Scene and Surface Cache gaps](./skills/3d/unreal-engine/en/lumen-cache/SKILL.md)** — Identify missing geometry, card coverage gaps and noisy indirect illumination.
+- **[Lumen GI, reflections and tracing backends](./skills/3d/unreal-engine/en/lumen-tracing/SKILL.md)** — Balance distance-field cost against triangle accuracy on supported hardware.
+- **[Surface blend modes and shading models](./skills/3d/unreal-engine/en/material-blending/SKILL.md)** — Choose pixel coverage and lighting response independently in material settings.
+- **[Reusable Material Functions and global collections](./skills/3d/unreal-engine/en/material-functions/SKILL.md)** — Share graph logic with function pins and synchronize values across separate materials.
+- **[Material graph inputs and packed PBR channels](./skills/3d/unreal-engine/en/material-inputs/SKILL.md)** — Route color, linear masks and normals into the Default Lit surface model.
+- **[Material Instance overrides and shader permutations](./skills/3d/unreal-engine/en/material-instances/SKILL.md)** — Expose artist controls once and inherit defaults through a parent chain.
+- **[Layer stacks, blend assets and Substrate slabs](./skills/3d/unreal-engine/en/material-layers/SKILL.md)** — Distinguish editable instance stacks from Substrate scattering operators.
+- **[Material preview, shader statistics and platform costs](./skills/3d/unreal-engine/en/material-statistics/SKILL.md)** — Compare shader variants on a specific target and separate compile errors from scene overdraw.
+- **[Simple collision primitives and convex decomposition](./skills/3d/unreal-engine/en/mesh-collision/SKILL.md)** — Fit inexpensive collision around concave static meshes without sealing important openings.
+- **[Interchange pipelines and FBX import options](./skills/3d/unreal-engine/en/mesh-import/SKILL.md)** — Control mesh splitting, shading and skeleton reuse at import and reimport.
+- **[Static mesh LOD reduction and switch thresholds](./skills/3d/unreal-engine/en/mesh-lods/SKILL.md)** — Control how much geometry survives at each projected screen size.
+- **[Static mesh, skeleton and mesh-specific sockets](./skills/3d/unreal-engine/en/mesh-sockets/SKILL.md)** — Choose where attachment transforms are stored and preview their local offsets.
+- **[Bake pivots, convert meshes and merge actors](./skills/3d/unreal-engine/en/mesh-transform/SKILL.md)** — Choose between changing mesh space, changing representation and combining draw geometry.
+- **[PolyGroup editing and mesh Booleans](./skills/3d/unreal-engine/en/modeling-polygroups/SKILL.md)** — Edit face regions and combine intersecting mesh volumes directly in the level.
+- **[Remeshing, simplification and UV projection](./skills/3d/unreal-engine/en/modeling-remesh/SKILL.md)** — Redistribute triangles, reduce a mesh budget and rebuild projected texture coordinates.
+- **[Montage sections, playback slots and Notifies](./skills/3d/unreal-engine/en/montage-notifies/SKILL.md)** — Arrange reusable animation sections and distinguish instantaneous from timed events.
+- **[Nanite build settings and fallback geometry](./skills/3d/unreal-engine/en/nanite-fallback/SKILL.md)** — Budget fallback triangles independently of Nanite's streamed detail.
+- **[Nanite cluster and overdraw diagnostics](./skills/3d/unreal-engine/en/nanite-views/SKILL.md)** — Read Nanite coverage, adaptive detail and overlapping layers in the viewport.
+- **[Niagara user bindings, GPU simulation and bounds](./skills/3d/unreal-engine/en/niagara-gpu/SKILL.md)** — Expose instance controls and prevent off-screen culling of visible GPU particles.
+- **[Niagara emitter stacks and particle lifetime](./skills/3d/unreal-engine/en/niagara-stack/SKILL.md)** — Place modules in the execution group that owns their timing and attributes.
+- **[Read optimization view modes](./skills/3d/unreal-engine/en/optimization-views/SKILL.md)** — Distinguish overlapping lights, fragment shader work and inefficient triangle coverage.
+- **[Outliner folders, attachment and locked groups](./skills/3d/unreal-engine/en/outliner-groups/SKILL.md)** — Separate organizational folders from parenting and shared editing pivots.
+- **[World Partition HLOD proxy layers](./skills/3d/unreal-engine/en/partition-hlod/SKILL.md)** — Keep distant static geometry visible after its source cells unload.
+- **[World Partition regions and streaming sources](./skills/3d/unreal-engine/en/partition-streaming/SKILL.md)** — Load cells for editing and configure which cells follow a runtime viewpoint.
+- **[PCG surface sampling, point transforms and spawning](./skills/3d/unreal-engine/en/pcg-graph/SKILL.md)** — Trace how PCG Graph nodes convert bounded landscape data into mesh instances.
+- **[Pilot an actor through the viewport](./skills/3d/unreal-engine/en/pilot-actor/SKILL.md)** — Frame through a camera or position a light while looking along its axis.
+- **[Cook content, package builds and choose containers](./skills/3d/unreal-engine/en/platform-packaging/SKILL.md)** — Prepare platform-specific content and assemble Development or Shipping output.
+- **[Volume blending, rendering overrides and TSR](./skills/3d/unreal-engine/en/post-process-volumes/SKILL.md)** — Layer local post effects over global defaults and locate temporal upscaling settings.
+- **[Startup maps, GameMode defaults and level overrides](./skills/3d/unreal-engine/en/project-maps/SKILL.md)** — Resolve differences between editor startup, Play In Editor and packaged startup.
+- **[Repair redirectors and migrate dependencies](./skills/3d/unreal-engine/en/redirectors-migrate/SKILL.md)** — Resave references after moves and transfer the selected asset tree between projects.
+- **[MRQ linear EXR, OCIO and Cryptomatte passes](./skills/3d/unreal-engine/en/render-passes/SKILL.md)** — Export scene-linear color and separable object IDs for compositing.
+- **[Movie Render Queue jobs, presets and output paths](./skills/3d/unreal-engine/en/render-queue/SKILL.md)** — Queue Level Sequences with repeatable settings and distinct frame filenames.
+- **[MRQ spatial samples, temporal slices and warm-up](./skills/3d/unreal-engine/en/render-sampling/SKILL.md)** — Balance antialiasing, motion blur and the simulation history required by the first frame.
+- **[Rendering defaults and scalability groups](./skills/3d/unreal-engine/en/render-scalability/SKILL.md)** — Separate project rendering features from preview quality and runtime resolution.
+- **[Scene statistics and cooked asset audits](./skills/3d/unreal-engine/en/scene-statistics/SKILL.md)** — Distinguish loaded scene resources, lighting build cost and packaged asset size.
+- **[Level Sequence bindings and actor lifetime](./skills/3d/unreal-engine/en/sequence-bindings/SKILL.md)** — Animate existing level actors or let Sequencer manage temporary ones.
+- **[Transform keying, interpolation and tangent handles](./skills/3d/unreal-engine/en/sequence-curves/SKILL.md)** — Key selected transform channels and shape acceleration between frames.
+- **[Master sequences, shots and layered subsequences](./skills/3d/unreal-engine/en/sequence-shots/SKILL.md)** — Separate editorial cuts from simultaneous animation or effects timelines.
+- **[Virtual Shadow Maps and directional cascades](./skills/3d/unreal-engine/en/shadow-maps/SKILL.md)** — Tune cached page reuse or distribute conventional shadow resolution over distance.
+- **[Texture color space, compression and mip generation](./skills/3d/unreal-engine/en/texture-compression/SKILL.md)** — Preserve linear data and control distant detail through texture build settings.
+- **[Grid increments, surface alignment and floor snapping](./skills/3d/unreal-engine/en/transform-snapping/SKILL.md)** — Control translation, rotation and scale increments independently of surface placement.
+- **[DPI scaling curves and Common UI styles](./skills/3d/unreal-engine/en/ui-scaling/SKILL.md)** — Scale the viewport layout globally and share style definitions across controls.
+- **[Canvas anchors, alignment and Z order](./skills/3d/unreal-engine/en/umg-anchors/SKILL.md)** — Position widgets relative to their parent and control how slots stretch.
+- **[UMG flow panels, grids and size constraints](./skills/3d/unreal-engine/en/umg-layout/SKILL.md)** — Allocate available space through parent slots and single-child wrappers.
+- **[USD Stage composition and asset import](./skills/3d/unreal-engine/en/usd-stage/SKILL.md)** — Inspect composed prims and choose when to create native Unreal assets.
+- **[Temporary pivots and vertex-to-vertex placement](./skills/3d/unreal-engine/en/vertex-pivot/SKILL.md)** — Choose the source corner for translation and decide whether its pivot follows later selections.
+- **[Isolate geometry, lighting and GBuffer channels](./skills/3d/unreal-engine/en/viewport-buffers/SKILL.md)** — Locate a shading problem by comparing the same view with different inputs removed.
+- **[Viewport flight, orbit and camera bookmarks](./skills/3d/unreal-engine/en/viewport-navigation/SKILL.md)** — Move between precise framing and long-distance navigation without moving scene actors.
+- **[Streaming Virtual Texture conversion and samplers](./skills/3d/unreal-engine/en/virtual-textures/SKILL.md)** — Stream visible texture tiles and keep material sampler types consistent.
+- **[Water Body splines and Landscape carving](./skills/3d/unreal-engine/en/water-bodies/SKILL.md)** — Control shore shape, river depth and surface coverage independently.
+- **[Widget animation tracks and playback](./skills/3d/unreal-engine/en/widget-animation/SKILL.md)** — Animate visual properties without changing the underlying panel layout.
+- **[Widget creation, input modes and focus return](./skills/3d/unreal-engine/en/widget-input/SKILL.md)** — Display a Widget Blueprint, route keyboard input and restore gameplay control on close.
+
 ## Audio & Music (`audio`)
 
 ### [Ableton Live](./skills/audio/ableton-live/en/INDEX.md)
