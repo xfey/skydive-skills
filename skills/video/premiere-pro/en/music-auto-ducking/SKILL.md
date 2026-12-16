@@ -1,7 +1,7 @@
 ---
 name: premiere-pro-music-auto-ducking
-title: "Duck music under dialogue and bridge short pauses"
-description: "Generate music volume keyframes from speech, then flatten unwanted rises between phrases."
+title: "Essential Sound Ducking: Triggers, Fades and Volume Keyframes"
+description: "Generate music or ambience automation from tagged clips and refine the resulting volume envelope."
 app: premiere-pro
 app_name: "Adobe Premiere Pro"
 app_version: "2026"
@@ -18,17 +18,20 @@ sources:
     url: "https://premieregal.com/blog/2021/11/12/how-to-mix-sound-for-video-in-premiere-pro"
 ---
 
-# Duck music under dialogue and bridge short pauses
+# Essential Sound Ducking: Triggers, Fades and Volume Keyframes
 
-Keep the music up in the intro, lower it before the first word and bring it back after the last line.
+Ducking writes clip volume changes on the background audio. Moving a trigger clip can regenerate that curve.
 
-1. Open **Window > Essential Sound**. Tag the voice clips **Dialogue** and the bed **Music**. Select only the music and expand **Ducking**.
-2. Under **Duck Against** choose the dialogue icon alone. Start with **Duck Amount −12 dB** and **Fade Duration 600 ms**. For fast cuts try 250 ms.
+1. Tag clips in **Window > Essential Sound**. Select **Music** or **Ambience** clips and enable **Ducking**. Under **Duck Against** choose the triggering types, such as **Dialogue**.
+
+2. **Sensitivity** controls triggering. **Duck Amount** sets attenuation in dB and **Fade Duration** sets ramp length. For example, −12 dB over 600 ms gives a slower transition than over 250 ms.
 
 ![Leave room for the first word](./assets/duck.svg)
 
-3. Set **Fade Position** outside dialogue to reach the lower level before speech. Adjust **Sensitivity** while listening for missed quiet words. Keep **Auto-update keyframes** on while recutting if available.
-4. For manual control disable automatic updates and click **Generate Keyframes**. Expand the music track to see the four volume points around each phrase.
-5. If the bed jumps up during a 300 ms breath, select the high points inside that gap and press **Delete**. Leave the two low points level. Regeneration replaces manual edits.
+3. **Fade Position** places ramps outside, inside or across the trigger edges. Enable **Auto-update keyframes** to follow trims and moves.
+
+4. For manual editing turn off automatic updates and click **Generate Keyframes**. Expand the audio track > **Show Keyframes > Clip Keyframes > Volume > Level** to see the ramps.
+
+5. Select and delete the high points in a short gap to hold the reduced level. Regenerating overwrites manual changes.
 
 ![Hold the lower level across a breath](./assets/breath.svg)

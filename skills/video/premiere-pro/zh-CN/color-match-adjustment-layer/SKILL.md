@@ -1,10 +1,10 @@
 ---
 name: premiere-pro-color-match-adjustment-layer
-title: "用比较视图匹配机位，再用调整图层统一风格"
-description: "用参考帧匹配反打镜头，将全场风格、单镜校正和字幕分层控制。"
+title: "Lumetri 颜色匹配：比较视图与调整图层"
+description: "按参考帧匹配单个剪辑，用调整图层限定统一调色的轨道和时间范围。"
 app: premiere-pro
 app_name: "Adobe Premiere Pro"
-app_version: "2026"
+app_version: "26.x"
 category: video
 lang: zh-CN
 os: [macos, windows]
@@ -22,17 +22,20 @@ sources:
     url: "https://premieregal.com/blog/2020/1/28/how-to-color-grade-multi-camera-video-edits-in-adobe-premiere-pro"
 ---
 
-# 用比较视图匹配机位，再用调整图层统一风格
+# Lumetri 颜色匹配：比较视图与调整图层
 
-以已校正的 A 机作参考。先匹配 B 机，再统一两机的对比度。
+在 Premiere 26.x 中，**应用匹配**改变所选剪辑的 Lumetri 设置。调整图层在自身时长内处理下方轨道的合成结果。
 
-1. 停在 B 机并选中该剪辑。在**窗口 > Lumetri 颜色**的实例菜单选**添加 Lumetri 颜色效果**，在**节目监视器**打开**比较视图**。
-2. 用左侧参考帧下方的滑块找到 A 机光照相近的帧，右侧保留 B 机。拖动垂直分隔线，对照同一面灰墙或人脸。
+1. 选中播放头处的目标剪辑，在**窗口 > Lumetri 颜色**打开**色轮与匹配 > 比较视图**。要单独保存匹配结果，可先在实例菜单选**添加 Lumetri 颜色效果**。
 
-![匹配偏冷的反打镜头](./assets/before-after.png)
+2. 镜头比较模式下独立拖动参考帧滑块，当前播放头保持不动。并排查看全帧，或拖动水平、垂直分隔线对比局部。
+
+![参考帧与当前帧的匹配效果](./assets/before-after.png)
 
 3. 在**色轮与匹配**中，人像启用**面部检测**，点**应用匹配**。查看色轮和饱和度，重新匹配会覆盖上一次匹配调整。
-4. 选**文件 > 新建 > 调整图层**，沿用序列尺寸。在 V2 铺满 A、B 两镜，标题放在 V3，保持标题原色。
-5. 给 V2 调整图层加 **Lumetri 颜色**，试**对比度 +10**。若只有 B 偏暗，回到 B 剪辑单独修正。场景切换处收住调整图层。
+
+4. 选**文件 > 新建 > 调整图层**，匹配序列尺寸。将它放在待调色剪辑上方，修剪至需要的区间。
+
+5. 给调整图层加 **Lumetri 颜色**，统一对比度或饱和度。需保留原色的图形放在其上方，单镜曝光差异回到下方剪辑校正。
 
 ![标题放在统一调色层上方](./assets/stack.svg)

@@ -1,14 +1,14 @@
 ---
 name: premiere-pro-slip-slide-beat
-title: "Slip an action onto a beat, then slide the whole shot"
-description: "Change the source frames or the two neighboring edit points independently with four-frame feedback."
+title: "Slip and Slide: Source Ranges, Neighbor Trims and Frame Nudges"
+description: "Read the four-frame preview and change either a clip’s source range or its position between adjacent edits."
 app: premiere-pro
 app_name: "Adobe Premiere Pro"
 app_version: "2026"
 category: video
 lang: en
 os: [macos, windows]
-tags: ["slip", "slide", "beat", "trim", "handles"]
+tags: ["slip", "slide", "four-frame preview", "handles"]
 sources:
   - title: "Perform slip edits in Premiere | Premiere"
     url: "https://helpx.adobe.com/premiere/desktop/edit-projects/trim-clips/perform-slip-edits.html"
@@ -20,17 +20,20 @@ sources:
     url: "https://www.51zxw.net/List.aspx?cid=1020"
 ---
 
-# Slip an action onto a beat, then slide the whole shot
+# Slip and Slide: Source Ranges, Neighbor Trims and Frame Nudges
 
-Three contiguous shots A, B and C sit over a locked music bed. The middle shot lasts 24 frames.
+Both tools preserve the selected clip’s duration. Slip keeps timeline boundaries fixed. Slide keeps source frames fixed.
 
-1. Mark the beat with **M** on the sequence. If B’s clap lands three frames late but its cuts are right, choose **Slip** (**Y**).
-2. Drag B left until both source timecodes advance by 3 frames, e.g. 100–123 becomes 103–126. Watch B’s new first and last frames in **Program Monitor**.
+1. Choose **Slip** (**Y**) and drag the clip horizontally. Its source In and Out shift by the same number of frames, limited by available head and tail handles.
+
+2. In **Program Monitor** compare the new first and last frames with the fixed neighboring frames. Moving from 100–123 to 103–126 advances the source range three frames.
 
 ![Slip changes the source window](./assets/slip.svg)
 
-3. Release and check the clap against the marker. A and C should still touch B at the original two cuts. If the slip hits the source end, shorten B or use a longer take.
-4. If the action and both end frames are right but B belongs later, choose **Slide** (**U**). Drag B right four frames, watching A’s new Out and C’s new In.
+3. Slip the selection one frame with **Option+Cmd+← / →** (Windows **Alt+Ctrl+← / →**). Add **Shift** for five frames.
+
+4. Choose **Slide** (**U**) and drag between contiguous neighbors. The preview now shows changes to the preceding Out and following In. The side being extended needs spare source frames.
+
 5. For single-frame moves use **Option+.** (Windows **Alt+.**) to slide right or **Option+,** (Windows **Alt+,**) to slide left. Sliding right extends A and trims C.
 
 ![Slide trades frames between neighbors](./assets/slide.svg)

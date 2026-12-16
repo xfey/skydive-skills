@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 334" role="img" aria-labelledby="title" font-family="Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="700">
+<title id="title">Overlapping color groups</title>
+<rect x="0" y="0" width="960" height="334" fill="#0e1728" rx="18"/>
+<rect x="28" y="24" width="7" height="31" fill="#58e2bd" rx="3"/>
+<text x="52" y="50" text-anchor="start" fill="#f2f7ff" font-size="28">Overlapping color groups</text>
+<g class="cell" transform="translate(24 79)">
+<rect x="0" y="0" width="294" height="229" fill="#192a41" rx="13"/>
+<text x="147" y="40" text-anchor="middle" fill="#58e2bd" font-size="24">Group 1</text>
+<text x="147" y="201" text-anchor="middle" fill="#c8d9ef" font-size="21">A + B</text>
+<g transform="translate(37 65)">
+<rect x="9" y="20" width="60" height="66" fill="#58e2bd" rx="5"/>
+<text x="39" y="61" text-anchor="middle" fill="#0e1728" font-size="23">A</text>
+<rect x="9" y="9" width="60" height="6" fill="#58e2bd" rx="5"/>
+<rect x="79" y="20" width="60" height="66" fill="#58e2bd" rx="5"/>
+<text x="109" y="61" text-anchor="middle" fill="#0e1728" font-size="23">B</text>
+<rect x="79" y="9" width="60" height="6" fill="#58e2bd" rx="5"/>
+<rect x="149" y="20" width="60" height="66" fill="#3c536f" rx="5"/>
+<text x="179" y="61" text-anchor="middle" fill="#c8d9ef" font-size="23">C</text>
+</g></g>
+<g class="cell" transform="translate(333 79)">
+<rect x="0" y="0" width="294" height="229" fill="#192a41" rx="13"/>
+<text x="147" y="40" text-anchor="middle" fill="#84bbff" font-size="24">Group 2</text>
+<text x="147" y="201" text-anchor="middle" fill="#c8d9ef" font-size="21">B + C</text>
+<g transform="translate(37 65)">
+<rect x="9" y="20" width="60" height="66" fill="#3c536f" rx="5"/>
+<text x="39" y="61" text-anchor="middle" fill="#c8d9ef" font-size="23">A</text>
+<rect x="79" y="20" width="60" height="66" fill="#84bbff" rx="5"/>
+<text x="109" y="61" text-anchor="middle" fill="#0e1728" font-size="23">B</text>
+<rect x="79" y="91" width="60" height="6" fill="#84bbff" rx="5"/>
+<rect x="149" y="20" width="60" height="66" fill="#84bbff" rx="5"/>
+<text x="179" y="61" text-anchor="middle" fill="#0e1728" font-size="23">C</text>
+<rect x="149" y="91" width="60" height="6" fill="#84bbff" rx="5"/>
+</g></g>
+<g class="cell" transform="translate(642 79)">
+<rect x="0" y="0" width="294" height="229" fill="#192a41" rx="13"/>
+<text x="147" y="40" text-anchor="middle" fill="#b7a6ff" font-size="24">Clip B</text>
+<text x="147" y="201" text-anchor="middle" fill="#c8d9ef" font-size="21">Both operations</text>
+<g transform="translate(37 65)">
+<rect x="9" y="20" width="60" height="66" fill="#3c536f" rx="5"/>
+<text x="39" y="61" text-anchor="middle" fill="#c8d9ef" font-size="23">A</text>
+<rect x="9" y="9" width="60" height="6" fill="#58e2bd" rx="5"/>
+<rect x="79" y="20" width="60" height="66" fill="#b7a6ff" rx="5"/>
+<text x="109" y="61" text-anchor="middle" fill="#0e1728" font-size="23">B</text>
+<rect x="79" y="9" width="60" height="6" fill="#58e2bd" rx="5"/>
+<rect x="79" y="91" width="60" height="6" fill="#84bbff" rx="5"/>
+<rect x="149" y="20" width="60" height="66" fill="#3c536f" rx="5"/>
+<text x="179" y="61" text-anchor="middle" fill="#c8d9ef" font-size="23">C</text>
+<rect x="149" y="91" width="60" height="6" fill="#84bbff" rx="5"/>
+</g></g>
+</svg>

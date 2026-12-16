@@ -1,14 +1,14 @@
 ---
 name: premiere-pro-auto-reframe-vertical
-title: "Reframe a landscape edit to vertical and fix tracking jumps"
-description: "Create a 9:16 sequence, preserve existing moves and correct shots where the tracker changes subjects."
+title: "Auto Reframe: Aspect Ratio, Motion Tracking and Offset"
+description: "Generate a reframed sequence and refine its crop with offsets or a manual path."
 app: premiere-pro
 app_name: "Adobe Premiere Pro"
 app_version: "2026"
 category: video
 lang: en
 os: [macos, windows]
-tags: ["Auto Reframe", "9:16", "vertical video", "motion tracking"]
+tags: ["Auto Reframe", "aspect ratio", "reframe offset", "motion tracking"]
 sources:
   - title: "Add Auto Reframe effect to sequences in Premiere | Premiere"
     url: "https://helpx.adobe.com/premiere/desktop/add-video-effects/commonly-used-effects/add-auto-reframe-effect-to-a-sequence.html"
@@ -16,17 +16,20 @@ sources:
     url: "https://helpx.adobe.com/premiere/desktop/add-video-effects/commonly-used-effects/add-auto-reframe-effect-to-a-clip.html"
 ---
 
-# Reframe a landscape edit to vertical and fix tracking jumps
+# Auto Reframe: Aspect Ratio, Motion Tracking and Offset
 
-A 1920 × 1080 interview needs a vertical cut. Keep the original sequence and correct each shot in the generated copy.
+Sequence reframing creates a copy. To track just one clip, search **Effects** (**Shift+7**) for **Auto Reframe** and drag it onto the clip.
 
-1. Select the sequence in **Project**. Choose **Sequence > Auto Reframe Sequence**, name the copy and set **Target Aspect Ratio** to vertical **9:16**.
-2. Set **Motion Tracking > Slower Motion** for a seated subject. For sports use **Faster Motion**. Check the generated resolution separately if delivery requires 1080 × 1920.
+1. Select a sequence in **Project** and choose **Sequence > Auto Reframe Sequence**. Set **Target Aspect Ratio** to a preset or custom ratio. Set **Resolution** for the required pixel dimensions.
 
-![Motion determines keyframe density](./assets/tracking.svg)
+2. **Motion Tracking > Slower Motion** generates fewer keys for slight movement. **Default** follows moderate motion. **Faster Motion** follows abrupt changes with more keys.
+
+![Tracking presets and keyframe density](./assets/tracking.svg)
 
 3. Use **Clip Nesting** for existing motion keyframes or speed changes. If dissolves need handles, inspect those joins after nesting or use the non-nested option for simpler edits.
-4. In the new sequence select the problem shot and press **Shift+5**. Under **Auto Reframe**, animate **Reframe Offset** just before and after a false pan to keep the speaker centered.
-5. For a wholly wrong path enable **Overwrite Generated Path** and rebuild with **Adjust Position**. Reposition titles separately in **Properties** so they clear the vertical edges.
 
-![Bring the face back into the crop](./assets/before-after.png)
+4. Select the reframed clip. In **Effect Controls** (**Shift+5**) expand **Auto Reframe**. Animate **Reframe Offset** around a drift to shift the crop relative to the generated path.
+
+5. Enable **Overwrite Generated Path** to take manual control with **Adjust Position**. Reposition graphics separately in **Properties** when they need different margins.
+
+![Offset within the new aspect ratio](./assets/before-after.png)

@@ -370,42 +370,85 @@
 
 ### [Adobe Premiere Pro](./skills/video/premiere-pro/zh-CN/INDEX.md)
 
-- **[用锚定预设让推近动画始终保持固定帧数](./skills/video/premiere-pro/zh-CN/anchored-effect-presets/SKILL.md)** — 保存十帧推近动画，选择锚定首尾或随新镜头等比伸缩。
-- **[横版自动重构为竖版并修正跟踪跳动](./skills/video/premiere-pro/zh-CN/auto-reframe-vertical/SKILL.md)** — 生成 9:16 序列，保留已有运动，并修复跟踪中途换人的镜头。
-- **[统一字幕轨道样式并分别交付硬字幕与 SRT](./skills/video/premiere-pro/zh-CN/caption-track-styling/SKILL.md)** — 从转录稿分行断句，保存轨道样式，再分别输出画内字幕和可切换的外挂文件。
-- **[用比较视图匹配机位，再用调整图层统一风格](./skills/video/premiere-pro/zh-CN/color-match-adjustment-layer/SKILL.md)** — 用参考帧匹配反打镜头，将全场风格、单镜校正和字幕分层控制。
-- **[用基本声音修复采访底噪并保留辅音](./skills/video/premiere-pro/zh-CN/dialogue-repair/SKILL.md)** — 匹配对白响度，区分电流嗡声和宽频底噪，按录音环境收短混响尾音。
-- **[用子混音和参数均衡器集中处理双人对白](./skills/video/premiere-pro/zh-CN/dialogue-submix-eq/SKILL.md)** — 把两支话筒送入同一总线，用高通与钟形衰减清理浑浊，再用触摸自动化推一句对白。
-- **[把左右分录的采访拆成两条单声道](./skills/video/premiere-pro/zh-CN/dual-mono-interviews/SKILL.md)** — 将左右声道分别映射到独立的单声道剪辑，让两个人声都居中并单独混音。
-- **[用动态链接往返 AE，再渲染替换加速回放](./skills/video/premiere-pro/zh-CN/dynamic-link-render-replace/SKILL.md)** — 将选中图层替换为 AE 合成，渲染回放副本，修改时恢复动态链接。
-- **[在动作中间定格一帧，再接回原镜头](./skills/video/premiere-pro/zh-CN/freeze-frame-hold/SKILL.md)** — 用时间重映射控制镜头内定格时长，区分局部暂停与整段帧保持。
-- **[用 HSL 辅助选肤色并用矢量示波器校偏色](./skills/video/premiere-pro/zh-CN/hsl-skin-tone/SKILL.md)** — 从脸颊取色，清理选区并隔离同色墙面，局部修正肤色偏绿。
-- **[混剪 Log 与 Rec.709 素材并输出 SDR](./skills/video/premiere-pro/zh-CN/log-rec709-color-management/SKILL.md)** — 校正源色彩空间标记，只做一次技术转换，用 Lumetri 示波器检查 Rec.709 输出。
-- **[用强制限幅和响度计把网络混音调到 −14 LUFS](./skills/video/premiere-pro/zh-CN/loudness-meter-limiter/SKILL.md)** — 在限幅器后测完整节目，按综合响度差值调增益，另查实际峰值。
-- **[用亮度波形与 RGB 分量校正采访曝光和白平衡](./skills/video/premiere-pro/zh-CN/lumetri-scope-balance/SKILL.md)** — 按画面位置读波形，对齐灰卡的三个通道，保留 SDR 采访的高光纹理。
-- **[用自定义预设批量排队输出审片版和母版](./skills/video/premiere-pro/zh-CN/media-encoder-batch/SKILL.md)** — 保存审片编码预设，把多条序列送入 Media Encoder，并为每个源追加母版输出。
-- **[替换 MOGRT 占位素材并区分独立标题与源图形](./skills/video/premiere-pro/zh-CN/mogrt-media-replacement/SKILL.md)** — 安装模板，替换公开的媒体占位，并控制标题改字是否同步到其他实例。
-- **[多机位采访同步切换画面并保留主麦](./skills/video/premiere-pro/zh-CN/multicam-interview/SKILL.md)** — 按共同音频同步机位，边播边切，再用滚动编辑修正切换时机，保持对白连续。
-- **[让配乐自动闪避对白并跨过短暂换气](./skills/video/premiere-pro/zh-CN/music-auto-ducking/SKILL.md)** — 用对白生成音乐音量关键帧，手调句间回升，避免背景音乐忽大忽小。
-- **[嵌套多层画中画并整体运镜](./skills/video/premiere-pro/zh-CN/nested-picture-in-picture/SKILL.md)** — 将小窗画面和标签作为整体，复用源序列并给各个外层实例设置不同运动。
-- **[用对象蒙版让移动主体从标题前经过](./skills/video/premiere-pro/zh-CN/object-mask-title-reveal/SKILL.md)** — 用同步副本和跟踪的不透明度蒙版提取前景，使标题被主体自然遮挡。
-- **[用项目管理器整合定剪并保留返修余量](./skills/video/premiere-pro/zh-CN/project-manager-archive/SKILL.md)** — 简化交接副本，平展已定机位，仅转码用到的素材并保留头尾余量。
-- **[用代理剪 4K 素材并重新连接原片](./skills/video/premiere-pro/zh-CN/proxy-reconnect/SKILL.md)** — 批量生成轻量副本，按时间码附加机内代理，再回到全分辨率交付。
-- **[按原卡路径找回多机位同名离线素材](./skills/video/premiere-pro/zh-CN/relink-offline-media/SKILL.md)** — 结合最后路径和起始时间码，分卡重链离线文件，避免同名镜头串接。
-- **[用 Remix 重排配乐，保留 30 秒广告的原曲收尾](./skills/video/premiere-pro/zh-CN/remix-music-duration/SKILL.md)** — 保持原速重组乐句，对比不同接缝，让尾奏落在落版画面上。
-- **[让姓名条底板跟随文字并保护进出动画](./skills/video/premiere-pro/zh-CN/responsive-lower-third/SKILL.md)** — 让矩形跟随姓名宽度，保护首尾各十帧动画，并导出可复用的动态图形模板。
-- **[波纹收紧停顿，再滚动做 J 剪切与 L 剪切](./skills/video/premiere-pro/zh-CN/ripple-roll-split-edits/SKILL.md)** — 用同步锁定联动波纹修剪，再单独移动声音切点，让对白先入或延续。
-- **[用场景编辑检测还原成片切点](./skills/video/premiere-pro/zh-CN/scene-edit-detection/SKILL.md)** — 先用标记排查误检，保留连续混音，再将单条母版拆成可独立调色的镜头。
-- **[用外滑对齐动作节拍，用内滑移动整镜](./skills/video/premiere-pro/zh-CN/slip-slide-beat/SKILL.md)** — 借助四帧预览，分别调整镜头内部取帧和两侧剪辑点。
-- **[按帧率选择慢动作的帧采样或光流补帧](./skills/video/premiere-pro/zh-CN/slow-motion-interpolation/SKILL.md)** — 计算高帧率素材的无补帧慢放速度，渲染对比光流在遮挡处的表现。
-- **[用源剪辑效果一次校正同一机位的所有引用](./skills/video/premiere-pro/zh-CN/source-clip-color/SKILL.md)** — 在源级修复整条素材的白平衡，再在时间轴独立调整个别镜头曝光。
-- **[用时间重映射曲线平滑进出慢动作](./skills/video/premiere-pro/zh-CN/speed-ramp-curves/SKILL.md)** — 拆分速度关键帧并调贝塞尔手柄，让快速动作平滑减速，再加速离开。
-- **[用三点编辑倒推空镜入点，保留对白](./skills/video/premiere-pro/zh-CN/three-point-overwrite/SKILL.md)** — 只把源画面修补到 V2，用序列落点和素材出点倒推空镜位置。
-- **[跟踪移动铭牌并在遮挡处修正局部模糊](./skills/video/premiere-pro/zh-CN/tracked-blur/SKILL.md)** — 把椭圆蒙版分配给高斯模糊，从清晰帧双向跟踪，在遮挡前后纠正漂移。
-- **[从源转录稿挑采访金句并精简停顿](./skills/video/premiere-pro/zh-CN/transcript-rough-cut/SKILL.md)** — 从源转录稿插入原声，在序列转录稿重排段落并波纹删除多余停顿。
-- **[翻译字幕并排布中英双语轨道](./skills/video/premiere-pro/zh-CN/translate-caption-tracks/SKILL.md)** — 沿用原字幕时间翻译新轨，错开双语位置，分语言交付外挂字幕。
-- **[用超级键清理绿幕遮罩并压制边缘溢色](./skills/video/premiere-pro/zh-CN/ultra-key-spill/SKILL.md)** — 查看 Alpha 通道，找回主体细节，再单独处理边缘反绿，避免过度收边。
-- **[用变形稳定器稳住跟拍并保留建筑直线](./skills/video/premiere-pro/zh-CN/warp-stabilizer-tuning/SKILL.md)** — 对比稳定方法，观察边界位移，平衡平滑度、裁切量和透视变形。
+- **[AAF 导出：单声道拆分、音频文件与过渡帧](./skills/video/premiere-pro/zh-CN/aaf-audio-interchange/SKILL.md)** — 配置 AAF 链接或渲染音频，保留无效果副本并设置混音修剪余量。
+- **[Alpha 导出：ProRes 4444、透明度与独立遮罩](./skills/video/premiere-pro/zh-CN/alpha-export/SKILL.md)** — 导出附带透明度的彩色视频，或单独渲染灰度 Alpha 遮罩。
+- **[效果预设：缩放、锚定到入点与锚定到出点](./skills/video/premiere-pro/zh-CN/anchored-effect-presets/SKILL.md)** — 控制预设关键帧在不同时长的目标剪辑上如何伸缩或保持边缘偏移。
+- **[音频交叉淡化：恒定增益、恒定功率与指数淡化](./skills/video/premiere-pro/zh-CN/audio-crossfades/SKILL.md)** — 选择淡化曲线并控制相邻音频剪辑边界的重叠区间。
+- **[音频增益与音量：峰值标准化、剪辑与轨道关键帧](./skills/video/premiere-pro/zh-CN/audio-gain-volume/SKILL.md)** — 设置输入增益，整组或逐剪辑标准化峰值，指定音量变化写入层级。
+- **[自动重构：目标长宽比、运动跟踪与重构偏移](./skills/video/premiere-pro/zh-CN/auto-reframe-vertical/SKILL.md)** — 按新画幅生成序列，用偏移关键帧微调取景或手动重建路径。
+- **[不透明度混合模式：相乘、滤色、叠加与差值](./skills/video/premiere-pro/zh-CN/blend-modes/SKILL.md)** — 根据中性色和通道值判断两层画面的混合结果。
+- **[字幕导出：嵌入流、SCC、MCC 与 SRT](./skills/video/premiere-pro/zh-CN/caption-streams/SKILL.md)** — 根据字幕轨道标准选择兼容的嵌入流和独立字幕文件格式。
+- **[字幕轨道：分段、轨道样式与导出选项](./skills/video/premiere-pro/zh-CN/caption-track-styling/SKILL.md)** — 设置字幕长度与间隙，复用轨道样式，选择烧录字幕或导出 SRT 独立文件。
+- **[标记：剪辑与序列范围、持续时间及提示点类型](./skills/video/premiere-pro/zh-CN/clip-sequence-markers/SKILL.md)** — 设置点标记或范围标记，区分注释、章节、分段与旧版 Flash 提示点。
+- **[Lumetri 颜色匹配：比较视图与调整图层](./skills/video/premiere-pro/zh-CN/color-match-adjustment-layer/SKILL.md)** — 按参考帧匹配单个剪辑，用调整图层限定统一调色的轨道和时间范围。
+- **[颜色模式：片段网格、比较视图与颜色参考标记](./skills/video/premiere-pro/zh-CN/color-mode-comparison/SKILL.md)** — 在 Premiere 27.0 中对比调色前后、不同剪辑或固定的参考帧。
+- **[颜色模式：自定义组与共享操作](./skills/video/premiere-pro/zh-CN/color-mode-groups/SKILL.md)** — 跨不连续剪辑共享颜色操作，复制调色时保留组关系。
+- **[基本声音修复：降噪、去除嗡嗡声、消除齿音与减少混响](./skills/video/premiere-pro/zh-CN/dialogue-repair/SKILL.md)** — 根据噪声频谱、频率和衰减时间选择对话修复控件。
+- **[音轨混合器：子混音路由、参数均衡器与触摸自动化](./skills/video/premiere-pro/zh-CN/dialogue-submix-eq/SKILL.md)** — 让多条音轨共用均衡器，分别自动控制单轨或整组电平。
+- **[音频声道：立体声、双单声道与源声道映射](./skills/video/premiere-pro/zh-CN/dual-mono-interviews/SKILL.md)** — 剪辑前将源声道映射到独立单声道剪辑或一对立体声声道。
+- **[Adobe 动态链接：链接合成、渲染并替换与还原](./skills/video/premiere-pro/zh-CN/dynamic-link-render-replace/SKILL.md)** — 在实时 After Effects 合成与可保留 Alpha 的渲染文件之间切换。
+- **[增强语音：混合量、声源分离与模型选择](./skills/video/premiere-pro/zh-CN/enhance-speech/SKILL.md)** — 混合增强语音与原声，在支持增强音频的版本中独立调节分离后的声音层。
+- **[H.264 与 HEVC 导出：比特率、编码遍数与关键帧间隔](./skills/video/premiere-pro/zh-CN/export-bitrate/SKILL.md)** — 估算文件大小，选择码率控制方式，区分硬件编码与渲染品质选项。
+- **[帧保持：整段定格与时间重映射](./skills/video/premiere-pro/zh-CN/freeze-frame-hold/SKILL.md)** — 为整段剪辑指定保持帧，或在正常播放区间之间插入零速段。
+- **[图形图层遮罩：文本、形状、填充与反转](./skills/video/premiere-pro/zh-CN/graphic-layer-masks/SKILL.md)** — 用可编辑文本或形状作为遮罩，限制同一图形内下方图层的显示范围。
+- **[图形滚动：屏幕外边界、预卷与缓动](./skills/video/premiere-pro/zh-CN/graphic-roll/SKILL.md)** — 通过滚动属性控制垂直行程、静止区间与加减速，无需位置关键帧。
+- **[HDR 输出：Rec.2100 HLG、PQ 与 HEVC 元数据](./skills/video/premiere-pro/zh-CN/hdr-output/SKILL.md)** — 按指定 HDR 传递函数统一序列输出、监看及 10 位 HEVC 编码。
+- **[Lumetri HSL 辅助：选色范围、蒙版优化与局部校正](./skills/video/premiere-pro/zh-CN/hsl-skin-tone/SKILL.md)** — 用 HSL 范围手柄、选区预览和 YUV 矢量示波器隔离并校正颜色。
+- **[图像序列与解释素材：时基和源帧率](./skills/video/premiere-pro/zh-CN/image-sequence-interpretation/SKILL.md)** — 将连续编号的静帧导为视频，指定源帧率控制剪辑时长。
+- **[键盘快捷键：命令搜索、面板范围与预设](./skills/video/premiere-pro/zh-CN/keyboard-shortcut-presets/SKILL.md)** — 查找命令，解决面板焦点导致的快捷键冲突，迁移自定义键位。
+- **[关键帧插值：时间缓动与空间路径](./skills/video/premiere-pro/zh-CN/keyframe-interpolation/SKILL.md)** — 分别控制属性变化速率与运动路径形状。
+- **[提升与提取：标记范围、间隙与波纹移除](./skills/video/premiere-pro/zh-CN/lift-extract/SKILL.md)** — 跨目标轨道移除序列区间，选择保留时间或合拢间隙。
+- **[色彩管理：源色彩空间覆盖、色调映射与 Rec.709 输出](./skills/video/premiere-pro/zh-CN/log-rec709-color-management/SKILL.md)** — 指定 Log 与 SDR 素材的源色彩空间，区分输入转换和序列输出映射。
+- **[响度计与强制限幅：综合响度和实际峰值](./skills/video/premiere-pro/zh-CN/loudness-meter-limiter/SKILL.md)** — 在限幅后测量综合响度，按目标差值调整增益并独立检查实际峰值。
+- **[Lumetri 色轮：明暗范围与亮度滑块](./skills/video/premiere-pro/zh-CN/lumetri-color-wheels/SKILL.md)** — 在阴影、中间调与高光中分别控制偏色方向和亮度。
+- **[Lumetri 色相饱和度曲线：取样与范围控制](./skills/video/premiere-pro/zh-CN/lumetri-hue-curves/SKILL.md)** — 按色相、亮度或饱和度选定范围，用三个取样点调整输出。
+- **[Lumetri LUT：输入转换、创意外观与 .cube 导出](./skills/video/premiere-pro/zh-CN/lumetri-lut-stack/SKILL.md)** — 按处理顺序安放技术与创意 LUT，导出可复用的颜色变换。
+- **[Lumetri RGB 曲线：主曲线对比度与通道平衡](./skills/video/premiere-pro/zh-CN/lumetri-rgb-curves/SKILL.md)** — 读取输入输出电平，绘制 S 曲线并按明暗范围调整单独通道。
+- **[Lumetri 示波器：亮度波形、RGB 分量与 IRE](./skills/video/premiere-pro/zh-CN/lumetri-scope-balance/SKILL.md)** — 通过亮度边界与中性区域的通道对齐情况区分曝光和偏色问题。
+- **[Media Encoder 队列：编码预设与单源多输出](./skills/video/premiere-pro/zh-CN/media-encoder-batch/SKILL.md)** — 批量发送序列，为每个源追加输出格式或替换已有输出行的设置。
+- **[媒体智能：视觉搜索、转录文本与元数据匹配](./skills/video/premiere-pro/zh-CN/media-intelligence-search/SKILL.md)** — 结合已分析的画面、文本或元数据筛选，定位剪辑内部时间区间。
+- **[图形模板：MOGRT 媒体替换与源图形](./skills/video/premiere-pro/zh-CN/mogrt-media-replacement/SKILL.md)** — 编辑模板公开控件，适配替换媒体，区分独立实例与共享源图形。
+- **[变形剪切：面部跟踪、对齐方式与持续时间](./skills/video/premiere-pro/zh-CN/morph-cut/SKILL.md)** — 在面部位置相近的切点两侧控制分析与过渡区间。
+- **[多频段压缩器：分频、压缩比与时间参数](./skills/video/premiere-pro/zh-CN/multiband-compressor/SKILL.md)** — 将音频分成四个频段，在输出增益与限幅前独立处理各频段动态。
+- **[多机位序列：同步方式、音频路由与机位切换](./skills/video/premiere-pro/zh-CN/multicam-interview/SKILL.md)** — 同步源剪辑，设置音频是否跟随机位切换，并在目标序列调整切点。
+- **[多声道混合：直接输出分配与立体声分轨](./skills/video/premiere-pro/zh-CN/multichannel-stems/SKILL.md)** — 将轨道分配至不同立体声对，按需重复路由并在导出时保留声道数。
+- **[基本声音自动闪避：触发条件、淡化与音量关键帧](./skills/video/premiere-pro/zh-CN/music-auto-ducking/SKILL.md)** — 根据音频类型生成音乐或环境声闪避关键帧，手动调整音量包络。
+- **[嵌套序列：源序列联动与实例运动](./skills/video/premiere-pro/zh-CN/nested-picture-in-picture/SKILL.md)** — 将多层剪辑整体变换，区分源序列共享编辑与外层实例动画。
+- **[对象蒙版：选区修正、跟踪与不透明度](./skills/video/premiere-pro/zh-CN/object-mask-title-reveal/SKILL.md)** — 增减对象选区，跟踪轮廓并通过不透明度蒙版合成动态前景。
+- **[堆叠时间轴：双序列停靠与剪辑转移](./skills/video/premiere-pro/zh-CN/pancake-timelines/SKILL.md)** — 上下停靠两条时间轴，选择传递独立剪辑或嵌套序列。
+- **[粘贴属性：效果选择与关键帧时间](./skills/video/premiere-pro/zh-CN/paste-attributes/SKILL.md)** — 将指定固定效果或标准效果复制给多个剪辑，控制关键帧间距。
+- **[预览文件与智能渲染：区间、复用与编码匹配](./skills/video/premiere-pro/zh-CN/preview-smart-render/SKILL.md)** — 按区间渲染回放预览，在导出时复用预览并判断哪些帧可直接复制。
+- **[制作项目：项目锁定、刷新与源引用](./skills/video/premiere-pro/zh-CN/productions-project-locks/SKILL.md)** — 控制多个项目文件的读写权限，定位跨项目引用的源剪辑。
+- **[节目监视器辅助线：标尺、对齐与模板](./skills/video/premiere-pro/zh-CN/program-monitor-guides/SKILL.md)** — 精确定位图形图层，并跨项目复用辅助线布局。
+- **[项目管理器：收集文件、整合转码与手柄](./skills/video/premiere-pro/zh-CN/project-manager-archive/SKILL.md)** — 在完整复制与修剪转码间选择，简化序列结构并保留源素材余量。
+- **[代理：创建、附加与重新连接全分辨率媒体](./skills/video/premiere-pro/zh-CN/proxy-reconnect/SKILL.md)** — 关联原片和代理，区分监视器代理切换与导出媒体来源设置。
+- **[链接媒体：路径搜索、属性匹配与自动重链](./skills/video/premiere-pro/zh-CN/relink-offline-media/SKILL.md)** — 按时间码、卷名和文件夹范围区分重名离线文件。
+- **[Remix 工具：目标持续时间、片段与变体](./skills/video/premiere-pro/zh-CN/remix-music-duration/SKILL.md)** — 按节拍重排音乐，控制接缝密度以及旋律或和声匹配倾向。
+- **[响应式设计：图层固定与开场、结尾动画保护](./skills/video/premiere-pro/zh-CN/responsive-lower-third/SKILL.md)** — 将图层边缘固定到文字或视频帧，改变图形时长时保留首尾动画节奏。
+- **[波纹与滚动编辑：同步锁定、J 剪切与 L 剪切](./skills/video/premiere-pro/zh-CN/ripple-roll-split-edits/SKILL.md)** — 修剪单侧并联动后续素材，或滚动共用边界使声画切点错开。
+- **[场景编辑检测：剪辑标记、切点与子剪辑](./skills/video/premiere-pro/zh-CN/scene-edit-detection/SKILL.md)** — 将检测到的镜头边界输出为审阅标记、时间轴切点或子剪辑素材箱。
+- **[搜索素材箱：元数据条件与动态结果](./skills/video/premiere-pro/zh-CN/search-bins-metadata/SKILL.md)** — 保存项目面板查询，区分动态匹配结果与普通素材箱。
+- **[序列预设：时基、帧尺寸与音频布局](./skills/video/premiere-pro/zh-CN/sequence-presets/SKILL.md)** — 创建可复用序列预设，区分帧率、时间码显示格式与预览编码。
+- **[外滑与内滑：源范围、相邻剪辑修剪与逐帧微调](./skills/video/premiere-pro/zh-CN/slip-slide-beat/SKILL.md)** — 通过四帧预览调整剪辑的源取帧范围或在相邻剪辑间的位置。
+- **[速度与持续时间：帧采样、帧混合与光流](./skills/video/premiere-pro/zh-CN/slow-motion-interpolation/SKILL.md)** — 计算逐帧对应的播放速度，为恒定变速选择时间插值方式。
+- **[源剪辑效果：共享 Lumetri 与实例校正](./skills/video/premiere-pro/zh-CN/source-clip-color/SKILL.md)** — 通过源剪辑、时间轴实例与调整图层控制颜色校正的作用范围。
+- **[源修补与轨道定位：写入路由、导航与匹配帧](./skills/video/premiere-pro/zh-CN/source-patching-track-targeting/SKILL.md)** — 分别设置源分量的写入位置与查找剪辑点、匹配帧所用的轨道。
+- **[时间重映射：拆分速度关键帧与贝塞尔变速曲线](./skills/video/premiere-pro/zh-CN/speed-ramp-curves/SKILL.md)** — 设置分段速度，拉宽过渡区间，用贝塞尔手柄控制加减速。
+- **[子剪辑：源边界与修剪限制](./skills/video/premiere-pro/zh-CN/subclip-boundaries/SKILL.md)** — 创建可复用源区间，控制修剪余量并修改子剪辑的媒体起止时间。
+- **[同步剪辑：波形、时间码与手动同步点](./skills/video/premiere-pro/zh-CN/synchronize-clips/SKILL.md)** — 依据共同音频、时间码、剪辑边界或编号标记对齐不同轨道的录音和画面。
+- **[三点编辑：倒推入点、覆盖与插入](./skills/video/premiere-pro/zh-CN/three-point-overwrite/SKILL.md)** — 在源和序列上设三个入出点，依据时长及包含末帧的计数规则求第四点。
+- **[轨道遮罩键：遮罩 Alpha、遮罩亮度与反向](./skills/video/premiere-pro/zh-CN/track-matte-key/SKILL.md)** — 通过独立轨道的透明度或明暗控制前景可见范围。
+- **[音轨混合器：读取、写入、触摸与保持](./skills/video/premiere-pro/zh-CN/track-mixer-automation/SKILL.md)** — 控制轨道自动化何时开始写入，以及松开推子后如何处理已有曲线。
+- **[效果蒙版跟踪：跟踪方向、扩展与遮挡修正](./skills/video/premiere-pro/zh-CN/tracked-blur/SKILL.md)** — 为效果分配形状蒙版，调整边缘并在跟踪中断处修正路径。
+- **[基于文本的编辑：源选区、序列剪辑与停顿筛选](./skills/video/premiere-pro/zh-CN/transcript-rough-cut/SKILL.md)** — 选取源文稿插入对应素材，通过关联的序列转录稿进行波纹剪辑。
+- **[视频过渡：源帧余量、对齐与默认持续时间](./skills/video/premiere-pro/zh-CN/transition-handles/SKILL.md)** — 按过渡位置计算两侧所需的额外源帧，避免边缘重复帧。
+- **[翻译字幕：语言轨道、位置与 SRT 导出](./skills/video/premiere-pro/zh-CN/translate-caption-tracks/SKILL.md)** — 翻译已有定时字幕轨道，分语言控制位置、样式与外挂文件。
+- **[修剪模式：双画面预览与 J-K-L 动态修剪](./skills/video/premiere-pro/zh-CN/trim-mode-dynamic/SKILL.md)** — 选择修剪侧，穿梭播放到新切点，同时调整多个选定剪辑点。
+- **[超级键：遮罩生成、遮罩清理与溢色抑制](./skills/video/premiere-pro/zh-CN/ultra-key-spill/SKILL.md)** — 采样键色并查看 Alpha 覆盖范围，分别控制遮罩边缘与残留溢色。
+- **[矢量运动：图层变换、锚点与缩放](./skills/video/premiere-pro/zh-CN/vector-motion/SKILL.md)** — 分别调整图形内部图层，或在栅格化前对整个矢量图形设置动画。
+- **[变形稳定器：运动模型、平滑度与自动缩放](./skills/video/premiere-pro/zh-CN/warp-stabilizer-tuning/SKILL.md)** — 选择稳定方法，根据残余运动、裁切量与几何变形调整稳定强度。
+- **[工作区：停靠区域、浮动面板与已保存布局](./skills/video/premiere-pro/zh-CN/workspace-layouts/SKILL.md)** — 排列面板组，保存显示布局，恢复移位或消失的面板。
+- **[序列交换：Final Cut Pro XML 与 CMX 3600 EDL](./skills/video/premiere-pro/zh-CN/xml-edl-interchange/SKILL.md)** — 传递时间轴剪辑决策，保留源标识并依据参考文件核对回套结果。
 
 ## 3D 建模与渲染 (`3d`)
 

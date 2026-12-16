@@ -1,7 +1,7 @@
 ---
 name: premiere-pro-remix-music-duration
-title: "Fit a song to a 30-second spot with Remix"
-description: "Rearrange musical sections without a global speed change and audition alternate joins against the end card."
+title: "Remix Tool: Target Duration, Segments and Variations"
+description: "Rearrange music at beat-aligned joins and control edit density and melodic or harmonic matching."
 app: premiere-pro
 app_name: "Adobe Premiere Pro"
 app_version: "2026"
@@ -16,17 +16,20 @@ sources:
     url: "https://helpx.adobe.com/premiere/desktop/add-audio-effects/apply-audio-effects/remix-in-premiere.html"
 ---
 
-# Fit a song to a 30-second spot with Remix
+# Remix Tool: Target Duration, Segments and Variations
 
-A 78-second cue has a strong opening and a clean ending. Keep both while shortening the middle for a 30-second cut.
+Remix analyzes beats and crossfades compatible sections at the original tempo. It prioritizes the beginning and ending of the clip.
 
-1. Mark the end card with **M**. Place the whole song on its own track and tag it **Music** in **Window > Essential Sound**.
-2. Press and hold **Ripple Edit** in the toolbar and select **Remix Tool** and drag the right edge to the end marker. Let analysis finish. Zigzag marks indicate new joins.
+1. In **Window > Essential Sound** tag the selected clip as **Music**. Enable **Duration > Remix** and enter **Target Duration**.
 
-![Retain the opening and final hit](./assets/arrangement.svg)
+2. Alternatively, hold the **Ripple Edit Tool** in the toolbar and choose **Remix Tool**. Drag a clip edge to shorten or extend the music. Zigzag lines mark generated joins.
 
-3. In **Duration > Remix**, enter **Target Duration 00:00:30:00**. Play from two beats before each zigzag and listen for doubled drum hits or interrupted lyrics.
-4. Lower **Segments** for fewer joins in a simple groove. Raise it if a complex arrangement needs more choices. Try **Variations** to find a cleaner melodic handoff.
-5. The result follows musical beats and can miss by about a second. Align the final hit to the end card, then trim silence or fade the remaining tail to the exact delivery frame.
+![Original and recombined musical sections](./assets/arrangement.svg)
 
-![Tune the music at each zigzag](./assets/joins.svg)
+3. Lower **Segments** for fewer cuts and longer continuous phrases. Raise it to allow more cuts and crossfades in complex arrangements.
+
+4. **Variations** shifts matching toward melody or harmony. Play across each zigzag to catch lyric discontinuities since Remix treats voices as musical material.
+
+5. Beat alignment typically lands within about a second of the target. For a fixed internal sync point, split there with **Cmd+K** (Windows **Ctrl+K**) and remix the sides independently.
+
+![Edit density and alternative joins](./assets/joins.svg)

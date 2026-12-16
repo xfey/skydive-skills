@@ -1,14 +1,14 @@
 ---
 name: premiere-pro-responsive-lower-third
-title: "Pin a lower third to text and protect its animation"
-description: "Pin a rectangle to a name, preserve two ten-frame moves and export a reusable Premiere MOGRT."
+title: "Responsive Design: Layer Pinning and Protected Intro and Outro"
+description: "Pin layer edges to text or frame bounds and preserve animation timing as a graphic changes length."
 app: premiere-pro
 app_name: "Adobe Premiere Pro"
 app_version: "2026"
 category: video
 lang: en
 os: [macos, windows]
-tags: ["responsive design", "Pin To", "lower third", "MOGRT", "Essential Graphics"]
+tags: ["responsive design", "Pin To", "protected regions", "MOGRT", "Essential Graphics"]
 sources:
   - title: "Create responsive graphics in Premiere | Premiere"
     url: "https://helpx.adobe.com/premiere/desktop/add-text-images/insert-images-and-graphics/create-responsive-graphics.html"
@@ -20,17 +20,20 @@ sources:
     url: "https://helpx.adobe.com/premiere/desktop/add-text-images/insert-images-and-graphics/export-graphic-as-a-motion-graphics-template.html"
 ---
 
-# Pin a lower third to text and protect its animation
+# Responsive Design: Layer Pinning and Protected Intro and Outro
 
-Build one graphic that accepts both a short name and a long one. In Premiere 25 and later, graphic editing moved from Essential Graphics to **Properties**.
+Position constraints respond to layout changes. Protected time ranges control which part stretches during trimming.
 
-1. Use **T** to type a name. In the same graphic draw a rectangle and drag its layer below the text in **Properties**. Leave 24 px horizontal and 12 px vertical padding.
-2. Select the rectangle. Under **Responsive Design – Position > Pin To**, choose the name layer and activate all four edges in the diagram. Replace the name to test the margins.
+1. Use **T** to create text. Add a shape in the same graphic and reorder layers in **Window > Properties**. Set the initial padding by sizing the shape around the text.
+
+2. Select the shape and choose **Responsive Design – Position > Pin To**. Pick the text layer or video frame. Pin one edge to follow that side or opposing edges to maintain both margins as the target resizes.
 
 ![Four pinned edges keep the padding](./assets/before-after.png)
 
-3. Select the graphic without an individual layer. In **Effect Controls** (**Shift+5**) animate **Vector Motion > Position** from 80 px left of rest to rest over the first 10 frames. Reverse the move over the final 10.
-4. In **Properties** set **Intro duration** and **Outro duration** to **00:00:00:10** each. Drag the graphic edge from 3 to 6 seconds. Only the middle hold should stretch.
+3. With the graphic selected, press **Shift+5** and animate **Effect Controls > Vector Motion > Position**. Identify the intervals from the head and tail that contain the animation.
+
+4. In **Properties** set **Intro duration** and **Outro duration** to cover those intervals. Drag the graphic edge. The flexible middle equals total duration minus both protected ranges.
+
 5. Select just this Premiere graphic, right-click **Export As Motion Graphics Template** and save the .mogrt. This command is unavailable for imported After Effects templates.
 
 ![Only the middle stretches](./assets/protected.svg)

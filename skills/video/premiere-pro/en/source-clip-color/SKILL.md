@@ -1,7 +1,7 @@
 ---
 name: premiere-pro-source-clip-color
-title: "Correct every use of a camera roll with a source effect"
-description: "Apply a camera-wide white balance fix at source level and keep individual exposure trims local."
+title: "Source Clip Effects: Shared Lumetri and Local Corrections"
+description: "Set the processing scope of a color correction at source, timeline clip or adjustment layer level."
 app: premiere-pro
 app_name: "Adobe Premiere Pro"
 app_version: "2026"
@@ -22,17 +22,20 @@ sources:
     url: "https://premieregal.com/blog/2020/1/28/how-to-color-grade-multi-camera-video-edits-in-adobe-premiere-pro"
 ---
 
-# Correct every use of a camera roll with a source effect
+# Source Clip Effects: Shared Lumetri and Local Corrections
 
-One continuous B-camera take appears in twelve cuts across two sequences. All are cool, but only one is underexposed.
+Source effects apply before timeline clip effects and follow the same Project item across sequences.
 
-1. On a cut from B, target its track and press **F** for **Match Frame**. Identify the original recording in **Project**. For a multicam clip, first open its source sequence and locate the camera recording inside.
+1. Target the video track and press **F** for **Match Frame**. Locate the original in **Project**. For a multicam edit, open its source sequence to reach the underlying camera clip.
+
 2. Press **Shift+7**, search **Lumetri Color** and drag the effect directly onto that Project item. Open **Effect Controls** via **Shift+5** and switch to **Source**.
 
-![Neutralize a cool camera roll](./assets/before-after.png)
+![Source white balance before and after correction](./assets/before-after.png)
 
 3. In **Basic Correction** sample a neutral card and refine **Temperature** and **Tint**. Check another cut from the same take to see the inherited correction.
-4. For the dark excerpt select its timeline instance and add a separate Lumetri effect to that clip. Start **Exposure** at **+0.3**. Toggle this instance to compare the local change.
-5. If lighting changes halfway through the recording, leave only the constant camera bias on **Source**. Correct the later lighting on the affected edits or a trimmed adjustment layer.
+
+4. For a local change select a timeline instance and add a separate Lumetri effect. Adjust **Exposure** there. Bypassing this instance leaves the shared correction active.
+
+5. For a time range spanning several sources, trim an adjustment layer above those clips. Changes on **Source** instead affect every use of that source, including later insertions.
 
 ![Source balance and a local exposure trim](./assets/instances.svg)

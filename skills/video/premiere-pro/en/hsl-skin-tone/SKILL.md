@@ -1,10 +1,10 @@
 ---
 name: premiere-pro-hsl-skin-tone
-title: "Isolate skin with HSL Secondary and read hue on the vectorscope"
-description: "Refine a cheek sample into a clean matte, separate a similar wall and correct a green cast locally."
+title: "Lumetri HSL Secondary: Key Ranges, Matte Refinement and Correction"
+description: "Use HSL range handles, matte previews and the YUV vectorscope to isolate and correct a color."
 app: premiere-pro
 app_name: "Adobe Premiere Pro"
-app_version: "2026"
+app_version: "26.x"
 category: video
 lang: en
 os: [macos, windows]
@@ -20,17 +20,20 @@ sources:
     url: "https://premieregal.com/blog/2024/5/21/pro-tips-for-stunning-color-grading"
 ---
 
-# Isolate skin with HSL Secondary and read hue on the vectorscope
+# Lumetri HSL Secondary: Key Ranges, Matte Refinement and Correction
 
-Balance exposure first. On a face lit by a green reflection, the skin-tone line is a hue reference. Distance from the center indicates saturation.
+Hue, saturation and luma jointly define the key. The vectorscope shows hue by angle and saturation by distance from center.
 
-1. Choose **Add Lumetri Color Effect** from the Lumetri instance menu. Open **HSL Secondary > Key > Set color** and sample a midtone cheek away from lips and shine.
-2. Enable **White/Black**. Use the plus eyedropper on the shadow cheek and forehead. Narrow **H**, then exclude low-saturation walls with **S** and hot highlights with **L**.
+1. In **Window > Lumetri Color > HSL Secondary > Key** sample with **Set color**. Use the + and − eyedroppers to add or subtract samples.
 
-![Cheek sample on the vectorscope](./assets/vectorscope.svg)
+2. Choose **White/Black** to see selected pixels in white. Drag the upper triangles on H, S or L to set limits, the lower triangles to soften transitions, or the center to shift the range.
 
-3. In **Refine** try **Denoise 8** and **Blur 3**. If a wood wall stays white, add a loose feathered mask to this Lumetri instance around the face.
-4. Switch to **Color/Black** and open **Window > Lumetri Scopes**. Right-click and select **Vectorscope YUV**. Note the cheek cluster relative to the line between red and yellow. Disable the key preview.
-5. Under **Correction** nudge **Tint** toward magenta. Toggle this effect off and on and watch the jaw through a head turn. Widen the soft HSL edges if the correction flickers.
+![Hue angle relative to the skin-tone line](./assets/vectorscope.svg)
+
+3. Under **Refine** raise **Denoise** to remove speckles and **Blur** to soften boundaries. Use a mask on this Lumetri instance to exclude unrelated areas with the same color.
+
+4. With **Color/Black** active, right-click in **Window > Lumetri Scopes** and select **Vectorscope YUV**. For skin, compare the cluster angle with the line between red and yellow.
+
+5. Disable the preview and use **Correction** to shift hue or saturation within the key. If the selection flickers in motion, widen its falloff before increasing blur.
 
 ![Local hue correction](./assets/before-after.png)

@@ -1,14 +1,14 @@
 ---
 name: premiere-pro-freeze-frame-hold
-title: "Hold one action frame and resume the same shot"
-description: "Create a variable-length freeze inside Time Remapping and compare it with holding a full cutaway."
+title: "Frame Hold: Fixed Frames and Time Remapping"
+description: "Select a reference frame for an entire clip or insert a zero-speed interval between moving frames."
 app: premiere-pro
 app_name: "Adobe Premiere Pro"
 app_version: "2026"
 category: video
 lang: en
 os: [macos, windows]
-tags: ["freeze frame", "time remapping", "frame hold", "callout"]
+tags: ["frame hold", "time remapping", "freeze frame", "speed"]
 sources:
   - title: "Freeze frames in clips using Time Remapping in Premiere | Premiere"
     url: "https://helpx.adobe.com/premiere/desktop/organize-media/file-organization/freeze-a-frame-for-a-portion-of-a-clip-using-time-remapping.html"
@@ -20,17 +20,20 @@ sources:
     url: "https://premieregal.com/blog/2018/3/28/slow-motion-speed-ramps-and-freeze-frames-premiere-pro-tutorial"
 ---
 
-# Hold one action frame and resume the same shot
+# Frame Hold: Fixed Frames and Time Remapping
 
-Freeze a product reveal for 12 frames to read a label, then continue the turn from the same angle.
+**Frame Hold Options** uses one frame throughout the clip. **Time Remapping** keeps a variable-length hold inside one continuous edit.
 
-1. Expand the picture track. Right-click the clip, choose **Show Clip Keyframes > Time Remapping > Speed** and step to a sharp frame with **← / →**.
+1. Expand the video track and right-click **Show Clip Keyframes > Time Remapping > Speed**. Step with **← / →** to the frame to hold.
+
 2. **Cmd-click** (Windows **Ctrl-click**) the speed line there. Pull the keyframe down to **0%**. Hold **Option+Cmd** (Windows **Alt+Ctrl**) and drag the speed keyframe to the right to create a hold.
 
 ![Zero speed holds one source frame](./assets/hold.svg)
 
-3. Make the **0%** span 12 frames wide. At 24 fps this adds half a second. The speed bands on both sides should remain at **100%**.
-4. Fit the V2 label to the flat span. Step past its end and extend the shot’s Out if the resumed action runs out of room. Keep live sync sound separate.
-5. For a separate still covering the whole clip, mark the desired source In and use **Clip > Video Options > Frame Hold Options > Hold On > In Point**.
+3. Hold duration in seconds equals the width of the **0%** span in frames divided by sequence fps. At 24 fps a 12-frame hold lasts half a second.
 
-![Align the callout to the hold](./assets/label.svg)
+4. Adjust the hold boundary to change duration. Allow room at the clip tail for resumed motion. Linked audio retains its playback speed.
+
+5. To freeze the whole clip, choose **Clip > Video Options > Frame Hold Options**. Enable **Hold On** and choose **In Point**, **Out Point** or a specific source timecode.
+
+![Hold interval and resumed playback](./assets/label.svg)

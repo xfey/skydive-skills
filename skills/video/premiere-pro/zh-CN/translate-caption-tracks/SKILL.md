@@ -1,7 +1,7 @@
 ---
 name: premiere-pro-translate-caption-tracks
-title: "翻译字幕并排布中英双语轨道"
-description: "沿用原字幕时间翻译新轨，错开双语位置，分语言交付外挂字幕。"
+title: "翻译字幕：语言轨道、位置与 SRT 导出"
+description: "翻译已有定时字幕轨道，分语言控制位置、样式与外挂文件。"
 app: premiere-pro
 app_name: "Adobe Premiere Pro"
 app_version: "2026"
@@ -18,17 +18,20 @@ sources:
     url: "https://helpx.adobe.com/cn/premiere/desktop/render-and-export/export-files/export-caption-tracks.html"
 ---
 
-# 翻译字幕并排布中英双语轨道
+# 翻译字幕：语言轨道、位置与 SRT 导出
 
-原文与译文各占一条轨道，便于独立换行、设样式和导出。
+翻译会按原字幕时间新建轨道。每条轨道可独立换行、设置样式。
 
 1. 将已定时的 SRT 从**项目**拖到时间轴对应起点。对照靠后的一句，若偏差逐渐变大，先修正时间再翻译。
+
 2. 打开**窗口 > 文本**，在**字幕**中激活原文轨，点**翻译字幕**，选目标语言后点**翻译**。云端翻译完成后会新增一条轨道。
 
 ![两种语言沿用同一时间点](./assets/languages.svg)
 
-3. 点亮两轨眼睛图标。激活译文轨后在**文本**中修订，合并拆散的人名，长句按语义换行。
+3. 用轨道眼睛图标控制可见性。激活对应轨道后在**文本**编辑。译文长度不同时，可重新换行或拆分字幕。
+
 4. 原文放底部居中。在**属性 > 对齐和变换**将译文抬到最长原文上方。只给译文轨执行**重新定义样式 > 轨道上的所有字幕**。
-5. 分文件交付时按 **Cmd+M**（Windows **Ctrl+M**），在**字幕**里每次选一轨，分别导出 film.en.srt 和 film.zh-CN.srt。
+
+5. 按 **Cmd+M**（Windows **Ctrl+M**），在**字幕**中每次选一条语言轨，选**创建独立字幕文件**并指定 SRT 格式。用语言后缀区分文件。
 
 ![双语字幕分行排布](./assets/before-after.png)

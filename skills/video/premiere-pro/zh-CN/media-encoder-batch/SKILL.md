@@ -1,7 +1,7 @@
 ---
 name: premiere-pro-media-encoder-batch
-title: "用自定义预设批量排队输出审片版和母版"
-description: "保存审片编码预设，把多条序列送入 Media Encoder，并为每个源追加母版输出。"
+title: "Media Encoder 队列：编码预设与单源多输出"
+description: "批量发送序列，为每个源追加输出格式或替换已有输出行的设置。"
 app: premiere-pro
 app_name: "Adobe Premiere Pro"
 app_version: "2026"
@@ -20,17 +20,20 @@ sources:
     url: "https://helpx.adobe.com/cn/media-encoder/desktop/encoding-and-exporting/encode-export-video-audio.html"
 ---
 
-# 用自定义预设批量排队输出审片版和母版
+# Media Encoder 队列：编码预设与单源多输出
 
-三集节目共交付六个文件。队列中每集只占一个源，每个源下放两条输出。
+一个队列源可对应多条输出，每条输出独立设置格式、预设、文件名和启用状态。
 
-1. 选中序列按 **Cmd+M**（Windows **Ctrl+M**）。**格式**选 H.264。1080p25 SDR 审片版可试 **VBR，1 次**、目标 **10 Mbps**、AAC 立体声 **48 kHz**。
-2. 点**预设**旁的**保存预设**，命名 Review-1080p25。回到**项目**选三条序列，执行**文件 > 导出 > 发送到 Adobe Media Encoder**。
+1. 选中序列按 **Cmd+M**（Windows **Ctrl+M**），设置**格式**、画面尺寸、帧率、比特率和音频参数，可将这些设置一起保存为预设。
 
-![可复用的 SDR 审片预设](./assets/review.svg)
+2. 点**预设**旁的**保存预设**。在**项目**多选序列，执行**文件 > 导出 > 发送到 Adobe Media Encoder**。
 
-3. 在 Media Encoder 的**队列**中选现有输出行，应用 Review-1080p25。直接发送可能使用默认预设，逐行查看**格式**与**预设**。
-4. 从**预设浏览器**把 QuickTime Apple ProRes 422 预设拖到每个**源名称**上追加母版。若拖到已有输出行，则会替换该行的编码设置。
-5. 点**输出文件**分别指定 Review/E01.mp4 和 Master/E01.mov 等路径。母版尺寸、帧率与源一致，确认共六条输出启用后点**启动队列**。
+![H.264 预设参数示例](./assets/review.svg)
 
-![每个源输出审片版和母版](./assets/queue.svg)
+3. 在 Media Encoder 的**队列**展开源，选中多条已有输出，应用保存的预设即可一并修改。
+
+4. 从**预设浏览器**将预设拖到**源名称**上追加输出。拖到已有输出行则替换该行设置。
+
+5. 点每行**输出文件**指定不同路径。禁用某行可跳过它并保留设置，点**启动队列**开始编码。
+
+![每个序列对应两行输出](./assets/queue.svg)

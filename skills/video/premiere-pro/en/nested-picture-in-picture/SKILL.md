@@ -1,7 +1,7 @@
 ---
 name: premiere-pro-nested-picture-in-picture
-title: "Nest a layered inset and animate the group as one"
-description: "Keep inset footage and labels aligned while reusing one source sequence with different outer transforms."
+title: "Nested Sequences: Shared Edits and Instance Motion"
+description: "Transform layered clips as one unit while keeping internal edits shared across nested instances."
 app: premiere-pro
 app_name: "Adobe Premiere Pro"
 app_version: "2026"
@@ -18,17 +18,20 @@ sources:
     url: "https://helpx.adobe.com/premiere/desktop/add-text-images/insert-images-and-graphics/animate-layers-using-properties-panel.html"
 ---
 
-# Nest a layered inset and animate the group as one
+# Nested Sequences: Shared Edits and Instance Motion
 
-A demo screen and its labels need to shrink together over a presenter. A later insert uses the same demo full-screen.
+Nesting replaces a timeline selection with a sequence clip. The internal stack remains editable.
 
-1. Place the presenter on V1, demo on V2 and labels on V3. Select just the demo and labels, right-click **Nest**, and name the sequence Demo. Keep presenter audio outside.
-2. Select the nested clip. Press **Shift+5** for **Effect Controls > Motion**. On a 1920 × 1080 sequence set **Scale 40%** and **Position 1480, 260** for a top-right inset.
+1. Select the clips to combine, right-click **Nest** and name the new sequence. Leave any independently mixed audio or background layers outside the selection.
 
-![Labels and footage move as a unit](./assets/nest.svg)
+2. Select the nest and press **Shift+5** for **Effect Controls > Motion**. **Scale** changes the composite size. **Position** locates its anchor point in parent-sequence pixels.
 
-3. Keyframe these values, move ahead 12 frames and set **Scale 100%**, **Position 960, 540**. The internal labels follow the same move.
-4. Drag Demo from **Project** to a later point as a nested sequence for an unanimated full-frame instance. Double-click either nest to edit the shared internal label.
-5. Source changes propagate to both uses. If you lengthen Demo, trim each outer Out to reveal added frames. For different wording, duplicate the source sequence in Project before reusing it.
+![Inner stack and separate background](./assets/nest.svg)
 
-![Scale the nested group over 12 frames](./assets/before-after.png)
+3. Enable a stopwatch and change the value at another frame. The outer animation transforms all internal layers together, preserving their relative positions.
+
+4. Drag the source sequence from **Project** again with nesting enabled. Each use has independent outer effects. Double-click the nest to edit shared contents.
+
+5. If the source grows, extend the outer Out to expose added frames. For independent internal edits, duplicate the sequence in **Project** before inserting it.
+
+![Scaling the composite as one unit](./assets/before-after.png)

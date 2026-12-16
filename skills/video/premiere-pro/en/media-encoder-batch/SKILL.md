@@ -1,7 +1,7 @@
 ---
 name: premiere-pro-media-encoder-batch
-title: "Queue review and master exports with reusable presets"
-description: "Save a review encode, queue several sequences and add a second master output per source in Media Encoder."
+title: "Media Encoder Queue: Presets and Multiple Outputs per Source"
+description: "Batch sequences, append output formats and replace settings on existing queue rows."
 app: premiere-pro
 app_name: "Adobe Premiere Pro"
 app_version: "2026"
@@ -20,17 +20,20 @@ sources:
     url: "https://helpx.adobe.com/media-encoder/desktop/encoding-and-exporting/encode-export-video-audio.html"
 ---
 
-# Queue review and master exports with reusable presets
+# Media Encoder Queue: Presets and Multiple Outputs per Source
 
-Three episodes need six files. Keep each sequence as one queue source with two output rows.
+A queue source can have several outputs. Each output has its own format, preset, filename and enabled state.
 
-1. Press **Cmd+M** (Windows **Ctrl+M**) on a sequence. Set **Format > H.264**. For a 1080p25 SDR review try **VBR, 1 pass**, target **10 Mbps**, AAC stereo **48 kHz**.
-2. Choose **Save Preset** beside **Preset** and name it Review-1080p25. Back in **Project** select the three sequences and choose **File > Export > Send to Adobe Media Encoder**.
+1. Select a sequence and press **Cmd+M** (Windows **Ctrl+M**). Set **Format**, video dimensions, frame rate, bitrate and audio settings. A preset can store these together.
 
-![A reusable SDR review encode](./assets/review.svg)
+2. Choose **Save Preset** beside **Preset**. In **Project** select sequences and choose **File > Export > Send to Adobe Media Encoder**.
 
-3. In the Media Encoder **Queue**, select the existing output rows and apply Review-1080p25. Check **Format** and **Preset**, since direct sends may use the default preset.
-4. From **Preset Browser** drag a QuickTime Apple ProRes 422 preset onto each **source name** to add a master. Dropping it onto an existing output replaces that output’s settings.
-5. Click **Output File** to set paths such as Review/E01.mp4 and Master/E01.mov. Confirm the master matches source dimensions and frame rate, count six enabled rows and click **Start Queue**.
+![Example H.264 preset parameters](./assets/review.svg)
 
-![Each source gets a review and a master](./assets/queue.svg)
+3. In Media Encoder expand the source in **Queue**. Select existing output rows and apply the saved preset to change them together.
+
+4. Drag a preset from **Preset Browser** onto the **source name** to add an output. Drop onto an existing output row to replace its settings.
+
+5. Click **Output File** on each row for a distinct path. Disable rows to skip them without removing their settings, then click **Start Queue**.
+
+![Two output rows per sequence](./assets/queue.svg)

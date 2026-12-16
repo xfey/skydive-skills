@@ -1,7 +1,7 @@
 ---
 name: premiere-pro-ripple-roll-split-edits
-title: "Tighten dialogue with ripple trims and J and L cuts"
-description: "Remove dead time with sync locks, then move only the sound boundary to lead or trail picture."
+title: "Ripple and Rolling Edits: Sync Lock, J-Cuts and L-Cuts"
+description: "Trim one edge with downstream movement or roll a shared boundary to offset sound and picture."
 app: premiere-pro
 app_name: "Adobe Premiere Pro"
 app_version: "2026"
@@ -22,17 +22,20 @@ sources:
     url: "https://www.51zxw.net/List.aspx?cid=1020"
 ---
 
-# Tighten dialogue with ripple trims and J and L cuts
+# Ripple and Rolling Edits: Sync Lock, J-Cuts and L-Cuts
 
-Two linked dialogue shots meet on V1 and A1. First change the running time, then set the handoff between speakers.
+Ripple changes the duration of one clip. A roll trades frames between adjacent clips and preserves their combined duration.
 
-1. Enable **Sync Lock** on tracks that must follow the cut. Keep **Linked Selection** on. Press **B** for **Ripple Edit** and pull the outgoing tail left 10 frames to remove silence.
-2. The second shot moves up 10 frames. For a fixed total duration use **Rolling Edit** (**N**) across the shared cut instead. Both edges change by equal and opposite amounts.
+1. Enable **Sync Lock** on tracks that should follow ripple edits. **Linked Selection** controls selection of linked audio and video. Lock tracks that must stay fixed.
+
+2. Use **Ripple Edit** (**B**) and drag one edge to shift following material by the trim amount. With **Rolling Edit** (**N**), drag the shared edit to extend one side and shorten the other.
 
 ![Same trim, different running time](./assets/ripple-roll.svg)
 
-3. For a **J-cut**, hold **Option** (Windows **Alt**) with **N** active and drag only the A1 cut 6 frames left. The reply starts under the listener’s face.
-4. For an **L-cut**, start from aligned cuts and roll A1 right 8 frames. Let the previous speaker finish over the reaction shot.
+3. For a **J-cut**, hold **Option** (Windows **Alt**) with **N** active and drag only the audio edit left. Incoming audio begins before the picture changes.
+
+4. For an **L-cut**, roll only the audio edit right from an aligned cut. Outgoing audio continues after the picture changes.
+
 5. If a roll stops early, inspect the head of the incoming source for a J-cut or the outgoing tail for an L-cut. The extended side needs unused recorded audio.
 
 ![Dialogue leads or trails the picture](./assets/split.svg)

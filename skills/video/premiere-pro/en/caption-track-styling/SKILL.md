@@ -1,7 +1,7 @@
 ---
 name: premiere-pro-caption-track-styling
-title: "Style a subtitle track and deliver burn-in or SRT"
-description: "Segment a transcript, save a reusable track style and choose a rendered or switchable subtitle output."
+title: "Caption Tracks: Segmentation, Track Styles and Export Options"
+description: "Set caption length and gaps, reuse a track style and choose between burned-in captions and SRT sidecars."
 app: premiere-pro
 app_name: "Adobe Premiere Pro"
 app_version: "2026"
@@ -22,19 +22,24 @@ sources:
     url: "https://helpx.adobe.com/premiere/desktop/render-and-export/export-files/export-caption-tracks.html"
   - title: "New Captioning Workflow in Adobe Premiere Pro 2021 v. 15.0 — Premiere Gal"
     url: "https://premieregal.com/blog/2021/3/12/new-captioning-workflow-in-adobe-premiere-pro-2021-v-150"
+  - title: "Create single word captions in Premiere"
+    url: "https://helpx.adobe.com/premiere/desktop/add-text-images/insert-captions/create-single-word-captions.html"
 ---
 
-# Style a subtitle track and deliver burn-in or SRT
+# Caption Tracks: Segmentation, Track Styles and Export Options
 
-For a locked picture, produce one styled review movie and a clean master with a separate text file.
+The transcript supplies timed words. Caption segments have independent text, timing and appearance after creation.
 
 1. Open **Window > Text** and select **Transcript**. If empty, use the panel menu **Generate static transcript** for the finished sequence, choose the spoken language and **Transcribe**.
-2. Choose **Captions > Create captions from transcript**. Start with **Subtitle default**, two lines and a 2-frame gap. Try 38 characters per line for English or 16 for Chinese. Click **Create captions**.
 
-![Break captions at a clause](./assets/breaks.svg)
+2. Choose **Captions > Create captions from transcript**. Set maximum characters, minimum duration, frame gap and one or two lines. For one cue per word, choose **Captioning Preferences > Layout > Single Word** where available. Click **Create captions**.
 
-3. Split long captions at a clause boundary in the **Text** panel. Drag segment edges on the caption track to align with speech. Keep names together on a line.
+![Two timed segments separated by a frame gap](./assets/breaks.svg)
+
+3. Split or merge segments in **Text > Captions** to change cue boundaries. Drag an edge on the caption track to trim timing. A line break keeps both lines in one cue.
+
 4. Select a caption and open **Properties > Appearance**. For 1080p try white **Fill** and a 3 px dark **Stroke**. Set bottom center in **Align and Transform**, then **Track Style > Create Style > Save to Project**.
-5. Press **Cmd+M** (Windows **Ctrl+M**). In **Captions > Export Options** choose **Burn Captions Into Video** for review. For the clean version choose **Create Sidecar File** and set **File Format** to **.srt**. SRT carries timing and text but cannot reproduce the full style.
 
-![Review and delivery frames](./assets/before-after.png)
+5. Press **Cmd+M** (Windows **Ctrl+M**). In **Captions > Export Options**, **Burn Captions Into Video** renders the style into pixels. **Create Sidecar File > File Format > .srt** carries text and timing with limited styling.
+
+![Sidecar and burned-in output](./assets/before-after.png)

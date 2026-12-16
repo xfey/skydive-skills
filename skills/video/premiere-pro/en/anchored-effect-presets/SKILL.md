@@ -1,7 +1,7 @@
 ---
 name: premiere-pro-anchored-effect-presets
-title: "Save a fixed-length push-in as an anchored preset"
-description: "Save a ten-frame move, anchor it to either edge or scale it proportionally across new shots."
+title: "Effect Presets: Scale, Anchor To In Point and Anchor To Out Point"
+description: "Choose how saved effect keyframes map to a target clip of a different duration."
 app: premiere-pro
 app_name: "Adobe Premiere Pro"
 app_version: "2026"
@@ -18,17 +18,20 @@ sources:
     url: "https://helpx.adobe.com/premiere/desktop/add-text-images/insert-images-and-graphics/animate-layers-using-the-effect-controls-panel.html"
 ---
 
-# Save a fixed-length push-in as an anchored preset
+# Effect Presets: Scale, Anchor To In Point and Anchor To Out Point
 
-An opening push should last ten frames on both a 50-frame and a 100-frame shot. The preset type determines the timing.
+Preset type controls timing. The values and interpolation of the saved effect travel with its keyframes.
 
-1. Apply **Transform** from **Effects** (**Shift+7**) to a 50-frame shot. In **Effect Controls** (**Shift+5**) enable the **Scale** stopwatch at the first frame and set 100%.
-2. Advance ten frames and enter **108%**. Right-click the last keyframe and choose **Temporal Interpolation > Ease In** for a soft landing.
+1. Select a timeline clip and press **Shift+5** for **Effect Controls**. Enable the property stopwatch, move the playhead and change the value to add another keyframe.
 
-![Ten frames to ease into the landing](./assets/push.svg)
+2. Right-click a keyframe for **Temporal Interpolation > Ease In** to decelerate into it. **Cmd-click** (Windows **Ctrl-click**) effect headings to include several effects.
 
-3. Select the **Transform** effect heading and choose **Save Preset** from the panel menu. Name it Push 10f and choose **Anchor To In Point**.
-4. Drag **Effects > Presets > Push 10f** onto the 100-frame clip. The second key stays ten frames after the start. **Scale** would stretch the move to roughly 20 frames.
-5. For an exit variant, build the move at the source clip’s tail and save with **Anchor To Out Point**. A last key four frames before the end retains that offset.
+![Scale property with an eased final key](./assets/push.svg)
 
-![Anchor or stretch a ten-frame move](./assets/anchor.svg)
+3. Choose **Save Preset** from the panel menu and name the preset. Under **Type**, **Scale** multiplies each time offset by target duration ÷ original duration. Doubling duration doubles the spacing.
+
+4. **Anchor To In Point** preserves the first key’s offset from the head. **Anchor To Out Point** preserves the last key’s distance from the tail. Both retain spacing.
+
+5. Open **Effects** with **Shift+7** and drag from **Presets** onto the target. A fixed effect such as **Motion** replaces its existing settings. A standard effect adds an instance.
+
+![Timing modes when duration doubles](./assets/anchor.svg)

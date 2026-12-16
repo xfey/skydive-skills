@@ -1,7 +1,7 @@
 ---
 name: premiere-pro-dialogue-submix-eq
-title: "用子混音和参数均衡器集中处理双人对白"
-description: "把两支话筒送入同一总线，用高通与钟形衰减清理浑浊，再用触摸自动化推一句对白。"
+title: "音轨混合器：子混音路由、参数均衡器与触摸自动化"
+description: "让多条音轨共用均衡器，分别自动控制单轨或整组电平。"
 app: premiere-pro
 app_name: "Adobe Premiere Pro"
 app_version: "2026"
@@ -18,19 +18,24 @@ sources:
     url: "https://helpx.adobe.com/cn/premiere/desktop/add-audio-effects/apply-audio-effects/audio-effects-library.html"
   - title: "Premiere 中音轨混音器自动化模式 | Premiere"
     url: "https://helpx.adobe.com/cn/premiere/desktop/add-audio-effects/apply-audio-effects/audio-track-mixer-automation-modes.html"
+  - title: "在 Adobe Premiere 中将音频效果设置为推子前或推子后"
+    url: "https://helpx.adobe.com/cn/premiere/desktop/add-audio-effects/apply-audio-effects/designate-a-track-effect-as-pre-fade-or-post-fade.html"
 ---
 
-# 用子混音和参数均衡器集中处理双人对白
+# 音轨混合器：子混音路由、参数均衡器与触摸自动化
 
-A1、A2 是同一房间录的对白。A3 是音乐，直接送往总混音。
+子混音在混合轨之前汇总输入。插入效果处理合并后的信号，推子控制整组电平。
 
 1. 选**序列 > 添加轨道**，添加一条立体声音频子混音轨。按 **Shift+6** 打开**音轨混合器**，将子混音命名为 DX。
-2. 将 A1、A2 的**输出**改为 DX。DX 和 A3 都送到**混合**。暂时拉低 DX，两个人声应一起消失，音乐仍在。
 
-![两支话筒共用一组均衡](./assets/bus.svg)
+2. 把参与编组的轨道**输出**设为 DX，再将 DX 送到**混合**。直接送到**混合**的轨道绕过 DX。用发送可保留直接输出并另建并行通路。
 
-3. 点**显示/隐藏效果和发送**。在 DX 第一个效果槽选**滤波器和均衡器 > 参数均衡器**，双击效果名。
-4. 低频轰鸣先试**高通 75 Hz、12 dB/倍频程**。两人都浑浊可试钟形 **250 Hz、−2 dB、Q 1.4**。若只有 A2 闷，就把钟形衰减放在 A2。
-5. 单独一句太轻时将 A1 切到**触摸**，播放时把推子抬高 2 dB。松手回到原曲线，停播后切到**读取**回放。
+![两轨经子混音，一轨直出](./assets/bus.svg)
+
+3. 点**显示/隐藏效果和发送**。在 DX 第一个效果槽选**滤波器和均衡器 > 参数均衡器**，双击效果名。右键插入效果，选**渐变前**可在推子前处理，选**渐变后**则接收推子自动化后的电平。
+
+4. 用 **HP** 的截止频率和斜率削弱低频轰鸣，例如 **75 Hz、12 dB/倍频程**。钟形滤波设中心频率、增益与 **Q**，Q 越高，影响频带越窄。
+
+5. 在单轨或子混音上选**触摸**。播放时移动推子写入电平变化，松手后回到原自动化曲线。**读取**仅回放已有曲线。
 
 ![高通与轻微钟形衰减](./assets/eq.svg)

@@ -1,14 +1,14 @@
 ---
 name: premiere-pro-slip-slide-beat
-title: "用外滑对齐动作节拍，用内滑移动整镜"
-description: "借助四帧预览，分别调整镜头内部取帧和两侧剪辑点。"
+title: "外滑与内滑：源范围、相邻剪辑修剪与逐帧微调"
+description: "通过四帧预览调整剪辑的源取帧范围或在相邻剪辑间的位置。"
 app: premiere-pro
 app_name: "Adobe Premiere Pro"
 app_version: "2026"
 category: video
 lang: zh-CN
 os: [macos, windows]
-tags: ["外滑", "内滑", "卡点", "精修", "余量"]
+tags: ["外滑", "内滑", "四帧预览", "余量"]
 sources:
   - title: "在 Premiere Pro 中执行滑移编辑 | Premiere"
     url: "https://helpx.adobe.com/cn/premiere/desktop/edit-projects/trim-clips/perform-slip-edits.html"
@@ -20,17 +20,20 @@ sources:
     url: "https://www.51zxw.net/List.aspx?cid=1020"
 ---
 
-# 用外滑对齐动作节拍，用内滑移动整镜
+# 外滑与内滑：源范围、相邻剪辑修剪与逐帧微调
 
-连续镜头 A、B、C 下方是一条锁定的音乐轨，中间镜头 B 长 24 帧。
+两种工具均保留所选剪辑的时长。外滑固定时间轴边界，内滑固定源帧范围。
 
-1. 取消选择剪辑，在序列节拍处按 **M** 标记。若 B 中的击掌晚了 3 帧而切点正确，选**外滑工具（Y）**。
-2. 向左拖 B，直到源入出点都增加 3 帧，例如从 100–123 换成 103–126。在**节目监视器**查看 B 新的首尾帧。
+1. 选**外滑工具**（**Y**）水平拖动剪辑，源入点与出点等量偏移，范围受头尾余量限制。
+
+2. 在**节目监视器**对照变化的首尾帧与固定的相邻帧。从 100–123 变到 103–126 时，源取帧范围后移三帧。
 
 ![外滑改变源取帧范围](./assets/slip.svg)
 
-3. 松开后对照标记看击掌帧，A、C 与 B 的切点保持原位。若已滑到源素材末尾，需缩短 B 或换更长的素材。
-4. 若动作和首尾帧都正确，只需让 B 晚些出现，改选**内滑工具（U）**。把 B 向右拖 4 帧，观察 A 的新出点和 C 的新入点。
+3. 按 **Option+Cmd+← / →**（Windows **Alt+Ctrl+← / →**）逐帧外滑选区。加按 **Shift** 每次移动五帧。
+
+4. 选**内滑工具**（**U**），在相邻剪辑间拖动。预览显示前段出点与后段入点的变化，延长的一侧需要源帧余量。
+
 5. 逐帧右移按 **Option+.**（Windows **Alt+.**），左移按 **Option+,**（Windows **Alt+,**）。右移会延长 A、缩短 C。
 
 ![内滑改变两侧镜头时长](./assets/slide.svg)

@@ -1,14 +1,14 @@
 ---
 name: premiere-pro-transcript-rough-cut
-title: "从源转录稿挑采访金句并精简停顿"
-description: "从源转录稿插入原声，在序列转录稿重排段落并波纹删除多余停顿。"
+title: "基于文本的编辑：源选区、序列剪辑与停顿筛选"
+description: "选取源文稿插入对应素材，通过关联的序列转录稿进行波纹剪辑。"
 app: premiere-pro
 app_name: "Adobe Premiere Pro"
 app_version: "2026"
 category: video
 lang: zh-CN
 os: [macos, windows]
-tags: ["基于文本的编辑", "转录稿", "停顿", "采访"]
+tags: ["基于文本的编辑", "转录稿", "停顿", "插入"]
 sources:
   - title: "在 Premiere 中转录单个源文件 | Premiere"
     url: "https://helpx.adobe.com/cn/premiere/desktop/edit-projects/edit-video-using-text-based-editing/transcribe-individual-source-files.html"
@@ -20,17 +20,20 @@ sources:
     url: "https://helpx.adobe.com/cn/premiere/desktop/edit-projects/edit-video-using-text-based-editing/detect-and-delete-pauses-in-transcripts.html"
 ---
 
-# 从源转录稿挑采访金句并精简停顿
+# 基于文本的编辑：源选区、序列剪辑与停顿筛选
 
-从源转录稿找素材，切到序列转录稿再改成片顺序。
+源转录稿选区标记素材范围，编辑动态序列转录稿可移动或删除对应声画。
 
-1. 选**窗口 > 工作区 > 基于文本的编辑**。在**项目**双击采访素材，在**文本**面板点**转录**，选**语言**，双人采访开启**发言者标签**。
-2. 把时间轴播放头放到组接点。回到源素材，在**转录稿**搜索关键词，选中完整句子，点**插入**。继续挑选其他回答。
+1. 选**窗口 > 工作区 > 基于文本的编辑**，双击项目项。在**文本**中点**转录**，选**语言**并按需启用**发言者标签**。
+
+2. 设好序列插入点，在源**转录稿**搜索并选择词句，点**插入**将对应素材写入已修补的轨道。
 
 ![选中文句插入对应素材](./assets/assembly.svg)
 
-3. 点时间轴，让转录稿切到序列。选中一句，按 **Cmd+X**（Windows **Ctrl+X**）剪切，在另一段回答前按 **Cmd+V**（Windows **Ctrl+V**）粘贴。
-4. 点筛选图标选**停顿**。逐个试听长停顿，用**删除**波纹移除单处，强调句之前保留换气。
+3. 点时间轴切到序列转录稿，选中文字按 **Cmd+X**（Windows **Ctrl+X**）剪切，在其他词句边界按 **Cmd+V**（Windows **Ctrl+V**）粘贴。
+
+4. 打开筛选菜单选**停顿**，选中间隙，用**删除**波纹移除。受影响轨道上的相邻片段向前合拢。
+
 5. 若少了半个字，按 **N** 在时间轴滚动修剪切点。错字可双击改文稿。静态转录稿无法驱动这些素材剪辑。
 
 ![波纹删除序列中的停顿](./assets/remove-pause.svg)

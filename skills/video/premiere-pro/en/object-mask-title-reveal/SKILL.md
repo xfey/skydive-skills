@@ -1,7 +1,7 @@
 ---
 name: premiere-pro-object-mask-title-reveal
-title: "Place a title behind a moving subject with Object Mask"
-description: "Stack a synchronized foreground copy over type and isolate the subject with a tracked opacity mask."
+title: "Object Mask: Selection Refinement, Tracking and Opacity"
+description: "Add or subtract object regions, track the selection and composite a moving foreground with an opacity mask."
 app: premiere-pro
 app_name: "Adobe Premiere Pro"
 app_version: "2026"
@@ -20,17 +20,20 @@ sources:
     url: "https://helpx.adobe.com/premiere/desktop/add-video-effects/work-with-masks/track-masks.html"
 ---
 
-# Place a title behind a moving subject with Object Mask
+# Object Mask: Selection Refinement, Tracking and Opacity
 
-The foreground copy supplies only the subject. The original supplies the rest of the picture, with the title between them.
+Assign the mask to **Opacity** to cut out a subject or to an effect to limit only that effect.
 
-1. Keep the original on V1. **Option-drag** (Windows **Alt-drag**) a video-only copy straight up to V3. Align both ends with snapping **S** and add type on V2 with **T**.
+1. For foreground occlusion, **Option-drag** (Windows **Alt-drag**) a video copy from V1 to V3. Toggle snapping with **S** to align source frames. Place the layer to obscure on V2.
+
 2. Select V3 and highlight **Opacity** in **Effect Controls** (**Shift+5**). Choose **Object Mask Tool**. In **Program Monitor** hover over the foreground subject and click its highlighted outline.
 
-![A cutout sits above the type](./assets/occlusion.svg)
+![Opacity mask above a middle layer](./assets/occlusion.svg)
 
-3. Use **+** to include missed parts and **−** to remove background patches. If the mask is unassigned, drag it to **Opacity**. Leave **Inverted** off so the title appears around the subject.
-4. Track forward and backward from the clearest silhouette. Where available try **Sharp** for hard edges or **Smooth** for softer contours. Refine stray edges where they cross letters.
+3. Use **+** to include missed regions and **−** to subtract background. Drag an unassigned mask onto **Opacity**. **Inverted** exchanges the retained and hidden regions.
+
+4. Track forward and backward from a clear silhouette. Correct the selection where contours change. Where available compare **Sharp** for hard edges with **Smooth** for softer contours.
+
 5. Toggle V3 off and on at the crossing. If the whole picture doubles, realign source frames and match scale on V1 and V3. A thin rim alone usually calls for a small mask contraction.
 
-![Occlusion at the title crossing](./assets/before-after.png)
+![Foreground overlap at a mask edge](./assets/before-after.png)

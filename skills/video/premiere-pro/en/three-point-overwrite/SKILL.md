@@ -1,7 +1,7 @@
 ---
 name: premiere-pro-three-point-overwrite
-title: "Backtime a three-point B-roll edit over dialogue"
-description: "Patch picture only to V2 and place a source Out precisely against a sequence cue."
+title: "Three-Point Editing: Backtiming, Overwrite and Insert"
+description: "Set three source and sequence marks to derive the fourth from duration and inclusive frame boundaries."
 app: premiere-pro
 app_name: "Adobe Premiere Pro"
 app_version: "2026"
@@ -22,17 +22,20 @@ sources:
     url: "https://www.51zxw.net/List.aspx?cid=362"
 ---
 
-# Backtime a three-point B-roll edit over dialogue
+# Three-Point Editing: Backtiming, Overwrite and Insert
 
-A two-second cutaway must finish on the last word. At 25 fps the last visible frame is frame 50 of the selection.
+Set both marks in one monitor and a single mark in the other. The paired marks define duration. The single mark fixes the start or finish.
 
-1. Open the cutaway in **Source Monitor**. Mark **I** and **O** around 50 frames. In the timeline drag the leftmost source **V1** patch up to **V2** and turn off source **A1**.
-2. Focus the sequence and clear old marks with **Option+X** (Windows **Ctrl+Shift+X**). Park on the last frame of the word and press **O** only.
+1. In **Source Monitor** mark **I** and **O**. Use the leftmost timeline patches to route components. For video only, drag source **V1** to the destination video track and disable audio patches.
+
+2. Focus the timeline. Clear old marks with **Option+X** (Windows **Ctrl+Shift+X**) and press **O** on the last frame to be replaced.
 
 ![Backtime from an inclusive Out](./assets/backtime.svg)
 
-3. Press **.** for **Overwrite**. Premiere calculates the missing sequence In. An Out at 00:00:09:24 puts the first frame at 00:00:08:00.
+3. Press **.** for **Overwrite**. Sequence In = Out − frame count + 1. At 25 fps, 50 frames ending at 00:00:09:24 start at 00:00:08:00.
+
 4. For a fixed start, clear sequence marks again and set **I** only. Use **,** for **Insert** if the following action should shift later. Check **Sync Lock** on the tracks that must move together.
-5. To reopen that exact cutaway frame, target V2 and press **F**. Track targeting controls **Match Frame**, while the source patches control incoming picture and sound.
+
+5. To fill a marked sequence range, set both sequence marks and only the source In or Out. Clear any fourth mark to avoid a duration conflict.
 
 ![Overwrite or insert at the same cue](./assets/patch.svg)

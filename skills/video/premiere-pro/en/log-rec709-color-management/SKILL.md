@@ -1,10 +1,10 @@
 ---
 name: premiere-pro-log-rec709-color-management
-title: "Normalize mixed Log and Rec.709 footage for SDR"
-description: "Correct source color tags, tone-map once and check the Rec.709 output with Lumetri Scopes."
+title: "Color Management: Source Overrides, Tone Mapping and Rec.709 Output"
+description: "Interpret Log and SDR sources and separate input conversion from sequence output mapping."
 app: premiere-pro
 app_name: "Adobe Premiere Pro"
-app_version: "2026"
+app_version: "26.x"
 category: video
 lang: en
 os: [macos, windows]
@@ -20,17 +20,20 @@ sources:
     url: "https://helpx.adobe.com/premiere/desktop/correct-color/add-color-effects/available-lumetri-scopes.html"
 ---
 
-# Normalize mixed Log and Rec.709 footage for SDR
+# Color Management: Source Overrides, Tone Mapping and Rec.709 Output
 
-A flat S-Log3 take and an in-camera Rec.709 shot should reach the same display space before creative grading.
+Source metadata defines how values enter the working space. The sequence output determines the display and export reference space.
 
 1. Select the Log clip and open **Window > Lumetri Color**. Expand **Settings > Source Clip**. Read **Media Color Space** against the camera report, including both gamut and gamma.
+
 2. For a mistagged non-RAW file use **Override Media Color Space** and select its actual pair, e.g. S-Gamut3.Cine/S-Log3. Leave correctly tagged Rec.709 alone.
 
 ![A single managed conversion](./assets/transform.svg)
 
 3. In **Sequence > Sequence Settings > Color** choose **Wide Gamut (Tone Mapped)** and set **Output Color Space** to **Rec.709**. Leave **Preserve RGB** off on managed clips.
-4. Leave **Input LUT** empty for automatic conversion. If a technical LUT already converts Log to 709, remove it before comparing managed output. A second conversion can crush shadows and clip skies.
-5. Open **Window > Lumetri Scopes** and inspect the Luma waveform. Check a bright textured cloud for a flat ceiling, then adjust **Basic Correction > Highlights** on the affected shot.
+
+4. For automatic conversion leave **Input LUT** empty. A second Log-to-Rec.709 transform can crush shadows and clip highlights. **Preserve RGB** bypasses input conversion for the selected source.
+
+5. Open **Window > Lumetri Scopes** and view the Luma waveform. Flat highlight plateaus can indicate clipping. Compare the source interpretation and tone mapping before adjusting **Basic Correction > Highlights**.
 
 ![Contrast after Log conversion](./assets/before-after.png)

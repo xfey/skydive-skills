@@ -1,7 +1,7 @@
 ---
 name: premiere-pro-dialogue-repair
-title: "Clean interview noise without thinning consonants"
-description: "Match dialogue clips, distinguish hum from broadband noise and reduce room tails selectively."
+title: "Essential Sound Repair: Noise, Hum, Sibilance and Reverb"
+description: "Select dialogue repair controls by noise spectrum, frequency and decay time."
 app: premiere-pro
 app_name: "Adobe Premiere Pro"
 app_version: "2026"
@@ -22,17 +22,20 @@ sources:
     url: "https://premieregal.com/blog/2018/3/17/how-to-remove-audio-noise-adobe-premiere-pro-cc-audition-cc-tutorial"
 ---
 
-# Clean interview noise without thinning consonants
+# Essential Sound Repair: Noise, Hum, Sibilance and Reverb
 
-Use one line containing a quiet gap, a sustained vowel and a sharp S. Each exposes a different repair artifact.
+Steady tones, broadband noise and reflected speech need different processing. Each **Repair** switch can be bypassed independently.
 
 1. Select takes from the same mic and room. In **Window > Essential Sound** tag **Dialogue** and use **Loudness > Auto-Match** to even out takes.
-2. Under **Repair**, try **DeHum** at 50 Hz for mains buzz in China or 60 Hz where appropriate. For low handling thumps try **Reduce Rumble** instead.
+
+2. In **Repair** use **DeHum** at the mains frequency, **50 Hz** or **60 Hz**, for tonal buzz. **Reduce Rumble** attenuates low-frequency handling or wind noise.
 
 ![Identify the sound before repair](./assets/repair.svg)
 
 3. For steady hiss start **Reduce Noise** around **2/10**. Increase while looping the gap, then back off when the vowel starts to sound watery.
+
 4. For a reflective room add **Reduce Reverb** around **1–2/10**. Use **DeEss** only on clips with piercing S sounds. Bypass each repair individually at similar volume.
-5. Split an unusually noisy sentence at breath gaps with **Cmd+K** (Windows **Ctrl+K**) and adjust that section separately. Measure delivery loudness on the final mix.
+
+5. For varying noise, target the affected track and split the section with **Cmd+K** (Windows **Ctrl+K**). Apply stronger settings only to that segment to preserve cleaner audio.
 
 ![Shorten the room tail after speech](./assets/room-tail.svg)

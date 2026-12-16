@@ -1,7 +1,7 @@
 ---
 name: premiere-pro-slow-motion-interpolation
-title: "Choose frame sampling or Optical Flow for slow motion"
-description: "Calculate a native slow-motion rate and render an interpolated version to check for motion artifacts."
+title: "Speed/Duration: Frame Sampling, Frame Blending and Optical Flow"
+description: "Calculate one-to-one frame playback and select a time interpolation method for constant retiming."
 app: premiere-pro
 app_name: "Adobe Premiere Pro"
 app_version: "2026"
@@ -22,17 +22,20 @@ sources:
     url: "https://premieregal.com/blog/2018/3/28/slow-motion-speed-ramps-and-freeze-frames-premiere-pro-tutorial"
 ---
 
-# Choose frame sampling or Optical Flow for slow motion
+# Speed/Duration: Frame Sampling, Frame Blending and Optical Flow
 
-A 60 fps source can play every captured frame once on a 24 fps timeline at **24 ÷ 60 = 40%**.
+To display every source frame once, use speed = sequence fps ÷ interpreted source fps × 100%. At 60 fps in a 24 fps sequence this gives 40%.
 
-1. Select a two-second video-only take on the timeline. Open **Clip > Speed/Duration** with **Cmd+R** (Windows **Ctrl+R**). Leave speed and duration linked and enter **40%** for five seconds.
-2. Choose **Time Interpolation > Frame Sampling**. Enable **Ripple Edit (shift trailing clips)** if the following shots should move three seconds later.
+1. Select a timeline clip and press **Cmd+R** (Windows **Ctrl+R**) for **Clip > Speed/Duration**. With values linked, new duration = old duration ÷ speed factor, so 2 seconds at 40% becomes 5 seconds.
+
+2. Enable **Ripple Edit (shift trailing clips)** to move subsequent edits. **Time Interpolation > Frame Sampling** repeats or skips whole frames.
 
 ![120 recorded frames at two speeds](./assets/duration.svg)
 
-3. For a slower **20%** version, each second of output has only 12 original frames. Try **Optical Flow** to synthesize in-between positions on clean motion.
-4. Bracket the move with **I / O** and choose **Sequence > Render In to Out**. Step through crossing limbs and fence lines with **← / →** after rendering.
-5. If outlines bend, compare **Frame Blending** for mild ghosting or return to **Frame Sampling** for sharp repeated frames. For silent originals interpreted at 24 fps via **Modify > Interpret Footage**, leave clip speed at 100%.
+3. **Frame Blending** mixes adjacent frames and may leave ghost edges. **Optical Flow** estimates motion and synthesizes intermediate frames, with possible warping at occlusions.
+
+4. Mark **I / O** around the retimed region and choose **Sequence > Render In to Out**. Step with **← / →** to compare repeated frames, blends and synthesized edges.
+
+5. **Modify > Interpret Footage** changes the source rate across uses. If already interpreted at sequence fps, 100% clip speed gives one-to-one playback.
 
 ![Four output frames at half speed](./assets/sampling.svg)
