@@ -1,30 +1,26 @@
 ---
-name: app-skill-slug
-title: "Clear, Specific Skill Title"
-description: "One-sentence summary of what this tutorial achieves and the key tools/panels used."
+name: app-feature-slug
+title: "Feature or Technique Name: Core Capability"
+description: "One-sentence summary of the feature's controls, modes, or general workflow mechanics."
 app: app-slug
 app_name: "Full Application Name"
 app_version: "2025+"
 category: image
 lang: en
 os: [macos, windows]
-tags: [tag1, tag2, keyword]
+tags: [feature-name, panel-name, mode-or-technique]
 sources:
-  - title: "Official Docs or Community Reference"
+  - title: "Official Documentation or Reference"
     url: "https://example.com"
 ---
 
-# Clear, Specific Skill Title
+# Feature or Technique Name: Core Capability
 
-Brief 1–2 sentence overview of the technique or workflow and when to use it.
+Brief 1–2 sentence overview of what the feature or technique controls and when to choose it over alternatives.
 
-## Steps
+1. **Access & Setup**: Prefer keyboard shortcut or command search (e.g. `Shift+Cmd+A`, Windows `Shift+Ctrl+A`) plus exact menu/panel path in the same UI language (e.g. `Filter > Camera Raw Filter`).
+2. **Core Controls & Modifier Keys**: Explain the key sliders, handles, options, mode differences, and typical value ranges or formulas directly—without tying the explanation to an arbitrary fictional case study.
 
-1. **Action Name**: Prefer keyboard shortcut or command search (e.g. `Shift + Cmd + A` / Windows `Shift + Ctrl + A`), plus exact menu path in the same UI language (e.g. `Filter > Camera Raw Filter`).
-2. **Parameter / Operation Detail**: Include concrete parameter ranges, curves, layer modes, or tool settings from real tutorials.
+![Descriptive schematic caption](./assets/controls.svg)
 
-![Descriptive alt text](./assets/example-diagram.svg)
-
-## Variations & Tuning (Optional)
-
-Include only variations or parameter adjustments genuinely present in the reference tutorials.
+3. **Key Options / Edge Behavior**: Clarify non-obvious option trade-offs, destructive vs. live/editable behavior, or interaction limits.

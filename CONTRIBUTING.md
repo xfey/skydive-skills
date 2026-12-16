@@ -4,18 +4,25 @@
 
 ## Core Principles
 
-1. **Pure Reference Knowledge (Do Not Overstep)**: Provide concise, practical tutorials, shortcuts, exact menu paths, and parameter references. Do **not** add bloated generic SOPs, artificial preconditions, safety lectures, or subjective verification checklists that are not part of the tutorial itself.
-2. **Focus on Tutorial-Worthy Content**: Skip trivial actions that Skydive already knows (e.g., how to open a file or click Save). Focus on real multi-step workflows, intermediate/advanced techniques, non-obvious tool combinations, and parameter recipes that communities actually write tutorials for. (For niche/specialized apps, essential core workflows are welcome.)
-3. **One-Hop Self-Contained Skills**: No separate glossary lookups. Each language version under an app is completely self-contained and uses the authentic UI labels of that language.
-4. **Shortcuts + Exact Menu Paths**: Prioritize macOS shortcuts (with Windows equivalents where helpful) and built-in command search alongside exact UI menu paths.
-5. **Multilingual Union Sync**: For apps supporting multiple languages (e.g., `en` and `zh-CN`), research tutorials in all target languages, take the **union** of worthwhile topics, map exact official UI terminology, and publish the full union in every language using matching `<skill-slug>` directories.
-6. **Rich, Crisp Visuals**: Include intuitive visual diagrams, parameter/curve schematics, layer-stack illustrations, or before/after previews inside each skill's `./assets/` directory (prefer clean localized SVGs and lightweight compressed PNG/WebP images; avoid broken hotlinks and copyrighted third-party screenshots).
+1. **Atomic High-Level Reference Manual (Not Case-Study Lessons)**:
+   - Frame skills around **specific features, tools, panels, mechanics, or general-purpose workflows**—not fictional mini-projects or arbitrary props (e.g., write *"Radial Repeat: Instance Count, Radius, and Split Handles"*, not *"Construct a 12-Petal Flower Logo"*).
+   - Explain clearly: where the feature lives (macOS/Windows shortcuts, command search, exact menu/panel paths), how core controls/handles/modifier keys work, how key modes or options differ, and typical parameter ranges or formulas.
+   - General-purpose multi-step technique recipes (e.g., *Teal & Orange Color Grading*, *8-bit & 16-bit Frequency Separation*, *Dual-CST Log Node Tree*, *Fairlight Sidechain Ducking to −14 LUFS*) are welcome as long as they stay general and avoid fictional scene/character binding.
+2. **Pure Reference Knowledge (Do Not Overstep)**: Keep every `SKILL.md` concise and directly scannable. Do **not** add bloated generic AI SOPs, artificial preconditions checklists, safety lectures, or subjective verification filler.
+3. **Calibrated Coverage (No Preset Count)**:
+   - For mainstream applications, cover genuinely useful **intermediate and advanced** capabilities users actually look up; skip trivial single-click basics.
+   - For niche/specialized applications, also include **essential core workflows** alongside intermediate and advanced capabilities.
+   - Never aim for an arbitrary skill count—cover every practical capability worth referencing, and stop once additional topics would become trivial or redundant.
+4. **One-Hop Self-Contained Skills**: No separate glossary lookups. Each language version under an app is completely self-contained and uses the authentic official UI labels of that language.
+5. **Shortcuts + Exact Menu Paths**: Prioritize macOS shortcuts (with Windows equivalents in parentheses) and built-in command search alongside exact UI menu paths.
+6. **Multilingual Union Sync**: For apps supporting multiple languages (e.g., `en` and `zh-CN`), research documentation and tutorials in all target languages, take the **union** of worthwhile topics, map authentic official UI terminology, and publish the full union in every language using matching `<skill-slug>` directories.
+7. **Rich, Crisp Visuals**: Include intuitive visual diagrams, control/handle schematics, parameter/curve charts, node/layer stacks, or effect comparisons inside each skill's `./assets/` directory (prefer clean localized SVGs and lightweight compressed PNG/WebP images; avoid broken hotlinks and copyrighted third-party screenshots). Diagrams should illustrate tool mechanics and parameter structure rather than arbitrary story scenes.
 
 ## Directory Layout
 
 ```text
 skills/
-  <category>/               # image, design, video, 3d, audio, office, productivity, data, dev, system
+  <category>/               # image, design, video, 3d, audio, office, productivity, data, system
     <app>/                  # lowercase slug, e.g. photoshop
       app.json              # app metadata (see templates/app.template.json)
       icon.svg              # clean square vector icon for the static site
