@@ -4,6 +4,71 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 
 ## Image Editing (`image`)
 
+### [Affinity Photo 2](./skills/image/affinity-photo/en/INDEX.md)
+
+- **[Adjustment presets and built-in masks](./skills/image/affinity-photo/en/adjustment-masks-presets/SKILL.md)** — Separate reusable adjustment settings from the layer position and mask that control their local effect.
+- **[Apply Image source and destination equations](./skills/image/affinity-photo/en/apply-image-equations/SKILL.md)** — Blend an external image or another layer onto a pixel target with explicit channel arithmetic.
+- **[Astrophotography frame calibration and background removal](./skills/image/affinity-photo/en/astrophotography-stack/SKILL.md)** — Group light and calibration frames by session, reject outliers and subtract a sampled sky gradient.
+- **[Batch Job sizing, formats and applied macros](./skills/image/affinity-photo/en/batch-job/SKILL.md)** — Combine a macro sequence with format-specific dimensions and parallel image processing.
+- **[Blend modes, neutral values and Fill Opacity](./skills/image/affinity-photo/en/blend-modes-fill-opacity/SKILL.md)** — Predict Multiply, Screen and Difference from channel values and adjust the special eight modes with Fill Opacity.
+- **[Blend Ranges and edge coverage](./skills/image/affinity-photo/en/blend-ranges/SKILL.md)** — Control layer visibility using source or underlying tones and control antialiasing separately with Coverage Map.
+- **[Gaussian Blur, Bilateral Blur and Denoise](./skills/image/affinity-photo/en/blur-denoise/SKILL.md)** — Balance sampling radius, tonal tolerance and independent luminance and color noise reduction.
+- **[Brush spacing, flow and pressure ramps](./skills/image/affinity-photo/en/brush-dynamics/SKILL.md)** — Tune nozzle spacing and pressure response while separating stroke overrides from saved brush settings.
+- **[Channel Mixer output weights and swaps](./skills/image/affinity-photo/en/channel-mixer/SKILL.md)** — Remix source components into individual outputs, swap red and blue or drive alpha from color.
+- **[Composite channels, spare channels and alpha](./skills/image/affinity-photo/en/channels-spare-alpha/SKILL.md)** — Store grayscale coverage, combine it with a pixel selection and route the result into an editable mask.
+- **[Clone offsets and cross-document Sources](./skills/image/affinity-photo/en/clone-global-sources/SKILL.md)** — Keep a sample aligned, transform its orientation and reuse a global pixel source across documents.
+- **[Compound masks and live Boolean operations](./skills/image/affinity-photo/en/compound-masks/SKILL.md)** — Combine editable masks with Add, Subtract, Intersect or Xor while retaining each component.
+- **[Crop ratios, Straighten and recoverable borders](./skills/image/affinity-photo/en/crop-straighten/SKILL.md)** — Recompose without resampling, reveal cropped content or explicitly trim pixels to the canvas.
+- **[Curves, Levels and channel endpoints](./skills/image/affinity-photo/en/curves-levels/SKILL.md)** — Set clipping thresholds, remap output limits and place curve nodes directly from sampled pixels.
+- **[Per-Persona shortcuts and tool cycles](./skills/image/affinity-photo/en/custom-shortcuts/SKILL.md)** — Assign commands by Persona, distinguish shared tool keys from conflicts and move shortcut sets between installations.
+- **[Develop lens corrections, tones and detail](./skills/image/affinity-photo/en/develop-lens-detail/SKILL.md)** — Coordinate lens profiles, clipping warnings, tonal recovery and edge refinement before rendering.
+- **[Develop brush and gradient overlays](./skills/image/affinity-photo/en/develop-overlays/SKILL.md)** — Apply local Basic adjustments with editable painted or graduated coverage.
+- **[Displace map sources and offset methods](./skills/image/affinity-photo/en/displace-maps/SKILL.md)** — Load displacement from a file or lower layers and control its scale, direction and tonal limits.
+- **[Resize Document, Resize Canvas and resampling](./skills/image/affinity-photo/en/document-canvas-resize/SKILL.md)** — Separate pixel scaling from print DPI and border changes, then choose a resampling kernel.
+- **[Dodge, Burn, Sponge and neutral-gray Soft Light](./skills/image/affinity-photo/en/dodge-burn-sponge/SKILL.md)** — Paint tonal or saturation changes directly or isolate light and shade on a 50% gray layer.
+- **[Export Persona slices, scales and path components](./skills/image/affinity-photo/en/export-slices/SKILL.md)** — Export layers or visible regions at several scales and keep changed slices synchronized with a folder.
+- **[Focus Merge and aligned source repair](./skills/image/affinity-photo/en/focus-merge-sources/SKILL.md)** — Combine depth slices and replace focus-transition artifacts from a specific aligned exposure.
+- **[Frequency Separation methods and retouch layers](./skills/image/affinity-photo/en/frequency-separation/SKILL.md)** — Split texture from tone using Gaussian, Median or Bilateral filtering and edit each band independently.
+- **[Gradient Map, Split Toning and Recolor](./skills/image/affinity-photo/en/gradient-map-toning/SKILL.md)** — Map brightness to multiple stops, balance two tonal tints or impose one hue across an image.
+- **[Haze Removal and Shadows / Highlights ranges](./skills/image/affinity-photo/en/haze-shadow-recovery/SKILL.md)** — Control atmospheric depth separately from tonal recovery and exposure compensation.
+- **[32-bit HDR Merge and deghosting](./skills/image/affinity-photo/en/hdr-merge-deghost/SKILL.md)** — Align exposure brackets, compare deghosted and original merges and retain a linear HDR output.
+- **[32-bit HDR preview and OpenColorIO transforms](./skills/image/affinity-photo/en/hdr-ocio-preview/SKILL.md)** — Separate display exposure and view transforms from color-space conversions in a floating-point layer stack.
+- **[HSL color wheels and HSV response](./skills/image/affinity-photo/en/hsl-color-wheels/SKILL.md)** — Tune several hue families independently and adjust the falloff between adjacent colors.
+- **[ICC conversion and CMYK soft proofing](./skills/image/affinity-photo/en/icc-soft-proof/SKILL.md)** — Simulate a print profile, identify out-of-gamut colors and keep the proof simulation out of the final file.
+- **[Image layers, pixel layers and off-canvas trimming](./skills/image/affinity-photo/en/image-rasterize-trim/SKILL.md)** — Choose when to convert placed image data into editable pixels and when to discard overflow.
+- **[Inpainting, Healing, Patch and Blemish Removal](./skills/image/affinity-photo/en/inpainting-healing-patch/SKILL.md)** — Choose automatic reconstruction, a sampled brush or a transformed patch according to the source control required.
+- **[Isometric grids and planar selection bounds](./skills/image/affinity-photo/en/isometric-grid-planes/SKILL.md)** — Cycle drawing planes, snap to axes and align transform handles to a chosen plane.
+- **[Clipping and masking drop zones in Layers](./skills/image/affinity-photo/en/layer-drop-zones/SKILL.md)** — Distinguish a child clipped to its parent, a mask controlling the parent and an ordinary reorder.
+- **[Quick FX and multiple layer effect instances](./skills/image/affinity-photo/en/layer-effects-instances/SKILL.md)** — Stack, reorder and independently tune outlines, shadows and overlays on a single layer.
+- **[Layer states and rule-based queries](./skills/image/affinity-photo/en/layer-states-queries/SKILL.md)** — Recall visibility and effects or evaluate layer names, tags, types and lock status on demand.
+- **[Lighting sources, bump maps and Vignette](./skills/image/affinity-photo/en/lighting-vignette/SKILL.md)** — Position independent lights, tune reflected highlights and shape edge exposure with live filters.
+- **[Linked layers and independent attributes](./skills/image/affinity-photo/en/linked-layer-attributes/SKILL.md)** — Share pixel content, transforms or effect parameters selectively across layers.
+- **[Liquify meshes, freeze masks and reconstruction](./skills/image/affinity-photo/en/liquify-mesh/SKILL.md)** — Choose a live or applied deformation, protect fixed regions and reuse a saved mesh.
+- **[Live filter scope, order and masking](./skills/image/affinity-photo/en/live-filter-scope/SKILL.md)** — Restrict a filter to a layer, group or selection and control which earlier effects feed it.
+- **[Perspective planes and 360° live projections](./skills/image/affinity-photo/en/live-projections/SKILL.md)** — Edit a converging surface in a flat view or retouch an equirectangular panorama in projected space.
+- **[Live masks for hue, luminosity and frequency](./skills/image/affinity-photo/en/live-range-masks/SKILL.md)** — Isolate a hue interval, a tonal band or a scale of detail with a mask that responds to image changes.
+- **[Live Stack Group alignment and operators](./skills/image/affinity-photo/en/live-stack-operators/SKILL.md)** — Reject transient objects, average noise or isolate change across an aligned sequence.
+- **[LUT loading, inference and .cube export](./skills/image/affinity-photo/en/lut-adjustment-export/SKILL.md)** — Apply a color transform, infer it from aligned before and after images or export an adjustment stack as a LUT.
+- **[Macro recording and interactive parameters](./skills/image/affinity-photo/en/macro-parameters/SKILL.md)** — Resume a recording, expose selected controls at playback and store reusable macro sets.
+- **[Object Selection and Select Subject in 2.6](./skills/image/affinity-photo/en/object-subject-selection/SKILL.md)** — Choose the local model for a whole subject or a component and control which disconnected parts join the selection.
+- **[Panorama alignment, seam masks and edge fill](./skills/image/affinity-photo/en/panorama-stitch/SKILL.md)** — Correct the source mesh and overlap contributions before cropping or reconstructing transparent borders.
+- **[Five Personas and Studio presets](./skills/image/affinity-photo/en/personas-studio/SKILL.md)** — Switch toolsets and recall panel layouts independently in each Photo 2 Persona.
+- **[Live Perspective and Mesh Warp control points](./skills/image/affinity-photo/en/perspective-mesh-warp/SKILL.md)** — Rectify a plane, project a layer into a quadrilateral or deform only selected mesh patches.
+- **[Procedural Texture channels and Equations coordinates](./skills/image/affinity-photo/en/procedural-texture-equations/SKILL.md)** — Write a live channel expression or remap pixel coordinates with a parameterized distortion.
+- **[PSD Smart Object import and export fidelity](./skills/image/affinity-photo/en/psd-smart-objects/SKILL.md)** — Import supported Smart Objects as embedded documents and choose which PSD properties remain editable.
+- **[Quick Mask, pixel opacity and vector paths](./skills/image/affinity-photo/en/quick-vector-masks/SKILL.md)** — Paint a temporary selection, retain partial coverage in a mask or use an editable vector silhouette.
+- **[Linked and embedded RAW round-trips](./skills/image/affinity-photo/en/raw-output-round-trip/SKILL.md)** — Choose an output on first development and reopen sensor data beneath existing Photo adjustments.
+- **[Refine Edges brushes and output modes](./skills/image/affinity-photo/en/refine-selection/SKILL.md)** — Separate mixed edge pixels, control the transition and choose between a selection, a mask and new-layer outputs.
+- **[Embedded files and linked resource updates](./skills/image/affinity-photo/en/resource-manager/SKILL.md)** — Control placement policy, repair missing links and collect external files with Resource Manager.
+- **[Scope traces, histogram and fixed samplers](./skills/image/affinity-photo/en/scopes-info/SKILL.md)** — Compare lightness by position, channel balance, hue distribution and numerical readings at fixed points.
+- **[Selection Brush and Flood Select boundaries](./skills/image/affinity-photo/en/selection-brush-flood/SKILL.md)** — Control edge snapping, color tolerance and connectivity when building pixel selections.
+- **[Selective Color and tonal Color Balance](./skills/image/affinity-photo/en/selective-color-balance/SKILL.md)** — Target a color family by its component amounts or shift opposing colors within a tonal range.
+- **[Clarity, Unsharp Mask and High Pass sharpening](./skills/image/affinity-photo/en/sharpen-high-pass/SKILL.md)** — Choose local contrast, thresholded edge sharpening or a neutral-gray detail layer.
+- **[Snapshots and alternate futures in History](./skills/image/affinity-photo/en/snapshots-history/SKILL.md)** — Revisit a redo branch, restore a named document state or recover part of it with a brush.
+- **[Symmetry axes and repeating pattern layers](./skills/image/affinity-photo/en/symmetry-patterns/SKILL.md)** — Rotate repeated strokes about a center or transform the source tile of a seamless bitmap repeat.
+- **[Tone Mapping compression and local contrast](./skills/image/affinity-photo/en/tone-mapping/SKILL.md)** — Fit extended values into a display range while controlling midtones, local detail and SDR clipping.
+- **[White Balance sampling and Vibrance](./skills/image/affinity-photo/en/white-balance-vibrance/SKILL.md)** — Neutralize a color cast and distinguish selective saturation gain from a uniform increase.
+
 ### [Adobe Lightroom Classic](./skills/image/lightroom-classic/en/INDEX.md)
 
 - **[Denoise, Raw Details and Super Resolution](./skills/image/lightroom-classic/en/ai-denoise/SKILL.md)** — Detail offers AI noise removal, raw demosaicing refinement and twofold linear enlargement for different source types.

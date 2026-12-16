@@ -4,6 +4,71 @@
 
 ## 图像处理 (`image`)
 
+### [Affinity Photo 2](./skills/image/affinity-photo/zh-CN/INDEX.md)
+
+- **[调整预设与内置蒙版](./skills/image/affinity-photo/zh-CN/adjustment-masks-presets/SKILL.md)** — 分开管理可复用的调整参数、控制范围的图层位置与局部蒙版。
+- **[应用图像的源与目标方程式](./skills/image/affinity-photo/zh-CN/apply-image-equations/SKILL.md)** — 通过通道运算把外部图像或另一图层与目标像素混合。
+- **[天文摄影帧校准与移除背景](./skills/image/affinity-photo/zh-CN/astrophotography-stack/SKILL.md)** — 按拍摄时段组织亮场和校准帧，剔除异常值并减去取样的天空渐变。
+- **[批处理作业的尺寸、格式与应用的宏](./skills/image/affinity-photo/zh-CN/batch-job/SKILL.md)** — 组合宏序列、按格式设置输出尺寸并并行处理多幅图像。
+- **[混合模式、中性值与填充不透明度](./skills/image/affinity-photo/zh-CN/blend-modes-fill-opacity/SKILL.md)** — 从通道值预判正片叠底、屏幕和差异的结果，并用填充不透明度调节八种特殊模式。
+- **[混合范围与边缘覆盖](./skills/image/affinity-photo/zh-CN/blend-ranges/SKILL.md)** — 根据源图层或下方合成结果的明暗控制可见性，用覆盖贴图单独调整消除锯齿效果。
+- **[高斯模糊、双向模糊与去噪](./skills/image/affinity-photo/zh-CN/blur-denoise/SKILL.md)** — 权衡采样半径、色调容差以及独立的照度和颜色降噪。
+- **[画笔间距、流量与压力坡度](./skills/image/affinity-photo/zh-CN/brush-dynamics/SKILL.md)** — 调整喷嘴间距和压力响应，区分临时笔划设置与已存画笔参数。
+- **[通道混合器的输出权重与通道交换](./skills/image/affinity-photo/zh-CN/channel-mixer/SKILL.md)** — 重新分配各输出通道的源分量权重，交换红蓝通道或用颜色控制 Alpha。
+- **[合成通道、备用通道与 Alpha](./skills/image/affinity-photo/zh-CN/channels-spare-alpha/SKILL.md)** — 存储灰阶覆盖信息，与像素选取项组合后转为可编辑蒙版。
+- **[克隆偏移与跨文档源](./skills/image/affinity-photo/zh-CN/clone-global-sources/SKILL.md)** — 保持取样偏移，变换取样方向并跨文档复用全局像素源。
+- **[复合蒙版与实时布尔运算](./skills/image/affinity-photo/zh-CN/compound-masks/SKILL.md)** — 通过添加、扣减、交叉或异或组合蒙版，并保留各个可编辑的组成部分。
+- **[裁切比率、拉直与可恢复边界](./skills/image/affinity-photo/zh-CN/crop-straighten/SKILL.md)** — 在不重新采样的情况下重新构图，显示被裁内容或按画布明确修剪像素。
+- **[曲线、色阶与通道端点](./skills/image/affinity-photo/zh-CN/curves-levels/SKILL.md)** — 设置剪切阈值与输出范围，并从图像采样定位曲线节点。
+- **[按角色自定义快捷键与工具轮换](./skills/image/affinity-photo/zh-CN/custom-shortcuts/SKILL.md)** — 按角色分配命令，区分工具共用键与快捷键冲突，并迁移快捷键配置。
+- **[显影中的镜头校正、色调与细节](./skills/image/affinity-photo/zh-CN/develop-lens-detail/SKILL.md)** — 在渲染前协调镜头配置文件、剪切警告、明暗恢复和边缘优化。
+- **[显影中的画笔覆盖与渐变覆盖](./skills/image/affinity-photo/zh-CN/develop-overlays/SKILL.md)** — 通过可编辑的绘制区域或渐变范围局部应用基本调整。
+- **[置换贴图来源与偏移方法](./skills/image/affinity-photo/zh-CN/displace-maps/SKILL.md)** — 从文件或下方图层载入置换贴图，控制尺寸、方向与作用色调。
+- **[调整文档大小、调整画布大小与重新采样](./skills/image/affinity-photo/zh-CN/document-canvas-resize/SKILL.md)** — 区分像素缩放、打印 DPI 和边界变化，并选择重新采样算法。
+- **[淡化、加深、海绵与中性灰柔光层](./skills/image/affinity-photo/zh-CN/dodge-burn-sponge/SKILL.md)** — 直接涂刷明暗或饱和度变化，或在 50% 灰色图层上独立处理光影。
+- **[导出角色的切片、比例与路径组成](./skills/image/affinity-photo/zh-CN/export-slices/SKILL.md)** — 按多种比例导出图层或可见区域，并将变更的切片同步到文件夹。
+- **[焦点合并与对齐源修补](./skills/image/affinity-photo/zh-CN/focus-merge-sources/SKILL.md)** — 合并不同焦平面，并用指定的对齐原片替换焦点过渡处的伪影。
+- **[频率分离的方法与修版图层](./skills/image/affinity-photo/zh-CN/frequency-separation/SKILL.md)** — 用高斯、中值或双向方法分离纹理与色调，独立编辑两个频段。
+- **[渐变贴图、分离色调与再上色](./skills/image/affinity-photo/zh-CN/gradient-map-toning/SKILL.md)** — 把亮度映射到多个色标，平衡明暗两端的色调，或用一种色相统一图像。
+- **[去雾与阴影/高亮范围](./skills/image/affinity-photo/zh-CN/haze-shadow-recovery/SKILL.md)** — 分别控制去雾深度、明暗细节恢复和曝光补偿。
+- **[32 位 HDR 合并与去除虚影](./skills/image/affinity-photo/zh-CN/hdr-merge-deghost/SKILL.md)** — 对齐包围曝光序列，比较去除虚影前后的合并结果，并保留线性 HDR 输出。
+- **[32 位 HDR 预览与 OpenColorIO 变换](./skills/image/affinity-photo/zh-CN/hdr-ocio-preview/SKILL.md)** — 区分显示曝光、视图变换与浮点图层堆叠中的颜色空间转换。
+- **[HSL 色轮与 HSV 响应](./skills/image/affinity-photo/zh-CN/hsl-color-wheels/SKILL.md)** — 独立调节多个色相范围并控制相邻颜色间的衰减。
+- **[ICC 转换与 CMYK 软打样](./skills/image/affinity-photo/zh-CN/icc-soft-proof/SKILL.md)** — 模拟印刷配置文件、定位超色域颜色，并避免把打样模拟效果写入成品。
+- **[图像图层、像素图层与画布外修剪](./skills/image/affinity-photo/zh-CN/image-rasterize-trim/SKILL.md)** — 决定何时把放置的图像转换为可编辑像素，以及是否舍弃画布外内容。
+- **[图像修复、修复画笔、图像块与瑕疵去除](./skills/image/affinity-photo/zh-CN/inpainting-healing-patch/SKILL.md)** — 根据取样控制需求选择自动重建、手动采样画笔或可变换的图像块。
+- **[等轴测网格与平面选择框](./skills/image/affinity-photo/zh-CN/isometric-grid-planes/SKILL.md)** — 切换绘制平面、吸附到轴线，并使变换手柄与指定平面对齐。
+- **[图层面板中的剪切与蒙版拖放区](./skills/image/affinity-photo/zh-CN/layer-drop-zones/SKILL.md)** — 按拖放位置区分受父项剪切的子图层、控制父项的蒙版和普通排序。
+- **[快速特效与多重图层特效实例](./skills/image/affinity-photo/zh-CN/layer-effects-instances/SKILL.md)** — 在同一图层上叠加、排序并独立调节外形、阴影和覆盖效果。
+- **[图层状态与条件查询](./skills/image/affinity-photo/zh-CN/layer-states-queries/SKILL.md)** — 恢复可见性与特效，或按图层名称、标记、类型和锁定状态动态查询。
+- **[光照光源、凹凸贴图与晕影](./skills/image/affinity-photo/zh-CN/lighting-vignette/SKILL.md)** — 独立定位多个光源，调整反射高光，并用实时滤镜塑造边缘曝光。
+- **[链接图层与独立属性](./skills/image/affinity-photo/zh-CN/linked-layer-attributes/SKILL.md)** — 在图层之间有选择地共享像素内容、变换或特效参数。
+- **[液化网格、冻结蒙版与重建](./skills/image/affinity-photo/zh-CN/liquify-mesh/SKILL.md)** — 选择实时或直接变形，保护固定区域并复用已保存的网格。
+- **[实时滤镜的作用范围、顺序与蒙版](./skills/image/affinity-photo/zh-CN/live-filter-scope/SKILL.md)** — 把滤镜限制到图层、分组或选区，并用堆叠顺序控制输入。
+- **[透视平面与 360° 实时投影](./skills/image/affinity-photo/zh-CN/live-projections/SKILL.md)** — 将会聚平面展开编辑，或在投影视图中修版球面全景。
+- **[色调、光度与频率实时蒙版](./skills/image/affinity-photo/zh-CN/live-range-masks/SKILL.md)** — 用随图像变化而更新的蒙版分离色相区间、明暗范围或特定尺度的细节。
+- **[实时堆叠组的对齐与运算模式](./skills/image/affinity-photo/zh-CN/live-stack-operators/SKILL.md)** — 在对齐的序列中剔除短暂出现的对象、平均噪声或提取变化。
+- **[加载、推断 LUT 与导出 .cube](./skills/image/affinity-photo/zh-CN/lut-adjustment-export/SKILL.md)** — 应用颜色变换，从对应的前后图像推断变换，或将调整堆叠导出为 LUT。
+- **[宏录制与交互式参数](./skills/image/affinity-photo/zh-CN/macro-parameters/SKILL.md)** — 继续录制、公开回放时可调的参数，并保存可复用的宏集合。
+- **[2.6 的对象选择与选择主体](./skills/image/affinity-photo/zh-CN/object-subject-selection/SKILL.md)** — 选择对应的本机模型来选取主体或局部，并控制是否包含被遮挡分隔的部分。
+- **[全景对齐、接缝蒙版与边缘填充](./skills/image/affinity-photo/zh-CN/panorama-stitch/SKILL.md)** — 调整源图像网格和重叠区贡献，再裁切或重建透明边缘。
+- **[五种角色与 Studio 预设](./skills/image/affinity-photo/zh-CN/personas-studio/SKILL.md)** — 在 Photo 2 的不同角色中切换工具集、保存并调用独立的面板布局。
+- **[实时透视与网格环绕控制点](./skills/image/affinity-photo/zh-CN/perspective-mesh-warp/SKILL.md)** — 校正平面，把图层投到四边形中，或只变形指定网格区域。
+- **[过程化纹理的通道与方程式坐标](./skills/image/affinity-photo/zh-CN/procedural-texture-equations/SKILL.md)** — 编写实时通道表达式，或用参数化畸变重新映射像素坐标。
+- **[PSD 智能对象导入与导出精度](./skills/image/affinity-photo/zh-CN/psd-smart-objects/SKILL.md)** — 将支持的智能对象作为嵌入式文档导入，并选择导出 PSD 时保留可编辑性的属性。
+- **[快速蒙版、像素不透明度与矢量路径](./skills/image/affinity-photo/zh-CN/quick-vector-masks/SKILL.md)** — 绘制临时选区，将半透明过渡存入蒙版，或用可编辑矢量轮廓控制显示范围。
+- **[链接与嵌入 RAW 的往返显影](./skills/image/affinity-photo/zh-CN/raw-output-round-trip/SKILL.md)** — 首次显影时确定输出方式，之后在已有 Photo 调整下重新处理原始数据。
+- **[优化边缘的画笔与输出模式](./skills/image/affinity-photo/zh-CN/refine-selection/SKILL.md)** — 分离边界混合像素，控制过渡，并决定输出选取项、蒙版还是新图层。
+- **[嵌入文件与链接资源更新](./skills/image/affinity-photo/zh-CN/resource-manager/SKILL.md)** — 设置放置策略，通过资源管理器修复缺失链接并收集外部文件。
+- **[范围图表、直方图与固定采样器](./skills/image/affinity-photo/zh-CN/scopes-info/SKILL.md)** — 比较各位置的明暗、通道平衡、色相分布与固定点的数值。
+- **[选取画笔与整体选择的边界控制](./skills/image/affinity-photo/zh-CN/selection-brush-flood/SKILL.md)** — 用边缘吸附、颜色容差和邻近关系控制像素选取范围。
+- **[选色与分区色彩平衡](./skills/image/affinity-photo/zh-CN/selective-color-balance/SKILL.md)** — 按色系改变颜色分量，或在指定明暗范围内调整互补色平衡。
+- **[清晰度、钝化蒙版与高通锐化](./skills/image/affinity-photo/zh-CN/sharpen-high-pass/SKILL.md)** — 选择局部对比、带阈值的边缘锐化或中性灰细节图层。
+- **[快照与历史记录中的不同重做分支](./skills/image/affinity-photo/zh-CN/snapshots-history/SKILL.md)** — 切换重做分支、恢复命名的文档状态，或用画笔局部恢复。
+- **[对称轴与重复图案图层](./skills/image/affinity-photo/zh-CN/symmetry-patterns/SKILL.md)** — 绕中心旋转重复笔划，或变换连续重复位图的源图块。
+- **[色调映射的压缩与局部对比度](./skills/image/affinity-photo/zh-CN/tone-mapping/SKILL.md)** — 将扩展明暗值压入显示范围，并控制中间色调、局部细节与 SDR 剪切。
+- **[白平衡取样与自然饱和度](./skills/image/affinity-photo/zh-CN/white-balance-vibrance/SKILL.md)** — 消除偏色，区分对低饱和颜色的增强与统一增加饱和度。
+
 ### [Adobe Lightroom Classic](./skills/image/lightroom-classic/zh-CN/INDEX.md)
 
 - **[降噪、原始细节与超分辨率](./skills/image/lightroom-classic/zh-CN/ai-denoise/SKILL.md)** — 细节面板可按源文件类型选择 AI 降噪、优化 Raw 解码或将宽高分别放大两倍。

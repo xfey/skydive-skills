@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" lang="zh-CN" role="img" aria-labelledby="title" font-family="Inter, Arial, PingFang SC, Noto Sans CJK SC, sans-serif" font-weight="600" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">高斯模糊、双向模糊与去噪 · 输入 · 高斯模糊 · 双向模糊</title>
+<rect x="0" y="0" width="960" height="330" rx="20" fill="#101929" stroke="none" stroke-width="2"/>
+<rect x="28" y="23" width="6" height="31" rx="3" fill="#c29aff" stroke="none" stroke-width="2"/>
+<text x="50" y="48" text-anchor="start" font-size="27" fill="#f0f5ff" data-width="700">高斯模糊、双向模糊与去噪</text>
+<text x="930" y="47" text-anchor="end" font-size="21" fill="#c29aff" data-width="166">Affinity Photo 2</text>
+<path d="M28 75H932" stroke="#425671" stroke-width="1.5" fill="none"/>
+<rect x="28.0" y="94" width="290.7" height="213" rx="12" fill="#1c2b41" stroke="#425671" stroke-width="1.5"/>
+<text x="173.35" y="130" text-anchor="middle" font-size="22" fill="#f0f5ff" data-width="268.7">输入</text>
+<g transform="translate(173.35 203) rotate(0)">
+<rect x="-105" y="-47" width="210" height="94" rx="4" fill="#101929" stroke="none" stroke-width="2"/>
+<path d="M-100 -30h200" stroke="#1c2b41" stroke-width="2" fill="none"/>
+<path d="M-100 0h200" stroke="#1c2b41" stroke-width="2" fill="none"/>
+<path d="M-100 30h200" stroke="#1c2b41" stroke-width="2" fill="none"/>
+<path d="M-98,27 -94,31 -90,29 -86,17 -82,21 -78,28 -74,14 -70,26 -66,13 -62,29 -58,12 -54,29 -50,18 -46,15 -42,15 -38,11 -34,20 -30,16 -26,24 -22,16 -18,26 -14,23 -10,14 -6,23 -2,9 2,-6 6,-10 10,-10 14,-26 18,-31 22,-12 26,-24 30,-24 34,-11 38,-18 42,-18 46,-24 50,-29 54,-31 58,-16 62,-20 66,-29 70,-26 74,-14 78,-22 82,-16 86,-12 90,-12 94,-13 98,-13" stroke="#c29aff" stroke-width="3" fill="none"/>
+</g>
+<text x="173.35" y="287" text-anchor="middle" font-size="20" fill="#c29aff" data-width="266.7">噪声与阶跃</text>
+<rect x="334.7" y="94" width="290.7" height="213" rx="12" fill="#1c2b41" stroke="#425671" stroke-width="1.5"/>
+<text x="480.04999999999995" y="130" text-anchor="middle" font-size="22" fill="#f0f5ff" data-width="268.7">高斯模糊</text>
+<g transform="translate(480.04999999999995 203) rotate(0)">
+<rect x="-105" y="-47" width="210" height="94" rx="4" fill="#101929" stroke="none" stroke-width="2"/>
+<path d="M-100 -30h200" stroke="#1c2b41" stroke-width="2" fill="none"/>
+<path d="M-100 0h200" stroke="#1c2b41" stroke-width="2" fill="none"/>
+<path d="M-100 30h200" stroke="#1c2b41" stroke-width="2" fill="none"/>
+<path d="M-98,21 -94,21 -90,21 -86,21 -82,21 -78,21 -74,21 -70,21 -66,21 -62,20 -58,20 -54,20 -50,20 -46,19 -42,19 -38,18 -34,17 -30,16 -26,15 -22,13 -18,12 -14,9 -10,7 -6,4 -2,1 2,-1 6,-4 10,-7 14,-9 18,-12 22,-13 26,-15 30,-16 34,-17 38,-18 42,-19 46,-19 50,-20 54,-20 58,-20 62,-20 66,-21 70,-21 74,-21 78,-21 82,-21 86,-21 90,-21 94,-21 98,-21" stroke="#5ad8ef" stroke-width="3" fill="none"/>
+</g>
+<text x="480.04999999999995" y="287" text-anchor="middle" font-size="20" fill="#5ad8ef" data-width="266.7">柔和过渡</text>
+<rect x="641.4" y="94" width="290.7" height="213" rx="12" fill="#1c2b41" stroke="#425671" stroke-width="1.5"/>
+<text x="786.75" y="130" text-anchor="middle" font-size="22" fill="#f0f5ff" data-width="268.7">双向模糊</text>
+<g transform="translate(786.75 203) rotate(0)">
+<rect x="-105" y="-47" width="210" height="94" rx="4" fill="#101929" stroke="none" stroke-width="2"/>
+<path d="M-100 -30h200" stroke="#1c2b41" stroke-width="2" fill="none"/>
+<path d="M-100 0h200" stroke="#1c2b41" stroke-width="2" fill="none"/>
+<path d="M-100 30h200" stroke="#1c2b41" stroke-width="2" fill="none"/>
+<path d="M-98,21 -94,21 -90,21 -86,21 -82,21 -78,21 -74,21 -70,21 -66,21 -62,21 -58,21 -54,21 -50,21 -46,21 -42,21 -38,21 -34,21 -30,21 -26,21 -22,21 -18,21 -14,21 -10,20 -6,18 -2,8 2,-8 6,-18 10,-20 14,-21 18,-21 22,-21 26,-21 30,-21 34,-21 38,-21 42,-21 46,-21 50,-21 54,-21 58,-21 62,-21 66,-21 70,-21 74,-21 78,-21 82,-21 86,-21 90,-21 94,-21 98,-21" stroke="#67e4b3" stroke-width="3" fill="none"/>
+</g>
+<text x="786.75" y="287" text-anchor="middle" font-size="20" fill="#67e4b3" data-width="266.7">保留边缘</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Affinity Photo 2">
+  <defs>
+    <linearGradient id="bg" x2=".85" y2="1">
+      <stop stop-color="#372050"/><stop offset="1" stop-color="#160d28"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".2" y2="1">
+      <stop stop-color="#f2b4ff"/><stop offset="1" stop-color="#9153ef"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="26" fill="url(#bg)"/>
+  <g stroke="#241536" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M10 98 56 18H80L34 98Z" fill="url(#glass)"/>
+    <path d="M34 98 59 55 72 77 60 98Z" fill="#9954e9"/>
+    <path d="M59 55 80 18H104L72 77Z" fill="#eaa5fe"/>
+    <path d="M72 77 85 54 111 98H60Z" fill="url(#glass)"/>
+    <path d="M85 54 97 31 117 66 105 88Z" fill="#bb76f6"/>
+  </g>
+</svg>

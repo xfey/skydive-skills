@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" lang="zh-CN" role="img" aria-labelledby="title" font-family="Inter, Arial, PingFang SC, Noto Sans CJK SC, sans-serif" font-weight="600" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">置换贴图来源与偏移方法 · 贴图 · 负值 · 正值</title>
+<rect x="0" y="0" width="960" height="330" rx="20" fill="#101929" stroke="none" stroke-width="2"/>
+<rect x="28" y="23" width="6" height="31" rx="3" fill="#c29aff" stroke="none" stroke-width="2"/>
+<text x="50" y="48" text-anchor="start" font-size="27" fill="#f0f5ff" data-width="700">置换贴图来源与偏移方法</text>
+<text x="930" y="47" text-anchor="end" font-size="21" fill="#c29aff" data-width="166">Affinity Photo 2</text>
+<path d="M28 75H932" stroke="#425671" stroke-width="1.5" fill="none"/>
+<rect x="28.0" y="94" width="290.7" height="213" rx="12" fill="#1c2b41" stroke="#425671" stroke-width="1.5"/>
+<text x="173.35" y="130" text-anchor="middle" font-size="22" fill="#f0f5ff" data-width="268.7">贴图</text>
+<g transform="translate(173.35 203) rotate(0)">
+<rect x="-75" y="-38" width="23" height="76" rx="2" fill="hsl(224,10%,13%)" stroke="none" stroke-width="2"/>
+<rect x="-50" y="-38" width="23" height="76" rx="2" fill="hsl(224,10%,29%)" stroke="none" stroke-width="2"/>
+<rect x="-25" y="-38" width="23" height="76" rx="2" fill="hsl(224,10%,45%)" stroke="none" stroke-width="2"/>
+<rect x="0" y="-38" width="23" height="76" rx="2" fill="hsl(224,10%,61%)" stroke="none" stroke-width="2"/>
+<rect x="25" y="-38" width="23" height="76" rx="2" fill="hsl(224,10%,77%)" stroke="none" stroke-width="2"/>
+<rect x="50" y="-38" width="23" height="76" rx="2" fill="hsl(224,10%,93%)" stroke="none" stroke-width="2"/>
+</g>
+<text x="173.35" y="287" text-anchor="middle" font-size="20" fill="#c29aff" data-width="266.7">强度</text>
+<rect x="334.7" y="94" width="290.7" height="213" rx="12" fill="#1c2b41" stroke="#425671" stroke-width="1.5"/>
+<text x="480.04999999999995" y="130" text-anchor="middle" font-size="22" fill="#f0f5ff" data-width="268.7">负值</text>
+<g transform="translate(480.04999999999995 203) rotate(0)">
+<path d="M-74,-46 -37,-54 0,-61 37,-54 74,-46" stroke="#5ad8ef" stroke-width="2.5" fill="none"/>
+<path d="M-74,-46 -74,-24 -74,-2 -74,20 -74,42" stroke="#5ad8ef" stroke-width="2.5" fill="none"/>
+<path d="M-74,-24 -37,-32 0,-39 37,-32 74,-24" stroke="#425671" stroke-width="2.5" fill="none"/>
+<path d="M-37,-54 -37,-32 -37,-10 -37,12 -37,34" stroke="#425671" stroke-width="2.5" fill="none"/>
+<path d="M-74,-2 -37,-10 0,-17 37,-10 74,-2" stroke="#425671" stroke-width="2.5" fill="none"/>
+<path d="M0,-61 0,-39 0,-17 0,5 0,27" stroke="#425671" stroke-width="2.5" fill="none"/>
+<path d="M-74,20 -37,12 0,5 37,12 74,20" stroke="#425671" stroke-width="2.5" fill="none"/>
+<path d="M37,-54 37,-32 37,-10 37,12 37,34" stroke="#425671" stroke-width="2.5" fill="none"/>
+<path d="M-74,42 -37,34 0,27 37,34 74,42" stroke="#5ad8ef" stroke-width="2.5" fill="none"/>
+<path d="M74,-46 74,-24 74,-2 74,20 74,42" stroke="#5ad8ef" stroke-width="2.5" fill="none"/>
+<circle cx="-74" cy="-46" r="4" fill="#f0f5ff" stroke="none" stroke-width="2"/>
+<circle cx="-74" cy="42" r="4" fill="#f0f5ff" stroke="none" stroke-width="2"/>
+<circle cx="74" cy="-46" r="4" fill="#f0f5ff" stroke="none" stroke-width="2"/>
+<circle cx="74" cy="42" r="4" fill="#f0f5ff" stroke="none" stroke-width="2"/>
+</g>
+<text x="480.04999999999995" y="287" text-anchor="middle" font-size="20" fill="#5ad8ef" data-width="266.7">向上偏移</text>
+<rect x="641.4" y="94" width="290.7" height="213" rx="12" fill="#1c2b41" stroke="#425671" stroke-width="1.5"/>
+<text x="786.75" y="130" text-anchor="middle" font-size="22" fill="#f0f5ff" data-width="268.7">正值</text>
+<g transform="translate(786.75 203) rotate(0)">
+<path d="M-74,-42 -37,-34 0,-27 37,-34 74,-42" stroke="#67e4b3" stroke-width="2.5" fill="none"/>
+<path d="M-74,-42 -74,-20 -74,2 -74,24 -74,46" stroke="#67e4b3" stroke-width="2.5" fill="none"/>
+<path d="M-74,-20 -37,-12 0,-5 37,-12 74,-20" stroke="#425671" stroke-width="2.5" fill="none"/>
+<path d="M-37,-34 -37,-12 -37,10 -37,32 -37,54" stroke="#425671" stroke-width="2.5" fill="none"/>
+<path d="M-74,2 -37,10 0,17 37,10 74,2" stroke="#425671" stroke-width="2.5" fill="none"/>
+<path d="M0,-27 0,-5 0,17 0,39 0,61" stroke="#425671" stroke-width="2.5" fill="none"/>
+<path d="M-74,24 -37,32 0,39 37,32 74,24" stroke="#425671" stroke-width="2.5" fill="none"/>
+<path d="M37,-34 37,-12 37,10 37,32 37,54" stroke="#425671" stroke-width="2.5" fill="none"/>
+<path d="M-74,46 -37,54 0,61 37,54 74,46" stroke="#67e4b3" stroke-width="2.5" fill="none"/>
+<path d="M74,-42 74,-20 74,2 74,24 74,46" stroke="#67e4b3" stroke-width="2.5" fill="none"/>
+<circle cx="-74" cy="-42" r="4" fill="#f0f5ff" stroke="none" stroke-width="2"/>
+<circle cx="-74" cy="46" r="4" fill="#f0f5ff" stroke="none" stroke-width="2"/>
+<circle cx="74" cy="-42" r="4" fill="#f0f5ff" stroke="none" stroke-width="2"/>
+<circle cx="74" cy="46" r="4" fill="#f0f5ff" stroke="none" stroke-width="2"/>
+</g>
+<text x="786.75" y="287" text-anchor="middle" font-size="20" fill="#67e4b3" data-width="266.7">向下偏移</text>
+</svg>

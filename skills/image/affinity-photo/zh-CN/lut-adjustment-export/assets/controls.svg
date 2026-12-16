@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" lang="zh-CN" role="img" aria-labelledby="title" font-family="Inter, Arial, PingFang SC, Noto Sans CJK SC, sans-serif" font-weight="600" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">加载、推断 LUT 与导出 .cube · 调整 · 导出 LUT · 加载 LUT</title>
+<defs>
+<linearGradient id="spectrum"><stop offset="0.000" stop-color="#c29aff"/><stop offset="0.333" stop-color="#5ad8ef"/><stop offset="0.667" stop-color="#67e4b3"/><stop offset="1.000" stop-color="#ffbb78"/></linearGradient>
+</defs>
+<rect x="0" y="0" width="960" height="330" rx="20" fill="#101929" stroke="none" stroke-width="2"/>
+<rect x="28" y="23" width="6" height="31" rx="3" fill="#c29aff" stroke="none" stroke-width="2"/>
+<text x="50" y="48" text-anchor="start" font-size="27" fill="#f0f5ff" data-width="700">加载、推断 LUT 与导出 .cube</text>
+<text x="930" y="47" text-anchor="end" font-size="21" fill="#c29aff" data-width="166">Affinity Photo 2</text>
+<path d="M28 75H932" stroke="#425671" stroke-width="1.5" fill="none"/>
+<rect x="28.0" y="94" width="290.7" height="213" rx="12" fill="#1c2b41" stroke="#425671" stroke-width="1.5"/>
+<text x="173.35" y="130" text-anchor="middle" font-size="22" fill="#f0f5ff" data-width="268.7">调整</text>
+<g transform="translate(173.35 203) rotate(0)">
+<rect x="-105" y="-49" width="210" height="98" rx="6" fill="#101929" stroke="#425671" stroke-width="2"/>
+<path d="M-52 -48v96" stroke="#1c2b41" stroke-width="2" fill="none"/>
+<path d="M0 -48v96" stroke="#1c2b41" stroke-width="2" fill="none"/>
+<path d="M52 -48v96" stroke="#1c2b41" stroke-width="2" fill="none"/>
+<path d="M-104 -24h208" stroke="#1c2b41" stroke-width="2" fill="none"/>
+<path d="M-104 0h208" stroke="#1c2b41" stroke-width="2" fill="none"/>
+<path d="M-104 24h208" stroke="#1c2b41" stroke-width="2" fill="none"/>
+<path d="M-97,42 -44,34 45,-32 97,-42" stroke="#c29aff" stroke-width="4" fill="none"/>
+<circle cx="-97" cy="42" r="5" fill="#f0f5ff" stroke="#c29aff" stroke-width="2"/>
+<circle cx="-44" cy="34" r="5" fill="#f0f5ff" stroke="#c29aff" stroke-width="2"/>
+<circle cx="45" cy="-32" r="5" fill="#f0f5ff" stroke="#c29aff" stroke-width="2"/>
+<circle cx="97" cy="-42" r="5" fill="#f0f5ff" stroke="#c29aff" stroke-width="2"/>
+</g>
+<text x="173.35" y="287" text-anchor="middle" font-size="20" fill="#c29aff" data-width="266.7">颜色变化</text>
+<rect x="334.7" y="94" width="290.7" height="213" rx="12" fill="#1c2b41" stroke="#425671" stroke-width="1.5"/>
+<text x="480.04999999999995" y="130" text-anchor="middle" font-size="22" fill="#f0f5ff" data-width="268.7">导出 LUT</text>
+<g transform="translate(480.04999999999995 203) rotate(0)">
+<rect x="-68" y="-45" width="21" height="21" rx="2" fill="hsl(210,70%,30%)" stroke="none" stroke-width="2"/>
+<rect x="-68" y="-22" width="21" height="21" rx="2" fill="hsl(210,70%,45%)" stroke="none" stroke-width="2"/>
+<rect x="-68" y="1" width="21" height="21" rx="2" fill="hsl(210,70%,60%)" stroke="none" stroke-width="2"/>
+<rect x="-68" y="24" width="21" height="21" rx="2" fill="hsl(210,70%,75%)" stroke="none" stroke-width="2"/>
+<rect x="-45" y="-45" width="21" height="21" rx="2" fill="hsl(234,70%,30%)" stroke="none" stroke-width="2"/>
+<rect x="-45" y="-22" width="21" height="21" rx="2" fill="hsl(234,70%,45%)" stroke="none" stroke-width="2"/>
+<rect x="-45" y="1" width="21" height="21" rx="2" fill="hsl(234,70%,60%)" stroke="none" stroke-width="2"/>
+<rect x="-45" y="24" width="21" height="21" rx="2" fill="hsl(234,70%,75%)" stroke="none" stroke-width="2"/>
+<rect x="-22" y="-45" width="21" height="21" rx="2" fill="hsl(258,70%,30%)" stroke="none" stroke-width="2"/>
+<rect x="-22" y="-22" width="21" height="21" rx="2" fill="hsl(258,70%,45%)" stroke="none" stroke-width="2"/>
+<rect x="-22" y="1" width="21" height="21" rx="2" fill="hsl(258,70%,60%)" stroke="none" stroke-width="2"/>
+<rect x="-22" y="24" width="21" height="21" rx="2" fill="hsl(258,70%,75%)" stroke="none" stroke-width="2"/>
+<rect x="1" y="-45" width="21" height="21" rx="2" fill="hsl(282,70%,30%)" stroke="none" stroke-width="2"/>
+<rect x="1" y="-22" width="21" height="21" rx="2" fill="hsl(282,70%,45%)" stroke="none" stroke-width="2"/>
+<rect x="1" y="1" width="21" height="21" rx="2" fill="hsl(282,70%,60%)" stroke="none" stroke-width="2"/>
+<rect x="1" y="24" width="21" height="21" rx="2" fill="hsl(282,70%,75%)" stroke="none" stroke-width="2"/>
+<rect x="24" y="-45" width="21" height="21" rx="2" fill="hsl(306,70%,30%)" stroke="none" stroke-width="2"/>
+<rect x="24" y="-22" width="21" height="21" rx="2" fill="hsl(306,70%,45%)" stroke="none" stroke-width="2"/>
+<rect x="24" y="1" width="21" height="21" rx="2" fill="hsl(306,70%,60%)" stroke="none" stroke-width="2"/>
+<rect x="24" y="24" width="21" height="21" rx="2" fill="hsl(306,70%,75%)" stroke="none" stroke-width="2"/>
+<rect x="47" y="-45" width="21" height="21" rx="2" fill="hsl(330,70%,30%)" stroke="none" stroke-width="2"/>
+<rect x="47" y="-22" width="21" height="21" rx="2" fill="hsl(330,70%,45%)" stroke="none" stroke-width="2"/>
+<rect x="47" y="1" width="21" height="21" rx="2" fill="hsl(330,70%,60%)" stroke="none" stroke-width="2"/>
+<rect x="47" y="24" width="21" height="21" rx="2" fill="hsl(330,70%,75%)" stroke="none" stroke-width="2"/>
+</g>
+<text x="480.04999999999995" y="287" text-anchor="middle" font-size="20" fill="#5ad8ef" data-width="266.7">.cube</text>
+<circle cx="326.7" cy="202" r="16" fill="#101929" stroke="#425671" stroke-width="2"/>
+<path d="M322.7 195l7 7 -7 7" stroke="#f0f5ff" stroke-width="3" fill="none"/>
+<rect x="641.4" y="94" width="290.7" height="213" rx="12" fill="#1c2b41" stroke="#425671" stroke-width="1.5"/>
+<text x="786.75" y="130" text-anchor="middle" font-size="22" fill="#f0f5ff" data-width="268.7">加载 LUT</text>
+<g transform="translate(786.75 203) rotate(0)">
+<rect x="-72" y="-44" width="144" height="75" rx="7" fill="#101929" stroke="#67e4b3" stroke-width="3"/>
+<rect x="-61" y="-34" width="122" height="55" rx="2" fill="url(#spectrum)" stroke="none" stroke-width="2"/>
+<path d="M0 32v12M-27 45h54" stroke="#67e4b3" stroke-width="5" fill="none"/>
+</g>
+<text x="786.75" y="287" text-anchor="middle" font-size="20" fill="#67e4b3" data-width="266.7">目标图像</text>
+<circle cx="633.4" cy="202" r="16" fill="#101929" stroke="#425671" stroke-width="2"/>
+<path d="M629.4 195l7 7 -7 7" stroke="#f0f5ff" stroke-width="3" fill="none"/>
+</svg>

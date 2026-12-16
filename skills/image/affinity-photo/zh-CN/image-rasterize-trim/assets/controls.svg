@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" lang="zh-CN" role="img" aria-labelledby="title" font-family="Inter, Arial, PingFang SC, Noto Sans CJK SC, sans-serif" font-weight="600" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">图像图层、像素图层与画布外修剪 · 图像 · 栅格化 · 栅格化和修剪</title>
+<rect x="0" y="0" width="960" height="330" rx="20" fill="#101929" stroke="none" stroke-width="2"/>
+<rect x="28" y="23" width="6" height="31" rx="3" fill="#c29aff" stroke="none" stroke-width="2"/>
+<text x="50" y="48" text-anchor="start" font-size="27" fill="#f0f5ff" data-width="700">图像图层、像素图层与画布外修剪</text>
+<text x="930" y="47" text-anchor="end" font-size="21" fill="#c29aff" data-width="166">Affinity Photo 2</text>
+<path d="M28 75H932" stroke="#425671" stroke-width="1.5" fill="none"/>
+<rect x="28.0" y="94" width="290.7" height="213" rx="12" fill="#1c2b41" stroke="#425671" stroke-width="1.5"/>
+<text x="173.35" y="130" text-anchor="middle" font-size="22" fill="#f0f5ff" data-width="268.7">图像</text>
+<g transform="translate(173.35 203) rotate(0)">
+<rect x="-96" y="-54" width="192" height="108" rx="3" fill="#425671" stroke="none" stroke-width="2"/>
+<path d="M-84 -51v102" stroke="#101929" stroke-width="3" fill="none"/>
+<path d="M82 -51v102" stroke="#101929" stroke-width="3" fill="none"/>
+<path d="M-90 42l23 -25M67 19l23 23" stroke="#c29aff" stroke-width="3" fill="none"/>
+<rect x="-66" y="-38" width="132" height="76" rx="1" fill="#324967" stroke="none" stroke-width="2"/>
+<path d="M-65 37l47.5 -48.6 31.7 31.9 21.1 -15.2 30.4 31.9Z" stroke="#c29aff" stroke-width="1" fill="#c29aff"/>
+<circle cx="29" cy="-17" r="8" fill="#ffbb78" stroke="none" stroke-width="2"/>
+<rect x="-66" y="-38" width="132" height="76" rx="1" fill="none" stroke="#f0f5ff" stroke-width="2"/>
+<rect x="-70" y="-42" width="8" height="8" rx="1" fill="#f0f5ff" stroke="none" stroke-width="2"/>
+<rect x="-70" y="34" width="8" height="8" rx="1" fill="#f0f5ff" stroke="none" stroke-width="2"/>
+<rect x="62" y="-42" width="8" height="8" rx="1" fill="#f0f5ff" stroke="none" stroke-width="2"/>
+<rect x="62" y="34" width="8" height="8" rx="1" fill="#f0f5ff" stroke="none" stroke-width="2"/>
+</g>
+<text x="173.35" y="287" text-anchor="middle" font-size="20" fill="#c29aff" data-width="266.7">原始数据</text>
+<rect x="334.7" y="94" width="290.7" height="213" rx="12" fill="#1c2b41" stroke="#425671" stroke-width="1.5"/>
+<text x="480.04999999999995" y="130" text-anchor="middle" font-size="22" fill="#f0f5ff" data-width="268.7">栅格化</text>
+<g transform="translate(480.04999999999995 203) rotate(0)">
+<rect x="-96" y="-54" width="192" height="108" rx="3" fill="#425671" stroke="none" stroke-width="2"/>
+<path d="M-84 -51v102" stroke="#b6c9df" stroke-width="3" fill="none"/>
+<path d="M82 -51v102" stroke="#b6c9df" stroke-width="3" fill="none"/>
+<path d="M-90 42l23 -25M67 19l23 23" stroke="#5ad8ef" stroke-width="3" fill="none"/>
+<rect x="-66" y="-38" width="132" height="76" rx="1" fill="#324967" stroke="none" stroke-width="2"/>
+<path d="M-65 37l47.5 -48.6 31.7 31.9 21.1 -15.2 30.4 31.9Z" stroke="#5ad8ef" stroke-width="1" fill="#5ad8ef"/>
+<circle cx="29" cy="-17" r="8" fill="#ffbb78" stroke="none" stroke-width="2"/>
+<rect x="-66" y="-38" width="132" height="76" rx="1" fill="none" stroke="#f0f5ff" stroke-width="2"/>
+<rect x="-70" y="-42" width="8" height="8" rx="1" fill="#f0f5ff" stroke="none" stroke-width="2"/>
+<rect x="-70" y="34" width="8" height="8" rx="1" fill="#f0f5ff" stroke="none" stroke-width="2"/>
+<rect x="62" y="-42" width="8" height="8" rx="1" fill="#f0f5ff" stroke="none" stroke-width="2"/>
+<rect x="62" y="34" width="8" height="8" rx="1" fill="#f0f5ff" stroke="none" stroke-width="2"/>
+</g>
+<text x="480.04999999999995" y="287" text-anchor="middle" font-size="20" fill="#5ad8ef" data-width="266.7">保留越界部分</text>
+<rect x="641.4" y="94" width="290.7" height="213" rx="12" fill="#1c2b41" stroke="#425671" stroke-width="1.5"/>
+<text x="786.75" y="130" text-anchor="middle" font-size="22" fill="#f0f5ff" data-width="268.7">栅格化和修剪</text>
+<g transform="translate(786.75 203) rotate(0)">
+<rect x="-66" y="-38" width="132" height="76" rx="1" fill="#324967" stroke="none" stroke-width="2"/>
+<path d="M-65 37l47.5 -48.6 31.7 31.9 21.1 -15.2 30.4 31.9Z" stroke="#67e4b3" stroke-width="1" fill="#67e4b3"/>
+<circle cx="29" cy="-17" r="8" fill="#ffbb78" stroke="none" stroke-width="2"/>
+<rect x="-66" y="-38" width="132" height="76" rx="1" fill="none" stroke="#f0f5ff" stroke-width="2"/>
+<rect x="-70" y="-42" width="8" height="8" rx="1" fill="#f0f5ff" stroke="none" stroke-width="2"/>
+<rect x="-70" y="34" width="8" height="8" rx="1" fill="#f0f5ff" stroke="none" stroke-width="2"/>
+<rect x="62" y="-42" width="8" height="8" rx="1" fill="#f0f5ff" stroke="none" stroke-width="2"/>
+<rect x="62" y="34" width="8" height="8" rx="1" fill="#f0f5ff" stroke="none" stroke-width="2"/>
+</g>
+<text x="786.75" y="287" text-anchor="middle" font-size="20" fill="#67e4b3" data-width="266.7">仅保留画布内</text>
+</svg>
