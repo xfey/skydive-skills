@@ -870,6 +870,71 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 - **[View Layer exclusion, holdouts and indirect visibility](./skills/3d/blender/en/view-layer-holdout/SKILL.md)** — Separate collection visibility per layer and choose between removal, alpha cutouts and indirect contributions.
 - **[Volume Scatter density, phase direction and absorption](./skills/3d/blender/en/volume-scatter/SKILL.md)** — Bound a participating medium and tune optical thickness and forward scattering independently.
 
+### [Autodesk Fusion](./skills/3d/fusion/en/INDEX.md)
+
+- **[Physical materials, appearance overrides and decals](./skills/3d/fusion/en/appearance-material/SKILL.md)** — Set physical properties, override the finish on selected faces and position an image across tangent faces.
+- **[Fusion archives, STEP, IGES and sketch DXF](./skills/3d/fusion/en/cad-export/SKILL.md)** — Preserve design history, exchange boundary geometry or export a planar cutting profile.
+- **[2D Adaptive Roughing and 2D Contour](./skills/3d/fusion/en/cam-2d-milling/SKILL.md)** — Control radial engagement, depth layers, stock allowance and the side of a finishing contour.
+- **[3D Adaptive Roughing and Parallel finishing](./skills/3d/fusion/en/cam-3d-milling/SKILL.md)** — Contain volumetric roughing, target residual stock and control finishing cusp height.
+- **[Drill selection, bottom depth and peck cycles](./skills/3d/fusion/en/cam-drilling/SKILL.md)** — Group matching holes, set full-diameter breakthrough and choose chip-breaking or retracting cycles.
+- **[NC programs, post selection and operation order](./skills/3d/fusion/en/cam-post-process/SKILL.md)** — Group generated toolpaths, choose controller-specific output and preserve operation dependencies.
+- **[Milling setup, stock and WCS origin](./skills/3d/fusion/en/cam-setup-wcs/SKILL.md)** — Define the work coordinate system, distinguish model and stock datums and locate fixtures.
+- **[Toolpath simulation, stock comparison and collisions](./skills/3d/fusion/en/cam-simulate/SKILL.md)** — Compare simulated stock with the model and inspect verification issues at their timeline positions.
+- **[Tool Library geometry, holders and cutting data](./skills/3d/fusion/en/cam-tool-library/SKILL.md)** — Separate cutter dimensions from assembly reach and store multiple feed and speed presets.
+- **[Canvas calibration and SVG or DXF insertion](./skills/3d/fusion/en/canvas-svg-dxf/SKILL.md)** — Scale an image from a known distance or bring vector paths and DXF layers into sketches.
+- **[Combine targets, tool bodies and Keep Tools](./skills/3d/fusion/en/combine-bodies/SKILL.md)** — Set the Boolean result and retain reusable cutters independently.
+- **[Active components, bodies and independent copies](./skills/3d/fusion/en/component-ownership/SKILL.md)** — Control where sketches and bodies live and whether copied occurrences share edits.
+- **[Configuration rows, suppression and material themes](./skills/3d/fusion/en/configuration-table/SKILL.md)** — Vary selected dimensions, model features and display properties in one configured design.
+- **[Construction planes, axes and intersection points](./skills/3d/fusion/en/construction-geometry/SKILL.md)** — Build associative references from faces, paths and points for sketches, splits or rotation axes.
+- **[Contact sets, interference volume and section analysis](./skills/3d/fusion/en/contact-interference/SKILL.md)** — Limit motion at contact, detect solid overlap and inspect a temporary cutaway.
+- **[Drawing center marks, dimensions and tolerances](./skills/3d/fusion/en/drawing-dimensions/SKILL.md)** — Locate circular features, place associative dimensions and present allowable variation.
+- **[Parts list levels, balloons and sheet export](./skills/3d/fusion/en/drawing-parts-list/SKILL.md)** — Connect a drawing BOM to an assembly view and publish selected sheets as PDF or a DWG drawing.
+- **[Base, projected, section and detail drawing views](./skills/3d/fusion/en/drawing-views/SKILL.md)** — Place parent and derived views, define a cutting line and enlarge a bounded detail.
+- **[Emboss and Deboss on curved faces](./skills/3d/fusion/en/emboss/SKILL.md)** — Wrap sketch regions onto a face and control alignment, normal direction and relief depth.
+- **[Extrude start, extent, taper and operation](./skills/3d/fusion/en/extrude/SKILL.md)** — Locate the start independently of the profile and control how the extruded volume meets existing bodies.
+- **[Fillet radius laws, full rounds and chamfers](./skills/3d/fusion/en/fillet-chamfer/SKILL.md)** — Specify rolling radius, chord width or bevel distances along selected edges.
+- **[Edit Form extrusion and T-Spline display modes](./skills/3d/fusion/en/form-edit/SKILL.md)** — Manipulate a control cage, add faces with a modifier drag and inspect the smoothed result.
+- **[T-Spline bridges, welds, creases and B-Rep conversion](./skills/3d/fusion/en/form-topology/SKILL.md)** — Connect open boundaries, control sharpness and resolve intersecting edges before conversion.
+- **[Ground To Parent, Pin and Rigid Group](./skills/3d/fusion/en/ground-rigid-group/SKILL.md)** — Anchor a component in design coordinates or preserve relative positions inside a moving assembly.
+- **[Hole seats, clearance and modeled threads](./skills/3d/fusion/en/hole-thread/SKILL.md)** — Separate hole placement and seat geometry from tap type, thread length and representation.
+- **[Joint limits, rest positions and motion ratios](./skills/3d/fusion/en/joint-limits-links/SKILL.md)** — Bound independent degrees of freedom and couple angles or linear travel with Motion Link.
+- **[Joint origin snaps, orientation and offsets](./skills/3d/fusion/en/joint-origins/SKILL.md)** — Place reusable local joint frames from geometry and control their handed orientation.
+- **[Joint and As-Built Joint degrees of freedom](./skills/3d/fusion/en/joint-types/SKILL.md)** — Align components or preserve their placement, then select one of seven motion types.
+- **[External components, Derive and Break Link](./skills/3d/fusion/en/linked-components/SKILL.md)** — Reference a whole design or selected design objects and control where updates stop.
+- **[Loft section order, rails and end continuity](./skills/3d/fusion/en/loft-continuity/SKILL.md)** — Connect ordered sections using boundary rails or a centerline and choose G0, G1 or G2 end behavior.
+- **[Mesh insertion, repair and face reduction](./skills/3d/fusion/en/mesh-cleanup/SKILL.md)** — Set import units, repair topology and choose local editing, remeshing or simplification.
+- **[Face groups and faceted or prismatic mesh conversion](./skills/3d/fusion/en/mesh-convert/SKILL.md)** — Group mesh regions and choose a boundary representation that preserves facets or reconstructs larger faces.
+- **[Save As Mesh, tessellation and slicer handoff](./skills/3d/fusion/en/mesh-print/SKILL.md)** — Choose STL or 3MF, refine curved surfaces and send geometry to a local print utility.
+- **[Mesh section sketches and fitted curves](./skills/3d/fusion/en/mesh-section/SKILL.md)** — Extract a planar mesh section and reconstruct selectable sketch curves from its faceted trace.
+- **[Parametric history, direct modeling and base features](./skills/3d/fusion/en/modeling-modes/SKILL.md)** — Capture future edits, work directly inside a history step or remove the parametric sequence.
+- **[Pattern distribution, feature computation and mirror](./skills/3d/fusion/en/pattern-mirror/SKILL.md)** — Choose the repeated object and decide whether every instance recalculates its termination.
+- **[Press Pull, Offset Face and Move/Copy targets](./skills/3d/fusion/en/press-pull-move/SKILL.md)** — Predict which command Q invokes and choose a face, body or component transform.
+- **[Project, Intersect and Include 3D Geometry](./skills/3d/fusion/en/project-include/SKILL.md)** — Choose a planar footprint, a true section or a spatial reference and repair projection links.
+- **[HDRI lighting, in-canvas previews and local rendering](./skills/3d/fusion/en/render-scene/SKILL.md)** — Rotate environment lighting, frame the camera and choose interactive or fixed-size render output.
+- **[Revolve axis projection and angular extents](./skills/3d/fusion/en/revolve/SKILL.md)** — Control radial dimensions, axis location and the start and stop faces of a revolve.
+- **[Rib and Web growth directions](./skills/3d/fusion/en/rib-web/SKILL.md)** — Turn open profiles into thin supports parallel or normal to the sketch plane.
+- **[Selection filters, depth and crossing windows](./skills/3d/fusion/en/selection-depth/SKILL.md)** — Reach obscured faces or their owning components and control which objects a window includes.
+- **[Base, edge and contour flanges and sketched bends](./skills/3d/fusion/en/sheet-metal-flange/SKILL.md)** — Choose the flange input, locate a bend relative to an edge or fold along sketch lines.
+- **[Unfold edits and flat pattern DXF layers](./skills/3d/fusion/en/sheet-metal-flat-pattern/SKILL.md)** — Cut across bends in the timeline and export manufacturing outlines with optional bend lines.
+- **[Sheet metal rules, K-factor and bend allowance](./skills/3d/fusion/en/sheet-metal-rules/SKILL.md)** — Relate thickness and inside radius to the neutral axis and developed length.
+- **[Shell offsets and draft reference planes](./skills/3d/fusion/en/shell-draft/SKILL.md)** — Choose which envelope stays fixed when adding thickness or tapering side faces.
+- **[3D sketch planes, axes and path constraints](./skills/3d/fusion/en/sketch-3d/SKILL.md)** — Change the temporary drawing plane and connect out-of-plane path segments for sweeps and lofts.
+- **[Geometric constraints for alignment, size and continuity](./skills/3d/fusion/en/sketch-constraints/SKILL.md)** — Choose relationships that preserve design intent while leaving independent dimensions editable.
+- **[Driving and driven sketch dimensions](./skills/3d/fusion/en/sketch-dimensions/SKILL.md)** — Constrain a length or angle, report a dependent value and reference it in another expression.
+- **[Sketch offsets, trimming and extension](./skills/3d/fusion/en/sketch-offset-trim/SKILL.md)** — Maintain a parallel contour, free its distance or clean up intersections at curve boundaries.
+- **[Sketch profiles, construction lines and remaining motion](./skills/3d/fusion/en/sketch-profiles/SKILL.md)** — Read profile shading separately from constraint colors and locate movable curves.
+- **[Sketch mirror and pattern spacing](./skills/3d/fusion/en/sketch-repetition/SKILL.md)** — Reflect curves across a construction line and distribute copies over a span or angle.
+- **[Fit point and control point splines](./skills/3d/fusion/en/sketch-splines/SKILL.md)** — Shape a spline through known points or steer its control polygon and inspect the curvature comb.
+- **[Split Body and Split Face boundaries](./skills/3d/fusion/en/split-body-face/SKILL.md)** — Divide a solid into independent bodies or partition a face for local edits.
+- **[Curvature combs and zebra reflection analysis](./skills/3d/fusion/en/surface-analysis/SKILL.md)** — Read edge curvature and distinguish position, tangent and curvature continuity across a seam.
+- **[Surface extrusion, loft, patch and trim boundaries](./skills/3d/fusion/en/surface-boundaries/SKILL.md)** — Build open sheets, close edge loops and extend surfaces past their trimming intersection.
+- **[Stitch, Unstitch, Thicken and Replace Face](./skills/3d/fusion/en/surface-solid/SKILL.md)** — Close a surface envelope, add material to an open sheet or reshape an existing solid boundary.
+- **[Sweep paths, guide rails and guide surfaces](./skills/3d/fusion/en/sweep-guides/SKILL.md)** — Control section rotation, travel and scaling along a spatial path.
+- **[Timeline rollback, suppression and Compute All](./skills/3d/fusion/en/timeline-rollback/SKILL.md)** — Insert features upstream and distinguish temporary rollback from persistent suppression.
+- **[User parameters, unit expressions and favorites](./skills/3d/fusion/en/user-parameters/SKILL.md)** — Drive sketch dimensions and feature distances from a shared expression with consistent units.
+- **[ViewCube, orbit pivots and mouse presets](./skills/3d/fusion/en/viewcube-navigation/SKILL.md)** — Set a pivot, align standard views and change mouse behavior without rotating geometry.
+- **[Workspace shortcuts and the S toolbox](./skills/3d/fusion/en/workspace-shortcuts/SKILL.md)** — Find commands in context and distinguish identical keys across workspaces.
+
 ## Audio & Music (`audio`)
 
 ### [Audacity](./skills/audio/audacity/en/INDEX.md)

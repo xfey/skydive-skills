@@ -870,6 +870,71 @@
 - **[视图层的集合排除、阻隔与间接可见性](./skills/3d/blender/zh-CN/view-layer-holdout/SKILL.md)** — 按视图层设置集合可见性，区分完全排除、透明挖空与仅间接贡献。
 - **[体积散射的密度、散射方向与吸收](./skills/3d/blender/zh-CN/volume-scatter/SKILL.md)** — 限定介质范围，分别控制光学厚度与前向散射。
 
+### [Autodesk Fusion](./skills/3d/fusion/zh-CN/INDEX.md)
+
+- **[物理材料、外观替代与贴图](./skills/3d/fusion/zh-CN/appearance-material/SKILL.md)** — 设定物理属性、覆盖指定面的外观，并让图像跨越相切面。
+- **[Fusion 归档、STEP、IGES 与草图 DXF](./skills/3d/fusion/zh-CN/cad-export/SKILL.md)** — 保留设计历史、交换边界几何形状，或输出平面切割轮廓。
+- **[2D 自适应粗加工与 2D 轮廓](./skills/3d/fusion/zh-CN/cam-2d-milling/SKILL.md)** — 控制径向切入量、分层深度、加工余量和轮廓精加工侧。
+- **[3D 自适应粗加工与平行精加工](./skills/3d/fusion/zh-CN/cam-3d-milling/SKILL.md)** — 限制体积粗加工区域，针对残料生成路径，控制精加工残留高度。
+- **[钻孔选择、孔底深度与啄钻循环](./skills/3d/fusion/zh-CN/cam-drilling/SKILL.md)** — 按直径归组孔位，设置全直径穿透，区分断屑与退刀排屑循环。
+- **[NC 程序、后处理器选择与操作顺序](./skills/3d/fusion/zh-CN/cam-post-process/SKILL.md)** — 组合已生成的刀具路径，为控制系统选择输出格式并保持工序依赖关系。
+- **[铣削设置、毛坯与 WCS 原点](./skills/3d/fusion/zh-CN/cam-setup-wcs/SKILL.md)** — 定义工件坐标系，区分模型与毛坯基准，指定夹具。
+- **[刀具路径仿真、毛坯比较与碰撞检查](./skills/3d/fusion/zh-CN/cam-simulate/SKILL.md)** — 将仿真毛坯与模型比较，跳到时间轴相应位置查看验证问题。
+- **[刀具库几何形状、夹头与切削数据](./skills/3d/fusion/zh-CN/cam-tool-library/SKILL.md)** — 区分刀具切削尺寸与装夹伸出长度，保存多组进给和转速预设。
+- **[画布校准与 SVG、DXF 插入](./skills/3d/fusion/zh-CN/canvas-svg-dxf/SKILL.md)** — 按已知距离缩放图像，或将矢量路径与 DXF 图层导入草图。
+- **[合并的目标实体、工具实体与保留工具](./skills/3d/fusion/zh-CN/combine-bodies/SKILL.md)** — 指定布尔运算的结果，并单独保留可复用的工具实体。
+- **[激活零部件、实体归属与独立副本](./skills/3d/fusion/zh-CN/component-ownership/SKILL.md)** — 控制草图和实体归属，并决定复制后的实例是否共享编辑。
+- **[配置表行、特征抑制与材料主题](./skills/3d/fusion/zh-CN/configuration-table/SKILL.md)** — 在一个配置设计中分别控制尺寸、模型特征与显示特性。
+- **[构造平面、轴与交点](./skills/3d/fusion/zh-CN/construction-geometry/SKILL.md)** — 从面、路径和点建立关联参照，供草图、分割和旋转使用。
+- **[接触集合、干涉体积与截面分析](./skills/3d/fusion/zh-CN/contact-interference/SKILL.md)** — 通过接触限制运动，计算实体重叠并用临时剖切查看内部。
+- **[工程图中心标记、尺寸标注与公差](./skills/3d/fusion/zh-CN/drawing-dimensions/SKILL.md)** — 定位圆形特征，放置关联标注并表示允许的尺寸变化。
+- **[明细表层级、引出序号与图纸导出](./skills/3d/fusion/zh-CN/drawing-parts-list/SKILL.md)** — 将明细表与部件视图关联，选择图纸输出 PDF 或导出 DWG 工程图。
+- **[基础视图、投影视图、剖视图与局部视图](./skills/3d/fusion/zh-CN/drawing-views/SKILL.md)** — 放置父视图及派生视图、指定剖切线并放大局部区域。
+- **[曲面上的凸雕与凹陷](./skills/3d/fusion/zh-CN/emboss/SKILL.md)** — 将草图区域包覆到面上，控制对齐、法向与浮雕深度。
+- **[拉伸起点、范围、锥度与操作](./skills/3d/fusion/zh-CN/extrude/SKILL.md)** — 独立于轮廓定位拉伸起点，控制拉伸体积与已有实体的关系。
+- **[圆角半径变化、全圆角与倒角](./skills/3d/fusion/zh-CN/fillet-chamfer/SKILL.md)** — 沿选定边控制滚动半径、弦宽或倒角距离。
+- **[编辑形状拉伸与 T-Spline 显示模式](./skills/3d/fusion/zh-CN/form-edit/SKILL.md)** — 操纵控制网格，用修饰键拖动增加面，比较平滑后的形状。
+- **[T-Spline 桥接、焊接、锐化与 B-Rep 转换](./skills/3d/fusion/zh-CN/form-topology/SKILL.md)** — 连接开放边界、控制锐度，在转换前处理相交边。
+- **[固定到父对象、固定与刚性组](./skills/3d/fusion/zh-CN/ground-rigid-group/SKILL.md)** — 将零部件锁定到设计坐标，或在移动的部件中保持相对位置。
+- **[孔口形式、间隙孔与实体化螺纹](./skills/3d/fusion/zh-CN/hole-thread/SKILL.md)** — 分别设置孔位、孔口几何形状、攻螺纹类型、螺纹长度与显示方式。
+- **[联接运动限制、静止位置与传动比](./skills/3d/fusion/zh-CN/joint-limits-links/SKILL.md)** — 限制独立自由度，用运动链接关联转角或直线位移。
+- **[联接原点捕捉、重定向与偏移](./skills/3d/fusion/zh-CN/joint-origins/SKILL.md)** — 用几何参照放置可重复使用的局部联接坐标系并调整轴向。
+- **[联接与按原样联接的自由度](./skills/3d/fusion/zh-CN/joint-types/SKILL.md)** — 对齐零部件或保持原位，再选择七种运动类型之一。
+- **[外部零部件、衍生与断开关联](./skills/3d/fusion/zh-CN/linked-components/SKILL.md)** — 参照完整设计或选定设计对象，控制关联更新的范围。
+- **[放样截面顺序、轨道与端部连续性](./skills/3d/fusion/zh-CN/loft-continuity/SKILL.md)** — 用边界轨道或中心线连接有序截面，并设置 G0、G1 或 G2 端部过渡。
+- **[网格插入、修复与面数减少](./skills/3d/fusion/zh-CN/mesh-cleanup/SKILL.md)** — 指定导入单位、修复拓扑，并选择局部编辑、重新划分网格或简化。
+- **[面组与面状、棱柱体网格转换](./skills/3d/fusion/zh-CN/mesh-convert/SKILL.md)** — 对网格分区，选择保留三角面或重建大面的边界表示。
+- **[另存为网格、网格精度与切片软件传递](./skills/3d/fusion/zh-CN/mesh-print/SKILL.md)** — 选择 STL 或 3MF，细化曲面网格并将几何图元发送给本地打印实用程序。
+- **[网格截面草图与曲线拟合](./skills/3d/fusion/zh-CN/mesh-section/SKILL.md)** — 提取网格平面截线，沿折线重建可选的草图曲线。
+- **[参数化历史、直接建模与基础特征](./skills/3d/fusion/zh-CN/modeling-modes/SKILL.md)** — 记录后续建模步骤、在单个历史步骤内直接编辑，或移除参数化历史。
+- **[阵列分布、特征计算与镜像](./skills/3d/fusion/zh-CN/pattern-mirror/SKILL.md)** — 选择重复对象，决定各实例是否单独重算终止位置。
+- **[推拉、偏移面与移动/复制的作用对象](./skills/3d/fusion/zh-CN/press-pull-move/SKILL.md)** — 根据选择预测 Q 调用的工具，区分面、实体和零部件变换。
+- **[投影、相交与包含三维几何图元](./skills/3d/fusion/zh-CN/project-include/SKILL.md)** — 选择平面投影、实际截线或空间参照，并修复丢失的投影链接。
+- **[HDRI 照明、画布内预览与本地渲染](./skills/3d/fusion/zh-CN/render-scene/SKILL.md)** — 旋转环境光、设定相机构图，选择交互预览或固定尺寸渲染输出。
+- **[旋转轴投影与角度范围](./skills/3d/fusion/zh-CN/revolve/SKILL.md)** — 控制旋转半径、轴所在位置与旋转起止面。
+- **[加强筋与网状加强筋的延伸方向](./skills/3d/fusion/zh-CN/rib-web/SKILL.md)** — 让开放轮廓沿平行或垂直于草图平面的方向生成薄壁支撑。
+- **[选择过滤器、深度与窗交](./skills/3d/fusion/zh-CN/selection-depth/SKILL.md)** — 选取遮挡后的面及其所属零部件，控制选框包含的对象。
+- **[基础凸缘、边凸缘、轮廓凸缘与草图折弯](./skills/3d/fusion/zh-CN/sheet-metal-flange/SKILL.md)** — 选择凸缘输入，决定折弯相对边的位置，或沿草图线折叠。
+- **[展开编辑与展开模式 DXF 图层](./skills/3d/fusion/zh-CN/sheet-metal-flat-pattern/SKILL.md)** — 在时间轴中跨折弯切割，导出制造轮廓并选择是否包含折弯线。
+- **[钣金规则、K 系数与折弯展开长度](./skills/3d/fusion/zh-CN/sheet-metal-rules/SKILL.md)** — 根据板厚与内半径确定中性轴位置及折弯展开长度。
+- **[抽壳偏移与拔模基准](./skills/3d/fusion/zh-CN/shell-draft/SKILL.md)** — 在添加壁厚或倾斜侧面时确定保持不变的边界。
+- **[三维草图的平面、轴与路径约束](./skills/3d/fusion/zh-CN/sketch-3d/SKILL.md)** — 切换临时绘图平面，为扫掠与放样连接不共面的路径段。
+- **[控制对齐、大小与连续性的几何约束](./skills/3d/fusion/zh-CN/sketch-constraints/SKILL.md)** — 通过几何关系保持对齐、等长或连续，同时保留可独立编辑的尺寸。
+- **[驱动尺寸与从动尺寸](./skills/3d/fusion/zh-CN/sketch-dimensions/SKILL.md)** — 约束长度或角度，读取随几何变化的尺寸并在其他表达式中引用。
+- **[草图偏移、修剪与延伸](./skills/3d/fusion/zh-CN/sketch-offset-trim/SKILL.md)** — 创建关联偏移轮廓，释放偏移距离或在曲线交界处修整端点。
+- **[草图轮廓、构造线与剩余自由度](./skills/3d/fusion/zh-CN/sketch-profiles/SKILL.md)** — 分别解读轮廓填色与约束线色，定位仍可移动的曲线。
+- **[草图镜像与阵列间距](./skills/3d/fusion/zh-CN/sketch-repetition/SKILL.md)** — 沿构造线镜像曲线，按总范围、间距或角度分布副本。
+- **[拟合点样条曲线与控制点样条曲线](./skills/3d/fusion/zh-CN/sketch-splines/SKILL.md)** — 让样条经过指定点或用控制多边形调整形状，并通过曲率梳检查变化。
+- **[分割实体与分割面的边界](./skills/3d/fusion/zh-CN/split-body-face/SKILL.md)** — 把实体分成独立实体，或划分面以局部编辑。
+- **[曲率梳与斑纹反射分析](./skills/3d/fusion/zh-CN/surface-analysis/SKILL.md)** — 读取边的曲率，区分接缝两侧的位置、切向与曲率连续性。
+- **[曲面拉伸、放样、面片与修剪边界](./skills/3d/fusion/zh-CN/surface-boundaries/SKILL.md)** — 创建开放曲面、填补边界环，并将曲面延伸至修剪交线以外。
+- **[缝合、取消缝合、加厚与替换面](./skills/3d/fusion/zh-CN/surface-solid/SKILL.md)** — 闭合曲面包络、给开放曲面添加厚度，或改变已有实体边界。
+- **[扫掠路径、引导轨道与引导曲面](./skills/3d/fusion/zh-CN/sweep-guides/SKILL.md)** — 控制截面沿空间路径移动的距离、旋转与缩放。
+- **[时间轴回退、抑制与全部计算](./skills/3d/fusion/zh-CN/timeline-rollback/SKILL.md)** — 在历史中插入特征，区分临时回退和持续抑制的效果。
+- **[用户参数、单位表达式与收藏夹](./skills/3d/fusion/zh-CN/user-parameters/SKILL.md)** — 用同一组带单位的表达式联动草图尺寸与特征距离。
+- **[ViewCube、动态观察中心与鼠标预设](./skills/3d/fusion/zh-CN/viewcube-navigation/SKILL.md)** — 设置观察中心、对齐标准视图并切换鼠标操作方式，保持模型坐标不变。
+- **[工作空间快捷键与 S 工具箱](./skills/3d/fusion/zh-CN/workspace-shortcuts/SKILL.md)** — 在当前环境中搜索命令，区分同一按键在不同工作空间的作用。
+
 ## 音频与音乐制作 (`audio`)
 
 ### [Audacity](./skills/audio/audacity/zh-CN/INDEX.md)
