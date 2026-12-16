@@ -2955,6 +2955,47 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 
 ## OS & Utilities (`system`)
 
+### [Apple Finder](./skills/system/macos-finder/en/INDEX.md)
+
+- **[AirDrop discovery and transfer codes](./skills/system/macos-finder/en/airdrop/SKILL.md)** — Send a selection to a nearby Apple device and locate the acceptance or code prompt.
+- **[Batch Rename patterns and counters](./skills/system/macos-finder/en/batch-rename/SKILL.md)** — Replace matching text, attach a prefix or suffix, or generate indexed names in one pass.
+- **[Column widths and expandable lists](./skills/system/macos-finder/en/column-list/SKILL.md)** — Fit long filenames across columns and reveal nested folders without leaving the list.
+- **[Nested Any, All and None criteria](./skills/system/macos-finder/en/compound-criteria/SKILL.md)** — Build a Finder query that accepts alternative file types while enforcing common restrictions.
+- **[Connect to SMB and WebDAV volumes](./skills/system/macos-finder/en/connect-server/SKILL.md)** — Choose a server address format, authenticate and mount a specific network share.
+- **[Create a PDF in selection order](./skills/system/macos-finder/en/create-pdf/SKILL.md)** — Combine images and existing PDFs in Finder while controlling the first page and output name.
+- **[Paste and reset custom folder icons](./skills/system/macos-finder/en/custom-icons/SKILL.md)** — Target the small icon in Get Info and distinguish pasted artwork from folder colors and symbols.
+- **[Open With and file type defaults](./skills/system/macos-finder/en/default-app/SKILL.md)** — Choose an app for one launch, one document or every file of the same type.
+- **[Delete Immediately, Put Back and Empty Trash](./skills/system/macos-finder/en/delete-immediately/SKILL.md)** — Choose the deletion scope and identify when a file can still be restored from Trash.
+- **[Duplicate, force a transfer or make an alias](./skills/system/macos-finder/en/drag-alias/SKILL.md)** — Override the default drag across volumes or create a reference that opens the original.
+- **[Go to Folder and keyboard navigation](./skills/system/macos-finder/en/folder-paths/SKILL.md)** — Jump to an absolute or home-relative path, then move through the hierarchy or retrace your route.
+- **[Gallery and Preview metadata fields](./skills/system/macos-finder/en/gallery-preview/SKILL.md)** — Compare photos in a filmstrip and choose which details and actions accompany each file type.
+- **[Reveal hidden files and search system locations](./skills/system/macos-finder/en/hidden-system/SKILL.md)** — Distinguish Finder’s visibility toggle from Spotlight criteria for invisible and system files.
+- **[Keep Downloaded and Remove Download in iCloud Drive](./skills/system/macos-finder/en/icloud-downloads/SKILL.md)** — Keep specific files available offline or release local storage while retaining the cloud copy.
+- **[Rotate, convert and remove image backgrounds](./skills/system/macos-finder/en/image-actions/SKILL.md)** — Use Finder Quick Actions to change orientation, export smaller images or isolate a subject.
+- **[Get Info, Summary Info and live Inspector](./skills/system/macos-finder/en/info-inspector/SKILL.md)** — Compare fixed item windows with one combined total or a panel that follows selection.
+- **[Quick Look Markup and media trimming](./skills/system/macos-finder/en/markup-trim/SKILL.md)** — Annotate a PDF or image and choose which interval of an audio or video clip to keep.
+- **[Merge or replace same-name folders](./skills/system/macos-finder/en/merge-folders/SKILL.md)** — Recognize when Finder can combine unique contents and when a name conflict requires a decision.
+- **[Move copied items with Option-Paste](./skills/system/macos-finder/en/move-here/SKILL.md)** — Choose at the destination whether the clipboard selection should move or become a second copy.
+- **[Assign, combine and sort multiple tags](./skills/system/macos-finder/en/multi-tags/SKILL.md)** — Find files that carry both labels or either one and arrange results by tag color.
+- **[Path shortcuts in Open and Save dialogs](./skills/system/macos-finder/en/open-save/SKILL.md)** — Redirect a standard file panel to an existing Finder location while keeping the pending filename.
+- **[Package contents and hidden extensions](./skills/system/macos-finder/en/package-contents/SKILL.md)** — Inspect an app bundle as a directory and separate filename display from the item’s type.
+- **[Path Bar, Status Bar and Copy as Pathname](./skills/system/macos-finder/en/path-status/SKILL.md)** — Locate a search hit, copy its full path as text and read the available disk space.
+- **[Quick Look slideshows and Index Sheet](./skills/system/macos-finder/en/quick-look/SKILL.md)** — Review a selection as a grid, step through full-size previews or start full-screen playback.
+- **[Finder search scope and defaults](./skills/system/macos-finder/en/search-scope/SKILL.md)** — Limit a query to the current folder tree or expand it to indexed locations on the Mac.
+- **[Server favorites, Keychain and login mounts](./skills/system/macos-finder/en/server-login/SKILL.md)** — Save a share address, remember a login and reconnect a volume automatically at sign-in.
+- **[Ownership and enclosed-item permissions](./skills/system/macos-finder/en/sharing-permissions/SKILL.md)** — Set user access, transfer ownership and distinguish a folder edit from a recursive change.
+- **[Sidebar favorites and toolbar launchers](./skills/system/macos-finder/en/sidebar-toolbar/SKILL.md)** — Pin locations, apps and scripts to Finder and rearrange them without moving the originals.
+- **[Save and revise a live Smart Folder](./skills/system/macos-finder/en/smart-folders/SKILL.md)** — Keep a reusable search in the sidebar and distinguish its live results from stored originals.
+- **[Publish a folder with SMB File Sharing](./skills/system/macos-finder/en/smb-sharing/SKILL.md)** — Choose a shared directory and per-user access, then connect from another Mac using Finder.
+- **[Sort order, groups and desktop stacks](./skills/system/macos-finder/en/sort-groups/SKILL.md)** — Sort inside sections, put folders first and group desktop files without moving them.
+- **[Spotlight keywords, phrases and dates](./skills/system/macos-finder/en/spotlight-operators/SKILL.md)** — Combine metadata fields, quoted phrases and Boolean operators directly in Finder search.
+- **[Spring-loaded folders during a drag](./skills/system/macos-finder/en/spring-loading/SKILL.md)** — Descend through several folders in one drag and adjust the hover delay.
+- **[Locked documents and Stationery Pad templates](./skills/system/macos-finder/en/stationery-pad/SKILL.md)** — Protect a master from casual edits or make Finder create a working copy on each open.
+- **[Favorite tags and global label changes](./skills/system/macos-finder/en/tag-settings/SKILL.md)** — Configure seven shortcut positions and separate hiding a tag from deleting it across files.
+- **[View defaults and folder size totals](./skills/system/macos-finder/en/view-defaults/SKILL.md)** — Control which folders inherit a layout and calculate directory sizes in List view.
+- **[Merge windows and detach Finder tabs](./skills/system/macos-finder/en/window-tabs/SKILL.md)** — Keep several locations in one window or separate two tabs for side-by-side transfers.
+- **[ZIP archive names and folder structure](./skills/system/macos-finder/en/zip-archives/SKILL.md)** — Control the top level of an archive and locate the expanded contents.
+
 ### [Apple Preview](./skills/system/macos-preview/en/INDEX.md)
 
 - **[Histogram levels and color adjustments](./skills/system/macos-preview/en/adjust-color/SKILL.md)** — Set black, midtone and white points before fine-tuning color and detail.

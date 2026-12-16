@@ -6861,6 +6861,135 @@
       ]
     },
     {
+      "id": "macos-finder",
+      "name": "Apple Finder",
+      "shortName": "Finder",
+      "category": "system",
+      "aliases": [
+        "Finder",
+        "macOS Finder",
+        "Finder.app",
+        "Mac Finder",
+        "访达",
+        "Mac 访达",
+        "苹果访达"
+      ],
+      "description": {
+        "en": "Navigate folders, manage files in batches, save live searches and control access to iCloud and network volumes on Mac.",
+        "zh-CN": "在 Mac 上浏览文件夹、批量处理文件、保存动态搜索，并管理 iCloud 云盘和网络宗卷的访问。"
+      },
+      "website": "https://support.apple.com/guide/mac-help/get-to-know-the-finder-mchlp2605/mac",
+      "os": [
+        "macos"
+      ],
+      "brandColor": "#2387EB",
+      "icon": "skills/system/macos-finder/icon.svg",
+      "languages": [
+        "en",
+        "zh-CN"
+      ],
+      "skillCounts": {
+        "en": 38,
+        "zh-CN": 38
+      },
+      "uniqueSkillCount": 38,
+      "indexPath": "skills/system/macos-finder/INDEX.md",
+      "sections": [
+        {
+          "id": "navigation",
+          "title": {
+            "en": "Navigation",
+            "zh-CN": "导航"
+          },
+          "skills": [
+            "folder-paths",
+            "path-status",
+            "window-tabs",
+            "sidebar-toolbar",
+            "open-save",
+            "spring-loading"
+          ]
+        },
+        {
+          "id": "views",
+          "title": {
+            "en": "Views",
+            "zh-CN": "视图"
+          },
+          "skills": [
+            "column-list",
+            "view-defaults",
+            "sort-groups",
+            "gallery-preview",
+            "quick-look",
+            "markup-trim"
+          ]
+        },
+        {
+          "id": "files",
+          "title": {
+            "en": "File Actions",
+            "zh-CN": "文件操作"
+          },
+          "skills": [
+            "move-here",
+            "drag-alias",
+            "merge-folders",
+            "batch-rename",
+            "delete-immediately",
+            "zip-archives",
+            "image-actions",
+            "create-pdf"
+          ]
+        },
+        {
+          "id": "search",
+          "title": {
+            "en": "Search & Tags",
+            "zh-CN": "搜索与标签"
+          },
+          "skills": [
+            "search-scope",
+            "spotlight-operators",
+            "compound-criteria",
+            "hidden-system",
+            "smart-folders",
+            "multi-tags",
+            "tag-settings"
+          ]
+        },
+        {
+          "id": "info",
+          "title": {
+            "en": "Get Info",
+            "zh-CN": "显示简介"
+          },
+          "skills": [
+            "info-inspector",
+            "default-app",
+            "stationery-pad",
+            "custom-icons",
+            "sharing-permissions",
+            "package-contents"
+          ]
+        },
+        {
+          "id": "sharing",
+          "title": {
+            "en": "Cloud & Sharing",
+            "zh-CN": "云盘与共享"
+          },
+          "skills": [
+            "icloud-downloads",
+            "connect-server",
+            "server-login",
+            "smb-sharing",
+            "airdrop"
+          ]
+        }
+      ]
+    },
+    {
       "id": "macos-preview",
       "name": "Apple Preview",
       "shortName": "Preview",
@@ -231316,6 +231445,3001 @@
       ],
       "imageCount": 1,
       "section": "data"
+    },
+    {
+      "id": "macos-finder/en/airdrop",
+      "slug": "airdrop",
+      "name": "macos-finder-airdrop",
+      "title": "AirDrop discovery and transfer codes",
+      "description": "Send a selection to a nearby Apple device and locate the acceptance or code prompt.",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "AirDrop",
+        "Contacts Only",
+        "AirDrop Code"
+      ],
+      "sources": [
+        {
+          "title": "Use AirDrop to send items to nearby Apple devices · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/use-airdrop-to-send-items-to-nearby-devices-mh35868/mac"
+        },
+        {
+          "title": "Mac keyboard shortcuts · Apple Support",
+          "url": "https://support.apple.com/en-us/102650"
+        }
+      ],
+      "path": "skills/system/macos-finder/en/airdrop/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/en/airdrop/SKILL.md",
+      "webPath": "skills/system/macos-finder/en/airdrop/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/en/airdrop/",
+      "assets": [
+        "skills/system/macos-finder/en/airdrop/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sharing"
+    },
+    {
+      "id": "macos-finder/en/batch-rename",
+      "slug": "batch-rename",
+      "name": "macos-finder-batch-rename",
+      "title": "Batch Rename patterns and counters",
+      "description": "Replace matching text, attach a prefix or suffix, or generate indexed names in one pass.",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Replace Text",
+        "Add Text",
+        "Format",
+        "Counter"
+      ],
+      "sources": [
+        {
+          "title": "Rename files, folders, and disks · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/rename-files-folders-and-disks-on-mac-mchlp1144/26/mac/26"
+        },
+        {
+          "title": "Show or hide filename extensions · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/show-or-hide-filename-extensions-on-mac-mchlp2304/26/mac/26"
+        }
+      ],
+      "path": "skills/system/macos-finder/en/batch-rename/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/en/batch-rename/SKILL.md",
+      "webPath": "skills/system/macos-finder/en/batch-rename/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/en/batch-rename/",
+      "assets": [
+        "skills/system/macos-finder/en/batch-rename/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "files"
+    },
+    {
+      "id": "macos-finder/en/column-list",
+      "slug": "column-list",
+      "name": "macos-finder-column-list",
+      "title": "Column widths and expandable lists",
+      "description": "Fit long filenames across columns and reveal nested folders without leaving the list.",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Column view",
+        "Resize columns",
+        "List view"
+      ],
+      "sources": [
+        {
+          "title": "Change how folders are displayed · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/change-folders-displayed-finder-mac-mchldaafb302/26/mac/26"
+        },
+        {
+          "title": "Sort and arrange items in the Finder · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/sort-and-arrange-items-in-the-finder-on-mac-mchlp1745/15/mac/15"
+        }
+      ],
+      "path": "skills/system/macos-finder/en/column-list/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/en/column-list/SKILL.md",
+      "webPath": "skills/system/macos-finder/en/column-list/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/en/column-list/",
+      "assets": [
+        "skills/system/macos-finder/en/column-list/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "views"
+    },
+    {
+      "id": "macos-finder/en/compound-criteria",
+      "slug": "compound-criteria",
+      "name": "macos-finder-compound-criteria",
+      "title": "Nested Any, All and None criteria",
+      "description": "Build a Finder query that accepts alternative file types while enforcing common restrictions.",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Boolean search",
+        "Any",
+        "All",
+        "None"
+      ],
+      "sources": [
+        {
+          "title": "Narrow your search results in Finder · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/narrow-search-results-in-finder-mh15155/mac"
+        },
+        {
+          "title": "Create or change a Smart Folder · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/create-or-change-a-smart-folder-on-mac-mchlp2804/mac"
+        }
+      ],
+      "path": "skills/system/macos-finder/en/compound-criteria/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/en/compound-criteria/SKILL.md",
+      "webPath": "skills/system/macos-finder/en/compound-criteria/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/en/compound-criteria/",
+      "assets": [
+        "skills/system/macos-finder/en/compound-criteria/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "search"
+    },
+    {
+      "id": "macos-finder/en/connect-server",
+      "slug": "connect-server",
+      "name": "macos-finder-connect-server",
+      "title": "Connect to SMB and WebDAV volumes",
+      "description": "Choose a server address format, authenticate and mount a specific network share.",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Connect to Server",
+        "SMB",
+        "WebDAV",
+        "AFP"
+      ],
+      "sources": [
+        {
+          "title": "Connect your Mac to shared computers and servers · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/connect-mac-shared-computers-servers-mchlp1140/26/mac/26"
+        },
+        {
+          "title": "Servers and shared computers you can connect to · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/servers-shared-computers-connect-mac-mchlp3015/mac"
+        },
+        {
+          "title": "Connect to or disconnect from a WebDAV server · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/connect-disconnect-a-webdav-server-mac-mchlp1546/mac"
+        }
+      ],
+      "path": "skills/system/macos-finder/en/connect-server/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/en/connect-server/SKILL.md",
+      "webPath": "skills/system/macos-finder/en/connect-server/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/en/connect-server/",
+      "assets": [
+        "skills/system/macos-finder/en/connect-server/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sharing"
+    },
+    {
+      "id": "macos-finder/en/create-pdf",
+      "slug": "create-pdf",
+      "name": "macos-finder-create-pdf",
+      "title": "Create a PDF in selection order",
+      "description": "Combine images and existing PDFs in Finder while controlling the first page and output name.",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Quick Actions",
+        "Create PDF",
+        "Selection order"
+      ],
+      "sources": [
+        {
+          "title": "Combine files into a PDF · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/combine-files-into-a-pdf-mchl21ac2368/mac"
+        },
+        {
+          "title": "Perform quick actions in the Finder · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/perform-quick-actions-in-the-finder-on-mac-mchl97ff9142/26/mac/26"
+        }
+      ],
+      "path": "skills/system/macos-finder/en/create-pdf/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/en/create-pdf/SKILL.md",
+      "webPath": "skills/system/macos-finder/en/create-pdf/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/en/create-pdf/",
+      "assets": [
+        "skills/system/macos-finder/en/create-pdf/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "files"
+    },
+    {
+      "id": "macos-finder/en/custom-icons",
+      "slug": "custom-icons",
+      "name": "macos-finder-custom-icons",
+      "title": "Paste and reset custom folder icons",
+      "description": "Target the small icon in Get Info and distinguish pasted artwork from folder colors and symbols.",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Custom icon",
+        "Get Info",
+        "Customize Folder"
+      ],
+      "sources": [
+        {
+          "title": "Customize the look of folders and files · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/customize-folders-files-mac-mchlp2313/26/mac/26"
+        },
+        {
+          "title": "Get file, folder, and disk information · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/get-file-folder-and-disk-information-on-mac-mchlp1774/mac"
+        }
+      ],
+      "path": "skills/system/macos-finder/en/custom-icons/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/en/custom-icons/SKILL.md",
+      "webPath": "skills/system/macos-finder/en/custom-icons/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/en/custom-icons/",
+      "assets": [
+        "skills/system/macos-finder/en/custom-icons/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "info"
+    },
+    {
+      "id": "macos-finder/en/default-app",
+      "slug": "default-app",
+      "name": "macos-finder-default-app",
+      "title": "Open With and file type defaults",
+      "description": "Choose an app for one launch, one document or every file of the same type.",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Open With",
+        "Change All",
+        "Name & Extension"
+      ],
+      "sources": [
+        {
+          "title": "Choose an app to open a file · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/choose-an-app-to-open-a-file-on-mac-mh35597/26/mac/26"
+        },
+        {
+          "title": "Show or hide filename extensions · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/show-or-hide-filename-extensions-on-mac-mchlp2304/26/mac/26"
+        }
+      ],
+      "path": "skills/system/macos-finder/en/default-app/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/en/default-app/SKILL.md",
+      "webPath": "skills/system/macos-finder/en/default-app/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/en/default-app/",
+      "assets": [
+        "skills/system/macos-finder/en/default-app/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "info"
+    },
+    {
+      "id": "macos-finder/en/delete-immediately",
+      "slug": "delete-immediately",
+      "name": "macos-finder-delete-immediately",
+      "title": "Delete Immediately, Put Back and Empty Trash",
+      "description": "Choose the deletion scope and identify when a file can still be restored from Trash.",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Delete Immediately",
+        "Put Back",
+        "Empty Trash"
+      ],
+      "sources": [
+        {
+          "title": "Delete files and folders · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/delete-files-and-folders-on-mac-mchlp1093/mac"
+        },
+        {
+          "title": "Mac keyboard shortcuts · Apple Support",
+          "url": "https://support.apple.com/en-us/102650"
+        }
+      ],
+      "path": "skills/system/macos-finder/en/delete-immediately/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/en/delete-immediately/SKILL.md",
+      "webPath": "skills/system/macos-finder/en/delete-immediately/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/en/delete-immediately/",
+      "assets": [
+        "skills/system/macos-finder/en/delete-immediately/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "files"
+    },
+    {
+      "id": "macos-finder/en/drag-alias",
+      "slug": "drag-alias",
+      "name": "macos-finder-drag-alias",
+      "title": "Duplicate, force a transfer or make an alias",
+      "description": "Override the default drag across volumes or create a reference that opens the original.",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Duplicate",
+        "Make Alias",
+        "Show Original"
+      ],
+      "sources": [
+        {
+          "title": "Organize files in folders · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/organize-files-with-folders-mh26885/26/mac/26"
+        },
+        {
+          "title": "Create and remove aliases · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/create-and-remove-aliases-on-mac-mchlp1046/mac"
+        },
+        {
+          "title": "Mac keyboard shortcuts · Apple Support",
+          "url": "https://support.apple.com/en-us/102650"
+        }
+      ],
+      "path": "skills/system/macos-finder/en/drag-alias/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/en/drag-alias/SKILL.md",
+      "webPath": "skills/system/macos-finder/en/drag-alias/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/en/drag-alias/",
+      "assets": [
+        "skills/system/macos-finder/en/drag-alias/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "files"
+    },
+    {
+      "id": "macos-finder/en/folder-paths",
+      "slug": "folder-paths",
+      "name": "macos-finder-folder-paths",
+      "title": "Go to Folder and keyboard navigation",
+      "description": "Jump to an absolute or home-relative path, then move through the hierarchy or retrace your route.",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Go to Folder",
+        "Enclosing Folder",
+        "Tab completion"
+      ],
+      "sources": [
+        {
+          "title": "Go directly to a specific folder · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/go-directly-to-a-specific-folder-on-mac-mchlp1236/mac"
+        },
+        {
+          "title": "Mac keyboard shortcuts · Apple Support",
+          "url": "https://support.apple.com/en-us/102650"
+        }
+      ],
+      "path": "skills/system/macos-finder/en/folder-paths/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/en/folder-paths/SKILL.md",
+      "webPath": "skills/system/macos-finder/en/folder-paths/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/en/folder-paths/",
+      "assets": [
+        "skills/system/macos-finder/en/folder-paths/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "navigation"
+    },
+    {
+      "id": "macos-finder/en/gallery-preview",
+      "slug": "gallery-preview",
+      "name": "macos-finder-gallery-preview",
+      "title": "Gallery and Preview metadata fields",
+      "description": "Compare photos in a filmstrip and choose which details and actions accompany each file type.",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Gallery",
+        "Show Preview",
+        "Show Preview Options"
+      ],
+      "sources": [
+        {
+          "title": "Use the Preview pane in the Finder · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/use-the-preview-pane-in-the-finder-on-mac-mchl1e4644c2/mac"
+        },
+        {
+          "title": "Change how folders are displayed · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/change-folders-displayed-finder-mac-mchldaafb302/26/mac/26"
+        }
+      ],
+      "path": "skills/system/macos-finder/en/gallery-preview/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/en/gallery-preview/SKILL.md",
+      "webPath": "skills/system/macos-finder/en/gallery-preview/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/en/gallery-preview/",
+      "assets": [
+        "skills/system/macos-finder/en/gallery-preview/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "views"
+    },
+    {
+      "id": "macos-finder/en/hidden-system",
+      "slug": "hidden-system",
+      "name": "macos-finder-hidden-system",
+      "title": "Reveal hidden files and search system locations",
+      "description": "Distinguish Finder’s visibility toggle from Spotlight criteria for invisible and system files.",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Hidden files",
+        "System files",
+        "File visibility"
+      ],
+      "sources": [
+        {
+          "title": "Narrow your search results in Finder · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/narrow-search-results-in-finder-mh15155/mac"
+        },
+        {
+          "title": "Go directly to a specific folder · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/go-directly-to-a-specific-folder-on-mac-mchlp1236/mac"
+        }
+      ],
+      "path": "skills/system/macos-finder/en/hidden-system/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/en/hidden-system/SKILL.md",
+      "webPath": "skills/system/macos-finder/en/hidden-system/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/en/hidden-system/",
+      "assets": [
+        "skills/system/macos-finder/en/hidden-system/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "search"
+    },
+    {
+      "id": "macos-finder/en/icloud-downloads",
+      "slug": "icloud-downloads",
+      "name": "macos-finder-icloud-downloads",
+      "title": "Keep Downloaded and Remove Download in iCloud Drive",
+      "description": "Keep specific files available offline or release local storage while retaining the cloud copy.",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "iCloud Status",
+        "Download Now",
+        "Keep Downloaded",
+        "Remove Download"
+      ],
+      "sources": [
+        {
+          "title": "Work with folders and files in iCloud Drive · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/work-with-folders-and-files-in-icloud-drive-mchl1a02d711/mac"
+        },
+        {
+          "title": "Check your iCloud Drive file and folder status · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/check-icloud-drive-file-folder-status-mac-mchlc994344b/27/mac/27"
+        }
+      ],
+      "path": "skills/system/macos-finder/en/icloud-downloads/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/en/icloud-downloads/SKILL.md",
+      "webPath": "skills/system/macos-finder/en/icloud-downloads/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/en/icloud-downloads/",
+      "assets": [
+        "skills/system/macos-finder/en/icloud-downloads/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sharing"
+    },
+    {
+      "id": "macos-finder/en/image-actions",
+      "slug": "image-actions",
+      "name": "macos-finder-image-actions",
+      "title": "Rotate, convert and remove image backgrounds",
+      "description": "Use Finder Quick Actions to change orientation, export smaller images or isolate a subject.",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Rotate Left",
+        "Convert Image",
+        "Remove Background"
+      ],
+      "sources": [
+        {
+          "title": "Perform quick actions in the Finder · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/perform-quick-actions-in-the-finder-on-mac-mchl97ff9142/26/mac/26"
+        },
+        {
+          "title": "Use the Preview pane in the Finder · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/use-the-preview-pane-in-the-finder-on-mac-mchl1e4644c2/mac"
+        }
+      ],
+      "path": "skills/system/macos-finder/en/image-actions/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/en/image-actions/SKILL.md",
+      "webPath": "skills/system/macos-finder/en/image-actions/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/en/image-actions/",
+      "assets": [
+        "skills/system/macos-finder/en/image-actions/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "files"
+    },
+    {
+      "id": "macos-finder/en/info-inspector",
+      "slug": "info-inspector",
+      "name": "macos-finder-info-inspector",
+      "title": "Get Info, Summary Info and live Inspector",
+      "description": "Compare fixed item windows with one combined total or a panel that follows selection.",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Get Info",
+        "Get Summary Info",
+        "Show Inspector"
+      ],
+      "sources": [
+        {
+          "title": "Get file, folder, and disk information · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/get-file-folder-and-disk-information-on-mac-mchlp1774/mac"
+        },
+        {
+          "title": "Mac keyboard shortcuts · Apple Support",
+          "url": "https://support.apple.com/en-us/102650"
+        }
+      ],
+      "path": "skills/system/macos-finder/en/info-inspector/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/en/info-inspector/SKILL.md",
+      "webPath": "skills/system/macos-finder/en/info-inspector/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/en/info-inspector/",
+      "assets": [
+        "skills/system/macos-finder/en/info-inspector/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "info"
+    },
+    {
+      "id": "macos-finder/en/markup-trim",
+      "slug": "markup-trim",
+      "name": "macos-finder-markup-trim",
+      "title": "Quick Look Markup and media trimming",
+      "description": "Annotate a PDF or image and choose which interval of an audio or video clip to keep.",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Markup",
+        "Trim",
+        "Revert"
+      ],
+      "sources": [
+        {
+          "title": "View and edit files with Quick Look · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/preview-a-file-mh14119/26/mac/26"
+        },
+        {
+          "title": "Perform quick actions in the Finder · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/perform-quick-actions-in-the-finder-on-mac-mchl97ff9142/26/mac/26"
+        }
+      ],
+      "path": "skills/system/macos-finder/en/markup-trim/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/en/markup-trim/SKILL.md",
+      "webPath": "skills/system/macos-finder/en/markup-trim/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/en/markup-trim/",
+      "assets": [
+        "skills/system/macos-finder/en/markup-trim/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "views"
+    },
+    {
+      "id": "macos-finder/en/merge-folders",
+      "slug": "merge-folders",
+      "name": "macos-finder-merge-folders",
+      "title": "Merge or replace same-name folders",
+      "description": "Recognize when Finder can combine unique contents and when a name conflict requires a decision.",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Merge",
+        "Replace",
+        "Option-drag"
+      ],
+      "sources": [
+        {
+          "title": "Organize files in folders · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/organize-files-with-folders-mh26885/26/mac/26"
+        },
+        {
+          "title": "Drag and drop items · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/drag-and-drop-items-mh35852/mac"
+        }
+      ],
+      "path": "skills/system/macos-finder/en/merge-folders/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/en/merge-folders/SKILL.md",
+      "webPath": "skills/system/macos-finder/en/merge-folders/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/en/merge-folders/",
+      "assets": [
+        "skills/system/macos-finder/en/merge-folders/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "files"
+    },
+    {
+      "id": "macos-finder/en/move-here",
+      "slug": "move-here",
+      "name": "macos-finder-move-here",
+      "title": "Move copied items with Option-Paste",
+      "description": "Choose at the destination whether the clipboard selection should move or become a second copy.",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Move Item Here",
+        "Copy",
+        "Paste Item"
+      ],
+      "sources": [
+        {
+          "title": "Mac keyboard shortcuts · Apple Support",
+          "url": "https://support.apple.com/en-us/102650"
+        },
+        {
+          "title": "Organize files in folders · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/organize-files-with-folders-mh26885/26/mac/26"
+        }
+      ],
+      "path": "skills/system/macos-finder/en/move-here/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/en/move-here/SKILL.md",
+      "webPath": "skills/system/macos-finder/en/move-here/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/en/move-here/",
+      "assets": [
+        "skills/system/macos-finder/en/move-here/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "files"
+    },
+    {
+      "id": "macos-finder/en/multi-tags",
+      "slug": "multi-tags",
+      "name": "macos-finder-multi-tags",
+      "title": "Assign, combine and sort multiple tags",
+      "description": "Find files that carry both labels or either one and arrange results by tag color.",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Edit Tags",
+        "Tags",
+        "Group By"
+      ],
+      "sources": [
+        {
+          "title": "Use tags to organize files · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/tag-files-and-folders-mchlp15236/26/mac/26"
+        },
+        {
+          "title": "Narrow your search results in Finder · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/narrow-search-results-in-finder-mh15155/mac"
+        }
+      ],
+      "path": "skills/system/macos-finder/en/multi-tags/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/en/multi-tags/SKILL.md",
+      "webPath": "skills/system/macos-finder/en/multi-tags/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/en/multi-tags/",
+      "assets": [
+        "skills/system/macos-finder/en/multi-tags/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "search"
+    },
+    {
+      "id": "macos-finder/en/open-save",
+      "slug": "open-save",
+      "name": "macos-finder-open-save",
+      "title": "Path shortcuts in Open and Save dialogs",
+      "description": "Redirect a standard file panel to an existing Finder location while keeping the pending filename.",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Go to Folder",
+        "Desktop",
+        "Hidden files",
+        "Save dialog"
+      ],
+      "sources": [
+        {
+          "title": "Go directly to a specific folder · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/go-directly-to-a-specific-folder-on-mac-mchlp1236/mac"
+        },
+        {
+          "title": "Mac keyboard shortcuts · Apple Support",
+          "url": "https://support.apple.com/en-us/102650"
+        }
+      ],
+      "path": "skills/system/macos-finder/en/open-save/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/en/open-save/SKILL.md",
+      "webPath": "skills/system/macos-finder/en/open-save/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/en/open-save/",
+      "assets": [
+        "skills/system/macos-finder/en/open-save/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "navigation"
+    },
+    {
+      "id": "macos-finder/en/package-contents",
+      "slug": "package-contents",
+      "name": "macos-finder-package-contents",
+      "title": "Package contents and hidden extensions",
+      "description": "Inspect an app bundle as a directory and separate filename display from the item’s type.",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Show Package Contents",
+        "App bundle",
+        "Hide extension"
+      ],
+      "sources": [
+        {
+          "title": "Show or hide filename extensions · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/show-or-hide-filename-extensions-on-mac-mchlp2304/26/mac/26"
+        },
+        {
+          "title": "Use the Finder on Mac · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/organize-your-files-in-the-finder-mchlp2605/mac"
+        }
+      ],
+      "path": "skills/system/macos-finder/en/package-contents/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/en/package-contents/SKILL.md",
+      "webPath": "skills/system/macos-finder/en/package-contents/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/en/package-contents/",
+      "assets": [
+        "skills/system/macos-finder/en/package-contents/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "info"
+    },
+    {
+      "id": "macos-finder/en/path-status",
+      "slug": "path-status",
+      "name": "macos-finder-path-status",
+      "title": "Path Bar, Status Bar and Copy as Pathname",
+      "description": "Locate a search hit, copy its full path as text and read the available disk space.",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Show Path Bar",
+        "Copy as Pathname",
+        "Show Status Bar"
+      ],
+      "sources": [
+        {
+          "title": "Get file, folder, and disk information · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/get-file-folder-and-disk-information-on-mac-mchlp1774/mac"
+        },
+        {
+          "title": "Mac keyboard shortcuts · Apple Support",
+          "url": "https://support.apple.com/en-us/102650"
+        }
+      ],
+      "path": "skills/system/macos-finder/en/path-status/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/en/path-status/SKILL.md",
+      "webPath": "skills/system/macos-finder/en/path-status/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/en/path-status/",
+      "assets": [
+        "skills/system/macos-finder/en/path-status/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "navigation"
+    },
+    {
+      "id": "macos-finder/en/quick-look",
+      "slug": "quick-look",
+      "name": "macos-finder-quick-look",
+      "title": "Quick Look slideshows and Index Sheet",
+      "description": "Review a selection as a grid, step through full-size previews or start full-screen playback.",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Quick Look",
+        "Slideshow",
+        "Index Sheet"
+      ],
+      "sources": [
+        {
+          "title": "View and edit files with Quick Look · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/preview-a-file-mh14119/26/mac/26"
+        },
+        {
+          "title": "Mac keyboard shortcuts · Apple Support",
+          "url": "https://support.apple.com/en-us/102650"
+        }
+      ],
+      "path": "skills/system/macos-finder/en/quick-look/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/en/quick-look/SKILL.md",
+      "webPath": "skills/system/macos-finder/en/quick-look/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/en/quick-look/",
+      "assets": [
+        "skills/system/macos-finder/en/quick-look/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "views"
+    },
+    {
+      "id": "macos-finder/en/search-scope",
+      "slug": "search-scope",
+      "name": "macos-finder-search-scope",
+      "title": "Finder search scope and defaults",
+      "description": "Limit a query to the current folder tree or expand it to indexed locations on the Mac.",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Find",
+        "This Mac",
+        "Search the Current Folder"
+      ],
+      "sources": [
+        {
+          "title": "Change Finder settings · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/change-finder-settings-on-mac-mchlp2803/27/mac/27"
+        },
+        {
+          "title": "Narrow your search results in Finder · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/narrow-search-results-in-finder-mh15155/mac"
+        }
+      ],
+      "path": "skills/system/macos-finder/en/search-scope/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/en/search-scope/SKILL.md",
+      "webPath": "skills/system/macos-finder/en/search-scope/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/en/search-scope/",
+      "assets": [
+        "skills/system/macos-finder/en/search-scope/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "search"
+    },
+    {
+      "id": "macos-finder/en/server-login",
+      "slug": "server-login",
+      "name": "macos-finder-server-login",
+      "title": "Server favorites, Keychain and login mounts",
+      "description": "Save a share address, remember a login and reconnect a volume automatically at sign-in.",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Favorite Servers",
+        "Keychain",
+        "Open at Login"
+      ],
+      "sources": [
+        {
+          "title": "Connect your Mac to shared computers and servers · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/connect-mac-shared-computers-servers-mchlp1140/26/mac/26"
+        },
+        {
+          "title": "Open items automatically when you log in · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/open-items-automatically-when-you-log-in-mh15189/mac"
+        }
+      ],
+      "path": "skills/system/macos-finder/en/server-login/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/en/server-login/SKILL.md",
+      "webPath": "skills/system/macos-finder/en/server-login/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/en/server-login/",
+      "assets": [
+        "skills/system/macos-finder/en/server-login/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sharing"
+    },
+    {
+      "id": "macos-finder/en/sharing-permissions",
+      "slug": "sharing-permissions",
+      "name": "macos-finder-sharing-permissions",
+      "title": "Ownership and enclosed-item permissions",
+      "description": "Set user access, transfer ownership and distinguish a folder edit from a recursive change.",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Sharing & Permissions",
+        "Apply to enclosed items",
+        "Owner"
+      ],
+      "sources": [
+        {
+          "title": "Change permissions for files, folders, or disks · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/change-permissions-for-files-folders-or-disks-mchlp1203/26/mac/26"
+        },
+        {
+          "title": "Get file, folder, and disk information · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/get-file-folder-and-disk-information-on-mac-mchlp1774/mac"
+        }
+      ],
+      "path": "skills/system/macos-finder/en/sharing-permissions/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/en/sharing-permissions/SKILL.md",
+      "webPath": "skills/system/macos-finder/en/sharing-permissions/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/en/sharing-permissions/",
+      "assets": [
+        "skills/system/macos-finder/en/sharing-permissions/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "info"
+    },
+    {
+      "id": "macos-finder/en/sidebar-toolbar",
+      "slug": "sidebar-toolbar",
+      "name": "macos-finder-sidebar-toolbar",
+      "title": "Sidebar favorites and toolbar launchers",
+      "description": "Pin locations, apps and scripts to Finder and rearrange them without moving the originals.",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Favorites",
+        "Customize Toolbar",
+        "Command-drag"
+      ],
+      "sources": [
+        {
+          "title": "Customize the Finder sidebar · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/customize-the-finder-sidebar-on-mac-mchl83c9e8b8/26/mac/26"
+        },
+        {
+          "title": "Customize the Finder toolbar · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/customize-the-finder-toolbar-on-mac-mchlp3011/26/mac/26"
+        }
+      ],
+      "path": "skills/system/macos-finder/en/sidebar-toolbar/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/en/sidebar-toolbar/SKILL.md",
+      "webPath": "skills/system/macos-finder/en/sidebar-toolbar/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/en/sidebar-toolbar/",
+      "assets": [
+        "skills/system/macos-finder/en/sidebar-toolbar/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "navigation"
+    },
+    {
+      "id": "macos-finder/en/smart-folders",
+      "slug": "smart-folders",
+      "name": "macos-finder-smart-folders",
+      "title": "Save and revise a live Smart Folder",
+      "description": "Keep a reusable search in the sidebar and distinguish its live results from stored originals.",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "New Smart Folder",
+        "Add To Sidebar",
+        "Show Search Criteria"
+      ],
+      "sources": [
+        {
+          "title": "Create or change a Smart Folder · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/create-or-change-a-smart-folder-on-mac-mchlp2804/mac"
+        },
+        {
+          "title": "Narrow your search results in Finder · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/narrow-search-results-in-finder-mh15155/mac"
+        }
+      ],
+      "path": "skills/system/macos-finder/en/smart-folders/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/en/smart-folders/SKILL.md",
+      "webPath": "skills/system/macos-finder/en/smart-folders/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/en/smart-folders/",
+      "assets": [
+        "skills/system/macos-finder/en/smart-folders/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "search"
+    },
+    {
+      "id": "macos-finder/en/smb-sharing",
+      "slug": "smb-sharing",
+      "name": "macos-finder-smb-sharing",
+      "title": "Publish a folder with SMB File Sharing",
+      "description": "Choose a shared directory and per-user access, then connect from another Mac using Finder.",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "File Sharing",
+        "Shared Folders",
+        "SMB"
+      ],
+      "sources": [
+        {
+          "title": "Set up file sharing · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/set-up-file-sharing-on-mac-mh17131/26/mac/26"
+        },
+        {
+          "title": "Set up SMB file sharing · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/set-up-smb-file-sharing-on-mac-mh14107/26/mac/26"
+        }
+      ],
+      "path": "skills/system/macos-finder/en/smb-sharing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/en/smb-sharing/SKILL.md",
+      "webPath": "skills/system/macos-finder/en/smb-sharing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/en/smb-sharing/",
+      "assets": [
+        "skills/system/macos-finder/en/smb-sharing/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sharing"
+    },
+    {
+      "id": "macos-finder/en/sort-groups",
+      "slug": "sort-groups",
+      "name": "macos-finder-sort-groups",
+      "title": "Sort order, groups and desktop stacks",
+      "description": "Sort inside sections, put folders first and group desktop files without moving them.",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Sort By",
+        "Group By",
+        "Use Stacks"
+      ],
+      "sources": [
+        {
+          "title": "Sort and arrange items in the Finder · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/sort-and-arrange-items-in-the-finder-on-mac-mchlp1745/15/mac/15"
+        },
+        {
+          "title": "Use desktop stacks · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/organize-files-on-your-desktop-mh35846/mac"
+        }
+      ],
+      "path": "skills/system/macos-finder/en/sort-groups/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/en/sort-groups/SKILL.md",
+      "webPath": "skills/system/macos-finder/en/sort-groups/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/en/sort-groups/",
+      "assets": [
+        "skills/system/macos-finder/en/sort-groups/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "views"
+    },
+    {
+      "id": "macos-finder/en/spotlight-operators",
+      "slug": "spotlight-operators",
+      "name": "macos-finder-spotlight-operators",
+      "title": "Spotlight keywords, phrases and dates",
+      "description": "Combine metadata fields, quoted phrases and Boolean operators directly in Finder search.",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "kind:pdf",
+        "name:",
+        "tag:",
+        "date:",
+        "AND OR NOT"
+      ],
+      "sources": [
+        {
+          "title": "Narrow your search results in Finder · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/narrow-search-results-in-finder-mh15155/mac"
+        },
+        {
+          "title": "Narrow your search results in Spotlight · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/narrow-search-results-in-spotlight-mchl4d69efd3/26/mac/26"
+        }
+      ],
+      "path": "skills/system/macos-finder/en/spotlight-operators/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/en/spotlight-operators/SKILL.md",
+      "webPath": "skills/system/macos-finder/en/spotlight-operators/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/en/spotlight-operators/",
+      "assets": [
+        "skills/system/macos-finder/en/spotlight-operators/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "search"
+    },
+    {
+      "id": "macos-finder/en/spring-loading",
+      "slug": "spring-loading",
+      "name": "macos-finder-spring-loading",
+      "title": "Spring-loaded folders during a drag",
+      "description": "Descend through several folders in one drag and adjust the hover delay.",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Spring-loading",
+        "Pointer Control",
+        "Drag and drop"
+      ],
+      "sources": [
+        {
+          "title": "Change Pointer Control settings · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/change-pointer-control-settings-accessibility-unac899/26/mac/26"
+        },
+        {
+          "title": "Drag and drop items · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/drag-and-drop-items-mh35852/mac"
+        }
+      ],
+      "path": "skills/system/macos-finder/en/spring-loading/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/en/spring-loading/SKILL.md",
+      "webPath": "skills/system/macos-finder/en/spring-loading/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/en/spring-loading/",
+      "assets": [
+        "skills/system/macos-finder/en/spring-loading/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "navigation"
+    },
+    {
+      "id": "macos-finder/en/stationery-pad",
+      "slug": "stationery-pad",
+      "name": "macos-finder-stationery-pad",
+      "title": "Locked documents and Stationery Pad templates",
+      "description": "Protect a master from casual edits or make Finder create a working copy on each open.",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Locked",
+        "Stationery Pad",
+        "General"
+      ],
+      "sources": [
+        {
+          "title": "Lock a document · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/lock-a-document-on-mac-mchlp1342/mac"
+        },
+        {
+          "title": "Get file, folder, and disk information · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/get-file-folder-and-disk-information-on-mac-mchlp1774/mac"
+        }
+      ],
+      "path": "skills/system/macos-finder/en/stationery-pad/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/en/stationery-pad/SKILL.md",
+      "webPath": "skills/system/macos-finder/en/stationery-pad/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/en/stationery-pad/",
+      "assets": [
+        "skills/system/macos-finder/en/stationery-pad/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "info"
+    },
+    {
+      "id": "macos-finder/en/tag-settings",
+      "slug": "tag-settings",
+      "name": "macos-finder-tag-settings",
+      "title": "Favorite tags and global label changes",
+      "description": "Configure seven shortcut positions and separate hiding a tag from deleting it across files.",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Favorite Tags",
+        "Delete Tag",
+        "Sidebar"
+      ],
+      "sources": [
+        {
+          "title": "Use tags to organize files · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/tag-files-and-folders-mchlp15236/26/mac/26"
+        },
+        {
+          "title": "Change Finder settings · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/change-finder-settings-on-mac-mchlp2803/27/mac/27"
+        }
+      ],
+      "path": "skills/system/macos-finder/en/tag-settings/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/en/tag-settings/SKILL.md",
+      "webPath": "skills/system/macos-finder/en/tag-settings/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/en/tag-settings/",
+      "assets": [
+        "skills/system/macos-finder/en/tag-settings/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "search"
+    },
+    {
+      "id": "macos-finder/en/view-defaults",
+      "slug": "view-defaults",
+      "name": "macos-finder-view-defaults",
+      "title": "View defaults and folder size totals",
+      "description": "Control which folders inherit a layout and calculate directory sizes in List view.",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Show View Options",
+        "Use as Defaults",
+        "Calculate all sizes"
+      ],
+      "sources": [
+        {
+          "title": "Change how folders are displayed · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/change-folders-displayed-finder-mac-mchldaafb302/26/mac/26"
+        },
+        {
+          "title": "Get file, folder, and disk information · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/get-file-folder-and-disk-information-on-mac-mchlp1774/mac"
+        }
+      ],
+      "path": "skills/system/macos-finder/en/view-defaults/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/en/view-defaults/SKILL.md",
+      "webPath": "skills/system/macos-finder/en/view-defaults/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/en/view-defaults/",
+      "assets": [
+        "skills/system/macos-finder/en/view-defaults/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "views"
+    },
+    {
+      "id": "macos-finder/en/window-tabs",
+      "slug": "window-tabs",
+      "name": "macos-finder-window-tabs",
+      "title": "Merge windows and detach Finder tabs",
+      "description": "Keep several locations in one window or separate two tabs for side-by-side transfers.",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "New Tab",
+        "Merge All Windows",
+        "Tab Overview"
+      ],
+      "sources": [
+        {
+          "title": "Use tabs in windows · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/use-tabs-in-windows-mchla4695cce/26/mac/26"
+        },
+        {
+          "title": "Change how folders open in the Finder · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/change-how-folders-open-in-the-finder-on-mac-mchlp1032/mac"
+        }
+      ],
+      "path": "skills/system/macos-finder/en/window-tabs/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/en/window-tabs/SKILL.md",
+      "webPath": "skills/system/macos-finder/en/window-tabs/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/en/window-tabs/",
+      "assets": [
+        "skills/system/macos-finder/en/window-tabs/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "navigation"
+    },
+    {
+      "id": "macos-finder/en/zip-archives",
+      "slug": "zip-archives",
+      "name": "macos-finder-zip-archives",
+      "title": "ZIP archive names and folder structure",
+      "description": "Control the top level of an archive and locate the expanded contents.",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Compress",
+        "Archive.zip",
+        "Expand"
+      ],
+      "sources": [
+        {
+          "title": "Zip and unzip files and folders · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/zip-and-unzip-files-and-folders-on-mac-mchlp2528/26/mac/26"
+        },
+        {
+          "title": "If you can’t compress a file or folder · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/if-you-cant-compress-a-file-or-folder-on-mac-mchlp2617/mac"
+        }
+      ],
+      "path": "skills/system/macos-finder/en/zip-archives/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/en/zip-archives/SKILL.md",
+      "webPath": "skills/system/macos-finder/en/zip-archives/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/en/zip-archives/",
+      "assets": [
+        "skills/system/macos-finder/en/zip-archives/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "files"
+    },
+    {
+      "id": "macos-finder/zh-CN/airdrop",
+      "slug": "airdrop",
+      "name": "macos-finder-airdrop",
+      "title": "隔空投送的发现范围与代码",
+      "description": "将所选文件发送到附近的 Apple 设备，并找到接收或代码提示。",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "隔空投送",
+        "仅限联系人",
+        "隔空投送代码"
+      ],
+      "sources": [
+        {
+          "title": "使用隔空投送向附近 Apple 设备发送项目 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mh35868/mac"
+        },
+        {
+          "title": "Mac 键盘快捷键 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/102650"
+        }
+      ],
+      "path": "skills/system/macos-finder/zh-CN/airdrop/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/zh-CN/airdrop/SKILL.md",
+      "webPath": "skills/system/macos-finder/zh-CN/airdrop/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/zh-CN/airdrop/",
+      "assets": [
+        "skills/system/macos-finder/zh-CN/airdrop/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sharing"
+    },
+    {
+      "id": "macos-finder/zh-CN/batch-rename",
+      "slug": "batch-rename",
+      "name": "macos-finder-batch-rename",
+      "title": "批量重新命名与编号格式",
+      "description": "一次替换匹配文本、添加前后缀，或生成带编号的新名称。",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "替换文本",
+        "添加文本",
+        "格式",
+        "计数"
+      ],
+      "sources": [
+        {
+          "title": "给文件、文件夹和磁盘重新命名 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mchlp1144/26/mac/26"
+        },
+        {
+          "title": "显示或隐藏文件扩展名 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mchlp2304/26/mac/26"
+        }
+      ],
+      "path": "skills/system/macos-finder/zh-CN/batch-rename/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/zh-CN/batch-rename/SKILL.md",
+      "webPath": "skills/system/macos-finder/zh-CN/batch-rename/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/zh-CN/batch-rename/",
+      "assets": [
+        "skills/system/macos-finder/zh-CN/batch-rename/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "files"
+    },
+    {
+      "id": "macos-finder/zh-CN/column-list",
+      "slug": "column-list",
+      "name": "macos-finder-column-list",
+      "title": "分栏宽度与列表展开",
+      "description": "按长文件名调整多栏宽度，在列表内逐层展开子文件夹。",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "分栏视图",
+        "调整分栏大小",
+        "列表视图"
+      ],
+      "sources": [
+        {
+          "title": "更改文件夹的显示方式 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mchldaafb302/mac"
+        },
+        {
+          "title": "在访达中排序和排列项目 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mchlp1745/26/mac/26"
+        }
+      ],
+      "path": "skills/system/macos-finder/zh-CN/column-list/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/zh-CN/column-list/SKILL.md",
+      "webPath": "skills/system/macos-finder/zh-CN/column-list/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/zh-CN/column-list/",
+      "assets": [
+        "skills/system/macos-finder/zh-CN/column-list/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "views"
+    },
+    {
+      "id": "macos-finder/zh-CN/compound-criteria",
+      "slug": "compound-criteria",
+      "name": "macos-finder-compound-criteria",
+      "title": "嵌套“任一”“所有”和“无”条件",
+      "description": "让访达接受多种文件类型，同时要求所有结果满足共同限制。",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "布尔搜索",
+        "任一",
+        "所有",
+        "无"
+      ],
+      "sources": [
+        {
+          "title": "在访达中缩小搜索结果范围 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mh15155/26/mac/26"
+        },
+        {
+          "title": "创建或更改智能文件夹 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mchlp2804/26/mac/26"
+        }
+      ],
+      "path": "skills/system/macos-finder/zh-CN/compound-criteria/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/zh-CN/compound-criteria/SKILL.md",
+      "webPath": "skills/system/macos-finder/zh-CN/compound-criteria/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/zh-CN/compound-criteria/",
+      "assets": [
+        "skills/system/macos-finder/zh-CN/compound-criteria/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "search"
+    },
+    {
+      "id": "macos-finder/zh-CN/connect-server",
+      "slug": "connect-server",
+      "name": "macos-finder-connect-server",
+      "title": "连接 SMB 与 WebDAV 宗卷",
+      "description": "按协议填写服务器地址，选择身份并挂载指定的网络共享。",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "连接服务器",
+        "SMB",
+        "WebDAV",
+        "AFP"
+      ],
+      "sources": [
+        {
+          "title": "将 Mac 连接到共享的电脑和服务器 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mchlp1140/mac"
+        },
+        {
+          "title": "可以连接的服务器和共享电脑 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mchlp3015/mac"
+        },
+        {
+          "title": "连接到 WebDAV 服务器或断开连接 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mchlp1546/27/mac/27"
+        }
+      ],
+      "path": "skills/system/macos-finder/zh-CN/connect-server/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/zh-CN/connect-server/SKILL.md",
+      "webPath": "skills/system/macos-finder/zh-CN/connect-server/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/zh-CN/connect-server/",
+      "assets": [
+        "skills/system/macos-finder/zh-CN/connect-server/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sharing"
+    },
+    {
+      "id": "macos-finder/zh-CN/create-pdf",
+      "slug": "create-pdf",
+      "name": "macos-finder-create-pdf",
+      "title": "按选择顺序创建 PDF",
+      "description": "在访达中合并图像和已有 PDF，控制首页和输出名称。",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "快速操作",
+        "创建 PDF",
+        "选择顺序"
+      ],
+      "sources": [
+        {
+          "title": "将文件合并到 PDF 中 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mchl21ac2368/27/mac/27"
+        },
+        {
+          "title": "在访达中执行快速操作 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mchl97ff9142/mac"
+        }
+      ],
+      "path": "skills/system/macos-finder/zh-CN/create-pdf/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/zh-CN/create-pdf/SKILL.md",
+      "webPath": "skills/system/macos-finder/zh-CN/create-pdf/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/zh-CN/create-pdf/",
+      "assets": [
+        "skills/system/macos-finder/zh-CN/create-pdf/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "files"
+    },
+    {
+      "id": "macos-finder/zh-CN/custom-icons",
+      "slug": "custom-icons",
+      "name": "macos-finder-custom-icons",
+      "title": "粘贴与还原文件夹图标",
+      "description": "找准简介中的小图标，区分粘贴图像与设置文件夹颜色、符号。",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "自定义图标",
+        "显示简介",
+        "自定义文件夹"
+      ],
+      "sources": [
+        {
+          "title": "自定义文件夹和文件的外观 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mchlp2313/mac"
+        },
+        {
+          "title": "获取文件、文件夹和磁盘信息 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mchlp1774/mac"
+        }
+      ],
+      "path": "skills/system/macos-finder/zh-CN/custom-icons/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/zh-CN/custom-icons/SKILL.md",
+      "webPath": "skills/system/macos-finder/zh-CN/custom-icons/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/zh-CN/custom-icons/",
+      "assets": [
+        "skills/system/macos-finder/zh-CN/custom-icons/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "info"
+    },
+    {
+      "id": "macos-finder/zh-CN/default-app",
+      "slug": "default-app",
+      "name": "macos-finder-default-app",
+      "title": "打开方式与文件类型默认 App",
+      "description": "为本次打开、单个文稿或同类文件分别指定 App。",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "打开方式",
+        "全部更改",
+        "名称与扩展名"
+      ],
+      "sources": [
+        {
+          "title": "选取打开文件的 App · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mh35597/26/mac/26"
+        },
+        {
+          "title": "显示或隐藏文件扩展名 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mchlp2304/26/mac/26"
+        }
+      ],
+      "path": "skills/system/macos-finder/zh-CN/default-app/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/zh-CN/default-app/SKILL.md",
+      "webPath": "skills/system/macos-finder/zh-CN/default-app/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/zh-CN/default-app/",
+      "assets": [
+        "skills/system/macos-finder/zh-CN/default-app/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "info"
+    },
+    {
+      "id": "macos-finder/zh-CN/delete-immediately",
+      "slug": "delete-immediately",
+      "name": "macos-finder-delete-immediately",
+      "title": "立即删除、放回原处与清倒废纸篓",
+      "description": "区分删除范围，判断文件何时仍可从废纸篓恢复。",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "立即删除",
+        "放回原处",
+        "清倒废纸篓"
+      ],
+      "sources": [
+        {
+          "title": "删除文件和文件夹 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mchlp1093/mac"
+        },
+        {
+          "title": "Mac 键盘快捷键 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/102650"
+        }
+      ],
+      "path": "skills/system/macos-finder/zh-CN/delete-immediately/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/zh-CN/delete-immediately/SKILL.md",
+      "webPath": "skills/system/macos-finder/zh-CN/delete-immediately/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/zh-CN/delete-immediately/",
+      "assets": [
+        "skills/system/macos-finder/zh-CN/delete-immediately/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "files"
+    },
+    {
+      "id": "macos-finder/zh-CN/drag-alias",
+      "slug": "drag-alias",
+      "name": "macos-finder-drag-alias",
+      "title": "复制、强制移动与制作替身",
+      "description": "改变跨宗卷拖移的默认行为，或建立指向原件的替身。",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "复制",
+        "制作替身",
+        "显示原身"
+      ],
+      "sources": [
+        {
+          "title": "以文件夹形式整理文件 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mh26885/26/mac/26"
+        },
+        {
+          "title": "创建和移除替身 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mchlp1046/mac"
+        },
+        {
+          "title": "Mac 键盘快捷键 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/102650"
+        }
+      ],
+      "path": "skills/system/macos-finder/zh-CN/drag-alias/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/zh-CN/drag-alias/SKILL.md",
+      "webPath": "skills/system/macos-finder/zh-CN/drag-alias/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/zh-CN/drag-alias/",
+      "assets": [
+        "skills/system/macos-finder/zh-CN/drag-alias/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "files"
+    },
+    {
+      "id": "macos-finder/zh-CN/folder-paths",
+      "slug": "folder-paths",
+      "name": "macos-finder-folder-paths",
+      "title": "前往文件夹与逐层导航",
+      "description": "按绝对路径或个人文件夹路径跳转，再逐层浏览或沿访问记录返回。",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "前往文件夹",
+        "上层文件夹",
+        "路径补全"
+      ],
+      "sources": [
+        {
+          "title": "直接前往特定文件夹 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mchlp1236/26/mac/26"
+        },
+        {
+          "title": "Mac 键盘快捷键 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/102650"
+        }
+      ],
+      "path": "skills/system/macos-finder/zh-CN/folder-paths/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/zh-CN/folder-paths/SKILL.md",
+      "webPath": "skills/system/macos-finder/zh-CN/folder-paths/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/zh-CN/folder-paths/",
+      "assets": [
+        "skills/system/macos-finder/zh-CN/folder-paths/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "navigation"
+    },
+    {
+      "id": "macos-finder/zh-CN/gallery-preview",
+      "slug": "gallery-preview",
+      "name": "macos-finder-gallery-preview",
+      "title": "画廊与预览元数据字段",
+      "description": "在底部缩略图中对比照片，为不同类型的文件选择预览信息和操作。",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "画廊视图",
+        "显示预览",
+        "显示预览选项"
+      ],
+      "sources": [
+        {
+          "title": "在访达中使用预览面板 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mchl1e4644c2/mac"
+        },
+        {
+          "title": "更改文件夹的显示方式 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mchldaafb302/mac"
+        }
+      ],
+      "path": "skills/system/macos-finder/zh-CN/gallery-preview/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/zh-CN/gallery-preview/SKILL.md",
+      "webPath": "skills/system/macos-finder/zh-CN/gallery-preview/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/zh-CN/gallery-preview/",
+      "assets": [
+        "skills/system/macos-finder/zh-CN/gallery-preview/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "views"
+    },
+    {
+      "id": "macos-finder/zh-CN/hidden-system",
+      "slug": "hidden-system",
+      "name": "macos-finder-hidden-system",
+      "title": "显示隐藏文件与搜索系统位置",
+      "description": "区分访达的显示开关与聚焦对不可见文件、系统文件的搜索条件。",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "隐藏文件",
+        "系统文件",
+        "文件可见性"
+      ],
+      "sources": [
+        {
+          "title": "在访达中缩小搜索结果范围 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mh15155/26/mac/26"
+        },
+        {
+          "title": "直接前往特定文件夹 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mchlp1236/26/mac/26"
+        }
+      ],
+      "path": "skills/system/macos-finder/zh-CN/hidden-system/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/zh-CN/hidden-system/SKILL.md",
+      "webPath": "skills/system/macos-finder/zh-CN/hidden-system/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/zh-CN/hidden-system/",
+      "assets": [
+        "skills/system/macos-finder/zh-CN/hidden-system/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "search"
+    },
+    {
+      "id": "macos-finder/zh-CN/icloud-downloads",
+      "slug": "icloud-downloads",
+      "name": "macos-finder-icloud-downloads",
+      "title": "iCloud 云盘的保留下载与移除下载",
+      "description": "让指定文件始终保留下载以便离线使用，或移除本机副本来释放空间。",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "iCloud 状态",
+        "现在下载",
+        "保留下载",
+        "移除下载"
+      ],
+      "sources": [
+        {
+          "title": "处理 iCloud 云盘中的文件夹和文件 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mchl1a02d711/mac"
+        },
+        {
+          "title": "查看 iCloud 云盘文件和文件夹状态 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mchlc994344b/mac"
+        }
+      ],
+      "path": "skills/system/macos-finder/zh-CN/icloud-downloads/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/zh-CN/icloud-downloads/SKILL.md",
+      "webPath": "skills/system/macos-finder/zh-CN/icloud-downloads/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/zh-CN/icloud-downloads/",
+      "assets": [
+        "skills/system/macos-finder/zh-CN/icloud-downloads/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sharing"
+    },
+    {
+      "id": "macos-finder/zh-CN/image-actions",
+      "slug": "image-actions",
+      "name": "macos-finder-image-actions",
+      "title": "旋转、转换图像与移除背景",
+      "description": "用访达快速操作调整方向、导出较小的图像或分离主体。",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "向左旋转",
+        "转换图像",
+        "移除背景"
+      ],
+      "sources": [
+        {
+          "title": "在访达中执行快速操作 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mchl97ff9142/mac"
+        },
+        {
+          "title": "在访达中使用预览面板 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mchl1e4644c2/mac"
+        }
+      ],
+      "path": "skills/system/macos-finder/zh-CN/image-actions/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/zh-CN/image-actions/SKILL.md",
+      "webPath": "skills/system/macos-finder/zh-CN/image-actions/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/zh-CN/image-actions/",
+      "assets": [
+        "skills/system/macos-finder/zh-CN/image-actions/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "files"
+    },
+    {
+      "id": "macos-finder/zh-CN/info-inspector",
+      "slug": "info-inspector",
+      "name": "macos-finder-info-inspector",
+      "title": "显示简介、摘要信息与动态检查器",
+      "description": "区分固定的单项窗口、多项合计和跟随选择刷新的面板。",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "显示简介",
+        "显示摘要信息",
+        "显示检查器"
+      ],
+      "sources": [
+        {
+          "title": "获取文件、文件夹和磁盘信息 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mchlp1774/mac"
+        },
+        {
+          "title": "Mac 键盘快捷键 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/102650"
+        }
+      ],
+      "path": "skills/system/macos-finder/zh-CN/info-inspector/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/zh-CN/info-inspector/SKILL.md",
+      "webPath": "skills/system/macos-finder/zh-CN/info-inspector/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/zh-CN/info-inspector/",
+      "assets": [
+        "skills/system/macos-finder/zh-CN/info-inspector/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "info"
+    },
+    {
+      "id": "macos-finder/zh-CN/markup-trim",
+      "slug": "markup-trim",
+      "name": "macos-finder-markup-trim",
+      "title": "快速查看中的标记与修剪",
+      "description": "在 PDF 或图像上添加批注，或选定音频与视频片段的保留区间。",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "标记",
+        "修剪",
+        "复原"
+      ],
+      "sources": [
+        {
+          "title": "在快速查看中查看和编辑文件 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mh14119/mac"
+        },
+        {
+          "title": "在访达中执行快速操作 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mchl97ff9142/mac"
+        }
+      ],
+      "path": "skills/system/macos-finder/zh-CN/markup-trim/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/zh-CN/markup-trim/SKILL.md",
+      "webPath": "skills/system/macos-finder/zh-CN/markup-trim/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/zh-CN/markup-trim/",
+      "assets": [
+        "skills/system/macos-finder/zh-CN/markup-trim/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "views"
+    },
+    {
+      "id": "macos-finder/zh-CN/merge-folders",
+      "slug": "merge-folders",
+      "name": "macos-finder-merge-folders",
+      "title": "合并或替换同名文件夹",
+      "description": "判断何时能合并独有内容，以及何时需要处理同名冲突。",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "合并",
+        "替换",
+        "按住 Option 拖移"
+      ],
+      "sources": [
+        {
+          "title": "以文件夹形式整理文件 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mh26885/26/mac/26"
+        },
+        {
+          "title": "拖放项目 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mh35852/mac"
+        }
+      ],
+      "path": "skills/system/macos-finder/zh-CN/merge-folders/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/zh-CN/merge-folders/SKILL.md",
+      "webPath": "skills/system/macos-finder/zh-CN/merge-folders/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/zh-CN/merge-folders/",
+      "assets": [
+        "skills/system/macos-finder/zh-CN/merge-folders/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "files"
+    },
+    {
+      "id": "macos-finder/zh-CN/move-here",
+      "slug": "move-here",
+      "name": "macos-finder-move-here",
+      "title": "拷贝后用 Option 键移动项目",
+      "description": "到达目标位置后再决定移动剪贴板中的项目，还是保留两份。",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "将项目移到这里",
+        "拷贝",
+        "粘贴项目"
+      ],
+      "sources": [
+        {
+          "title": "Mac 键盘快捷键 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/102650"
+        },
+        {
+          "title": "以文件夹形式整理文件 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mh26885/26/mac/26"
+        }
+      ],
+      "path": "skills/system/macos-finder/zh-CN/move-here/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/zh-CN/move-here/SKILL.md",
+      "webPath": "skills/system/macos-finder/zh-CN/move-here/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/zh-CN/move-here/",
+      "assets": [
+        "skills/system/macos-finder/zh-CN/move-here/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "files"
+    },
+    {
+      "id": "macos-finder/zh-CN/multi-tags",
+      "slug": "multi-tags",
+      "name": "macos-finder-multi-tags",
+      "title": "多标签分配、筛选与排序",
+      "description": "筛选同时具有两个标签或任一标签的文件，并按颜色标签整理结果。",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "编辑标签",
+        "标签",
+        "分组方式"
+      ],
+      "sources": [
+        {
+          "title": "使用标签整理文件 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mchlp15236/26/mac/26"
+        },
+        {
+          "title": "在访达中缩小搜索结果范围 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mh15155/26/mac/26"
+        }
+      ],
+      "path": "skills/system/macos-finder/zh-CN/multi-tags/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/zh-CN/multi-tags/SKILL.md",
+      "webPath": "skills/system/macos-finder/zh-CN/multi-tags/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/zh-CN/multi-tags/",
+      "assets": [
+        "skills/system/macos-finder/zh-CN/multi-tags/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "search"
+    },
+    {
+      "id": "macos-finder/zh-CN/open-save",
+      "slug": "open-save",
+      "name": "macos-finder-open-save",
+      "title": "打开与保存对话框的路径快捷键",
+      "description": "让系统文件面板跳到访达中已有的位置，同时保留待保存的文件名。",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "前往文件夹",
+        "桌面",
+        "隐藏文件",
+        "保存对话框"
+      ],
+      "sources": [
+        {
+          "title": "直接前往特定文件夹 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mchlp1236/26/mac/26"
+        },
+        {
+          "title": "Mac 键盘快捷键 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/102650"
+        }
+      ],
+      "path": "skills/system/macos-finder/zh-CN/open-save/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/zh-CN/open-save/SKILL.md",
+      "webPath": "skills/system/macos-finder/zh-CN/open-save/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/zh-CN/open-save/",
+      "assets": [
+        "skills/system/macos-finder/zh-CN/open-save/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "navigation"
+    },
+    {
+      "id": "macos-finder/zh-CN/package-contents",
+      "slug": "package-contents",
+      "name": "macos-finder-package-contents",
+      "title": "显示包内容与隐藏的扩展名",
+      "description": "像浏览目录一样检查 App 包，区分文件名显示方式与项目类型。",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "显示包内容",
+        "应用程序包",
+        "隐藏扩展名"
+      ],
+      "sources": [
+        {
+          "title": "显示或隐藏文件扩展名 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mchlp2304/26/mac/26"
+        },
+        {
+          "title": "在 Mac 上使用访达 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mchlp2605/mac"
+        }
+      ],
+      "path": "skills/system/macos-finder/zh-CN/package-contents/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/zh-CN/package-contents/SKILL.md",
+      "webPath": "skills/system/macos-finder/zh-CN/package-contents/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/zh-CN/package-contents/",
+      "assets": [
+        "skills/system/macos-finder/zh-CN/package-contents/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "info"
+    },
+    {
+      "id": "macos-finder/zh-CN/path-status",
+      "slug": "path-status",
+      "name": "macos-finder-path-status",
+      "title": "路径栏、状态栏与拷贝路径名称",
+      "description": "定位搜索结果，拷贝完整路径文本并查看磁盘可用空间。",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "显示路径栏",
+        "拷贝为路径名称",
+        "显示状态栏"
+      ],
+      "sources": [
+        {
+          "title": "获取文件、文件夹和磁盘信息 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mchlp1774/mac"
+        },
+        {
+          "title": "Mac 键盘快捷键 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/102650"
+        }
+      ],
+      "path": "skills/system/macos-finder/zh-CN/path-status/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/zh-CN/path-status/SKILL.md",
+      "webPath": "skills/system/macos-finder/zh-CN/path-status/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/zh-CN/path-status/",
+      "assets": [
+        "skills/system/macos-finder/zh-CN/path-status/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "navigation"
+    },
+    {
+      "id": "macos-finder/zh-CN/quick-look",
+      "slug": "quick-look",
+      "name": "macos-finder-quick-look",
+      "title": "快速查看幻灯片与索引表",
+      "description": "以网格总览所选文件，逐项查看大图或全屏播放。",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "快速查看",
+        "幻灯片放映",
+        "索引表"
+      ],
+      "sources": [
+        {
+          "title": "在快速查看中查看和编辑文件 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mh14119/mac"
+        },
+        {
+          "title": "Mac 键盘快捷键 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/102650"
+        }
+      ],
+      "path": "skills/system/macos-finder/zh-CN/quick-look/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/zh-CN/quick-look/SKILL.md",
+      "webPath": "skills/system/macos-finder/zh-CN/quick-look/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/zh-CN/quick-look/",
+      "assets": [
+        "skills/system/macos-finder/zh-CN/quick-look/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "views"
+    },
+    {
+      "id": "macos-finder/zh-CN/search-scope",
+      "slug": "search-scope",
+      "name": "macos-finder-search-scope",
+      "title": "访达搜索范围与默认位置",
+      "description": "将查询限制在当前目录树，或扩大到 Mac 上已编入索引的位置。",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "查找",
+        "这台 Mac",
+        "搜索当前文件夹"
+      ],
+      "sources": [
+        {
+          "title": "更改访达设置 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mchlp2803/26/mac/26"
+        },
+        {
+          "title": "在访达中缩小搜索结果范围 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mh15155/26/mac/26"
+        }
+      ],
+      "path": "skills/system/macos-finder/zh-CN/search-scope/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/zh-CN/search-scope/SKILL.md",
+      "webPath": "skills/system/macos-finder/zh-CN/search-scope/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/zh-CN/search-scope/",
+      "assets": [
+        "skills/system/macos-finder/zh-CN/search-scope/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "search"
+    },
+    {
+      "id": "macos-finder/zh-CN/server-login",
+      "slug": "server-login",
+      "name": "macos-finder-server-login",
+      "title": "服务器收藏、钥匙串与登录挂载",
+      "description": "保存共享地址、记住登录信息，并在登录 Mac 时自动重新挂载宗卷。",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "个人收藏服务器",
+        "钥匙串",
+        "登录时打开"
+      ],
+      "sources": [
+        {
+          "title": "将 Mac 连接到共享的电脑和服务器 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mchlp1140/mac"
+        },
+        {
+          "title": "登录时自动打开项目 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mh15189/26/mac/26"
+        }
+      ],
+      "path": "skills/system/macos-finder/zh-CN/server-login/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/zh-CN/server-login/SKILL.md",
+      "webPath": "skills/system/macos-finder/zh-CN/server-login/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/zh-CN/server-login/",
+      "assets": [
+        "skills/system/macos-finder/zh-CN/server-login/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sharing"
+    },
+    {
+      "id": "macos-finder/zh-CN/sharing-permissions",
+      "slug": "sharing-permissions",
+      "name": "macos-finder-sharing-permissions",
+      "title": "所有权与包含项目的权限",
+      "description": "分配用户访问权限、转移所有权，并区分单个文件夹与递归更改。",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "共享与权限",
+        "应用到包含的项目",
+        "所有者"
+      ],
+      "sources": [
+        {
+          "title": "更改文件、文件夹或磁盘的权限 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mchlp1203/26/mac/26"
+        },
+        {
+          "title": "获取文件、文件夹和磁盘信息 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mchlp1774/mac"
+        }
+      ],
+      "path": "skills/system/macos-finder/zh-CN/sharing-permissions/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/zh-CN/sharing-permissions/SKILL.md",
+      "webPath": "skills/system/macos-finder/zh-CN/sharing-permissions/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/zh-CN/sharing-permissions/",
+      "assets": [
+        "skills/system/macos-finder/zh-CN/sharing-permissions/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "info"
+    },
+    {
+      "id": "macos-finder/zh-CN/sidebar-toolbar",
+      "slug": "sidebar-toolbar",
+      "name": "macos-finder-sidebar-toolbar",
+      "title": "边栏个人收藏与工具栏快捷入口",
+      "description": "将位置、App 和脚本固定到访达，调整入口顺序时原件留在原处。",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "个人收藏",
+        "自定义工具栏",
+        "按住 Command 拖移"
+      ],
+      "sources": [
+        {
+          "title": "自定义访达边栏 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mchl83c9e8b8/27/mac/27"
+        },
+        {
+          "title": "自定义访达工具栏 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mchlp3011/mac"
+        }
+      ],
+      "path": "skills/system/macos-finder/zh-CN/sidebar-toolbar/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/zh-CN/sidebar-toolbar/SKILL.md",
+      "webPath": "skills/system/macos-finder/zh-CN/sidebar-toolbar/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/zh-CN/sidebar-toolbar/",
+      "assets": [
+        "skills/system/macos-finder/zh-CN/sidebar-toolbar/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "navigation"
+    },
+    {
+      "id": "macos-finder/zh-CN/smart-folders",
+      "slug": "smart-folders",
+      "name": "macos-finder-smart-folders",
+      "title": "保存与修改智能文件夹",
+      "description": "把可复用的搜索放到边栏，区分实时结果与原件的实际位置。",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "新建智能文件夹",
+        "添加到边栏",
+        "显示搜索条件"
+      ],
+      "sources": [
+        {
+          "title": "创建或更改智能文件夹 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mchlp2804/26/mac/26"
+        },
+        {
+          "title": "在访达中缩小搜索结果范围 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mh15155/26/mac/26"
+        }
+      ],
+      "path": "skills/system/macos-finder/zh-CN/smart-folders/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/zh-CN/smart-folders/SKILL.md",
+      "webPath": "skills/system/macos-finder/zh-CN/smart-folders/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/zh-CN/smart-folders/",
+      "assets": [
+        "skills/system/macos-finder/zh-CN/smart-folders/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "search"
+    },
+    {
+      "id": "macos-finder/zh-CN/smb-sharing",
+      "slug": "smb-sharing",
+      "name": "macos-finder-smb-sharing",
+      "title": "通过 SMB 文件共享发布文件夹",
+      "description": "指定共享目录和各用户的权限，再从另一台 Mac 的访达连接。",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "文件共享",
+        "共享文件夹",
+        "SMB"
+      ],
+      "sources": [
+        {
+          "title": "设置文件共享 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mh17131/mac"
+        },
+        {
+          "title": "设置 SMB 文件共享 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mh14107/mac"
+        }
+      ],
+      "path": "skills/system/macos-finder/zh-CN/smb-sharing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/zh-CN/smb-sharing/SKILL.md",
+      "webPath": "skills/system/macos-finder/zh-CN/smb-sharing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/zh-CN/smb-sharing/",
+      "assets": [
+        "skills/system/macos-finder/zh-CN/smb-sharing/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sharing"
+    },
+    {
+      "id": "macos-finder/zh-CN/sort-groups",
+      "slug": "sort-groups",
+      "name": "macos-finder-sort-groups",
+      "title": "排序、分组与桌面叠放",
+      "description": "在组内排序，让文件夹排在前面，并在原位整理桌面文件。",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "排序方式",
+        "分组方式",
+        "使用叠放"
+      ],
+      "sources": [
+        {
+          "title": "在访达中排序和排列项目 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mchlp1745/26/mac/26"
+        },
+        {
+          "title": "使用桌面叠放 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mh35846/26/mac/26"
+        }
+      ],
+      "path": "skills/system/macos-finder/zh-CN/sort-groups/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/zh-CN/sort-groups/SKILL.md",
+      "webPath": "skills/system/macos-finder/zh-CN/sort-groups/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/zh-CN/sort-groups/",
+      "assets": [
+        "skills/system/macos-finder/zh-CN/sort-groups/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "views"
+    },
+    {
+      "id": "macos-finder/zh-CN/spotlight-operators",
+      "slug": "spotlight-operators",
+      "name": "macos-finder-spotlight-operators",
+      "title": "聚焦关键词、短语与日期",
+      "description": "在访达搜索栏中组合元数据字段、带引号的短语和布尔运算符。",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "种类",
+        "名称",
+        "标签",
+        "日期",
+        "布尔运算"
+      ],
+      "sources": [
+        {
+          "title": "在访达中缩小搜索结果范围 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mh15155/26/mac/26"
+        },
+        {
+          "title": "在聚焦中缩小搜索结果范围 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mchl4d69efd3/mac"
+        }
+      ],
+      "path": "skills/system/macos-finder/zh-CN/spotlight-operators/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/zh-CN/spotlight-operators/SKILL.md",
+      "webPath": "skills/system/macos-finder/zh-CN/spotlight-operators/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/zh-CN/spotlight-operators/",
+      "assets": [
+        "skills/system/macos-finder/zh-CN/spotlight-operators/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "search"
+    },
+    {
+      "id": "macos-finder/zh-CN/spring-loading",
+      "slug": "spring-loading",
+      "name": "macos-finder-spring-loading",
+      "title": "拖移时弹开载入文件夹",
+      "description": "一次拖移逐层进入文件夹，并调整悬停等待时间。",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "弹开载入",
+        "指针控制",
+        "拖放"
+      ],
+      "sources": [
+        {
+          "title": "更改指针控制设置 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/unac899/26/mac/26"
+        },
+        {
+          "title": "拖放项目 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mh35852/mac"
+        }
+      ],
+      "path": "skills/system/macos-finder/zh-CN/spring-loading/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/zh-CN/spring-loading/SKILL.md",
+      "webPath": "skills/system/macos-finder/zh-CN/spring-loading/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/zh-CN/spring-loading/",
+      "assets": [
+        "skills/system/macos-finder/zh-CN/spring-loading/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "navigation"
+    },
+    {
+      "id": "macos-finder/zh-CN/stationery-pad",
+      "slug": "stationery-pad",
+      "name": "macos-finder-stationery-pad",
+      "title": "锁定文稿与文稿模板",
+      "description": "避免误改母版，或让访达每次打开时生成工作副本。",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "已锁定",
+        "文稿模板",
+        "Stationery Pad",
+        "通用"
+      ],
+      "sources": [
+        {
+          "title": "锁定文稿 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mchlp1342/27/mac/27"
+        },
+        {
+          "title": "获取文件、文件夹和磁盘信息 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mchlp1774/mac"
+        }
+      ],
+      "path": "skills/system/macos-finder/zh-CN/stationery-pad/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/zh-CN/stationery-pad/SKILL.md",
+      "webPath": "skills/system/macos-finder/zh-CN/stationery-pad/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/zh-CN/stationery-pad/",
+      "assets": [
+        "skills/system/macos-finder/zh-CN/stationery-pad/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "info"
+    },
+    {
+      "id": "macos-finder/zh-CN/tag-settings",
+      "slug": "tag-settings",
+      "name": "macos-finder-tag-settings",
+      "title": "个人收藏标签与全局修改",
+      "description": "设置七个快捷位置，区分隐藏标签与从所有文件删除标签。",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "个人收藏标签",
+        "删除标签",
+        "边栏"
+      ],
+      "sources": [
+        {
+          "title": "使用标签整理文件 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mchlp15236/26/mac/26"
+        },
+        {
+          "title": "更改访达设置 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mchlp2803/26/mac/26"
+        }
+      ],
+      "path": "skills/system/macos-finder/zh-CN/tag-settings/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/zh-CN/tag-settings/SKILL.md",
+      "webPath": "skills/system/macos-finder/zh-CN/tag-settings/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/zh-CN/tag-settings/",
+      "assets": [
+        "skills/system/macos-finder/zh-CN/tag-settings/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "search"
+    },
+    {
+      "id": "macos-finder/zh-CN/view-defaults",
+      "slug": "view-defaults",
+      "name": "macos-finder-view-defaults",
+      "title": "默认视图与文件夹大小合计",
+      "description": "控制哪些文件夹沿用布局，在列表视图中计算目录大小。",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "查看显示选项",
+        "用作默认",
+        "计算所有大小"
+      ],
+      "sources": [
+        {
+          "title": "更改文件夹的显示方式 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mchldaafb302/mac"
+        },
+        {
+          "title": "获取文件、文件夹和磁盘信息 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mchlp1774/mac"
+        }
+      ],
+      "path": "skills/system/macos-finder/zh-CN/view-defaults/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/zh-CN/view-defaults/SKILL.md",
+      "webPath": "skills/system/macos-finder/zh-CN/view-defaults/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/zh-CN/view-defaults/",
+      "assets": [
+        "skills/system/macos-finder/zh-CN/view-defaults/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "views"
+    },
+    {
+      "id": "macos-finder/zh-CN/window-tabs",
+      "slug": "window-tabs",
+      "name": "macos-finder-window-tabs",
+      "title": "合并窗口与拆分访达标签页",
+      "description": "在一个窗口保留多个位置，或拆分标签页以便并排传输文件。",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "新建标签页",
+        "合并所有窗口",
+        "标签页概览"
+      ],
+      "sources": [
+        {
+          "title": "在窗口中使用标签页 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mchla4695cce/mac"
+        },
+        {
+          "title": "更改文件夹的打开方式 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mchlp1032/26/mac/26"
+        }
+      ],
+      "path": "skills/system/macos-finder/zh-CN/window-tabs/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/zh-CN/window-tabs/SKILL.md",
+      "webPath": "skills/system/macos-finder/zh-CN/window-tabs/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/zh-CN/window-tabs/",
+      "assets": [
+        "skills/system/macos-finder/zh-CN/window-tabs/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "navigation"
+    },
+    {
+      "id": "macos-finder/zh-CN/zip-archives",
+      "slug": "zip-archives",
+      "name": "macos-finder-zip-archives",
+      "title": "ZIP 归档命名与目录层级",
+      "description": "控制压缩包的顶层结构，并定位解压后的内容。",
+      "app": "macos-finder",
+      "appName": "Apple Finder",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "压缩",
+        "归档.zip",
+        "解压缩"
+      ],
+      "sources": [
+        {
+          "title": "压缩和解压缩文件和文件夹 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mchlp2528/15/mac/15"
+        },
+        {
+          "title": "如果不能压缩文件或文件夹 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mchlp2617/mac"
+        }
+      ],
+      "path": "skills/system/macos-finder/zh-CN/zip-archives/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-finder/zh-CN/zip-archives/SKILL.md",
+      "webPath": "skills/system/macos-finder/zh-CN/zip-archives/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-finder/zh-CN/zip-archives/",
+      "assets": [
+        "skills/system/macos-finder/zh-CN/zip-archives/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "files"
     },
     {
       "id": "macos-preview/en/adjust-color",

@@ -1,0 +1,118 @@
+{
+  "id": "macos-finder",
+  "name": "Apple Finder",
+  "shortName": "Finder",
+  "category": "system",
+  "aliases": [
+    "Finder",
+    "macOS Finder",
+    "Finder.app",
+    "Mac Finder",
+    "访达",
+    "Mac 访达",
+    "苹果访达"
+  ],
+  "description": {
+    "en": "Navigate folders, manage files in batches, save live searches and control access to iCloud and network volumes on Mac.",
+    "zh-CN": "在 Mac 上浏览文件夹、批量处理文件、保存动态搜索，并管理 iCloud 云盘和网络宗卷的访问。"
+  },
+  "website": "https://support.apple.com/guide/mac-help/get-to-know-the-finder-mchlp2605/mac",
+  "os": [
+    "macos"
+  ],
+  "brandColor": "#2387EB",
+  "sections": [
+    {
+      "id": "navigation",
+      "title": {
+        "en": "Navigation",
+        "zh-CN": "导航"
+      },
+      "skills": [
+        "folder-paths",
+        "path-status",
+        "window-tabs",
+        "sidebar-toolbar",
+        "open-save",
+        "spring-loading"
+      ]
+    },
+    {
+      "id": "views",
+      "title": {
+        "en": "Views",
+        "zh-CN": "视图"
+      },
+      "skills": [
+        "column-list",
+        "view-defaults",
+        "sort-groups",
+        "gallery-preview",
+        "quick-look",
+        "markup-trim"
+      ]
+    },
+    {
+      "id": "files",
+      "title": {
+        "en": "File Actions",
+        "zh-CN": "文件操作"
+      },
+      "skills": [
+        "move-here",
+        "drag-alias",
+        "merge-folders",
+        "batch-rename",
+        "delete-immediately",
+        "zip-archives",
+        "image-actions",
+        "create-pdf"
+      ]
+    },
+    {
+      "id": "search",
+      "title": {
+        "en": "Search & Tags",
+        "zh-CN": "搜索与标签"
+      },
+      "skills": [
+        "search-scope",
+        "spotlight-operators",
+        "compound-criteria",
+        "hidden-system",
+        "smart-folders",
+        "multi-tags",
+        "tag-settings"
+      ]
+    },
+    {
+      "id": "info",
+      "title": {
+        "en": "Get Info",
+        "zh-CN": "显示简介"
+      },
+      "skills": [
+        "info-inspector",
+        "default-app",
+        "stationery-pad",
+        "custom-icons",
+        "sharing-permissions",
+        "package-contents"
+      ]
+    },
+    {
+      "id": "sharing",
+      "title": {
+        "en": "Cloud & Sharing",
+        "zh-CN": "云盘与共享"
+      },
+      "skills": [
+        "icloud-downloads",
+        "connect-server",
+        "server-login",
+        "smb-sharing",
+        "airdrop"
+      ]
+    }
+  ]
+}

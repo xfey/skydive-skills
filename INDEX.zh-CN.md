@@ -2955,6 +2955,47 @@
 
 ## 系统与效率工具 (`system`)
 
+### [Apple Finder](./skills/system/macos-finder/zh-CN/INDEX.md)
+
+- **[隔空投送的发现范围与代码](./skills/system/macos-finder/zh-CN/airdrop/SKILL.md)** — 将所选文件发送到附近的 Apple 设备，并找到接收或代码提示。
+- **[批量重新命名与编号格式](./skills/system/macos-finder/zh-CN/batch-rename/SKILL.md)** — 一次替换匹配文本、添加前后缀，或生成带编号的新名称。
+- **[分栏宽度与列表展开](./skills/system/macos-finder/zh-CN/column-list/SKILL.md)** — 按长文件名调整多栏宽度，在列表内逐层展开子文件夹。
+- **[嵌套“任一”“所有”和“无”条件](./skills/system/macos-finder/zh-CN/compound-criteria/SKILL.md)** — 让访达接受多种文件类型，同时要求所有结果满足共同限制。
+- **[连接 SMB 与 WebDAV 宗卷](./skills/system/macos-finder/zh-CN/connect-server/SKILL.md)** — 按协议填写服务器地址，选择身份并挂载指定的网络共享。
+- **[按选择顺序创建 PDF](./skills/system/macos-finder/zh-CN/create-pdf/SKILL.md)** — 在访达中合并图像和已有 PDF，控制首页和输出名称。
+- **[粘贴与还原文件夹图标](./skills/system/macos-finder/zh-CN/custom-icons/SKILL.md)** — 找准简介中的小图标，区分粘贴图像与设置文件夹颜色、符号。
+- **[打开方式与文件类型默认 App](./skills/system/macos-finder/zh-CN/default-app/SKILL.md)** — 为本次打开、单个文稿或同类文件分别指定 App。
+- **[立即删除、放回原处与清倒废纸篓](./skills/system/macos-finder/zh-CN/delete-immediately/SKILL.md)** — 区分删除范围，判断文件何时仍可从废纸篓恢复。
+- **[复制、强制移动与制作替身](./skills/system/macos-finder/zh-CN/drag-alias/SKILL.md)** — 改变跨宗卷拖移的默认行为，或建立指向原件的替身。
+- **[前往文件夹与逐层导航](./skills/system/macos-finder/zh-CN/folder-paths/SKILL.md)** — 按绝对路径或个人文件夹路径跳转，再逐层浏览或沿访问记录返回。
+- **[画廊与预览元数据字段](./skills/system/macos-finder/zh-CN/gallery-preview/SKILL.md)** — 在底部缩略图中对比照片，为不同类型的文件选择预览信息和操作。
+- **[显示隐藏文件与搜索系统位置](./skills/system/macos-finder/zh-CN/hidden-system/SKILL.md)** — 区分访达的显示开关与聚焦对不可见文件、系统文件的搜索条件。
+- **[iCloud 云盘的保留下载与移除下载](./skills/system/macos-finder/zh-CN/icloud-downloads/SKILL.md)** — 让指定文件始终保留下载以便离线使用，或移除本机副本来释放空间。
+- **[旋转、转换图像与移除背景](./skills/system/macos-finder/zh-CN/image-actions/SKILL.md)** — 用访达快速操作调整方向、导出较小的图像或分离主体。
+- **[显示简介、摘要信息与动态检查器](./skills/system/macos-finder/zh-CN/info-inspector/SKILL.md)** — 区分固定的单项窗口、多项合计和跟随选择刷新的面板。
+- **[快速查看中的标记与修剪](./skills/system/macos-finder/zh-CN/markup-trim/SKILL.md)** — 在 PDF 或图像上添加批注，或选定音频与视频片段的保留区间。
+- **[合并或替换同名文件夹](./skills/system/macos-finder/zh-CN/merge-folders/SKILL.md)** — 判断何时能合并独有内容，以及何时需要处理同名冲突。
+- **[拷贝后用 Option 键移动项目](./skills/system/macos-finder/zh-CN/move-here/SKILL.md)** — 到达目标位置后再决定移动剪贴板中的项目，还是保留两份。
+- **[多标签分配、筛选与排序](./skills/system/macos-finder/zh-CN/multi-tags/SKILL.md)** — 筛选同时具有两个标签或任一标签的文件，并按颜色标签整理结果。
+- **[打开与保存对话框的路径快捷键](./skills/system/macos-finder/zh-CN/open-save/SKILL.md)** — 让系统文件面板跳到访达中已有的位置，同时保留待保存的文件名。
+- **[显示包内容与隐藏的扩展名](./skills/system/macos-finder/zh-CN/package-contents/SKILL.md)** — 像浏览目录一样检查 App 包，区分文件名显示方式与项目类型。
+- **[路径栏、状态栏与拷贝路径名称](./skills/system/macos-finder/zh-CN/path-status/SKILL.md)** — 定位搜索结果，拷贝完整路径文本并查看磁盘可用空间。
+- **[快速查看幻灯片与索引表](./skills/system/macos-finder/zh-CN/quick-look/SKILL.md)** — 以网格总览所选文件，逐项查看大图或全屏播放。
+- **[访达搜索范围与默认位置](./skills/system/macos-finder/zh-CN/search-scope/SKILL.md)** — 将查询限制在当前目录树，或扩大到 Mac 上已编入索引的位置。
+- **[服务器收藏、钥匙串与登录挂载](./skills/system/macos-finder/zh-CN/server-login/SKILL.md)** — 保存共享地址、记住登录信息，并在登录 Mac 时自动重新挂载宗卷。
+- **[所有权与包含项目的权限](./skills/system/macos-finder/zh-CN/sharing-permissions/SKILL.md)** — 分配用户访问权限、转移所有权，并区分单个文件夹与递归更改。
+- **[边栏个人收藏与工具栏快捷入口](./skills/system/macos-finder/zh-CN/sidebar-toolbar/SKILL.md)** — 将位置、App 和脚本固定到访达，调整入口顺序时原件留在原处。
+- **[保存与修改智能文件夹](./skills/system/macos-finder/zh-CN/smart-folders/SKILL.md)** — 把可复用的搜索放到边栏，区分实时结果与原件的实际位置。
+- **[通过 SMB 文件共享发布文件夹](./skills/system/macos-finder/zh-CN/smb-sharing/SKILL.md)** — 指定共享目录和各用户的权限，再从另一台 Mac 的访达连接。
+- **[排序、分组与桌面叠放](./skills/system/macos-finder/zh-CN/sort-groups/SKILL.md)** — 在组内排序，让文件夹排在前面，并在原位整理桌面文件。
+- **[聚焦关键词、短语与日期](./skills/system/macos-finder/zh-CN/spotlight-operators/SKILL.md)** — 在访达搜索栏中组合元数据字段、带引号的短语和布尔运算符。
+- **[拖移时弹开载入文件夹](./skills/system/macos-finder/zh-CN/spring-loading/SKILL.md)** — 一次拖移逐层进入文件夹，并调整悬停等待时间。
+- **[锁定文稿与文稿模板](./skills/system/macos-finder/zh-CN/stationery-pad/SKILL.md)** — 避免误改母版，或让访达每次打开时生成工作副本。
+- **[个人收藏标签与全局修改](./skills/system/macos-finder/zh-CN/tag-settings/SKILL.md)** — 设置七个快捷位置，区分隐藏标签与从所有文件删除标签。
+- **[默认视图与文件夹大小合计](./skills/system/macos-finder/zh-CN/view-defaults/SKILL.md)** — 控制哪些文件夹沿用布局，在列表视图中计算目录大小。
+- **[合并窗口与拆分访达标签页](./skills/system/macos-finder/zh-CN/window-tabs/SKILL.md)** — 在一个窗口保留多个位置，或拆分标签页以便并排传输文件。
+- **[ZIP 归档命名与目录层级](./skills/system/macos-finder/zh-CN/zip-archives/SKILL.md)** — 控制压缩包的顶层结构，并定位解压后的内容。
+
 ### [Apple Preview](./skills/system/macos-preview/zh-CN/INDEX.md)
 
 - **[直方图色阶与颜色调整](./skills/system/macos-preview/zh-CN/adjust-color/SKILL.md)** — 设定黑场、中间调与白场，再微调色彩和细节。

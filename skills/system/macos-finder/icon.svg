@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Finder">
+  <defs>
+    <linearGradient id="blue" x2="0" y2="1">
+      <stop stop-color="#69d4ff"/>
+      <stop offset="1" stop-color="#0765e6"/>
+    </linearGradient>
+    <linearGradient id="ice" x2=".25" y2="1">
+      <stop stop-color="#fff"/>
+      <stop offset="1" stop-color="#c4e2ff"/>
+    </linearGradient>
+    <clipPath id="frame"><rect x="4" y="4" width="120" height="120" rx="28"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="url(#blue)" d="M4 4h120v120H4z"/>
+    <path fill="url(#ice)" d="M72 4Q54 35 53 73h17q-1 27 9 51h45V4Z"/>
+    <path fill="none" stroke="#102b56" stroke-linecap="round" stroke-width="5" d="M34 34v13m60-13v13M25 83q37 28 78-1"/>
+    <rect x="5" y="5" width="118" height="118" rx="27" stroke="#406493" stroke-opacity=".2" stroke-width="2" fill="none"/>
+  </g>
+</svg>
