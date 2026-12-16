@@ -9377,6 +9377,167 @@
           ]
         }
       ]
+    },
+    {
+      "id": "google-workspace",
+      "name": "Google Workspace",
+      "shortName": "Google Workspace",
+      "category": "web",
+      "aliases": [
+        "G Suite",
+        "Google Apps",
+        "Gmail",
+        "Google Sheets",
+        "Google Docs",
+        "Google Calendar",
+        "Google Drive",
+        "Google 表格",
+        "Google 文档",
+        "Google 日历",
+        "Google 云端硬盘"
+      ],
+      "description": {
+        "en": "Search and route Gmail, analyze Sheets data, review Docs, schedule meetings in Calendar and manage Drive access.",
+        "zh-CN": "在 Gmail 中检索与分流邮件，用 Google 表格分析数据，在文档中协作审阅，通过日历安排会议并管理云端硬盘权限。"
+      },
+      "website": "https://workspace.google.com/",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "brandColor": "#4285F4",
+      "icon": "skills/web/google-workspace/icon.svg",
+      "languages": [
+        "en",
+        "zh-CN"
+      ],
+      "skillCounts": {
+        "en": 64,
+        "zh-CN": 64
+      },
+      "uniqueSkillCount": 64,
+      "indexPath": "skills/web/google-workspace/INDEX.md",
+      "sections": [
+        {
+          "id": "gmail",
+          "title": {
+            "en": "Gmail",
+            "zh-CN": "邮件管理"
+          },
+          "skills": [
+            "search-operators",
+            "attachment-search",
+            "filters",
+            "plus-addresses",
+            "labels",
+            "inbox-sections",
+            "keyboard",
+            "templates",
+            "schedule-send",
+            "undo-send",
+            "confidential-mode"
+          ]
+        },
+        {
+          "id": "sheets-formulas",
+          "title": {
+            "en": "Sheets Formulas",
+            "zh-CN": "表格公式"
+          },
+          "skills": [
+            "query-select",
+            "query-pivot",
+            "importrange",
+            "arrayformula",
+            "filter-unique-sort",
+            "xlookup",
+            "map-lambda",
+            "named-ranges",
+            "named-functions"
+          ]
+        },
+        {
+          "id": "sheets-data",
+          "title": {
+            "en": "Sheets Data",
+            "zh-CN": "表格数据"
+          },
+          "skills": [
+            "filter-views",
+            "slicers",
+            "tables",
+            "group-by-views",
+            "sheet-chips",
+            "conditional-format",
+            "dropdown-validation",
+            "dependent-dropdowns",
+            "protected-ranges",
+            "pivot-tables",
+            "pivot-calculations",
+            "version-history"
+          ]
+        },
+        {
+          "id": "docs",
+          "title": {
+            "en": "Docs",
+            "zh-CN": "文档编辑"
+          },
+          "skills": [
+            "page-setup",
+            "document-tabs",
+            "doc-chips",
+            "meeting-notes",
+            "building-blocks",
+            "variable-chips",
+            "suggesting",
+            "compare-documents",
+            "heading-styles",
+            "bookmarks-toc",
+            "linked-charts",
+            "markdown",
+            "voice-typing",
+            "citations"
+          ]
+        },
+        {
+          "id": "calendar",
+          "title": {
+            "en": "Calendar",
+            "zh-CN": "日历预约"
+          },
+          "skills": [
+            "calendar-keys",
+            "find-a-time",
+            "time-zones",
+            "appointment-schedules",
+            "booking-page",
+            "recurrence",
+            "working-hours",
+            "focus-time",
+            "calendar-sharing"
+          ]
+        },
+        {
+          "id": "drive",
+          "title": {
+            "en": "Drive & Sharing",
+            "zh-CN": "云盘共享"
+          },
+          "skills": [
+            "drive-search",
+            "link-permissions",
+            "access-expiration",
+            "sharing-controls",
+            "transfer-ownership",
+            "drive-shortcuts",
+            "shared-drives",
+            "file-versions",
+            "offline"
+          ]
+        }
+      ]
     }
   ],
   "skills": [
@@ -310522,6 +310683,5007 @@
       ],
       "imageCount": 1,
       "section": "actions"
+    },
+    {
+      "id": "google-workspace/en/access-expiration",
+      "slug": "access-expiration",
+      "name": "gws-access-expiration",
+      "title": "Access expiration and temporary collaboration",
+      "description": "Expire an individual grant and identify other paths that could preserve access.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Drive",
+        "Access expiration",
+        "Permissions"
+      ],
+      "sources": [
+        {
+          "title": "Share and manage access to files and folders in Google Drive",
+          "url": "https://support.google.com/drive/answer/2494886?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/access-expiration/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/access-expiration/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/access-expiration/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/access-expiration/",
+      "assets": [
+        "skills/web/google-workspace/en/access-expiration/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "drive"
+    },
+    {
+      "id": "google-workspace/en/appointment-schedules",
+      "slug": "appointment-schedules",
+      "name": "gws-appointment-schedules",
+      "title": "Appointment schedules, buffers and daily limits",
+      "description": "Publish bookable windows with lead time, date exceptions and gaps between appointments.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Calendar",
+        "Appointment schedules",
+        "Buffer time"
+      ],
+      "sources": [
+        {
+          "title": "Create an appointment schedule",
+          "url": "https://support.google.com/calendar/answer/10729749?hl=en"
+        },
+        {
+          "title": "Learn about appointment schedules in Google Calendar",
+          "url": "https://support.google.com/calendar/answer/11608416?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/appointment-schedules/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/appointment-schedules/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/appointment-schedules/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/appointment-schedules/",
+      "assets": [
+        "skills/web/google-workspace/en/appointment-schedules/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "calendar"
+    },
+    {
+      "id": "google-workspace/en/arrayformula",
+      "slug": "arrayformula",
+      "name": "gws-arrayformula",
+      "title": "ARRAYFORMULA and expanding results",
+      "description": "Compute a whole output column from aligned ranges and clear blocked spill areas.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Sheets",
+        "ARRAYFORMULA",
+        "Spill"
+      ],
+      "sources": [
+        {
+          "title": "ARRAYFORMULA",
+          "url": "https://support.google.com/docs/answer/3093275?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/arrayformula/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/arrayformula/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/arrayformula/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/arrayformula/",
+      "assets": [
+        "skills/web/google-workspace/en/arrayformula/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sheets-formulas"
+    },
+    {
+      "id": "google-workspace/en/attachment-search",
+      "slug": "attachment-search",
+      "name": "gws-attachment-search",
+      "title": "Attachment, size and age searches",
+      "description": "Find file types within a rolling date window and extend the search to Spam and Trash.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Gmail",
+        "Attachments",
+        "Size",
+        "Date search"
+      ],
+      "sources": [
+        {
+          "title": "Refine searches in Gmail",
+          "url": "https://support.google.com/mail/answer/7190?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/attachment-search/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/attachment-search/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/attachment-search/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/attachment-search/",
+      "assets": [
+        "skills/web/google-workspace/en/attachment-search/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "gmail"
+    },
+    {
+      "id": "google-workspace/en/booking-page",
+      "slug": "booking-page",
+      "name": "gws-booking-page",
+      "title": "Co-host availability and booking page links",
+      "description": "Include co-host calendars in conflict checks and share one schedule’s public booking page.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Calendar",
+        "Booking pages",
+        "Co-hosts"
+      ],
+      "sources": [
+        {
+          "title": "Create an appointment schedule",
+          "url": "https://support.google.com/calendar/answer/10729749?hl=en"
+        },
+        {
+          "title": "Share your appointment schedule",
+          "url": "https://support.google.com/calendar/answer/10733297?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/booking-page/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/booking-page/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/booking-page/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/booking-page/",
+      "assets": [
+        "skills/web/google-workspace/en/booking-page/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "calendar"
+    },
+    {
+      "id": "google-workspace/en/bookmarks-toc",
+      "slug": "bookmarks-toc",
+      "name": "gws-bookmarks-toc",
+      "title": "Bookmark cross-references and tables of contents",
+      "description": "Link directly to a paragraph and build a refreshable table of contents from headings.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Docs",
+        "Bookmarks",
+        "Cross-references",
+        "Table of contents"
+      ],
+      "sources": [
+        {
+          "title": "Work with links & bookmarks",
+          "url": "https://support.google.com/docs/answer/45893?hl=en"
+        },
+        {
+          "title": "Add a title, heading, or table of contents in a document",
+          "url": "https://support.google.com/docs/answer/116338?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/bookmarks-toc/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/bookmarks-toc/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/bookmarks-toc/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/bookmarks-toc/",
+      "assets": [
+        "skills/web/google-workspace/en/bookmarks-toc/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "docs"
+    },
+    {
+      "id": "google-workspace/en/building-blocks",
+      "slug": "building-blocks",
+      "name": "gws-building-blocks",
+      "title": "Building blocks, project trackers and dropdowns",
+      "description": "Insert a ready-made tracking table, customize status options and format source code.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Docs",
+        "Building blocks",
+        "Project tracker",
+        "Code block"
+      ],
+      "sources": [
+        {
+          "title": "Insert building blocks in Google Docs",
+          "url": "https://support.google.com/docs/answer/15740443?hl=en"
+        },
+        {
+          "title": "Insert smart chips in Google Docs",
+          "url": "https://support.google.com/docs/answer/10710316?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/building-blocks/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/building-blocks/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/building-blocks/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/building-blocks/",
+      "assets": [
+        "skills/web/google-workspace/en/building-blocks/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "docs"
+    },
+    {
+      "id": "google-workspace/en/calendar-keys",
+      "slug": "calendar-keys",
+      "name": "gws-calendar-keys",
+      "title": "Calendar view and event shortcuts",
+      "description": "Navigate dates, switch between numbered views and save event edits from the keyboard.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Calendar",
+        "Keyboard shortcuts",
+        "Custom view"
+      ],
+      "sources": [
+        {
+          "title": "Use keyboard shortcuts in Google Calendar",
+          "url": "https://support.google.com/calendar/answer/37034?hl=en"
+        },
+        {
+          "title": "Change Google Calendar settings",
+          "url": "https://support.google.com/calendar/answer/6084644?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/calendar-keys/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/calendar-keys/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/calendar-keys/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/calendar-keys/",
+      "assets": [
+        "skills/web/google-workspace/en/calendar-keys/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "calendar"
+    },
+    {
+      "id": "google-workspace/en/calendar-sharing",
+      "slug": "calendar-sharing",
+      "name": "gws-calendar-sharing",
+      "title": "Subscribe to calendars and delegate access",
+      "description": "Overlay a shared calendar and distinguish availability, event editing and sharing authority.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Calendar",
+        "Subscription",
+        "Sharing",
+        "Free/busy"
+      ],
+      "sources": [
+        {
+          "title": "Subscribe to someone else’s calendar",
+          "url": "https://support.google.com/calendar/answer/37100?hl=en"
+        },
+        {
+          "title": "Share your calendar",
+          "url": "https://support.google.com/calendar/answer/37082?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/calendar-sharing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/calendar-sharing/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/calendar-sharing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/calendar-sharing/",
+      "assets": [
+        "skills/web/google-workspace/en/calendar-sharing/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "calendar"
+    },
+    {
+      "id": "google-workspace/en/citations",
+      "slug": "citations",
+      "name": "gws-citations",
+      "title": "Citation sources and bibliography",
+      "description": "Collect source metadata, insert page-specific citations and generate a formatted bibliography.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Docs",
+        "Citations",
+        "Bibliography"
+      ],
+      "sources": [
+        {
+          "title": "Add citations and a bibliography",
+          "url": "https://support.google.com/docs/answer/10090962?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/citations/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/citations/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/citations/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/citations/",
+      "assets": [
+        "skills/web/google-workspace/en/citations/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "docs"
+    },
+    {
+      "id": "google-workspace/en/compare-documents",
+      "slug": "compare-documents",
+      "name": "gws-compare-documents",
+      "title": "Compare documents as suggested edits",
+      "description": "Use two independent files to create a third document that displays their differences.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Docs",
+        "Compare documents",
+        "Suggestions"
+      ],
+      "sources": [
+        {
+          "title": "Compare documents in Google Docs",
+          "url": "https://support.google.com/docs/answer/18512262?hl=en"
+        },
+        {
+          "title": "Suggest edits in Google Docs",
+          "url": "https://support.google.com/docs/answer/6033474?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/compare-documents/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/compare-documents/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/compare-documents/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/compare-documents/",
+      "assets": [
+        "skills/web/google-workspace/en/compare-documents/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "docs"
+    },
+    {
+      "id": "google-workspace/en/conditional-format",
+      "slug": "conditional-format",
+      "name": "gws-conditional-format",
+      "title": "Custom formulas for whole-row formatting",
+      "description": "Anchor the status column, shift the row reference and resolve competing rules.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Sheets",
+        "Conditional formatting",
+        "Custom formulas"
+      ],
+      "sources": [
+        {
+          "title": "Use conditional formatting rules in Google Sheets",
+          "url": "https://support.google.com/docs/answer/78413?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/conditional-format/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/conditional-format/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/conditional-format/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/conditional-format/",
+      "assets": [
+        "skills/web/google-workspace/en/conditional-format/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sheets-data"
+    },
+    {
+      "id": "google-workspace/en/confidential-mode",
+      "slug": "confidential-mode",
+      "name": "gws-confidential-mode",
+      "title": "Confidential mode, passcodes and early revocation",
+      "description": "Set expiration for a message and its attachments and choose how recipients authenticate.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Gmail",
+        "Confidential mode",
+        "SMS passcode"
+      ],
+      "sources": [
+        {
+          "title": "Send & open confidential emails",
+          "url": "https://support.google.com/mail/answer/7674059?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/confidential-mode/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/confidential-mode/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/confidential-mode/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/confidential-mode/",
+      "assets": [
+        "skills/web/google-workspace/en/confidential-mode/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "gmail"
+    },
+    {
+      "id": "google-workspace/en/dependent-dropdowns",
+      "slug": "dependent-dropdowns",
+      "name": "gws-dependent-dropdowns",
+      "title": "Dependent dropdowns with a helper range",
+      "description": "Make a second menu follow a parent selection using FILTER and UNIQUE in worksheet cells.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Sheets",
+        "Dependent dropdowns",
+        "FILTER"
+      ],
+      "sources": [
+        {
+          "title": "Create an in-cell dropdown list",
+          "url": "https://support.google.com/docs/answer/186103?hl=en"
+        },
+        {
+          "title": "FILTER function",
+          "url": "https://support.google.com/docs/answer/3093197?hl=en"
+        },
+        {
+          "title": "UNIQUE",
+          "url": "https://support.google.com/docs/answer/10522653?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/dependent-dropdowns/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/dependent-dropdowns/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/dependent-dropdowns/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/dependent-dropdowns/",
+      "assets": [
+        "skills/web/google-workspace/en/dependent-dropdowns/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sheets-data"
+    },
+    {
+      "id": "google-workspace/en/doc-chips",
+      "slug": "doc-chips",
+      "name": "gws-doc-chips",
+      "title": "Smart chips, placeholders and Calendar events",
+      "description": "Insert people, files and dates with the @ menu and leave typed placeholders for collaborators.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Docs",
+        "Smart chips",
+        "Placeholders"
+      ],
+      "sources": [
+        {
+          "title": "Insert smart chips in Google Docs",
+          "url": "https://support.google.com/docs/answer/10710316?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/doc-chips/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/doc-chips/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/doc-chips/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/doc-chips/",
+      "assets": [
+        "skills/web/google-workspace/en/doc-chips/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "docs"
+    },
+    {
+      "id": "google-workspace/en/document-tabs",
+      "slug": "document-tabs",
+      "name": "gws-document-tabs",
+      "title": "Document tabs, subtabs and deep links",
+      "description": "Organize one file into nested tabs, link to a specific tab and select the export scope.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Docs",
+        "Document tabs",
+        "Subtabs"
+      ],
+      "sources": [
+        {
+          "title": "Use document tabs in Google Docs",
+          "url": "https://support.google.com/docs/answer/15499791?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/document-tabs/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/document-tabs/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/document-tabs/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/document-tabs/",
+      "assets": [
+        "skills/web/google-workspace/en/document-tabs/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "docs"
+    },
+    {
+      "id": "google-workspace/en/drive-search",
+      "slug": "drive-search",
+      "name": "gws-drive-search",
+      "title": "Drive search operators and folder scope",
+      "description": "Combine owner, type, date, recipient and starred criteria, then limit results to a folder.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Drive",
+        "Search operators",
+        "Location"
+      ],
+      "sources": [
+        {
+          "title": "Search for files in Google Drive",
+          "url": "https://support.google.com/drive/answer/2375114?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/drive-search/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/drive-search/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/drive-search/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/drive-search/",
+      "assets": [
+        "skills/web/google-workspace/en/drive-search/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "drive"
+    },
+    {
+      "id": "google-workspace/en/drive-shortcuts",
+      "slug": "drive-shortcuts",
+      "name": "gws-drive-shortcuts",
+      "title": "Drive shortcuts and independent copies",
+      "description": "Place one file in multiple locations by reference or create a separate editable copy.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Drive",
+        "Shortcuts",
+        "Make a copy"
+      ],
+      "sources": [
+        {
+          "title": "Organize files with shortcuts",
+          "url": "https://support.google.com/drive/answer/9700156?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/drive-shortcuts/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/drive-shortcuts/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/drive-shortcuts/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/drive-shortcuts/",
+      "assets": [
+        "skills/web/google-workspace/en/drive-shortcuts/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "drive"
+    },
+    {
+      "id": "google-workspace/en/dropdown-validation",
+      "slug": "dropdown-validation",
+      "name": "gws-dropdown-validation",
+      "title": "Dropdown sources and invalid input",
+      "description": "Choose a fixed list or a live source range, enable multiple selections and control invalid values.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Sheets",
+        "Data validation",
+        "Dropdowns"
+      ],
+      "sources": [
+        {
+          "title": "Create an in-cell dropdown list",
+          "url": "https://support.google.com/docs/answer/186103?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/dropdown-validation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/dropdown-validation/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/dropdown-validation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/dropdown-validation/",
+      "assets": [
+        "skills/web/google-workspace/en/dropdown-validation/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sheets-data"
+    },
+    {
+      "id": "google-workspace/en/file-versions",
+      "slug": "file-versions",
+      "name": "gws-file-versions",
+      "title": "Manage uploaded PDF and binary versions",
+      "description": "Replace an uploaded file under the same link and retain selected older versions.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Drive",
+        "Manage versions",
+        "PDF",
+        "Keep forever"
+      ],
+      "sources": [
+        {
+          "title": "Check activity and file versions",
+          "url": "https://support.google.com/drive/answer/2409045?hl=en"
+        },
+        {
+          "title": "Find what's changed in a file",
+          "url": "https://support.google.com/docs/answer/190843?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/file-versions/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/file-versions/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/file-versions/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/file-versions/",
+      "assets": [
+        "skills/web/google-workspace/en/file-versions/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "drive"
+    },
+    {
+      "id": "google-workspace/en/filter-unique-sort",
+      "slug": "filter-unique-sort",
+      "name": "gws-filter-unique-sort",
+      "title": "FILTER, UNIQUE and SORT pipelines",
+      "description": "Build a sorted, distinct list that follows a condition and resizes as the source changes.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Sheets",
+        "FILTER",
+        "UNIQUE",
+        "SORT"
+      ],
+      "sources": [
+        {
+          "title": "FILTER function",
+          "url": "https://support.google.com/docs/answer/3093197?hl=en"
+        },
+        {
+          "title": "UNIQUE",
+          "url": "https://support.google.com/docs/answer/10522653?hl=en"
+        },
+        {
+          "title": "SORT function",
+          "url": "https://support.google.com/docs/answer/3093150?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/filter-unique-sort/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/filter-unique-sort/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/filter-unique-sort/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/filter-unique-sort/",
+      "assets": [
+        "skills/web/google-workspace/en/filter-unique-sort/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sheets-formulas"
+    },
+    {
+      "id": "google-workspace/en/filter-views",
+      "slug": "filter-views",
+      "name": "gws-filter-views",
+      "title": "Filter views and shared filters",
+      "description": "Sort privately, save named views and send a URL that opens one specific filter.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Sheets",
+        "Filter views",
+        "Filters"
+      ],
+      "sources": [
+        {
+          "title": "Sort & filter your data",
+          "url": "https://support.google.com/docs/answer/3540681?hl=en"
+        },
+        {
+          "title": "Filter charts and tables with Slicers",
+          "url": "https://support.google.com/docs/answer/9245556?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/filter-views/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/filter-views/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/filter-views/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/filter-views/",
+      "assets": [
+        "skills/web/google-workspace/en/filter-views/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sheets-data"
+    },
+    {
+      "id": "google-workspace/en/filters",
+      "slug": "filters",
+      "name": "gws-filters",
+      "title": "Filters, automatic archiving and forwarding",
+      "description": "Turn tested search criteria into routing rules and control which existing conversations change.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Gmail",
+        "Filters",
+        "Forwarding",
+        "Archive"
+      ],
+      "sources": [
+        {
+          "title": "Create rules to filter your emails",
+          "url": "https://support.google.com/mail/answer/6579?hl=en"
+        },
+        {
+          "title": "Automatically forward Gmail messages to another account",
+          "url": "https://support.google.com/mail/answer/10957?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/filters/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/filters/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/filters/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/filters/",
+      "assets": [
+        "skills/web/google-workspace/en/filters/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "gmail"
+    },
+    {
+      "id": "google-workspace/en/find-a-time",
+      "slug": "find-a-time",
+      "name": "gws-find-a-time",
+      "title": "Find a time across guest calendars",
+      "description": "Compare guest availability for a full meeting duration and interpret missing or private details.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Calendar",
+        "Find a time",
+        "Guests"
+      ],
+      "sources": [
+        {
+          "title": "Find times to meet in Google Calendar",
+          "url": "https://support.google.com/calendar/answer/6294878?hl=en"
+        },
+        {
+          "title": "Share your calendar",
+          "url": "https://support.google.com/calendar/answer/37082?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/find-a-time/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/find-a-time/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/find-a-time/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/find-a-time/",
+      "assets": [
+        "skills/web/google-workspace/en/find-a-time/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "calendar"
+    },
+    {
+      "id": "google-workspace/en/focus-time",
+      "slug": "focus-time",
+      "name": "gws-focus-time",
+      "title": "Focus time and automatic meeting declines",
+      "description": "Block a timed work period and independently control Chat interruptions and meeting invitations.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Calendar",
+        "Focus time",
+        "Auto-decline"
+      ],
+      "sources": [
+        {
+          "title": "Use focus time in Google Calendar",
+          "url": "https://support.google.com/calendar/answer/11190973?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/focus-time/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/focus-time/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/focus-time/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/focus-time/",
+      "assets": [
+        "skills/web/google-workspace/en/focus-time/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "calendar"
+    },
+    {
+      "id": "google-workspace/en/group-by-views",
+      "slug": "group-by-views",
+      "name": "gws-group-by-views",
+      "title": "Group by views and column summaries",
+      "description": "Group table records in place, change each summary and save a reusable view.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Sheets",
+        "Group by view",
+        "Aggregation"
+      ],
+      "sources": [
+        {
+          "title": "Use tables in Google Sheets",
+          "url": "https://support.google.com/docs/answer/14239833?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/group-by-views/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/group-by-views/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/group-by-views/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/group-by-views/",
+      "assets": [
+        "skills/web/google-workspace/en/group-by-views/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sheets-data"
+    },
+    {
+      "id": "google-workspace/en/heading-styles",
+      "slug": "heading-styles",
+      "name": "gws-heading-styles",
+      "title": "Heading styles, outlines and document defaults",
+      "description": "Build an outline from paragraph levels and propagate one style change across matching headings.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Docs",
+        "Heading styles",
+        "Outline"
+      ],
+      "sources": [
+        {
+          "title": "Add a title, heading, or table of contents in a document",
+          "url": "https://support.google.com/docs/answer/116338?hl=en"
+        },
+        {
+          "title": "Use document tabs in Google Docs",
+          "url": "https://support.google.com/docs/answer/15499791?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/heading-styles/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/heading-styles/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/heading-styles/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/heading-styles/",
+      "assets": [
+        "skills/web/google-workspace/en/heading-styles/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "docs"
+    },
+    {
+      "id": "google-workspace/en/importrange",
+      "slug": "importrange",
+      "name": "gws-importrange",
+      "title": "IMPORTRANGE connections and access grants",
+      "description": "Link a bounded source range, resolve the first access prompt and limit refresh delays.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Sheets",
+        "IMPORTRANGE",
+        "Allow access"
+      ],
+      "sources": [
+        {
+          "title": "IMPORTRANGE",
+          "url": "https://support.google.com/docs/answer/3093340?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/importrange/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/importrange/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/importrange/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/importrange/",
+      "assets": [
+        "skills/web/google-workspace/en/importrange/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sheets-formulas"
+    },
+    {
+      "id": "google-workspace/en/inbox-sections",
+      "slug": "inbox-sections",
+      "name": "gws-inbox-sections",
+      "title": "Multiple Inboxes and Priority Inbox sections",
+      "description": "Choose between search-driven panels and ranked sections, then tune their placement and size.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Gmail",
+        "Multiple Inboxes",
+        "Priority Inbox"
+      ],
+      "sources": [
+        {
+          "title": "Manage your emails with multiple inboxes",
+          "url": "https://support.google.com/mail/answer/9694882?hl=en"
+        },
+        {
+          "title": "Change your Gmail inbox layout",
+          "url": "https://support.google.com/mail/answer/18522?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/inbox-sections/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/inbox-sections/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/inbox-sections/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/inbox-sections/",
+      "assets": [
+        "skills/web/google-workspace/en/inbox-sections/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "gmail"
+    },
+    {
+      "id": "google-workspace/en/keyboard",
+      "slug": "keyboard",
+      "name": "gws-keyboard",
+      "title": "Gmail conversation and navigation shortcuts",
+      "description": "Move through threads, select rows, archive and switch labels from the keyboard.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Gmail",
+        "Keyboard shortcuts",
+        "Archive"
+      ],
+      "sources": [
+        {
+          "title": "Keyboard shortcuts for Gmail",
+          "url": "https://support.google.com/mail/answer/6594?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/keyboard/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/keyboard/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/keyboard/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/keyboard/",
+      "assets": [
+        "skills/web/google-workspace/en/keyboard/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "gmail"
+    },
+    {
+      "id": "google-workspace/en/labels",
+      "slug": "labels",
+      "name": "gws-labels",
+      "title": "Nested labels, colors and archive behavior",
+      "description": "Organize one message under multiple labels and distinguish removing a label from deleting mail.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Gmail",
+        "Labels",
+        "Nested labels",
+        "Colors"
+      ],
+      "sources": [
+        {
+          "title": "Create & manage labels in Gmail",
+          "url": "https://support.google.com/mail/answer/118708?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/labels/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/labels/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/labels/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/labels/",
+      "assets": [
+        "skills/web/google-workspace/en/labels/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "gmail"
+    },
+    {
+      "id": "google-workspace/en/link-permissions",
+      "slug": "link-permissions",
+      "name": "gws-link-permissions",
+      "title": "Restricted links, public links and file roles",
+      "description": "Choose who can open a file, set a role and distinguish direct access from an inherited grant.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Drive",
+        "Restricted",
+        "Anyone with the link",
+        "Roles"
+      ],
+      "sources": [
+        {
+          "title": "Share and manage access to files and folders in Google Drive",
+          "url": "https://support.google.com/drive/answer/2494886?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/link-permissions/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/link-permissions/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/link-permissions/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/link-permissions/",
+      "assets": [
+        "skills/web/google-workspace/en/link-permissions/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "drive"
+    },
+    {
+      "id": "google-workspace/en/linked-charts",
+      "slug": "linked-charts",
+      "name": "gws-linked-charts",
+      "title": "Linked Sheets charts and tables",
+      "description": "Embed live-source objects, control manual refresh and keep a static snapshot when needed.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Docs",
+        "Linked objects",
+        "Update all"
+      ],
+      "sources": [
+        {
+          "title": "Link a chart, table, or slides to Google Docs or Slides",
+          "url": "https://support.google.com/docs/answer/7009814?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/linked-charts/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/linked-charts/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/linked-charts/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/linked-charts/",
+      "assets": [
+        "skills/web/google-workspace/en/linked-charts/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "docs"
+    },
+    {
+      "id": "google-workspace/en/map-lambda",
+      "slug": "map-lambda",
+      "name": "gws-map-lambda",
+      "title": "MAP and LAMBDA element-wise calculations",
+      "description": "Bind one parameter per array to run a custom expression for each aligned position.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Sheets",
+        "MAP",
+        "LAMBDA"
+      ],
+      "sources": [
+        {
+          "title": "MAP function",
+          "url": "https://support.google.com/docs/answer/12568985?hl=en"
+        },
+        {
+          "title": "LAMBDA function",
+          "url": "https://support.google.com/docs/answer/12508718?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/map-lambda/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/map-lambda/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/map-lambda/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/map-lambda/",
+      "assets": [
+        "skills/web/google-workspace/en/map-lambda/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sheets-formulas"
+    },
+    {
+      "id": "google-workspace/en/markdown",
+      "slug": "markdown",
+      "name": "gws-markdown",
+      "title": "Markdown paste, copy and file export",
+      "description": "Convert Markdown on the clipboard, export a document and reopen a .md file.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Docs",
+        "Markdown",
+        "Export"
+      ],
+      "sources": [
+        {
+          "title": "Use Markdown in Google Docs, Slides, & Drawings",
+          "url": "https://support.google.com/docs/answer/12014036?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/markdown/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/markdown/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/markdown/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/markdown/",
+      "assets": [
+        "skills/web/google-workspace/en/markdown/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "docs"
+    },
+    {
+      "id": "google-workspace/en/meeting-notes",
+      "slug": "meeting-notes",
+      "name": "gws-meeting-notes",
+      "title": "Meeting notes and Calendar attachments",
+      "description": "Populate notes from an event and distinguish sharing a document from attaching it to Calendar.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Docs",
+        "Meeting notes",
+        "Calendar"
+      ],
+      "sources": [
+        {
+          "title": "Add meeting notes to Google Calendar events",
+          "url": "https://support.google.com/docs/answer/11324079?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/meeting-notes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/meeting-notes/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/meeting-notes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/meeting-notes/",
+      "assets": [
+        "skills/web/google-workspace/en/meeting-notes/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "docs"
+    },
+    {
+      "id": "google-workspace/en/named-functions",
+      "slug": "named-functions",
+      "name": "gws-named-functions",
+      "title": "Named functions and importing definitions",
+      "description": "Package a reusable expression with arguments and bring it into another spreadsheet.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Sheets",
+        "Named functions",
+        "Import"
+      ],
+      "sources": [
+        {
+          "title": "Create & use named functions",
+          "url": "https://support.google.com/docs/answer/12504534?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/named-functions/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/named-functions/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/named-functions/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/named-functions/",
+      "assets": [
+        "skills/web/google-workspace/en/named-functions/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sheets-formulas"
+    },
+    {
+      "id": "google-workspace/en/named-ranges",
+      "slug": "named-ranges",
+      "name": "gws-named-ranges",
+      "title": "Named ranges and reference changes",
+      "description": "Give a cell block a stable name and redirect dependent formulas from the sidebar.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Sheets",
+        "Named ranges",
+        "References"
+      ],
+      "sources": [
+        {
+          "title": "Name a range of cells",
+          "url": "https://support.google.com/docs/answer/63175?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/named-ranges/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/named-ranges/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/named-ranges/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/named-ranges/",
+      "assets": [
+        "skills/web/google-workspace/en/named-ranges/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sheets-formulas"
+    },
+    {
+      "id": "google-workspace/en/offline",
+      "slug": "offline",
+      "name": "gws-offline",
+      "title": "Offline web editing and synchronization",
+      "description": "Prepare Docs and Sheets for offline use and distinguish the browser cache from desktop file sync.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Drive",
+        "Offline",
+        "Sync"
+      ],
+      "sources": [
+        {
+          "title": "Work on files and folders even without the internet",
+          "url": "https://support.google.com/drive/answer/2375012?hl=en"
+        },
+        {
+          "title": "Use Google Drive for desktop",
+          "url": "https://support.google.com/drive/answer/10838124?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/offline/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/offline/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/offline/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/offline/",
+      "assets": [
+        "skills/web/google-workspace/en/offline/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "drive"
+    },
+    {
+      "id": "google-workspace/en/page-setup",
+      "slug": "page-setup",
+      "name": "gws-page-setup",
+      "title": "Pages, pageless layout and text width",
+      "description": "Choose a print layout or a continuous document for wide tables, flexible images and collapsible sections.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Docs",
+        "Pages",
+        "Pageless",
+        "Text width"
+      ],
+      "sources": [
+        {
+          "title": "Change a document’s page setup: pages or pageless",
+          "url": "https://support.google.com/docs/answer/11528737?hl=en"
+        },
+        {
+          "title": "Add a title, heading, or table of contents in a document",
+          "url": "https://support.google.com/docs/answer/116338?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/page-setup/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/page-setup/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/page-setup/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/page-setup/",
+      "assets": [
+        "skills/web/google-workspace/en/page-setup/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "docs"
+    },
+    {
+      "id": "google-workspace/en/pivot-calculations",
+      "slug": "pivot-calculations",
+      "name": "gws-pivot-calculations",
+      "title": "Calculated fields and ratios of totals",
+      "description": "Calculate a weighted rate inside a pivot using aggregated source fields.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Sheets",
+        "Calculated field",
+        "Pivot tables"
+      ],
+      "sources": [
+        {
+          "title": "Create & use pivot tables",
+          "url": "https://support.google.com/docs/answer/1272900?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/pivot-calculations/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/pivot-calculations/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/pivot-calculations/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/pivot-calculations/",
+      "assets": [
+        "skills/web/google-workspace/en/pivot-calculations/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sheets-data"
+    },
+    {
+      "id": "google-workspace/en/pivot-tables",
+      "slug": "pivot-tables",
+      "name": "gws-pivot-tables",
+      "title": "Pivot table layout and drill-down",
+      "description": "Place dimensions and measures, display percentages and inspect the rows behind a total.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Sheets",
+        "Pivot tables",
+        "Drill-down"
+      ],
+      "sources": [
+        {
+          "title": "Create & use pivot tables",
+          "url": "https://support.google.com/docs/answer/1272900?hl=en"
+        },
+        {
+          "title": "Customize a pivot table",
+          "url": "https://support.google.com/docs/answer/7572895?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/pivot-tables/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/pivot-tables/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/pivot-tables/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/pivot-tables/",
+      "assets": [
+        "skills/web/google-workspace/en/pivot-tables/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sheets-data"
+    },
+    {
+      "id": "google-workspace/en/plus-addresses",
+      "slug": "plus-addresses",
+      "name": "gws-plus-addresses",
+      "title": "Plus addressing and recipient filters",
+      "description": "Route variations of a Gmail address to labels without creating separate accounts.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Gmail",
+        "Plus addressing",
+        "Aliases"
+      ],
+      "sources": [
+        {
+          "title": "Send emails from a different address or alias",
+          "url": "https://support.google.com/mail/answer/22370?hl=en"
+        },
+        {
+          "title": "Create rules to filter your emails",
+          "url": "https://support.google.com/mail/answer/6579?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/plus-addresses/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/plus-addresses/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/plus-addresses/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/plus-addresses/",
+      "assets": [
+        "skills/web/google-workspace/en/plus-addresses/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "gmail"
+    },
+    {
+      "id": "google-workspace/en/protected-ranges",
+      "slug": "protected-ranges",
+      "name": "gws-protected-ranges",
+      "title": "Protected ranges and sheet exceptions",
+      "description": "Choose a confirmation warning or restrict editing to specific collaborators and leave input cells open.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Sheets",
+        "Protected ranges",
+        "Permissions"
+      ],
+      "sources": [
+        {
+          "title": "Protect, hide & edit sheets",
+          "url": "https://support.google.com/docs/answer/1218656?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/protected-ranges/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/protected-ranges/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/protected-ranges/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/protected-ranges/",
+      "assets": [
+        "skills/web/google-workspace/en/protected-ranges/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sheets-data"
+    },
+    {
+      "id": "google-workspace/en/query-pivot",
+      "slug": "query-pivot",
+      "name": "gws-query-pivot",
+      "title": "QUERY grouping, totals and pivot columns",
+      "description": "Aggregate repeated keys and turn distinct category values into columns with GROUP BY and PIVOT.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Sheets",
+        "QUERY",
+        "GROUP BY",
+        "PIVOT"
+      ],
+      "sources": [
+        {
+          "title": "QUERY function",
+          "url": "https://support.google.com/docs/answer/3093343?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/query-pivot/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/query-pivot/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/query-pivot/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/query-pivot/",
+      "assets": [
+        "skills/web/google-workspace/en/query-pivot/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sheets-formulas"
+    },
+    {
+      "id": "google-workspace/en/query-select",
+      "slug": "query-select",
+      "name": "gws-query-select",
+      "title": "QUERY selection, conditions and sorting",
+      "description": "Select columns in a new order, filter by type and label the output without rearranging the source.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Sheets",
+        "QUERY",
+        "SELECT",
+        "WHERE",
+        "ORDER BY",
+        "LABEL"
+      ],
+      "sources": [
+        {
+          "title": "QUERY function",
+          "url": "https://support.google.com/docs/answer/3093343?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/query-select/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/query-select/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/query-select/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/query-select/",
+      "assets": [
+        "skills/web/google-workspace/en/query-select/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sheets-formulas"
+    },
+    {
+      "id": "google-workspace/en/recurrence",
+      "slug": "recurrence",
+      "name": "gws-recurrence",
+      "title": "Recurring events and edit scope",
+      "description": "Set a recurrence rule and apply an edit to one occurrence, the remaining series or every date.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Calendar",
+        "Recurring events",
+        "Edit scope"
+      ],
+      "sources": [
+        {
+          "title": "Create a recurring event",
+          "url": "https://support.google.com/calendar/answer/37115?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/recurrence/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/recurrence/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/recurrence/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/recurrence/",
+      "assets": [
+        "skills/web/google-workspace/en/recurrence/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "calendar"
+    },
+    {
+      "id": "google-workspace/en/schedule-send",
+      "slug": "schedule-send",
+      "name": "gws-schedule-send",
+      "title": "Schedule send and reschedule a draft",
+      "description": "Queue messages for a specific time and return them to drafts for changes.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Gmail",
+        "Schedule send",
+        "Drafts"
+      ],
+      "sources": [
+        {
+          "title": "Schedule emails to send",
+          "url": "https://support.google.com/mail/answer/9214606?hl=en&co=GENIE.Platform%3DDesktop"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/schedule-send/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/schedule-send/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/schedule-send/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/schedule-send/",
+      "assets": [
+        "skills/web/google-workspace/en/schedule-send/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "gmail"
+    },
+    {
+      "id": "google-workspace/en/search-operators",
+      "slug": "search-operators",
+      "name": "gws-search-operators",
+      "title": "Gmail search operators and grouped alternatives",
+      "description": "Combine addresses, quoted subjects, exclusions and multiple alternatives in one search.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Gmail",
+        "Search operators",
+        "OR",
+        "Labels"
+      ],
+      "sources": [
+        {
+          "title": "Refine searches in Gmail",
+          "url": "https://support.google.com/mail/answer/7190?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/search-operators/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/search-operators/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/search-operators/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/search-operators/",
+      "assets": [
+        "skills/web/google-workspace/en/search-operators/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "gmail"
+    },
+    {
+      "id": "google-workspace/en/shared-drives",
+      "slug": "shared-drives",
+      "name": "gws-shared-drives",
+      "title": "Shared drives, membership and ownership",
+      "description": "Compare organizational storage with My Drive and select a role for contributing or managing content.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Drive",
+        "Shared drives",
+        "Membership"
+      ],
+      "sources": [
+        {
+          "title": "Store & share files or folders with shared drives",
+          "url": "https://support.google.com/drive/answer/7286514?hl=en"
+        },
+        {
+          "title": "Share and manage access to files and folders in Google Drive",
+          "url": "https://support.google.com/drive/answer/2494886?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/shared-drives/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/shared-drives/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/shared-drives/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/shared-drives/",
+      "assets": [
+        "skills/web/google-workspace/en/shared-drives/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "drive"
+    },
+    {
+      "id": "google-workspace/en/sharing-controls",
+      "slug": "sharing-controls",
+      "name": "gws-sharing-controls",
+      "title": "Download, print, copy and resharing controls",
+      "description": "Limit specific file actions by role and decide whether editors can share the file onward.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Drive",
+        "Download",
+        "Copy",
+        "Print"
+      ],
+      "sources": [
+        {
+          "title": "Share and manage access to files and folders in Google Drive",
+          "url": "https://support.google.com/drive/answer/2494886?hl=en"
+        },
+        {
+          "title": "Stop, limit or change sharing",
+          "url": "https://support.google.com/drive/answer/2494893?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/sharing-controls/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/sharing-controls/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/sharing-controls/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/sharing-controls/",
+      "assets": [
+        "skills/web/google-workspace/en/sharing-controls/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "drive"
+    },
+    {
+      "id": "google-workspace/en/sheet-chips",
+      "slug": "sheet-chips",
+      "name": "gws-sheet-chips",
+      "title": "People, file and date chips in cells",
+      "description": "Insert rich references with @, open previews and distinguish dates from dropdown choices.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Sheets",
+        "Smart chips",
+        "Date",
+        "People"
+      ],
+      "sources": [
+        {
+          "title": "Insert smart chips in your Google Sheets",
+          "url": "https://support.google.com/docs/answer/12319513?hl=en"
+        },
+        {
+          "title": "Create an in-cell dropdown list",
+          "url": "https://support.google.com/docs/answer/186103?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/sheet-chips/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/sheet-chips/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/sheet-chips/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/sheet-chips/",
+      "assets": [
+        "skills/web/google-workspace/en/sheet-chips/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sheets-data"
+    },
+    {
+      "id": "google-workspace/en/slicers",
+      "slug": "slicers",
+      "name": "gws-slicers",
+      "title": "Slicers for charts and pivot tables",
+      "description": "Filter several visual summaries from one control and set the initial selection for other viewers.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Sheets",
+        "Slicers",
+        "Pivot tables"
+      ],
+      "sources": [
+        {
+          "title": "Filter charts and tables with Slicers",
+          "url": "https://support.google.com/docs/answer/9245556?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/slicers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/slicers/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/slicers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/slicers/",
+      "assets": [
+        "skills/web/google-workspace/en/slicers/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sheets-data"
+    },
+    {
+      "id": "google-workspace/en/suggesting",
+      "slug": "suggesting",
+      "name": "gws-suggesting",
+      "title": "Suggesting mode and bulk review",
+      "description": "Track proposed edits, review one change and preview accepting or rejecting them all.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Docs",
+        "Suggesting",
+        "Review suggested edits"
+      ],
+      "sources": [
+        {
+          "title": "Suggest edits in Google Docs",
+          "url": "https://support.google.com/docs/answer/6033474?hl=en"
+        },
+        {
+          "title": "Keyboard shortcuts for Google Docs",
+          "url": "https://support.google.com/docs/answer/179738?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/suggesting/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/suggesting/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/suggesting/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/suggesting/",
+      "assets": [
+        "skills/web/google-workspace/en/suggesting/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "docs"
+    },
+    {
+      "id": "google-workspace/en/tables",
+      "slug": "tables",
+      "name": "gws-tables",
+      "title": "Structured tables, column types and references",
+      "description": "Convert an existing range into a typed table and use expanding column references.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Sheets",
+        "Tables",
+        "Column types"
+      ],
+      "sources": [
+        {
+          "title": "Use tables in Google Sheets",
+          "url": "https://support.google.com/docs/answer/14239833?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/tables/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/tables/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/tables/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/tables/",
+      "assets": [],
+      "imageCount": 0,
+      "section": "sheets-data"
+    },
+    {
+      "id": "google-workspace/en/templates",
+      "slug": "templates",
+      "name": "gws-templates",
+      "title": "Templates and filter-based replies",
+      "description": "Save reusable draft text, replace a template and trigger it from an incoming mail filter.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Gmail",
+        "Templates",
+        "Canned Responses"
+      ],
+      "sources": [
+        {
+          "title": "Create a template in Gmail",
+          "url": "https://support.google.com/mail/answer/14864208?hl=en"
+        },
+        {
+          "title": "Create rules to filter your emails",
+          "url": "https://support.google.com/mail/answer/6579?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/templates/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/templates/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/templates/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/templates/",
+      "assets": [
+        "skills/web/google-workspace/en/templates/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "gmail"
+    },
+    {
+      "id": "google-workspace/en/time-zones",
+      "slug": "time-zones",
+      "name": "gws-time-zones",
+      "title": "Secondary time zones and world clock",
+      "description": "Compare parallel time scales and assign an event’s own start and end zones.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Calendar",
+        "Secondary time zone",
+        "World clock"
+      ],
+      "sources": [
+        {
+          "title": "Use Google Calendar in different time zones",
+          "url": "https://support.google.com/calendar/answer/37064?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/time-zones/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/time-zones/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/time-zones/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/time-zones/",
+      "assets": [
+        "skills/web/google-workspace/en/time-zones/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "calendar"
+    },
+    {
+      "id": "google-workspace/en/transfer-ownership",
+      "slug": "transfer-ownership",
+      "name": "gws-transfer-ownership",
+      "title": "Transfer ownership of My Drive files",
+      "description": "Change the owner of an existing file and distinguish pending invitations from completed transfers.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Drive",
+        "Transfer ownership",
+        "My Drive"
+      ],
+      "sources": [
+        {
+          "title": "Make someone else the owner of your file",
+          "url": "https://support.google.com/drive/answer/2494892?hl=en"
+        },
+        {
+          "title": "Share and manage access to files and folders in Google Drive",
+          "url": "https://support.google.com/drive/answer/2494886?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/transfer-ownership/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/transfer-ownership/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/transfer-ownership/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/transfer-ownership/",
+      "assets": [
+        "skills/web/google-workspace/en/transfer-ownership/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "drive"
+    },
+    {
+      "id": "google-workspace/en/undo-send",
+      "slug": "undo-send",
+      "name": "gws-undo-send",
+      "title": "Undo Send cancellation window",
+      "description": "Set the delay for outgoing Gmail messages and reopen a canceled message for editing.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Gmail",
+        "Undo Send",
+        "Cancellation period"
+      ],
+      "sources": [
+        {
+          "title": "Send or unsend Gmail messages",
+          "url": "https://support.google.com/mail/answer/2819488?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/undo-send/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/undo-send/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/undo-send/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/undo-send/",
+      "assets": [
+        "skills/web/google-workspace/en/undo-send/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "gmail"
+    },
+    {
+      "id": "google-workspace/en/variable-chips",
+      "slug": "variable-chips",
+      "name": "gws-variable-chips",
+      "title": "Variable chips for synchronized text",
+      "description": "Reuse a value throughout one document and update all linked occurrences in one edit.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Docs",
+        "Variable chips",
+        "Variables"
+      ],
+      "sources": [
+        {
+          "title": "Insert and use variable chips",
+          "url": "https://support.google.com/docs/answer/13584275?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/variable-chips/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/variable-chips/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/variable-chips/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/variable-chips/",
+      "assets": [
+        "skills/web/google-workspace/en/variable-chips/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "docs"
+    },
+    {
+      "id": "google-workspace/en/version-history",
+      "slug": "version-history",
+      "name": "gws-version-history",
+      "title": "Version history and cell edit history",
+      "description": "Trace a single value or inspect a whole spreadsheet revision before copying or restoring it.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Sheets",
+        "Version history",
+        "Show edit history"
+      ],
+      "sources": [
+        {
+          "title": "Find what's changed in a file",
+          "url": "https://support.google.com/docs/answer/190843?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/version-history/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/version-history/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/version-history/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/version-history/",
+      "assets": [
+        "skills/web/google-workspace/en/version-history/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sheets-data"
+    },
+    {
+      "id": "google-workspace/en/voice-typing",
+      "slug": "voice-typing",
+      "name": "gws-voice-typing",
+      "title": "Voice typing and spoken editing commands",
+      "description": "Select a recognition language, correct dictated text and distinguish dictation from voice commands.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Docs",
+        "Voice typing",
+        "Voice commands"
+      ],
+      "sources": [
+        {
+          "title": "Type & edit with your voice",
+          "url": "https://support.google.com/docs/answer/4492226?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/voice-typing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/voice-typing/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/voice-typing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/voice-typing/",
+      "assets": [
+        "skills/web/google-workspace/en/voice-typing/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "docs"
+    },
+    {
+      "id": "google-workspace/en/working-hours",
+      "slug": "working-hours",
+      "name": "gws-working-hours",
+      "title": "Working hours and out-of-office declines",
+      "description": "Signal recurring availability and use an absence event to decline invitations during time away.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Calendar",
+        "Working hours",
+        "Out of office"
+      ],
+      "sources": [
+        {
+          "title": "Set your working hours",
+          "url": "https://support.google.com/calendar/answer/7638168?hl=en&co=GENIE.Platform%3DDesktop"
+        },
+        {
+          "title": "Use focus time in Google Calendar",
+          "url": "https://support.google.com/calendar/answer/11190973?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/working-hours/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/working-hours/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/working-hours/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/working-hours/",
+      "assets": [
+        "skills/web/google-workspace/en/working-hours/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "calendar"
+    },
+    {
+      "id": "google-workspace/en/xlookup",
+      "slug": "xlookup",
+      "name": "gws-xlookup",
+      "title": "XLOOKUP exact, approximate and reverse matches",
+      "description": "Choose a lookup direction, supply a missing value and return several columns from one match.",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Sheets",
+        "XLOOKUP",
+        "Match mode"
+      ],
+      "sources": [
+        {
+          "title": "XLOOKUP function",
+          "url": "https://support.google.com/docs/answer/12405947?hl=en"
+        }
+      ],
+      "path": "skills/web/google-workspace/en/xlookup/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/en/xlookup/SKILL.md",
+      "webPath": "skills/web/google-workspace/en/xlookup/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/en/xlookup/",
+      "assets": [
+        "skills/web/google-workspace/en/xlookup/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sheets-formulas"
+    },
+    {
+      "id": "google-workspace/zh-CN/access-expiration",
+      "slug": "access-expiration",
+      "name": "gws-access-expiration",
+      "title": "访问到期日期与临时协作",
+      "description": "给个人授权设置到期日期，排查到期后仍能访问的其他途径。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "云端硬盘",
+        "到期日期",
+        "权限"
+      ],
+      "sources": [
+        {
+          "title": "共享和管理对 Google 云端硬盘中文件和文件夹的访问权限",
+          "url": "https://support.google.com/drive/answer/2494886?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/access-expiration/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/access-expiration/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/access-expiration/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/access-expiration/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/access-expiration/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "drive"
+    },
+    {
+      "id": "google-workspace/zh-CN/appointment-schedules",
+      "slug": "appointment-schedules",
+      "name": "gws-appointment-schedules",
+      "title": "预约时间表、缓冲时间与每日上限",
+      "description": "设置可预约窗口、最短提前量、特殊日期和相邻预约间隔。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Google 日历",
+        "预约时间表",
+        "缓冲时间"
+      ],
+      "sources": [
+        {
+          "title": "创建预约安排",
+          "url": "https://support.google.com/calendar/answer/10729749?hl=zh-Hans"
+        },
+        {
+          "title": "了解 Google 日历中的预约安排",
+          "url": "https://support.google.com/calendar/answer/11608416?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/appointment-schedules/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/appointment-schedules/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/appointment-schedules/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/appointment-schedules/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/appointment-schedules/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "calendar"
+    },
+    {
+      "id": "google-workspace/zh-CN/arrayformula",
+      "slug": "arrayformula",
+      "name": "gws-arrayformula",
+      "title": "ARRAYFORMULA 与数组展开",
+      "description": "对齐输入范围，用一条公式计算整列并排除数组展开障碍。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Google 表格",
+        "ARRAYFORMULA",
+        "数组展开"
+      ],
+      "sources": [
+        {
+          "title": "ARRAYFORMULA",
+          "url": "https://support.google.com/docs/answer/3093275?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/arrayformula/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/arrayformula/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/arrayformula/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/arrayformula/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/arrayformula/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sheets-formulas"
+    },
+    {
+      "id": "google-workspace/zh-CN/attachment-search",
+      "slug": "attachment-search",
+      "name": "gws-attachment-search",
+      "title": "按附件、大小与邮件时长检索",
+      "description": "按文件类型和滚动时间窗口查找邮件，并将搜索扩展至垃圾邮件和已删除邮件。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Gmail",
+        "附件",
+        "大小",
+        "日期搜索"
+      ],
+      "sources": [
+        {
+          "title": "在 Gmail 中优化搜索结果",
+          "url": "https://support.google.com/mail/answer/7190?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/attachment-search/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/attachment-search/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/attachment-search/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/attachment-search/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/attachment-search/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "gmail"
+    },
+    {
+      "id": "google-workspace/zh-CN/booking-page",
+      "slug": "booking-page",
+      "name": "gws-booking-page",
+      "title": "共同主持人空闲状态与预约页面链接",
+      "description": "将共同主持人日历纳入冲突检查，分享特定预约安排的公开页面。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Google 日历",
+        "预约页面",
+        "共同主持人"
+      ],
+      "sources": [
+        {
+          "title": "创建预约安排",
+          "url": "https://support.google.com/calendar/answer/10729749?hl=zh-Hans"
+        },
+        {
+          "title": "共享您的预约安排",
+          "url": "https://support.google.com/calendar/answer/10733297?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/booking-page/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/booking-page/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/booking-page/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/booking-page/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/booking-page/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "calendar"
+    },
+    {
+      "id": "google-workspace/zh-CN/bookmarks-toc",
+      "slug": "bookmarks-toc",
+      "name": "gws-bookmarks-toc",
+      "title": "书签交叉引用与目录更新",
+      "description": "链接到指定段落，再根据标题生成可刷新的目录。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Google 文档",
+        "书签",
+        "交叉引用",
+        "目录"
+      ],
+      "sources": [
+        {
+          "title": "使用链接和书签",
+          "url": "https://support.google.com/docs/answer/45893?hl=zh-Hans"
+        },
+        {
+          "title": "在文档中添加标题或目录",
+          "url": "https://support.google.com/docs/answer/116338?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/bookmarks-toc/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/bookmarks-toc/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/bookmarks-toc/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/bookmarks-toc/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/bookmarks-toc/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "docs"
+    },
+    {
+      "id": "google-workspace/zh-CN/building-blocks",
+      "slug": "building-blocks",
+      "name": "gws-building-blocks",
+      "title": "构建基块、项目跟踪与下拉菜单",
+      "description": "插入预设跟踪表，定制状态选项并设置代码块格式。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Google 文档",
+        "构建基块",
+        "项目跟踪器",
+        "代码块"
+      ],
+      "sources": [
+        {
+          "title": "在 Google 文档中插入组成要素",
+          "url": "https://support.google.com/docs/answer/15740443?hl=zh-Hans"
+        },
+        {
+          "title": "在 Google 文档中插入智能条状标签",
+          "url": "https://support.google.com/docs/answer/10710316?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/building-blocks/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/building-blocks/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/building-blocks/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/building-blocks/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/building-blocks/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "docs"
+    },
+    {
+      "id": "google-workspace/zh-CN/calendar-keys",
+      "slug": "calendar-keys",
+      "name": "gws-calendar-keys",
+      "title": "日历视图与活动快捷键",
+      "description": "用键盘切换日期和数字视图，创建并保存活动。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Google 日历",
+        "快捷键",
+        "自定义视图"
+      ],
+      "sources": [
+        {
+          "title": "在 Google 日历中使用键盘快捷键",
+          "url": "https://support.google.com/calendar/answer/37034?hl=zh-Hans"
+        },
+        {
+          "title": "更改 Google 日历设置",
+          "url": "https://support.google.com/calendar/answer/6084644?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/calendar-keys/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/calendar-keys/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/calendar-keys/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/calendar-keys/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/calendar-keys/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "calendar"
+    },
+    {
+      "id": "google-workspace/zh-CN/calendar-sharing",
+      "slug": "calendar-sharing",
+      "name": "gws-calendar-sharing",
+      "title": "订阅日历与分配共享权限",
+      "description": "叠加共享日历，区分空闲信息、活动修改和共享管理权限。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Google 日历",
+        "订阅",
+        "共享",
+        "有空忙碌"
+      ],
+      "sources": [
+        {
+          "title": "订阅他人的日历",
+          "url": "https://support.google.com/calendar/answer/37100?hl=zh-Hans"
+        },
+        {
+          "title": "共享您的日历",
+          "url": "https://support.google.com/calendar/answer/37082?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/calendar-sharing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/calendar-sharing/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/calendar-sharing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/calendar-sharing/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/calendar-sharing/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "calendar"
+    },
+    {
+      "id": "google-workspace/zh-CN/citations",
+      "slug": "citations",
+      "name": "gws-citations",
+      "title": "引用来源与参考书目",
+      "description": "管理来源信息，插入带页码的文内引用并生成参考书目。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Google 文档",
+        "引用",
+        "参考书目"
+      ],
+      "sources": [
+        {
+          "title": "添加引用和参考书目",
+          "url": "https://support.google.com/docs/answer/10090962?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/citations/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/citations/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/citations/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/citations/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/citations/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "docs"
+    },
+    {
+      "id": "google-workspace/zh-CN/compare-documents",
+      "slug": "compare-documents",
+      "name": "gws-compare-documents",
+      "title": "比较文档并生成修改建议",
+      "description": "对比两份独立文件，在第三份文档中查看差异建议。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Google 文档",
+        "比较文档",
+        "建议"
+      ],
+      "sources": [
+        {
+          "title": "在 Google 文档中比较文档",
+          "url": "https://support.google.com/docs/answer/18512262?hl=zh-Hans"
+        },
+        {
+          "title": "在 Google 文档中提出修改建议",
+          "url": "https://support.google.com/docs/answer/6033474?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/compare-documents/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/compare-documents/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/compare-documents/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/compare-documents/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/compare-documents/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "docs"
+    },
+    {
+      "id": "google-workspace/zh-CN/conditional-format",
+      "slug": "conditional-format",
+      "name": "gws-conditional-format",
+      "title": "自定义公式与整行条件格式",
+      "description": "固定状态列，让行引用随行号变化，并处理规则冲突。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Google 表格",
+        "条件格式",
+        "自定义公式"
+      ],
+      "sources": [
+        {
+          "title": "在 Google 表格中使用条件格式规则",
+          "url": "https://support.google.com/docs/answer/78413?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/conditional-format/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/conditional-format/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/conditional-format/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/conditional-format/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/conditional-format/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sheets-data"
+    },
+    {
+      "id": "google-workspace/zh-CN/confidential-mode",
+      "slug": "confidential-mode",
+      "name": "gws-confidential-mode",
+      "title": "机密模式、验证码与提前撤销访问权限",
+      "description": "设置邮件与附件的失效日期，并选择收件人的验证方式。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Gmail",
+        "机密模式",
+        "短信验证码"
+      ],
+      "sources": [
+        {
+          "title": "发送和打开机密电子邮件",
+          "url": "https://support.google.com/mail/answer/7674059?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/confidential-mode/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/confidential-mode/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/confidential-mode/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/confidential-mode/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/confidential-mode/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "gmail"
+    },
+    {
+      "id": "google-workspace/zh-CN/dependent-dropdowns",
+      "slug": "dependent-dropdowns",
+      "name": "gws-dependent-dropdowns",
+      "title": "用辅助范围制作联动下拉菜单",
+      "description": "在辅助单元格中用 FILTER 与 UNIQUE 生成随上级选项变化的下级列表。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Google 表格",
+        "联动下拉菜单",
+        "FILTER"
+      ],
+      "sources": [
+        {
+          "title": "在单元格内创建下拉列表",
+          "url": "https://support.google.com/docs/answer/186103?hl=zh-Hans"
+        },
+        {
+          "title": "FILTER 函数",
+          "url": "https://support.google.com/docs/answer/3093197?hl=zh-Hans"
+        },
+        {
+          "title": "UNIQUE 函数",
+          "url": "https://support.google.com/docs/answer/10522653?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/dependent-dropdowns/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/dependent-dropdowns/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/dependent-dropdowns/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/dependent-dropdowns/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/dependent-dropdowns/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sheets-data"
+    },
+    {
+      "id": "google-workspace/zh-CN/doc-chips",
+      "slug": "doc-chips",
+      "name": "gws-doc-chips",
+      "title": "智能条状标签、占位符与日历活动",
+      "description": "用 @ 菜单插入人员、文件与日期智能芯片，给协作者留出指定类型的占位符。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Google 文档",
+        "智能芯片",
+        "占位符"
+      ],
+      "sources": [
+        {
+          "title": "在 Google 文档中插入智能条状标签",
+          "url": "https://support.google.com/docs/answer/10710316?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/doc-chips/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/doc-chips/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/doc-chips/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/doc-chips/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/doc-chips/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "docs"
+    },
+    {
+      "id": "google-workspace/zh-CN/document-tabs",
+      "slug": "document-tabs",
+      "name": "gws-document-tabs",
+      "title": "文档标签页、子标签页与定位链接",
+      "description": "用多级标签页组织同一文件，链接到指定标签页并选择导出范围。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Google 文档",
+        "文档标签页",
+        "子标签页"
+      ],
+      "sources": [
+        {
+          "title": "在 Google 文档中使用文档标签页",
+          "url": "https://support.google.com/docs/answer/15499791?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/document-tabs/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/document-tabs/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/document-tabs/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/document-tabs/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/document-tabs/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "docs"
+    },
+    {
+      "id": "google-workspace/zh-CN/drive-search",
+      "slug": "drive-search",
+      "name": "gws-drive-search",
+      "title": "云端硬盘搜索运算符与文件夹范围",
+      "description": "组合所有者、类型、日期、接收者和星标条件，将结果限定到指定文件夹。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Google 云端硬盘",
+        "搜索运算符",
+        "位置"
+      ],
+      "sources": [
+        {
+          "title": "在 Google 云端硬盘中搜索文件",
+          "url": "https://support.google.com/drive/answer/2375114?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/drive-search/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/drive-search/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/drive-search/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/drive-search/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/drive-search/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "drive"
+    },
+    {
+      "id": "google-workspace/zh-CN/drive-shortcuts",
+      "slug": "drive-shortcuts",
+      "name": "gws-drive-shortcuts",
+      "title": "云端硬盘快捷方式与独立副本",
+      "description": "通过快捷方式在多处访问同一文件，或另建独立编辑的副本。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "云端硬盘",
+        "快捷方式",
+        "创建副本"
+      ],
+      "sources": [
+        {
+          "title": "使用快捷方式整理文件",
+          "url": "https://support.google.com/drive/answer/9700156?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/drive-shortcuts/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/drive-shortcuts/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/drive-shortcuts/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/drive-shortcuts/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/drive-shortcuts/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "drive"
+    },
+    {
+      "id": "google-workspace/zh-CN/dropdown-validation",
+      "slug": "dropdown-validation",
+      "name": "gws-dropdown-validation",
+      "title": "下拉菜单来源与无效输入处理",
+      "description": "选择手填选项或动态来源，启用多选并设定无效值处理方式。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Google 表格",
+        "数据验证",
+        "下拉菜单"
+      ],
+      "sources": [
+        {
+          "title": "在单元格内创建下拉列表",
+          "url": "https://support.google.com/docs/answer/186103?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/dropdown-validation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/dropdown-validation/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/dropdown-validation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/dropdown-validation/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/dropdown-validation/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sheets-data"
+    },
+    {
+      "id": "google-workspace/zh-CN/file-versions",
+      "slug": "file-versions",
+      "name": "gws-file-versions",
+      "title": "管理 PDF 等上传文件的版本",
+      "description": "保留同一链接上传新文件版本，并长期保留指定的旧版本。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "云端硬盘",
+        "管理版本",
+        "PDF",
+        "永久保留"
+      ],
+      "sources": [
+        {
+          "title": "查看活动与文件版本",
+          "url": "https://support.google.com/drive/answer/2409045?hl=zh-Hans"
+        },
+        {
+          "title": "查看文件中更改的内容",
+          "url": "https://support.google.com/docs/answer/190843?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/file-versions/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/file-versions/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/file-versions/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/file-versions/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/file-versions/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "drive"
+    },
+    {
+      "id": "google-workspace/zh-CN/filter-unique-sort",
+      "slug": "filter-unique-sort",
+      "name": "gws-filter-unique-sort",
+      "title": "组合 FILTER、UNIQUE 与 SORT",
+      "description": "生成随条件和源数据变化而伸缩的排序去重列表。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Google 表格",
+        "FILTER",
+        "UNIQUE",
+        "SORT"
+      ],
+      "sources": [
+        {
+          "title": "FILTER 函数",
+          "url": "https://support.google.com/docs/answer/3093197?hl=zh-Hans"
+        },
+        {
+          "title": "UNIQUE 函数",
+          "url": "https://support.google.com/docs/answer/10522653?hl=zh-Hans"
+        },
+        {
+          "title": "SORT",
+          "url": "https://support.google.com/docs/answer/3093150?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/filter-unique-sort/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/filter-unique-sort/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/filter-unique-sort/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/filter-unique-sort/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/filter-unique-sort/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sheets-formulas"
+    },
+    {
+      "id": "google-workspace/zh-CN/filter-views",
+      "slug": "filter-views",
+      "name": "gws-filter-views",
+      "title": "筛选视图与共享过滤器",
+      "description": "独立排序、保存命名视图，并用网址分享特定的筛选结果。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Google 表格",
+        "筛选视图",
+        "过滤视图",
+        "筛选器",
+        "仅限视图的筛选视图"
+      ],
+      "sources": [
+        {
+          "title": "对数据进行排序和过滤",
+          "url": "https://support.google.com/docs/answer/3540681?hl=zh-Hans"
+        },
+        {
+          "title": "使用截剪器过滤图表和表格",
+          "url": "https://support.google.com/docs/answer/9245556?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/filter-views/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/filter-views/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/filter-views/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/filter-views/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/filter-views/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sheets-data"
+    },
+    {
+      "id": "google-workspace/zh-CN/filters",
+      "slug": "filters",
+      "name": "gws-filters",
+      "title": "邮件过滤器、自动归档与转发",
+      "description": "将已测试的搜索条件转为分流规则，控制是否处理现有会话。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Gmail",
+        "过滤器",
+        "筛选器",
+        "转发",
+        "归档"
+      ],
+      "sources": [
+        {
+          "title": "创建用于过滤电子邮件的规则",
+          "url": "https://support.google.com/mail/answer/6579?hl=zh-Hans"
+        },
+        {
+          "title": "自动向其他账号转发 Gmail 邮件",
+          "url": "https://support.google.com/mail/answer/10957?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/filters/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/filters/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/filters/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/filters/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/filters/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "gmail"
+    },
+    {
+      "id": "google-workspace/zh-CN/find-a-time",
+      "slug": "find-a-time",
+      "name": "gws-find-a-time",
+      "title": "对照邀请对象日历查找时间",
+      "description": "对照参会者整段会议时长内的空闲状态，判断忙碌和不可见信息。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Google 日历",
+        "查找时间",
+        "邀请对象"
+      ],
+      "sources": [
+        {
+          "title": "在 Google 日历中查找会议时间",
+          "url": "https://support.google.com/calendar/answer/6294878?hl=zh-Hans"
+        },
+        {
+          "title": "共享您的日历",
+          "url": "https://support.google.com/calendar/answer/37082?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/find-a-time/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/find-a-time/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/find-a-time/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/find-a-time/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/find-a-time/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "calendar"
+    },
+    {
+      "id": "google-workspace/zh-CN/focus-time",
+      "slug": "focus-time",
+      "name": "gws-focus-time",
+      "title": "专注时间与自动拒绝会议",
+      "description": "预留专注时段，分别控制 Chat 通知和会议邀请。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Google 日历",
+        "专注时间",
+        "自动拒绝"
+      ],
+      "sources": [
+        {
+          "title": "在 Google 日历中使用专注时间",
+          "url": "https://support.google.com/calendar/answer/11190973?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/focus-time/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/focus-time/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/focus-time/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/focus-time/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/focus-time/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "calendar"
+    },
+    {
+      "id": "google-workspace/zh-CN/group-by-views",
+      "slug": "group-by-views",
+      "name": "gws-group-by-views",
+      "title": "分组依据视图与列汇总",
+      "description": "原地按字段分组，调整各列汇总方式并保存视图。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Google 表格",
+        "分组依据视图",
+        "汇总"
+      ],
+      "sources": [
+        {
+          "title": "在 Google 表格中使用表格",
+          "url": "https://support.google.com/docs/answer/14239833?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/group-by-views/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/group-by-views/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/group-by-views/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/group-by-views/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/group-by-views/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sheets-data"
+    },
+    {
+      "id": "google-workspace/zh-CN/heading-styles",
+      "slug": "heading-styles",
+      "name": "gws-heading-styles",
+      "title": "标题样式、大纲与默认格式",
+      "description": "通过段落级别生成大纲，将一次样式修改应用于同级标题。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Google 文档",
+        "标题样式",
+        "大纲"
+      ],
+      "sources": [
+        {
+          "title": "在文档中添加标题或目录",
+          "url": "https://support.google.com/docs/answer/116338?hl=zh-Hans"
+        },
+        {
+          "title": "在 Google 文档中使用文档标签页",
+          "url": "https://support.google.com/docs/answer/15499791?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/heading-styles/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/heading-styles/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/heading-styles/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/heading-styles/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/heading-styles/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "docs"
+    },
+    {
+      "id": "google-workspace/zh-CN/importrange",
+      "slug": "importrange",
+      "name": "gws-importrange",
+      "title": "IMPORTRANGE 跨表连接与授权",
+      "description": "链接指定范围，处理首次授权并减少跨文件刷新延迟。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Google 表格",
+        "IMPORTRANGE",
+        "允许访问"
+      ],
+      "sources": [
+        {
+          "title": "IMPORTRANGE",
+          "url": "https://support.google.com/docs/answer/3093340?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/importrange/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/importrange/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/importrange/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/importrange/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/importrange/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sheets-formulas"
+    },
+    {
+      "id": "google-workspace/zh-CN/inbox-sections",
+      "slug": "inbox-sections",
+      "name": "gws-inbox-sections",
+      "title": "多个收件箱与优先收件箱分区",
+      "description": "选择基于搜索或重要性的收件箱布局，调整分区位置与显示数量。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Gmail",
+        "多个收件箱",
+        "优先收件箱"
+      ],
+      "sources": [
+        {
+          "title": "通过多个收件箱管理您的电子邮件",
+          "url": "https://support.google.com/mail/answer/9694882?hl=zh-Hans"
+        },
+        {
+          "title": "更改 Gmail 收件箱布局",
+          "url": "https://support.google.com/mail/answer/18522?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/inbox-sections/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/inbox-sections/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/inbox-sections/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/inbox-sections/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/inbox-sections/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "gmail"
+    },
+    {
+      "id": "google-workspace/zh-CN/keyboard",
+      "slug": "keyboard",
+      "name": "gws-keyboard",
+      "title": "Gmail 会话操作与跳转快捷键",
+      "description": "用键盘浏览会话、选择邮件、归档并切换标签。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Gmail",
+        "键盘快捷键",
+        "归档"
+      ],
+      "sources": [
+        {
+          "title": "适用于 Gmail 的键盘快捷键",
+          "url": "https://support.google.com/mail/answer/6594?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/keyboard/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/keyboard/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/keyboard/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/keyboard/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/keyboard/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "gmail"
+    },
+    {
+      "id": "google-workspace/zh-CN/labels",
+      "slug": "labels",
+      "name": "gws-labels",
+      "title": "嵌套标签、颜色与归档行为",
+      "description": "让同一封邮件归入多个标签，区分移除标签、归档和删除邮件。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Gmail",
+        "标签",
+        "嵌套标签",
+        "颜色"
+      ],
+      "sources": [
+        {
+          "title": "在 Gmail 中创建和管理标签",
+          "url": "https://support.google.com/mail/answer/118708?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/labels/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/labels/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/labels/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/labels/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/labels/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "gmail"
+    },
+    {
+      "id": "google-workspace/zh-CN/link-permissions",
+      "slug": "link-permissions",
+      "name": "gws-link-permissions",
+      "title": "受限链接、公开链接与文件角色",
+      "description": "选择谁能打开文件、设置角色，并区分直接授权与继承权限。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "云端硬盘",
+        "受限",
+        "知道链接的任何人",
+        "角色"
+      ],
+      "sources": [
+        {
+          "title": "共享和管理对 Google 云端硬盘中文件和文件夹的访问权限",
+          "url": "https://support.google.com/drive/answer/2494886?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/link-permissions/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/link-permissions/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/link-permissions/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/link-permissions/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/link-permissions/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "drive"
+    },
+    {
+      "id": "google-workspace/zh-CN/linked-charts",
+      "slug": "linked-charts",
+      "name": "gws-linked-charts",
+      "title": "链接 Google 表格中的图表与数据表",
+      "description": "嵌入关联源表的对象，手动更新数据或保留静态快照。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Google 文档",
+        "链接对象",
+        "全部更新"
+      ],
+      "sources": [
+        {
+          "title": "将图表、表格或演示文稿链接到 Google 文档或 Google 幻灯片",
+          "url": "https://support.google.com/docs/answer/7009814?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/linked-charts/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/linked-charts/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/linked-charts/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/linked-charts/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/linked-charts/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "docs"
+    },
+    {
+      "id": "google-workspace/zh-CN/map-lambda",
+      "slug": "map-lambda",
+      "name": "gws-map-lambda",
+      "title": "MAP 与 LAMBDA 逐项计算",
+      "description": "为每个数组绑定一个参数，对相同位置的值执行自定义表达式。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Google 表格",
+        "MAP",
+        "LAMBDA"
+      ],
+      "sources": [
+        {
+          "title": "MAP 函数",
+          "url": "https://support.google.com/docs/answer/12568985?hl=zh-Hans"
+        },
+        {
+          "title": "LAMBDA 函数",
+          "url": "https://support.google.com/docs/answer/12508718?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/map-lambda/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/map-lambda/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/map-lambda/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/map-lambda/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/map-lambda/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sheets-formulas"
+    },
+    {
+      "id": "google-workspace/zh-CN/markdown",
+      "slug": "markdown",
+      "name": "gws-markdown",
+      "title": "Markdown 粘贴、复制与文件导出",
+      "description": "转换剪贴板中的 Markdown，导出文档并重新打开 .md 文件。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Google 文档",
+        "Markdown",
+        "导出"
+      ],
+      "sources": [
+        {
+          "title": "在 Google 文档、幻灯片和绘图中使用 Markdown",
+          "url": "https://support.google.com/docs/answer/12014036?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/markdown/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/markdown/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/markdown/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/markdown/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/markdown/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "docs"
+    },
+    {
+      "id": "google-workspace/zh-CN/meeting-notes",
+      "slug": "meeting-notes",
+      "name": "gws-meeting-notes",
+      "title": "会议记录与日历附件",
+      "description": "从活动预填会议记录，区分共享文档与附加到日历的操作。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Google 文档",
+        "会议记录",
+        "日历"
+      ],
+      "sources": [
+        {
+          "title": "在 Google 日历活动中添加会议记录",
+          "url": "https://support.google.com/docs/answer/11324079?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/meeting-notes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/meeting-notes/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/meeting-notes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/meeting-notes/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/meeting-notes/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "docs"
+    },
+    {
+      "id": "google-workspace/zh-CN/named-functions",
+      "slug": "named-functions",
+      "name": "gws-named-functions",
+      "title": "命名函数与导入定义",
+      "description": "将可复用表达式封装为带参数的函数，再导入其他电子表格。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Google 表格",
+        "命名函数",
+        "导入"
+      ],
+      "sources": [
+        {
+          "title": "创建和使用命名函数",
+          "url": "https://support.google.com/docs/answer/12504534?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/named-functions/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/named-functions/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/named-functions/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/named-functions/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/named-functions/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sheets-formulas"
+    },
+    {
+      "id": "google-workspace/zh-CN/named-ranges",
+      "slug": "named-ranges",
+      "name": "gws-named-ranges",
+      "title": "命名范围与引用调整",
+      "description": "给区域命名，在边栏统一调整相关公式引用的位置。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Google 表格",
+        "命名范围",
+        "引用"
+      ],
+      "sources": [
+        {
+          "title": "给单元格范围命名",
+          "url": "https://support.google.com/docs/answer/63175?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/named-ranges/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/named-ranges/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/named-ranges/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/named-ranges/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/named-ranges/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sheets-formulas"
+    },
+    {
+      "id": "google-workspace/zh-CN/offline",
+      "slug": "offline",
+      "name": "gws-offline",
+      "title": "网页离线编辑与重新同步",
+      "description": "让文档与表格可离线使用，区分浏览器缓存与桌面文件同步。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "云端硬盘",
+        "离线",
+        "同步"
+      ],
+      "sources": [
+        {
+          "title": "即使没有互联网连接，也能处理文件和文件夹",
+          "url": "https://support.google.com/drive/answer/2375012?hl=zh-Hans"
+        },
+        {
+          "title": "使用桌面版 Google 云端硬盘",
+          "url": "https://support.google.com/drive/answer/10838124?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/offline/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/offline/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/offline/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/offline/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/offline/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "drive"
+    },
+    {
+      "id": "google-workspace/zh-CN/page-setup",
+      "slug": "page-setup",
+      "name": "gws-page-setup",
+      "title": "分页、不分页与文字宽度",
+      "description": "按打印、宽表格、自适应图片和折叠标题的需求选择文档布局。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Google 文档",
+        "分页",
+        "不分页",
+        "文字宽度"
+      ],
+      "sources": [
+        {
+          "title": "更改文档的页面设置：分页或不分页",
+          "url": "https://support.google.com/docs/answer/11528737?hl=zh-Hans"
+        },
+        {
+          "title": "在文档中添加标题或目录",
+          "url": "https://support.google.com/docs/answer/116338?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/page-setup/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/page-setup/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/page-setup/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/page-setup/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/page-setup/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "docs"
+    },
+    {
+      "id": "google-workspace/zh-CN/pivot-calculations",
+      "slug": "pivot-calculations",
+      "name": "gws-pivot-calculations",
+      "title": "数据透视表计算字段与汇总比率",
+      "description": "在透视表内引用汇总后的源字段，计算加权比率。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Google 表格",
+        "计算字段",
+        "数据透视表"
+      ],
+      "sources": [
+        {
+          "title": "创建和使用数据透视表",
+          "url": "https://support.google.com/docs/answer/1272900?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/pivot-calculations/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/pivot-calculations/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/pivot-calculations/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/pivot-calculations/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/pivot-calculations/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sheets-data"
+    },
+    {
+      "id": "google-workspace/zh-CN/pivot-tables",
+      "slug": "pivot-tables",
+      "name": "gws-pivot-tables",
+      "title": "数据透视表布局与下钻明细",
+      "description": "摆放维度与数值、显示百分比并查看汇总背后的源记录。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Google 表格",
+        "数据透视表",
+        "下钻"
+      ],
+      "sources": [
+        {
+          "title": "创建和使用数据透视表",
+          "url": "https://support.google.com/docs/answer/1272900?hl=zh-Hans"
+        },
+        {
+          "title": "自定义数据透视表",
+          "url": "https://support.google.com/docs/answer/7572895?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/pivot-tables/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/pivot-tables/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/pivot-tables/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/pivot-tables/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/pivot-tables/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sheets-data"
+    },
+    {
+      "id": "google-workspace/zh-CN/plus-addresses",
+      "slug": "plus-addresses",
+      "name": "gws-plus-addresses",
+      "title": "加号别名与收件人过滤",
+      "description": "用同一 Gmail 地址的不同后缀自动分类收件，无需另建账号。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Gmail",
+        "加号地址",
+        "别名"
+      ],
+      "sources": [
+        {
+          "title": "通过其他地址或别名发送邮件",
+          "url": "https://support.google.com/mail/answer/22370?hl=zh-Hans"
+        },
+        {
+          "title": "创建用于过滤电子邮件的规则",
+          "url": "https://support.google.com/mail/answer/6579?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/plus-addresses/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/plus-addresses/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/plus-addresses/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/plus-addresses/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/plus-addresses/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "gmail"
+    },
+    {
+      "id": "google-workspace/zh-CN/protected-ranges",
+      "slug": "protected-ranges",
+      "name": "gws-protected-ranges",
+      "title": "保护范围与工作表例外区域",
+      "description": "选择仅警告或限定编辑人员，在受保护的工作表上留出可填区域。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Google 表格",
+        "保护范围",
+        "权限"
+      ],
+      "sources": [
+        {
+          "title": "保护、隐藏和编辑工作表",
+          "url": "https://support.google.com/docs/answer/1218656?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/protected-ranges/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/protected-ranges/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/protected-ranges/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/protected-ranges/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/protected-ranges/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sheets-data"
+    },
+    {
+      "id": "google-workspace/zh-CN/query-pivot",
+      "slug": "query-pivot",
+      "name": "gws-query-pivot",
+      "title": "QUERY 分组汇总与透视列",
+      "description": "用 GROUP BY 合并重复键，再用 PIVOT 将类别展开成列。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Google 表格",
+        "QUERY",
+        "分组汇总",
+        "透视"
+      ],
+      "sources": [
+        {
+          "title": "QUERY",
+          "url": "https://support.google.com/docs/answer/3093343?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/query-pivot/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/query-pivot/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/query-pivot/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/query-pivot/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/query-pivot/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sheets-formulas"
+    },
+    {
+      "id": "google-workspace/zh-CN/query-select",
+      "slug": "query-select",
+      "name": "gws-query-select",
+      "title": "QUERY 选列、条件与排序",
+      "description": "用查询重排列顺序、按类型筛选并重命名结果列，保留源数据布局。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Google 表格",
+        "QUERY",
+        "选列",
+        "条件",
+        "排序"
+      ],
+      "sources": [
+        {
+          "title": "QUERY",
+          "url": "https://support.google.com/docs/answer/3093343?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/query-select/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/query-select/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/query-select/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/query-select/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/query-select/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sheets-formulas"
+    },
+    {
+      "id": "google-workspace/zh-CN/recurrence",
+      "slug": "recurrence",
+      "name": "gws-recurrence",
+      "title": "周期性活动与修改范围",
+      "description": "设定重复规则，选择修改单次、后续场次或整个系列。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Google 日历",
+        "周期性活动",
+        "修改范围"
+      ],
+      "sources": [
+        {
+          "title": "创建周期性活动",
+          "url": "https://support.google.com/calendar/answer/37115?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/recurrence/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/recurrence/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/recurrence/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/recurrence/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/recurrence/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "calendar"
+    },
+    {
+      "id": "google-workspace/zh-CN/schedule-send",
+      "slug": "schedule-send",
+      "name": "gws-schedule-send",
+      "title": "安排发送时间与重新排期",
+      "description": "按指定时间排队发送，将定时邮件退回草稿后修改。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Gmail",
+        "定时发送",
+        "草稿"
+      ],
+      "sources": [
+        {
+          "title": "定时发送电子邮件",
+          "url": "https://support.google.com/mail/answer/9214606?hl=zh-Hans&co=GENIE.Platform%3DDesktop"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/schedule-send/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/schedule-send/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/schedule-send/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/schedule-send/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/schedule-send/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "gmail"
+    },
+    {
+      "id": "google-workspace/zh-CN/search-operators",
+      "slug": "search-operators",
+      "name": "gws-search-operators",
+      "title": "Gmail 搜索运算符与条件分组",
+      "description": "用地址、主题短语、排除项和多组备选条件缩小邮件范围。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Gmail",
+        "搜索运算符",
+        "OR",
+        "标签"
+      ],
+      "sources": [
+        {
+          "title": "在 Gmail 中优化搜索结果",
+          "url": "https://support.google.com/mail/answer/7190?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/search-operators/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/search-operators/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/search-operators/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/search-operators/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/search-operators/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "gmail"
+    },
+    {
+      "id": "google-workspace/zh-CN/shared-drives",
+      "slug": "shared-drives",
+      "name": "gws-shared-drives",
+      "title": "共享云端硬盘、成员与所有权",
+      "description": "比较组织存储与个人云端硬盘，按添加或管理内容的需求选择角色。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "云端硬盘",
+        "共享云端硬盘",
+        "成员"
+      ],
+      "sources": [
+        {
+          "title": "使用共享云端硬盘存储和共享文件或文件夹",
+          "url": "https://support.google.com/drive/answer/7286514?hl=zh-Hans"
+        },
+        {
+          "title": "共享和管理对 Google 云端硬盘中文件和文件夹的访问权限",
+          "url": "https://support.google.com/drive/answer/2494886?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/shared-drives/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/shared-drives/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/shared-drives/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/shared-drives/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/shared-drives/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "drive"
+    },
+    {
+      "id": "google-workspace/zh-CN/sharing-controls",
+      "slug": "sharing-controls",
+      "name": "gws-sharing-controls",
+      "title": "下载、打印、复制与转授限制",
+      "description": "按角色限制文件操作，决定编辑者能否继续共享。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "云端硬盘",
+        "下载",
+        "复制",
+        "打印"
+      ],
+      "sources": [
+        {
+          "title": "共享和管理对 Google 云端硬盘中文件和文件夹的访问权限",
+          "url": "https://support.google.com/drive/answer/2494886?hl=zh-Hans"
+        },
+        {
+          "title": "停止、限制或更改共享",
+          "url": "https://support.google.com/drive/answer/2494893?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/sharing-controls/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/sharing-controls/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/sharing-controls/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/sharing-controls/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/sharing-controls/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "drive"
+    },
+    {
+      "id": "google-workspace/zh-CN/sheet-chips",
+      "slug": "sheet-chips",
+      "name": "gws-sheet-chips",
+      "title": "单元格中的人员、文件与日期标签",
+      "description": "用 @ 插入智能芯片、打开预览，并区分日期和下拉选项。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Google 表格",
+        "智能芯片",
+        "日期",
+        "人员"
+      ],
+      "sources": [
+        {
+          "title": "在 Google 表格中插入智能条状标签",
+          "url": "https://support.google.com/docs/answer/12319513?hl=zh-Hans"
+        },
+        {
+          "title": "在单元格内创建下拉列表",
+          "url": "https://support.google.com/docs/answer/186103?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/sheet-chips/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/sheet-chips/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/sheet-chips/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/sheet-chips/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/sheet-chips/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sheets-data"
+    },
+    {
+      "id": "google-workspace/zh-CN/slicers",
+      "slug": "slicers",
+      "name": "gws-slicers",
+      "title": "用截剪器联动图表与数据透视表",
+      "description": "通过同一个控件筛选多张图表，并设定其他用户首次看到的选项。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Google 表格",
+        "截剪器",
+        "切片器",
+        "数据透视表"
+      ],
+      "sources": [
+        {
+          "title": "使用截剪器过滤图表和表格",
+          "url": "https://support.google.com/docs/answer/9245556?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/slicers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/slicers/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/slicers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/slicers/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/slicers/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sheets-data"
+    },
+    {
+      "id": "google-workspace/zh-CN/suggesting",
+      "slug": "suggesting",
+      "name": "gws-suggesting",
+      "title": "建议模式与批量审阅",
+      "description": "跟踪修改建议，逐条审阅或预览全部接受、全部拒绝的效果。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Google 文档",
+        "建议模式",
+        "查看建议的修改"
+      ],
+      "sources": [
+        {
+          "title": "在 Google 文档中提出修改建议",
+          "url": "https://support.google.com/docs/answer/6033474?hl=zh-Hans"
+        },
+        {
+          "title": "Google 文档的键盘快捷键",
+          "url": "https://support.google.com/docs/answer/179738?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/suggesting/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/suggesting/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/suggesting/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/suggesting/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/suggesting/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "docs"
+    },
+    {
+      "id": "google-workspace/zh-CN/tables",
+      "slug": "tables",
+      "name": "gws-tables",
+      "title": "结构化表格、列类型与表格引用",
+      "description": "将已有区域转换为带列类型的表格，用列名引用动态范围。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Google 表格",
+        "表格",
+        "列类型"
+      ],
+      "sources": [
+        {
+          "title": "在 Google 表格中使用表格",
+          "url": "https://support.google.com/docs/answer/14239833?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/tables/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/tables/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/tables/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/tables/",
+      "assets": [],
+      "imageCount": 0,
+      "section": "sheets-data"
+    },
+    {
+      "id": "google-workspace/zh-CN/templates",
+      "slug": "templates",
+      "name": "gws-templates",
+      "title": "邮件模板与按条件自动回复",
+      "description": "保存常用草稿、覆盖已有模板，并用邮件过滤器触发自动回复。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Gmail",
+        "模板",
+        "预设回复"
+      ],
+      "sources": [
+        {
+          "title": "在 Gmail 中创建模板",
+          "url": "https://support.google.com/mail/answer/14864208?hl=zh-Hans"
+        },
+        {
+          "title": "创建用于过滤电子邮件的规则",
+          "url": "https://support.google.com/mail/answer/6579?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/templates/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/templates/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/templates/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/templates/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/templates/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "gmail"
+    },
+    {
+      "id": "google-workspace/zh-CN/time-zones",
+      "slug": "time-zones",
+      "name": "gws-time-zones",
+      "title": "次要时区与世界时钟",
+      "description": "并列查看多个时区，为单次活动分别指定起止时区。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Google 日历",
+        "次要时区",
+        "世界时钟"
+      ],
+      "sources": [
+        {
+          "title": "在不同的时区使用 Google 日历",
+          "url": "https://support.google.com/calendar/answer/37064?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/time-zones/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/time-zones/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/time-zones/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/time-zones/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/time-zones/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "calendar"
+    },
+    {
+      "id": "google-workspace/zh-CN/transfer-ownership",
+      "slug": "transfer-ownership",
+      "name": "gws-transfer-ownership",
+      "title": "转移“我的云端硬盘”文件所有权",
+      "description": "更换现有文件的所有者，区分待接受邀请和已完成的转移。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "云端硬盘",
+        "转移所有权",
+        "我的云端硬盘"
+      ],
+      "sources": [
+        {
+          "title": "指定他人成为您文件的所有者",
+          "url": "https://support.google.com/drive/answer/2494892?hl=zh-Hans"
+        },
+        {
+          "title": "共享和管理对 Google 云端硬盘中文件和文件夹的访问权限",
+          "url": "https://support.google.com/drive/answer/2494886?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/transfer-ownership/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/transfer-ownership/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/transfer-ownership/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/transfer-ownership/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/transfer-ownership/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "drive"
+    },
+    {
+      "id": "google-workspace/zh-CN/undo-send",
+      "slug": "undo-send",
+      "name": "gws-undo-send",
+      "title": "撤消发送的取消时限",
+      "description": "设置 Gmail 的发送延迟，在时限内撤消并重新编辑邮件。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Gmail",
+        "撤消发送",
+        "发送取消时间"
+      ],
+      "sources": [
+        {
+          "title": "发送或撤消发送 Gmail 邮件",
+          "url": "https://support.google.com/mail/answer/2819488?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/undo-send/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/undo-send/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/undo-send/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/undo-send/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/undo-send/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "gmail"
+    },
+    {
+      "id": "google-workspace/zh-CN/variable-chips",
+      "slug": "variable-chips",
+      "name": "gws-variable-chips",
+      "title": "变量条状标签与同步文本",
+      "description": "在同一文档复用变量值，修改一次即可更新所有关联位置。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Google 文档",
+        "变量条状标签",
+        "变量"
+      ],
+      "sources": [
+        {
+          "title": "插入和使用变量条状标签",
+          "url": "https://support.google.com/docs/answer/13584275?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/variable-chips/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/variable-chips/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/variable-chips/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/variable-chips/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/variable-chips/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "docs"
+    },
+    {
+      "id": "google-workspace/zh-CN/version-history",
+      "slug": "version-history",
+      "name": "gws-version-history",
+      "title": "版本历史记录与单元格修改记录",
+      "description": "追溯单个值的变化，检查整份电子表格的历史版本，再决定复制或恢复。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Google 表格",
+        "版本历史记录",
+        "显示修改记录"
+      ],
+      "sources": [
+        {
+          "title": "查看文件中更改的内容",
+          "url": "https://support.google.com/docs/answer/190843?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/version-history/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/version-history/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/version-history/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/version-history/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/version-history/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sheets-data"
+    },
+    {
+      "id": "google-workspace/zh-CN/voice-typing",
+      "slug": "voice-typing",
+      "name": "gws-voice-typing",
+      "title": "语音输入与语音编辑指令",
+      "description": "选择识别语言、修正听写文字，并区分听写与语音编辑指令。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Google 文档",
+        "语音输入",
+        "语音指令"
+      ],
+      "sources": [
+        {
+          "title": "使用语音来输入和修改内容",
+          "url": "https://support.google.com/docs/answer/4492226?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/voice-typing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/voice-typing/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/voice-typing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/voice-typing/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/voice-typing/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "docs"
+    },
+    {
+      "id": "google-workspace/zh-CN/working-hours",
+      "slug": "working-hours",
+      "name": "gws-working-hours",
+      "title": "工作时间与外出自动拒绝",
+      "description": "标示每周工作时段，通过外出活动自动拒绝缺席期间的邀请。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Google 日历",
+        "工作时间",
+        "外出"
+      ],
+      "sources": [
+        {
+          "title": "设置工作时间",
+          "url": "https://support.google.com/calendar/answer/7638168?hl=zh-Hans&co=GENIE.Platform%3DDesktop"
+        },
+        {
+          "title": "在 Google 日历中使用专注时间",
+          "url": "https://support.google.com/calendar/answer/11190973?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/working-hours/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/working-hours/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/working-hours/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/working-hours/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/working-hours/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "calendar"
+    },
+    {
+      "id": "google-workspace/zh-CN/xlookup",
+      "slug": "xlookup",
+      "name": "gws-xlookup",
+      "title": "XLOOKUP 精确、近似与逆向匹配",
+      "description": "指定查找方向、缺失值和匹配方式，一次返回多列。",
+      "app": "google-workspace",
+      "appName": "Google Workspace",
+      "appVersion": "",
+      "category": "web",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Google 表格",
+        "XLOOKUP",
+        "匹配模式"
+      ],
+      "sources": [
+        {
+          "title": "XLOOKUP 函数",
+          "url": "https://support.google.com/docs/answer/12405947?hl=zh-Hans"
+        }
+      ],
+      "path": "skills/web/google-workspace/zh-CN/xlookup/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/web/google-workspace/zh-CN/xlookup/SKILL.md",
+      "webPath": "skills/web/google-workspace/zh-CN/xlookup/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/web/google-workspace/zh-CN/xlookup/",
+      "assets": [
+        "skills/web/google-workspace/zh-CN/xlookup/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sheets-formulas"
     }
   ]
 }

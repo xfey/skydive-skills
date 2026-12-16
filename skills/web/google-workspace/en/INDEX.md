@@ -1,0 +1,213 @@
+# Google Workspace Skills Index (English)
+
+Search and route Gmail, analyze Sheets data, review Docs, schedule meetings in Calendar and manage Drive access.
+
+## Gmail
+
+- **[Gmail search operators and grouped alternatives](./search-operators/SKILL.md)**
+  - Combine addresses, quoted subjects, exclusions and multiple alternatives in one search.
+  - `Gmail` · `Search operators` · `OR` · `Labels`
+- **[Attachment, size and age searches](./attachment-search/SKILL.md)**
+  - Find file types within a rolling date window and extend the search to Spam and Trash.
+  - `Gmail` · `Attachments` · `Size` · `Date search`
+- **[Filters, automatic archiving and forwarding](./filters/SKILL.md)**
+  - Turn tested search criteria into routing rules and control which existing conversations change.
+  - `Gmail` · `Filters` · `Forwarding` · `Archive`
+- **[Plus addressing and recipient filters](./plus-addresses/SKILL.md)**
+  - Route variations of a Gmail address to labels without creating separate accounts.
+  - `Gmail` · `Plus addressing` · `Aliases`
+- **[Nested labels, colors and archive behavior](./labels/SKILL.md)**
+  - Organize one message under multiple labels and distinguish removing a label from deleting mail.
+  - `Gmail` · `Labels` · `Nested labels` · `Colors`
+- **[Multiple Inboxes and Priority Inbox sections](./inbox-sections/SKILL.md)**
+  - Choose between search-driven panels and ranked sections, then tune their placement and size.
+  - `Gmail` · `Multiple Inboxes` · `Priority Inbox`
+- **[Gmail conversation and navigation shortcuts](./keyboard/SKILL.md)**
+  - Move through threads, select rows, archive and switch labels from the keyboard.
+  - `Gmail` · `Keyboard shortcuts` · `Archive`
+- **[Templates and filter-based replies](./templates/SKILL.md)**
+  - Save reusable draft text, replace a template and trigger it from an incoming mail filter.
+  - `Gmail` · `Templates` · `Canned Responses`
+- **[Schedule send and reschedule a draft](./schedule-send/SKILL.md)**
+  - Queue messages for a specific time and return them to drafts for changes.
+  - `Gmail` · `Schedule send` · `Drafts`
+- **[Undo Send cancellation window](./undo-send/SKILL.md)**
+  - Set the delay for outgoing Gmail messages and reopen a canceled message for editing.
+  - `Gmail` · `Undo Send` · `Cancellation period`
+- **[Confidential mode, passcodes and early revocation](./confidential-mode/SKILL.md)**
+  - Set expiration for a message and its attachments and choose how recipients authenticate.
+  - `Gmail` · `Confidential mode` · `SMS passcode`
+
+## Sheets Formulas
+
+- **[QUERY selection, conditions and sorting](./query-select/SKILL.md)**
+  - Select columns in a new order, filter by type and label the output without rearranging the source.
+  - `Sheets` · `QUERY` · `SELECT` · `WHERE` · `ORDER BY` · `LABEL`
+- **[QUERY grouping, totals and pivot columns](./query-pivot/SKILL.md)**
+  - Aggregate repeated keys and turn distinct category values into columns with GROUP BY and PIVOT.
+  - `Sheets` · `QUERY` · `GROUP BY` · `PIVOT`
+- **[IMPORTRANGE connections and access grants](./importrange/SKILL.md)**
+  - Link a bounded source range, resolve the first access prompt and limit refresh delays.
+  - `Sheets` · `IMPORTRANGE` · `Allow access`
+- **[ARRAYFORMULA and expanding results](./arrayformula/SKILL.md)**
+  - Compute a whole output column from aligned ranges and clear blocked spill areas.
+  - `Sheets` · `ARRAYFORMULA` · `Spill`
+- **[FILTER, UNIQUE and SORT pipelines](./filter-unique-sort/SKILL.md)**
+  - Build a sorted, distinct list that follows a condition and resizes as the source changes.
+  - `Sheets` · `FILTER` · `UNIQUE` · `SORT`
+- **[XLOOKUP exact, approximate and reverse matches](./xlookup/SKILL.md)**
+  - Choose a lookup direction, supply a missing value and return several columns from one match.
+  - `Sheets` · `XLOOKUP` · `Match mode`
+- **[MAP and LAMBDA element-wise calculations](./map-lambda/SKILL.md)**
+  - Bind one parameter per array to run a custom expression for each aligned position.
+  - `Sheets` · `MAP` · `LAMBDA`
+- **[Named ranges and reference changes](./named-ranges/SKILL.md)**
+  - Give a cell block a stable name and redirect dependent formulas from the sidebar.
+  - `Sheets` · `Named ranges` · `References`
+- **[Named functions and importing definitions](./named-functions/SKILL.md)**
+  - Package a reusable expression with arguments and bring it into another spreadsheet.
+  - `Sheets` · `Named functions` · `Import`
+
+## Sheets Data
+
+- **[Filter views and shared filters](./filter-views/SKILL.md)**
+  - Sort privately, save named views and send a URL that opens one specific filter.
+  - `Sheets` · `Filter views` · `Filters`
+- **[Slicers for charts and pivot tables](./slicers/SKILL.md)**
+  - Filter several visual summaries from one control and set the initial selection for other viewers.
+  - `Sheets` · `Slicers` · `Pivot tables`
+- **[Structured tables, column types and references](./tables/SKILL.md)**
+  - Convert an existing range into a typed table and use expanding column references.
+  - `Sheets` · `Tables` · `Column types`
+- **[Group by views and column summaries](./group-by-views/SKILL.md)**
+  - Group table records in place, change each summary and save a reusable view.
+  - `Sheets` · `Group by view` · `Aggregation`
+- **[People, file and date chips in cells](./sheet-chips/SKILL.md)**
+  - Insert rich references with @, open previews and distinguish dates from dropdown choices.
+  - `Sheets` · `Smart chips` · `Date` · `People`
+- **[Custom formulas for whole-row formatting](./conditional-format/SKILL.md)**
+  - Anchor the status column, shift the row reference and resolve competing rules.
+  - `Sheets` · `Conditional formatting` · `Custom formulas`
+- **[Dropdown sources and invalid input](./dropdown-validation/SKILL.md)**
+  - Choose a fixed list or a live source range, enable multiple selections and control invalid values.
+  - `Sheets` · `Data validation` · `Dropdowns`
+- **[Dependent dropdowns with a helper range](./dependent-dropdowns/SKILL.md)**
+  - Make a second menu follow a parent selection using FILTER and UNIQUE in worksheet cells.
+  - `Sheets` · `Dependent dropdowns` · `FILTER`
+- **[Protected ranges and sheet exceptions](./protected-ranges/SKILL.md)**
+  - Choose a confirmation warning or restrict editing to specific collaborators and leave input cells open.
+  - `Sheets` · `Protected ranges` · `Permissions`
+- **[Pivot table layout and drill-down](./pivot-tables/SKILL.md)**
+  - Place dimensions and measures, display percentages and inspect the rows behind a total.
+  - `Sheets` · `Pivot tables` · `Drill-down`
+- **[Calculated fields and ratios of totals](./pivot-calculations/SKILL.md)**
+  - Calculate a weighted rate inside a pivot using aggregated source fields.
+  - `Sheets` · `Calculated field` · `Pivot tables`
+- **[Version history and cell edit history](./version-history/SKILL.md)**
+  - Trace a single value or inspect a whole spreadsheet revision before copying or restoring it.
+  - `Sheets` · `Version history` · `Show edit history`
+
+## Docs
+
+- **[Pages, pageless layout and text width](./page-setup/SKILL.md)**
+  - Choose a print layout or a continuous document for wide tables, flexible images and collapsible sections.
+  - `Docs` · `Pages` · `Pageless` · `Text width`
+- **[Document tabs, subtabs and deep links](./document-tabs/SKILL.md)**
+  - Organize one file into nested tabs, link to a specific tab and select the export scope.
+  - `Docs` · `Document tabs` · `Subtabs`
+- **[Smart chips, placeholders and Calendar events](./doc-chips/SKILL.md)**
+  - Insert people, files and dates with the @ menu and leave typed placeholders for collaborators.
+  - `Docs` · `Smart chips` · `Placeholders`
+- **[Meeting notes and Calendar attachments](./meeting-notes/SKILL.md)**
+  - Populate notes from an event and distinguish sharing a document from attaching it to Calendar.
+  - `Docs` · `Meeting notes` · `Calendar`
+- **[Building blocks, project trackers and dropdowns](./building-blocks/SKILL.md)**
+  - Insert a ready-made tracking table, customize status options and format source code.
+  - `Docs` · `Building blocks` · `Project tracker` · `Code block`
+- **[Variable chips for synchronized text](./variable-chips/SKILL.md)**
+  - Reuse a value throughout one document and update all linked occurrences in one edit.
+  - `Docs` · `Variable chips` · `Variables`
+- **[Suggesting mode and bulk review](./suggesting/SKILL.md)**
+  - Track proposed edits, review one change and preview accepting or rejecting them all.
+  - `Docs` · `Suggesting` · `Review suggested edits`
+- **[Compare documents as suggested edits](./compare-documents/SKILL.md)**
+  - Use two independent files to create a third document that displays their differences.
+  - `Docs` · `Compare documents` · `Suggestions`
+- **[Heading styles, outlines and document defaults](./heading-styles/SKILL.md)**
+  - Build an outline from paragraph levels and propagate one style change across matching headings.
+  - `Docs` · `Heading styles` · `Outline`
+- **[Bookmark cross-references and tables of contents](./bookmarks-toc/SKILL.md)**
+  - Link directly to a paragraph and build a refreshable table of contents from headings.
+  - `Docs` · `Bookmarks` · `Cross-references` · `Table of contents`
+- **[Linked Sheets charts and tables](./linked-charts/SKILL.md)**
+  - Embed live-source objects, control manual refresh and keep a static snapshot when needed.
+  - `Docs` · `Linked objects` · `Update all`
+- **[Markdown paste, copy and file export](./markdown/SKILL.md)**
+  - Convert Markdown on the clipboard, export a document and reopen a .md file.
+  - `Docs` · `Markdown` · `Export`
+- **[Voice typing and spoken editing commands](./voice-typing/SKILL.md)**
+  - Select a recognition language, correct dictated text and distinguish dictation from voice commands.
+  - `Docs` · `Voice typing` · `Voice commands`
+- **[Citation sources and bibliography](./citations/SKILL.md)**
+  - Collect source metadata, insert page-specific citations and generate a formatted bibliography.
+  - `Docs` · `Citations` · `Bibliography`
+
+## Calendar
+
+- **[Calendar view and event shortcuts](./calendar-keys/SKILL.md)**
+  - Navigate dates, switch between numbered views and save event edits from the keyboard.
+  - `Calendar` · `Keyboard shortcuts` · `Custom view`
+- **[Find a time across guest calendars](./find-a-time/SKILL.md)**
+  - Compare guest availability for a full meeting duration and interpret missing or private details.
+  - `Calendar` · `Find a time` · `Guests`
+- **[Secondary time zones and world clock](./time-zones/SKILL.md)**
+  - Compare parallel time scales and assign an event’s own start and end zones.
+  - `Calendar` · `Secondary time zone` · `World clock`
+- **[Appointment schedules, buffers and daily limits](./appointment-schedules/SKILL.md)**
+  - Publish bookable windows with lead time, date exceptions and gaps between appointments.
+  - `Calendar` · `Appointment schedules` · `Buffer time`
+- **[Co-host availability and booking page links](./booking-page/SKILL.md)**
+  - Include co-host calendars in conflict checks and share one schedule’s public booking page.
+  - `Calendar` · `Booking pages` · `Co-hosts`
+- **[Recurring events and edit scope](./recurrence/SKILL.md)**
+  - Set a recurrence rule and apply an edit to one occurrence, the remaining series or every date.
+  - `Calendar` · `Recurring events` · `Edit scope`
+- **[Working hours and out-of-office declines](./working-hours/SKILL.md)**
+  - Signal recurring availability and use an absence event to decline invitations during time away.
+  - `Calendar` · `Working hours` · `Out of office`
+- **[Focus time and automatic meeting declines](./focus-time/SKILL.md)**
+  - Block a timed work period and independently control Chat interruptions and meeting invitations.
+  - `Calendar` · `Focus time` · `Auto-decline`
+- **[Subscribe to calendars and delegate access](./calendar-sharing/SKILL.md)**
+  - Overlay a shared calendar and distinguish availability, event editing and sharing authority.
+  - `Calendar` · `Subscription` · `Sharing` · `Free/busy`
+
+## Drive & Sharing
+
+- **[Drive search operators and folder scope](./drive-search/SKILL.md)**
+  - Combine owner, type, date, recipient and starred criteria, then limit results to a folder.
+  - `Drive` · `Search operators` · `Location`
+- **[Restricted links, public links and file roles](./link-permissions/SKILL.md)**
+  - Choose who can open a file, set a role and distinguish direct access from an inherited grant.
+  - `Drive` · `Restricted` · `Anyone with the link` · `Roles`
+- **[Access expiration and temporary collaboration](./access-expiration/SKILL.md)**
+  - Expire an individual grant and identify other paths that could preserve access.
+  - `Drive` · `Access expiration` · `Permissions`
+- **[Download, print, copy and resharing controls](./sharing-controls/SKILL.md)**
+  - Limit specific file actions by role and decide whether editors can share the file onward.
+  - `Drive` · `Download` · `Copy` · `Print`
+- **[Transfer ownership of My Drive files](./transfer-ownership/SKILL.md)**
+  - Change the owner of an existing file and distinguish pending invitations from completed transfers.
+  - `Drive` · `Transfer ownership` · `My Drive`
+- **[Drive shortcuts and independent copies](./drive-shortcuts/SKILL.md)**
+  - Place one file in multiple locations by reference or create a separate editable copy.
+  - `Drive` · `Shortcuts` · `Make a copy`
+- **[Shared drives, membership and ownership](./shared-drives/SKILL.md)**
+  - Compare organizational storage with My Drive and select a role for contributing or managing content.
+  - `Drive` · `Shared drives` · `Membership`
+- **[Manage uploaded PDF and binary versions](./file-versions/SKILL.md)**
+  - Replace an uploaded file under the same link and retain selected older versions.
+  - `Drive` · `Manage versions` · `PDF` · `Keep forever`
+- **[Offline web editing and synchronization](./offline/SKILL.md)**
+  - Prepare Docs and Sheets for offline use and distinguish the browser cache from desktop file sync.
+  - `Drive` · `Offline` · `Sync`

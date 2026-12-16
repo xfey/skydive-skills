@@ -3434,6 +3434,73 @@
 - **[Webhook 有效负载与重新传递](./skills/web/github-web/zh-CN/webhook-deliveries/SKILL.md)** — 核对一次传递的请求和响应，判断是否适合重新传递事件。
 - **[筛选运行记录与手动触发工作流](./skills/web/github-web/zh-CN/workflow-runs/SKILL.md)** — 按事件、分支和状态定位运行记录，或填写输入参数发起新运行。
 
+### [Google Workspace](./skills/web/google-workspace/zh-CN/INDEX.md)
+
+- **[访问到期日期与临时协作](./skills/web/google-workspace/zh-CN/access-expiration/SKILL.md)** — 给个人授权设置到期日期，排查到期后仍能访问的其他途径。
+- **[预约时间表、缓冲时间与每日上限](./skills/web/google-workspace/zh-CN/appointment-schedules/SKILL.md)** — 设置可预约窗口、最短提前量、特殊日期和相邻预约间隔。
+- **[ARRAYFORMULA 与数组展开](./skills/web/google-workspace/zh-CN/arrayformula/SKILL.md)** — 对齐输入范围，用一条公式计算整列并排除数组展开障碍。
+- **[按附件、大小与邮件时长检索](./skills/web/google-workspace/zh-CN/attachment-search/SKILL.md)** — 按文件类型和滚动时间窗口查找邮件，并将搜索扩展至垃圾邮件和已删除邮件。
+- **[共同主持人空闲状态与预约页面链接](./skills/web/google-workspace/zh-CN/booking-page/SKILL.md)** — 将共同主持人日历纳入冲突检查，分享特定预约安排的公开页面。
+- **[书签交叉引用与目录更新](./skills/web/google-workspace/zh-CN/bookmarks-toc/SKILL.md)** — 链接到指定段落，再根据标题生成可刷新的目录。
+- **[构建基块、项目跟踪与下拉菜单](./skills/web/google-workspace/zh-CN/building-blocks/SKILL.md)** — 插入预设跟踪表，定制状态选项并设置代码块格式。
+- **[日历视图与活动快捷键](./skills/web/google-workspace/zh-CN/calendar-keys/SKILL.md)** — 用键盘切换日期和数字视图，创建并保存活动。
+- **[订阅日历与分配共享权限](./skills/web/google-workspace/zh-CN/calendar-sharing/SKILL.md)** — 叠加共享日历，区分空闲信息、活动修改和共享管理权限。
+- **[引用来源与参考书目](./skills/web/google-workspace/zh-CN/citations/SKILL.md)** — 管理来源信息，插入带页码的文内引用并生成参考书目。
+- **[比较文档并生成修改建议](./skills/web/google-workspace/zh-CN/compare-documents/SKILL.md)** — 对比两份独立文件，在第三份文档中查看差异建议。
+- **[自定义公式与整行条件格式](./skills/web/google-workspace/zh-CN/conditional-format/SKILL.md)** — 固定状态列，让行引用随行号变化，并处理规则冲突。
+- **[机密模式、验证码与提前撤销访问权限](./skills/web/google-workspace/zh-CN/confidential-mode/SKILL.md)** — 设置邮件与附件的失效日期，并选择收件人的验证方式。
+- **[用辅助范围制作联动下拉菜单](./skills/web/google-workspace/zh-CN/dependent-dropdowns/SKILL.md)** — 在辅助单元格中用 FILTER 与 UNIQUE 生成随上级选项变化的下级列表。
+- **[智能条状标签、占位符与日历活动](./skills/web/google-workspace/zh-CN/doc-chips/SKILL.md)** — 用 @ 菜单插入人员、文件与日期智能芯片，给协作者留出指定类型的占位符。
+- **[文档标签页、子标签页与定位链接](./skills/web/google-workspace/zh-CN/document-tabs/SKILL.md)** — 用多级标签页组织同一文件，链接到指定标签页并选择导出范围。
+- **[云端硬盘搜索运算符与文件夹范围](./skills/web/google-workspace/zh-CN/drive-search/SKILL.md)** — 组合所有者、类型、日期、接收者和星标条件，将结果限定到指定文件夹。
+- **[云端硬盘快捷方式与独立副本](./skills/web/google-workspace/zh-CN/drive-shortcuts/SKILL.md)** — 通过快捷方式在多处访问同一文件，或另建独立编辑的副本。
+- **[下拉菜单来源与无效输入处理](./skills/web/google-workspace/zh-CN/dropdown-validation/SKILL.md)** — 选择手填选项或动态来源，启用多选并设定无效值处理方式。
+- **[管理 PDF 等上传文件的版本](./skills/web/google-workspace/zh-CN/file-versions/SKILL.md)** — 保留同一链接上传新文件版本，并长期保留指定的旧版本。
+- **[组合 FILTER、UNIQUE 与 SORT](./skills/web/google-workspace/zh-CN/filter-unique-sort/SKILL.md)** — 生成随条件和源数据变化而伸缩的排序去重列表。
+- **[筛选视图与共享过滤器](./skills/web/google-workspace/zh-CN/filter-views/SKILL.md)** — 独立排序、保存命名视图，并用网址分享特定的筛选结果。
+- **[邮件过滤器、自动归档与转发](./skills/web/google-workspace/zh-CN/filters/SKILL.md)** — 将已测试的搜索条件转为分流规则，控制是否处理现有会话。
+- **[对照邀请对象日历查找时间](./skills/web/google-workspace/zh-CN/find-a-time/SKILL.md)** — 对照参会者整段会议时长内的空闲状态，判断忙碌和不可见信息。
+- **[专注时间与自动拒绝会议](./skills/web/google-workspace/zh-CN/focus-time/SKILL.md)** — 预留专注时段，分别控制 Chat 通知和会议邀请。
+- **[分组依据视图与列汇总](./skills/web/google-workspace/zh-CN/group-by-views/SKILL.md)** — 原地按字段分组，调整各列汇总方式并保存视图。
+- **[标题样式、大纲与默认格式](./skills/web/google-workspace/zh-CN/heading-styles/SKILL.md)** — 通过段落级别生成大纲，将一次样式修改应用于同级标题。
+- **[IMPORTRANGE 跨表连接与授权](./skills/web/google-workspace/zh-CN/importrange/SKILL.md)** — 链接指定范围，处理首次授权并减少跨文件刷新延迟。
+- **[多个收件箱与优先收件箱分区](./skills/web/google-workspace/zh-CN/inbox-sections/SKILL.md)** — 选择基于搜索或重要性的收件箱布局，调整分区位置与显示数量。
+- **[Gmail 会话操作与跳转快捷键](./skills/web/google-workspace/zh-CN/keyboard/SKILL.md)** — 用键盘浏览会话、选择邮件、归档并切换标签。
+- **[嵌套标签、颜色与归档行为](./skills/web/google-workspace/zh-CN/labels/SKILL.md)** — 让同一封邮件归入多个标签，区分移除标签、归档和删除邮件。
+- **[受限链接、公开链接与文件角色](./skills/web/google-workspace/zh-CN/link-permissions/SKILL.md)** — 选择谁能打开文件、设置角色，并区分直接授权与继承权限。
+- **[链接 Google 表格中的图表与数据表](./skills/web/google-workspace/zh-CN/linked-charts/SKILL.md)** — 嵌入关联源表的对象，手动更新数据或保留静态快照。
+- **[MAP 与 LAMBDA 逐项计算](./skills/web/google-workspace/zh-CN/map-lambda/SKILL.md)** — 为每个数组绑定一个参数，对相同位置的值执行自定义表达式。
+- **[Markdown 粘贴、复制与文件导出](./skills/web/google-workspace/zh-CN/markdown/SKILL.md)** — 转换剪贴板中的 Markdown，导出文档并重新打开 .md 文件。
+- **[会议记录与日历附件](./skills/web/google-workspace/zh-CN/meeting-notes/SKILL.md)** — 从活动预填会议记录，区分共享文档与附加到日历的操作。
+- **[命名函数与导入定义](./skills/web/google-workspace/zh-CN/named-functions/SKILL.md)** — 将可复用表达式封装为带参数的函数，再导入其他电子表格。
+- **[命名范围与引用调整](./skills/web/google-workspace/zh-CN/named-ranges/SKILL.md)** — 给区域命名，在边栏统一调整相关公式引用的位置。
+- **[网页离线编辑与重新同步](./skills/web/google-workspace/zh-CN/offline/SKILL.md)** — 让文档与表格可离线使用，区分浏览器缓存与桌面文件同步。
+- **[分页、不分页与文字宽度](./skills/web/google-workspace/zh-CN/page-setup/SKILL.md)** — 按打印、宽表格、自适应图片和折叠标题的需求选择文档布局。
+- **[数据透视表计算字段与汇总比率](./skills/web/google-workspace/zh-CN/pivot-calculations/SKILL.md)** — 在透视表内引用汇总后的源字段，计算加权比率。
+- **[数据透视表布局与下钻明细](./skills/web/google-workspace/zh-CN/pivot-tables/SKILL.md)** — 摆放维度与数值、显示百分比并查看汇总背后的源记录。
+- **[加号别名与收件人过滤](./skills/web/google-workspace/zh-CN/plus-addresses/SKILL.md)** — 用同一 Gmail 地址的不同后缀自动分类收件，无需另建账号。
+- **[保护范围与工作表例外区域](./skills/web/google-workspace/zh-CN/protected-ranges/SKILL.md)** — 选择仅警告或限定编辑人员，在受保护的工作表上留出可填区域。
+- **[QUERY 分组汇总与透视列](./skills/web/google-workspace/zh-CN/query-pivot/SKILL.md)** — 用 GROUP BY 合并重复键，再用 PIVOT 将类别展开成列。
+- **[QUERY 选列、条件与排序](./skills/web/google-workspace/zh-CN/query-select/SKILL.md)** — 用查询重排列顺序、按类型筛选并重命名结果列，保留源数据布局。
+- **[周期性活动与修改范围](./skills/web/google-workspace/zh-CN/recurrence/SKILL.md)** — 设定重复规则，选择修改单次、后续场次或整个系列。
+- **[安排发送时间与重新排期](./skills/web/google-workspace/zh-CN/schedule-send/SKILL.md)** — 按指定时间排队发送，将定时邮件退回草稿后修改。
+- **[Gmail 搜索运算符与条件分组](./skills/web/google-workspace/zh-CN/search-operators/SKILL.md)** — 用地址、主题短语、排除项和多组备选条件缩小邮件范围。
+- **[共享云端硬盘、成员与所有权](./skills/web/google-workspace/zh-CN/shared-drives/SKILL.md)** — 比较组织存储与个人云端硬盘，按添加或管理内容的需求选择角色。
+- **[下载、打印、复制与转授限制](./skills/web/google-workspace/zh-CN/sharing-controls/SKILL.md)** — 按角色限制文件操作，决定编辑者能否继续共享。
+- **[单元格中的人员、文件与日期标签](./skills/web/google-workspace/zh-CN/sheet-chips/SKILL.md)** — 用 @ 插入智能芯片、打开预览，并区分日期和下拉选项。
+- **[用截剪器联动图表与数据透视表](./skills/web/google-workspace/zh-CN/slicers/SKILL.md)** — 通过同一个控件筛选多张图表，并设定其他用户首次看到的选项。
+- **[建议模式与批量审阅](./skills/web/google-workspace/zh-CN/suggesting/SKILL.md)** — 跟踪修改建议，逐条审阅或预览全部接受、全部拒绝的效果。
+- **[结构化表格、列类型与表格引用](./skills/web/google-workspace/zh-CN/tables/SKILL.md)** — 将已有区域转换为带列类型的表格，用列名引用动态范围。
+- **[邮件模板与按条件自动回复](./skills/web/google-workspace/zh-CN/templates/SKILL.md)** — 保存常用草稿、覆盖已有模板，并用邮件过滤器触发自动回复。
+- **[次要时区与世界时钟](./skills/web/google-workspace/zh-CN/time-zones/SKILL.md)** — 并列查看多个时区，为单次活动分别指定起止时区。
+- **[转移“我的云端硬盘”文件所有权](./skills/web/google-workspace/zh-CN/transfer-ownership/SKILL.md)** — 更换现有文件的所有者，区分待接受邀请和已完成的转移。
+- **[撤消发送的取消时限](./skills/web/google-workspace/zh-CN/undo-send/SKILL.md)** — 设置 Gmail 的发送延迟，在时限内撤消并重新编辑邮件。
+- **[变量条状标签与同步文本](./skills/web/google-workspace/zh-CN/variable-chips/SKILL.md)** — 在同一文档复用变量值，修改一次即可更新所有关联位置。
+- **[版本历史记录与单元格修改记录](./skills/web/google-workspace/zh-CN/version-history/SKILL.md)** — 追溯单个值的变化，检查整份电子表格的历史版本，再决定复制或恢复。
+- **[语音输入与语音编辑指令](./skills/web/google-workspace/zh-CN/voice-typing/SKILL.md)** — 选择识别语言、修正听写文字，并区分听写与语音编辑指令。
+- **[工作时间与外出自动拒绝](./skills/web/google-workspace/zh-CN/working-hours/SKILL.md)** — 标示每周工作时段，通过外出活动自动拒绝缺席期间的邀请。
+- **[XLOOKUP 精确、近似与逆向匹配](./skills/web/google-workspace/zh-CN/xlookup/SKILL.md)** — 指定查找方向、缺失值和匹配方式，一次返回多列。
+
 ## 游戏 (`games`)
 
 ### [Balatro](./skills/games/balatro/zh-CN/INDEX.md)

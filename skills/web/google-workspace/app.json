@@ -1,0 +1,150 @@
+{
+  "id": "google-workspace",
+  "name": "Google Workspace",
+  "shortName": "Google Workspace",
+  "category": "web",
+  "aliases": [
+    "G Suite",
+    "Google Apps",
+    "Gmail",
+    "Google Sheets",
+    "Google Docs",
+    "Google Calendar",
+    "Google Drive",
+    "Google 表格",
+    "Google 文档",
+    "Google 日历",
+    "Google 云端硬盘"
+  ],
+  "description": {
+    "en": "Search and route Gmail, analyze Sheets data, review Docs, schedule meetings in Calendar and manage Drive access.",
+    "zh-CN": "在 Gmail 中检索与分流邮件，用 Google 表格分析数据，在文档中协作审阅，通过日历安排会议并管理云端硬盘权限。"
+  },
+  "website": "https://workspace.google.com/",
+  "os": [
+    "macos",
+    "windows",
+    "linux"
+  ],
+  "brandColor": "#4285F4",
+  "sections": [
+    {
+      "id": "gmail",
+      "title": {
+        "en": "Gmail",
+        "zh-CN": "邮件管理"
+      },
+      "skills": [
+        "search-operators",
+        "attachment-search",
+        "filters",
+        "plus-addresses",
+        "labels",
+        "inbox-sections",
+        "keyboard",
+        "templates",
+        "schedule-send",
+        "undo-send",
+        "confidential-mode"
+      ]
+    },
+    {
+      "id": "sheets-formulas",
+      "title": {
+        "en": "Sheets Formulas",
+        "zh-CN": "表格公式"
+      },
+      "skills": [
+        "query-select",
+        "query-pivot",
+        "importrange",
+        "arrayformula",
+        "filter-unique-sort",
+        "xlookup",
+        "map-lambda",
+        "named-ranges",
+        "named-functions"
+      ]
+    },
+    {
+      "id": "sheets-data",
+      "title": {
+        "en": "Sheets Data",
+        "zh-CN": "表格数据"
+      },
+      "skills": [
+        "filter-views",
+        "slicers",
+        "tables",
+        "group-by-views",
+        "sheet-chips",
+        "conditional-format",
+        "dropdown-validation",
+        "dependent-dropdowns",
+        "protected-ranges",
+        "pivot-tables",
+        "pivot-calculations",
+        "version-history"
+      ]
+    },
+    {
+      "id": "docs",
+      "title": {
+        "en": "Docs",
+        "zh-CN": "文档编辑"
+      },
+      "skills": [
+        "page-setup",
+        "document-tabs",
+        "doc-chips",
+        "meeting-notes",
+        "building-blocks",
+        "variable-chips",
+        "suggesting",
+        "compare-documents",
+        "heading-styles",
+        "bookmarks-toc",
+        "linked-charts",
+        "markdown",
+        "voice-typing",
+        "citations"
+      ]
+    },
+    {
+      "id": "calendar",
+      "title": {
+        "en": "Calendar",
+        "zh-CN": "日历预约"
+      },
+      "skills": [
+        "calendar-keys",
+        "find-a-time",
+        "time-zones",
+        "appointment-schedules",
+        "booking-page",
+        "recurrence",
+        "working-hours",
+        "focus-time",
+        "calendar-sharing"
+      ]
+    },
+    {
+      "id": "drive",
+      "title": {
+        "en": "Drive & Sharing",
+        "zh-CN": "云盘共享"
+      },
+      "skills": [
+        "drive-search",
+        "link-permissions",
+        "access-expiration",
+        "sharing-controls",
+        "transfer-ownership",
+        "drive-shortcuts",
+        "shared-drives",
+        "file-versions",
+        "offline"
+      ]
+    }
+  ]
+}

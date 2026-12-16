@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" role="img" lang="zh-CN" aria-labelledby="title desc">
+<title id="title">MAP 与 LAMBDA 逐项计算</title><desc id="desc">行号 / x / y / MAX(x,y) · 2 / 4 / 8 / 8 · 3 / 6 / 2 / 6 · 4 / 3 / 3 / 3</desc>
+<rect width="960" height="300" fill="#101929" rx="22"/>
+<g font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif">
+<rect x="30" y="24" width="36" height="36" rx="9" fill="#63dfb6" />
+<path d="M41 50q6 0 7-8t6-8M42 41h12" fill="none" stroke="#111b2d" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="82" y="51" font-size="28" font-weight="700" fill="#f4f7ff" text-anchor="start">MAP 与 LAMBDA 逐项计算</text>
+<rect x="30" y="81" width="272" height="46" rx="6" fill="#2b3b54" />
+<text x="166" y="112" font-size="23" font-weight="700" fill="#63dfb6" text-anchor="middle">行号</text>
+<rect x="307" y="81" width="207" height="46" rx="6" fill="#2b3b54" />
+<text x="410" y="112" font-size="23" font-weight="700" fill="#63dfb6" text-anchor="middle">x</text>
+<rect x="519" y="81" width="206" height="46" rx="6" fill="#2b3b54" />
+<text x="622" y="112" font-size="23" font-weight="700" fill="#63dfb6" text-anchor="middle">y</text>
+<rect x="730" y="81" width="200" height="46" rx="6" fill="#2b3b54" />
+<text x="830" y="112" font-size="23" font-weight="700" fill="#63dfb6" text-anchor="middle">MAX(x,y)</text>
+<rect x="30" y="131" width="272" height="46" rx="6" fill="#1c2b43" />
+<text x="166" y="162" font-size="23" font-weight="700" fill="#f4f7ff" text-anchor="middle">2</text>
+<rect x="307" y="131" width="207" height="46" rx="6" fill="#1c2b43" />
+<text x="410" y="162" font-size="23" font-weight="500" fill="#f4f7ff" text-anchor="middle">4</text>
+<rect x="519" y="131" width="206" height="46" rx="6" fill="#1c2b43" />
+<text x="622" y="162" font-size="23" font-weight="500" fill="#f4f7ff" text-anchor="middle">8</text>
+<rect x="730" y="131" width="200" height="46" rx="6" fill="#1c2b43" />
+<text x="830" y="162" font-size="23" font-weight="500" fill="#f4f7ff" text-anchor="middle">8</text>
+<rect x="30" y="181" width="272" height="46" rx="6" fill="#162338" />
+<text x="166" y="212" font-size="23" font-weight="700" fill="#f4f7ff" text-anchor="middle">3</text>
+<rect x="307" y="181" width="207" height="46" rx="6" fill="#162338" />
+<text x="410" y="212" font-size="23" font-weight="500" fill="#f4f7ff" text-anchor="middle">6</text>
+<rect x="519" y="181" width="206" height="46" rx="6" fill="#162338" />
+<text x="622" y="212" font-size="23" font-weight="500" fill="#f4f7ff" text-anchor="middle">2</text>
+<rect x="730" y="181" width="200" height="46" rx="6" fill="#162338" />
+<text x="830" y="212" font-size="23" font-weight="500" fill="#f4f7ff" text-anchor="middle">6</text>
+<rect x="30" y="231" width="272" height="46" rx="6" fill="#1c2b43" />
+<text x="166" y="262" font-size="23" font-weight="700" fill="#f4f7ff" text-anchor="middle">4</text>
+<rect x="307" y="231" width="207" height="46" rx="6" fill="#1c2b43" />
+<text x="410" y="262" font-size="23" font-weight="500" fill="#f4f7ff" text-anchor="middle">3</text>
+<rect x="519" y="231" width="206" height="46" rx="6" fill="#1c2b43" />
+<text x="622" y="262" font-size="23" font-weight="500" fill="#f4f7ff" text-anchor="middle">3</text>
+<rect x="730" y="231" width="200" height="46" rx="6" fill="#1c2b43" />
+<text x="830" y="262" font-size="23" font-weight="500" fill="#f4f7ff" text-anchor="middle">3</text>
+</g>
+</svg>

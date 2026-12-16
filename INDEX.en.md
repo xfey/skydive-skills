@@ -3434,6 +3434,73 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 - **[Webhook payloads and delivery retries](./skills/web/github-web/en/webhook-deliveries/SKILL.md)** — Inspect the request and response for a specific delivery and replay an event safely.
 - **[Filter runs and dispatch a workflow](./skills/web/github-web/en/workflow-runs/SKILL.md)** — Locate a run by event, branch and status or launch a new run with inputs.
 
+### [Google Workspace](./skills/web/google-workspace/en/INDEX.md)
+
+- **[Access expiration and temporary collaboration](./skills/web/google-workspace/en/access-expiration/SKILL.md)** — Expire an individual grant and identify other paths that could preserve access.
+- **[Appointment schedules, buffers and daily limits](./skills/web/google-workspace/en/appointment-schedules/SKILL.md)** — Publish bookable windows with lead time, date exceptions and gaps between appointments.
+- **[ARRAYFORMULA and expanding results](./skills/web/google-workspace/en/arrayformula/SKILL.md)** — Compute a whole output column from aligned ranges and clear blocked spill areas.
+- **[Attachment, size and age searches](./skills/web/google-workspace/en/attachment-search/SKILL.md)** — Find file types within a rolling date window and extend the search to Spam and Trash.
+- **[Co-host availability and booking page links](./skills/web/google-workspace/en/booking-page/SKILL.md)** — Include co-host calendars in conflict checks and share one schedule’s public booking page.
+- **[Bookmark cross-references and tables of contents](./skills/web/google-workspace/en/bookmarks-toc/SKILL.md)** — Link directly to a paragraph and build a refreshable table of contents from headings.
+- **[Building blocks, project trackers and dropdowns](./skills/web/google-workspace/en/building-blocks/SKILL.md)** — Insert a ready-made tracking table, customize status options and format source code.
+- **[Calendar view and event shortcuts](./skills/web/google-workspace/en/calendar-keys/SKILL.md)** — Navigate dates, switch between numbered views and save event edits from the keyboard.
+- **[Subscribe to calendars and delegate access](./skills/web/google-workspace/en/calendar-sharing/SKILL.md)** — Overlay a shared calendar and distinguish availability, event editing and sharing authority.
+- **[Citation sources and bibliography](./skills/web/google-workspace/en/citations/SKILL.md)** — Collect source metadata, insert page-specific citations and generate a formatted bibliography.
+- **[Compare documents as suggested edits](./skills/web/google-workspace/en/compare-documents/SKILL.md)** — Use two independent files to create a third document that displays their differences.
+- **[Custom formulas for whole-row formatting](./skills/web/google-workspace/en/conditional-format/SKILL.md)** — Anchor the status column, shift the row reference and resolve competing rules.
+- **[Confidential mode, passcodes and early revocation](./skills/web/google-workspace/en/confidential-mode/SKILL.md)** — Set expiration for a message and its attachments and choose how recipients authenticate.
+- **[Dependent dropdowns with a helper range](./skills/web/google-workspace/en/dependent-dropdowns/SKILL.md)** — Make a second menu follow a parent selection using FILTER and UNIQUE in worksheet cells.
+- **[Smart chips, placeholders and Calendar events](./skills/web/google-workspace/en/doc-chips/SKILL.md)** — Insert people, files and dates with the @ menu and leave typed placeholders for collaborators.
+- **[Document tabs, subtabs and deep links](./skills/web/google-workspace/en/document-tabs/SKILL.md)** — Organize one file into nested tabs, link to a specific tab and select the export scope.
+- **[Drive search operators and folder scope](./skills/web/google-workspace/en/drive-search/SKILL.md)** — Combine owner, type, date, recipient and starred criteria, then limit results to a folder.
+- **[Drive shortcuts and independent copies](./skills/web/google-workspace/en/drive-shortcuts/SKILL.md)** — Place one file in multiple locations by reference or create a separate editable copy.
+- **[Dropdown sources and invalid input](./skills/web/google-workspace/en/dropdown-validation/SKILL.md)** — Choose a fixed list or a live source range, enable multiple selections and control invalid values.
+- **[Manage uploaded PDF and binary versions](./skills/web/google-workspace/en/file-versions/SKILL.md)** — Replace an uploaded file under the same link and retain selected older versions.
+- **[FILTER, UNIQUE and SORT pipelines](./skills/web/google-workspace/en/filter-unique-sort/SKILL.md)** — Build a sorted, distinct list that follows a condition and resizes as the source changes.
+- **[Filter views and shared filters](./skills/web/google-workspace/en/filter-views/SKILL.md)** — Sort privately, save named views and send a URL that opens one specific filter.
+- **[Filters, automatic archiving and forwarding](./skills/web/google-workspace/en/filters/SKILL.md)** — Turn tested search criteria into routing rules and control which existing conversations change.
+- **[Find a time across guest calendars](./skills/web/google-workspace/en/find-a-time/SKILL.md)** — Compare guest availability for a full meeting duration and interpret missing or private details.
+- **[Focus time and automatic meeting declines](./skills/web/google-workspace/en/focus-time/SKILL.md)** — Block a timed work period and independently control Chat interruptions and meeting invitations.
+- **[Group by views and column summaries](./skills/web/google-workspace/en/group-by-views/SKILL.md)** — Group table records in place, change each summary and save a reusable view.
+- **[Heading styles, outlines and document defaults](./skills/web/google-workspace/en/heading-styles/SKILL.md)** — Build an outline from paragraph levels and propagate one style change across matching headings.
+- **[IMPORTRANGE connections and access grants](./skills/web/google-workspace/en/importrange/SKILL.md)** — Link a bounded source range, resolve the first access prompt and limit refresh delays.
+- **[Multiple Inboxes and Priority Inbox sections](./skills/web/google-workspace/en/inbox-sections/SKILL.md)** — Choose between search-driven panels and ranked sections, then tune their placement and size.
+- **[Gmail conversation and navigation shortcuts](./skills/web/google-workspace/en/keyboard/SKILL.md)** — Move through threads, select rows, archive and switch labels from the keyboard.
+- **[Nested labels, colors and archive behavior](./skills/web/google-workspace/en/labels/SKILL.md)** — Organize one message under multiple labels and distinguish removing a label from deleting mail.
+- **[Restricted links, public links and file roles](./skills/web/google-workspace/en/link-permissions/SKILL.md)** — Choose who can open a file, set a role and distinguish direct access from an inherited grant.
+- **[Linked Sheets charts and tables](./skills/web/google-workspace/en/linked-charts/SKILL.md)** — Embed live-source objects, control manual refresh and keep a static snapshot when needed.
+- **[MAP and LAMBDA element-wise calculations](./skills/web/google-workspace/en/map-lambda/SKILL.md)** — Bind one parameter per array to run a custom expression for each aligned position.
+- **[Markdown paste, copy and file export](./skills/web/google-workspace/en/markdown/SKILL.md)** — Convert Markdown on the clipboard, export a document and reopen a .md file.
+- **[Meeting notes and Calendar attachments](./skills/web/google-workspace/en/meeting-notes/SKILL.md)** — Populate notes from an event and distinguish sharing a document from attaching it to Calendar.
+- **[Named functions and importing definitions](./skills/web/google-workspace/en/named-functions/SKILL.md)** — Package a reusable expression with arguments and bring it into another spreadsheet.
+- **[Named ranges and reference changes](./skills/web/google-workspace/en/named-ranges/SKILL.md)** — Give a cell block a stable name and redirect dependent formulas from the sidebar.
+- **[Offline web editing and synchronization](./skills/web/google-workspace/en/offline/SKILL.md)** — Prepare Docs and Sheets for offline use and distinguish the browser cache from desktop file sync.
+- **[Pages, pageless layout and text width](./skills/web/google-workspace/en/page-setup/SKILL.md)** — Choose a print layout or a continuous document for wide tables, flexible images and collapsible sections.
+- **[Calculated fields and ratios of totals](./skills/web/google-workspace/en/pivot-calculations/SKILL.md)** — Calculate a weighted rate inside a pivot using aggregated source fields.
+- **[Pivot table layout and drill-down](./skills/web/google-workspace/en/pivot-tables/SKILL.md)** — Place dimensions and measures, display percentages and inspect the rows behind a total.
+- **[Plus addressing and recipient filters](./skills/web/google-workspace/en/plus-addresses/SKILL.md)** — Route variations of a Gmail address to labels without creating separate accounts.
+- **[Protected ranges and sheet exceptions](./skills/web/google-workspace/en/protected-ranges/SKILL.md)** — Choose a confirmation warning or restrict editing to specific collaborators and leave input cells open.
+- **[QUERY grouping, totals and pivot columns](./skills/web/google-workspace/en/query-pivot/SKILL.md)** — Aggregate repeated keys and turn distinct category values into columns with GROUP BY and PIVOT.
+- **[QUERY selection, conditions and sorting](./skills/web/google-workspace/en/query-select/SKILL.md)** — Select columns in a new order, filter by type and label the output without rearranging the source.
+- **[Recurring events and edit scope](./skills/web/google-workspace/en/recurrence/SKILL.md)** — Set a recurrence rule and apply an edit to one occurrence, the remaining series or every date.
+- **[Schedule send and reschedule a draft](./skills/web/google-workspace/en/schedule-send/SKILL.md)** — Queue messages for a specific time and return them to drafts for changes.
+- **[Gmail search operators and grouped alternatives](./skills/web/google-workspace/en/search-operators/SKILL.md)** — Combine addresses, quoted subjects, exclusions and multiple alternatives in one search.
+- **[Shared drives, membership and ownership](./skills/web/google-workspace/en/shared-drives/SKILL.md)** — Compare organizational storage with My Drive and select a role for contributing or managing content.
+- **[Download, print, copy and resharing controls](./skills/web/google-workspace/en/sharing-controls/SKILL.md)** — Limit specific file actions by role and decide whether editors can share the file onward.
+- **[People, file and date chips in cells](./skills/web/google-workspace/en/sheet-chips/SKILL.md)** — Insert rich references with @, open previews and distinguish dates from dropdown choices.
+- **[Slicers for charts and pivot tables](./skills/web/google-workspace/en/slicers/SKILL.md)** — Filter several visual summaries from one control and set the initial selection for other viewers.
+- **[Suggesting mode and bulk review](./skills/web/google-workspace/en/suggesting/SKILL.md)** — Track proposed edits, review one change and preview accepting or rejecting them all.
+- **[Structured tables, column types and references](./skills/web/google-workspace/en/tables/SKILL.md)** — Convert an existing range into a typed table and use expanding column references.
+- **[Templates and filter-based replies](./skills/web/google-workspace/en/templates/SKILL.md)** — Save reusable draft text, replace a template and trigger it from an incoming mail filter.
+- **[Secondary time zones and world clock](./skills/web/google-workspace/en/time-zones/SKILL.md)** — Compare parallel time scales and assign an event’s own start and end zones.
+- **[Transfer ownership of My Drive files](./skills/web/google-workspace/en/transfer-ownership/SKILL.md)** — Change the owner of an existing file and distinguish pending invitations from completed transfers.
+- **[Undo Send cancellation window](./skills/web/google-workspace/en/undo-send/SKILL.md)** — Set the delay for outgoing Gmail messages and reopen a canceled message for editing.
+- **[Variable chips for synchronized text](./skills/web/google-workspace/en/variable-chips/SKILL.md)** — Reuse a value throughout one document and update all linked occurrences in one edit.
+- **[Version history and cell edit history](./skills/web/google-workspace/en/version-history/SKILL.md)** — Trace a single value or inspect a whole spreadsheet revision before copying or restoring it.
+- **[Voice typing and spoken editing commands](./skills/web/google-workspace/en/voice-typing/SKILL.md)** — Select a recognition language, correct dictated text and distinguish dictation from voice commands.
+- **[Working hours and out-of-office declines](./skills/web/google-workspace/en/working-hours/SKILL.md)** — Signal recurring availability and use an absence event to decline invitations during time away.
+- **[XLOOKUP exact, approximate and reverse matches](./skills/web/google-workspace/en/xlookup/SKILL.md)** — Choose a lookup direction, supply a missing value and return several columns from one match.
+
 ## Games (`games`)
 
 ### [Balatro](./skills/games/balatro/en/INDEX.md)
