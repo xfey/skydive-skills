@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 402" role="img" aria-labelledby="title desc" lang="en" font-family="Inter, Arial, PingFang SC, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">Paragraph style inheritance, Next Style and overrides</title>
+<desc id="desc">Based On · B and C inherit from A · Next Style · A → B → C → C</desc>
+<rect x="0" y="0" width="960" height="402" rx="20" fill="#101b2b" stroke="none" stroke-width="2"/>
+<rect x="31" y="25" width="6" height="31" rx="3" fill="#ff729b" stroke="none" stroke-width="2"/>
+<text x="53" y="50" text-anchor="start" font-size="26" font-weight="700" fill="#eff6ff">Paragraph style inheritance, Next Style and overrides</text>
+<path d="M31 77L929 77" fill="none" stroke="#405b77" stroke-width="1.5"/>
+<rect x="28" y="96" width="442" height="281" rx="14" fill="#19293e" stroke="none" stroke-width="2"/>
+<text x="249" y="133" text-anchor="middle" font-size="23" font-weight="700" fill="#7dc2ff">Based On</text>
+<g transform="translate(39 147)">
+<rect x="169.0" y="10.0" width="82" height="42" rx="8" fill="#101b2b" stroke="#ff729b" stroke-width="2"/>
+<text x="210" y="39.16" text-anchor="middle" font-size="24" font-weight="650" fill="#ff729b">A</text>
+<path d="M210 57L111 95" fill="none" stroke="#67e4ce" stroke-width="2.8"/>
+<path d="M111 95L120.8 96.7" fill="none" stroke="#67e4ce" stroke-width="2.8"/>
+<path d="M111 95L117.2 87.1" fill="none" stroke="#67e4ce" stroke-width="2.8"/>
+<rect x="70.0" y="103.0" width="82" height="42" rx="8" fill="#101b2b" stroke="#7dc2ff" stroke-width="2"/>
+<text x="111" y="130.8" text-anchor="middle" font-size="20" font-weight="650" fill="#7dc2ff">B</text>
+<path d="M210 57L309 95" fill="none" stroke="#67e4ce" stroke-width="2.8"/>
+<path d="M309 95L302.8 87.1" fill="none" stroke="#67e4ce" stroke-width="2.8"/>
+<path d="M309 95L299.2 96.7" fill="none" stroke="#67e4ce" stroke-width="2.8"/>
+<rect x="268.0" y="103.0" width="82" height="42" rx="8" fill="#101b2b" stroke="#7dc2ff" stroke-width="2"/>
+<text x="309" y="130.8" text-anchor="middle" font-size="20" font-weight="650" fill="#7dc2ff">C</text>
+</g>
+<path d="M51 320L447 320" fill="none" stroke="#405b77" stroke-width="1.4"/>
+<text x="249" y="355" text-anchor="middle" font-size="19" font-weight="550" fill="#eff6ff">B and C inherit from A</text>
+<rect x="490" y="96" width="442" height="281" rx="14" fill="#19293e" stroke="none" stroke-width="2"/>
+<text x="711" y="133" text-anchor="middle" font-size="23" font-weight="700" fill="#67e4ce">Next Style</text>
+<g transform="translate(501 147)">
+<rect x="21.0" y="50.0" width="66" height="60" rx="8" fill="#101b2b" stroke="#ff729b" stroke-width="2"/>
+<text x="54" y="88.84" text-anchor="middle" font-size="26" font-weight="650" fill="#ff729b">A</text>
+<path d="M91 80L121 80" fill="none" stroke="#67e4ce" stroke-width="2.8"/>
+<path d="M121 80L112.4 74.9" fill="none" stroke="#67e4ce" stroke-width="2.8"/>
+<path d="M121 80L112.4 85.1" fill="none" stroke="#67e4ce" stroke-width="2.8"/>
+<rect x="125.0" y="50.0" width="66" height="60" rx="8" fill="#101b2b" stroke="#7dc2ff" stroke-width="2"/>
+<text x="158" y="88.84" text-anchor="middle" font-size="26" font-weight="650" fill="#7dc2ff">B</text>
+<path d="M195 80L225 80" fill="none" stroke="#67e4ce" stroke-width="2.8"/>
+<path d="M225 80L216.4 74.9" fill="none" stroke="#67e4ce" stroke-width="2.8"/>
+<path d="M225 80L216.4 85.1" fill="none" stroke="#67e4ce" stroke-width="2.8"/>
+<rect x="229.0" y="50.0" width="66" height="60" rx="8" fill="#101b2b" stroke="#67e4ce" stroke-width="2"/>
+<text x="262" y="88.84" text-anchor="middle" font-size="26" font-weight="650" fill="#67e4ce">C</text>
+<path d="M299 80L329 80" fill="none" stroke="#67e4ce" stroke-width="2.8"/>
+<path d="M329 80L320.4 74.9" fill="none" stroke="#67e4ce" stroke-width="2.8"/>
+<path d="M329 80L320.4 85.1" fill="none" stroke="#67e4ce" stroke-width="2.8"/>
+<rect x="333.0" y="50.0" width="66" height="60" rx="8" fill="#101b2b" stroke="#67e4ce" stroke-width="2"/>
+<text x="366" y="88.84" text-anchor="middle" font-size="26" font-weight="650" fill="#67e4ce">C</text>
+</g>
+<path d="M513 320L909 320" fill="none" stroke="#405b77" stroke-width="1.4"/>
+<text x="711" y="355" text-anchor="middle" font-size="19" font-weight="550" fill="#eff6ff">A → B → C → C</text>
+</svg>

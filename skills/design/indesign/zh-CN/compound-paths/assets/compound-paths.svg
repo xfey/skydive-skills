@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 402" role="img" aria-labelledby="title desc" lang="zh-CN" font-family="Inter, Arial, PingFang SC, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">路径查找器运算与复合路径镂空</title>
+<desc id="desc">相交 · 保留公共区域 · 排除重叠 · 仅保留两侧区域</desc>
+<rect x="0" y="0" width="960" height="402" rx="20" fill="#101b2b" stroke="none" stroke-width="2"/>
+<rect x="31" y="25" width="6" height="31" rx="3" fill="#ff729b" stroke="none" stroke-width="2"/>
+<text x="53" y="50" text-anchor="start" font-size="26" font-weight="700" fill="#eff6ff">路径查找器运算与复合路径镂空</text>
+<path d="M31 77L929 77" fill="none" stroke="#405b77" stroke-width="1.5"/>
+<rect x="28" y="96" width="442" height="281" rx="14" fill="#19293e" stroke="none" stroke-width="2"/>
+<text x="249" y="133" text-anchor="middle" font-size="23" font-weight="700" fill="#7dc2ff">相交</text>
+<g transform="translate(39 147)">
+<circle cx="165" cy="80" r="70" fill="none" stroke="#7494b3" stroke-width="2"/>
+<circle cx="255" cy="80" r="70" fill="none" stroke="#7494b3" stroke-width="2"/>
+<path d="M210 26.38A70 70 0 0 1 210 133.62A70 70 0 0 1 210 26.38Z" fill="#7dc2ff" stroke="none" stroke-width="0"/>
+</g>
+<path d="M51 320L447 320" fill="none" stroke="#405b77" stroke-width="1.4"/>
+<text x="249" y="355" text-anchor="middle" font-size="19" font-weight="550" fill="#eff6ff">保留公共区域</text>
+<rect x="490" y="96" width="442" height="281" rx="14" fill="#19293e" stroke="none" stroke-width="2"/>
+<text x="711" y="133" text-anchor="middle" font-size="23" font-weight="700" fill="#67e4ce">排除重叠</text>
+<g transform="translate(501 147)">
+<circle cx="165" cy="80" r="70" fill="none" stroke="#7494b3" stroke-width="2"/>
+<circle cx="255" cy="80" r="70" fill="none" stroke="#7494b3" stroke-width="2"/>
+<path fill="#67e4ce" fill-rule="evenodd" d="M95 80a70 70 0 1 0 140 0a70 70 0 1 0-140 0M185 80a70 70 0 1 0 140 0a70 70 0 1 0-140 0"/>
+</g>
+<path d="M513 320L909 320" fill="none" stroke="#405b77" stroke-width="1.4"/>
+<text x="711" y="355" text-anchor="middle" font-size="19" font-weight="550" fill="#eff6ff">仅保留两侧区域</text>
+</svg>

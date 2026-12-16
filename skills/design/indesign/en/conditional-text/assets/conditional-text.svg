@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 402" role="img" aria-labelledby="title desc" lang="en" font-family="Inter, Arial, PingFang SC, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">Conditional text and visibility sets</title>
+<desc id="desc">A visible · B hidden · A + B remains visible · Both hidden · Unconditional text closes the gap</desc>
+<rect x="0" y="0" width="960" height="402" rx="20" fill="#101b2b" stroke="none" stroke-width="2"/>
+<rect x="31" y="25" width="6" height="31" rx="3" fill="#ff729b" stroke="none" stroke-width="2"/>
+<text x="53" y="50" text-anchor="start" font-size="26" font-weight="700" fill="#eff6ff">Conditional text and visibility sets</text>
+<path d="M31 77L929 77" fill="none" stroke="#405b77" stroke-width="1.5"/>
+<rect x="28" y="96" width="442" height="281" rx="14" fill="#19293e" stroke="none" stroke-width="2"/>
+<text x="249" y="133" text-anchor="middle" font-size="23" font-weight="700" fill="#7dc2ff">A visible · B hidden</text>
+<g transform="translate(39 147)">
+<path d="M46 40L133 40" fill="none" stroke="#bfd3e9" stroke-width="8"/>
+<rect x="154.0" y="19.0" width="114" height="42" rx="8" fill="#101b2b" stroke="#ff729b" stroke-width="2"/>
+<text x="211" y="46.8" text-anchor="middle" font-size="20" font-weight="650" fill="#ff729b">A + B</text>
+<path d="M289 40L356 40" fill="none" stroke="#bfd3e9" stroke-width="8"/>
+<path d="M46 117L133 117" fill="none" stroke="#bfd3e9" stroke-width="8"/>
+<rect x="154.0" y="96.0" width="114" height="42" rx="8" fill="#101b2b" stroke="#ff729b" stroke-width="2"/>
+<text x="211" y="123.8" text-anchor="middle" font-size="20" font-weight="650" fill="#ff729b">A</text>
+<path d="M289 117L356 117" fill="none" stroke="#bfd3e9" stroke-width="8"/>
+</g>
+<path d="M51 320L447 320" fill="none" stroke="#405b77" stroke-width="1.4"/>
+<text x="249" y="355" text-anchor="middle" font-size="19" font-weight="550" fill="#eff6ff">A + B remains visible</text>
+<rect x="490" y="96" width="442" height="281" rx="14" fill="#19293e" stroke="none" stroke-width="2"/>
+<text x="711" y="133" text-anchor="middle" font-size="23" font-weight="700" fill="#67e4ce">Both hidden</text>
+<g transform="translate(501 147)">
+<path d="M46 40L133 40" fill="none" stroke="#bfd3e9" stroke-width="8"/>
+<path d="M150 40L217 40" fill="none" stroke="#bfd3e9" stroke-width="8"/>
+<path d="M46 117L133 117" fill="none" stroke="#bfd3e9" stroke-width="8"/>
+<path d="M150 117L217 117" fill="none" stroke="#bfd3e9" stroke-width="8"/>
+<path d="M345 78L227 78" fill="none" stroke="#67e4ce" stroke-width="2.8"/>
+<path d="M227 78L235.6 83.1" fill="none" stroke="#67e4ce" stroke-width="2.8"/>
+<path d="M227 78L235.6 72.9" fill="none" stroke="#67e4ce" stroke-width="2.8"/>
+</g>
+<path d="M513 320L909 320" fill="none" stroke="#405b77" stroke-width="1.4"/>
+<text x="711" y="355" text-anchor="middle" font-size="19" font-weight="550" fill="#eff6ff">Unconditional text closes the gap</text>
+</svg>

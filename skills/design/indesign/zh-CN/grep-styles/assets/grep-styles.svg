@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 402" role="img" aria-labelledby="title desc" lang="zh-CN" font-family="Inter, Arial, PingFang SC, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">实时 GREP 样式与匹配边界</title>
+<desc id="desc">正向前瞻 · 仅匹配百分号前的数字 · 包含百分号 · 小数部分可选</desc>
+<rect x="0" y="0" width="960" height="402" rx="20" fill="#101b2b" stroke="none" stroke-width="2"/>
+<rect x="31" y="25" width="6" height="31" rx="3" fill="#ff729b" stroke="none" stroke-width="2"/>
+<text x="53" y="50" text-anchor="start" font-size="26" font-weight="700" fill="#eff6ff">实时 GREP 样式与匹配边界</text>
+<path d="M31 77L929 77" fill="none" stroke="#405b77" stroke-width="1.5"/>
+<rect x="28" y="96" width="442" height="281" rx="14" fill="#19293e" stroke="none" stroke-width="2"/>
+<text x="249" y="133" text-anchor="middle" font-size="23" font-weight="700" fill="#7dc2ff">正向前瞻</text>
+<g transform="translate(39 147)">
+<text x="81.42857142857144" y="66" text-anchor="middle" font-size="36" font-weight="650" fill="#67e4ce">1</text>
+<path d="M63.428571428571445 80L99.42857142857144 80" fill="none" stroke="#67e4ce" stroke-width="4"/>
+<text x="124.28571428571429" y="66" text-anchor="middle" font-size="36" font-weight="650" fill="#67e4ce">2</text>
+<path d="M106.28571428571429 80L142.28571428571428 80" fill="none" stroke="#67e4ce" stroke-width="4"/>
+<text x="167.14285714285714" y="66" text-anchor="middle" font-size="36" font-weight="650" fill="#eff6ff">%</text>
+<text x="252.85714285714286" y="66" text-anchor="middle" font-size="36" font-weight="650" fill="#67e4ce">3</text>
+<path d="M234.85714285714286 80L270.85714285714283 80" fill="none" stroke="#67e4ce" stroke-width="4"/>
+<text x="295.7142857142857" y="66" text-anchor="middle" font-size="36" font-weight="650" fill="#67e4ce">4</text>
+<path d="M277.7142857142857 80L313.7142857142857 80" fill="none" stroke="#67e4ce" stroke-width="4"/>
+<text x="338.57142857142856" y="66" text-anchor="middle" font-size="36" font-weight="650" fill="#eff6ff">%</text>
+<text x="210" y="132" text-anchor="middle" font-size="23" font-weight="650" fill="#bfd3e9">\d+(?=%)</text>
+</g>
+<path d="M51 320L447 320" fill="none" stroke="#405b77" stroke-width="1.4"/>
+<text x="249" y="355" text-anchor="middle" font-size="19" font-weight="550" fill="#eff6ff">仅匹配百分号前的数字</text>
+<rect x="490" y="96" width="442" height="281" rx="14" fill="#19293e" stroke="none" stroke-width="2"/>
+<text x="711" y="133" text-anchor="middle" font-size="23" font-weight="700" fill="#67e4ce">包含百分号</text>
+<g transform="translate(501 147)">
+<text x="85.0" y="66" text-anchor="middle" font-size="36" font-weight="650" fill="#67e4ce">1</text>
+<path d="M64.0 80L106.0 80" fill="none" stroke="#67e4ce" stroke-width="4"/>
+<text x="135.0" y="66" text-anchor="middle" font-size="36" font-weight="650" fill="#67e4ce">2</text>
+<path d="M114.0 80L156.0 80" fill="none" stroke="#67e4ce" stroke-width="4"/>
+<text x="185.0" y="66" text-anchor="middle" font-size="36" font-weight="650" fill="#67e4ce">.</text>
+<path d="M164.0 80L206.0 80" fill="none" stroke="#67e4ce" stroke-width="4"/>
+<text x="235.0" y="66" text-anchor="middle" font-size="36" font-weight="650" fill="#67e4ce">3</text>
+<path d="M214.0 80L256.0 80" fill="none" stroke="#67e4ce" stroke-width="4"/>
+<text x="285.0" y="66" text-anchor="middle" font-size="36" font-weight="650" fill="#67e4ce">4</text>
+<path d="M264.0 80L306.0 80" fill="none" stroke="#67e4ce" stroke-width="4"/>
+<text x="335.0" y="66" text-anchor="middle" font-size="36" font-weight="650" fill="#67e4ce">%</text>
+<path d="M314.0 80L356.0 80" fill="none" stroke="#67e4ce" stroke-width="4"/>
+<text x="210" y="132" text-anchor="middle" font-size="23" font-weight="650" fill="#bfd3e9">\d+(?:\.\d+)?%</text>
+</g>
+<path d="M513 320L909 320" fill="none" stroke="#405b77" stroke-width="1.4"/>
+<text x="711" y="355" text-anchor="middle" font-size="19" font-weight="550" fill="#eff6ff">小数部分可选</text>
+</svg>
