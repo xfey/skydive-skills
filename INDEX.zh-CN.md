@@ -3283,6 +3283,88 @@
 - **[等待、等待返回与不中断的反馈](./skills/system/macos-shortcuts/zh-CN/wait-comment/SKILL.md)** — 按固定时间、切回快捷指令或确认对话框控制暂停方式。
 - **[跨显示器查找、移动和调整窗口大小](./skills/system/macos-shortcuts/zh-CN/window-layout/SKILL.md)** — 先定位目标窗口，再设定显示器、位置和大小。
 
+### [Microsoft PowerToys](./skills/system/powertoys/zh-CN/INDEX.md)
+
+- **[用 Always On Top 固定窗口](./skills/system/powertoys/zh-CN/always-on-top/SKILL.md)** — 用边框和声音识别置顶状态，按应用或游戏模式限制激活。
+- **[设置 Awake 唤醒时长和屏幕行为](./skills/system/powertoys/zh-CN/awake-modes/SKILL.md)** — 在倒计时、指定截止时间与无限期唤醒间选择，保留原电源计划。
+- **[备份和还原 PowerToys 设置](./skills/system/powertoys/zh-CN/backup-settings/SKILL.md)** — 选择备份目录，识别最新配置，并还原指定快照。
+- **[在多台电脑间共享剪贴板与文件](./skills/system/powertoys/zh-CN/borders-clipboard/SKILL.md)** — 区分文本共享、单文件传输和跨电脑拖放的限制。
+- **[用无边框鼠标配对多台计算机](./skills/system/powertoys/zh-CN/borders-connect/SKILL.md)** — 连接最多四台计算机，并在更换密钥前判断连接状态。
+- **[排列无边框鼠标设备并设置跨屏快捷键](./skills/system/powertoys/zh-CN/borders-layout/SKILL.md)** — 匹配实体位置，限定边缘切换条件，并直接跳到指定电脑。
+- **[编辑颜色选取器格式与剪贴板语法](./skills/system/powertoys/zh-CN/color-formats/SKILL.md)** — 选择默认颜色表示法，并用通道变量构建可复用的格式。
+- **[用颜色选取器取色并微调历史颜色](./skills/system/powertoys/zh-CN/color-sample/SKILL.md)** — 冻结悬停时会变色的目标，调整样本并导出相关色板。
+- **[管理 Command Not Found 命令建议](./skills/system/powertoys/zh-CN/command-not-found/SKILL.md)** — 通过 PowerToys 设置将 PowerShell 7 反馈与 WinGet 包建议关联。
+- **[选择裁剪和锁定的实时视图或静态快照](./skills/system/powertoys/zh-CN/crop-lock/SKILL.md)** — 区分只读实时缩略图、可交互裁剪窗口和静态截图。
+- **[按方向和修饰键限制 CursorWrap 环绕](./skills/system/powertoys/zh-CN/cursor-wrap/SKILL.md)** — 让指针从桌面对边出现，同时保留正常拖动和单屏操作方式。
+- **[用 Power Display 调整显示器亮度与输入源](./skills/system/powertoys/zh-CN/display-controls/SKILL.md)** — 联动指定显示器，调整滚轮步长，并排查缺失的显示器控件。
+- **[保存与调用 Power Display 显示器配置](./skills/system/powertoys/zh-CN/display-profiles/SKILL.md)** — 按显示器保存参数，并选择启动或主题切换时的恢复方式。
+- **[编辑 Windows Path 并合并重复目录](./skills/system/powertoys/zh-CN/environment-path/SKILL.md)** — 选择变量范围，识别等价目录并保留查找顺序。
+- **[应用与撤回环境变量配置文件](./skills/system/powertoys/zh-CN/environment-profiles/SKILL.md)** — 成组切换环境变量，并判断同名变量的生效优先级。
+- **[选择文件资源管理器预览和缩略图处理程序](./skills/system/powertoys/zh-CN/explorer-handlers/SKILL.md)** — 按显示位置启用文件类型，并排查预览空白问题。
+- **[配置资源管理器中的 Monaco 源代码预览](./skills/system/powertoys/zh-CN/explorer-monaco/SKILL.md)** — 展开紧凑的 JSON 和 XML，滚动长文件时保留当前作用域。
+- **[用 File Locksmith 定位文件占用进程](./skills/system/powertoys/zh-CN/file-locksmith/SKILL.md)** — 找出目录中被占用的文件，并在应用释放文件后重新扫描。
+- **[用查找我的鼠标定位指针](./skills/system/powertoys/zh-CN/find-mouse/SKILL.md)** — 选择聚光灯触发方式，调整摇动检测或双击 Ctrl 的条件。
+- **[在窗口内部抓取、移动和调整大小](./skills/system/powertoys/zh-CN/grab-move/SKILL.md)** — 用拖动起点决定调整哪条边，并为特定应用保留修饰键。
+- **[筛选和切换主机文件编辑器条目](./skills/system/powertoys/zh-CN/hosts-editor/SKILL.md)** — 关联主机名和地址，处理环回重复项并保留会话备份。
+- **[用 Light Switch 定时切换系统和应用主题](./skills/system/powertoys/zh-CN/light-switch/SKILL.md)** — 分别指定主题目标，让切换跟随日照或 Windows 夜灯计划。
+- **[调整鼠标指针十字线和引导移动](./skills/system/powertoys/zh-CN/mouse-crosshairs/SKILL.md)** — 突出显示单轴或双轴，并在中心为目标留出可见空间。
+- **[键入时或空闲后自动隐藏光标](./skills/system/powertoys/zh-CN/mouse-hide/SKILL.md)** — 组合键盘与空闲触发条件，区分哪些输入可恢复光标。
+- **[用鼠标荧光笔区分单击与拖动](./skills/system/powertoys/zh-CN/mouse-highlighter/SKILL.md)** — 为主次按键分配颜色，调整常驻高亮或波纹时长。
+- **[用鼠标跳转定位到指定点或显示器](./skills/system/powertoys/zh-CN/mouse-jump/SKILL.md)** — 从预览精确选择落点，或用键盘把指针移到屏幕中央。
+- **[用鼠标按钮锁定完成长距离拖动](./skills/system/powertoys/zh-CN/mouse-lock/SKILL.md)** — 通过时间与位移阈值区分静止长按和普通拖动。
+- **[创建带动态文件名的 New+ 模板](./skills/system/powertoys/zh-CN/newplus-templates/SKILL.md)** — 复用整个目录树，在创建时展开日期、父文件夹及环境变量。
+- **[选择文本提取程序的 OCR 语言并移动选区](./skills/system/powertoys/zh-CN/ocr-selection/SKILL.md)** — 按画面文字选择识别语言，移动选框时保持原尺寸。
+- **[用文本提取程序将表格复制为制表符分隔的单元格](./skills/system/powertoys/zh-CN/ocr-tables/SKILL.md)** — 在完成 OCR 捕获前切换表格或单行识别方式。
+- **[按显示器排列命令面板工具栏](./skills/system/powertoys/zh-CN/palette-dock/SKILL.md)** — 将启动项和实时指标固定到屏幕边缘，为每个显示器安排独立布局。
+- **[安装命令面板扩展并分配别名](./skills/system/powertoys/zh-CN/palette-extensions/SKILL.md)** — 用搜索别名或全局快捷键直接调用扩展命令。
+- **[配置命令面板主页和快速访问栏](./skills/system/powertoys/zh-CN/palette-home/SKILL.md)** — 安排固定项和最近使用的命令，并决定再次打开时保留哪些搜索内容。
+- **[为命令面板书签传参并复制命令链接](./skills/system/powertoys/zh-CN/palette-links/SKILL.md)** — 命名目标、在搜索框中提供参数，并管理命令链接的长期权限。
+- **[在命令面板中搜索并执行操作](./skills/system/powertoys/zh-CN/palette-search/SKILL.md)** — 把查询交给内置命令，直接用键盘选择结果和操作。
+- **[配置高级粘贴的模型提供程序与自定义操作](./skills/system/powertoys/zh-CN/paste-custom/SKILL.md)** — 选择默认模型，按格式指定其他模型，并预览生成结果。
+- **[用高级粘贴创建文件并转码媒体](./skills/system/powertoys/zh-CN/paste-files/SKILL.md)** — 按剪贴板数据类型选择输出操作，直接粘贴到文件夹。
+- **[从剪贴板或选区粘贴纯文本](./skills/system/powertoys/zh-CN/paste-plain/SKILL.md)** — 直接去掉富文本样式，或在高级粘贴中选择较早复制的内容。
+- **[将剪贴板内容转换为 Markdown 或 JSON](./skills/system/powertoys/zh-CN/paste-structured/SKILL.md)** — 用本地操作保留链接标记，或将结构化数据转换为 JSON。
+- **[浏览并固定 Peek 预览窗口](./skills/system/powertoys/zh-CN/peek-navigation/SKILL.md)** — 限定浏览范围，在不同文件间保持预览窗口位置和大小。
+- **[调整快速重音的触发键与字符集](./skills/system/powertoys/zh-CN/quick-accent/SKILL.md)** — 调整重音选择器的弹出延迟，并缩小候选字符范围。
+- **[用注册表预览检查和编辑 REG 文件](./skills/system/powertoys/zh-CN/registry-preview/SKILL.md)** — 在树形视图中查看项和值，区分文件修改与写入系统注册表。
+- **[用快捷方式发送文本、打开 URI 或启动应用](./skills/system/powertoys/zh-CN/remap-actions/SKILL.md)** — 按接收方式选择键盘管理器动作，区分输入文本、调用协议和启动程序。
+- **[按进程限定键盘管理器快捷方式](./skills/system/powertoys/zh-CN/remap-app/SKILL.md)** — 根据前台可执行文件应用映射，并区分是否允许附加修饰键。
+- **[录制键盘管理器的两段式和弦快捷键](./skills/system/powertoys/zh-CN/remap-chords/SKILL.md)** — 复用同一组修饰键和首个操作键，用第二个操作键区分命令。
+- **[在新版键盘管理器中配置单独轻按映射](./skills/system/powertoys/zh-CN/remap-editor/SKILL.md)** — 让单独轻按与组合按键执行不同操作，并筛选已有映射。
+- **[在键盘管理器中重映射或交换按键](./skills/system/powertoys/zh-CN/remap-keys/SKILL.md)** — 替换单个按键，建立双向交换，并处理组合键中的连带影响。
+- **[控制 PowerRename 编号与大小写](./skills/system/powertoys/zh-CN/rename-counters/SKILL.md)** — 独立设置编号位数、起点、步长与字母大小写。
+- **[在 PowerRename 中插入日期和照片元数据](./skills/system/powertoys/zh-CN/rename-metadata/SKILL.md)** — 区分文件创建时间与拍摄时间，并引用相机信息。
+- **[用 PowerRename 正则捕获组重排文件名](./skills/system/powertoys/zh-CN/rename-regex/SKILL.md)** — 限定匹配边界，按编号引用捕获内容并保留扩展名。
+- **[限定 PowerRename 批处理范围并撤销](./skills/system/powertoys/zh-CN/rename-scope/SKILL.md)** — 在应用前将替换范围限定到选中行、文件主名或扩展名。
+- **[控制 Image Resizer 输出与元数据](./skills/system/powertoys/zh-CN/resize-output/SKILL.md)** — 处理横竖混排的图片，为副本命名并选择保留的文件信息。
+- **[设置 Image Resizer 预设与纵横比](./skills/system/powertoys/zh-CN/resize-presets/SKILL.md)** — 预判适应、填充、拉伸三种模式的输出尺寸和裁剪范围。
+- **[校准屏幕标尺边缘检测](./skills/system/powertoys/zh-CN/ruler-edges/SKILL.md)** — 控制阴影和渐变对测量的影响，并在冻结与实时采样间选择。
+- **[用屏幕标尺测量边界和间距](./skills/system/powertoys/zh-CN/ruler-modes/SKILL.md)** — 在手动矩形、单轴测量与双轴自动测量之间切换。
+- **[在 PowerToys Run 中计算与换算单位](./skills/system/powertoys/zh-CN/run-convert/SKILL.md)** — 计算表达式、换算尺寸并处理区域数字分隔符。
+- **[用 Run 启动程序、文件与 VS Code 工作区](./skills/system/powertoys/zh-CN/run-files/SKILL.md)** — 区分索引文件搜索、应用启动参数和最近打开的开发位置。
+- **[调整 PowerToys Run 插件范围与排序](./skills/system/powertoys/zh-CN/run-plugins/SKILL.md)** — 让专用搜索只响应前缀，并调整混合结果的显示延迟。
+- **[用 Run 定位窗口、系统设置和 Shell 命令](./skills/system/powertoys/zh-CN/run-system/SKILL.md)** — 用直接激活前缀查找运行中的进程、注册表项、服务和终端配置文件。
+- **[在 Run 中生成标识符并格式化日期](./skills/system/powertoys/zh-CN/run-values/SKILL.md)** — 选择随机或基于名称的 UUID，转换文本并查询指定时间。
+- **[让 PowerToys 与管理员窗口权限匹配](./skills/system/powertoys/zh-CN/settings-admin/SKILL.md)** — 排查只在管理员应用中失效的快捷键或窗口移动操作。
+- **[查找 PowerToys 设置并解决快捷键冲突](./skills/system/powertoys/zh-CN/settings-shortcuts/SKILL.md)** — 快速定位设置项，区分启用工具与激活功能，处理重复按键绑定。
+- **[在快捷键指南中查找和固定应用快捷键](./skills/system/powertoys/zh-CN/shortcut-guide/SKILL.md)** — 按前台应用筛选快捷方式，并选择长按 Windows 键时显示的内容。
+- **[用 Window Hopper 切换同一应用的窗口](./skills/system/powertoys/zh-CN/window-hopper/SKILL.md)** — 在前台应用内部预览窗口、反向选择或取消切换。
+- **[捕获并重新启动工作区布局](./skills/system/powertoys/zh-CN/workspaces-capture/SKILL.md)** — 保存多应用窗口布局，分别查看每个窗口的启动和定位进度。
+- **[设置工作区启动参数与窗口复用](./skills/system/powertoys/zh-CN/workspaces-launch/SKILL.md)** — 为不同应用传入启动选项，修改布局时保留已有参数。
+- **[用 FancyZones 画布定位重叠分区](./skills/system/powertoys/zh-CN/zones-canvas/SKILL.md)** — 独立摆放矩形分区，按像素微调位置和边缘。
+- **[为显示器和虚拟桌面分配 FancyZones 布局](./skills/system/powertoys/zh-CN/zones-displays/SKILL.md)** — 按工作区指定布局，并在拖动窗口过程中切换自定义布局。
+- **[用鼠标贴靠和跨区放置窗口](./skills/system/powertoys/zh-CN/zones-drag/SKILL.md)** — 决定拖动时何时显示放置目标，以及窗口如何覆盖多个分区。
+- **[拆分与合并 FancyZones 网格](./skills/system/powertoys/zh-CN/zones-grid/SKILL.md)** — 用分隔线和键盘调整行列比例，让分区适应不同尺寸的屏幕。
+- **[用 Windows 贴靠键在 FancyZones 中移动窗口](./skills/system/powertoys/zh-CN/zones-keys/SKILL.md)** — 按编号或方位移动窗口，扩展到多个区域并切换同区窗口。
+- **[恢复 FancyZones 窗口位置并排除应用](./skills/system/powertoys/zh-CN/zones-restore/SKILL.md)** — 区分窗口定位规则的优先级，并处理无法贴靠的应用。
+- **[用 FancyZones 跨显示器轮换窗口](./skills/system/powertoys/zh-CN/zones-rotate/SKILL.md)** — 预览整组窗口向相邻屏幕轮换，并区分单窗口移动方式。
+- **[控制 ZoomIt 休息计时器](./skills/system/powertoys/zh-CN/zoomit-break/SKILL.md)** — 调整倒计时、显示超时长度，并在最小化后继续计时。
+- **[通过文本文件控制 ZoomIt DemoType 输入](./skills/system/powertoys/zh-CN/zoomit-demotype/SKILL.md)** — 设置演示输入速度，在实时输入过程中切换预设文本片段。
+- **[用 ZoomIt 缩放与批注屏幕](./skills/system/powertoys/zh-CN/zoomit-draw/SKILL.md)** — 在冻结放大、实时交互和形状批注之间切换。
+- **[用 ZoomIt 将画面镜像到另一显示器](./skills/system/powertoys/zh-CN/zoomit-mirror/SKILL.md)** — 将全屏、选区或移动窗口连同指针和批注投到第二块屏幕。
+- **[用 ZoomIt 录制并修剪视频或 GIF](./skills/system/powertoys/zh-CN/zoomit-record/SKILL.md)** — 选择全屏、区域或窗口，并设置音频及摄像头输入。
+- **[用 ZoomIt 截图、提取文字与滚动截屏](./skills/system/powertoys/zh-CN/zoomit-snips/SKILL.md)** — 选择剪贴板或文件输出，并为选区添加本地听写注释。
+
 ### [Raycast](./skills/system/raycast/zh-CN/INDEX.md)
 
 - **[读懂操作面板并执行次要操作](./skills/system/raycast/zh-CN/action-panel/SKILL.md)** — 先看选中结果对应的操作，再决定用回车键还是组合键。

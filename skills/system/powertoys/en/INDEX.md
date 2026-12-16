@@ -1,0 +1,261 @@
+# Microsoft PowerToys Skills Index (English)
+
+Arrange windows, launch commands, remap keys and process files or clipboard content with Microsoft’s Windows utilities.
+
+## Windows
+
+- **[Split and merge a FancyZones grid](./zones-grid/SKILL.md)**
+  - Build proportional rows and columns with draggable dividers and keyboard controls.
+  - `FancyZones` · `Layout editor` · `Grid`
+- **[Position overlapping FancyZones canvas regions](./zones-canvas/SKILL.md)**
+  - Place independent rectangles and fine-tune their edges in pixels.
+  - `FancyZones` · `Canvas` · `Overlap`
+- **[Snap and span zones with the mouse](./zones-drag/SKILL.md)**
+  - Control when drop targets appear and how several zones become one window footprint.
+  - `FancyZones` · `Shift drag` · `Zone span`
+- **[Navigate FancyZones with Windows snap keys](./zones-keys/SKILL.md)**
+  - Choose numeric or spatial movement, expand a window and cycle a stack.
+  - `FancyZones` · `Windows Snap` · `Zone index`
+- **[Assign FancyZones layouts to displays and desktops](./zones-displays/SKILL.md)**
+  - Set a layout per work area and switch custom layouts while dragging.
+  - `FancyZones` · `Virtual desktops` · `Quick layout switch`
+- **[Rotate open windows across monitors with FancyZones](./zones-rotate/SKILL.md)**
+  - Preview moving groups of windows one screen over and distinguish single-window movement.
+  - `FancyZones` · `Rotate windows` · `Monitor rotation`
+- **[Restore FancyZones placement and exclude apps](./zones-restore/SKILL.md)**
+  - Resolve competing placement rules and isolate windows that resist snapping.
+  - `FancyZones` · `Excluded apps` · `Window behavior`
+- **[Capture and relaunch a Workspaces layout](./workspaces-capture/SKILL.md)**
+  - Save an arrangement of app windows and follow each window through launch and positioning.
+  - `Workspaces` · `Capture` · `Desktop shortcut`
+- **[Control Workspaces launch arguments and window reuse](./workspaces-launch/SKILL.md)**
+  - Pass per-app options and preserve them while revising a layout.
+  - `Workspaces` · `CLI arguments` · `Move existing windows`
+- **[Pin windows with Always On Top](./always-on-top/SKILL.md)**
+  - Identify pinned windows by border and sound and limit activation by app or game mode.
+  - `Always On Top` · `Pin window` · `Border`
+- **[Choose a live or frozen Crop And Lock view](./crop-lock/SKILL.md)**
+  - Separate a read-only live crop from an interactive crop or a still screenshot.
+  - `Crop And Lock` · `Thumbnail` · `Reparent`
+- **[Move and resize from inside a window](./grab-move/SKILL.md)**
+  - Select the active edge from the drag origin and reserve modifiers for specific apps.
+  - `Grab And Move` · `Modifier key` · `Resize`
+- **[Cycle same-app windows with Window Hopper](./window-hopper/SKILL.md)**
+  - Preview, reverse or cancel a switch within the foreground application.
+  - `Window Hopper` · `Same app` · `Window previews`
+
+## Launch
+
+- **[Search and act on Command Palette results](./palette-search/SKILL.md)**
+  - Route a query to a built-in command and choose a result without leaving the keyboard.
+  - `Command Palette` · `Commands` · `Quick actions`
+- **[Arrange Command Palette Home and the quick access shelf](./palette-home/SKILL.md)**
+  - Balance persistent pins with recent items and control how the search box reopens.
+  - `Command Palette` · `Pinned commands` · `Compact search`
+- **[Install Command Palette extensions and assign aliases](./palette-extensions/SKILL.md)**
+  - Expose an extension command by search alias or system-wide shortcut.
+  - `Command Palette extensions` · `Extensions` · `Aliases`
+- **[Parameterize bookmarks and copy Command Palette links](./palette-links/SKILL.md)**
+  - Name a destination, supply values inline and manage recurring link permissions.
+  - `Command Palette` · `Bookmarks` · `Command links`
+- **[Arrange the Command Palette Dock across displays](./palette-dock/SKILL.md)**
+  - Pin launchers and live metrics to screen edges with independent monitor layouts.
+  - `Command Palette Dock` · `Dock` · `Performance Monitor`
+- **[Tune PowerToys Run plugin scope and ranking](./run-plugins/SKILL.md)**
+  - Keep specialized searches behind prefixes and tune delays for mixed results.
+  - `PowerToys Run` · `Direct activation` · `Global results`
+- **[Launch programs, files and VS Code workspaces in Run](./run-files/SKILL.md)**
+  - Separate indexed file search, application arguments and recently opened development locations.
+  - `PowerToys Run` · `Windows Search` · `VS Code Workspaces`
+- **[Calculate and convert units in PowerToys Run](./run-convert/SKILL.md)**
+  - Evaluate expressions, convert dimensions and resolve regional number separators.
+  - `PowerToys Run` · `Calculator` · `Unit Converter`
+- **[Target windows, system settings and shell commands in Run](./run-system/SKILL.md)**
+  - Choose direct prefixes for live processes, registry keys, services and terminal profiles.
+  - `PowerToys Run` · `Window Walker` · `Registry` · `Shell`
+- **[Generate identifiers and format dates in Run](./run-values/SKILL.md)**
+  - Choose random or name-based UUIDs, transform text and query a specific timestamp.
+  - `PowerToys Run` · `Value Generator` · `Time and date`
+- **[Manage Command Not Found suggestions](./command-not-found/SKILL.md)**
+  - Connect PowerShell 7 feedback to WinGet through PowerToys Settings.
+  - `Command Not Found` · `PowerShell 7` · `WinGet`
+
+## Files
+
+- **[Scope a PowerRename batch and undo changes](./rename-scope/SKILL.md)**
+  - Restrict replacements to selected rows, file stems or extensions before applying them.
+  - `PowerRename` · `Preview` · `Extension`
+- **[Reorder PowerRename regex capture groups](./rename-regex/SKILL.md)**
+  - Anchor a match, reference numbered groups and keep the extension intact.
+  - `PowerRename` · `Regular expressions` · `Capture groups`
+- **[Control PowerRename numbering and case](./rename-counters/SKILL.md)**
+  - Set counter width, start and increment independently of text capitalization.
+  - `PowerRename` · `Enumerate items` · `Text formatting`
+- **[Insert dates and photo metadata in PowerRename](./rename-metadata/SKILL.md)**
+  - Distinguish filesystem creation time from exposure time and camera fields.
+  - `PowerRename` · `EXIF` · `XMP`
+- **[Define Image Resizer presets and aspect ratios](./resize-presets/SKILL.md)**
+  - Predict dimensions and cropping for Fit, Fill and Stretch.
+  - `Image Resizer` · `Fit` · `Fill` · `Stretch`
+- **[Control Image Resizer output and metadata](./resize-output/SKILL.md)**
+  - Handle mixed orientations, name resized copies and choose what file information survives.
+  - `Image Resizer` · `Orientation` · `Metadata` · `Encoding`
+- **[Navigate and pin a Peek preview](./peek-navigation/SKILL.md)**
+  - Limit navigation to a selection and keep preview geometry stable across files.
+  - `Peek` · `Space` · `Preview window`
+- **[Choose File Explorer preview and thumbnail handlers](./explorer-handlers/SKILL.md)**
+  - Enable only the file types needed in each Explorer surface and diagnose blank previews.
+  - `File Explorer add-ons` · `Preview pane` · `Thumbnails`
+- **[Configure Monaco source previews in Explorer](./explorer-monaco/SKILL.md)**
+  - Format compact JSON and XML for reading and keep scope visible in long files.
+  - `File Explorer add-ons` · `Monaco` · `JSON` · `XML`
+- **[Build New+ templates with dynamic filenames](./newplus-templates/SKILL.md)**
+  - Copy reusable folder trees and expand date, parent-folder and environment variables.
+  - `New+` · `Templates` · `Filename variables`
+- **[Locate file locks with File Locksmith](./file-locksmith/SKILL.md)**
+  - Trace open handles across a folder and rescan after the owning app releases them.
+  - `File Locksmith` · `Locked files` · `Processes`
+
+## Input
+
+- **[Configure tap-only keys in the unified Keyboard Manager editor](./remap-editor/SKILL.md)**
+  - Separate a key’s solo action from its role in combinations and filter saved mappings.
+  - `Keyboard Manager` · `New remapping` · `Alone (tap)`
+- **[Remap or swap keys in Keyboard Manager](./remap-keys/SKILL.md)**
+  - Replace a physical key, create a two-way swap and account for embedded shortcuts.
+  - `Keyboard Manager` · `Remap a key` · `Swap keys`
+- **[Limit Keyboard Manager shortcuts to a process](./remap-app/SKILL.md)**
+  - Route a shortcut by foreground executable and distinguish extra modifiers.
+  - `Keyboard Manager` · `Target app` · `Exact Match`
+- **[Record two-stage Keyboard Manager chords](./remap-chords/SKILL.md)**
+  - Share a modifier prefix and branch by a second action key.
+  - `Keyboard Manager` · `Chords` · `Allow chords`
+- **[Send text, open a URI or start an app from a shortcut](./remap-actions/SKILL.md)**
+  - Insert Unicode text, open a registered link or pass launch arguments to a program.
+  - `Keyboard Manager` · `Text` · `Open URI` · `Start App`
+- **[Tune Quick Accent triggers and character sets](./quick-accent/SKILL.md)**
+  - Control the delay before the accent picker opens and narrow its candidates.
+  - `Quick Accent` · `Activation key` · `Character sets`
+- **[Search and pin app shortcuts in Shortcut Guide](./shortcut-guide/SKILL.md)**
+  - Filter by foreground app and choose what holding the Windows key reveals.
+  - `Shortcut Guide` · `Taskbar indicators` · `Shortcut search`
+- **[Paste plain text from the clipboard or selection](./paste-plain/SKILL.md)**
+  - Strip rich formatting directly or choose an earlier item in Advanced Paste.
+  - `Advanced Paste` · `Paste as Plain Text` · `Clipboard history`
+- **[Convert clipboard content to Markdown or JSON](./paste-structured/SKILL.md)**
+  - Preserve rich links as markup or convert structured data using local actions.
+  - `Advanced Paste` · `Markdown` · `JSON`
+- **[Create files and transcode media with Advanced Paste](./paste-files/SKILL.md)**
+  - Choose output actions by clipboard type and paste into a folder.
+  - `Advanced Paste` · `Paste as file` · `Transcode`
+- **[Configure Advanced Paste providers and custom actions](./paste-custom/SKILL.md)**
+  - Choose a default model, override it per format and preview generated output.
+  - `Advanced Paste` · `Paste with AI` · `Custom format preview`
+
+## Screen
+
+- **[Sample pixels and refine Color Picker history](./color-sample/SKILL.md)**
+  - Freeze a hover-sensitive target, adjust a sample and export related swatches.
+  - `Color Picker` · `Zoom` · `Color history`
+- **[Edit Color Picker formats and clipboard syntax](./color-formats/SKILL.md)**
+  - Choose the default representation and construct reusable channel templates.
+  - `Color Picker` · `HEX` · `RGB` · `HSL` · `CMYK` · `OKLCH`
+- **[Select an OCR language and reposition Text Extractor](./ocr-selection/SKILL.md)**
+  - Match recognition to the visible script and move a capture without resizing it.
+  - `Text Extractor` · `OCR language packs` · `Shift selection`
+- **[Copy Text Extractor tables as tab-separated cells](./ocr-tables/SKILL.md)**
+  - Choose a table or single-line interpretation before completing an OCR capture.
+  - `Text Extractor` · `Table mode` · `Single line`
+- **[Measure bounds and spacing with Screen Ruler](./ruler-modes/SKILL.md)**
+  - Choose a manual rectangle or automatic measurements along one or both axes.
+  - `Screen Ruler` · `Bounds` · `Spacing`
+- **[Calibrate Screen Ruler edge detection](./ruler-edges/SKILL.md)**
+  - Measure through shadows or gradients and choose between a frozen and live sample.
+  - `Screen Ruler` · `Edge detection` · `Pixel tolerance`
+- **[Zoom and annotate with ZoomIt](./zoomit-draw/SKILL.md)**
+  - Move between a frozen zoom, live interaction and drawing with constrained shapes.
+  - `ZoomIt` · `Live Zoom` · `Annotation`
+- **[Capture ZoomIt snips, text and scrolling panoramas](./zoomit-snips/SKILL.md)**
+  - Choose clipboard or file output and add on-device dictation to a region.
+  - `ZoomIt` · `Snip` · `Panorama`
+- **[Record and trim ZoomIt video or GIF captures](./zoomit-record/SKILL.md)**
+  - Select a screen, region or window and configure audio and webcam input.
+  - `ZoomIt` · `Recording` · `Microphone`
+- **[Mirror ZoomIt content to another display](./zoomit-mirror/SKILL.md)**
+  - Send a screen, region or moving window to the audience display with pointer and annotations.
+  - `ZoomIt` · `DemoMirror` · `Track window region`
+- **[Drive ZoomIt DemoType from a text file](./zoomit-demotype/SKILL.md)**
+  - Set playback speed and move between prepared text snippets during live typing.
+  - `ZoomIt` · `DemoType` · `Typing speed`
+- **[Control the ZoomIt break timer](./zoomit-break/SKILL.md)**
+  - Adjust a running countdown, display overtime and minimize without pausing.
+  - `ZoomIt` · `Break timer` · `Countdown`
+
+## Mouse
+
+- **[Locate the pointer with Find My Mouse](./find-mouse/SKILL.md)**
+  - Choose a spotlight trigger and tune shake detection or double-Ctrl activation.
+  - `Mouse utilities` · `Find My Mouse` · `Spotlight`
+- **[Distinguish clicks and drags with Mouse Highlighter](./mouse-highlighter/SKILL.md)**
+  - Assign primary and secondary colors and tune persistent highlights or ripple timing.
+  - `Mouse utilities` · `Mouse Highlighter` · `Ripple`
+- **[Adjust pointer crosshairs and guided movement](./mouse-crosshairs/SKILL.md)**
+  - Mark one or both axes and keep the target clear at the center.
+  - `Mouse utilities` · `Mouse Pointer Crosshairs` · `Gliding cursor`
+- **[Jump to a point or monitor with Mouse Jump](./mouse-jump/SKILL.md)**
+  - Select an exact destination from the preview or center the pointer by keyboard.
+  - `Mouse utilities` · `Mouse Jump` · `Thumbnail size`
+- **[Gate CursorWrap by axis and modifier](./cursor-wrap/SKILL.md)**
+  - Cross opposite desktop edges while preserving ordinary drags and single-screen behavior.
+  - `Mouse utilities` · `CursorWrap` · `Screen edges`
+- **[Latch mouse buttons for long drags](./mouse-lock/SKILL.md)**
+  - Distinguish a stationary hold from an ordinary drag using time and distance thresholds.
+  - `Mouse utilities` · `Mouse Button Lock` · `Drag threshold`
+- **[Hide the pointer during typing or inactivity](./mouse-hide/SKILL.md)**
+  - Combine keyboard and idle triggers and understand what restores the pointer.
+  - `Mouse utilities` · `Auto Hide Cursor` · `Idle delay`
+- **[Pair computers with Mouse Without Borders](./borders-connect/SKILL.md)**
+  - Connect up to four computers and diagnose connection state before changing a key.
+  - `Mouse Without Borders` · `Security key` · `Device layout`
+- **[Arrange Mouse Without Borders crossings and shortcuts](./borders-layout/SKILL.md)**
+  - Match physical positions, gate screen-edge transfers and jump directly to a PC.
+  - `Mouse Without Borders` · `Easy Mouse` · `Matrix`
+- **[Share clipboard items and files between PCs](./borders-clipboard/SKILL.md)**
+  - Distinguish text sharing, single-file transfer and cross-machine drag restrictions.
+  - `Mouse Without Borders` · `Share clipboard` · `Transfer file`
+
+## System
+
+- **[Find PowerToys settings and resolve shortcut conflicts](./settings-shortcuts/SKILL.md)**
+  - Jump to a control, distinguish utility toggles from activation and resolve duplicate bindings.
+  - `General settings` · `Quick Access` · `Shortcut conflicts`
+- **[Match PowerToys permissions to elevated windows](./settings-admin/SKILL.md)**
+  - Diagnose shortcuts or window movement that fail only in administrator apps.
+  - `General settings` · `Administrator mode` · `Elevated apps`
+- **[Back up and restore PowerToys settings](./backup-settings/SKILL.md)**
+  - Select the backup folder, identify the latest configuration and restore a specific snapshot.
+  - `General settings` · `Back up & restore` · `PTB`
+- **[Set Awake duration and display behavior](./awake-modes/SKILL.md)**
+  - Choose a countdown, a fixed deadline or indefinite wakefulness without editing a power plan.
+  - `Awake` · `Keep screen on` · `Expiration`
+- **[Schedule Light Switch for Windows and apps](./light-switch/SKILL.md)**
+  - Set separate theme targets and synchronize changes with daylight or Night Light.
+  - `Light Switch` · `Schedule Mode` · `Night Light`
+- **[Control monitor brightness and inputs with Power Display](./display-controls/SKILL.md)**
+  - Link selected displays, tune wheel increments and recover missing monitor controls.
+  - `Power Display` · `DDC/CI` · `Linked brightness`
+- **[Save and recall Power Display profiles](./display-profiles/SKILL.md)**
+  - Store per-monitor values and choose how they return after startup or theme changes.
+  - `Power Display` · `Profiles` · `Color temperature`
+- **[Apply and revert environment variable profiles](./environment-profiles/SKILL.md)**
+  - Switch related variables together and understand which value overrides a duplicate name.
+  - `Environment Variables` · `Profile variables` · `Applied variables`
+- **[Edit and deduplicate Windows Path entries](./environment-path/SKILL.md)**
+  - Choose a variable scope, recognize equivalent paths and retain lookup order.
+  - `Environment Variables` · `Path` · `Remove duplicates`
+- **[Filter and toggle Hosts File Editor entries](./hosts-editor/SKILL.md)**
+  - Map names to addresses, handle loopback duplicates and retain session backups.
+  - `Hosts File Editor` · `Active entries` · `Hosts backups`
+- **[Inspect and edit REG files with Registry Preview](./registry-preview/SKILL.md)**
+  - Follow keys and values in the tree and distinguish file edits from registry writes.
+  - `Registry Preview` · `REG files` · `Registry Editor`

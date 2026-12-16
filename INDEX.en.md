@@ -3283,6 +3283,88 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 - **[Wait, Wait to Return and nonblocking feedback](./skills/system/macos-shortcuts/en/wait-comment/SKILL.md)** — Choose a timed delay, a return to Shortcuts or a confirmation dialog.
 - **[Find, move and resize windows across displays](./skills/system/macos-shortcuts/en/window-layout/SKILL.md)** — Target the intended window before applying display, position and size controls.
 
+### [Microsoft PowerToys](./skills/system/powertoys/en/INDEX.md)
+
+- **[Pin windows with Always On Top](./skills/system/powertoys/en/always-on-top/SKILL.md)** — Identify pinned windows by border and sound and limit activation by app or game mode.
+- **[Set Awake duration and display behavior](./skills/system/powertoys/en/awake-modes/SKILL.md)** — Choose a countdown, a fixed deadline or indefinite wakefulness without editing a power plan.
+- **[Back up and restore PowerToys settings](./skills/system/powertoys/en/backup-settings/SKILL.md)** — Select the backup folder, identify the latest configuration and restore a specific snapshot.
+- **[Share clipboard items and files between PCs](./skills/system/powertoys/en/borders-clipboard/SKILL.md)** — Distinguish text sharing, single-file transfer and cross-machine drag restrictions.
+- **[Pair computers with Mouse Without Borders](./skills/system/powertoys/en/borders-connect/SKILL.md)** — Connect up to four computers and diagnose connection state before changing a key.
+- **[Arrange Mouse Without Borders crossings and shortcuts](./skills/system/powertoys/en/borders-layout/SKILL.md)** — Match physical positions, gate screen-edge transfers and jump directly to a PC.
+- **[Edit Color Picker formats and clipboard syntax](./skills/system/powertoys/en/color-formats/SKILL.md)** — Choose the default representation and construct reusable channel templates.
+- **[Sample pixels and refine Color Picker history](./skills/system/powertoys/en/color-sample/SKILL.md)** — Freeze a hover-sensitive target, adjust a sample and export related swatches.
+- **[Manage Command Not Found suggestions](./skills/system/powertoys/en/command-not-found/SKILL.md)** — Connect PowerShell 7 feedback to WinGet through PowerToys Settings.
+- **[Choose a live or frozen Crop And Lock view](./skills/system/powertoys/en/crop-lock/SKILL.md)** — Separate a read-only live crop from an interactive crop or a still screenshot.
+- **[Gate CursorWrap by axis and modifier](./skills/system/powertoys/en/cursor-wrap/SKILL.md)** — Cross opposite desktop edges while preserving ordinary drags and single-screen behavior.
+- **[Control monitor brightness and inputs with Power Display](./skills/system/powertoys/en/display-controls/SKILL.md)** — Link selected displays, tune wheel increments and recover missing monitor controls.
+- **[Save and recall Power Display profiles](./skills/system/powertoys/en/display-profiles/SKILL.md)** — Store per-monitor values and choose how they return after startup or theme changes.
+- **[Edit and deduplicate Windows Path entries](./skills/system/powertoys/en/environment-path/SKILL.md)** — Choose a variable scope, recognize equivalent paths and retain lookup order.
+- **[Apply and revert environment variable profiles](./skills/system/powertoys/en/environment-profiles/SKILL.md)** — Switch related variables together and understand which value overrides a duplicate name.
+- **[Choose File Explorer preview and thumbnail handlers](./skills/system/powertoys/en/explorer-handlers/SKILL.md)** — Enable only the file types needed in each Explorer surface and diagnose blank previews.
+- **[Configure Monaco source previews in Explorer](./skills/system/powertoys/en/explorer-monaco/SKILL.md)** — Format compact JSON and XML for reading and keep scope visible in long files.
+- **[Locate file locks with File Locksmith](./skills/system/powertoys/en/file-locksmith/SKILL.md)** — Trace open handles across a folder and rescan after the owning app releases them.
+- **[Locate the pointer with Find My Mouse](./skills/system/powertoys/en/find-mouse/SKILL.md)** — Choose a spotlight trigger and tune shake detection or double-Ctrl activation.
+- **[Move and resize from inside a window](./skills/system/powertoys/en/grab-move/SKILL.md)** — Select the active edge from the drag origin and reserve modifiers for specific apps.
+- **[Filter and toggle Hosts File Editor entries](./skills/system/powertoys/en/hosts-editor/SKILL.md)** — Map names to addresses, handle loopback duplicates and retain session backups.
+- **[Schedule Light Switch for Windows and apps](./skills/system/powertoys/en/light-switch/SKILL.md)** — Set separate theme targets and synchronize changes with daylight or Night Light.
+- **[Adjust pointer crosshairs and guided movement](./skills/system/powertoys/en/mouse-crosshairs/SKILL.md)** — Mark one or both axes and keep the target clear at the center.
+- **[Hide the pointer during typing or inactivity](./skills/system/powertoys/en/mouse-hide/SKILL.md)** — Combine keyboard and idle triggers and understand what restores the pointer.
+- **[Distinguish clicks and drags with Mouse Highlighter](./skills/system/powertoys/en/mouse-highlighter/SKILL.md)** — Assign primary and secondary colors and tune persistent highlights or ripple timing.
+- **[Jump to a point or monitor with Mouse Jump](./skills/system/powertoys/en/mouse-jump/SKILL.md)** — Select an exact destination from the preview or center the pointer by keyboard.
+- **[Latch mouse buttons for long drags](./skills/system/powertoys/en/mouse-lock/SKILL.md)** — Distinguish a stationary hold from an ordinary drag using time and distance thresholds.
+- **[Build New+ templates with dynamic filenames](./skills/system/powertoys/en/newplus-templates/SKILL.md)** — Copy reusable folder trees and expand date, parent-folder and environment variables.
+- **[Select an OCR language and reposition Text Extractor](./skills/system/powertoys/en/ocr-selection/SKILL.md)** — Match recognition to the visible script and move a capture without resizing it.
+- **[Copy Text Extractor tables as tab-separated cells](./skills/system/powertoys/en/ocr-tables/SKILL.md)** — Choose a table or single-line interpretation before completing an OCR capture.
+- **[Arrange the Command Palette Dock across displays](./skills/system/powertoys/en/palette-dock/SKILL.md)** — Pin launchers and live metrics to screen edges with independent monitor layouts.
+- **[Install Command Palette extensions and assign aliases](./skills/system/powertoys/en/palette-extensions/SKILL.md)** — Expose an extension command by search alias or system-wide shortcut.
+- **[Arrange Command Palette Home and the quick access shelf](./skills/system/powertoys/en/palette-home/SKILL.md)** — Balance persistent pins with recent items and control how the search box reopens.
+- **[Parameterize bookmarks and copy Command Palette links](./skills/system/powertoys/en/palette-links/SKILL.md)** — Name a destination, supply values inline and manage recurring link permissions.
+- **[Search and act on Command Palette results](./skills/system/powertoys/en/palette-search/SKILL.md)** — Route a query to a built-in command and choose a result without leaving the keyboard.
+- **[Configure Advanced Paste providers and custom actions](./skills/system/powertoys/en/paste-custom/SKILL.md)** — Choose a default model, override it per format and preview generated output.
+- **[Create files and transcode media with Advanced Paste](./skills/system/powertoys/en/paste-files/SKILL.md)** — Choose output actions by clipboard type and paste into a folder.
+- **[Paste plain text from the clipboard or selection](./skills/system/powertoys/en/paste-plain/SKILL.md)** — Strip rich formatting directly or choose an earlier item in Advanced Paste.
+- **[Convert clipboard content to Markdown or JSON](./skills/system/powertoys/en/paste-structured/SKILL.md)** — Preserve rich links as markup or convert structured data using local actions.
+- **[Navigate and pin a Peek preview](./skills/system/powertoys/en/peek-navigation/SKILL.md)** — Limit navigation to a selection and keep preview geometry stable across files.
+- **[Tune Quick Accent triggers and character sets](./skills/system/powertoys/en/quick-accent/SKILL.md)** — Control the delay before the accent picker opens and narrow its candidates.
+- **[Inspect and edit REG files with Registry Preview](./skills/system/powertoys/en/registry-preview/SKILL.md)** — Follow keys and values in the tree and distinguish file edits from registry writes.
+- **[Send text, open a URI or start an app from a shortcut](./skills/system/powertoys/en/remap-actions/SKILL.md)** — Insert Unicode text, open a registered link or pass launch arguments to a program.
+- **[Limit Keyboard Manager shortcuts to a process](./skills/system/powertoys/en/remap-app/SKILL.md)** — Route a shortcut by foreground executable and distinguish extra modifiers.
+- **[Record two-stage Keyboard Manager chords](./skills/system/powertoys/en/remap-chords/SKILL.md)** — Share a modifier prefix and branch by a second action key.
+- **[Configure tap-only keys in the unified Keyboard Manager editor](./skills/system/powertoys/en/remap-editor/SKILL.md)** — Separate a key’s solo action from its role in combinations and filter saved mappings.
+- **[Remap or swap keys in Keyboard Manager](./skills/system/powertoys/en/remap-keys/SKILL.md)** — Replace a physical key, create a two-way swap and account for embedded shortcuts.
+- **[Control PowerRename numbering and case](./skills/system/powertoys/en/rename-counters/SKILL.md)** — Set counter width, start and increment independently of text capitalization.
+- **[Insert dates and photo metadata in PowerRename](./skills/system/powertoys/en/rename-metadata/SKILL.md)** — Distinguish filesystem creation time from exposure time and camera fields.
+- **[Reorder PowerRename regex capture groups](./skills/system/powertoys/en/rename-regex/SKILL.md)** — Anchor a match, reference numbered groups and keep the extension intact.
+- **[Scope a PowerRename batch and undo changes](./skills/system/powertoys/en/rename-scope/SKILL.md)** — Restrict replacements to selected rows, file stems or extensions before applying them.
+- **[Control Image Resizer output and metadata](./skills/system/powertoys/en/resize-output/SKILL.md)** — Handle mixed orientations, name resized copies and choose what file information survives.
+- **[Define Image Resizer presets and aspect ratios](./skills/system/powertoys/en/resize-presets/SKILL.md)** — Predict dimensions and cropping for Fit, Fill and Stretch.
+- **[Calibrate Screen Ruler edge detection](./skills/system/powertoys/en/ruler-edges/SKILL.md)** — Measure through shadows or gradients and choose between a frozen and live sample.
+- **[Measure bounds and spacing with Screen Ruler](./skills/system/powertoys/en/ruler-modes/SKILL.md)** — Choose a manual rectangle or automatic measurements along one or both axes.
+- **[Calculate and convert units in PowerToys Run](./skills/system/powertoys/en/run-convert/SKILL.md)** — Evaluate expressions, convert dimensions and resolve regional number separators.
+- **[Launch programs, files and VS Code workspaces in Run](./skills/system/powertoys/en/run-files/SKILL.md)** — Separate indexed file search, application arguments and recently opened development locations.
+- **[Tune PowerToys Run plugin scope and ranking](./skills/system/powertoys/en/run-plugins/SKILL.md)** — Keep specialized searches behind prefixes and tune delays for mixed results.
+- **[Target windows, system settings and shell commands in Run](./skills/system/powertoys/en/run-system/SKILL.md)** — Choose direct prefixes for live processes, registry keys, services and terminal profiles.
+- **[Generate identifiers and format dates in Run](./skills/system/powertoys/en/run-values/SKILL.md)** — Choose random or name-based UUIDs, transform text and query a specific timestamp.
+- **[Match PowerToys permissions to elevated windows](./skills/system/powertoys/en/settings-admin/SKILL.md)** — Diagnose shortcuts or window movement that fail only in administrator apps.
+- **[Find PowerToys settings and resolve shortcut conflicts](./skills/system/powertoys/en/settings-shortcuts/SKILL.md)** — Jump to a control, distinguish utility toggles from activation and resolve duplicate bindings.
+- **[Search and pin app shortcuts in Shortcut Guide](./skills/system/powertoys/en/shortcut-guide/SKILL.md)** — Filter by foreground app and choose what holding the Windows key reveals.
+- **[Cycle same-app windows with Window Hopper](./skills/system/powertoys/en/window-hopper/SKILL.md)** — Preview, reverse or cancel a switch within the foreground application.
+- **[Capture and relaunch a Workspaces layout](./skills/system/powertoys/en/workspaces-capture/SKILL.md)** — Save an arrangement of app windows and follow each window through launch and positioning.
+- **[Control Workspaces launch arguments and window reuse](./skills/system/powertoys/en/workspaces-launch/SKILL.md)** — Pass per-app options and preserve them while revising a layout.
+- **[Position overlapping FancyZones canvas regions](./skills/system/powertoys/en/zones-canvas/SKILL.md)** — Place independent rectangles and fine-tune their edges in pixels.
+- **[Assign FancyZones layouts to displays and desktops](./skills/system/powertoys/en/zones-displays/SKILL.md)** — Set a layout per work area and switch custom layouts while dragging.
+- **[Snap and span zones with the mouse](./skills/system/powertoys/en/zones-drag/SKILL.md)** — Control when drop targets appear and how several zones become one window footprint.
+- **[Split and merge a FancyZones grid](./skills/system/powertoys/en/zones-grid/SKILL.md)** — Build proportional rows and columns with draggable dividers and keyboard controls.
+- **[Navigate FancyZones with Windows snap keys](./skills/system/powertoys/en/zones-keys/SKILL.md)** — Choose numeric or spatial movement, expand a window and cycle a stack.
+- **[Restore FancyZones placement and exclude apps](./skills/system/powertoys/en/zones-restore/SKILL.md)** — Resolve competing placement rules and isolate windows that resist snapping.
+- **[Rotate open windows across monitors with FancyZones](./skills/system/powertoys/en/zones-rotate/SKILL.md)** — Preview moving groups of windows one screen over and distinguish single-window movement.
+- **[Control the ZoomIt break timer](./skills/system/powertoys/en/zoomit-break/SKILL.md)** — Adjust a running countdown, display overtime and minimize without pausing.
+- **[Drive ZoomIt DemoType from a text file](./skills/system/powertoys/en/zoomit-demotype/SKILL.md)** — Set playback speed and move between prepared text snippets during live typing.
+- **[Zoom and annotate with ZoomIt](./skills/system/powertoys/en/zoomit-draw/SKILL.md)** — Move between a frozen zoom, live interaction and drawing with constrained shapes.
+- **[Mirror ZoomIt content to another display](./skills/system/powertoys/en/zoomit-mirror/SKILL.md)** — Send a screen, region or moving window to the audience display with pointer and annotations.
+- **[Record and trim ZoomIt video or GIF captures](./skills/system/powertoys/en/zoomit-record/SKILL.md)** — Select a screen, region or window and configure audio and webcam input.
+- **[Capture ZoomIt snips, text and scrolling panoramas](./skills/system/powertoys/en/zoomit-snips/SKILL.md)** — Choose clipboard or file output and add on-device dictation to a region.
+
 ### [Raycast](./skills/system/raycast/en/INDEX.md)
 
 - **[Read the Action Panel and run secondary actions](./skills/system/raycast/en/action-panel/SKILL.md)** — Check what Return will do to the selected result before using a shortcut.

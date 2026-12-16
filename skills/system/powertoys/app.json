@@ -1,0 +1,171 @@
+{
+  "id": "powertoys",
+  "name": "Microsoft PowerToys",
+  "shortName": "PowerToys",
+  "category": "system",
+  "aliases": [
+    "PowerToys",
+    "Microsoft PowerToys",
+    "Power Toys",
+    "Windows PowerToys",
+    "FancyZones",
+    "PowerRename",
+    "PowerToys Run",
+    "Command Palette",
+    "Windows 实用工具",
+    "命令面板"
+  ],
+  "description": {
+    "en": "Arrange windows, launch commands, remap keys and process files or clipboard content with Microsoft’s Windows utilities.",
+    "zh-CN": "使用微软的 Windows 实用工具管理窗口、启动命令、重映射按键、批量处理文件和转换剪贴板内容。"
+  },
+  "website": "https://learn.microsoft.com/windows/powertoys/",
+  "os": [
+    "windows"
+  ],
+  "brandColor": "#2879D9",
+  "sections": [
+    {
+      "id": "windows",
+      "title": {
+        "en": "Windows",
+        "zh-CN": "窗口布局"
+      },
+      "skills": [
+        "zones-grid",
+        "zones-canvas",
+        "zones-drag",
+        "zones-keys",
+        "zones-displays",
+        "zones-rotate",
+        "zones-restore",
+        "workspaces-capture",
+        "workspaces-launch",
+        "always-on-top",
+        "crop-lock",
+        "grab-move",
+        "window-hopper"
+      ]
+    },
+    {
+      "id": "launch",
+      "title": {
+        "en": "Launch",
+        "zh-CN": "搜索启动"
+      },
+      "skills": [
+        "palette-search",
+        "palette-home",
+        "palette-extensions",
+        "palette-links",
+        "palette-dock",
+        "run-plugins",
+        "run-files",
+        "run-convert",
+        "run-system",
+        "run-values",
+        "command-not-found"
+      ]
+    },
+    {
+      "id": "files",
+      "title": {
+        "en": "Files",
+        "zh-CN": "文件处理"
+      },
+      "skills": [
+        "rename-scope",
+        "rename-regex",
+        "rename-counters",
+        "rename-metadata",
+        "resize-presets",
+        "resize-output",
+        "peek-navigation",
+        "explorer-handlers",
+        "explorer-monaco",
+        "newplus-templates",
+        "file-locksmith"
+      ]
+    },
+    {
+      "id": "input",
+      "title": {
+        "en": "Input",
+        "zh-CN": "输入粘贴"
+      },
+      "skills": [
+        "remap-editor",
+        "remap-keys",
+        "remap-app",
+        "remap-chords",
+        "remap-actions",
+        "quick-accent",
+        "shortcut-guide",
+        "paste-plain",
+        "paste-structured",
+        "paste-files",
+        "paste-custom"
+      ]
+    },
+    {
+      "id": "screen",
+      "title": {
+        "en": "Screen",
+        "zh-CN": "屏幕工具"
+      },
+      "skills": [
+        "color-sample",
+        "color-formats",
+        "ocr-selection",
+        "ocr-tables",
+        "ruler-modes",
+        "ruler-edges",
+        "zoomit-draw",
+        "zoomit-snips",
+        "zoomit-record",
+        "zoomit-mirror",
+        "zoomit-demotype",
+        "zoomit-break"
+      ]
+    },
+    {
+      "id": "mouse",
+      "title": {
+        "en": "Mouse",
+        "zh-CN": "鼠标协作"
+      },
+      "skills": [
+        "find-mouse",
+        "mouse-highlighter",
+        "mouse-crosshairs",
+        "mouse-jump",
+        "cursor-wrap",
+        "mouse-lock",
+        "mouse-hide",
+        "borders-connect",
+        "borders-layout",
+        "borders-clipboard"
+      ]
+    },
+    {
+      "id": "system",
+      "title": {
+        "en": "System",
+        "zh-CN": "系统设置"
+      },
+      "skills": [
+        "settings-shortcuts",
+        "settings-admin",
+        "backup-settings",
+        "awake-modes",
+        "light-switch",
+        "display-controls",
+        "display-profiles",
+        "environment-profiles",
+        "environment-path",
+        "hosts-editor",
+        "registry-preview"
+      ]
+    }
+  ]
+}
