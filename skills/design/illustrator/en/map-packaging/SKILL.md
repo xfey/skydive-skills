@@ -1,14 +1,14 @@
 ---
 name: illustrator-map-packaging
-title: "Map grouped label artwork onto a 3D carton"
-description: "Extrude a front panel, add one graphic to Materials and position it on the correct face."
+title: "3D and Materials: graphic mapping and surface placement"
+description: "The Graphics section stores artwork as symbols and maps single or multiple graphics onto 3D surfaces."
 app: illustrator
 app_name: "Adobe Illustrator"
 app_version: "2025+"
 category: design
 lang: en
 os: [macos, windows]
-tags: [3D and Materials, map artwork, packaging, graphics]
+tags: [3D and Materials, map artwork, surfaces, graphics]
 sources:
   - title: "3D and Materials panel options"
     url: "https://helpx.adobe.com/illustrator/desktop/special-effects-styles/create-3d-graphics/3d-materials-panel-options.html"
@@ -18,17 +18,17 @@ sources:
     url: "https://helpx.adobe.com/illustrator/desktop/special-effects-styles/create-3d-graphics/add-artwork-to-the-3d-panel.html"
 ---
 
-# Map grouped label artwork onto a 3D carton
+# 3D and Materials: graphic mapping and surface placement
 
-Use a label with a distinct top edge so a reversed or sideways placement is easy to spot.
+A graphic has its own placement on the surface. Rotating the 3D object changes the view of every mapped graphic together.
 
-1. Select a **120 × 160 pt** carton front. In `Window > 3D and Materials` choose **Object > Extrude**, set **Depth 60 pt** and rotate to show the front and one side.
-2. Group the flat label components with **Cmd+G** (Windows **Ctrl+G**). With the label selected, open the **Materials** tab.
+1. **Expose a surface.** Select a 3D object or use `Window > 3D and Materials` > **Object > Extrude** on a filled path. Rotate the object until the target face is visible.
+2. **Add artwork.** Select the flat artwork. In **Materials** click **Add Materials and Graphics > Add as Single Graphic**. Alternatively, **Option**-drag (Windows **Alt**-drag) several objects into the panel as one graphic.
 
-![Prepare the carton and graphic · Extruded front panel · One graphic for all label parts](./assets/setup.svg)
+![3D surface and graphic source · Extruded path · Add as Single Graphic](./assets/setup.svg)
 
-3. Click **Add Materials and Graphics > Add as Single Graphic** so the emblem and text move together. The new graphic is stored in this document.
-4. Reselect the 3D carton. Under **Materials > Graphics** click the label thumbnail. Drag its blue widget to the middle of the front face.
-5. Scale with the graphic handles until both side margins match. Rotate the box slightly to spot any wrap onto the side. Select a second graphic for a separate side label.
+3. **Separate graphics.** **Add as Multiple Graphics** gives each object its own thumbnail for independent placement. The document stores graphics as symbols in `Window > Symbols`.
+4. **Map.** Reselect the 3D object. Under **Materials > Graphics** click a thumbnail. Drag the blue widget to slide the graphic across the surface and use the handles to resize it.
+5. **Control wrapping.** Rotate the object to see whether the graphic crosses an edge. Reduce its size to keep it on one face or apply another thumbnail to position a second graphic independently.
 
-![Position the mapped artwork · Blue controls move the label · Keep the label inside one face](./assets/result.svg)
+![Graphic mapping controls · Drag the blue widget · Scale to fit one face](./assets/result.svg)

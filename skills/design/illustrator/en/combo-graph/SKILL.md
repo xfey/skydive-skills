@@ -1,7 +1,7 @@
 ---
 name: illustrator-combo-graph
-title: "Combine actuals and targets in a live graph"
-description: "Use the legend to change one data series to a line and preserve the editable graph data."
+title: "Graph tools: data layout and mixed series types"
+description: "Graph Data defines categories and legends, and Group Selection lets one series use a different graph type."
 app: illustrator
 app_name: "Adobe Illustrator"
 app_version: "2025+"
@@ -22,17 +22,17 @@ sources:
     url: "https://helpx.adobe.com/illustrator/desktop/automate-visualize-data/visualize-data/add-graph-data.html"
 ---
 
-# Combine actuals and targets in a live graph
+# Graph tools: data layout and mixed series types
 
-Plot monthly sales as columns and a target in the same units as a line. Both series can use one value axis.
+Column and line series can share a value axis. Keep the graph grouped to retain its data table.
 
-1. Drag with **Column Graph (J)**. In **Graph Data** leave the top-left cell empty. Enter **Actual** and **Target** across the first row and **Jan**, **Feb**, **Mar** down the first column.
-2. Enter the three value pairs **30 / 40**, **45 / 40**, **35 / 40** and click **Apply**. Each month should show a pair of columns.
+1. **Create the table.** Drag with **Column Graph (J)**. In **Graph Data**, leave the upper-left cell empty. Put series names across the first row and category labels down the first column.
+2. **Populate series.** Enter one row per category, one number per series. Enclose numeric labels in double quotes to keep them as text. Click **Apply**.
 
-![Read the first row as a legend · Two series over three months · Select only the target series](./assets/setup.svg)
+![Legend keys and series selection · Two series, three categories · Select series B via its legend key](./assets/setup.svg)
 
-3. Hold **Direct Selection (A)** to find **Group Selection**. Click the Target legend swatch once, then again to select its entire series.
-4. Choose `Object > Graph > Type` and select **Line**. Color that series orange. Use the same legend selection technique to fill the actual columns teal.
-5. Leave the graph grouped. Select it with **V**, choose `Object > Graph > Data`, change March to **50** and click **Apply**. The final column now crosses the target.
+3. **Select one series.** Hold **Direct Selection (A)** and choose **Group Selection**. Click a legend swatch once to select the key and again to include all columns in that series.
+4. **Change type.** Choose `Object > Graph > Type` and select **Line**. Keep a shared axis for comparable values. Stacked series must share an axis for their heights to add up.
+5. **Refresh.** Select the whole graph with **V** and choose `Object > Graph > Data`. Edit a value and click **Apply**. Ungrouping converts the graph to ordinary artwork and removes data editing.
 
-![One value axis for both series · Target holds at 40 · March rises from 35 to 50](./assets/result.svg)
+![Column and line on a shared axis · Series B as a line at 40 · Series A · third value 35 → 50](./assets/result.svg)

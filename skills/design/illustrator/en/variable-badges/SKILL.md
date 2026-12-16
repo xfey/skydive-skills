@@ -1,7 +1,7 @@
 ---
 name: illustrator-variable-badges
-title: "Generate event badges from CSV data sets"
-description: "Bind text and linked portraits to Variables and export one numbered file for each row with Actions."
+title: "Variables panel: CSV field binding and data set batch export"
+description: "Variables maps CSV columns to dynamic objects, and Actions exports each data set with a distinct filename."
 app: illustrator
 app_name: "Adobe Illustrator"
 app_version: "2025+"
@@ -22,17 +22,17 @@ sources:
     url: "https://helpx.adobe.com/illustrator/desktop/automate-visualize-data/automate-actions/batch-options.html"
 ---
 
-# Generate event badges from CSV data sets
+# Variables panel: CSV field binding and data set batch export
 
-One badge template can serve every attendee. Keep the name editable and the sample portrait linked.
+Each field defines a variable and each data row supplies a data set. Bind objects once and switch rows without duplicating artboards.
 
-1. Prepare a UTF-8 CSV with header `Name,@Photo` and one row per person, such as `Lin,/Users/me/lin.jpg` (Windows `Lin,C:\Photos\lin.jpg`). Use absolute paths. Only the header takes **@**.
-2. Open `Window > Variables` and click **Import**. Choose the CSV. With **Selection (V)** select the whole name object, select **Name** in the panel and click **Make Object Dynamic**.
+1. **Define CSV fields.** Use headers without spaces, such as `Text,@Image`. Plain names denote text, `@` linked files, `%` graph data and `#` visibility (true/false). Prefix only the header. Use absolute image paths such as `/Users/me/a.png` or `C:\Images\a.png`.
+2. **Import and bind.** Click **Import** in `Window > Variables` and select the CSV. With **V**, select the entire text object, choose its variable and click **Make Object Dynamic**. Repeat for a linked image.
 
-![Bind two columns to the badge · Name and linked image fields · Text and portrait placeholders](./assets/setup.svg)
+![Variables · CSV field types · Text and linked file columns · Bind each object once](./assets/setup.svg)
 
-3. Select the linked portrait and bind it to **Photo** the same way. Step through **Data Set** entries to check the longest name and portrait framing.
-4. In `Window > Actions` create a new action and click **Record**. Use `File > Export > Export As` to export a PNG with **Use Artboards** enabled. Stop recording.
-5. From the **Actions** menu choose **Batch**. Select that action, set **Source > Data Sets**, enable **Override Action “Export” Commands**, choose the folder and select **File + Number** for unique outputs.
+3. **Preview rows.** Switch **Data Set** entries to inspect text overflow and image bounds. For a visibility field use **Make Visibility Dynamic** on the target object.
+4. **Record the export.** In `Window > Actions` create a new action and click **Record**. Use `File > Export > Export As` to set the format and artboard range. Stop recording after export.
+5. **Run all rows.** Choose **Batch** from the Actions menu, select the action and set **Source > Data Sets**. Enable **Override Action “Export” Commands** and choose a folder. **File + Number** appends three digits to the document name. **Data Set Name** requires unique names to avoid collisions.
 
-![Batch by data set · Preview a different attendee · One numbered PNG per row](./assets/result.svg)
+![Batch · Data Sets · Preview the second row · File + Number](./assets/result.svg)

@@ -1,7 +1,7 @@
 ---
 name: illustrator-brick-pattern
-title: "Build a half-brick repeat for wrapping paper"
-description: "Set a fixed repeat, control edge overlap and resize the pattern independently of the package."
+title: "Pattern Options: brick offsets, overlap and independent scaling"
+description: "Pattern Options define the repeat interval and stacking order, while Scale can resize only the pattern fill."
 app: illustrator
 app_name: "Adobe Illustrator"
 app_version: "2025+"
@@ -18,17 +18,17 @@ sources:
     url: "https://helpx.adobe.com/illustrator/desktop/manage-objects/reshape-transform-objects/scale-objects.html"
 ---
 
-# Build a half-brick repeat for wrapping paper
+# Pattern Options: brick offsets, overlap and independent scaling
 
-Offset alternate rows by half a tile to break up rigid columns in a leaf print.
+Tile width and height set the repeat period. Artwork may extend beyond the tile and overlap adjacent copies.
 
-1. Select one leaf sprig and choose `Object > Pattern > Make`. In **Pattern Options** clear **Size Tile to Art** so editing the sprig leaves the repeat interval fixed.
-2. Set **Tile Type > Brick by Row**, **Brick Offset 1/2**, **Width 120 px**, **Height 80 px**. The next row shifts horizontally by **60 px**.
+1. **Set boundaries.** Select the source and choose `Object > Pattern > Make`. In **Pattern Options**, disable **Size Tile to Art** to enter **Width** and **Height** independently of the artwork.
+2. **Choose Tile Type.** **Brick by Row** shifts successive rows by width × **Brick Offset**. At 120 × 80 px, 1/2 shifts by 60 px. **Brick by Column** uses height instead, giving 40 px vertically.
 
-![A fixed 120 × 80 px repeat · Tile boundary and motif · Alternate rows shift by 60 px](./assets/setup.svg)
+![Brick by Row at 1/2 offset · Tile bounds · 120 × 80 px · Alternate rows shift by 60 px](./assets/setup.svg)
 
-3. Preview **5 × 5** copies. Move a tip across the tile boundary and adjust **Overlap** to bring the desired leaf forward. The preview generates its opposite-edge copy.
-4. Click **Done** and apply the swatch to the package outline. Double-click the swatch to change all linked fills or use **Save a Copy** for a variation.
-5. Choose `Object > Transform > Scale`. Clear **Transform Objects**, enable **Transform Patterns** and set **Uniform 70%**. The repeat becomes **84 × 56 px**.
+3. **Resolve overlaps.** Move artwork across a tile edge. **Overlap** chooses which side paints in front. **Copies** changes the preview area only.
+4. **Edit the swatch.** Click **Done** and apply the swatch to a fill. Double-click the swatch to update all uses. Choose **Save a Copy** to keep a separate variation.
+5. **Scale the fill.** Double-click **Scale (S)** or choose `Object > Transform > Scale`. Clear **Transform Objects** and enable **Transform Patterns**. At 70%, the repeat becomes **84 × 56 px** with the outline unchanged.
 
-![Scale only the printed pattern · 100% · 120 × 80 px · 70% · 84 × 56 px](./assets/result.svg)
+![Transform Patterns only · 100% · 120 × 80 px · 70% · 84 × 56 px](./assets/result.svg)

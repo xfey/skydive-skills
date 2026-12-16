@@ -1,14 +1,14 @@
 ---
 name: illustrator-brand-recolor
-title: "Explore brand palettes and link approved colors"
-description: "Rotate linked hues, sample a reference palette and turn final colors into reusable global swatches."
+title: "Recolor Artwork: linked harmonies and global swatches"
+description: "Recolor Artwork remaps selected colors on the wheel, while global process swatches synchronize later edits across objects."
 app: illustrator
 app_name: "Adobe Illustrator"
 app_version: "2025+"
 category: design
 lang: en
 os: [macos, windows]
-tags: [Recolor Artwork, global swatches, harmony, brand]
+tags: [Recolor Artwork, global swatches, harmony colors, Color Theme Picker]
 sources:
   - title: "Recolor artwork"
     url: "https://helpx.adobe.com/illustrator/desktop/manage-colors/modify-colors/recolor-artwork.html"
@@ -20,17 +20,17 @@ sources:
     url: "https://helpx.adobe.com/illustrator/desktop/paint-and-fill/learn-painting-basics/select-objects-with-same-fill-and-stroke.html"
 ---
 
-# Explore brand palettes and link approved colors
+# Recolor Artwork: linked harmonies and global swatches
 
-Keep the original lockup beside the color study. Recoloring previews a palette while global swatches control future revisions.
+The wheel operates on a selection. A global swatch updates every fill or stroke assigned to it in the document.
 
-1. Select the duplicate artwork and choose `Edit > Edit Colors > Recolor Artwork`. With the chain linked on the color wheel, drag one stop around the rim to preserve hue intervals.
-2. Unlink to adjust just the accent. Drag inward to lower its saturation. For a photo-based alternative, choose **Color Theme Picker** and drag across a small reference area.
+1. **Open the wheel.** Select artwork with **V** and choose `Edit > Edit Colors > Recolor Artwork`. Drag a handle around the wheel to change hue. In hue/saturation view, drag inward to desaturate.
+2. **Link harmony colors.** Enable the chain icon to preserve hue intervals during rotation. Unlink to move one color independently. **Color Theme Picker** samples a palette by clicking or dragging over reference artwork.
 
 ![Keep the angular spacing of three hues · Original harmony · Rotate the linked stops](./assets/setup.svg)
 
-3. Commit the palette by clicking outside the dialog. Select a primary-color shape and click **New Swatch** in `Window > Swatches`.
-4. Set **Color Type > Process Color**, enable **Global** and name it **Brand**. Select matching artwork with `Select > Same > Fill Color` and explicitly apply that swatch.
-5. Double-click **Brand** and adjust it with **Preview** enabled. If a stroke stays unchanged, select it and assign the same swatch.
+3. **Create a swatch.** Click outside the dialog to apply the colors. Select a recolored object, activate its fill and choose `Window > Swatches` > **New Swatch**. Set **Color Type** to **Process Color** and enable **Global**.
+4. **Assign explicitly.** Use `Select > Same > Fill Color` and click the swatch. Repeat with **Stroke Color** and the stroke active. Matching color values alone do not create a link.
+5. **Update.** Double-click the global swatch and enable **Preview**. Objects using a tint retain their tint percentages when the base color changes.
 
 ![One swatch controls multiple objects · Assign the global color · Edit once to update all fills](./assets/result.svg)

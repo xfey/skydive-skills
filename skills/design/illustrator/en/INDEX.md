@@ -2,105 +2,108 @@
 
 Vector illustration and brand design with editable paths, typography, patterns, color separations and production exports.
 
-- **[Stack two borders and a live shadow on one badge](./appearance-depth/SKILL.md)**
-  - Order fills and strokes in Appearance, then target Transform copies to the shadow fill alone.
-  - `Appearance` · `Transform` · `multiple strokes` · `graphic styles`
-- **[Stretch a vine brush while protecting its tips](./art-brush/SKILL.md)**
-  - Constrain stretching to the stem and recolor a black brush drawing through its stroke.
-  - `Art Brush` · `stretch guides` · `Tints` · `botanical`
-- **[Space a tapered ribbon along a curved blend spine](./blend-spine/SKILL.md)**
-  - Interpolate size and color across ten bars, then control their orientation and direction on a curve.
-  - `Blend` · `Replace Spine` · `Specified Steps` · `orientation`
-- **[Explore brand palettes and link approved colors](./brand-recolor/SKILL.md)**
-  - Rotate linked hues, sample a reference palette and turn final colors into reusable global swatches.
-  - `Recolor Artwork` · `global swatches` · `harmony` · `brand`
-- **[Build a half-brick repeat for wrapping paper](./brick-pattern/SKILL.md)**
-  - Set a fixed repeat, control edge overlap and resize the pattern independently of the package.
+- **[Align panel: key objects and exact spacing between objects](./align-key-object/SKILL.md)**
+  - The Align panel fixes a reference object and distributes neighbors by edge gaps or center distances.
+  - `Align` · `key object` · `Distribute Spacing` · `artboard`
+- **[Appearance panel: stacked strokes and per-fill Transform effects](./appearance-depth/SKILL.md)**
+  - Appearance controls paint order, visible stroke widths and which fill receives a live Transform effect.
+  - `Appearance` · `Transform` · `multiple strokes` · `multiple fills` · `Graphic Styles`
+- **[Art Brush: stretch guides, direction and colorization](./art-brush/SKILL.md)**
+  - Art Brush scaling options control how one drawing fits a path and which regions retain their proportions.
+  - `Art Brush` · `stretch guides` · `Tints` · `colorization`
+- **[Blend: step spacing, spine replacement and orientation](./blend-spine/SKILL.md)**
+  - Blend Options control interpolation density and orientation, while Replace Spine redirects the transition along another path.
+  - `Blend` · `Replace Spine` · `Specified Steps` · `Align to Path`
+- **[Recolor Artwork: linked harmonies and global swatches](./brand-recolor/SKILL.md)**
+  - Recolor Artwork remaps selected colors on the wheel, while global process swatches synchronize later edits across objects.
+  - `Recolor Artwork` · `global swatches` · `harmony colors` · `Color Theme Picker`
+- **[Pattern Options: brick offsets, overlap and independent scaling](./brick-pattern/SKILL.md)**
+  - Pattern Options define the repeat interval and stacking order, while Scale can resize only the pattern fill.
   - `Pattern Options` · `Brick by Row` · `seamless` · `swatches`
-- **[Set upright type on both arcs of a seal](./circular-type/SKILL.md)**
-  - Use two concentric type paths, center brackets and baseline offsets to balance a circular lockup.
-  - `Type on a Path` · `badge` · `baseline` · `typography`
-- **[Combine actuals and targets in a live graph](./combo-graph/SKILL.md)**
-  - Use the legend to change one data series to a line and preserve the editable graph data.
+- **[Type on a Path: brackets, flipping and baseline alignment](./circular-type/SKILL.md)**
+  - Type on a Path uses start, end and center brackets to control text flow and reading direction on open or closed paths.
+  - `Type on a Path` · `brackets` · `baseline shift` · `alignment`
+- **[Graph tools: data layout and mixed series types](./combo-graph/SKILL.md)**
+  - Graph Data defines categories and legends, and Group Selection lets one series use a different graph type.
   - `Column Graph` · `Line Graph` · `Group Selection` · `data`
-- **[Build a cloud logo with a movable cutout](./compound-logo/SKILL.md)**
-  - Merge overlapping lobes with Shape Builder and keep the negative space editable in Pathfinder.
-  - `Shape Builder` · `Pathfinder` · `compound shape` · `logo`
-- **[Annotate a product drawing with dimensions](./dimension-sheet/SKILL.md)**
-  - Distinguish aligned and projected lengths, then dimension a corner and a circular hole at scale.
-  - `Dimension` · `scale` · `diameter` · `technical drawing`
-- **[Build a family of color variants with Dynamic Symbols](./dynamic-symbols/SKILL.md)**
-  - Override colors on individual instances while sharing geometry across an icon family.
-  - `Dynamic Symbols` · `instances` · `overrides` · `icons`
-- **[Bend editable lettering into a pennant](./envelope-lettering/SKILL.md)**
-  - Use a top object as an envelope, switch between content and contour edits and add a mesh when needed.
-  - `Envelope Distort` · `warp` · `lettering` · `mesh`
-- **[Shape a flowing color field with Freeform Gradient](./freeform-gradient/SKILL.md)**
-  - Combine independent points with a curved line of stops and tune the spread of each color pool.
+- **[Shape Builder and Pathfinder: region edits and live compound shapes](./compound-logo/SKILL.md)**
+  - Shape Builder merges or erases selected regions, while Pathfinder shape modes can preserve the original paths for later edits.
+  - `Shape Builder` · `Pathfinder` · `compound shape` · `Minus Front`
+- **[Dimension tool: scale, projections, angles and radii](./dimension-sheet/SKILL.md)**
+  - The Dimension tool uses drag direction to switch between aligned and projected lengths, interior and exterior angles, or radius and diameter.
+  - `Dimension` · `scale` · `diameter` · `Angular Dimension` · `technical drawing`
+- **[Dynamic Symbols: instance overrides and shared geometry](./dynamic-symbols/SKILL.md)**
+  - Dynamic Symbols allow local fill and stroke changes while keeping instance geometry linked to one definition.
+  - `Dynamic Symbols` · `instances` · `overrides` · `symbol definition`
+- **[Envelope Distort: top objects, contents and mesh editing](./envelope-lettering/SKILL.md)**
+  - Envelope Distort separates the original artwork from its deformation so you can change text, contour and internal mesh independently.
+  - `Envelope Distort` · `Make with Top Object` · `warp` · `mesh`
+- **[Freeform Gradient: point spread and connected color stops](./freeform-gradient/SKILL.md)**
+  - Freeform Gradient combines independent color points and curved lines of stops within a single fill.
   - `Freeform Gradient` · `Points` · `Lines` · `Spread`
-- **[Model a glossy bead with Gradient Mesh](./gradient-mesh/SKILL.md)**
-  - Shape a highlight with mesh handles and keep reflected light separate from the core shadow.
+- **[Gradient Mesh: point placement, handles and highlight width](./gradient-mesh/SKILL.md)**
+  - Gradient Mesh distributes color through editable points and patches, with direction handles controlling the shape of transitions.
   - `Gradient Mesh` · `mesh points` · `shading` · `highlights`
-- **[Export an icon family as SVG and scaled PNGs](./icon-export/SKILL.md)**
-  - Collect grouped icons separately, preserve intended padding and export named 1×, 2× and vector files.
-  - `Asset Export` · `SVG` · `PNG` · `Export for Screens` · `pixel preview`
-- **[Light and render an inflated 3D icon](./inflated-icon/SKILL.md)**
-  - Compare Inflate and Extrude on a flat emblem, then balance highlights, ambient light and ray tracing.
+- **[Asset Export and Export for Screens: bounds, scales and SVG precision](./icon-export/SKILL.md)**
+  - Asset Export tracks selected objects, while Export for Screens preserves artboard bounds for multi-scale PNG and SVG output.
+  - `Asset Export` · `SVG` · `PNG` · `Export for Screens` · `Pixel Preview`
+- **[3D and Materials: Extrude, Inflate, lighting and ray tracing](./inflated-icon/SKILL.md)**
+  - 3D and Materials controls depth, surface curvature, light direction and render quality on editable paths.
   - `3D and Materials` · `Inflate` · `Extrude` · `lighting` · `ray tracing`
-- **[Weave two rings into an editable monogram](./intertwine-rings/SKILL.md)**
-  - Reverse one crossing locally, then refine the weave without cutting the ring paths.
-  - `Intertwine` · `logo` · `overlap` · `stacking order`
-- **[Project three isometric faces with scale, shear and rotate](./isometric-ssr/SKILL.md)**
-  - Project flat artwork onto a 30° isometric grid with exact scale and signed angles for each face.
-  - `isometric` · `SSR` · `Scale` · `Shear` · `Rotate`
-- **[Color open linework without leaking across gaps](./live-paint-gaps/SKILL.md)**
-  - Detect tiny gaps, isolate paintable faces and convert temporary gap closures into real paths.
-  - `Live Paint` · `Gap Options` · `faces` · `illustration`
-- **[Map grouped label artwork onto a 3D carton](./map-packaging/SKILL.md)**
-  - Extrude a front panel, add one graphic to Materials and position it on the correct face.
-  - `3D and Materials` · `map artwork` · `packaging` · `graphics`
-- **[Clip a photo to a circle and fade one edge](./mask-fade/SKILL.md)**
-  - Nest a hard vector crop inside a grayscale opacity mask and reposition each independently.
+- **[Intertwine: local stacking order and overlap selection](./intertwine-rings/SKILL.md)**
+  - Intertwine reverses stacking at selected crossings while preserving continuous paths and the order elsewhere.
+  - `Intertwine` · `overlap` · `stacking order`
+- **[Isometric projection: Scale, Shear and Rotate angles by plane](./isometric-ssr/SKILL.md)**
+  - Scale, Shear and Rotate (SSR) project flat paths onto three isometric planes using one vertical scale and signed angle pairs.
+  - `isometric projection` · `SSR` · `Scale` · `Shear` · `Rotate`
+- **[Live Paint: gap detection, face fills and path closure](./live-paint-gaps/SKILL.md)**
+  - Live Paint Gap Options control where paint stops and when to turn virtual closures into actual paths.
+  - `Live Paint` · `Gap Options` · `Live Paint Bucket` · `faces`
+- **[3D and Materials: graphic mapping and surface placement](./map-packaging/SKILL.md)**
+  - The Graphics section stores artwork as symbols and maps single or multiple graphics onto 3D surfaces.
+  - `3D and Materials` · `map artwork` · `surfaces` · `graphics`
+- **[Clipping masks and opacity masks: boundaries, luminance and links](./mask-fade/SKILL.md)**
+  - Clipping masks constrain the visible outline, while opacity masks use grayscale values to vary transparency within it.
   - `clipping mask` · `opacity mask` · `Transparency` · `gradient`
-- **[Wrap a Pattern Brush around frame corners](./pattern-brush/SKILL.md)**
-  - Define side and corner artwork, then distribute complete repeats along a frame.
-  - `Pattern Brush` · `corner tiles` · `border` · `spacing`
-- **[Export a full-bleed business card as PDF/X-4](./pdfx-bleed/SKILL.md)**
-  - Separate trim from bleed, set mark offsets and preserve a printer-approved PDF/X output intent.
+- **[Pattern Brush: tile roles, corner generation and fit modes](./pattern-brush/SKILL.md)**
+  - Pattern Brush repeats side tiles along a path and uses separate tiles for corners and open ends.
+  - `Pattern Brush` · `corner tiles` · `side tiles` · `spacing`
+- **[PDF/X-4 output: trim, bleed, mark offsets and output intent](./pdfx-bleed/SKILL.md)**
+  - PDF/X-4 preserves live transparency while the artboard, bleed and output profile define print boundaries and color conditions.
   - `PDF/X-4` · `bleed` · `trim marks` · `output intent` · `prepress`
-- **[Draw a leaf with smooth shoulders and pointed tips](./pen-curvature/SKILL.md)**
-  - Control Bézier tangents at the widest points and split handles where two curves meet at a tip.
+- **[Pen and Curvature tools: Bézier tangents and split handles](./pen-curvature/SKILL.md)**
+  - Pen sets explicit Bézier handles, while Curvature builds smooth segments from points and switches joins between smooth and corner.
   - `Pen` · `Curvature` · `Bézier` · `anchors` · `handles`
-- **[Put matching signs on two perspective planes](./perspective-signage/SKILL.md)**
-  - Transfer flat graphics onto left and right grid planes and move them without losing convergence.
-  - `Perspective Grid` · `Perspective Selection` · `vanishing point`
-- **[Wrap a brand mark around a product photo](./photo-mockup/SKILL.md)**
-  - Fit a vector mark to a photographed surface, reposition the artwork and revise the embedded symbol.
-  - `Mockup` · `branding` · `packaging` · `symbols`
-- **[Construct a live twelve-petal rosette](./radial-repeat/SKILL.md)**
-  - Set angular spacing by instance count and tune overlap with the radius and split handles.
-  - `Radial Repeat` · `rosette` · `instances` · `symmetry`
-- **[Brush a controlled spray of grain along a curve](./scatter-texture/SKILL.md)**
-  - Randomize size, spacing and perpendicular offset while keeping a directional texture editable.
-  - `Scatter Brush` · `grain` · `random` · `texture`
-- **[Separate a spot-color cut contour from print artwork](./spot-dieline/SKILL.md)**
-  - Put a closed die line on its own plate, apply overprint when requested and inspect the inks underneath.
-  - `dieline` · `spot color` · `Overprint Stroke` · `Separations Preview`
-- **[Flow package copy through columns and panels](./threaded-panels/SKILL.md)**
-  - Calculate the column width after insets, then thread excess copy into a second package panel.
-  - `Area Type` · `threaded text` · `columns` · `packaging`
-- **[Fit a variable-font wordmark and tune one letter](./touch-type/SKILL.md)**
-  - Fit a headline with the width axis, rotate one character and repair spacing on either side.
-  - `Touch Type` · `variable font` · `kerning` · `wordmark`
-- **[Trace a scanned ink mark into clean paths](./trace-cleanup/SKILL.md)**
-  - Tune threshold and noise before expanding, then simplify selected contours without closing small counters.
+- **[Perspective Grid and Perspective Selection: active planes and projection](./perspective-signage/SKILL.md)**
+  - Perspective Grid defines vanishing points, and Perspective Selection projects, moves and releases artwork on a chosen plane.
+  - `Perspective Grid` · `Perspective Selection` · `two-point perspective` · `vanishing point`
+- **[Mockup panel: surface fitting and symbol editing](./photo-mockup/SKILL.md)**
+  - Mockup fits vector art to a bitmap surface and keeps its position separate from the editable symbol content.
+  - `Mockup` · `surface fitting` · `bitmap` · `symbols`
+- **[Radial Repeat: instance count, radius and split handles](./radial-repeat/SKILL.md)**
+  - Radial Repeat distributes linked instances around a center and controls overlap, angular pitch and open sectors independently.
+  - `Radial Repeat` · `radius` · `instances` · `splitters`
+- **[Scatter Brush: random ranges, offsets and rotation reference](./scatter-texture/SKILL.md)**
+  - Scatter Brush varies size, spacing, perpendicular displacement and rotation independently along a stroke.
+  - `Scatter Brush` · `random` · `spacing` · `rotation`
+- **[Spot-color separations: cut contours and Overprint Stroke](./spot-dieline/SKILL.md)**
+  - Spot-color swatches define a separate cut plate, while Overprint Stroke controls whether underlying process inks are knocked out.
+  - `dieline` · `spot color` · `Overprint Stroke` · `Overprint Preview` · `Separations Preview`
+- **[Area Type Options: columns, insets and threaded text](./threaded-panels/SKILL.md)**
+  - Area Type Options divide usable frame width into columns, and threaded ports route overflow to another frame.
+  - `Area Type` · `threaded text` · `columns` · `inset spacing`
+- **[Variable fonts and Touch Type: axes, glyph transforms and kerning](./touch-type/SKILL.md)**
+  - Variable font axes adjust a text range, and Touch Type transforms individual characters without outlining the text.
+  - `Touch Type` · `variable fonts` · `kerning` · `tracking`
+- **[Image Trace: threshold, noise, expansion and path simplification](./trace-cleanup/SKILL.md)**
+  - Image Trace balances pixel classification and path detail before expansion, then Simplify reduces anchors on selected contours.
   - `Image Trace` · `Threshold` · `Noise` · `Expand` · `Simplify`
-- **[Generate event badges from CSV data sets](./variable-badges/SKILL.md)**
-  - Bind text and linked portraits to Variables and export one numbered file for each row with Actions.
+- **[Variables panel: CSV field binding and data set batch export](./variable-badges/SKILL.md)**
+  - Variables maps CSV columns to dynamic objects, and Actions exports each data set with a distinct filename.
   - `Variables` · `CSV` · `data sets` · `Actions` · `batch export`
-- **[Keep dates upright in vertical CJK labels](./vertical-cjk/SKILL.md)**
-  - Fit a two-digit date and a compact two-line note into live vertical East Asian type.
+- **[Vertical East Asian type: Tate-chu-yoko and Warichu settings](./vertical-cjk/SKILL.md)**
+  - Tate-chu-yoko sets short runs horizontally inside vertical type, while Warichu splits inline annotations into smaller lines.
   - `Tate-chu-yoko` · `Warichu` · `vertical type` · `East Asian`
-- **[Draw a tapered flourish and save its width profile](./width-profile/SKILL.md)**
-  - Build an asymmetric downstroke, taper both ends and transfer the weight pattern to another curve.
-  - `Width tool` · `calligraphy` · `variable stroke` · `width profile`
+- **[Width tool: asymmetric strokes and reusable width profiles](./width-profile/SKILL.md)**
+  - The Width tool edits stroke thickness on either side of a path and saves the distribution as a reusable profile.
+  - `Width tool` · `width points` · `variable stroke` · `width profile`

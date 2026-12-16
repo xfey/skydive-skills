@@ -1,14 +1,14 @@
 ---
 name: illustrator-perspective-signage
-title: "Put matching signs on two perspective planes"
-description: "Transfer flat graphics onto left and right grid planes and move them without losing convergence."
+title: "Perspective Grid and Perspective Selection: active planes and projection"
+description: "Perspective Grid defines vanishing points, and Perspective Selection projects, moves and releases artwork on a chosen plane."
 app: illustrator
 app_name: "Adobe Illustrator"
 app_version: "2025+"
 category: design
 lang: en
 os: [macos, windows]
-tags: [Perspective Grid, Perspective Selection, vanishing point]
+tags: [Perspective Grid, Perspective Selection, two-point perspective, vanishing point]
 sources:
   - title: "Draw objects in perspective"
     url: "https://helpx.adobe.com/illustrator/desktop/manage-objects/reshape-transform-objects/draw-objects-in-perspective.html"
@@ -18,17 +18,17 @@ sources:
     url: "https://helpx.adobe.com/illustrator/desktop/get-started/preferences-and-settings/default-keyboard-shortcuts-for-illustrator.html"
 ---
 
-# Put matching signs on two perspective planes
+# Perspective Grid and Perspective Selection: active planes and projection
 
-The signs on either side of a street corner share a horizon. Their upper edges converge toward different vanishing points.
+The active plane determines which edges converge. Moving artwork toward its vanishing point reduces its apparent size.
 
-1. Group the flat sign with **Cmd+G** (Windows **Ctrl+G**) and keep a second copy. Press **Shift+P** for **Perspective Grid** and use a two-point grid.
-2. Use **Perspective Selection (Shift+V)** and press **1** on the main keyboard for the left plane. Drag the first flat sign onto the grid.
+1. **Set the grid.** Press **Shift+P** for **Perspective Grid**. Choose a preset under `View > Perspective Grid > Two Point Perspective`. Drag the horizon and vanishing point controls to set convergence.
+2. **Switch planes.** With **Perspective Selection (Shift+V)** use the plane widget or press **1** for left, **2** for horizontal, **3** for right or **4** for no active plane.
 
-![Choose the active wall · 1 · left plane · 3 · right plane](./assets/setup.svg)
+![Choose the active plane · 1 · left plane · 3 · right plane](./assets/setup.svg)
 
-3. Press **3** for the right plane and drag the second copy onto it. Match the nearest corners at the same height on the central vertical.
-4. With **Shift+V** move a sign toward its vanishing point to reduce apparent size. Use **2** for ground artwork and **4** to deselect all planes.
-5. Hide the grid with **Shift+Cmd+I** (Windows **Shift+Ctrl+I**). To keep the projected appearance and edit freely use `Object > Perspective > Release with Perspective`.
+3. **Project.** Drag flat artwork onto the active plane with **Shift+V**. Group multiple parts first with **Cmd+G** (Windows **Ctrl+G**) to preserve their relative positions.
+4. **Move in perspective.** Drag with **Shift+V** to maintain convergence. Hold **Shift** to constrain movement or press a plane number during the drag to transfer the artwork.
+5. **Hide or release.** **Shift+Cmd+I** (Windows **Shift+Ctrl+I**) toggles grid visibility. `Object > Perspective > Release with Perspective` retains the projected shape as ordinary artwork and ends plane-aware movement.
 
-![Two signs share one horizon · Match corners at the vertical · Edges converge with the grid hidden](./assets/result.svg)
+![Two-point perspective · Align vertices on the vertical · Projection survives hiding the grid](./assets/result.svg)

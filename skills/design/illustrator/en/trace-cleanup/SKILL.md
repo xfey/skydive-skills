@@ -1,7 +1,7 @@
 ---
 name: illustrator-trace-cleanup
-title: "Trace a scanned ink mark into clean paths"
-description: "Tune threshold and noise before expanding, then simplify selected contours without closing small counters."
+title: "Image Trace: threshold, noise, expansion and path simplification"
+description: "Image Trace balances pixel classification and path detail before expansion, then Simplify reduces anchors on selected contours."
 app: illustrator
 app_name: "Adobe Illustrator"
 app_version: "2025+"
@@ -20,17 +20,17 @@ sources:
     url: "https://helpx.adobe.com/illustrator/desktop/draw-shapes-and-paths/modify-paths/manually-simplify-paths.html"
 ---
 
-# Trace a scanned ink mark into clean paths
+# Image Trace: threshold, noise, expansion and path simplification
 
-Watch the narrowest white gap and thinnest ink stroke in the stamp as you trace.
+A live trace retains its raster source and tracing options. Expand when individual paths need editing.
 
-1. Select the scan and open `Window > Image Trace`. Set **Mode > Black and White** and enable **Preview**. Start **Threshold** at **128**. Raise it for broken ink or lower it for blocked openings.
-2. In **Advanced** start **Noise** at **20 px** for a high-resolution scan or **3 px** for a small bitmap. Raise it until dust disappears, watching small punctuation.
+1. **Classify pixels.** Select a raster image and open `Window > Image Trace`. Choose **Mode > Black and White** and enable **Preview**. Start **Threshold** at 128. Higher values turn more pixels black, lower values reopen narrow white gaps.
+2. **Filter noise.** Under **Advanced**, **Noise** sets the size of the pixel areas to ignore. Try **1–10 px** for low-resolution images or **20–50 px** for high-resolution ones. Larger values discard more small details.
 
-![Threshold changes the ink boundary · Too high · opening closes · Lower · white gap survives](./assets/setup.svg)
+![Black and white threshold · Too high · opening closes · Lower · white gap survives](./assets/setup.svg)
 
-3. Reduce **Paths** to smooth chatter. Increase **Corners** only where sharp turns round off. Set **Ignore Color** to white for a transparent background.
-4. Click **Expand** once the silhouette works. Ungroup with **Shift+Cmd+G** (Windows **Shift+Ctrl+G**). Delete isolated debris while preserving compound paths around holes.
-5. Select only a noisy contour and choose `Object > Path > Simplify`. Compare the point count and stop reducing as soon as the narrow opening begins to deform.
+3. **Fit edges.** Raise **Paths** for a tighter fit or lower it to smooth irregularities. Raise **Corners** to preserve sharper turns. Use **Ignore Color** with white to omit white shapes.
+4. **Expand.** Click **Expand** to commit the trace. Ungroup with **Shift+Cmd+G** (Windows **Shift+Ctrl+G**) to remove stray shapes. Retain compound paths that define holes.
+5. **Simplify selectively.** Select a rough contour and choose `Object > Path > Simplify`. Compare anchor counts and reduce simplification if corners shift or openings close.
 
 ![Clean the expanded outline · Dust and excess anchors · Fewer anchors, intact counter](./assets/result.svg)

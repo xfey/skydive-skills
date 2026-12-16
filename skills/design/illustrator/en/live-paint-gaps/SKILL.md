@@ -1,14 +1,14 @@
 ---
 name: illustrator-live-paint-gaps
-title: "Color open linework without leaking across gaps"
-description: "Detect tiny gaps, isolate paintable faces and convert temporary gap closures into real paths."
+title: "Live Paint: gap detection, face fills and path closure"
+description: "Live Paint Gap Options control where paint stops and when to turn virtual closures into actual paths."
 app: illustrator
 app_name: "Adobe Illustrator"
 app_version: "2025+"
 category: design
 lang: en
 os: [macos, windows]
-tags: [Live Paint, Gap Options, faces, illustration]
+tags: [Live Paint, Gap Options, Live Paint Bucket, faces]
 sources:
   - title: "Create Live Paint groups"
     url: "https://helpx.adobe.com/illustrator/desktop/paint-and-fill/learn-painting-basics/create-live-paint-groups.html"
@@ -18,17 +18,17 @@ sources:
     url: "https://helpx.adobe.com/illustrator/desktop/paint-and-fill/learn-painting-basics/find-and-close-gaps-in-live-paint-groups.html"
 ---
 
-# Color open linework without leaking across gaps
+# Live Paint: gap detection, face fills and path closure
 
-A stained-glass drawing can use crossing strokes as boundaries even when the panels have no closed paths of their own.
+Faces are regions bounded by edges in a Live Paint group. A small opening can connect two otherwise separate faces.
 
-1. Select the outer frame and all dividers. Choose `Object > Live Paint > Make` and hover with **Live Paint Bucket (K)**. Two panes highlighted together indicate a leak.
-2. Choose `View > Show Live Paint Gaps`. With the group selected open `Object > Live Paint > Gap Options` and enable **Gap Detection**.
+1. **Create.** Select the paths and choose `Object > Live Paint > Make`. Hover with **Live Paint Bucket (K)**. A single highlight across a divider indicates a connected region.
+2. **Locate openings.** In `Object > Live Paint > Gap Options` enable **Gap Detection**. Choose `View > Show Live Paint Gaps` to see the gaps recognized under the current settings.
 
-![Find the open divider · Two faces share one fill · Gap at the top junction](./assets/setup.svg)
+![Find the open divider · Two regions share one fill · Gap at the top junction](./assets/setup.svg)
 
-3. Start with **Paint Stops At > Small Gaps**. Use **Custom Gaps** just above the accidental gap width if needed. A large threshold can seal a deliberate opening.
-4. With **K** use the arrow keys to step through swatches. Click a face to fill it or drag across several panes for one continuous color.
-5. Use **Close Gaps With Paths** in **Gap Options** to add actual unpainted edges. For separate filled shapes choose `Object > Live Paint > Expand` on a copy.
+3. **Set tolerance.** Start with **Paint Stops At > Small Gaps**. Use **Custom Gaps** just above the unwanted gap width. A larger threshold can seal intentional openings.
+4. **Paint faces.** With **K**, use the arrow keys to change swatches. Click one face or drag through several to apply the same color.
+5. **Commit boundaries.** Detection alone leaves the source open. **Close Gaps With Paths** adds unpainted edges. `Object > Live Paint > Expand` converts the group to separate fills and strokes.
 
-![Control the paint boundary · Bridge the short gap · Fill each pane independently](./assets/result.svg)
+![Gap detection and face fills · Bridge the short gap · Fill each face independently](./assets/result.svg)

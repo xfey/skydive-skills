@@ -179,10 +179,10 @@
         "zh-CN"
       ],
       "skillCounts": {
-        "en": 34,
-        "zh-CN": 34
+        "en": 35,
+        "zh-CN": 35
       },
-      "uniqueSkillCount": 34,
+      "uniqueSkillCount": 35,
       "indexPath": "skills/design/illustrator/INDEX.md"
     },
     {
@@ -8687,11 +8687,52 @@
       "imageCount": 1
     },
     {
+      "id": "illustrator/en/align-key-object",
+      "slug": "align-key-object",
+      "name": "illustrator-align-key-object",
+      "title": "Align panel: key objects and exact spacing between objects",
+      "description": "The Align panel fixes a reference object and distributes neighbors by edge gaps or center distances.",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Align",
+        "key object",
+        "Distribute Spacing",
+        "artboard"
+      ],
+      "sources": [
+        {
+          "title": "Align or distribute selected objects",
+          "url": "https://helpx.adobe.com/illustrator/desktop/manage-objects/arrange-objects/align-and-distribute-objects.html"
+        },
+        {
+          "title": "Distribute objects by specific distances",
+          "url": "https://helpx.adobe.com/illustrator/desktop/manage-objects/arrange-objects/distribute-objects-by-specific-distances.html"
+        }
+      ],
+      "path": "skills/design/illustrator/en/align-key-object/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/en/align-key-object/SKILL.md",
+      "webPath": "skills/design/illustrator/en/align-key-object/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/en/align-key-object/",
+      "assets": [
+        "skills/design/illustrator/en/align-key-object/assets/setup.svg",
+        "skills/design/illustrator/en/align-key-object/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
       "id": "illustrator/en/appearance-depth",
       "slug": "appearance-depth",
       "name": "illustrator-appearance-depth",
-      "title": "Stack two borders and a live shadow on one badge",
-      "description": "Order fills and strokes in Appearance, then target Transform copies to the shadow fill alone.",
+      "title": "Appearance panel: stacked strokes and per-fill Transform effects",
+      "description": "Appearance controls paint order, visible stroke widths and which fill receives a live Transform effect.",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -8705,7 +8746,8 @@
         "Appearance",
         "Transform",
         "multiple strokes",
-        "graphic styles"
+        "multiple fills",
+        "Graphic Styles"
       ],
       "sources": [
         {
@@ -8739,8 +8781,8 @@
       "id": "illustrator/en/art-brush",
       "slug": "art-brush",
       "name": "illustrator-art-brush",
-      "title": "Stretch a vine brush while protecting its tips",
-      "description": "Constrain stretching to the stem and recolor a black brush drawing through its stroke.",
+      "title": "Art Brush: stretch guides, direction and colorization",
+      "description": "Art Brush scaling options control how one drawing fits a path and which regions retain their proportions.",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -8754,7 +8796,7 @@
         "Art Brush",
         "stretch guides",
         "Tints",
-        "botanical"
+        "colorization"
       ],
       "sources": [
         {
@@ -8784,8 +8826,8 @@
       "id": "illustrator/en/blend-spine",
       "slug": "blend-spine",
       "name": "illustrator-blend-spine",
-      "title": "Space a tapered ribbon along a curved blend spine",
-      "description": "Interpolate size and color across ten bars, then control their orientation and direction on a curve.",
+      "title": "Blend: step spacing, spine replacement and orientation",
+      "description": "Blend Options control interpolation density and orientation, while Replace Spine redirects the transition along another path.",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -8799,7 +8841,7 @@
         "Blend",
         "Replace Spine",
         "Specified Steps",
-        "orientation"
+        "Align to Path"
       ],
       "sources": [
         {
@@ -8813,6 +8855,14 @@
         {
           "title": "Modify the spine of blended objects",
           "url": "https://helpx.adobe.com/illustrator/desktop/manage-colors/apply-transparency-and-blending/modify-spine-of-blended-objects.html"
+        },
+        {
+          "title": "Reverse stacking order in blended objects",
+          "url": "https://helpx.adobe.com/illustrator/desktop/manage-colors/apply-transparency-and-blending/reverse-stacking-order-in-blended-objects.html"
+        },
+        {
+          "title": "Release or expand blended objects",
+          "url": "https://helpx.adobe.com/illustrator/desktop/manage-colors/apply-transparency-and-blending/release-or-expand-blended-objects.html"
         }
       ],
       "path": "skills/design/illustrator/en/blend-spine/SKILL.md",
@@ -8829,8 +8879,8 @@
       "id": "illustrator/en/brand-recolor",
       "slug": "brand-recolor",
       "name": "illustrator-brand-recolor",
-      "title": "Explore brand palettes and link approved colors",
-      "description": "Rotate linked hues, sample a reference palette and turn final colors into reusable global swatches.",
+      "title": "Recolor Artwork: linked harmonies and global swatches",
+      "description": "Recolor Artwork remaps selected colors on the wheel, while global process swatches synchronize later edits across objects.",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -8843,8 +8893,8 @@
       "tags": [
         "Recolor Artwork",
         "global swatches",
-        "harmony",
-        "brand"
+        "harmony colors",
+        "Color Theme Picker"
       ],
       "sources": [
         {
@@ -8878,8 +8928,8 @@
       "id": "illustrator/en/brick-pattern",
       "slug": "brick-pattern",
       "name": "illustrator-brick-pattern",
-      "title": "Build a half-brick repeat for wrapping paper",
-      "description": "Set a fixed repeat, control edge overlap and resize the pattern independently of the package.",
+      "title": "Pattern Options: brick offsets, overlap and independent scaling",
+      "description": "Pattern Options define the repeat interval and stacking order, while Scale can resize only the pattern fill.",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -8923,8 +8973,8 @@
       "id": "illustrator/en/circular-type",
       "slug": "circular-type",
       "name": "illustrator-circular-type",
-      "title": "Set upright type on both arcs of a seal",
-      "description": "Use two concentric type paths, center brackets and baseline offsets to balance a circular lockup.",
+      "title": "Type on a Path: brackets, flipping and baseline alignment",
+      "description": "Type on a Path uses start, end and center brackets to control text flow and reading direction on open or closed paths.",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -8936,9 +8986,9 @@
       ],
       "tags": [
         "Type on a Path",
-        "badge",
-        "baseline",
-        "typography"
+        "brackets",
+        "baseline shift",
+        "alignment"
       ],
       "sources": [
         {
@@ -8968,8 +9018,8 @@
       "id": "illustrator/en/combo-graph",
       "slug": "combo-graph",
       "name": "illustrator-combo-graph",
-      "title": "Combine actuals and targets in a live graph",
-      "description": "Use the legend to change one data series to a line and preserve the editable graph data.",
+      "title": "Graph tools: data layout and mixed series types",
+      "description": "Graph Data defines categories and legends, and Group Selection lets one series use a different graph type.",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -9021,8 +9071,8 @@
       "id": "illustrator/en/compound-logo",
       "slug": "compound-logo",
       "name": "illustrator-compound-logo",
-      "title": "Build a cloud logo with a movable cutout",
-      "description": "Merge overlapping lobes with Shape Builder and keep the negative space editable in Pathfinder.",
+      "title": "Shape Builder and Pathfinder: region edits and live compound shapes",
+      "description": "Shape Builder merges or erases selected regions, while Pathfinder shape modes can preserve the original paths for later edits.",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -9036,7 +9086,7 @@
         "Shape Builder",
         "Pathfinder",
         "compound shape",
-        "logo"
+        "Minus Front"
       ],
       "sources": [
         {
@@ -9050,10 +9100,6 @@
         {
           "title": "Pathfinder panel overview",
           "url": "https://helpx.adobe.com/illustrator/desktop/manage-objects/reshape-transform-objects/pathfinder-panel-overview.html"
-        },
-        {
-          "title": "Design a Modern Gradient Logo Using Adobe Illustrator’s Shape Builder Tool",
-          "url": "https://blog.spoongraphics.co.uk/tutorials/videos/design-a-modern-gradient-logo-using-adobe-illustrators-shape-builder-tool"
         }
       ],
       "path": "skills/design/illustrator/en/compound-logo/SKILL.md",
@@ -9070,8 +9116,8 @@
       "id": "illustrator/en/dimension-sheet",
       "slug": "dimension-sheet",
       "name": "illustrator-dimension-sheet",
-      "title": "Annotate a product drawing with dimensions",
-      "description": "Distinguish aligned and projected lengths, then dimension a corner and a circular hole at scale.",
+      "title": "Dimension tool: scale, projections, angles and radii",
+      "description": "The Dimension tool uses drag direction to switch between aligned and projected lengths, interior and exterior angles, or radius and diameter.",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -9085,6 +9131,7 @@
         "Dimension",
         "scale",
         "diameter",
+        "Angular Dimension",
         "technical drawing"
       ],
       "sources": [
@@ -9119,8 +9166,8 @@
       "id": "illustrator/en/dynamic-symbols",
       "slug": "dynamic-symbols",
       "name": "illustrator-dynamic-symbols",
-      "title": "Build a family of color variants with Dynamic Symbols",
-      "description": "Override colors on individual instances while sharing geometry across an icon family.",
+      "title": "Dynamic Symbols: instance overrides and shared geometry",
+      "description": "Dynamic Symbols allow local fill and stroke changes while keeping instance geometry linked to one definition.",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -9134,7 +9181,7 @@
         "Dynamic Symbols",
         "instances",
         "overrides",
-        "icons"
+        "symbol definition"
       ],
       "sources": [
         {
@@ -9164,8 +9211,8 @@
       "id": "illustrator/en/envelope-lettering",
       "slug": "envelope-lettering",
       "name": "illustrator-envelope-lettering",
-      "title": "Bend editable lettering into a pennant",
-      "description": "Use a top object as an envelope, switch between content and contour edits and add a mesh when needed.",
+      "title": "Envelope Distort: top objects, contents and mesh editing",
+      "description": "Envelope Distort separates the original artwork from its deformation so you can change text, contour and internal mesh independently.",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -9177,8 +9224,8 @@
       ],
       "tags": [
         "Envelope Distort",
+        "Make with Top Object",
         "warp",
-        "lettering",
         "mesh"
       ],
       "sources": [
@@ -9205,8 +9252,8 @@
       "id": "illustrator/en/freeform-gradient",
       "slug": "freeform-gradient",
       "name": "illustrator-freeform-gradient",
-      "title": "Shape a flowing color field with Freeform Gradient",
-      "description": "Combine independent points with a curved line of stops and tune the spread of each color pool.",
+      "title": "Freeform Gradient: point spread and connected color stops",
+      "description": "Freeform Gradient combines independent color points and curved lines of stops within a single fill.",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -9246,8 +9293,8 @@
       "id": "illustrator/en/gradient-mesh",
       "slug": "gradient-mesh",
       "name": "illustrator-gradient-mesh",
-      "title": "Model a glossy bead with Gradient Mesh",
-      "description": "Shape a highlight with mesh handles and keep reflected light separate from the core shadow.",
+      "title": "Gradient Mesh: point placement, handles and highlight width",
+      "description": "Gradient Mesh distributes color through editable points and patches, with direction handles controlling the shape of transitions.",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -9287,8 +9334,8 @@
       "id": "illustrator/en/icon-export",
       "slug": "icon-export",
       "name": "illustrator-icon-export",
-      "title": "Export an icon family as SVG and scaled PNGs",
-      "description": "Collect grouped icons separately, preserve intended padding and export named 1×, 2× and vector files.",
+      "title": "Asset Export and Export for Screens: bounds, scales and SVG precision",
+      "description": "Asset Export tracks selected objects, while Export for Screens preserves artboard bounds for multi-scale PNG and SVG output.",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -9303,7 +9350,7 @@
         "SVG",
         "PNG",
         "Export for Screens",
-        "pixel preview"
+        "Pixel Preview"
       ],
       "sources": [
         {
@@ -9333,8 +9380,8 @@
       "id": "illustrator/en/inflated-icon",
       "slug": "inflated-icon",
       "name": "illustrator-inflated-icon",
-      "title": "Light and render an inflated 3D icon",
-      "description": "Compare Inflate and Extrude on a flat emblem, then balance highlights, ambient light and ray tracing.",
+      "title": "3D and Materials: Extrude, Inflate, lighting and ray tracing",
+      "description": "3D and Materials controls depth, surface curvature, light direction and render quality on editable paths.",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -9379,8 +9426,8 @@
       "id": "illustrator/en/intertwine-rings",
       "slug": "intertwine-rings",
       "name": "illustrator-intertwine-rings",
-      "title": "Weave two rings into an editable monogram",
-      "description": "Reverse one crossing locally, then refine the weave without cutting the ring paths.",
+      "title": "Intertwine: local stacking order and overlap selection",
+      "description": "Intertwine reverses stacking at selected crossings while preserving continuous paths and the order elsewhere.",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -9392,7 +9439,6 @@
       ],
       "tags": [
         "Intertwine",
-        "logo",
         "overlap",
         "stacking order"
       ],
@@ -9416,8 +9462,8 @@
       "id": "illustrator/en/isometric-ssr",
       "slug": "isometric-ssr",
       "name": "illustrator-isometric-ssr",
-      "title": "Project three isometric faces with scale, shear and rotate",
-      "description": "Project flat artwork onto a 30° isometric grid with exact scale and signed angles for each face.",
+      "title": "Isometric projection: Scale, Shear and Rotate angles by plane",
+      "description": "Scale, Shear and Rotate (SSR) project flat paths onto three isometric planes using one vertical scale and signed angle pairs.",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -9428,7 +9474,7 @@
         "windows"
       ],
       "tags": [
-        "isometric",
+        "isometric projection",
         "SSR",
         "Scale",
         "Shear",
@@ -9466,8 +9512,8 @@
       "id": "illustrator/en/live-paint-gaps",
       "slug": "live-paint-gaps",
       "name": "illustrator-live-paint-gaps",
-      "title": "Color open linework without leaking across gaps",
-      "description": "Detect tiny gaps, isolate paintable faces and convert temporary gap closures into real paths.",
+      "title": "Live Paint: gap detection, face fills and path closure",
+      "description": "Live Paint Gap Options control where paint stops and when to turn virtual closures into actual paths.",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -9480,8 +9526,8 @@
       "tags": [
         "Live Paint",
         "Gap Options",
-        "faces",
-        "illustration"
+        "Live Paint Bucket",
+        "faces"
       ],
       "sources": [
         {
@@ -9511,8 +9557,8 @@
       "id": "illustrator/en/map-packaging",
       "slug": "map-packaging",
       "name": "illustrator-map-packaging",
-      "title": "Map grouped label artwork onto a 3D carton",
-      "description": "Extrude a front panel, add one graphic to Materials and position it on the correct face.",
+      "title": "3D and Materials: graphic mapping and surface placement",
+      "description": "The Graphics section stores artwork as symbols and maps single or multiple graphics onto 3D surfaces.",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -9525,7 +9571,7 @@
       "tags": [
         "3D and Materials",
         "map artwork",
-        "packaging",
+        "surfaces",
         "graphics"
       ],
       "sources": [
@@ -9556,8 +9602,8 @@
       "id": "illustrator/en/mask-fade",
       "slug": "mask-fade",
       "name": "illustrator-mask-fade",
-      "title": "Clip a photo to a circle and fade one edge",
-      "description": "Nest a hard vector crop inside a grayscale opacity mask and reposition each independently.",
+      "title": "Clipping masks and opacity masks: boundaries, luminance and links",
+      "description": "Clipping masks constrain the visible outline, while opacity masks use grayscale values to vary transparency within it.",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -9601,8 +9647,8 @@
       "id": "illustrator/en/pattern-brush",
       "slug": "pattern-brush",
       "name": "illustrator-pattern-brush",
-      "title": "Wrap a Pattern Brush around frame corners",
-      "description": "Define side and corner artwork, then distribute complete repeats along a frame.",
+      "title": "Pattern Brush: tile roles, corner generation and fit modes",
+      "description": "Pattern Brush repeats side tiles along a path and uses separate tiles for corners and open ends.",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -9615,7 +9661,7 @@
       "tags": [
         "Pattern Brush",
         "corner tiles",
-        "border",
+        "side tiles",
         "spacing"
       ],
       "sources": [
@@ -9646,8 +9692,8 @@
       "id": "illustrator/en/pdfx-bleed",
       "slug": "pdfx-bleed",
       "name": "illustrator-pdfx-bleed",
-      "title": "Export a full-bleed business card as PDF/X-4",
-      "description": "Separate trim from bleed, set mark offsets and preserve a printer-approved PDF/X output intent.",
+      "title": "PDF/X-4 output: trim, bleed, mark offsets and output intent",
+      "description": "PDF/X-4 preserves live transparency while the artboard, bleed and output profile define print boundaries and color conditions.",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -9676,10 +9722,6 @@
         {
           "title": "PDF marks, bleeds, and color output options",
           "url": "https://helpx.adobe.com/illustrator/desktop/save-and-export/export-files-to-different-formats/pdf-marks-bleeds-and-color-output-options.html"
-        },
-        {
-          "title": "How To Prepare a Business Card Design for Print",
-          "url": "https://blog.spoongraphics.co.uk/tutorials/how-to-prepare-a-business-card-design-for-print"
         }
       ],
       "path": "skills/design/illustrator/en/pdfx-bleed/SKILL.md",
@@ -9696,8 +9738,8 @@
       "id": "illustrator/en/pen-curvature",
       "slug": "pen-curvature",
       "name": "illustrator-pen-curvature",
-      "title": "Draw a leaf with smooth shoulders and pointed tips",
-      "description": "Control Bézier tangents at the widest points and split handles where two curves meet at a tip.",
+      "title": "Pen and Curvature tools: Bézier tangents and split handles",
+      "description": "Pen sets explicit Bézier handles, while Curvature builds smooth segments from points and switches joins between smooth and corner.",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -9742,8 +9784,8 @@
       "id": "illustrator/en/perspective-signage",
       "slug": "perspective-signage",
       "name": "illustrator-perspective-signage",
-      "title": "Put matching signs on two perspective planes",
-      "description": "Transfer flat graphics onto left and right grid planes and move them without losing convergence.",
+      "title": "Perspective Grid and Perspective Selection: active planes and projection",
+      "description": "Perspective Grid defines vanishing points, and Perspective Selection projects, moves and releases artwork on a chosen plane.",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -9756,6 +9798,7 @@
       "tags": [
         "Perspective Grid",
         "Perspective Selection",
+        "two-point perspective",
         "vanishing point"
       ],
       "sources": [
@@ -9786,8 +9829,8 @@
       "id": "illustrator/en/photo-mockup",
       "slug": "photo-mockup",
       "name": "illustrator-photo-mockup",
-      "title": "Wrap a brand mark around a product photo",
-      "description": "Fit a vector mark to a photographed surface, reposition the artwork and revise the embedded symbol.",
+      "title": "Mockup panel: surface fitting and symbol editing",
+      "description": "Mockup fits vector art to a bitmap surface and keeps its position separate from the editable symbol content.",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -9799,8 +9842,8 @@
       ],
       "tags": [
         "Mockup",
-        "branding",
-        "packaging",
+        "surface fitting",
+        "bitmap",
         "symbols"
       ],
       "sources": [
@@ -9827,8 +9870,8 @@
       "id": "illustrator/en/radial-repeat",
       "slug": "radial-repeat",
       "name": "illustrator-radial-repeat",
-      "title": "Construct a live twelve-petal rosette",
-      "description": "Set angular spacing by instance count and tune overlap with the radius and split handles.",
+      "title": "Radial Repeat: instance count, radius and split handles",
+      "description": "Radial Repeat distributes linked instances around a center and controls overlap, angular pitch and open sectors independently.",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -9840,9 +9883,9 @@
       ],
       "tags": [
         "Radial Repeat",
-        "rosette",
+        "radius",
         "instances",
-        "symmetry"
+        "splitters"
       ],
       "sources": [
         {
@@ -9868,8 +9911,8 @@
       "id": "illustrator/en/scatter-texture",
       "slug": "scatter-texture",
       "name": "illustrator-scatter-texture",
-      "title": "Brush a controlled spray of grain along a curve",
-      "description": "Randomize size, spacing and perpendicular offset while keeping a directional texture editable.",
+      "title": "Scatter Brush: random ranges, offsets and rotation reference",
+      "description": "Scatter Brush varies size, spacing, perpendicular displacement and rotation independently along a stroke.",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -9881,9 +9924,9 @@
       ],
       "tags": [
         "Scatter Brush",
-        "grain",
         "random",
-        "texture"
+        "spacing",
+        "rotation"
       ],
       "sources": [
         {
@@ -9913,8 +9956,8 @@
       "id": "illustrator/en/spot-dieline",
       "slug": "spot-dieline",
       "name": "illustrator-spot-dieline",
-      "title": "Separate a spot-color cut contour from print artwork",
-      "description": "Put a closed die line on its own plate, apply overprint when requested and inspect the inks underneath.",
+      "title": "Spot-color separations: cut contours and Overprint Stroke",
+      "description": "Spot-color swatches define a separate cut plate, while Overprint Stroke controls whether underlying process inks are knocked out.",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -9928,6 +9971,7 @@
         "dieline",
         "spot color",
         "Overprint Stroke",
+        "Overprint Preview",
         "Separations Preview"
       ],
       "sources": [
@@ -9962,8 +10006,8 @@
       "id": "illustrator/en/threaded-panels",
       "slug": "threaded-panels",
       "name": "illustrator-threaded-panels",
-      "title": "Flow package copy through columns and panels",
-      "description": "Calculate the column width after insets, then thread excess copy into a second package panel.",
+      "title": "Area Type Options: columns, insets and threaded text",
+      "description": "Area Type Options divide usable frame width into columns, and threaded ports route overflow to another frame.",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -9977,7 +10021,7 @@
         "Area Type",
         "threaded text",
         "columns",
-        "packaging"
+        "inset spacing"
       ],
       "sources": [
         {
@@ -10007,8 +10051,8 @@
       "id": "illustrator/en/touch-type",
       "slug": "touch-type",
       "name": "illustrator-touch-type",
-      "title": "Fit a variable-font wordmark and tune one letter",
-      "description": "Fit a headline with the width axis, rotate one character and repair spacing on either side.",
+      "title": "Variable fonts and Touch Type: axes, glyph transforms and kerning",
+      "description": "Variable font axes adjust a text range, and Touch Type transforms individual characters without outlining the text.",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -10020,9 +10064,9 @@
       ],
       "tags": [
         "Touch Type",
-        "variable font",
+        "variable fonts",
         "kerning",
-        "wordmark"
+        "tracking"
       ],
       "sources": [
         {
@@ -10056,8 +10100,8 @@
       "id": "illustrator/en/trace-cleanup",
       "slug": "trace-cleanup",
       "name": "illustrator-trace-cleanup",
-      "title": "Trace a scanned ink mark into clean paths",
-      "description": "Tune threshold and noise before expanding, then simplify selected contours without closing small counters.",
+      "title": "Image Trace: threshold, noise, expansion and path simplification",
+      "description": "Image Trace balances pixel classification and path detail before expansion, then Simplify reduces anchors on selected contours.",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -10106,8 +10150,8 @@
       "id": "illustrator/en/variable-badges",
       "slug": "variable-badges",
       "name": "illustrator-variable-badges",
-      "title": "Generate event badges from CSV data sets",
-      "description": "Bind text and linked portraits to Variables and export one numbered file for each row with Actions.",
+      "title": "Variables panel: CSV field binding and data set batch export",
+      "description": "Variables maps CSV columns to dynamic objects, and Actions exports each data set with a distinct filename.",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -10160,8 +10204,8 @@
       "id": "illustrator/en/vertical-cjk",
       "slug": "vertical-cjk",
       "name": "illustrator-vertical-cjk",
-      "title": "Keep dates upright in vertical CJK labels",
-      "description": "Fit a two-digit date and a compact two-line note into live vertical East Asian type.",
+      "title": "Vertical East Asian type: Tate-chu-yoko and Warichu settings",
+      "description": "Tate-chu-yoko sets short runs horizontally inside vertical type, while Warichu splits inline annotations into smaller lines.",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -10201,8 +10245,8 @@
       "id": "illustrator/en/width-profile",
       "slug": "width-profile",
       "name": "illustrator-width-profile",
-      "title": "Draw a tapered flourish and save its width profile",
-      "description": "Build an asymmetric downstroke, taper both ends and transfer the weight pattern to another curve.",
+      "title": "Width tool: asymmetric strokes and reusable width profiles",
+      "description": "The Width tool edits stroke thickness on either side of a path and saves the distribution as a reusable profile.",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -10214,7 +10258,7 @@
       ],
       "tags": [
         "Width tool",
-        "calligraphy",
+        "width points",
         "variable stroke",
         "width profile"
       ],
@@ -10239,11 +10283,52 @@
       "imageCount": 2
     },
     {
+      "id": "illustrator/zh-CN/align-key-object",
+      "slug": "align-key-object",
+      "name": "illustrator-align-key-object",
+      "title": "对齐面板：关键对象与精确分布间距",
+      "description": "对齐面板可固定关键对象，并按边缘间隙或中心距离分布其他对象。",
+      "app": "illustrator",
+      "appName": "Adobe Illustrator",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "对齐",
+        "关键对象",
+        "分布间距",
+        "画板"
+      ],
+      "sources": [
+        {
+          "title": "对齐或分布所选对象",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/manage-objects/arrange-objects/align-and-distribute-objects.html"
+        },
+        {
+          "title": "按特定距离分布对象",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/manage-objects/arrange-objects/distribute-objects-by-specific-distances.html"
+        }
+      ],
+      "path": "skills/design/illustrator/zh-CN/align-key-object/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/illustrator/zh-CN/align-key-object/SKILL.md",
+      "webPath": "skills/design/illustrator/zh-CN/align-key-object/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/illustrator/zh-CN/align-key-object/",
+      "assets": [
+        "skills/design/illustrator/zh-CN/align-key-object/assets/setup.svg",
+        "skills/design/illustrator/zh-CN/align-key-object/assets/result.svg"
+      ],
+      "imageCount": 2
+    },
+    {
       "id": "illustrator/zh-CN/appearance-depth",
       "slug": "appearance-depth",
       "name": "illustrator-appearance-depth",
-      "title": "用外观面板给徽章叠双边框和立体投影",
-      "description": "在外观面板排列多重填充与描边，只给底层填充添加变换副本。",
+      "title": "外观面板：多重描边与单独填充的变换效果",
+      "description": "外观面板控制填充和描边的叠放顺序、边框露出的宽度以及变换效果的作用范围。",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -10257,7 +10342,7 @@
         "外观",
         "变换",
         "多重描边",
-        "多重填色",
+        "多重填充",
         "图形样式"
       ],
       "sources": [
@@ -10292,8 +10377,8 @@
       "id": "illustrator/zh-CN/art-brush",
       "slug": "art-brush",
       "name": "illustrator-art-brush",
-      "title": "用艺术画笔拉长藤蔓并保护两端",
-      "description": "让拉伸只发生在藤茎中段，用描边颜色为黑色笔刷原稿着色。",
+      "title": "艺术画笔：伸展参考线、方向与着色",
+      "description": "艺术画笔的缩放选项决定原稿如何适应路径长度，以及哪些区域保留原有比例。",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -10305,9 +10390,9 @@
       ],
       "tags": [
         "艺术画笔",
-        "参考线",
+        "伸展参考线",
         "淡色",
-        "植物插画"
+        "着色"
       ],
       "sources": [
         {
@@ -10337,8 +10422,8 @@
       "id": "illustrator/zh-CN/blend-spine",
       "slug": "blend-spine",
       "name": "illustrator-blend-spine",
-      "title": "用替换混合轴制作渐变节奏带",
-      "description": "让十根色条沿曲线改变长短和颜色，再切换朝向和排列方向。",
+      "title": "混合工具：步数、间距与混合轴方向",
+      "description": "混合选项控制插值密度和方向，替换混合轴可让过渡沿另一条路径排列。",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -10366,6 +10451,14 @@
         {
           "title": "修改混合对象的混合轴",
           "url": "https://helpx.adobe.com/cn/illustrator/desktop/manage-colors/apply-transparency-and-blending/modify-spine-of-blended-objects.html"
+        },
+        {
+          "title": "反转混合对象的堆叠顺序",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/manage-colors/apply-transparency-and-blending/reverse-stacking-order-in-blended-objects.html"
+        },
+        {
+          "title": "释放或展开混合对象",
+          "url": "https://helpx.adobe.com/cn/illustrator/desktop/manage-colors/apply-transparency-and-blending/release-or-expand-blended-objects.html"
         }
       ],
       "path": "skills/design/illustrator/zh-CN/blend-spine/SKILL.md",
@@ -10382,8 +10475,8 @@
       "id": "illustrator/zh-CN/brand-recolor",
       "slug": "brand-recolor",
       "name": "illustrator-brand-recolor",
-      "title": "用重新着色图稿和全局色色板管理品牌色",
-      "description": "联动旋转色相，从参考图提取配色，再把定稿颜色绑定到全局色色板。",
+      "title": "重新着色图稿：协调颜色联动与全局色色板",
+      "description": "重新着色图稿通过色轮重新映射选区颜色，全局印刷色色板可让多个对象同步改色。",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -10396,8 +10489,8 @@
       "tags": [
         "重新着色图稿",
         "全局色",
-        "色彩和谐",
-        "品牌色"
+        "协调颜色",
+        "颜色主题拾取器"
       ],
       "sources": [
         {
@@ -10431,8 +10524,8 @@
       "id": "illustrator/zh-CN/brick-pattern",
       "slug": "brick-pattern",
       "name": "illustrator-brick-pattern",
-      "title": "用半砖错位图案制作无缝包装纸",
-      "description": "固定图块周期，控制交叠顺序，单独缩放包装上的图案。",
+      "title": "图案选项：砖块偏移、重叠顺序与独立缩放",
+      "description": "图案选项定义重复周期和重叠顺序，缩放命令可单独改变图案填充的尺寸。",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -10444,7 +10537,7 @@
       ],
       "tags": [
         "图案选项",
-        "砖形",
+        "砖形（按行）",
         "无缝图案",
         "色板"
       ],
@@ -10476,8 +10569,8 @@
       "id": "illustrator/zh-CN/circular-type",
       "slug": "circular-type",
       "name": "illustrator-circular-type",
-      "title": "让圆形徽章的上下弧文字都正向可读",
-      "description": "用两条同心文字路径、中间括号和基线偏移平衡徽章上下两行字。",
+      "title": "路径文字：括号定位、翻转与基线对齐",
+      "description": "路径文字通过起点、终点和中间括号控制开放或闭合路径上的排字范围与阅读方向。",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -10489,9 +10582,9 @@
       ],
       "tags": [
         "路径文字",
-        "徽章",
+        "中间括号",
         "基线偏移",
-        "环形排版"
+        "对齐"
       ],
       "sources": [
         {
@@ -10521,8 +10614,8 @@
       "id": "illustrator/zh-CN/combo-graph",
       "slug": "combo-graph",
       "name": "illustrator-combo-graph",
-      "title": "用可更新的柱线组合图对比实绩与目标",
-      "description": "通过图例单独选中一个数据系列，把目标值改成折线并保留数据编辑能力。",
+      "title": "图形工具：数据布局与多系列组合图",
+      "description": "图形数据窗口定义类别与图例，编组选择工具可选中单个系列并单独改变图形类型。",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -10574,8 +10667,8 @@
       "id": "illustrator/zh-CN/compound-logo",
       "slug": "compound-logo",
       "name": "illustrator-compound-logo",
-      "title": "用形状生成器拼云朵，给标志留一个可调的孔",
-      "description": "用形状生成器合并云瓣，再用路径查找器保留可以移动的镂空形状。",
+      "title": "形状生成器与路径查找器：区域编辑和复合形状",
+      "description": "形状生成器可合并或擦除指定区域，路径查找器的形状模式可保留原路径以便调整。",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -10589,7 +10682,7 @@
         "形状生成器",
         "路径查找器",
         "复合形状",
-        "标志设计"
+        "减去顶层"
       ],
       "sources": [
         {
@@ -10603,10 +10696,6 @@
         {
           "title": "路径查找器面板概述",
           "url": "https://helpx.adobe.com/cn/illustrator/desktop/manage-objects/reshape-transform-objects/pathfinder-panel-overview.html"
-        },
-        {
-          "title": "Design a Modern Gradient Logo Using Adobe Illustrator’s Shape Builder Tool",
-          "url": "https://blog.spoongraphics.co.uk/tutorials/videos/design-a-modern-gradient-logo-using-adobe-illustrators-shape-builder-tool"
         }
       ],
       "path": "skills/design/illustrator/zh-CN/compound-logo/SKILL.md",
@@ -10623,8 +10712,8 @@
       "id": "illustrator/zh-CN/dimension-sheet",
       "slug": "dimension-sheet",
       "name": "illustrator-dimension-sheet",
-      "title": "给产品图标注边长、角度与孔径",
-      "description": "区分斜边实长和水平投影，按比例标出转角与圆孔直径。",
+      "title": "尺寸工具：比例、投影、角度与半径",
+      "description": "尺寸工具通过拖动方向切换对齐长度与投影长度、内角与外角、半径与直径。",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -10673,8 +10762,8 @@
       "id": "illustrator/zh-CN/dynamic-symbols",
       "slug": "dynamic-symbols",
       "name": "illustrator-dynamic-symbols",
-      "title": "用动态符号管理一组不同配色的图标",
-      "description": "给每个实例单独换色，修改符号时同步更新整组图标的结构。",
+      "title": "动态符号：实例外观覆盖与共享几何形状",
+      "description": "动态符号允许单独修改实例的填充和描边，同时让各实例的几何形状关联到同一个定义。",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -10687,8 +10776,8 @@
       "tags": [
         "动态符号",
         "实例",
-        "局部改色",
-        "图标"
+        "外观覆盖",
+        "符号定义"
       ],
       "sources": [
         {
@@ -10718,8 +10807,8 @@
       "id": "illustrator/zh-CN/envelope-lettering",
       "slug": "envelope-lettering",
       "name": "illustrator-envelope-lettering",
-      "title": "用封套扭曲把标题贴合旗面",
-      "description": "用顶层轮廓建立封套，分别调整文字和旗面，再用网格控制局部弯曲。",
+      "title": "封套扭曲：顶层对象、内容与网格编辑",
+      "description": "封套扭曲将原始图稿与变形分开，可分别修改文字、外轮廓和内部网格。",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -10732,7 +10821,7 @@
       "tags": [
         "封套扭曲",
         "用顶层对象建立",
-        "变形文字",
+        "变形",
         "网格"
       ],
       "sources": [
@@ -10759,8 +10848,8 @@
       "id": "illustrator/zh-CN/freeform-gradient",
       "slug": "freeform-gradient",
       "name": "illustrator-freeform-gradient",
-      "title": "用自由形状渐变绘制流动色带",
-      "description": "混合独立色标和弧线色标，分别控制色块的扩展范围和色带走向。",
+      "title": "自由形状渐变：点的扩展范围与曲线色标",
+      "description": "自由形状渐变可在同一填充中组合独立颜色点与沿曲线连接的色标。",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -10800,8 +10889,8 @@
       "id": "illustrator/zh-CN/gradient-mesh",
       "slug": "gradient-mesh",
       "name": "illustrator-gradient-mesh",
-      "title": "用渐变网格表现珠子的高光和反光",
-      "description": "用网格手柄塑造高光，把背光面的反光带和暗部分开控制。",
+      "title": "渐变网格：网格点布局与高光手柄控制",
+      "description": "渐变网格通过可编辑的网格点和面片分布颜色，用方向手柄控制明暗过渡的形状。",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -10841,8 +10930,8 @@
       "id": "illustrator/zh-CN/icon-export",
       "slug": "icon-export",
       "name": "illustrator-icon-export",
-      "title": "用资源导出批量生成 SVG 和多倍图标",
-      "description": "按图标收集独立资源，保留指定留白，批量导出带后缀的单倍、双倍和矢量文件。",
+      "title": "资源导出与多屏幕导出：边界、倍率和 SVG 精度",
+      "description": "资源导出跟踪所选对象，多屏幕导出可按画板边界生成多倍率 PNG 和 SVG。",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -10856,7 +10945,7 @@
         "资源导出",
         "SVG",
         "PNG",
-        "多倍图",
+        "多屏幕导出",
         "像素预览"
       ],
       "sources": [
@@ -10887,8 +10976,8 @@
       "id": "illustrator/zh-CN/inflated-icon",
       "slug": "inflated-icon",
       "name": "illustrator-inflated-icon",
-      "title": "给膨胀式 3D 图标布光并渲染",
-      "description": "对比膨胀与凸出的轮廓，调节高光和环境光，再用光线追踪输出。",
+      "title": "3D 和素材：凸出、膨胀、光照与光线追踪",
+      "description": "3D 和素材面板可在可编辑路径上控制深度、表面曲率、光照方向与渲染质量。",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -10933,8 +11022,8 @@
       "id": "illustrator/zh-CN/intertwine-rings",
       "slug": "intertwine-rings",
       "name": "illustrator-intertwine-rings",
-      "title": "用交织制作双环穿插标志",
-      "description": "只在一个交点交换前后关系，保留两条完整环形路径，方便调整穿插效果。",
+      "title": "交织：局部堆叠顺序与交叠区域选择",
+      "description": "交织可局部改变交点的前后关系，保留连续路径和其他位置的堆叠顺序。",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -10946,8 +11035,7 @@
       ],
       "tags": [
         "交织",
-        "标志",
-        "穿插",
+        "交叠区域",
         "堆叠顺序"
       ],
       "sources": [
@@ -10970,8 +11058,8 @@
       "id": "illustrator/zh-CN/isometric-ssr",
       "slug": "isometric-ssr",
       "name": "illustrator-isometric-ssr",
-      "title": "用 SSR 缩放、倾斜和旋转制作等距三视面",
-      "description": "用精确的纵向比例和三组正负角度，把平面图稿投到 30° 等距网格上。",
+      "title": "等距投影：各平面的缩放、倾斜与旋转参数",
+      "description": "缩放、倾斜和旋转（SSR）通过统一的垂直比例和三组有符号角度，将路径投影到三个等距平面。",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -10982,8 +11070,7 @@
         "windows"
       ],
       "tags": [
-        "等距网格",
-        "等轴测",
+        "等距投影",
         "SSR",
         "缩放",
         "倾斜",
@@ -11021,8 +11108,8 @@
       "id": "illustrator/zh-CN/live-paint-gaps",
       "slug": "live-paint-gaps",
       "name": "illustrator-live-paint-gaps",
-      "title": "用实时上色封住线稿缺口",
-      "description": "识别微小断口，分区上色，并把临时封口转成实际路径。",
+      "title": "实时上色：间隙检测、面填色与路径封闭",
+      "description": "实时上色的间隙选项控制上色边界，并可将临时封口转为实际路径。",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -11035,8 +11122,8 @@
       "tags": [
         "实时上色",
         "间隙选项",
-        "实时上色工具",
-        "线稿"
+        "实时上色桶",
+        "面"
       ],
       "sources": [
         {
@@ -11066,8 +11153,8 @@
       "id": "illustrator/zh-CN/map-packaging",
       "slug": "map-packaging",
       "name": "illustrator-map-packaging",
-      "title": "将成组标签映射到 3D 纸盒表面",
-      "description": "从正面轮廓凸出盒体，把整套标贴作为单个图形添加并定位到指定表面。",
+      "title": "3D 和素材：图稿映射与表面定位",
+      "description": "图形区域将图稿存为符号，可将单个或多个图形分别映射到 3D 表面。",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -11080,8 +11167,8 @@
       "tags": [
         "3D 和素材",
         "图稿映射",
-        "贴图",
-        "包装设计"
+        "表面",
+        "图形"
       ],
       "sources": [
         {
@@ -11111,8 +11198,8 @@
       "id": "illustrator/zh-CN/mask-fade",
       "slug": "mask-fade",
       "name": "illustrator-mask-fade",
-      "title": "用剪贴蒙版裁圆，再用不透明度蒙版淡出",
-      "description": "把矢量硬边裁切嵌入灰度渐隐蒙版，分别移动照片、圆框与渐变。",
+      "title": "剪贴蒙版与不透明度蒙版：边界、明度与链接",
+      "description": "剪贴蒙版限定可见轮廓，不透明度蒙版用灰度值控制轮廓内的透明程度。",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -11126,7 +11213,7 @@
         "剪贴蒙版",
         "不透明度蒙版",
         "透明度",
-        "渐隐"
+        "渐变"
       ],
       "sources": [
         {
@@ -11156,8 +11243,8 @@
       "id": "illustrator/zh-CN/pattern-brush",
       "slug": "pattern-brush",
       "name": "illustrator-pattern-brush",
-      "title": "用图案画笔制作能转角的装饰边框",
-      "description": "分别定义边线和转角图形，让装饰单元沿画框完整重复。",
+      "title": "图案画笔：图块分工、转角生成与适配方式",
+      "description": "图案画笔沿路径重复边线图块，并为转角和开放端点分别指定图块。",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -11169,9 +11256,9 @@
       ],
       "tags": [
         "图案画笔",
+        "转角图块",
         "边线图块",
-        "外角",
-        "装饰边框"
+        "间距"
       ],
       "sources": [
         {
@@ -11201,8 +11288,8 @@
       "id": "illustrator/zh-CN/pdfx-bleed",
       "slug": "pdfx-bleed",
       "name": "illustrator-pdfx-bleed",
-      "title": "按成品尺寸和出血导出 PDF/X-4 名片",
-      "description": "区分成品线与出血线，设置裁切标记偏移并指定印厂认可的 PDF/X 输出意图。",
+      "title": "PDF/X-4 输出：成品框、出血、标记位移与输出意图",
+      "description": "PDF/X-4 保留实时透明度，画板、出血和输出配置文件共同定义印刷边界与色彩条件。",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -11231,10 +11318,6 @@
         {
           "title": "PDF 标记、出血和颜色输出选项",
           "url": "https://helpx.adobe.com/cn/illustrator/desktop/save-and-export/export-files-to-different-formats/pdf-marks-bleeds-and-color-output-options.html"
-        },
-        {
-          "title": "How To Prepare a Business Card Design for Print",
-          "url": "https://blog.spoongraphics.co.uk/tutorials/how-to-prepare-a-business-card-design-for-print"
         }
       ],
       "path": "skills/design/illustrator/zh-CN/pdfx-bleed/SKILL.md",
@@ -11251,8 +11334,8 @@
       "id": "illustrator/zh-CN/pen-curvature",
       "slug": "pen-curvature",
       "name": "illustrator-pen-curvature",
-      "title": "用钢笔和曲率工具画出圆肩尖叶",
-      "description": "在最宽处控制贝塞尔曲线的切线，在叶尖拆分手柄，让两段弧线转折分明。",
+      "title": "钢笔与曲率工具：贝塞尔切线与手柄拆分",
+      "description": "钢笔工具直接控制贝塞尔手柄，曲率工具按点位生成平滑曲线，并可切换平滑点与角点。",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -11297,8 +11380,8 @@
       "id": "illustrator/zh-CN/perspective-signage",
       "slug": "perspective-signage",
       "name": "illustrator-perspective-signage",
-      "title": "在双点透视的两面墙上放置招牌",
-      "description": "把平面招牌分别贴合左右透视平面，移动时保持边缘指向消失点。",
+      "title": "透视网格与透视选择：活动平面与投影控制",
+      "description": "透视网格定义消失点，透视选择工具控制图稿在指定平面上的投影和移动，并可解除关联。",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -11342,8 +11425,8 @@
       "id": "illustrator/zh-CN/photo-mockup",
       "slug": "photo-mockup",
       "name": "illustrator-photo-mockup",
-      "title": "用模型面板把品牌标识贴到产品照片上",
-      "description": "让矢量标识顺着照片中的曲面贴合，分别修改位置和符号内容。",
+      "title": "模型面板：曲面贴合与符号编辑",
+      "description": "模型面板将矢量图贴合到位图表面，可分别调整贴图位置和符号内容。",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -11355,9 +11438,8 @@
       ],
       "tags": [
         "模型",
-        "样机",
-        "品牌设计",
-        "包装",
+        "曲面贴合",
+        "位图",
         "符号"
       ],
       "sources": [
@@ -11384,8 +11466,8 @@
       "id": "illustrator/zh-CN/radial-repeat",
       "slug": "radial-repeat",
       "name": "illustrator-radial-repeat",
-      "title": "用径向重复构造十二瓣花标",
-      "description": "用实例数确定分度，再用半径和拆分手柄控制花瓣交叠与开口。",
+      "title": "径向重复：实例数、半径与开口控制",
+      "description": "径向重复围绕中心分布关联实例，可分别调整重叠顺序、角间距和开口。",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -11397,9 +11479,9 @@
       ],
       "tags": [
         "径向重复",
-        "花标",
+        "半径",
         "实例数",
-        "对称"
+        "拆分器"
       ],
       "sources": [
         {
@@ -11425,8 +11507,8 @@
       "id": "illustrator/zh-CN/scatter-texture",
       "slug": "scatter-texture",
       "name": "illustrator-scatter-texture",
-      "title": "用散点画笔沿曲线铺颗粒",
-      "description": "随机改变大小、间距与横向散布，让颗粒顺着可编辑路径排列。",
+      "title": "散点画笔：随机范围、散布与旋转基准",
+      "description": "散点画笔可沿描边分别调整大小、间距、垂直偏移与旋转角度。",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -11438,9 +11520,9 @@
       ],
       "tags": [
         "散点画笔",
-        "颗粒",
         "随机",
-        "纹理"
+        "间距",
+        "旋转"
       ],
       "sources": [
         {
@@ -11470,8 +11552,8 @@
       "id": "illustrator/zh-CN/spot-dieline",
       "slug": "spot-dieline",
       "name": "illustrator-spot-dieline",
-      "title": "给模切线设专色并用分色预览查版",
-      "description": "让闭合刀线独占一块专色版，按印厂要求设叠印，检查刀线下方的印刷色。",
+      "title": "专色分色：模切轮廓、叠印笔触与分色预览",
+      "description": "专色色板定义独立刀版，叠印笔触决定下方印刷色是否被挖空。",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -11483,8 +11565,8 @@
       ],
       "tags": [
         "模切线",
-        "刀版",
         "专色",
+        "叠印笔触",
         "叠印预览",
         "分色预览"
       ],
@@ -11520,8 +11602,8 @@
       "id": "illustrator/zh-CN/threaded-panels",
       "slug": "threaded-panels",
       "name": "illustrator-threaded-panels",
-      "title": "让包装文案跨栏、跨面自动续排",
-      "description": "扣除内间距和栏间距算出栏宽，再将溢出文案串接到包装侧面。",
+      "title": "区域文字选项：分栏、内间距与文本串接",
+      "description": "区域文字选项将文本框可用宽度分成多栏，串接端口可将溢出文字续排到另一框中。",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -11535,7 +11617,7 @@
         "区域文字",
         "串接文本",
         "分栏",
-        "包装排版"
+        "内间距"
       ],
       "sources": [
         {
@@ -11565,8 +11647,8 @@
       "id": "illustrator/zh-CN/touch-type",
       "slug": "touch-type",
       "name": "illustrator-touch-type",
-      "title": "用可变字体和修饰文字工具精调字标",
-      "description": "用宽度轴适配版面，单独旋转一个字符，再修正两侧字距。",
+      "title": "可变字体与修饰文字工具：字轴、单字变换和字距微调",
+      "description": "可变字体轴调整所选文字的整体字形，修饰文字工具可单独变换字符并保留文字编辑能力。",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -11580,7 +11662,7 @@
         "修饰文字工具",
         "可变字体",
         "字距微调",
-        "字标"
+        "字符间距"
       ],
       "sources": [
         {
@@ -11614,8 +11696,8 @@
       "id": "illustrator/zh-CN/trace-cleanup",
       "slug": "trace-cleanup",
       "name": "illustrator-trace-cleanup",
-      "title": "把扫描墨稿描摹成干净的矢量标志",
-      "description": "扩展前平衡阈值与杂色，扩展后只简化抖动轮廓，保住字腔和细小留白。",
+      "title": "图像描摹：阈值、杂色、扩展与路径简化",
+      "description": "图像描摹在扩展前控制像素分类和路径细节，扩展后可用简化命令减少指定轮廓的锚点。",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -11664,8 +11746,8 @@
       "id": "illustrator/zh-CN/variable-badges",
       "slug": "variable-badges",
       "name": "illustrator-variable-badges",
-      "title": "用 CSV 变量批量生成活动胸牌",
-      "description": "把姓名和链接照片绑定到变量，再用动作将各行数据导出为独立编号文件。",
+      "title": "变量面板：CSV 字段绑定与数据集批量导出",
+      "description": "变量面板将 CSV 列映射到动态对象，动作面板可为每个数据集导出独立命名的文件。",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -11718,8 +11800,8 @@
       "id": "illustrator/zh-CN/vertical-cjk",
       "slug": "vertical-cjk",
       "name": "illustrator-vertical-cjk",
-      "title": "用纵中横和割注排好竖排标签",
-      "description": "将两位数日期横排在竖行内，再插入随正文流动的双行小注。",
+      "title": "东亚竖排文字：纵中横与割注设置",
+      "description": "纵中横将短字符组在竖行内横排，割注将行内注释缩小并分为多行。",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -11759,8 +11841,8 @@
       "id": "illustrator/zh-CN/width-profile",
       "slug": "width-profile",
       "name": "illustrator-width-profile",
-      "title": "用宽度工具制作可复用的书法收笔",
-      "description": "给下行笔画分配不对称宽度，两端收尖，再把粗细节奏套到另一条曲线。",
+      "title": "宽度工具：不对称描边与宽度配置文件",
+      "description": "宽度工具可分别编辑路径两侧的描边宽度，并将粗细分布保存为可复用的配置文件。",
       "app": "illustrator",
       "appName": "Adobe Illustrator",
       "appVersion": "2025+",
@@ -11772,7 +11854,7 @@
       ],
       "tags": [
         "宽度工具",
-        "书法",
+        "宽度点",
         "可变宽度",
         "宽度配置文件"
       ],

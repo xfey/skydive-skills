@@ -1,7 +1,7 @@
 ---
 name: illustrator-gradient-mesh
-title: "Model a glossy bead with Gradient Mesh"
-description: "Shape a highlight with mesh handles and keep reflected light separate from the core shadow."
+title: "Gradient Mesh: point placement, handles and highlight width"
+description: "Gradient Mesh distributes color through editable points and patches, with direction handles controlling the shape of transitions."
 app: illustrator
 app_name: "Adobe Illustrator"
 app_version: "2025+"
@@ -16,17 +16,17 @@ sources:
     url: "https://helpx.adobe.com/illustrator/desktop/paint-and-fill/create-and-edit-meshes/edit-mesh-objects.html"
 ---
 
-# Model a glossy bead with Gradient Mesh
+# Gradient Mesh: point placement, handles and highlight width
 
-Use a simple coral circle for the bead. A sparse mesh makes it easier to move the light without creating ripples.
+Each crossing carries color. The curves connecting crossings determine how that color spreads across the surface.
 
-1. Select the circle and choose `Object > Create Gradient Mesh`. Start with **4 Rows**, **4 Columns**, **Appearance > Flat** to retain the base color.
-2. Use **Mesh (U)** to select the interior intersection above and left of center. Drag pale peach from `Window > Swatches` onto that point. A drop inside a patch colors a broader area.
+1. **Set density.** Select a filled path and choose `Object > Create Gradient Mesh`. Start with a sparse grid such as **4 rows × 4 columns**. Additional lines give local control but affect neighboring patches.
+2. **Choose Appearance.** **Flat** retains the original color. **To Center** and **To Edge** add white toward the center or perimeter according to the **Highlight** percentage.
 
-![Plan the light on a 4 × 4 mesh · Curves follow the surface · Place a pale point off center](./assets/setup.svg)
+![Gradient Mesh · 4 × 4 patches · Mesh lines follow the contour · Color one intersection](./assets/setup.svg)
 
-3. Set the lower-right interior point to burgundy. Color the rim on that side a lighter red to suggest light bouncing back.
-4. With **Direct Selection (A)** shorten the handles around the peach point to tighten the glint. Keep neighboring mesh lines flowing in the same direction.
-5. Add a support point with **U** where the transition needs a sharper edge. **Option**-click (Windows **Alt**-click) a redundant mesh point to remove it.
+3. **Assign colors.** Use **Mesh (U)** to select a crossing. Drag a swatch from `Window > Swatches` onto a point for a local change or into a patch for a broader area.
+4. **Shape a highlight.** With **Direct Selection (A)** move adjacent darker points closer to a light point for a narrower transition. Drag direction handles along the desired contour. Keep neighboring mesh lines from crossing.
+5. **Refine density.** Click with **U** to insert a point. **Shift**-click to sample the existing mesh color at that position. **Option**-click (Windows **Alt**-click) a point to remove it.
 
-![Control the width of the reflection · Dark interior and lighter rim · Shorter handles focus the glint](./assets/result.svg)
+![Mesh point spacing and direction handles · Wide transition between points · Closer points narrow the highlight](./assets/result.svg)

@@ -1,14 +1,14 @@
 ---
 name: illustrator-photo-mockup
-title: "用模型面板把品牌标识贴到产品照片上"
-description: "让矢量标识顺着照片中的曲面贴合，分别修改位置和符号内容。"
+title: "模型面板：曲面贴合与符号编辑"
+description: "模型面板将矢量图贴合到位图表面，可分别调整贴图位置和符号内容。"
 app: illustrator
 app_name: "Adobe Illustrator"
 app_version: "2025+"
 category: design
 lang: zh-CN
 os: [macos, windows]
-tags: [模型, 样机, 品牌设计, 包装, 符号]
+tags: [模型, 曲面贴合, 位图, 符号]
 sources:
   - title: "创建图像模型"
     url: "https://helpx.adobe.com/cn/illustrator/desktop/manage-objects/traces-mockups-symbols/create-mockups-for-images.html"
@@ -16,17 +16,17 @@ sources:
     url: "https://helpx.adobe.com/cn/illustrator/desktop/manage-objects/traces-mockups-symbols/edit-mockups.html"
 ---
 
-# 用模型面板把品牌标识贴到产品照片上
+# 模型面板：曲面贴合与符号编辑
 
-选一张瓶身边界清晰的照片。中国大陆和俄罗斯地区需先在 Creative Cloud 的 Illustrator 加载项中添加模型功能、映射和蒙版组件。
+模型根据图像推断表面形状。同一图形在正面较宽，移到曲面边缘时会压缩。
 
-1. 按 **Cmd+G**（Windows **Ctrl+G**）把图标和字标编组，位图照片保持在组外。
-2. 用**选择工具（V）**同时选中矢量组和照片，在 `窗口 > 模型` 点**创建模型**。
+1. **准备选区**　按 **Cmd+G**（Windows **Ctrl+G**）编组矢量部件。位图留在组外。用**选择工具**（**V**）同时选中两者。
+2. **创建**　在 `窗口 > 模型` 点**创建模型**。使用内置模板时只选矢量图，点**预览模型**。中国大陆和俄罗斯地区需通过 Creative Cloud 桌面应用安装 Illustrator 加载项。
 
-![把两个独立素材组合起来，照片和编组的标识，标识位于瓶身中央](./assets/setup.svg)
+![模型的曲面贴合 · 位图与矢量图稿 · 居中放置](./assets/setup.svg)
 
-3. 从瓶身中央往侧面拖标识，图案会顺曲面压缩。单击照片外部固定位置。
-4. 要重新定位，选中图稿，在 `窗口 > 属性` 点**编辑内容**。贴图突然折弯时，将标识移离明显接缝。
-5. 改标识本身时，双击模型组，再双击图稿编辑符号。按 **Esc** 逐级退出。在**模型**面板点**释放**可分离原始对象。
+3. **贴合表面**　在图像上拖动图稿，外形会适应所在位置的表面。单击图像外部固定位置。
+4. **重新定位或改图**　在 `窗口 > 属性` 点**编辑内容**可再次移动图稿。要修改符号本身，先双击模型组，再双击图稿。
+5. **退出与分离**　按 **Esc** 逐级退出编辑。选中模型，在面板中点**释放**可分离矢量图与图像。
 
-![分别调整位置和内容，靠侧面时随曲面收窄，修改符号中的图案](./assets/result.svg)
+![位置与符号内容 · 靠侧面时随曲面收窄 · 修改符号中的图案](./assets/result.svg)

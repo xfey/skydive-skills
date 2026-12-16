@@ -1,28 +1,45 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 378" role="img" aria-labelledby="title desc" lang="zh-CN" font-family="Inter, Arial, PingFang SC, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
-<title id="title">控制反光带宽度</title>
-<desc id="desc">内部压暗，边缘提亮 · 缩短手柄收紧高光</desc>
+<title id="title">网格点间距与方向手柄</title>
+<desc id="desc">点距较大，过渡较宽 · 移近相邻点，收窄高光</desc>
 <rect x="0" y="0" width="960" height="378" rx="20" fill="#101b2b" stroke="none" stroke-width="2"/>
 <rect x="30" y="27" width="6" height="29" rx="3" fill="#ffad45" stroke="none" stroke-width="2"/>
-<text x="54" y="51" font-size="27" fill="#f1f6ff" text-anchor="start" font-weight="700">控制反光带宽度</text>
+<text x="54" y="51" font-size="27" fill="#f1f6ff" text-anchor="start" font-weight="700">网格点间距与方向手柄</text>
 <text x="926" y="50" font-size="19" fill="#ffad45" text-anchor="end" font-weight="650">02 / 02</text>
 <path d="M30 78L930 78" fill="none" stroke="#37506c" stroke-width="1.5"/>
 <rect x="30" y="97" width="440" height="256" rx="14" fill="#19293e" stroke="none" stroke-width="2"/>
 <g transform="translate(250 202) rotate(0) scale(1)" class="scene">
-<defs><radialGradient id="bead0" cx="32%" cy="30%" r="68%"><stop offset="0%" stop-color="#fff0cf"/><stop offset="11%" stop-color="#ffbe98"/><stop offset="38%" stop-color="#fe7265"/><stop offset="76%" stop-color="#870f3c"/><stop offset="100%" stop-color="#fa5869"/></radialGradient></defs>
-<circle cx="0" cy="0" r="86" fill="url(#bead0)" stroke="none" stroke-width="2"/>
-<path d="M27 41L105 26" fill="none" stroke="#b7cfe7" stroke-width="2"/>
-<text x="113" y="32" font-size="17" fill="#b7cfe7" text-anchor="start" font-weight="650">暗部</text>
-<path d="M46 68L106 65" fill="none" stroke="#b7cfe7" stroke-width="2"/>
-<text x="113" y="71" font-size="17" fill="#b7cfe7" text-anchor="start" font-weight="650">反光</text>
+<defs><radialGradient id="light0"><stop stop-color="#fffada"/><stop offset=".42" stop-color="#ffad67"/><stop offset="1" stop-color="#923252"/></radialGradient></defs>
+<rect x="-159" y="-77" width="318" height="154" rx="10" fill="#923252" stroke="none" stroke-width="2"/>
+<ellipse cx="0" cy="0" rx="148" ry="76" fill="url(#light0)"/>
+<path d="M-74 -77V77" fill="none" stroke="#101b2b" stroke-width="2"/>
+<path d="M0 -77V77" fill="none" stroke="#101b2b" stroke-width="2"/>
+<path d="M74 -77V77" fill="none" stroke="#101b2b" stroke-width="2"/>
+<path d="M-159 0Q-123 24 -74 0C-60 -8 -37 -13 0 0S60 8 74 0Q123 -24 159 0" fill="none" stroke="#101b2b" stroke-width="2"/>
+<path d="M-37 -13L37 13" fill="none" stroke="#76beff" stroke-width="3"/>
+<circle cx="-37" cy="-13" r="5" fill="#76beff" stroke="#101b2b" stroke-width="2"/>
+<circle cx="37" cy="13" r="5" fill="#76beff" stroke="#101b2b" stroke-width="2"/>
+<rect x="-6" y="-6" width="12" height="12" rx="0" fill="#fff0cf" stroke="#101b2b" stroke-width="2"/>
+<rect x="-79" y="-5" width="10" height="10" rx="0" fill="#ae3655" stroke="#101b2b" stroke-width="2"/>
+<rect x="69" y="-5" width="10" height="10" rx="0" fill="#ae3655" stroke="#101b2b" stroke-width="2"/>
 </g>
 <path d="M55 303L445 303" fill="none" stroke="#37506c" stroke-width="1.5"/>
-<text x="250" y="335" font-size="20" fill="#fff0cf" text-anchor="middle" font-weight="650">内部压暗，边缘提亮</text>
+<text x="250" y="335" font-size="20" fill="#fff0cf" text-anchor="middle" font-weight="650">点距较大，过渡较宽</text>
 <rect x="490" y="97" width="440" height="256" rx="14" fill="#19293e" stroke="none" stroke-width="2"/>
 <g transform="translate(710 202) rotate(0) scale(1)" class="scene">
-<defs><radialGradient id="bead1" cx="32%" cy="30%" r="60%"><stop offset="0%" stop-color="#fff0cf"/><stop offset="11%" stop-color="#ffbe98"/><stop offset="38%" stop-color="#fe7265"/><stop offset="76%" stop-color="#870f3c"/><stop offset="100%" stop-color="#fa5869"/></radialGradient></defs>
-<circle cx="0" cy="0" r="86" fill="url(#bead1)" stroke="none" stroke-width="2"/>
-<ellipse cx="-31" cy="-35" rx="13" ry="8" fill="#fff0cf" stroke="none" stroke-width="2"/>
+<defs><radialGradient id="light1"><stop stop-color="#fffada"/><stop offset=".42" stop-color="#ffad67"/><stop offset="1" stop-color="#923252"/></radialGradient></defs>
+<rect x="-159" y="-77" width="318" height="154" rx="10" fill="#923252" stroke="none" stroke-width="2"/>
+<ellipse cx="0" cy="0" rx="72" ry="76" fill="url(#light1)"/>
+<path d="M-36 -77V77" fill="none" stroke="#101b2b" stroke-width="2"/>
+<path d="M0 -77V77" fill="none" stroke="#101b2b" stroke-width="2"/>
+<path d="M36 -77V77" fill="none" stroke="#101b2b" stroke-width="2"/>
+<path d="M-159 0Q-123 24 -36 0C-22 -8 -18 -13 0 0S22 8 36 0Q123 -24 159 0" fill="none" stroke="#101b2b" stroke-width="2"/>
+<path d="M-18 -13L18 13" fill="none" stroke="#76beff" stroke-width="3"/>
+<circle cx="-18" cy="-13" r="5" fill="#76beff" stroke="#101b2b" stroke-width="2"/>
+<circle cx="18" cy="13" r="5" fill="#76beff" stroke="#101b2b" stroke-width="2"/>
+<rect x="-6" y="-6" width="12" height="12" rx="0" fill="#fff0cf" stroke="#101b2b" stroke-width="2"/>
+<rect x="-41" y="-5" width="10" height="10" rx="0" fill="#ae3655" stroke="#101b2b" stroke-width="2"/>
+<rect x="31" y="-5" width="10" height="10" rx="0" fill="#ae3655" stroke="#101b2b" stroke-width="2"/>
 </g>
 <path d="M515 303L905 303" fill="none" stroke="#37506c" stroke-width="1.5"/>
-<text x="710" y="335" font-size="20" fill="#55e6c3" text-anchor="middle" font-weight="650">缩短手柄收紧高光</text>
+<text x="710" y="335" font-size="20" fill="#55e6c3" text-anchor="middle" font-weight="650">移近相邻点，收窄高光</text>
 </svg>

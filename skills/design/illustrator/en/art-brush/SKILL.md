@@ -1,14 +1,14 @@
 ---
 name: illustrator-art-brush
-title: "Stretch a vine brush while protecting its tips"
-description: "Constrain stretching to the stem and recolor a black brush drawing through its stroke."
+title: "Art Brush: stretch guides, direction and colorization"
+description: "Art Brush scaling options control how one drawing fits a path and which regions retain their proportions."
 app: illustrator
 app_name: "Adobe Illustrator"
 app_version: "2025+"
 category: design
 lang: en
 os: [macos, windows]
-tags: [Art Brush, stretch guides, Tints, botanical]
+tags: [Art Brush, stretch guides, Tints, colorization]
 sources:
   - title: "Create brushes"
     url: "https://helpx.adobe.com/illustrator/desktop/paint-and-fill/apply-and-edit-strokes/create-brushes.html"
@@ -18,17 +18,17 @@ sources:
     url: "https://helpx.adobe.com/illustrator/desktop/paint-and-fill/apply-and-edit-strokes/modify-brushes.html"
 ---
 
-# Stretch a vine brush while protecting its tips
+# Art Brush: stretch guides, direction and colorization
 
-A single vine should follow the entire path with a recognizable bud at each end.
+An Art Brush maps the source once along a stroke. Use guides when the ends must keep their length as the path changes.
 
-1. Build horizontal black vector artwork with one bud at each end and a plain middle stem. Group it with **Cmd+G** (Windows **Ctrl+G**).
-2. Select it and choose `Window > Brushes`, **New Brush > Art Brush**. Set the direction arrow from the left bud toward the right.
+1. **Create.** Select vector artwork and choose `Window > Brushes` (**F5**) > **New Brush > Art Brush**. Set the **Direction** arrow to match the intended start and end of the path.
+2. **Scale.** **Stretch to Fit Stroke Length** distributes stretch across the drawing. **Scale Proportionately** changes thickness with length.
 
-![Define the stretchable section · Black source artwork · Guides surround only the stem](./assets/setup.svg)
+![Stretch Between Guides · Black source artwork · Only the middle stretches](./assets/setup.svg)
 
-3. Choose **Stretch Between Guides**. Drag the two dashed guides just inside the buds, leaving only plain stem between them.
-4. Set **Colorization > Method** to **Tints**. Apply the brush to a curved path at **1 pt** and change its stroke color. Black artwork takes the selected hue.
-5. Test on a path twice as long. If the buds elongate, double-click the brush, move the guides farther inward and choose **Apply to Strokes**.
+3. **Protect the ends.** Choose **Stretch Between Guides**. Drag each dashed guide just inside an end detail. Only the interval between them absorbs the length change.
+4. **Colorize.** Under **Colorization > Method**, **Tints** maps black to the stroke color and gray to lighter tints. **None** retains the source colors. Apply the brush with **B** or click its thumbnail with a path selected.
+5. **Edit scope.** Double-click the brush and choose **Apply to Strokes** to update existing uses. Use **Options of Selected Object** for one stroke. `Object > Expand Appearance` breaks the brush link.
 
-![Same tips on two paths · Short arc · Long arc with a new stroke color](./assets/result.svg)
+![Stroke length and tint · Shorter path · Longer path, same end dimensions](./assets/result.svg)

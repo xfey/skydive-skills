@@ -1,7 +1,7 @@
 ---
 name: illustrator-pdfx-bleed
-title: "按成品尺寸和出血导出 PDF/X-4 名片"
-description: "区分成品线与出血线，设置裁切标记偏移并指定印厂认可的 PDF/X 输出意图。"
+title: "PDF/X-4 输出：成品框、出血、标记位移与输出意图"
+description: "PDF/X-4 保留实时透明度，画板、出血和输出配置文件共同定义印刷边界与色彩条件。"
 app: illustrator
 app_name: "Adobe Illustrator"
 app_version: "2025+"
@@ -16,21 +16,19 @@ sources:
     url: "https://helpx.adobe.com/cn/illustrator/desktop/save-and-export/export-files-to-different-formats/adobe-pdf-presets.html"
   - title: "PDF 标记、出血和颜色输出选项"
     url: "https://helpx.adobe.com/cn/illustrator/desktop/save-and-export/export-files-to-different-formats/pdf-marks-bleeds-and-color-output-options.html"
-  - title: "How To Prepare a Business Card Design for Print"
-    url: "https://blog.spoongraphics.co.uk/tutorials/how-to-prepare-a-business-card-design-for-print"
 ---
 
-# 按成品尺寸和出血导出 PDF/X-4 名片
+# PDF/X-4 输出：成品框、出血、标记位移与输出意图
 
-以 **90 × 54 mm** 名片、四边各 **3 mm** 出血为例，背景覆盖 **96 × 60 mm**，画板保持成品尺寸。
+画板决定成品尺寸，出血在成品线外延伸输出区域。内侧安全边距由版面另行确定。
 
-1. 按 **Option+Cmd+P**（Windows **Alt+Ctrl+P**）打开 `文件 > 文档设置`。联动四个**出血**值，填 **3 mm** 或印厂指定值。
-2. 将所有满版背景延伸到红色出血线。文字放在裁切线以内，例如各内缩 **5 mm**。只设置出血数值不会自动补图。
+1. **设置出血**　按 **Option+Cmd+P**（Windows **Alt+Ctrl+P**）打开 `文件 > 文档设置`。按印厂要求输入**出血**值，将满版图稿延伸到红色参考线。仅设数值不会补图。
+2. **计算边界**　四边出血均为 b 时，出血框为 **(W + 2b) × (H + 2b)**。成品 90 × 54 mm、出血 3 mm 时为 96 × 60 mm。向内留 5 mm 后可用区域为 80 × 44 mm。
 
-![成品始终为 90 × 54 mm，文字向内留 5 mm，出血 3 mm 后为 96 × 60 mm](./assets/setup.svg)
+![成品始终为 90 × 54 mm · 文字向内留 5 mm · 出血 3 mm 后为 96 × 60 mm](./assets/setup.svg)
 
-3. 选 `文件 > 存储副本`，格式选 **Adobe PDF**，指定画板。印厂接受实时透明度时，选 **PDF/X-4** 预设。
-4. 在**标记和出血**勾选**使用文档出血设置**。按要求添加**裁切标记**，**位移**至少等于出血值，避免标记落进出血区。
-5. 在**输出**中使**PDF/X 输出意图配置文件名称**与约定印刷条件一致。需保留的专色不要转成印刷色。存储 PDF 后对照成品框与出血框尺寸。
+3. **选择预设**　选 `文件 > 存储副本` > **Adobe PDF**，指定画板，选择约定的 **PDF/X-4** 预设，保留实时透明度并使用色彩管理。
+4. **定位标记**　在**标记和出血**勾选**使用文档出血设置**。按需添加**裁切标记**，将**位移**设为不小于出血值，以免标记进入出血区。
+5. **设置输出意图**　在**输出**中将**PDF/X 输出意图配置文件名称**设为约定的印刷条件。另行检查颜色转换设置，保留需要的专色版。
 
-![裁切标记应留在出血区外，偏移不足，标记进入出血区，偏移至少 3 mm](./assets/result.svg)
+![裁切标记应留在出血区外 · 偏移不足，标记进入出血区 · 偏移至少 3 mm](./assets/result.svg)

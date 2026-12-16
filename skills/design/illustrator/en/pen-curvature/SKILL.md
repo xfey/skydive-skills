@@ -1,7 +1,7 @@
 ---
 name: illustrator-pen-curvature
-title: "Draw a leaf with smooth shoulders and pointed tips"
-description: "Control Bézier tangents at the widest points and split handles where two curves meet at a tip."
+title: "Pen and Curvature tools: Bézier tangents and split handles"
+description: "Pen sets explicit Bézier handles, while Curvature builds smooth segments from points and switches joins between smooth and corner."
 app: illustrator
 app_name: "Adobe Illustrator"
 app_version: "2025+"
@@ -18,17 +18,17 @@ sources:
     url: "https://helpx.adobe.com/illustrator/desktop/draw-shapes-and-paths/modify-paths/convert-anchor-points-on-a-path.html"
 ---
 
-# Draw a leaf with smooth shoulders and pointed tips
+# Pen and Curvature tools: Bézier tangents and split handles
 
-A four-point leaf needs two smooth anchors and two corners. A dent usually means the tangent changed direction too soon.
+Handle direction sets the tangent at the anchor. Length controls how far the segment follows that direction before turning.
 
-1. With **Pen (P)** click the left tip. At the highest point drag horizontally to the right with **Shift**. Start with a handle about a third of the distance to the tip.
-2. Click the right tip. At the lowest point Shift-drag left, then click the first anchor to close. Keep both horizontal tangents level.
+1. **Place anchors.** With **Pen (P)** click for a corner or drag for a smooth point. Hold **Shift** to constrain the direction to 45° increments. Drag horizontally at the top or bottom of a curve.
+2. **Control curvature.** Start with handles about a third of the span to the next anchor. Use **Direct Selection (A)** to move an anchor or lengthen a handle. Click the first anchor with **P** to close the path.
 
-![Four anchors define the silhouette · Horizontal tangent at the crown · Close at the first tip](./assets/setup.svg)
+![Pen · tangent direction and closure · Horizontal tangent at an extremum · Click the first anchor to close](./assets/setup.svg)
 
-3. With **Direct Selection (A)** move a shoulder outward. Lengthen its handles to flatten the crown without adding more anchors.
-4. For a curved approach to a sharp tip, drag out handles there with **Anchor Point (Shift+C)**. Drag one handle independently with **Option** (Windows **Alt**) to break the tangent.
-5. To reshape the silhouette with **Curvature**, double-click to toggle a corner and drag a smooth point to change the arc. Press **Esc** to finish.
+3. **Split a tangent.** While drawing with **P**, hold **Option** (Windows **Alt**) and drag the outgoing handle independently. The incoming curve keeps its direction.
+4. **Convert an existing join.** With **Anchor Point (Shift+C)** click a smooth point to retract both handles, drag from an anchor to create aligned handles, or drag one handle to break alignment.
+5. **Let Curvature interpolate.** Press **Shift + grave accent** for **Curvature**. Click to place smooth points, double-click to place a corner or toggle an existing point, and press **Esc** to finish an open path.
 
-![Handle direction at a join · Continuous tangent · Split handles at a tip](./assets/result.svg)
+![Handle direction at a join · Continuous tangent · Independent handle directions](./assets/result.svg)

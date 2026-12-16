@@ -1,14 +1,14 @@
 ---
 name: illustrator-isometric-ssr
-title: "Project three isometric faces with scale, shear and rotate"
-description: "Project flat artwork onto a 30° isometric grid with exact scale and signed angles for each face."
+title: "Isometric projection: Scale, Shear and Rotate angles by plane"
+description: "Scale, Shear and Rotate (SSR) project flat paths onto three isometric planes using one vertical scale and signed angle pairs."
 app: illustrator
 app_name: "Adobe Illustrator"
 app_version: "2025+"
 category: design
 lang: en
 os: [macos, windows]
-tags: [isometric, SSR, Scale, Shear, Rotate]
+tags: [isometric projection, SSR, Scale, Shear, Rotate]
 sources:
   - title: "Scale objects"
     url: "https://helpx.adobe.com/illustrator/desktop/manage-objects/reshape-transform-objects/scale-objects.html"
@@ -20,17 +20,17 @@ sources:
     url: "https://design.tutsplus.com/tutorials/how-to-create-advanced-isometric-illustrations-using-the-ssr-method--vector-1058"
 ---
 
-# Project three isometric faces with scale, shear and rotate
+# Isometric projection: Scale, Shear and Rotate angles by plane
 
-Start with three separate 100 px squares. Group each face with its details. Always project from a fresh flat drawing.
+Apply the three transforms in order to separate copies. These commands change path coordinates, so retain a flat source for revisions.
 
-1. For each face choose `Object > Transform > Scale`, set **Non-Uniform**, **Horizontal 100%**, **Vertical 86.6025%**. This factor is **cos 30° = √3/2**.
-2. For the top choose `Object > Transform > Shear`, **Horizontal** axis, **+30°**. Double-click **Rotate (R)** and enter **−30°**. Its bounding box is about **173.205 × 100 px**.
+1. **Scale all planes.** Choose `Object > Transform > Scale`. Select **Non-Uniform**, set horizontal to **100%** and vertical to **86.6025%** (cos 30° = √3/2).
+2. **Top plane.** In `Object > Transform > Shear`, use the **Horizontal** axis and **+30°**. Double-click **Rotate (R)** and enter **−30°**. A 100 px square becomes a rhombus about 173.205 × 100 px.
 
 ![Project the top in three operations · Vertical scale 100 × cos 30° · Shear +30° then rotate −30°](./assets/setup.svg)
 
-3. For the left face use horizontal shear **−30°**, then rotate **−30°**. For the right face shear **+30°**, then rotate **+30°**. Both outer edges should be vertical.
-4. Enable `View > Smart Guides` with **Cmd+U** (Windows **Ctrl+U**). Drag by an anchor to snap corresponding corners to the lower two edges of the diamond.
-5. For a grid, **Option**-drag (Windows **Alt**-drag) the diamond by one edge length along a slope. Repeat with **Cmd+D** (Windows **Ctrl+D**). Duplicate the row along the other slope, then choose `View > Guides > Make Guides`.
+3. **Side planes.** Starting from scaled copies, shear then rotate **−30° / −30°** for the left plane and **+30° / +30°** for the right. Both outer edges remain vertical.
+4. **Join planes.** Enable `View > Smart Guides` (**Cmd+U**, Windows **Ctrl+U**). Drag by a corner anchor to snap corresponding vertices to the lower edges of the top plane.
+5. **Repeat a grid.** **Option**-drag (Windows **Alt**-drag) a tile by one edge vector. Repeat with **Cmd+D** (Windows **Ctrl+D**), then duplicate the row along the other edge. Choose `View > Guides > Make Guides`.
 
 ![Face angles in shear / rotate order · Left −30° / −30° · Right +30° / +30° · Snap the three shared vertices](./assets/result.svg)

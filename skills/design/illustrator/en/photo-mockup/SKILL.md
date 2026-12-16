@@ -1,14 +1,14 @@
 ---
 name: illustrator-photo-mockup
-title: "Wrap a brand mark around a product photo"
-description: "Fit a vector mark to a photographed surface, reposition the artwork and revise the embedded symbol."
+title: "Mockup panel: surface fitting and symbol editing"
+description: "Mockup fits vector art to a bitmap surface and keeps its position separate from the editable symbol content."
 app: illustrator
 app_name: "Adobe Illustrator"
 app_version: "2025+"
 category: design
 lang: en
 os: [macos, windows]
-tags: [Mockup, branding, packaging, symbols]
+tags: [Mockup, surface fitting, bitmap, symbols]
 sources:
   - title: "Create mockups for images"
     url: "https://helpx.adobe.com/illustrator/desktop/manage-objects/traces-mockups-symbols/create-mockups-for-images.html"
@@ -16,17 +16,17 @@ sources:
     url: "https://helpx.adobe.com/illustrator/desktop/manage-objects/traces-mockups-symbols/edit-mockups.html"
 ---
 
-# Wrap a brand mark around a product photo
+# Mockup panel: surface fitting and symbol editing
 
-Use a bottle photo with a clearly visible side wall. In mainland China and Russia, Adobe requires the Mockup, Mapping and Masking components under Creative Cloud’s Illustrator add-ons.
+Mockup infers surface geometry from the image. The same graphic can appear wider on a front surface and compressed near a curved edge.
 
-1. Group the mark and wordmark with **Cmd+G** (Windows **Ctrl+G**). Keep the raster photo outside this group.
-2. Use **Selection (V)** to select the vector group and photo together. Open `Window > Mockup` and click **Create Mockup**.
+1. **Prepare the selection.** Group vector parts with **Cmd+G** (Windows **Ctrl+G**). Leave the bitmap outside that group. Use **Selection (V)** to select both.
+2. **Create.** In `Window > Mockup` click **Create Mockup**. For built-in templates, select just the vector art and choose **Preview Mockup**. In mainland China and Russia the Illustrator add-on is required through Creative Cloud desktop.
 
-![Combine two separate sources · Photo and grouped vector mark · Mark centered on the product](./assets/setup.svg)
+![Mockup · surface fitting · Bitmap and vector artwork · Centered placement](./assets/setup.svg)
 
-3. Drag the mark from the middle of the bottle toward its side. The artwork compresses around the surface. Click outside the image to fix its position.
-4. To move the label again select the artwork, choose `Window > Properties` and click **Edit Content**. Keep the logo away from a sharp seam if it bends abruptly.
-5. To change the mark itself, double-click the mockup group, then double-click the artwork to edit its symbol. Exit with **Esc**. Use **Release** in **Mockup** to separate the source objects.
+3. **Fit.** Drag the artwork across the image. Its shape adapts to the surface under it. Click outside the image to fix the position.
+4. **Reposition or redraw.** Use `Window > Properties` > **Edit Contents** to move the artwork again. To edit the symbol itself, double-click the mockup group, then double-click the artwork.
+5. **Exit or separate.** Press **Esc** to exit each editing level. Select the mockup and click **Release** in the panel to separate the vector artwork from the image.
 
-![Position and content are separate · Side placement follows curvature · Replace the symbol artwork](./assets/result.svg)
+![Placement and symbol content · Side placement follows curvature · Edit the symbol artwork](./assets/result.svg)

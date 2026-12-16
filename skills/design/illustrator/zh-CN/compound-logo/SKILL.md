@@ -1,14 +1,14 @@
 ---
 name: illustrator-compound-logo
-title: "用形状生成器拼云朵，给标志留一个可调的孔"
-description: "用形状生成器合并云瓣，再用路径查找器保留可以移动的镂空形状。"
+title: "形状生成器与路径查找器：区域编辑和复合形状"
+description: "形状生成器可合并或擦除指定区域，路径查找器的形状模式可保留原路径以便调整。"
 app: illustrator
 app_name: "Adobe Illustrator"
 app_version: "2025+"
 category: design
 lang: zh-CN
 os: [macos, windows]
-tags: [形状生成器, 路径查找器, 复合形状, 标志设计]
+tags: [形状生成器, 路径查找器, 复合形状, 减去顶层]
 sources:
   - title: "使用形状生成器工具创建形状"
     url: "https://helpx.adobe.com/cn/illustrator/desktop/manage-objects/reshape-transform-objects/create-shapes-using-the-shape-builder-tool.html"
@@ -16,21 +16,19 @@ sources:
     url: "https://helpx.adobe.com/cn/illustrator/desktop/manage-objects/reshape-transform-objects/create-compound-shapes-with-pathfinder.html"
   - title: "路径查找器面板概述"
     url: "https://helpx.adobe.com/cn/illustrator/desktop/manage-objects/reshape-transform-objects/pathfinder-panel-overview.html"
-  - title: "Design a Modern Gradient Logo Using Adobe Illustrator’s Shape Builder Tool"
-    url: "https://blog.spoongraphics.co.uk/tutorials/videos/design-a-modern-gradient-logo-using-adobe-illustrators-shape-builder-tool"
 ---
 
-# 用形状生成器拼云朵，给标志留一个可调的孔
+# 形状生成器与路径查找器：区域编辑和复合形状
 
-先把外轮廓拼成一条路径。内部的圆孔单独处理，方便之后调整孔径和位置。
+直接改写轮廓时可逐区编辑。需要交叠结果随组成路径变化时，使用复合形状。
 
-1. 让三个圆与底部圆角矩形相交。全选这四个对象，按 **Shift+M** 切换到**形状生成器工具**，从要保留填色的区域起拖。
-2. 拖过每条内部接缝，包括狭窄的月牙区。按住 **Option**（Windows **Alt**）单击伸出轮廓的碎片将其删除。
+1. **合并**　选中相交路径，按 **Shift+M** 切到**形状生成器工具**。悬停预览区域，拖过内部边缘即可去掉接缝并合并相邻区域。
+2. **擦除**　按住 **Option**（Windows **Alt**）单击或拖过要移除的区域。以上操作会直接修改路径。
 
-![合并云朵外轮廓，三个圆叠在底座上，拖过所有交叠区](./assets/setup.svg)
+![形状生成器合并区域 · 两条相交路径 · 拖过两条内部边缘](./assets/setup.svg)
 
-3. 把小圆放在云朵内部，置于云朵上层，同时选中两者，打开 `窗口 > 路径查找器`。
-4. 在**形状模式**下按住 **Option**（Windows **Alt**）点**减去顶层**，生成复合形状。直接单击会把相减结果固定下来。
-5. 在 `窗口 > 图层` 展开复合形状，单选小圆调整位置。需要固定轮廓时，在交付副本上点路径查找器的**扩展**。
+3. **选择模式**　按 **Shift+Cmd+F9**（Windows **Shift+Ctrl+F9**）打开 `窗口 > 路径查找器`。**合并**连接外轮廓。对于两个形状，**交集**只保留交叠区，**差集**移除交叠区。
+4. **保留可调的镂空**　将裁切路径放在底形上方。选中两者，按住 **Option**（Windows **Alt**）点**形状模式**中的**减去顶层**。直接单击会固定相减结果。
+5. **编辑组件**　用**直接选择工具**（**A**）或**图层**面板移动组件。路径查找器中的**释放复合形状**可恢复各原始对象，**扩展**只保留运算后的轮廓。
 
-![保留可编辑的圆孔，顶层圆形挖空云朵，在复合形状内移动圆孔](./assets/result.svg)
+![路径查找器的实时减去顶层 · 减去顶层路径 · 移动同一复合形状内的组件](./assets/result.svg)

@@ -1,7 +1,7 @@
 ---
 name: illustrator-mask-fade
-title: "Clip a photo to a circle and fade one edge"
-description: "Nest a hard vector crop inside a grayscale opacity mask and reposition each independently."
+title: "Clipping masks and opacity masks: boundaries, luminance and links"
+description: "Clipping masks constrain the visible outline, while opacity masks use grayscale values to vary transparency within it."
 app: illustrator
 app_name: "Adobe Illustrator"
 app_version: "2025+"
@@ -18,17 +18,17 @@ sources:
     url: "https://helpx.adobe.com/illustrator/desktop/manage-colors/apply-transparency-and-blending/invert-or-clip-opacity-masks.html"
 ---
 
-# Clip a photo to a circle and fade one edge
+# Clipping masks and opacity masks: boundaries, luminance and links
 
-The circle sets the boundary. White in the second mask reveals the artwork, black hides it and gray gives partial transparency.
+Both masks preserve the underlying artwork. Apply an opacity mask to a clipping group to combine a hard boundary with a gradual fade.
 
-1. Place a vector circle above the photo in `Window > Layers`. Select both and press **Cmd+7** (Windows **Ctrl+7**) for `Object > Clipping Mask > Make`.
-2. Expand the clip group in **Layers** and target only the photo to move the subject within the fixed circle. Reselect the entire group.
+1. **Clip.** Place a vector path above the artwork, select both and choose `Object > Clipping Mask > Make` (**Cmd+7**, Windows **Ctrl+7**). The top path defines the boundary and loses its fill and stroke.
+2. **Reposition.** Expand the clipping group entry in `Window > Layers`. Select the content or clipping path alone to move it independently. `Object > Clipping Mask > Release` separates them.
 
 ![A vector path sets the crop · Circle above the image · Hard clipping boundary](./assets/setup.svg)
 
-3. Cover the group with a white-to-black gradient rectangle. With **Gradient (G)** drag left to right. Select the rectangle and group, then click **Make Mask** in `Window > Transparency`.
-4. Click the right thumbnail and use **G** to move the black stop inward for an earlier fade. Use **Invert Mask** to swap ends. **Clip** hides any artwork outside the rectangle.
-5. Click the left thumbnail to resume editing artwork. Click the chain between thumbnails to unlink before moving the mask independently.
+3. **Mask by luminance.** Place grayscale artwork above the group, select both and click **Make Mask** in `Window > Transparency`. White reveals, black hides and middle gray gives partial opacity.
+4. **Edit the mask.** Click the right thumbnail. Use **Gradient (G)** to set the transition length. **Clip** hides areas outside the mask artwork. **Invert Mask** reverses light and dark.
+5. **Change the link.** Click the chain between thumbnails to move the mask independently. Click the left thumbnail to resume editing artwork. **Shift**-click the mask thumbnail to disable or restore it.
 
 ![Brightness controls visibility · White to black mask · Right edge fades to transparent](./assets/result.svg)

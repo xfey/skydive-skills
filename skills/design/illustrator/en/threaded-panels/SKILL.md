@@ -1,14 +1,14 @@
 ---
 name: illustrator-threaded-panels
-title: "Flow package copy through columns and panels"
-description: "Calculate the column width after insets, then thread excess copy into a second package panel."
+title: "Area Type Options: columns, insets and threaded text"
+description: "Area Type Options divide usable frame width into columns, and threaded ports route overflow to another frame."
 app: illustrator
 app_name: "Adobe Illustrator"
 app_version: "2025+"
 category: design
 lang: en
 os: [macos, windows]
-tags: [Area Type, threaded text, columns, packaging]
+tags: [Area Type, threaded text, columns, inset spacing]
 sources:
   - title: "Add rows and columns to text"
     url: "https://helpx.adobe.com/illustrator/desktop/design-with-text/add-manage-text/add-rows-and-columns-to-text.html"
@@ -18,17 +18,17 @@ sources:
     url: "https://helpx.adobe.com/illustrator/desktop/design-with-text/add-manage-text/create-text-threads-between-objects.html"
 ---
 
-# Flow package copy through columns and panels
+# Area Type Options: columns, insets and threaded text
 
-A two-column back panel and a narrow side panel can carry one continuous ingredient list.
+Columns control flow inside one area. Threads connect separate areas into one editable text flow.
 
-1. Select a **100 mm** wide area type frame. Choose `Type > Area Type Options` and set **Inset Spacing 5 mm** to hold text away from the folds.
-2. Set **Columns > Number 2**, **Gutter 4 mm** and clear **Fixed**. Each column is **(100 − 10 − 4) ÷ 2 = 43 mm** wide. Choose **Text Flow > Columns**.
+1. **Define the area.** Drag with **Type (T)** to create a frame. Select it and open `Type > Area Type Options`. Set **Inset Spacing**, then **Columns > Number** and **Gutter**.
+2. **Calculate span.** For frame width W, equal insets i, gutter g and N columns, each span is **[W − 2i − (N − 1)g] ÷ N**. With 100 mm width, 5 mm insets and a 4 mm gutter, two columns are 43 mm each.
 
 ![Divide the usable width · 5 mm inset on both sides · 43 mm + 4 mm + 43 mm](./assets/setup.svg)
 
-3. Set **First Baseline** to **Cap Height** for uppercase Roman headings or **Em Box Height** for ideographic text. Use the same offset on adjoining panels.
-4. Paste the copy with **Type (T)**. When the red plus appears, click the out port with **Selection (V)**, then click the empty side-panel path with the loaded cursor.
-5. Choose `View > Show Text Threads` and select a frame to see the connection. Resize the first frame. With **Fixed** cleared, two columns remain and the excess flows onward.
+3. **Choose resize behavior.** Enable **Fixed** to preserve column width and let the count change. Clear it to keep the count and resize columns. Set **Text Flow** to follow columns or rows.
+4. **Thread.** A red plus marks overflow. With **Selection (V)** click the out port and use the loaded text cursor to click another area’s path. Text continues there automatically.
+5. **Inspect flow.** Choose `View > Show Text Threads` and select a linked frame. Changing text, width or insets reflows the following frames in thread order.
 
-![Connect two area type frames · Red plus marks overflow · Thread into the side panel](./assets/result.svg)
+![Thread area type frames · Red plus marks overflow · Click the next frame to link](./assets/result.svg)

@@ -1,14 +1,14 @@
 ---
 name: illustrator-radial-repeat
-title: "Construct a live twelve-petal rosette"
-description: "Set angular spacing by instance count and tune overlap with the radius and split handles."
+title: "Radial Repeat: instance count, radius and split handles"
+description: "Radial Repeat distributes linked instances around a center and controls overlap, angular pitch and open sectors independently."
 app: illustrator
 app_name: "Adobe Illustrator"
 app_version: "2025+"
 category: design
 lang: en
 os: [macos, windows]
-tags: [Radial Repeat, rosette, instances, symmetry]
+tags: [Radial Repeat, radius, instances, splitters]
 sources:
   - title: "Create radial repeats"
     url: "https://helpx.adobe.com/illustrator/desktop/paint-and-fill/create-and-edit-patterns/create-radial-repeats.html"
@@ -16,17 +16,17 @@ sources:
     url: "https://helpx.adobe.com/illustrator/desktop/paint-and-fill/create-and-edit-patterns/set-radial-repeat-options.html"
 ---
 
-# Construct a live twelve-petal rosette
+# Radial Repeat: instance count, radius and split handles
 
-One petal controls the ring. Change the repetition radius to vary the central opening without redrawing the petal.
+One source drives every instance. The count sets angular spacing, while the radius sets distance from the center.
 
-1. Group a pointed petal and its vein with **Cmd+G** (Windows **Ctrl+G**). Point its tip upward and choose `Object > Repeat > Radial`.
-2. Select the repeat and open `Object > Repeat > Options`. Set **Number of instances 12** and **Radius 60 px**. The angular interval is **360° ÷ 12 = 30°**.
+1. **Create.** For a multipart source, group it with **Cmd+G** (Windows **Ctrl+G**). Select the source and choose `Object > Repeat > Radial`.
+2. **Set pitch.** Drag the instance handle or use `Object > Repeat > Options` > **Number of instances**. A full circle with N instances has an angular pitch of **360° ÷ N**. At 12 instances the interval is 30°.
 
-![Use one source for a full circle · Petal and vein grouped · 12 instances at 30° intervals](./assets/setup.svg)
+![Radial Repeat · angular spacing · One source object · 12 instances at 30° intervals](./assets/setup.svg)
 
-3. Drag the circular radius handle inward until neighboring bases overlap. The corner handle scales the entire arrangement, including the petals.
-4. Double-click a petal, then use **Direct Selection (A)** to broaden one shoulder. All twelve instances follow. Press **Esc** to leave isolation.
-5. For an open wreath drag a splitter on the circle to hide a sector. Changing the instance count instead redistributes petals around the ring.
+3. **Set radius.** Drag the circular radius handle inward for closer spacing or enter **Radius** in the options. A bounding-box corner scales the entire repeat, including the source shapes.
+4. **Open a sector.** Drag the splitters on the circle to omit instances without redistributing the rest. **Reverse Overlap** changes which neighbor appears on top when shapes intersect.
+5. **Edit or expand.** Double-click an instance and adjust the source with **Direct Selection (A)**. All copies update. Press **Esc** to exit. `Object > Expand` converts the repeat into ordinary grouped artwork.
 
-![Adjust the opening · Smaller radius, tighter center · Split the ring to leave a gap](./assets/result.svg)
+![Radius and split handles · Smaller radius, same instance size · Splitters omit a sector](./assets/result.svg)

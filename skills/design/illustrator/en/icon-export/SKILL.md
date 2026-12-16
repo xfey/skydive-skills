@@ -1,14 +1,14 @@
 ---
 name: illustrator-icon-export
-title: "Export an icon family as SVG and scaled PNGs"
-description: "Collect grouped icons separately, preserve intended padding and export named 1×, 2× and vector files."
+title: "Asset Export and Export for Screens: bounds, scales and SVG precision"
+description: "Asset Export tracks selected objects, while Export for Screens preserves artboard bounds for multi-scale PNG and SVG output."
 app: illustrator
 app_name: "Adobe Illustrator"
 app_version: "2025+"
 category: design
 lang: en
 os: [macos, windows]
-tags: [Asset Export, SVG, PNG, Export for Screens, pixel preview]
+tags: [Asset Export, SVG, PNG, Export for Screens, Pixel Preview]
 sources:
   - title: "Collect and export assets from the Asset Export panel"
     url: "https://helpx.adobe.com/illustrator/desktop/save-and-export/export-files-to-different-formats/collect-and-export-assets-from-asset-export-panel.html"
@@ -18,17 +18,17 @@ sources:
     url: "https://helpx.adobe.com/illustrator/desktop/measure-and-align/grids-and-guides/draw-pixel-perfect-art.html"
 ---
 
-# Export an icon family as SVG and scaled PNGs
+# Asset Export and Export for Screens: bounds, scales and SVG precision
 
-Asset bounds follow the artwork. When a 20 px drawing must sit inside a 24 px canvas, use `File > Export > Export for Screens` and select **Artboards** to preserve padding.
+Use asset bounds for a tight crop and artboards for fixed dimensions including transparent margins.
 
-1. Press **Option+Cmd+Y** (Windows **Alt+Ctrl+Y**) for `View > Pixel Preview` to inspect small icons. Group each icon separately with **Cmd+G** (Windows **Ctrl+G**) so its parts travel together.
-2. Select the groups, right-click and choose **Collect for Export > As Multiple Assets**. In `Window > Asset Export` rename each thumbnail, for example **pin** and **sun**.
+1. **Collect.** Group each unit with **Cmd+G** (Windows **Ctrl+G**). Right-click and choose **Collect for Export > As Multiple Assets**. Rename the thumbnails in `Window > Asset Export`.
+2. **Choose bounds.** Open `File > Export > Export for Screens` (**Option+Cmd+E**, Windows **Alt+Ctrl+E**). Choose **Assets** or **Artboards**. A centered 20 px object on a 24 px artboard gets 2 px on each side only with artboard export.
 
 ![Choose the export boundary · Tight asset · 20 px · Padded artboard · 24 px](./assets/setup.svg)
 
-3. Select the thumbnails. Use **Add Scale** to create rows for **1x PNG**, **2x PNG** with suffix **@2x**, and **SVG** with no suffix.
-4. Open the panel menu’s **Format Settings**. Set PNG background to transparent. For SVG start at three decimal places and increase precision if fine curves shift.
-5. Click **Export** and choose the folder. A **24 px** asset produces **24 px** and **48 px** PNGs. Source edits refresh the thumbnails. Export again to update the files.
+3. **Set scales.** Use **Add Scale** for separate **1x PNG**, **2x PNG** and **SVG** rows. Add the suffix `@2x` to distinguish the larger bitmap. A 24 px width yields 24 and 48 pixels.
+4. **Tune formats.** In **Format Settings**, set the PNG background to transparent. SVG **Decimal** controls coordinate rounding. Start at 3 and increase for small curves that lose detail.
+5. **Refresh files.** `View > Pixel Preview` (**Option+Cmd+Y**, Windows **Alt+Ctrl+Y**) reveals pixel alignment. Source edits refresh collected thumbnails automatically. Export again to update files on disk.
 
-![One icon, three outputs · Scale and suffix settings · Two PNG sizes and one SVG](./assets/result.svg)
+![Export scales and formats · Scale and suffix settings · Two PNG sizes and one SVG](./assets/result.svg)

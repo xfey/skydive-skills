@@ -1,30 +1,30 @@
 ---
 name: illustrator-intertwine-rings
-title: "Weave two rings into an editable monogram"
-description: "Reverse one crossing locally, then refine the weave without cutting the ring paths."
+title: "Intertwine: local stacking order and overlap selection"
+description: "Intertwine reverses stacking at selected crossings while preserving continuous paths and the order elsewhere."
 app: illustrator
 app_name: "Adobe Illustrator"
 app_version: "2025+"
 category: design
 lang: en
 os: [macos, windows]
-tags: [Intertwine, logo, overlap, stacking order]
+tags: [Intertwine, overlap, stacking order]
 sources:
   - title: "Intertwine objects"
     url: "https://helpx.adobe.com/illustrator/desktop/manage-objects/reshape-transform-objects/create-intertwined-objects.html"
 ---
 
-# Weave two rings into an editable monogram
+# Intertwine: local stacking order and overlap selection
 
-For a chain link, the same ring must pass over at one crossing and under at the other.
+The Intertwine group stores local stacking changes. Each crossing can have a different object in front.
 
-1. Overlap two unfilled circles with contrasting **16 pt** strokes. Keep the two crossing regions separate. Select both rings with **Selection (V)**.
-2. Choose `Object > Intertwine > Make`. Hover over the upper crossing and click when only that region highlights.
+1. **Make a group.** Select overlapping objects with **V** and choose `Object > Intertwine > Make`. Illustrator adds an **Intertwine** group in `Window > Layers`.
+2. **Pick a crossing.** Hover over a two-object overlap and click the highlight to swap the order there. Other crossings retain their order.
 
 ![Isolate one crossing · Orange above at both joins · Loop around the upper join](./assets/setup.svg)
 
-3. If a nearby stroke catches the pointer, draw a closed loop around just the upper crossing instead. **Shift**-drag draws a rectangular region.
-4. Select the group and choose `Object > Intertwine > Edit` to change another crossing. With three strands, encircle the junction, then right-click the highlighted strand to set its order.
-5. Drag another path into the existing **Intertwine** group in `Window > Layers`. Nested intertwines are unsupported. Use `Object > Intertwine > Release` to restore global stacking.
+3. **Limit the area.** Draw a closed loop around the crossing or hold **Shift** while dragging a rectangle. Keep adjacent overlaps outside the selection.
+4. **Order multiple paths.** Enclose the overlap, hover over the desired path and right-click it. Move it one level forward or backward, or send it directly to the front or back.
+5. **Revise.** Use `Object > Intertwine > Edit` or drag additional paths into the group in **Layers**. Nested intertwines, Live Paint, repeats and graphs are unsupported. **Release** restores the original objects.
 
 ![Read each strand through the join · Upper crossing · teal above · Lower crossing · orange above](./assets/result.svg)

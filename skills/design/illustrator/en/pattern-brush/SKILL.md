@@ -1,14 +1,14 @@
 ---
 name: illustrator-pattern-brush
-title: "Wrap a Pattern Brush around frame corners"
-description: "Define side and corner artwork, then distribute complete repeats along a frame."
+title: "Pattern Brush: tile roles, corner generation and fit modes"
+description: "Pattern Brush repeats side tiles along a path and uses separate tiles for corners and open ends."
 app: illustrator
 app_name: "Adobe Illustrator"
 app_version: "2025+"
 category: design
 lang: en
 os: [macos, windows]
-tags: [Pattern Brush, corner tiles, border, spacing]
+tags: [Pattern Brush, corner tiles, side tiles, spacing]
 sources:
   - title: "Create brushes"
     url: "https://helpx.adobe.com/illustrator/desktop/paint-and-fill/apply-and-edit-strokes/create-brushes.html"
@@ -18,17 +18,17 @@ sources:
     url: "https://helpx.adobe.com/illustrator/desktop/paint-and-fill/apply-and-edit-strokes/modify-brushes.html"
 ---
 
-# Wrap a Pattern Brush around frame corners
+# Pattern Brush: tile roles, corner generation and fit modes
 
-A diamond border needs a repeat along each side and a separate solution for the 90° turns.
+Each segment must accommodate a whole number of repeats. Fit settings distribute the remaining length.
 
-1. Center one diamond on a horizontal rail. End the rail exactly at the tile edges at the same height. Expand any brush strokes used in the motif.
-2. Select the unit and choose `Window > Brushes`, **New Brush > Pattern Brush**. Check the **Side Tile** preview and start with **Spacing 0%**.
+1. **Create a side tile.** Align the artwork at both tile edges. Select it and choose `Window > Brushes` (**F5**) > **New Brush > Pattern Brush**. Start with **Spacing 0%** to test continuity.
+2. **Assign slots.** The side tile repeats on segments. Outer and inner corner tiles handle convex and concave turns. Start and end tiles appear only on open paths.
 
-![From a single tile to a border · Side tile with matching ends · Repeats meet at the rail](./assets/setup.svg)
+![Side tile alignment · Side tile with matching ends · Continuous join at 0% spacing](./assets/setup.svg)
 
-3. Open the outer corner tile menu and try **Auto-Centered**. For an inset corner also set the inner corner tile. Preview on a frame with a notch.
-4. Compare **Stretch to Fit** with **Add Space to Fit**. Stretch keeps the rail joined. Added space preserves the diamond proportions but can break the rail.
-5. Apply at **1 pt** before changing weight. For one frame only, select the path and use **Options of Selected Object** in **Brushes** to adjust scale.
+3. **Generate corners.** Open a corner tile menu and try **Auto-Centered**. For a specific join, save custom corner artwork as a pattern swatch and select it from the tile menu.
+4. **Fit repeats.** **Stretch to Fit** changes tile length to meet the corners. **Add Space to Fit** preserves proportions but separates tiles. **Approximate Path** adjusts the brush’s route to fit complete tiles.
+5. **Adjust scope.** Apply the brush to a selected path. Use **Options of Selected Object** for local scaling. Double-click the brush to revise its definition. `Object > Expand Appearance` converts repeats to paths.
 
-![Fit the motif around a corner · Outer and inner turns · Added space separates the rail](./assets/result.svg)
+![Corner tiles and spacing · Outer and inner turns · Added space opens the joins](./assets/result.svg)

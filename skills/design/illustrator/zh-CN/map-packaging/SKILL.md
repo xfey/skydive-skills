@@ -1,14 +1,14 @@
 ---
 name: illustrator-map-packaging
-title: "将成组标签映射到 3D 纸盒表面"
-description: "从正面轮廓凸出盒体，把整套标贴作为单个图形添加并定位到指定表面。"
+title: "3D 和素材：图稿映射与表面定位"
+description: "图形区域将图稿存为符号，可将单个或多个图形分别映射到 3D 表面。"
 app: illustrator
 app_name: "Adobe Illustrator"
 app_version: "2025+"
 category: design
 lang: zh-CN
 os: [macos, windows]
-tags: [3D 和素材, 图稿映射, 贴图, 包装设计]
+tags: [3D 和素材, 图稿映射, 表面, 图形]
 sources:
   - title: "“3D 和素材”面板选项"
     url: "https://helpx.adobe.com/cn/illustrator/desktop/special-effects-styles/create-3d-graphics/3d-materials-panel-options.html"
@@ -18,17 +18,17 @@ sources:
     url: "https://helpx.adobe.com/cn/illustrator/desktop/special-effects-styles/create-3d-graphics/add-artwork-to-the-3d-panel.html"
 ---
 
-# 将成组标签映射到 3D 纸盒表面
+# 3D 和素材：图稿映射与表面定位
 
-让标签上下边缘有明显区别，便于看出贴图是否倒置或转向。
+每个图形都有独立的表面位置。旋转 3D 对象会同时改变所有贴图的观察角度。
 
-1. 选取 **120 × 160 pt** 的纸盒正面。在 `窗口 > 3D 和素材` 选**对象 > 凸出**，设**深度 60 pt**，转到能看见正面和一个侧面的角度。
-2. 按 **Cmd+G**（Windows **Ctrl+G**）把平面标签的各部分编组。保持标签选中，打开**素材**选项卡。
+1. **显示目标表面**　选中 3D 对象，或选填色路径，在 `窗口 > 3D 和素材` 选**对象 > 凸出**。旋转对象，使目标面可见。
+2. **添加图稿**　选中平面图稿，在**素材**中点**添加素材和图形 > 作为单个图形添加**。也可按住 **Option**（Windows **Alt**）把多个对象一起拖入面板，合成一个图形。
 
-![准备盒体和图形，从正面轮廓凸出盒体，标签各部分合成单个图形](./assets/setup.svg)
+![3D 表面与图形来源 · 凸出路径 · 作为单个图形添加](./assets/setup.svg)
 
-3. 点**添加素材和图形 > 作为单个图形添加**，让标识和文字一起移动。图形保存在当前文档中。
-4. 重新选中 3D 盒体，在**素材 > 图形**中点标签缩略图。拖动蓝色构件，将标签移到正面中心。
-5. 用贴图手柄缩放到左右留白一致。略转盒体观察图案是否绕到侧面。侧标可另选一个图形独立放置。
+3. **拆分图形**　选**作为多个图形添加**可为每个对象生成独立缩略图，方便分别定位。图形作为符号保存在当前文档的 `窗口 > 符号` 中。
+4. **映射**　重新选中 3D 对象，在**素材 > 图形**点缩略图。拖动蓝色构件沿表面移动图形，用手柄调整大小。
+5. **控制跨面范围**　旋转对象查看贴图是否跨过棱边。缩小图形可限制在单面内，也可应用另一缩略图，单独定位第二个图形。
 
-![调整表面贴图，蓝色构件控制标签位置，标签留在同一个面内](./assets/result.svg)
+![图稿映射控件 · 拖动蓝色构件 · 缩放至单个表面以内](./assets/result.svg)

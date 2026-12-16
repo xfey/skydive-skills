@@ -1,14 +1,14 @@
 ---
 name: illustrator-envelope-lettering
-title: "Bend editable lettering into a pennant"
-description: "Use a top object as an envelope, switch between content and contour edits and add a mesh when needed."
+title: "Envelope Distort: top objects, contents and mesh editing"
+description: "Envelope Distort separates the original artwork from its deformation so you can change text, contour and internal mesh independently."
 app: illustrator
 app_name: "Adobe Illustrator"
 app_version: "2025+"
 category: design
 lang: en
 os: [macos, windows]
-tags: [Envelope Distort, warp, lettering, mesh]
+tags: [Envelope Distort, Make with Top Object, warp, mesh]
 sources:
   - title: "Distort objects with envelopes"
     url: "https://helpx.adobe.com/illustrator/desktop/manage-objects/reshape-transform-objects/distort-objects-with-envelopes.html"
@@ -16,17 +16,17 @@ sources:
     url: "https://helpx.adobe.com/illustrator/desktop/manage-objects/reshape-transform-objects/edit-the-contents-of-envelopes.html"
 ---
 
-# Bend editable lettering into a pennant
+# Envelope Distort: top objects, contents and mesh editing
 
-A shallow wave preserves letter widths better than a flag with a pinched end. Keep the colored flag separate from its envelope copy.
+An envelope maps artwork to a boundary. A preset warp controls the whole shape, while a mesh adds local control.
 
-1. Set a bold word and draw a closed, gently waving outline. Copy the outline and paste in front with **Cmd+C**, **Cmd+F** (Windows **Ctrl+C**, **Ctrl+F**).
-2. Move the colored original behind the word. Select only the word and top outline, then choose `Object > Envelope Distort > Make with Top Object`.
+1. **Use a contour.** Place a closed path above the content. Select both and choose `Object > Envelope Distort > Make with Top Object` (**Option+Cmd+C**, Windows **Alt+Ctrl+C**). The path becomes the envelope.
+2. **Choose another method.** In the same menu, **Make with Warp** provides preset styles and bend values. **Make with Mesh** creates a rectangular grid with the specified rows and columns.
 
-![The upper path becomes the envelope · Live text and closed outline · Lettering follows the wave](./assets/setup.svg)
+![Make with Top Object · Live type and closed path · Type conforms to the envelope](./assets/setup.svg)
 
-3. Choose `Object > Envelope Distort > Edit Contents`. With **Type (T)** replace the word or adjust tracking to open tight counters.
-4. Choose **Edit Envelope** in **Control**. With **Direct Selection (A)** drag paired top and bottom handles together to shift the wave without squeezing the center.
-5. For a local bend choose `Object > Envelope Distort > Reset with Mesh`, enable **Maintain Envelope Shape** and try **2 rows × 3 columns**. Nudge an interior point with **Mesh (U)**.
+3. **Edit the source.** Choose `Object > Envelope Distort > Edit Contents`. Use **Type (T)** to change live text or **Direct Selection (A)** to edit the underlying paths.
+4. **Reshape.** Click **Edit Envelope** in the **Control** panel. Drag anchors with **A** or add points with **Mesh (U)**. For a new grid use **Reset with Mesh** and **Maintain Envelope Shape**. Start with 2 rows × 3 columns for broad bends.
+5. **Remove the envelope.** **Release** separates the undeformed source and envelope shape. **Expand** preserves the distorted result and removes the editable envelope.
 
 ![Two levels of editing · Edit Contents · change the word · Edit Envelope · move a mesh point](./assets/result.svg)

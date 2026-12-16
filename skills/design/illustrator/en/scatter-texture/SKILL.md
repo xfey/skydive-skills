@@ -1,14 +1,14 @@
 ---
 name: illustrator-scatter-texture
-title: "Brush a controlled spray of grain along a curve"
-description: "Randomize size, spacing and perpendicular offset while keeping a directional texture editable."
+title: "Scatter Brush: random ranges, offsets and rotation reference"
+description: "Scatter Brush varies size, spacing, perpendicular displacement and rotation independently along a stroke."
 app: illustrator
 app_name: "Adobe Illustrator"
 app_version: "2025+"
 category: design
 lang: en
 os: [macos, windows]
-tags: [Scatter Brush, grain, random, texture]
+tags: [Scatter Brush, random, spacing, rotation]
 sources:
   - title: "Create brushes"
     url: "https://helpx.adobe.com/illustrator/desktop/paint-and-fill/apply-and-edit-strokes/create-brushes.html"
@@ -18,17 +18,17 @@ sources:
     url: "https://helpx.adobe.com/illustrator/desktop/paint-and-fill/apply-and-edit-strokes/modify-brushes.html"
 ---
 
-# Brush a controlled spray of grain along a curve
+# Scatter Brush: random ranges, offsets and rotation reference
 
-Use a slightly irregular oval for grain so rotating the brush has a visible effect.
+Fixed values repeat consistently. Random values vary between two limits for each copy of the source.
 
-1. Select a **6 × 3 px** seed with a black fill. In `Window > Brushes` click **New Brush > Scatter Brush**. Start with a **1 pt** test stroke.
-2. Choose **Random** for **Size** and **Spacing**. Try **45–110%** size and **60–130%** spacing. Smaller spacing produces denser grain.
+1. **Create.** Select a vector shape and choose `Window > Brushes` (**F5**) > **New Brush > Scatter Brush**. Use **Paintbrush (B)** to draw a path or apply the thumbnail to an existing stroke.
+2. **Set density.** Try **Random** with **Size 45–110%** and **Spacing 60–130%**. Lower spacing packs copies closer. Keep size fixed to isolate the effect of spacing.
 
-![Vary the rhythm of a single seed · Fixed size and spacing · Random size and spacing](./assets/setup.svg)
+![Scatter Brush · size and spacing · Fixed size and spacing · Random size and spacing](./assets/setup.svg)
 
-3. Set **Scatter** to **Random**, **−180% to +180%**. Equal positive and negative limits spread marks to both sides of the path.
-4. Set **Rotation Relative to > Path** and randomize **Rotation** from **−25° to +25°**. Use **Tints** to color the grain via its stroke.
-5. Draw an arc with **Paintbrush (B)**. Double-click the brush and reduce the scatter range if grain spills over the edge. Choose **Apply to Strokes** to update existing arcs.
+3. **Set Scatter.** At 0% copies follow the centerline. A range such as **−180% to +180%** distributes centers on both sides. Use limits of the same sign to favor one side.
+4. **Choose Rotation Relative To.** **Page** uses a fixed axis. **Path** follows the local tangent. Random angles of **−25° to +25°** add variation around that reference.
+5. **Update.** Choose **Tints** to color black artwork with the stroke color. Double-click the brush and choose **Apply to Strokes** to revise existing uses. `Object > Expand Appearance` makes the copies independent.
 
 ![Scatter across a curved stroke · On the centerline · Both sides with path-relative rotation](./assets/result.svg)

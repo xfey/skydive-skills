@@ -1,14 +1,14 @@
 ---
 name: illustrator-appearance-depth
-title: "Stack two borders and a live shadow on one badge"
-description: "Order fills and strokes in Appearance, then target Transform copies to the shadow fill alone."
+title: "Appearance panel: stacked strokes and per-fill Transform effects"
+description: "Appearance controls paint order, visible stroke widths and which fill receives a live Transform effect."
 app: illustrator
 app_name: "Adobe Illustrator"
 app_version: "2025+"
 category: design
 lang: en
 os: [macos, windows]
-tags: [Appearance, Transform, multiple strokes, graphic styles]
+tags: [Appearance, Transform, multiple strokes, multiple fills, Graphic Styles]
 sources:
   - title: "Create multiple fills and strokes"
     url: "https://helpx.adobe.com/illustrator/desktop/paint-and-fill/learn-painting-basics/create-multiple-fills-and-strokes.html"
@@ -20,17 +20,17 @@ sources:
     url: "https://helpx.adobe.com/illustrator/desktop/special-effects-styles/apply-graphic-styles/apply-graphic-styles.html"
 ---
 
-# Stack two borders and a live shadow on one badge
+# Appearance panel: stacked strokes and per-fill Transform effects
 
-A badge with a 2 pt cream rim and a 3 pt dark keyline can still have a single editable outline.
+Illustrator paints the top row in front. A single path can carry several borders and offset copies.
 
-1. Select the closed path. In `Window > Appearance` place the orange **Fill** above a centered **4 pt** cream **Stroke**. The fill covers the inner half.
-2. Click **Add New Stroke**, set it to dark blue **10 pt**, and drag it below the cream stroke. The exposed outer band is (10 − 4) ÷ 2 = **3 pt**.
+1. **Stack strokes.** Select a closed path and open `Window > Appearance` (**Shift+F6**). Choose **Add New Stroke**. Drag the wider centered stroke below the narrower one and the opaque fill above both.
+2. **Calculate the bands.** The fill covers the inner halves. With 4 pt over 10 pt, the first band is 4 ÷ 2 = **2 pt** and the second is (10 − 4) ÷ 2 = **3 pt**.
 
 ![Centered strokes behind a fill · Front to back · 2 pt cream + 3 pt blue](./assets/setup.svg)
 
-3. Choose **Add New Fill**, set it to teal and drag it to the bottom. Select that fill row before choosing `Effect > Distort & Transform > Transform`.
-4. Set **Move** to **1 pt** horizontally and vertically, **Copies 10**, scale **100%**. Preview the direction and reverse the vertical sign if the shadow rises.
-5. The **Transform** link should sit under the teal fill. Click it to change depth. Drag the badge into `Window > Graphic Styles` to reuse the stack.
+3. **Target a fill.** Choose **Add New Fill**, drag it to the bottom and select its row. Apply `Effect > Distort & Transform > Transform`. Targeting the object instead repeats the whole stack.
+4. **Calculate displacement.** At 100% scale and 0° rotation, final displacement on each axis equals **Move × Copies**. Ten copies at 1 pt per axis end 10 pt away on each axis.
+5. **Revise or reuse.** Click the indented **Transform** link to edit it. Drag the object into `Window > Graphic Styles` to reuse the stack. `Object > Expand Appearance` converts the effect into separate artwork.
 
 ![Transform only the back fill · Offset per copy × 10 · One editable outline](./assets/result.svg)
