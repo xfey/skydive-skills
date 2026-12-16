@@ -1039,3 +1039,62 @@
 - **[水印位置与分节页面边框](./skills/office/word/zh-CN/watermark-page-borders/SKILL.md)** — 单独设置锚定在页眉的水印，调整页面边框的应用范围与边距。
 - **[通配符分组、重复次数与替换顺序](./skills/office/word/zh-CN/wildcard-groups/SKILL.md)** — 用 Word 通配符捕获变长文字，按组号重新组合每个匹配项。
 - **[图片文字环绕、编辑顶点与对象锚点](./skills/office/word/zh-CN/wrap-anchors/SKILL.md)** — 沿浮动图片轮廓调整文字流向，区分页面位置和段落锚点。
+
+## 效率与笔记 (`productivity`)
+
+### [Obsidian](./skills/productivity/obsidian/zh-CN/INDEX.md)
+
+- **[主题、CSS 样式代码片段与单篇笔记样式](./skills/productivity/obsidian/zh-CN/appearance-snippets/SKILL.md)** — 切换主题，重新加载本地样式表，用 cssclasses 限定规则生效的笔记。
+- **[附件目录与本地文件嵌入](./skills/productivity/obsidian/zh-CN/attachment-paths/SKILL.md)** — 控制粘贴或拖入文件的存放位置，可选仓库根目录、共享目录或相对笔记的目录。
+- **[录音机文件与播放嵌入](./skills/productivity/obsidian/zh-CN/audio-recorder/SKILL.md)** — 控制录音起止、指定附件位置，在其他笔记复用音频。
+- **[数据库卡片、封面适配与列表布局](./skills/productivity/obsidian/zh-CN/bases-cards/SKILL.md)** — 选择封面来源与裁剪方式，调整网格密度，用紧凑列表展示同一批文件。
+- **[数据库文件、命名视图与内嵌定义](./skills/productivity/obsidian/zh-CN/bases-embeds/SKILL.md)** — 创建可复用的 .base 文件，或把 YAML 视图定义保存在 Markdown 笔记内。
+- **[数据库筛选范围与嵌套逻辑组](./skills/productivity/obsidian/zh-CN/bases-filters/SKILL.md)** — 设置共享条件，单独收窄某个视图，在图形控件与表达式之间切换。
+- **[数据库公式与计算属性](./skills/productivity/obsidian/zh-CN/bases-formulas/SKILL.md)** — 组合笔记属性和文件元数据，引用其他公式并避免除零。
+- **[数据库看板分列与属性更新](./skills/productivity/obsidian/zh-CN/bases-kanban/SKILL.md)** — 按属性将文件分列，拖动卡片更新笔记值，并识别只读分组字段。
+- **[数据库表格、排序优先级与分组汇总](./skills/productivity/obsidian/zh-CN/bases-table/SKILL.md)** — 设置列显示与行高，调整多重排序顺序，按组汇总数值。
+- **[文件位置、搜索与图谱书签](./skills/productivity/obsidian/zh-CN/bookmarks/SKILL.md)** — 收藏笔记中的精确位置和可复用的视图，按书签组整理入口。
+- **[标注类型、自定义标题与嵌套折叠](./skills/productivity/obsidian/zh-CN/callouts/SKILL.md)** — 用首行语法控制标注图标、初始展开状态和引用层级。
+- **[白板卡片、笔记引用与分组](./skills/productivity/obsidian/zh-CN/canvas-cards/SKILL.md)** — 区分白板内文字与文件引用，插入媒体和网页，成组移动卡片。
+- **[白板连线、文字与箭头方向](./skills/productivity/obsidian/zh-CN/canvas-connections/SKILL.md)** — 连接卡片边缘，改接端点，设定箭头并标记白板中的关系。
+- **[白板对齐、分布、缩放与 PNG 导出](./skills/productivity/obsidian/zh-CN/canvas-layout/SKILL.md)** — 调整多张卡片间距，控制吸附，并导出整个白板或当前可见区域。
+- **[命令面板置顶与斜杠命令](./skills/productivity/obsidian/zh-CN/command-palette/SKILL.md)** — 用键盘执行命令，将常用命令置顶，也可在正文中直接调用。
+- **[日记路径、模板与启动行为](./skills/productivity/obsidian/zh-CN/daily-notes/SKILL.md)** — 自动生成日期子目录，为新日记套用模板，并在启动时打开当天日记。
+- **[阅读视图、实时阅览与源码模式](./skills/productivity/obsidian/zh-CN/editing-modes/SKILL.md)** — 控制编辑时 Markdown 标记的显示方式，并设置新标签页的视图。
+- **[嵌入查询块与复用搜索结果](./skills/productivity/obsidian/zh-CN/embedded-query/SKILL.md)** — 在笔记内显示动态搜索结果，将表达式收藏为书签，或复制固定结果列表。
+- **[笔记嵌入、图片尺寸与 PDF 页码](./skills/productivity/obsidian/zh-CN/embeds/SKILL.md)** — 嵌入持续更新的章节或块，缩放图片，设定 PDF 阅读器的起始页和高度。
+- **[本地快照间隔、差异比较与恢复](./skills/productivity/obsidian/zh-CN/file-recovery/SKILL.md)** — 查找 Markdown 或白板的早期内容，比较快照并恢复片段或整个文件。
+- **[单篇笔记中查找、全选匹配项与替换](./skills/productivity/obsidian/zh-CN/find-replace/SKILL.md)** — 逐项浏览、选中所有匹配项，或一次替换当前文件中的文字。
+- **[脚注引用、行内脚注与注释](./skills/productivity/obsidian/zh-CN/footnotes-comments/SKILL.md)** — 插入编号引用，在侧边栏检查脚注定义，并在阅读视图隐藏编辑注释。
+- **[全局与局部关系图谱、深度和颜色组](./skills/productivity/obsidian/zh-CN/graph-filters/SKILL.md)** — 用查询筛选节点，追踪链接方向，调整重叠颜色规则的优先级。
+- **[图谱力度、文本淡出与连线显示](./skills/productivity/obsidian/zh-CN/graph-forces/SKILL.md)** — 调节节点间距，辨别连线方向，控制不同缩放级别下的文字显示。
+- **[小标题路径、块 ID 与页面预览](./skills/productivity/obsidian/zh-CN/heading-block-links/SKILL.md)** — 链接到多级章节或单个段落，在全库查找候选项并就地预览。
+- **[快捷键冲突与功能区显示](./skills/productivity/obsidian/zh-CN/hotkeys-ribbon/SKILL.md)** — 按键查找冲突，恢复默认绑定，调整桌面功能区按钮的顺序与可见性。
+- **[Wiki 链接、Markdown 链接与路径解析](./skills/productivity/obsidian/zh-CN/internal-links/SKILL.md)** — 选择自动生成链接的语法和路径长度，区分单处显示名与可复用的别名。
+- **[反向链接、出链与未链接提及](./skills/productivity/obsidian/zh-CN/link-mentions/SKILL.md)** — 双向检查链接，将名称匹配转为链接，在笔记底部显示反向引用。
+- **[关联标签页与同步阅读分屏](./skills/productivity/obsidian/zh-CN/linked-views/SKILL.md)** — 将编辑区与阅读区配对，或让局部关系图谱、大纲、反向链接跟随指定标签页。
+- **[可视化表格编辑与 Markdown 对齐](./skills/productivity/obsidian/zh-CN/markdown-tables/SKILL.md)** — 移动行、按列排序，在单元格中保留链接别名和图片尺寸的竖线。
+- **[MathJax 公式与 Mermaid 图表](./skills/productivity/obsidian/zh-CN/math-mermaid/SKILL.md)** — 渲染行内与独立公式，设置图表方向，并让 Mermaid 节点链接到笔记。
+- **[多光标、矩形选择与行交换](./skills/productivity/obsidian/zh-CN/multiple-cursors/SKILL.md)** — 同时编辑离散位置或纵向文本区域，为整行移动分配快捷键。
+- **[嵌套标签树与组合搜索](./skills/productivity/obsidian/zh-CN/nested-tags/SKILL.md)** — 用斜杠组织层级标签，切换平铺与树状列表，点击组合筛选条件。
+- **[笔记重组中的选区提取与整篇合并](./skills/productivity/obsidian/zh-CN/note-composer/SKILL.md)** — 移动选区或整篇笔记，控制插入位置，设置原文替代方式与模板。
+- **[标题折叠、列表层级与大纲移动](./skills/productivity/obsidian/zh-CN/outline-folding/SKILL.md)** — 按光标位置或整篇笔记折叠内容，利用大纲移动完整章节。
+- **[PDF 页面尺寸、标题与打印样式](./skills/productivity/obsidian/zh-CN/pdf-export/SKILL.md)** — 设定纸张、页边距和缩放，用 CSS 单独控制打印页面。
+- **[PDF 跨页显示、选区链接与区域语法](./skills/productivity/obsidian/zh-CN/pdf-navigation/SKILL.md)** — 设置奇偶页配对，复制带出处的引文，辨别内置页面嵌入与可选的矩形裁剪语法。
+- **[核心插件、第三方插件与受限模式](./skills/productivity/obsidian/zh-CN/plugin-management/SKILL.md)** — 按仓库控制插件可用性，区分安装与启用，单独停用第三方扩展。
+- **[当前笔记属性与全库属性管理](./skills/productivity/obsidian/zh-CN/properties-sidebar/SKILL.md)** — 在侧栏编辑当前笔记的值，查找属性使用位置并在全库重命名。
+- **[笔记属性类型与 YAML 元数据](./skills/productivity/obsidian/zh-CN/property-types/SKILL.md)** — 设定全库统一的属性类型，填写日期与列表，在字段界面和源码之间切换。
+- **[快速切换的打开位置与新建方式](./skills/productivity/obsidian/zh-CN/quick-switcher/SKILL.md)** — 按名称或别名查找，在旁边打开匹配项，或按输入的完整名称新建笔记。
+- **[全库搜索运算符与文本范围](./skills/productivity/obsidian/zh-CN/search-scope/SKILL.md)** — 限定路径、文件名和标签，再要求关键词出现在同一行、同一块或同一章节。
+- **[任务状态、属性查询与正则表达式](./skills/productivity/obsidian/zh-CN/search-tasks-properties/SKILL.md)** — 搜索任务块和 YAML 值，区分属性缺失与空值，使用正则表达式匹配。
+- **[幻灯片分隔符与演示控制](./skills/productivity/obsidian/zh-CN/slides/SKILL.md)** — 用 Markdown 分隔页面并控制放映，区分 YAML 边界与幻灯片分隔线。
+- **[同步历史、已删除文件与配置版本](./skills/productivity/obsidian/zh-CN/sync-history/SKILL.md)** — 区分最近同步活动与可恢复版本，找回已同步文件或配置。
+- **[Obsidian 同步连接与选择性同步](./skills/productivity/obsidian/zh-CN/sync-setup/SKILL.md)** — 将多个本地仓库连接到同一远程仓库，按设备选择同步的附件、文件夹与设置。
+- **[标签页组、堆叠与独立窗口](./skills/productivity/obsidian/zh-CN/tab-groups/SKILL.md)** — 分屏调整组宽，用修饰键指定链接去向，在同一仓库的窗口之间移动标签页。
+- **[模板插入与日期时间变量](./skills/productivity/obsidian/zh-CN/templates/SKILL.md)** — 指定模板文件夹，在光标处展开变量，将模板属性合入当前笔记。
+- **[时间戳笔记与卡片盒前缀](./skills/productivity/obsidian/zh-CN/unique-notes/SKILL.md)** — 选择时间戳精度，了解同名处理方式，为卡片笔记指定专用模板。
+- **[Obsidian URI 动作与路径编码](./skills/productivity/obsidian/zh-CN/uri-actions/SKILL.md)** — 复制直达链接，按名称或 ID 指定仓库，为跳转、搜索和新建笔记编码参数。
+- **[仓库切换、独立设置与目录迁移](./skills/productivity/obsidian/zh-CN/vault-switcher/SKILL.md)** — 打开已有目录为仓库，切换独立仓库，通过管理窗口移动已关闭的仓库。
+- **[Web Clipper 网页剪藏、模板字段与仓库选择](./skills/productivity/obsidian/zh-CN/web-clipper/SKILL.md)** — 剪藏选区或文章，将网页元数据映射到笔记，下载外链图片供离线使用。
+- **[网页浏览器标签页、阅读与本地保存](./skills/productivity/obsidian/zh-CN/web-viewer/SKILL.md)** — 在桌面分屏中打开外部链接，简化网页显示，并将页面内容保存到仓库。
+- **[保存与切换工作区布局](./skills/productivity/obsidian/zh-CN/workspace-layouts/SKILL.md)** — 保存打开的文件、标签页组和侧边栏尺寸，按名称更新或加载布局。

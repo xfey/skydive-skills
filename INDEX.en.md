@@ -1039,3 +1039,62 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 - **[Watermark placement and section page borders](./skills/office/word/en/watermark-page-borders/SKILL.md)** — Isolate a header-anchored watermark and set border scope and offsets for a section.
 - **[Wildcard groups, repetition and replacement order](./skills/office/word/en/wildcard-groups/SKILL.md)** — Capture variable-length text with Word wildcards and rebuild each match from numbered groups.
 - **[Picture wrapping, edit points and object anchors](./skills/office/word/en/wrap-anchors/SKILL.md)** — Shape a text contour around a floating picture and separate its page position from its paragraph anchor.
+
+## Productivity & Notes (`productivity`)
+
+### [Obsidian](./skills/productivity/obsidian/en/INDEX.md)
+
+- **[Themes, CSS snippets and per-note classes](./skills/productivity/obsidian/en/appearance-snippets/SKILL.md)** — Switch themes, reload local stylesheets and restrict a rule to notes with a matching cssclasses value.
+- **[Attachment folders and local file embeds](./skills/productivity/obsidian/en/attachment-paths/SKILL.md)** — Route pasted or dropped files to the vault root, one shared folder or a folder relative to the note.
+- **[Audio recorder files and playback embeds](./skills/productivity/obsidian/en/audio-recorder/SKILL.md)** — Start and stop recording, choose attachment storage and reuse the saved audio in other notes.
+- **[Cards, image fitting and list layouts in Bases](./skills/productivity/obsidian/en/bases-cards/SKILL.md)** — Configure cover sources and cropping, change grid density and use a compact list for the same files.
+- **[Base files, named views and embedded definitions](./skills/productivity/obsidian/en/bases-embeds/SKILL.md)** — Create a reusable .base file or keep a YAML view definition inside a Markdown note.
+- **[Bases filters and nested Boolean groups](./skills/productivity/obsidian/en/bases-filters/SKILL.md)** — Apply shared restrictions, narrow one view and switch between a visual builder and expressions.
+- **[Bases formulas and computed properties](./skills/productivity/obsidian/en/bases-formulas/SKILL.md)** — Combine note values and file metadata, reference another formula and guard division by zero.
+- **[Kanban columns and property changes in Bases](./skills/productivity/obsidian/en/bases-kanban/SKILL.md)** — Group files into columns, move cards to update note values and distinguish read-only grouping fields.
+- **[Bases tables, sort priority and grouped summaries](./skills/productivity/obsidian/en/bases-table/SKILL.md)** — Set column visibility and row height, arrange multiple sorts and summarize values by group.
+- **[Bookmarks for positions, searches and graphs](./skills/productivity/obsidian/en/bookmarks/SKILL.md)** — Store precise note destinations and reusable views, then organize them in bookmark groups.
+- **[Callout types, custom titles and nested folds](./skills/productivity/obsidian/en/callouts/SKILL.md)** — Control a callout’s icon, initial expansion and quotation depth from its first line.
+- **[Canvas cards, note links and groups](./skills/productivity/obsidian/en/canvas-cards/SKILL.md)** — Choose board-local text or a linked file, add media and web pages, and move related cards together.
+- **[Canvas connectors, labels and arrow direction](./skills/productivity/obsidian/en/canvas-connections/SKILL.md)** — Connect card edges, redirect endpoints, set arrowheads and label relationships on a board.
+- **[Canvas alignment, distribution, zoom and PNG export](./skills/productivity/obsidian/en/canvas-layout/SKILL.md)** — Space selected cards, control snapping and export the full board or the visible region.
+- **[Command palette pins and slash commands](./skills/productivity/obsidian/en/command-palette/SKILL.md)** — Run commands from the keyboard, keep favorites above recent actions and invoke them inline.
+- **[Daily note paths, templates and startup behavior](./skills/productivity/obsidian/en/daily-notes/SKILL.md)** — Generate dated subfolders, initialize new entries and reopen the current day at launch.
+- **[Reading view, Live Preview and Source mode](./skills/productivity/obsidian/en/editing-modes/SKILL.md)** — Choose how Markdown appears while editing and set the view for new tabs.
+- **[Embedded query blocks and reusable search results](./skills/productivity/obsidian/en/embedded-query/SKILL.md)** — Render a live search in a note, bookmark the same expression or copy a fixed list of results.
+- **[Note transclusion, image dimensions and PDF embeds](./skills/productivity/obsidian/en/embeds/SKILL.md)** — Render a live section or block, scale an image and position an embedded PDF viewer.
+- **[Local snapshot intervals, differences and restoration](./skills/productivity/obsidian/en/file-recovery/SKILL.md)** — Find earlier Markdown or Canvas contents, compare snapshots and recover a fragment or a whole file.
+- **[Find, select all matches and replace in one note](./skills/productivity/obsidian/en/find-replace/SKILL.md)** — Step through occurrences, select every match or replace current-file text in one operation.
+- **[Footnote references, inline notes and comments](./skills/productivity/obsidian/en/footnotes-comments/SKILL.md)** — Place numbered references, inspect definitions in a sidebar and hide editorial comments in Reading view.
+- **[Global and local graphs, depth and color groups](./skills/productivity/obsidian/en/graph-filters/SKILL.md)** — Restrict graph nodes with queries, trace link direction and prioritize overlapping color rules.
+- **[Graph forces, label fading and link display](./skills/productivity/obsidian/en/graph-forces/SKILL.md)** — Tune graph spacing, distinguish directional edges and adjust label visibility at different zoom levels.
+- **[Heading paths, block IDs and page previews](./skills/productivity/obsidian/en/heading-block-links/SKILL.md)** — Target nested sections or a single paragraph, search vault-wide suggestions and preview a destination in place.
+- **[Hotkey conflicts and ribbon visibility](./skills/productivity/obsidian/en/hotkeys-ribbon/SKILL.md)** — Locate competing assignments, restore defaults and rearrange desktop ribbon actions.
+- **[Wikilinks, Markdown links and path resolution](./skills/productivity/obsidian/en/internal-links/SKILL.md)** — Choose generated link syntax and path depth, and distinguish a local display label from a reusable alias.
+- **[Backlinks, outgoing links and unlinked mentions](./skills/productivity/obsidian/en/link-mentions/SKILL.md)** — Inspect links in both directions, turn name matches into links and display incoming references below notes.
+- **[Linked views and synchronized reading panes](./skills/productivity/obsidian/en/linked-views/SKILL.md)** — Pair a Markdown editor with a reading pane or attach a local graph, outline or backlinks to one tab.
+- **[Visual table editing and Markdown alignment](./skills/productivity/obsidian/en/markdown-tables/SKILL.md)** — Move rows, sort by column and preserve pipes inside links and image sizes.
+- **[MathJax equations and Mermaid diagrams](./skills/productivity/obsidian/en/math-mermaid/SKILL.md)** — Render inline and display math, set diagram direction and turn Mermaid nodes into internal links.
+- **[Multiple cursors, rectangular selections and line swaps](./skills/productivity/obsidian/en/multiple-cursors/SKILL.md)** — Edit disjoint positions or a vertical strip and assign shortcuts for moving whole lines.
+- **[Nested tag trees and combined searches](./skills/productivity/obsidian/en/nested-tags/SKILL.md)** — Structure slash-separated tags, switch between flat and tree views and combine filters by clicking.
+- **[Note composer extraction and file merging](./skills/productivity/obsidian/en/note-composer/SKILL.md)** — Move a selection or a whole note, control insertion position and configure source links and templates.
+- **[Heading folds, list depth and Outline moves](./skills/productivity/obsidian/en/outline-folding/SKILL.md)** — Collapse nested content at the caret or across a note and move entire sections from Outline.
+- **[PDF page geometry, title and print styles](./skills/productivity/obsidian/en/pdf-export/SKILL.md)** — Control paper size, margins and scaling and apply CSS only to printed pages.
+- **[PDF spreads, text selection links and region syntax](./skills/productivity/obsidian/en/pdf-navigation/SKILL.md)** — Set odd or even page pairing, copy a passage with its source and distinguish page embeds from optional rectangular crops.
+- **[Core plugins, community plugins and Restricted mode](./skills/productivity/obsidian/en/plugin-management/SKILL.md)** — Control plugin availability per vault, distinguish installation from activation and isolate community extensions.
+- **[File properties and vault-wide property management](./skills/productivity/obsidian/en/properties-sidebar/SKILL.md)** — Edit values beside a note, find every use of a key and rename it across the vault.
+- **[Property types and YAML frontmatter](./skills/productivity/obsidian/en/property-types/SKILL.md)** — Set vault-wide types, enter dates and lists correctly and switch between fields and source.
+- **[Quick switcher destinations and note creation](./skills/productivity/obsidian/en/quick-switcher/SKILL.md)** — Resolve names and aliases, open matches beside the editor or create the exact typed name.
+- **[Vault search operators and text scope](./skills/productivity/obsidian/en/search-scope/SKILL.md)** — Restrict paths, names and tags, then require terms on one line, in one block or within one section.
+- **[Task state, property queries and regular expressions](./skills/productivity/obsidian/en/search-tasks-properties/SKILL.md)** — Search checkbox blocks and YAML values, distinguish absent and empty properties and apply regex patterns.
+- **[Slide separators and presentation controls](./skills/productivity/obsidian/en/slides/SKILL.md)** — Turn Markdown sections into a presentation while keeping YAML boundaries distinct from slide breaks.
+- **[Sync history, deleted files and configuration versions](./skills/productivity/obsidian/en/sync-history/SKILL.md)** — Distinguish recent activity from restorable versions and recover synced files or configuration changes.
+- **[Obsidian Sync connections and selective syncing](./skills/productivity/obsidian/en/sync-setup/SKILL.md)** — Pair local vaults with one remote vault and choose which attachments, folders and settings travel to each device.
+- **[Tab groups, stacks and pop-out windows](./skills/productivity/obsidian/en/tab-groups/SKILL.md)** — Split and resize groups, route links with modifiers and move tabs between windows of one vault.
+- **[Template insertion and date or time variables](./skills/productivity/obsidian/en/templates/SKILL.md)** — Set the templates folder, expand variables at the cursor and merge template properties into a note.
+- **[Unique note timestamps and Zettelkasten prefixes](./skills/productivity/obsidian/en/unique-notes/SKILL.md)** — Choose timestamp precision, resolve duplicate names and supply a dedicated note template.
+- **[Obsidian URI actions and encoded paths](./skills/productivity/obsidian/en/uri-actions/SKILL.md)** — Copy a deep link, address a vault by name or ID and encode parameters for navigation, searches and note creation.
+- **[Vault switcher, separate settings and folder moves](./skills/productivity/obsidian/en/vault-switcher/SKILL.md)** — Register an existing folder, switch independent vaults and relocate a closed vault through its manager.
+- **[Web Clipper capture, template fields and vault routing](./skills/productivity/obsidian/en/web-clipper/SKILL.md)** — Capture a selection or article, map site metadata into notes and download linked images for offline use.
+- **[Web viewer tabs, reading and saved pages](./skills/productivity/obsidian/en/web-viewer/SKILL.md)** — Route web links to desktop panes, simplify a page and save its content into a vault folder.
+- **[Saving and switching workspace layouts](./skills/productivity/obsidian/en/workspace-layouts/SKILL.md)** — Capture open files, tab groups and sidebar dimensions, then update or load named arrangements.

@@ -45,6 +45,13 @@
         "en": "Office & Docs",
         "zh-CN": "办公与演示"
       }
+    },
+    {
+      "id": "productivity",
+      "labels": {
+        "en": "Productivity & Notes",
+        "zh-CN": "效率与笔记"
+      }
     }
   ],
   "languages": [
@@ -471,6 +478,48 @@
       },
       "uniqueSkillCount": 54,
       "indexPath": "skills/office/word/INDEX.md"
+    },
+    {
+      "id": "obsidian",
+      "name": "Obsidian",
+      "shortName": "Obsidian",
+      "category": "productivity",
+      "aliases": [
+        "Obsidian",
+        "Obsidian Desktop",
+        "Obsidian Notes",
+        "Obsidian.md",
+        "Markdown",
+        "Zettelkasten",
+        "Obsidian Canvas",
+        "Obsidian Bases",
+        "黑曜石",
+        "双链笔记",
+        "卡片盒笔记",
+        "知识管理"
+      ],
+      "description": {
+        "en": "Link local Markdown notes, explore relationships in graphs and Canvas, and organize file properties in Bases.",
+        "zh-CN": "用双向链接组织本地 Markdown 笔记，在关系图谱和白板中探索关联，通过数据库管理笔记属性。"
+      },
+      "website": "https://obsidian.md/",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "brandColor": "#7C3AED",
+      "icon": "skills/productivity/obsidian/icon.svg",
+      "languages": [
+        "en",
+        "zh-CN"
+      ],
+      "skillCounts": {
+        "en": 54,
+        "zh-CN": 54
+      },
+      "uniqueSkillCount": 54,
+      "indexPath": "skills/productivity/obsidian/INDEX.md"
     },
     {
       "id": "after-effects",
@@ -51015,6 +51064,4668 @@
       "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/zh-CN/wrap-anchors/",
       "assets": [
         "skills/office/word/zh-CN/wrap-anchors/assets/wrap-anchors.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/en/appearance-snippets",
+      "slug": "appearance-snippets",
+      "name": "obsidian-appearance-snippets",
+      "title": "Themes, CSS snippets and per-note classes",
+      "description": "Switch themes, reload local stylesheets and restrict a rule to notes with a matching cssclasses value.",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Appearance",
+        "Themes",
+        "CSS snippets",
+        "cssclasses"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian Help · Themes",
+          "url": "https://help.obsidian.md/themes"
+        },
+        {
+          "title": "Obsidian Help · CSS snippets",
+          "url": "https://help.obsidian.md/snippets"
+        },
+        {
+          "title": "Obsidian Help · Properties",
+          "url": "https://help.obsidian.md/properties"
+        }
+      ],
+      "path": "skills/productivity/obsidian/en/appearance-snippets/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/en/appearance-snippets/SKILL.md",
+      "webPath": "skills/productivity/obsidian/en/appearance-snippets/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/en/appearance-snippets/",
+      "assets": [
+        "skills/productivity/obsidian/en/appearance-snippets/assets/appearance-snippets.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/en/attachment-paths",
+      "slug": "attachment-paths",
+      "name": "obsidian-attachment-paths",
+      "title": "Attachment folders and local file embeds",
+      "description": "Route pasted or dropped files to the vault root, one shared folder or a folder relative to the note.",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Default location for new attachments",
+        "Attachment folder path",
+        "Subfolder name"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian Help · Attachments",
+          "url": "https://help.obsidian.md/attachments"
+        },
+        {
+          "title": "Obsidian Help · Embed files",
+          "url": "https://help.obsidian.md/embeds"
+        },
+        {
+          "title": "Obsidian Help · Settings",
+          "url": "https://help.obsidian.md/settings"
+        }
+      ],
+      "path": "skills/productivity/obsidian/en/attachment-paths/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/en/attachment-paths/SKILL.md",
+      "webPath": "skills/productivity/obsidian/en/attachment-paths/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/en/attachment-paths/",
+      "assets": [
+        "skills/productivity/obsidian/en/attachment-paths/assets/attachment-paths.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/en/audio-recorder",
+      "slug": "audio-recorder",
+      "name": "obsidian-audio-recorder",
+      "title": "Audio recorder files and playback embeds",
+      "description": "Start and stop recording, choose attachment storage and reuse the saved audio in other notes.",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Audio recorder",
+        "Start/stop recording",
+        "Default location for new attachments"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian Help · Audio recorder",
+          "url": "https://help.obsidian.md/plugins/audio-recorder"
+        },
+        {
+          "title": "Obsidian Help · Attachments",
+          "url": "https://help.obsidian.md/attachments"
+        },
+        {
+          "title": "Obsidian Help · Embed files",
+          "url": "https://help.obsidian.md/embeds"
+        }
+      ],
+      "path": "skills/productivity/obsidian/en/audio-recorder/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/en/audio-recorder/SKILL.md",
+      "webPath": "skills/productivity/obsidian/en/audio-recorder/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/en/audio-recorder/",
+      "assets": [
+        "skills/productivity/obsidian/en/audio-recorder/assets/audio-recorder.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/en/bases-cards",
+      "slug": "bases-cards",
+      "name": "obsidian-bases-cards",
+      "title": "Cards, image fitting and list layouts in Bases",
+      "description": "Configure cover sources and cropping, change grid density and use a compact list for the same files.",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.9+",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Bases",
+        "Cards",
+        "Image property",
+        "Image fit"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian Help · Cards view",
+          "url": "https://help.obsidian.md/bases/views/cards"
+        },
+        {
+          "title": "Obsidian Help · List view",
+          "url": "https://help.obsidian.md/bases/views/list"
+        },
+        {
+          "title": "Obsidian Help · Views",
+          "url": "https://help.obsidian.md/bases/views"
+        }
+      ],
+      "path": "skills/productivity/obsidian/en/bases-cards/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/en/bases-cards/SKILL.md",
+      "webPath": "skills/productivity/obsidian/en/bases-cards/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/en/bases-cards/",
+      "assets": [
+        "skills/productivity/obsidian/en/bases-cards/assets/bases-cards.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/en/bases-embeds",
+      "slug": "bases-embeds",
+      "name": "obsidian-bases-embeds",
+      "title": "Base files, named views and embedded definitions",
+      "description": "Create a reusable .base file or keep a YAML view definition inside a Markdown note.",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.9+",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Bases",
+        ".base",
+        "Insert new base",
+        "Add view"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian Help · Create a base",
+          "url": "https://help.obsidian.md/bases/create-base"
+        },
+        {
+          "title": "Obsidian Help · Bases syntax",
+          "url": "https://help.obsidian.md/bases/syntax"
+        },
+        {
+          "title": "Obsidian Help · Views",
+          "url": "https://help.obsidian.md/bases/views"
+        }
+      ],
+      "path": "skills/productivity/obsidian/en/bases-embeds/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/en/bases-embeds/SKILL.md",
+      "webPath": "skills/productivity/obsidian/en/bases-embeds/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/en/bases-embeds/",
+      "assets": [
+        "skills/productivity/obsidian/en/bases-embeds/assets/bases-embeds.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/en/bases-filters",
+      "slug": "bases-filters",
+      "name": "obsidian-bases-filters",
+      "title": "Bases filters and nested Boolean groups",
+      "description": "Apply shared restrictions, narrow one view and switch between a visual builder and expressions.",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.9+",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Bases",
+        "Add filter group",
+        "Advanced filter"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian Help · Views",
+          "url": "https://help.obsidian.md/bases/views"
+        },
+        {
+          "title": "Obsidian Help · Bases syntax",
+          "url": "https://help.obsidian.md/bases/syntax"
+        },
+        {
+          "title": "Obsidian Help · Functions",
+          "url": "https://help.obsidian.md/bases/functions"
+        }
+      ],
+      "path": "skills/productivity/obsidian/en/bases-filters/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/en/bases-filters/SKILL.md",
+      "webPath": "skills/productivity/obsidian/en/bases-filters/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/en/bases-filters/",
+      "assets": [
+        "skills/productivity/obsidian/en/bases-filters/assets/bases-filters.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/en/bases-formulas",
+      "slug": "bases-formulas",
+      "name": "obsidian-bases-formulas",
+      "title": "Bases formulas and computed properties",
+      "description": "Combine note values and file metadata, reference another formula and guard division by zero.",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.9+",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Bases",
+        "Add formula",
+        "Computed properties"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian Help · Formulas",
+          "url": "https://help.obsidian.md/formulas"
+        },
+        {
+          "title": "Obsidian Help · Functions",
+          "url": "https://help.obsidian.md/bases/functions"
+        },
+        {
+          "title": "Obsidian Help · Bases syntax",
+          "url": "https://help.obsidian.md/bases/syntax"
+        }
+      ],
+      "path": "skills/productivity/obsidian/en/bases-formulas/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/en/bases-formulas/SKILL.md",
+      "webPath": "skills/productivity/obsidian/en/bases-formulas/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/en/bases-formulas/",
+      "assets": [
+        "skills/productivity/obsidian/en/bases-formulas/assets/bases-formulas.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/en/bases-kanban",
+      "slug": "bases-kanban",
+      "name": "obsidian-bases-kanban",
+      "title": "Kanban columns and property changes in Bases",
+      "description": "Group files into columns, move cards to update note values and distinguish read-only grouping fields.",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.14+",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Bases",
+        "Kanban",
+        "Group by",
+        "Column width"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian Help · Kanban view",
+          "url": "https://help.obsidian.md/bases/views/kanban"
+        },
+        {
+          "title": "Obsidian Help · Views",
+          "url": "https://help.obsidian.md/bases/views"
+        }
+      ],
+      "path": "skills/productivity/obsidian/en/bases-kanban/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/en/bases-kanban/SKILL.md",
+      "webPath": "skills/productivity/obsidian/en/bases-kanban/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/en/bases-kanban/",
+      "assets": [
+        "skills/productivity/obsidian/en/bases-kanban/assets/bases-kanban.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/en/bases-table",
+      "slug": "bases-table",
+      "name": "obsidian-bases-table",
+      "title": "Bases tables, sort priority and grouped summaries",
+      "description": "Set column visibility and row height, arrange multiple sorts and summarize values by group.",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.9+",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Bases",
+        "Table",
+        "Group by",
+        "Summarize..."
+      ],
+      "sources": [
+        {
+          "title": "Obsidian Help · Views",
+          "url": "https://help.obsidian.md/bases/views"
+        },
+        {
+          "title": "Obsidian Help · Table view",
+          "url": "https://help.obsidian.md/bases/views/table"
+        },
+        {
+          "title": "Obsidian Help · Introduction to Bases",
+          "url": "https://help.obsidian.md/bases"
+        }
+      ],
+      "path": "skills/productivity/obsidian/en/bases-table/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/en/bases-table/SKILL.md",
+      "webPath": "skills/productivity/obsidian/en/bases-table/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/en/bases-table/",
+      "assets": [
+        "skills/productivity/obsidian/en/bases-table/assets/bases-table.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/en/bookmarks",
+      "slug": "bookmarks",
+      "name": "obsidian-bookmarks",
+      "title": "Bookmarks for positions, searches and graphs",
+      "description": "Store precise note destinations and reusable views, then organize them in bookmark groups.",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Bookmarks",
+        "Bookmark group",
+        "Bookmark current search..."
+      ],
+      "sources": [
+        {
+          "title": "Obsidian Help · Bookmarks",
+          "url": "https://help.obsidian.md/plugins/bookmarks"
+        },
+        {
+          "title": "Obsidian Help · Search",
+          "url": "https://help.obsidian.md/plugins/search"
+        },
+        {
+          "title": "Obsidian Help · Graph view",
+          "url": "https://help.obsidian.md/plugins/graph"
+        }
+      ],
+      "path": "skills/productivity/obsidian/en/bookmarks/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/en/bookmarks/SKILL.md",
+      "webPath": "skills/productivity/obsidian/en/bookmarks/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/en/bookmarks/",
+      "assets": [
+        "skills/productivity/obsidian/en/bookmarks/assets/bookmarks.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/en/callouts",
+      "slug": "callouts",
+      "name": "obsidian-callouts",
+      "title": "Callout types, custom titles and nested folds",
+      "description": "Control a callout’s icon, initial expansion and quotation depth from its first line.",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Insert callout",
+        "Callout type",
+        "Tip",
+        "Warning"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian Help · Callouts",
+          "url": "https://help.obsidian.md/callouts"
+        },
+        {
+          "title": "Obsidian Help · Basic formatting syntax",
+          "url": "https://help.obsidian.md/syntax"
+        }
+      ],
+      "path": "skills/productivity/obsidian/en/callouts/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/en/callouts/SKILL.md",
+      "webPath": "skills/productivity/obsidian/en/callouts/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/en/callouts/",
+      "assets": [
+        "skills/productivity/obsidian/en/callouts/assets/callouts.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/en/canvas-cards",
+      "slug": "canvas-cards",
+      "name": "obsidian-canvas-cards",
+      "title": "Canvas cards, note links and groups",
+      "description": "Choose board-local text or a linked file, add media and web pages, and move related cards together.",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Canvas",
+        "Add note from vault",
+        "Add web page",
+        "Create group"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian Help · Canvas",
+          "url": "https://help.obsidian.md/plugins/canvas"
+        },
+        {
+          "title": "Obsidian Help · Embed files",
+          "url": "https://help.obsidian.md/embeds"
+        }
+      ],
+      "path": "skills/productivity/obsidian/en/canvas-cards/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/en/canvas-cards/SKILL.md",
+      "webPath": "skills/productivity/obsidian/en/canvas-cards/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/en/canvas-cards/",
+      "assets": [
+        "skills/productivity/obsidian/en/canvas-cards/assets/canvas-cards.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/en/canvas-connections",
+      "slug": "canvas-connections",
+      "name": "obsidian-canvas-connections",
+      "title": "Canvas connectors, labels and arrow direction",
+      "description": "Connect card edges, redirect endpoints, set arrowheads and label relationships on a board.",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Canvas",
+        "Line direction",
+        "Edit label",
+        "Follow connection"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian Help · Canvas",
+          "url": "https://help.obsidian.md/plugins/canvas"
+        },
+        {
+          "title": "Obsidian Help · Core plugins",
+          "url": "https://help.obsidian.md/plugins"
+        }
+      ],
+      "path": "skills/productivity/obsidian/en/canvas-connections/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/en/canvas-connections/SKILL.md",
+      "webPath": "skills/productivity/obsidian/en/canvas-connections/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/en/canvas-connections/",
+      "assets": [
+        "skills/productivity/obsidian/en/canvas-connections/assets/canvas-connections.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/en/canvas-layout",
+      "slug": "canvas-layout",
+      "name": "obsidian-canvas-layout",
+      "title": "Canvas alignment, distribution, zoom and PNG export",
+      "description": "Space selected cards, control snapping and export the full board or the visible region.",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Canvas",
+        "Align",
+        "Zoom to selection",
+        "Export as image"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian Help · Canvas",
+          "url": "https://help.obsidian.md/plugins/canvas"
+        },
+        {
+          "title": "Obsidian Help · Hotkeys",
+          "url": "https://help.obsidian.md/hotkeys"
+        }
+      ],
+      "path": "skills/productivity/obsidian/en/canvas-layout/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/en/canvas-layout/SKILL.md",
+      "webPath": "skills/productivity/obsidian/en/canvas-layout/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/en/canvas-layout/",
+      "assets": [
+        "skills/productivity/obsidian/en/canvas-layout/assets/canvas-layout.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/en/command-palette",
+      "slug": "command-palette",
+      "name": "obsidian-command-palette",
+      "title": "Command palette pins and slash commands",
+      "description": "Run commands from the keyboard, keep favorites above recent actions and invoke them inline.",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Command palette",
+        "Pinned commands",
+        "Slash commands"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian Help · Command palette",
+          "url": "https://help.obsidian.md/plugins/command-palette"
+        },
+        {
+          "title": "Obsidian Help · Slash commands",
+          "url": "https://help.obsidian.md/plugins/slash-commands"
+        }
+      ],
+      "path": "skills/productivity/obsidian/en/command-palette/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/en/command-palette/SKILL.md",
+      "webPath": "skills/productivity/obsidian/en/command-palette/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/en/command-palette/",
+      "assets": [
+        "skills/productivity/obsidian/en/command-palette/assets/command-palette.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/en/daily-notes",
+      "slug": "daily-notes",
+      "name": "obsidian-daily-notes",
+      "title": "Daily note paths, templates and startup behavior",
+      "description": "Generate dated subfolders, initialize new entries and reopen the current day at launch.",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Daily notes",
+        "Date format",
+        "Template file location",
+        "Default file to open"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian Help · Daily notes",
+          "url": "https://help.obsidian.md/plugins/daily-notes"
+        },
+        {
+          "title": "Obsidian Help · Settings",
+          "url": "https://help.obsidian.md/settings"
+        },
+        {
+          "title": "Obsidian Help · Properties",
+          "url": "https://help.obsidian.md/properties"
+        },
+        {
+          "title": "Obsidian desktop UI strings",
+          "url": "https://github.com/obsidianmd/obsidian-translations/blob/master/translations/en.txt"
+        }
+      ],
+      "path": "skills/productivity/obsidian/en/daily-notes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/en/daily-notes/SKILL.md",
+      "webPath": "skills/productivity/obsidian/en/daily-notes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/en/daily-notes/",
+      "assets": [
+        "skills/productivity/obsidian/en/daily-notes/assets/daily-notes.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/en/editing-modes",
+      "slug": "editing-modes",
+      "name": "obsidian-editing-modes",
+      "title": "Reading view, Live Preview and Source mode",
+      "description": "Choose how Markdown appears while editing and set the view for new tabs.",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Toggle editing/reading view",
+        "Toggle Live Preview/Source mode",
+        "Default view for new tabs"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian Help · Views and editing mode",
+          "url": "https://help.obsidian.md/edit-and-read"
+        },
+        {
+          "title": "Obsidian Help · Settings",
+          "url": "https://help.obsidian.md/settings"
+        }
+      ],
+      "path": "skills/productivity/obsidian/en/editing-modes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/en/editing-modes/SKILL.md",
+      "webPath": "skills/productivity/obsidian/en/editing-modes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/en/editing-modes/",
+      "assets": [
+        "skills/productivity/obsidian/en/editing-modes/assets/editing-modes.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/en/embedded-query",
+      "slug": "embedded-query",
+      "name": "obsidian-embedded-query",
+      "title": "Embedded query blocks and reusable search results",
+      "description": "Render a live search in a note, bookmark the same expression or copy a fixed list of results.",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Search",
+        "query",
+        "Copy search results",
+        "Bookmark current search..."
+      ],
+      "sources": [
+        {
+          "title": "Obsidian Help · Search",
+          "url": "https://help.obsidian.md/plugins/search"
+        },
+        {
+          "title": "Obsidian Help · Bookmarks",
+          "url": "https://help.obsidian.md/plugins/bookmarks"
+        }
+      ],
+      "path": "skills/productivity/obsidian/en/embedded-query/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/en/embedded-query/SKILL.md",
+      "webPath": "skills/productivity/obsidian/en/embedded-query/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/en/embedded-query/",
+      "assets": [
+        "skills/productivity/obsidian/en/embedded-query/assets/embedded-query.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/en/embeds",
+      "slug": "embeds",
+      "name": "obsidian-embeds",
+      "title": "Note transclusion, image dimensions and PDF embeds",
+      "description": "Render a live section or block, scale an image and position an embedded PDF viewer.",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Attachments",
+        "PDF",
+        "Copy link to selection"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian Help · Embed files",
+          "url": "https://help.obsidian.md/embeds"
+        },
+        {
+          "title": "Obsidian Help · PDFs",
+          "url": "https://help.obsidian.md/pdf"
+        },
+        {
+          "title": "Obsidian Help · Internal links",
+          "url": "https://help.obsidian.md/links"
+        }
+      ],
+      "path": "skills/productivity/obsidian/en/embeds/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/en/embeds/SKILL.md",
+      "webPath": "skills/productivity/obsidian/en/embeds/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/en/embeds/",
+      "assets": [
+        "skills/productivity/obsidian/en/embeds/assets/embeds.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/en/file-recovery",
+      "slug": "file-recovery",
+      "name": "obsidian-file-recovery",
+      "title": "Local snapshot intervals, differences and restoration",
+      "description": "Find earlier Markdown or Canvas contents, compare snapshots and recover a fragment or a whole file.",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "File recovery",
+        "Snapshot interval",
+        "Snapshots",
+        "Show changes"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian Help · File recovery",
+          "url": "https://help.obsidian.md/plugins/file-recovery"
+        },
+        {
+          "title": "Obsidian Help · Version history",
+          "url": "https://help.obsidian.md/sync/version-history"
+        }
+      ],
+      "path": "skills/productivity/obsidian/en/file-recovery/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/en/file-recovery/SKILL.md",
+      "webPath": "skills/productivity/obsidian/en/file-recovery/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/en/file-recovery/",
+      "assets": [
+        "skills/productivity/obsidian/en/file-recovery/assets/file-recovery.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/en/find-replace",
+      "slug": "find-replace",
+      "name": "obsidian-find-replace",
+      "title": "Find, select all matches and replace in one note",
+      "description": "Step through occurrences, select every match or replace current-file text in one operation.",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Find and replace",
+        "Find all",
+        "Replace all"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian Help · Find and replace",
+          "url": "https://help.obsidian.md/find-and-replace"
+        },
+        {
+          "title": "Obsidian Help · Multiple cursors",
+          "url": "https://help.obsidian.md/multiple-cursors"
+        },
+        {
+          "title": "Obsidian Help · Search",
+          "url": "https://help.obsidian.md/plugins/search"
+        }
+      ],
+      "path": "skills/productivity/obsidian/en/find-replace/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/en/find-replace/SKILL.md",
+      "webPath": "skills/productivity/obsidian/en/find-replace/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/en/find-replace/",
+      "assets": [
+        "skills/productivity/obsidian/en/find-replace/assets/find-replace.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/en/footnotes-comments",
+      "slug": "footnotes-comments",
+      "name": "obsidian-footnotes-comments",
+      "title": "Footnote references, inline notes and comments",
+      "description": "Place numbered references, inspect definitions in a sidebar and hide editorial comments in Reading view.",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Insert footnote",
+        "Footnotes view",
+        "Toggle comment"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian Help · Basic formatting syntax",
+          "url": "https://help.obsidian.md/syntax"
+        },
+        {
+          "title": "Obsidian Help · Footnotes view",
+          "url": "https://help.obsidian.md/plugins/footnotes"
+        }
+      ],
+      "path": "skills/productivity/obsidian/en/footnotes-comments/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/en/footnotes-comments/SKILL.md",
+      "webPath": "skills/productivity/obsidian/en/footnotes-comments/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/en/footnotes-comments/",
+      "assets": [
+        "skills/productivity/obsidian/en/footnotes-comments/assets/footnotes-comments.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/en/graph-filters",
+      "slug": "graph-filters",
+      "name": "obsidian-graph-filters",
+      "title": "Global and local graphs, depth and color groups",
+      "description": "Restrict graph nodes with queries, trace link direction and prioritize overlapping color rules.",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Graph view",
+        "Local graph",
+        "Depth",
+        "Groups"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian Help · Graph view",
+          "url": "https://help.obsidian.md/plugins/graph"
+        },
+        {
+          "title": "Obsidian Help · Search",
+          "url": "https://help.obsidian.md/plugins/search"
+        },
+        {
+          "title": "Obsidian Help · Tabs",
+          "url": "https://help.obsidian.md/tabs"
+        }
+      ],
+      "path": "skills/productivity/obsidian/en/graph-filters/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/en/graph-filters/SKILL.md",
+      "webPath": "skills/productivity/obsidian/en/graph-filters/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/en/graph-filters/",
+      "assets": [
+        "skills/productivity/obsidian/en/graph-filters/assets/graph-filters.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/en/graph-forces",
+      "slug": "graph-forces",
+      "name": "obsidian-graph-forces",
+      "title": "Graph forces, label fading and link display",
+      "description": "Tune graph spacing, distinguish directional edges and adjust label visibility at different zoom levels.",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Forces",
+        "Text fade threshold",
+        "Repel force",
+        "Link distance"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian Help · Graph view",
+          "url": "https://help.obsidian.md/plugins/graph"
+        },
+        {
+          "title": "Obsidian Help · Bookmarks",
+          "url": "https://help.obsidian.md/plugins/bookmarks"
+        }
+      ],
+      "path": "skills/productivity/obsidian/en/graph-forces/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/en/graph-forces/SKILL.md",
+      "webPath": "skills/productivity/obsidian/en/graph-forces/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/en/graph-forces/",
+      "assets": [
+        "skills/productivity/obsidian/en/graph-forces/assets/graph-forces.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/en/heading-block-links",
+      "slug": "heading-block-links",
+      "name": "obsidian-heading-block-links",
+      "title": "Heading paths, block IDs and page previews",
+      "description": "Target nested sections or a single paragraph, search vault-wide suggestions and preview a destination in place.",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Rename this heading...",
+        "Rename this block ID...",
+        "Page preview"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian Help · Internal links",
+          "url": "https://help.obsidian.md/links"
+        },
+        {
+          "title": "Obsidian Help · Page preview",
+          "url": "https://help.obsidian.md/plugins/page-preview"
+        }
+      ],
+      "path": "skills/productivity/obsidian/en/heading-block-links/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/en/heading-block-links/SKILL.md",
+      "webPath": "skills/productivity/obsidian/en/heading-block-links/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/en/heading-block-links/",
+      "assets": [
+        "skills/productivity/obsidian/en/heading-block-links/assets/heading-block-links.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/en/hotkeys-ribbon",
+      "slug": "hotkeys-ribbon",
+      "name": "obsidian-hotkeys-ribbon",
+      "title": "Hotkey conflicts and ribbon visibility",
+      "description": "Locate competing assignments, restore defaults and rearrange desktop ribbon actions.",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Hotkeys",
+        "Filter by hotkey",
+        "Ribbon"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian Help · Hotkeys",
+          "url": "https://help.obsidian.md/hotkeys"
+        },
+        {
+          "title": "Obsidian Help · Ribbon",
+          "url": "https://help.obsidian.md/ribbon"
+        }
+      ],
+      "path": "skills/productivity/obsidian/en/hotkeys-ribbon/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/en/hotkeys-ribbon/SKILL.md",
+      "webPath": "skills/productivity/obsidian/en/hotkeys-ribbon/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/en/hotkeys-ribbon/",
+      "assets": [
+        "skills/productivity/obsidian/en/hotkeys-ribbon/assets/hotkeys-ribbon.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/en/internal-links",
+      "slug": "internal-links",
+      "name": "obsidian-internal-links",
+      "title": "Wikilinks, Markdown links and path resolution",
+      "description": "Choose generated link syntax and path depth, and distinguish a local display label from a reusable alias.",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Use [[Wikilinks]]",
+        "New link format",
+        "Alias",
+        "Automatically update internal links"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian Help · Internal links",
+          "url": "https://help.obsidian.md/links"
+        },
+        {
+          "title": "Obsidian Help · Aliases",
+          "url": "https://help.obsidian.md/aliases"
+        },
+        {
+          "title": "Obsidian Help · Settings",
+          "url": "https://help.obsidian.md/settings"
+        }
+      ],
+      "path": "skills/productivity/obsidian/en/internal-links/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/en/internal-links/SKILL.md",
+      "webPath": "skills/productivity/obsidian/en/internal-links/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/en/internal-links/",
+      "assets": [
+        "skills/productivity/obsidian/en/internal-links/assets/internal-links.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/en/link-mentions",
+      "slug": "link-mentions",
+      "name": "obsidian-link-mentions",
+      "title": "Backlinks, outgoing links and unlinked mentions",
+      "description": "Inspect links in both directions, turn name matches into links and display incoming references below notes.",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Backlinks",
+        "Outgoing links",
+        "Unlinked mentions",
+        "Toggle backlinks in document"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian Help · Backlinks",
+          "url": "https://help.obsidian.md/plugins/backlinks"
+        },
+        {
+          "title": "Obsidian Help · Outgoing links",
+          "url": "https://help.obsidian.md/plugins/outgoing-links"
+        },
+        {
+          "title": "Obsidian Help · Aliases",
+          "url": "https://help.obsidian.md/aliases"
+        }
+      ],
+      "path": "skills/productivity/obsidian/en/link-mentions/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/en/link-mentions/SKILL.md",
+      "webPath": "skills/productivity/obsidian/en/link-mentions/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/en/link-mentions/",
+      "assets": [
+        "skills/productivity/obsidian/en/link-mentions/assets/link-mentions.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/en/linked-views",
+      "slug": "linked-views",
+      "name": "obsidian-linked-views",
+      "title": "Linked views and synchronized reading panes",
+      "description": "Pair a Markdown editor with a reading pane or attach a local graph, outline or backlinks to one tab.",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Link with tab...",
+        "Open linked view",
+        "Local graph",
+        "Outline"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian Help · Tabs",
+          "url": "https://help.obsidian.md/tabs"
+        },
+        {
+          "title": "Obsidian Help · Views and editing mode",
+          "url": "https://help.obsidian.md/edit-and-read"
+        },
+        {
+          "title": "Obsidian Help · More options menu",
+          "url": "https://help.obsidian.md/more-options-menu"
+        }
+      ],
+      "path": "skills/productivity/obsidian/en/linked-views/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/en/linked-views/SKILL.md",
+      "webPath": "skills/productivity/obsidian/en/linked-views/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/en/linked-views/",
+      "assets": [
+        "skills/productivity/obsidian/en/linked-views/assets/linked-views.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/en/markdown-tables",
+      "slug": "markdown-tables",
+      "name": "obsidian-markdown-tables",
+      "title": "Visual table editing and Markdown alignment",
+      "description": "Move rows, sort by column and preserve pipes inside links and image sizes.",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Insert table",
+        "Row",
+        "Column",
+        "Align center"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian Help · Advanced formatting syntax",
+          "url": "https://help.obsidian.md/advanced-syntax"
+        },
+        {
+          "title": "Obsidian Help · Views and editing mode",
+          "url": "https://help.obsidian.md/edit-and-read"
+        }
+      ],
+      "path": "skills/productivity/obsidian/en/markdown-tables/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/en/markdown-tables/SKILL.md",
+      "webPath": "skills/productivity/obsidian/en/markdown-tables/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/en/markdown-tables/",
+      "assets": [
+        "skills/productivity/obsidian/en/markdown-tables/assets/markdown-tables.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/en/math-mermaid",
+      "slug": "math-mermaid",
+      "name": "obsidian-math-mermaid",
+      "title": "MathJax equations and Mermaid diagrams",
+      "description": "Render inline and display math, set diagram direction and turn Mermaid nodes into internal links.",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "MathJax",
+        "LaTeX",
+        "Mermaid",
+        "Insert math block"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian Help · Advanced formatting syntax",
+          "url": "https://help.obsidian.md/advanced-syntax"
+        },
+        {
+          "title": "Obsidian Help · Basic formatting syntax",
+          "url": "https://help.obsidian.md/syntax"
+        }
+      ],
+      "path": "skills/productivity/obsidian/en/math-mermaid/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/en/math-mermaid/SKILL.md",
+      "webPath": "skills/productivity/obsidian/en/math-mermaid/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/en/math-mermaid/",
+      "assets": [
+        "skills/productivity/obsidian/en/math-mermaid/assets/math-mermaid.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/en/multiple-cursors",
+      "slug": "multiple-cursors",
+      "name": "obsidian-multiple-cursors",
+      "title": "Multiple cursors, rectangular selections and line swaps",
+      "description": "Edit disjoint positions or a vertical strip and assign shortcuts for moving whole lines.",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Add cursor above",
+        "Add cursor below",
+        "Move line up"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian Help · Multiple cursors",
+          "url": "https://help.obsidian.md/multiple-cursors"
+        },
+        {
+          "title": "Obsidian Help · Editing shortcuts",
+          "url": "https://help.obsidian.md/editing-shortcuts"
+        },
+        {
+          "title": "Obsidian Help · Hotkeys",
+          "url": "https://help.obsidian.md/hotkeys"
+        }
+      ],
+      "path": "skills/productivity/obsidian/en/multiple-cursors/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/en/multiple-cursors/SKILL.md",
+      "webPath": "skills/productivity/obsidian/en/multiple-cursors/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/en/multiple-cursors/",
+      "assets": [
+        "skills/productivity/obsidian/en/multiple-cursors/assets/multiple-cursors.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/en/nested-tags",
+      "slug": "nested-tags",
+      "name": "obsidian-nested-tags",
+      "title": "Nested tag trees and combined searches",
+      "description": "Structure slash-separated tags, switch between flat and tree views and combine filters by clicking.",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Tags view",
+        "Show nested tags",
+        "tag:"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian Help · Tags",
+          "url": "https://help.obsidian.md/tags"
+        },
+        {
+          "title": "Obsidian Help · Tags view",
+          "url": "https://help.obsidian.md/plugins/tags"
+        },
+        {
+          "title": "Obsidian Help · Search",
+          "url": "https://help.obsidian.md/plugins/search"
+        }
+      ],
+      "path": "skills/productivity/obsidian/en/nested-tags/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/en/nested-tags/SKILL.md",
+      "webPath": "skills/productivity/obsidian/en/nested-tags/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/en/nested-tags/",
+      "assets": [
+        "skills/productivity/obsidian/en/nested-tags/assets/nested-tags.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/en/note-composer",
+      "slug": "note-composer",
+      "name": "obsidian-note-composer",
+      "title": "Note composer extraction and file merging",
+      "description": "Move a selection or a whole note, control insertion position and configure source links and templates.",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Note composer",
+        "Extract current selection...",
+        "Merge current file with another file...",
+        "Text after extraction"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian Help · Note composer",
+          "url": "https://help.obsidian.md/plugins/note-composer"
+        },
+        {
+          "title": "Obsidian Help · Internal links",
+          "url": "https://help.obsidian.md/links"
+        }
+      ],
+      "path": "skills/productivity/obsidian/en/note-composer/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/en/note-composer/SKILL.md",
+      "webPath": "skills/productivity/obsidian/en/note-composer/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/en/note-composer/",
+      "assets": [
+        "skills/productivity/obsidian/en/note-composer/assets/note-composer.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/en/outline-folding",
+      "slug": "outline-folding",
+      "name": "obsidian-outline-folding",
+      "title": "Heading folds, list depth and Outline moves",
+      "description": "Collapse nested content at the caret or across a note and move entire sections from Outline.",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Fold heading",
+        "Fold indent",
+        "Outline"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian Help · Folding",
+          "url": "https://help.obsidian.md/folding"
+        },
+        {
+          "title": "Obsidian Help · Outline",
+          "url": "https://help.obsidian.md/plugins/outline"
+        }
+      ],
+      "path": "skills/productivity/obsidian/en/outline-folding/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/en/outline-folding/SKILL.md",
+      "webPath": "skills/productivity/obsidian/en/outline-folding/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/en/outline-folding/",
+      "assets": [
+        "skills/productivity/obsidian/en/outline-folding/assets/outline-folding.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/en/pdf-export",
+      "slug": "pdf-export",
+      "name": "obsidian-pdf-export",
+      "title": "PDF page geometry, title and print styles",
+      "description": "Control paper size, margins and scaling and apply CSS only to printed pages.",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Export to PDF...",
+        "Page size",
+        "Margin",
+        "Downscale percent"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian Help · PDFs",
+          "url": "https://help.obsidian.md/pdf"
+        },
+        {
+          "title": "Obsidian Help · CSS snippets",
+          "url": "https://help.obsidian.md/snippets"
+        }
+      ],
+      "path": "skills/productivity/obsidian/en/pdf-export/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/en/pdf-export/SKILL.md",
+      "webPath": "skills/productivity/obsidian/en/pdf-export/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/en/pdf-export/",
+      "assets": [
+        "skills/productivity/obsidian/en/pdf-export/assets/pdf-export.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/en/pdf-navigation",
+      "slug": "pdf-navigation",
+      "name": "obsidian-pdf-navigation",
+      "title": "PDF spreads, text selection links and region syntax",
+      "description": "Set odd or even page pairing, copy a passage with its source and distinguish page embeds from optional rectangular crops.",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "PDF",
+        "Display options",
+        "Copy as quote",
+        "Copy link to selection"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian Help · PDFs",
+          "url": "https://help.obsidian.md/pdf"
+        },
+        {
+          "title": "Obsidian Help · Embed files",
+          "url": "https://help.obsidian.md/embeds"
+        },
+        {
+          "title": "PDF++ · Embedding rectangular selections",
+          "url": "https://ryotaushio.github.io/obsidian-pdf-plus/embedding-rectangular-selections.html"
+        }
+      ],
+      "path": "skills/productivity/obsidian/en/pdf-navigation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/en/pdf-navigation/SKILL.md",
+      "webPath": "skills/productivity/obsidian/en/pdf-navigation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/en/pdf-navigation/",
+      "assets": [
+        "skills/productivity/obsidian/en/pdf-navigation/assets/pdf-navigation.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/en/plugin-management",
+      "slug": "plugin-management",
+      "name": "obsidian-plugin-management",
+      "title": "Core plugins, community plugins and Restricted mode",
+      "description": "Control plugin availability per vault, distinguish installation from activation and isolate community extensions.",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Core plugins",
+        "Community plugins",
+        "Restricted mode",
+        "Installed plugins"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian Help · Core plugins",
+          "url": "https://help.obsidian.md/plugins"
+        },
+        {
+          "title": "Obsidian Help · Community plugins",
+          "url": "https://help.obsidian.md/community-plugins"
+        },
+        {
+          "title": "Obsidian Help · Plugin security",
+          "url": "https://help.obsidian.md/plugin-security"
+        },
+        {
+          "title": "Obsidian desktop UI strings",
+          "url": "https://github.com/obsidianmd/obsidian-translations/blob/master/translations/en.txt"
+        }
+      ],
+      "path": "skills/productivity/obsidian/en/plugin-management/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/en/plugin-management/SKILL.md",
+      "webPath": "skills/productivity/obsidian/en/plugin-management/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/en/plugin-management/",
+      "assets": [
+        "skills/productivity/obsidian/en/plugin-management/assets/plugin-management.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/en/properties-sidebar",
+      "slug": "properties-sidebar",
+      "name": "obsidian-properties-sidebar",
+      "title": "File properties and vault-wide property management",
+      "description": "Edit values beside a note, find every use of a key and rename it across the vault.",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Properties view",
+        "Show all properties",
+        "Show file properties"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian Help · Properties view",
+          "url": "https://help.obsidian.md/plugins/properties"
+        },
+        {
+          "title": "Obsidian Help · Properties",
+          "url": "https://help.obsidian.md/properties"
+        },
+        {
+          "title": "Obsidian Help · Aliases",
+          "url": "https://help.obsidian.md/aliases"
+        }
+      ],
+      "path": "skills/productivity/obsidian/en/properties-sidebar/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/en/properties-sidebar/SKILL.md",
+      "webPath": "skills/productivity/obsidian/en/properties-sidebar/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/en/properties-sidebar/",
+      "assets": [
+        "skills/productivity/obsidian/en/properties-sidebar/assets/properties-sidebar.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/en/property-types",
+      "slug": "property-types",
+      "name": "obsidian-property-types",
+      "title": "Property types and YAML frontmatter",
+      "description": "Set vault-wide types, enter dates and lists correctly and switch between fields and source.",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Property type",
+        "YAML",
+        "Checkbox",
+        "Date & time"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian Help · Properties",
+          "url": "https://help.obsidian.md/properties"
+        },
+        {
+          "title": "Obsidian Help · Properties view",
+          "url": "https://help.obsidian.md/plugins/properties"
+        }
+      ],
+      "path": "skills/productivity/obsidian/en/property-types/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/en/property-types/SKILL.md",
+      "webPath": "skills/productivity/obsidian/en/property-types/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/en/property-types/",
+      "assets": [
+        "skills/productivity/obsidian/en/property-types/assets/property-types.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/en/quick-switcher",
+      "slug": "quick-switcher",
+      "name": "obsidian-quick-switcher",
+      "title": "Quick switcher destinations and note creation",
+      "description": "Resolve names and aliases, open matches beside the editor or create the exact typed name.",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Quick switcher",
+        "Alias",
+        "New tab"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian Help · Quick switcher",
+          "url": "https://help.obsidian.md/plugins/quick-switcher"
+        },
+        {
+          "title": "Obsidian Help · Aliases",
+          "url": "https://help.obsidian.md/aliases"
+        },
+        {
+          "title": "Obsidian Help · Tabs",
+          "url": "https://help.obsidian.md/tabs"
+        },
+        {
+          "title": "Obsidian desktop UI strings",
+          "url": "https://github.com/obsidianmd/obsidian-translations/blob/master/translations/en.txt"
+        }
+      ],
+      "path": "skills/productivity/obsidian/en/quick-switcher/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/en/quick-switcher/SKILL.md",
+      "webPath": "skills/productivity/obsidian/en/quick-switcher/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/en/quick-switcher/",
+      "assets": [
+        "skills/productivity/obsidian/en/quick-switcher/assets/quick-switcher.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/en/search-scope",
+      "slug": "search-scope",
+      "name": "obsidian-search-scope",
+      "title": "Vault search operators and text scope",
+      "description": "Restrict paths, names and tags, then require terms on one line, in one block or within one section.",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Search",
+        "path:",
+        "section:",
+        "block:",
+        "line:"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian Help · Search",
+          "url": "https://help.obsidian.md/plugins/search"
+        },
+        {
+          "title": "Obsidian Help · Tags",
+          "url": "https://help.obsidian.md/tags"
+        }
+      ],
+      "path": "skills/productivity/obsidian/en/search-scope/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/en/search-scope/SKILL.md",
+      "webPath": "skills/productivity/obsidian/en/search-scope/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/en/search-scope/",
+      "assets": [
+        "skills/productivity/obsidian/en/search-scope/assets/search-scope.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/en/search-tasks-properties",
+      "slug": "search-tasks-properties",
+      "name": "obsidian-search-tasks-properties",
+      "title": "Task state, property queries and regular expressions",
+      "description": "Search checkbox blocks and YAML values, distinguish absent and empty properties and apply regex patterns.",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Search",
+        "task-todo:",
+        "task-done:",
+        "regex",
+        "YAML"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian Help · Search",
+          "url": "https://help.obsidian.md/plugins/search"
+        },
+        {
+          "title": "Obsidian Help · Properties",
+          "url": "https://help.obsidian.md/properties"
+        },
+        {
+          "title": "Obsidian Help · Basic formatting syntax",
+          "url": "https://help.obsidian.md/syntax"
+        }
+      ],
+      "path": "skills/productivity/obsidian/en/search-tasks-properties/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/en/search-tasks-properties/SKILL.md",
+      "webPath": "skills/productivity/obsidian/en/search-tasks-properties/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/en/search-tasks-properties/",
+      "assets": [
+        "skills/productivity/obsidian/en/search-tasks-properties/assets/search-tasks-properties.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/en/slides",
+      "slug": "slides",
+      "name": "obsidian-slides",
+      "title": "Slide separators and presentation controls",
+      "description": "Turn Markdown sections into a presentation while keeping YAML boundaries distinct from slide breaks.",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Slides",
+        "Start presentation",
+        "Markdown"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian Help · Slides",
+          "url": "https://help.obsidian.md/plugins/slides"
+        },
+        {
+          "title": "Obsidian Help · Basic formatting syntax",
+          "url": "https://help.obsidian.md/syntax"
+        },
+        {
+          "title": "Obsidian Help · Properties",
+          "url": "https://help.obsidian.md/properties"
+        }
+      ],
+      "path": "skills/productivity/obsidian/en/slides/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/en/slides/SKILL.md",
+      "webPath": "skills/productivity/obsidian/en/slides/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/en/slides/",
+      "assets": [
+        "skills/productivity/obsidian/en/slides/assets/slides.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/en/sync-history",
+      "slug": "sync-history",
+      "name": "obsidian-sync-history",
+      "title": "Sync history, deleted files and configuration versions",
+      "description": "Distinguish recent activity from restorable versions and recover synced files or configuration changes.",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Show Sync history",
+        "Open version history",
+        "Deleted files",
+        "Settings version history"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian Help · Version history",
+          "url": "https://help.obsidian.md/sync/version-history"
+        },
+        {
+          "title": "Obsidian Help · File recovery",
+          "url": "https://help.obsidian.md/plugins/file-recovery"
+        },
+        {
+          "title": "Obsidian Help · Set up Obsidian Sync",
+          "url": "https://help.obsidian.md/sync/setup"
+        }
+      ],
+      "path": "skills/productivity/obsidian/en/sync-history/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/en/sync-history/SKILL.md",
+      "webPath": "skills/productivity/obsidian/en/sync-history/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/en/sync-history/",
+      "assets": [
+        "skills/productivity/obsidian/en/sync-history/assets/sync-history.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/en/sync-setup",
+      "slug": "sync-setup",
+      "name": "obsidian-sync-setup",
+      "title": "Obsidian Sync connections and selective syncing",
+      "description": "Pair local vaults with one remote vault and choose which attachments, folders and settings travel to each device.",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Sync",
+        "Remote vault",
+        "Selective sync",
+        "Vault configuration sync"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian Help · Set up Obsidian Sync",
+          "url": "https://help.obsidian.md/sync/setup"
+        },
+        {
+          "title": "Obsidian Help · Local and remote vaults",
+          "url": "https://help.obsidian.md/sync/vault-types"
+        },
+        {
+          "title": "Obsidian Help · Sync settings and selective syncing",
+          "url": "https://help.obsidian.md/sync/settings"
+        }
+      ],
+      "path": "skills/productivity/obsidian/en/sync-setup/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/en/sync-setup/SKILL.md",
+      "webPath": "skills/productivity/obsidian/en/sync-setup/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/en/sync-setup/",
+      "assets": [
+        "skills/productivity/obsidian/en/sync-setup/assets/sync-setup.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/en/tab-groups",
+      "slug": "tab-groups",
+      "name": "obsidian-tab-groups",
+      "title": "Tab groups, stacks and pop-out windows",
+      "description": "Split and resize groups, route links with modifiers and move tabs between windows of one vault.",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Split right",
+        "Split down",
+        "Stack tabs",
+        "Move to new window"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian Help · Tabs",
+          "url": "https://help.obsidian.md/tabs"
+        },
+        {
+          "title": "Obsidian Help · Pop-out windows",
+          "url": "https://help.obsidian.md/pop-out-windows"
+        }
+      ],
+      "path": "skills/productivity/obsidian/en/tab-groups/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/en/tab-groups/SKILL.md",
+      "webPath": "skills/productivity/obsidian/en/tab-groups/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/en/tab-groups/",
+      "assets": [
+        "skills/productivity/obsidian/en/tab-groups/assets/tab-groups.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/en/templates",
+      "slug": "templates",
+      "name": "obsidian-templates",
+      "title": "Template insertion and date or time variables",
+      "description": "Set the templates folder, expand variables at the cursor and merge template properties into a note.",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Templates",
+        "Insert template",
+        "Date format",
+        "Time format"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian Help · Templates",
+          "url": "https://help.obsidian.md/plugins/templates"
+        },
+        {
+          "title": "Obsidian Help · Properties",
+          "url": "https://help.obsidian.md/properties"
+        }
+      ],
+      "path": "skills/productivity/obsidian/en/templates/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/en/templates/SKILL.md",
+      "webPath": "skills/productivity/obsidian/en/templates/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/en/templates/",
+      "assets": [
+        "skills/productivity/obsidian/en/templates/assets/templates.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/en/unique-notes",
+      "slug": "unique-notes",
+      "name": "obsidian-unique-notes",
+      "title": "Unique note timestamps and Zettelkasten prefixes",
+      "description": "Choose timestamp precision, resolve duplicate names and supply a dedicated note template.",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Unique note creator",
+        "Unique prefix format",
+        "Create new unique note",
+        "Zettelkasten"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian Help · Unique note creator",
+          "url": "https://help.obsidian.md/plugins/unique-note"
+        },
+        {
+          "title": "Obsidian Help · Templates",
+          "url": "https://help.obsidian.md/plugins/templates"
+        }
+      ],
+      "path": "skills/productivity/obsidian/en/unique-notes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/en/unique-notes/SKILL.md",
+      "webPath": "skills/productivity/obsidian/en/unique-notes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/en/unique-notes/",
+      "assets": [
+        "skills/productivity/obsidian/en/unique-notes/assets/unique-notes.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/en/uri-actions",
+      "slug": "uri-actions",
+      "name": "obsidian-uri-actions",
+      "title": "Obsidian URI actions and encoded paths",
+      "description": "Copy a deep link, address a vault by name or ID and encode parameters for navigation, searches and note creation.",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "obsidian://",
+        "Copy Obsidian URL for current file",
+        "URI"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian Help · Obsidian URI",
+          "url": "https://help.obsidian.md/uri"
+        },
+        {
+          "title": "Obsidian Help · More options menu",
+          "url": "https://help.obsidian.md/more-options-menu"
+        },
+        {
+          "title": "Obsidian Help · Search",
+          "url": "https://help.obsidian.md/plugins/search"
+        }
+      ],
+      "path": "skills/productivity/obsidian/en/uri-actions/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/en/uri-actions/SKILL.md",
+      "webPath": "skills/productivity/obsidian/en/uri-actions/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/en/uri-actions/",
+      "assets": [
+        "skills/productivity/obsidian/en/uri-actions/assets/uri-actions.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/en/vault-switcher",
+      "slug": "vault-switcher",
+      "name": "obsidian-vault-switcher",
+      "title": "Vault switcher, separate settings and folder moves",
+      "description": "Register an existing folder, switch independent vaults and relocate a closed vault through its manager.",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Manage vaults",
+        "Open folder as vault",
+        "Move vault...",
+        ".obsidian"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian Help · Manage vaults",
+          "url": "https://help.obsidian.md/manage-vaults"
+        },
+        {
+          "title": "Obsidian Help · Configuration folder",
+          "url": "https://help.obsidian.md/configuration-folder"
+        },
+        {
+          "title": "Obsidian Help · How Obsidian stores data",
+          "url": "https://help.obsidian.md/data-storage"
+        }
+      ],
+      "path": "skills/productivity/obsidian/en/vault-switcher/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/en/vault-switcher/SKILL.md",
+      "webPath": "skills/productivity/obsidian/en/vault-switcher/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/en/vault-switcher/",
+      "assets": [
+        "skills/productivity/obsidian/en/vault-switcher/assets/vault-switcher.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/en/web-clipper",
+      "slug": "web-clipper",
+      "name": "obsidian-web-clipper",
+      "title": "Web Clipper capture, template fields and vault routing",
+      "description": "Capture a selection or article, map site metadata into notes and download linked images for offline use.",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Web Clipper",
+        "Markdown",
+        "Download attachments for current file"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian Help · Clip web pages",
+          "url": "https://help.obsidian.md/web-clipper/capture"
+        },
+        {
+          "title": "Obsidian Help · Templates",
+          "url": "https://help.obsidian.md/web-clipper/templates"
+        },
+        {
+          "title": "Obsidian Help · Variables",
+          "url": "https://help.obsidian.md/web-clipper/variables"
+        },
+        {
+          "title": "Obsidian Web Clipper",
+          "url": "https://obsidian.md/clipper"
+        }
+      ],
+      "path": "skills/productivity/obsidian/en/web-clipper/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/en/web-clipper/SKILL.md",
+      "webPath": "skills/productivity/obsidian/en/web-clipper/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/en/web-clipper/",
+      "assets": [
+        "skills/productivity/obsidian/en/web-clipper/assets/web-clipper.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/en/web-viewer",
+      "slug": "web-viewer",
+      "name": "obsidian-web-viewer",
+      "title": "Web viewer tabs, reading and saved pages",
+      "description": "Route web links to desktop panes, simplify a page and save its content into a vault folder.",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.8+",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Web viewer",
+        "Open external links",
+        "Reader view",
+        "Save to vault"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian Help · Web viewer",
+          "url": "https://help.obsidian.md/plugins/web-viewer"
+        },
+        {
+          "title": "Obsidian Help · Tabs",
+          "url": "https://help.obsidian.md/tabs"
+        },
+        {
+          "title": "Obsidian Help · Canvas",
+          "url": "https://help.obsidian.md/plugins/canvas"
+        }
+      ],
+      "path": "skills/productivity/obsidian/en/web-viewer/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/en/web-viewer/SKILL.md",
+      "webPath": "skills/productivity/obsidian/en/web-viewer/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/en/web-viewer/",
+      "assets": [
+        "skills/productivity/obsidian/en/web-viewer/assets/web-viewer.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/en/workspace-layouts",
+      "slug": "workspace-layouts",
+      "name": "obsidian-workspace-layouts",
+      "title": "Saving and switching workspace layouts",
+      "description": "Capture open files, tab groups and sidebar dimensions, then update or load named arrangements.",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Workspaces",
+        "Manage workspace layouts",
+        "Load workspace layout"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian Help · Workspaces",
+          "url": "https://help.obsidian.md/plugins/workspaces"
+        },
+        {
+          "title": "Obsidian Help · Tabs",
+          "url": "https://help.obsidian.md/tabs"
+        }
+      ],
+      "path": "skills/productivity/obsidian/en/workspace-layouts/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/en/workspace-layouts/SKILL.md",
+      "webPath": "skills/productivity/obsidian/en/workspace-layouts/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/en/workspace-layouts/",
+      "assets": [
+        "skills/productivity/obsidian/en/workspace-layouts/assets/workspace-layouts.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/zh-CN/appearance-snippets",
+      "slug": "appearance-snippets",
+      "name": "obsidian-appearance-snippets",
+      "title": "主题、CSS 样式代码片段与单篇笔记样式",
+      "description": "切换主题，重新加载本地样式表，用 cssclasses 限定规则生效的笔记。",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "外观",
+        "主题",
+        "CSS 样式代码片段",
+        "cssclasses"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian 帮助 · 主题",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E6%89%A9%E5%B1%95%20Obsidian/%E4%B8%BB%E9%A2%98.md"
+        },
+        {
+          "title": "Obsidian 帮助 · CSS 代码片段",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E6%89%A9%E5%B1%95%20Obsidian/CSS%20%E4%BB%A3%E7%A0%81%E7%89%87%E6%AE%B5.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 属性",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E7%BC%96%E8%BE%91%E4%B8%8E%E6%A0%BC%E5%BC%8F%E5%8C%96/%E5%B1%9E%E6%80%A7.md"
+        }
+      ],
+      "path": "skills/productivity/obsidian/zh-CN/appearance-snippets/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/zh-CN/appearance-snippets/SKILL.md",
+      "webPath": "skills/productivity/obsidian/zh-CN/appearance-snippets/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/zh-CN/appearance-snippets/",
+      "assets": [
+        "skills/productivity/obsidian/zh-CN/appearance-snippets/assets/appearance-snippets.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/zh-CN/attachment-paths",
+      "slug": "attachment-paths",
+      "name": "obsidian-attachment-paths",
+      "title": "附件目录与本地文件嵌入",
+      "description": "控制粘贴或拖入文件的存放位置，可选仓库根目录、共享目录或相对笔记的目录。",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "附件默认存放路径",
+        "附件文件夹路径",
+        "子文件夹名称"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian 帮助 · 附件",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E7%BC%96%E8%BE%91%E4%B8%8E%E6%A0%BC%E5%BC%8F%E5%8C%96/%E9%99%84%E4%BB%B6.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 插入文件",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E9%93%BE%E6%8E%A5%E7%AC%94%E8%AE%B0%E4%B8%8E%E6%96%87%E4%BB%B6/%E6%8F%92%E5%85%A5%E6%96%87%E4%BB%B6.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 设置",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E7%94%A8%E6%88%B7%E7%95%8C%E9%9D%A2/%E8%AE%BE%E7%BD%AE.md"
+        }
+      ],
+      "path": "skills/productivity/obsidian/zh-CN/attachment-paths/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/zh-CN/attachment-paths/SKILL.md",
+      "webPath": "skills/productivity/obsidian/zh-CN/attachment-paths/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/zh-CN/attachment-paths/",
+      "assets": [
+        "skills/productivity/obsidian/zh-CN/attachment-paths/assets/attachment-paths.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/zh-CN/audio-recorder",
+      "slug": "audio-recorder",
+      "name": "obsidian-audio-recorder",
+      "title": "录音机文件与播放嵌入",
+      "description": "控制录音起止、指定附件位置，在其他笔记复用音频。",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "录音机",
+        "开始/结束录音",
+        "附件默认存放路径"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian 帮助 · 录音机",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E6%8F%92%E4%BB%B6/%E5%BD%95%E9%9F%B3%E6%9C%BA.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 附件",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E7%BC%96%E8%BE%91%E4%B8%8E%E6%A0%BC%E5%BC%8F%E5%8C%96/%E9%99%84%E4%BB%B6.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 插入文件",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E9%93%BE%E6%8E%A5%E7%AC%94%E8%AE%B0%E4%B8%8E%E6%96%87%E4%BB%B6/%E6%8F%92%E5%85%A5%E6%96%87%E4%BB%B6.md"
+        }
+      ],
+      "path": "skills/productivity/obsidian/zh-CN/audio-recorder/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/zh-CN/audio-recorder/SKILL.md",
+      "webPath": "skills/productivity/obsidian/zh-CN/audio-recorder/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/zh-CN/audio-recorder/",
+      "assets": [
+        "skills/productivity/obsidian/zh-CN/audio-recorder/assets/audio-recorder.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/zh-CN/bases-cards",
+      "slug": "bases-cards",
+      "name": "obsidian-bases-cards",
+      "title": "数据库卡片、封面适配与列表布局",
+      "description": "选择封面来源与裁剪方式，调整网格密度，用紧凑列表展示同一批文件。",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.9+",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "数据库",
+        "卡片",
+        "图像属性",
+        "图像适配"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian 帮助 · 卡片视图",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/Bases/%E5%B8%83%E5%B1%80/%E5%8D%A1%E7%89%87%E8%A7%86%E5%9B%BE.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 列表视图",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/Bases/%E5%B8%83%E5%B1%80/%E5%88%97%E8%A1%A8%E8%A7%86%E5%9B%BE.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 视图",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/Bases/%E8%A7%86%E5%9B%BE.md"
+        }
+      ],
+      "path": "skills/productivity/obsidian/zh-CN/bases-cards/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/zh-CN/bases-cards/SKILL.md",
+      "webPath": "skills/productivity/obsidian/zh-CN/bases-cards/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/zh-CN/bases-cards/",
+      "assets": [
+        "skills/productivity/obsidian/zh-CN/bases-cards/assets/bases-cards.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/zh-CN/bases-embeds",
+      "slug": "bases-embeds",
+      "name": "obsidian-bases-embeds",
+      "title": "数据库文件、命名视图与内嵌定义",
+      "description": "创建可复用的 .base 文件，或把 YAML 视图定义保存在 Markdown 笔记内。",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.9+",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "数据库",
+        ".base",
+        "新建数据库并插入",
+        "添加视图"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian 帮助 · 创建 Base",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/Bases/%E5%88%9B%E5%BB%BA%20Base.md"
+        },
+        {
+          "title": "Obsidian 帮助 · Bases 语法",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/Bases/Bases%20%E8%AF%AD%E6%B3%95.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 视图",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/Bases/%E8%A7%86%E5%9B%BE.md"
+        }
+      ],
+      "path": "skills/productivity/obsidian/zh-CN/bases-embeds/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/zh-CN/bases-embeds/SKILL.md",
+      "webPath": "skills/productivity/obsidian/zh-CN/bases-embeds/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/zh-CN/bases-embeds/",
+      "assets": [
+        "skills/productivity/obsidian/zh-CN/bases-embeds/assets/bases-embeds.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/zh-CN/bases-filters",
+      "slug": "bases-filters",
+      "name": "obsidian-bases-filters",
+      "title": "数据库筛选范围与嵌套逻辑组",
+      "description": "设置共享条件，单独收窄某个视图，在图形控件与表达式之间切换。",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.9+",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "数据库",
+        "添加筛选器组",
+        "高级筛选"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian 帮助 · 视图",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/Bases/%E8%A7%86%E5%9B%BE.md"
+        },
+        {
+          "title": "Obsidian 帮助 · Bases 语法",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/Bases/Bases%20%E8%AF%AD%E6%B3%95.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 函数",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/Bases/%E5%87%BD%E6%95%B0.md"
+        }
+      ],
+      "path": "skills/productivity/obsidian/zh-CN/bases-filters/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/zh-CN/bases-filters/SKILL.md",
+      "webPath": "skills/productivity/obsidian/zh-CN/bases-filters/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/zh-CN/bases-filters/",
+      "assets": [
+        "skills/productivity/obsidian/zh-CN/bases-filters/assets/bases-filters.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/zh-CN/bases-formulas",
+      "slug": "bases-formulas",
+      "name": "obsidian-bases-formulas",
+      "title": "数据库公式与计算属性",
+      "description": "组合笔记属性和文件元数据，引用其他公式并避免除零。",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.9+",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "数据库",
+        "添加公式",
+        "计算属性"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian 帮助 · 公式",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/Bases/%E5%85%AC%E5%BC%8F.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 函数",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/Bases/%E5%87%BD%E6%95%B0.md"
+        },
+        {
+          "title": "Obsidian 帮助 · Bases 语法",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/Bases/Bases%20%E8%AF%AD%E6%B3%95.md"
+        }
+      ],
+      "path": "skills/productivity/obsidian/zh-CN/bases-formulas/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/zh-CN/bases-formulas/SKILL.md",
+      "webPath": "skills/productivity/obsidian/zh-CN/bases-formulas/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/zh-CN/bases-formulas/",
+      "assets": [
+        "skills/productivity/obsidian/zh-CN/bases-formulas/assets/bases-formulas.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/zh-CN/bases-kanban",
+      "slug": "bases-kanban",
+      "name": "obsidian-bases-kanban",
+      "title": "数据库看板分列与属性更新",
+      "description": "按属性将文件分列，拖动卡片更新笔记值，并识别只读分组字段。",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.14+",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "数据库",
+        "看板",
+        "分组依据",
+        "列宽"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian 帮助 · 看板视图",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/Bases/%E5%B8%83%E5%B1%80/%E7%9C%8B%E6%9D%BF%E8%A7%86%E5%9B%BE.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 视图",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/Bases/%E8%A7%86%E5%9B%BE.md"
+        }
+      ],
+      "path": "skills/productivity/obsidian/zh-CN/bases-kanban/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/zh-CN/bases-kanban/SKILL.md",
+      "webPath": "skills/productivity/obsidian/zh-CN/bases-kanban/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/zh-CN/bases-kanban/",
+      "assets": [
+        "skills/productivity/obsidian/zh-CN/bases-kanban/assets/bases-kanban.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/zh-CN/bases-table",
+      "slug": "bases-table",
+      "name": "obsidian-bases-table",
+      "title": "数据库表格、排序优先级与分组汇总",
+      "description": "设置列显示与行高，调整多重排序顺序，按组汇总数值。",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.9+",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "数据库",
+        "表格",
+        "分组依据",
+        "汇总…"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian 帮助 · 视图",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/Bases/%E8%A7%86%E5%9B%BE.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 表格视图",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/Bases/%E5%B8%83%E5%B1%80/%E8%A1%A8%E6%A0%BC%E8%A7%86%E5%9B%BE.md"
+        },
+        {
+          "title": "Obsidian 帮助 · Bases 简介",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/Bases/Bases%20%E7%AE%80%E4%BB%8B.md"
+        }
+      ],
+      "path": "skills/productivity/obsidian/zh-CN/bases-table/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/zh-CN/bases-table/SKILL.md",
+      "webPath": "skills/productivity/obsidian/zh-CN/bases-table/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/zh-CN/bases-table/",
+      "assets": [
+        "skills/productivity/obsidian/zh-CN/bases-table/assets/bases-table.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/zh-CN/bookmarks",
+      "slug": "bookmarks",
+      "name": "obsidian-bookmarks",
+      "title": "文件位置、搜索与图谱书签",
+      "description": "收藏笔记中的精确位置和可复用的视图，按书签组整理入口。",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "书签",
+        "书签组",
+        "收藏当前搜索"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian 帮助 · 书签",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E6%8F%92%E4%BB%B6/%E4%B9%A6%E7%AD%BE.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 搜索",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E6%8F%92%E4%BB%B6/%E6%90%9C%E7%B4%A2.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 关系图谱",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E6%8F%92%E4%BB%B6/%E5%85%B3%E7%B3%BB%E5%9B%BE%E8%B0%B1.md"
+        }
+      ],
+      "path": "skills/productivity/obsidian/zh-CN/bookmarks/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/zh-CN/bookmarks/SKILL.md",
+      "webPath": "skills/productivity/obsidian/zh-CN/bookmarks/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/zh-CN/bookmarks/",
+      "assets": [
+        "skills/productivity/obsidian/zh-CN/bookmarks/assets/bookmarks.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/zh-CN/callouts",
+      "slug": "callouts",
+      "name": "obsidian-callouts",
+      "title": "标注类型、自定义标题与嵌套折叠",
+      "description": "用首行语法控制标注图标、初始展开状态和引用层级。",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "插入标注",
+        "标注类型",
+        "提示",
+        "警告"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian 帮助 · 标注",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E7%BC%96%E8%BE%91%E4%B8%8E%E6%A0%BC%E5%BC%8F%E5%8C%96/%E6%A0%87%E6%B3%A8.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 基本格式语法",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E7%BC%96%E8%BE%91%E4%B8%8E%E6%A0%BC%E5%BC%8F%E5%8C%96/%E5%9F%BA%E6%9C%AC%E6%A0%BC%E5%BC%8F%E8%AF%AD%E6%B3%95.md"
+        }
+      ],
+      "path": "skills/productivity/obsidian/zh-CN/callouts/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/zh-CN/callouts/SKILL.md",
+      "webPath": "skills/productivity/obsidian/zh-CN/callouts/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/zh-CN/callouts/",
+      "assets": [
+        "skills/productivity/obsidian/zh-CN/callouts/assets/callouts.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/zh-CN/canvas-cards",
+      "slug": "canvas-cards",
+      "name": "obsidian-canvas-cards",
+      "title": "白板卡片、笔记引用与分组",
+      "description": "区分白板内文字与文件引用，插入媒体和网页，成组移动卡片。",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "白板",
+        "添加笔记",
+        "添加网页",
+        "创建分组"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian 帮助 · 白板",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E6%8F%92%E4%BB%B6/%E7%99%BD%E6%9D%BF.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 插入文件",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E9%93%BE%E6%8E%A5%E7%AC%94%E8%AE%B0%E4%B8%8E%E6%96%87%E4%BB%B6/%E6%8F%92%E5%85%A5%E6%96%87%E4%BB%B6.md"
+        }
+      ],
+      "path": "skills/productivity/obsidian/zh-CN/canvas-cards/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/zh-CN/canvas-cards/SKILL.md",
+      "webPath": "skills/productivity/obsidian/zh-CN/canvas-cards/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/zh-CN/canvas-cards/",
+      "assets": [
+        "skills/productivity/obsidian/zh-CN/canvas-cards/assets/canvas-cards.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/zh-CN/canvas-connections",
+      "slug": "canvas-connections",
+      "name": "obsidian-canvas-connections",
+      "title": "白板连线、文字与箭头方向",
+      "description": "连接卡片边缘，改接端点，设定箭头并标记白板中的关系。",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "白板",
+        "直线方向",
+        "编辑文字",
+        "跟随连接"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian 帮助 · 白板",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E6%8F%92%E4%BB%B6/%E7%99%BD%E6%9D%BF.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 插件",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E6%8F%92%E4%BB%B6/%E6%8F%92%E4%BB%B6.md"
+        }
+      ],
+      "path": "skills/productivity/obsidian/zh-CN/canvas-connections/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/zh-CN/canvas-connections/SKILL.md",
+      "webPath": "skills/productivity/obsidian/zh-CN/canvas-connections/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/zh-CN/canvas-connections/",
+      "assets": [
+        "skills/productivity/obsidian/zh-CN/canvas-connections/assets/canvas-connections.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/zh-CN/canvas-layout",
+      "slug": "canvas-layout",
+      "name": "obsidian-canvas-layout",
+      "title": "白板对齐、分布、缩放与 PNG 导出",
+      "description": "调整多张卡片间距，控制吸附，并导出整个白板或当前可见区域。",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "白板",
+        "对齐",
+        "聚焦当前卡片",
+        "导出图片"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian 帮助 · 白板",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E6%8F%92%E4%BB%B6/%E7%99%BD%E6%9D%BF.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 快捷键",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E7%94%A8%E6%88%B7%E7%95%8C%E9%9D%A2/%E5%BF%AB%E6%8D%B7%E9%94%AE.md"
+        }
+      ],
+      "path": "skills/productivity/obsidian/zh-CN/canvas-layout/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/zh-CN/canvas-layout/SKILL.md",
+      "webPath": "skills/productivity/obsidian/zh-CN/canvas-layout/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/zh-CN/canvas-layout/",
+      "assets": [
+        "skills/productivity/obsidian/zh-CN/canvas-layout/assets/canvas-layout.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/zh-CN/command-palette",
+      "slug": "command-palette",
+      "name": "obsidian-command-palette",
+      "title": "命令面板置顶与斜杠命令",
+      "description": "用键盘执行命令，将常用命令置顶，也可在正文中直接调用。",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "命令面板",
+        "置顶命令",
+        "斜杠命令"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian 帮助 · 命令面板",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E6%8F%92%E4%BB%B6/%E5%91%BD%E4%BB%A4%E9%9D%A2%E6%9D%BF.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 斜杠命令",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E6%8F%92%E4%BB%B6/%E6%96%9C%E6%9D%A0%E5%91%BD%E4%BB%A4.md"
+        }
+      ],
+      "path": "skills/productivity/obsidian/zh-CN/command-palette/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/zh-CN/command-palette/SKILL.md",
+      "webPath": "skills/productivity/obsidian/zh-CN/command-palette/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/zh-CN/command-palette/",
+      "assets": [
+        "skills/productivity/obsidian/zh-CN/command-palette/assets/command-palette.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/zh-CN/daily-notes",
+      "slug": "daily-notes",
+      "name": "obsidian-daily-notes",
+      "title": "日记路径、模板与启动行为",
+      "description": "自动生成日期子目录，为新日记套用模板，并在启动时打开当天日记。",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "日记",
+        "日期格式",
+        "日记模板位置",
+        "默认打开文件"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian 帮助 · 日记",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E6%8F%92%E4%BB%B6/%E6%97%A5%E8%AE%B0.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 设置",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E7%94%A8%E6%88%B7%E7%95%8C%E9%9D%A2/%E8%AE%BE%E7%BD%AE.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 属性",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E7%BC%96%E8%BE%91%E4%B8%8E%E6%A0%BC%E5%BC%8F%E5%8C%96/%E5%B1%9E%E6%80%A7.md"
+        },
+        {
+          "title": "Obsidian 桌面版界面译文",
+          "url": "https://github.com/obsidianmd/obsidian-translations/blob/master/translations/zh.txt"
+        }
+      ],
+      "path": "skills/productivity/obsidian/zh-CN/daily-notes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/zh-CN/daily-notes/SKILL.md",
+      "webPath": "skills/productivity/obsidian/zh-CN/daily-notes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/zh-CN/daily-notes/",
+      "assets": [
+        "skills/productivity/obsidian/zh-CN/daily-notes/assets/daily-notes.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/zh-CN/editing-modes",
+      "slug": "editing-modes",
+      "name": "obsidian-editing-modes",
+      "title": "阅读视图、实时阅览与源码模式",
+      "description": "控制编辑时 Markdown 标记的显示方式，并设置新标签页的视图。",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "切换编辑/阅读视图",
+        "切换实时阅览/源码模式",
+        "新标签页的默认视图"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian 帮助 · 编辑与预览笔记",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E7%BC%96%E8%BE%91%E4%B8%8E%E6%A0%BC%E5%BC%8F%E5%8C%96/%E7%BC%96%E8%BE%91%E4%B8%8E%E9%A2%84%E8%A7%88%E7%AC%94%E8%AE%B0.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 设置",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E7%94%A8%E6%88%B7%E7%95%8C%E9%9D%A2/%E8%AE%BE%E7%BD%AE.md"
+        }
+      ],
+      "path": "skills/productivity/obsidian/zh-CN/editing-modes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/zh-CN/editing-modes/SKILL.md",
+      "webPath": "skills/productivity/obsidian/zh-CN/editing-modes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/zh-CN/editing-modes/",
+      "assets": [
+        "skills/productivity/obsidian/zh-CN/editing-modes/assets/editing-modes.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/zh-CN/embedded-query",
+      "slug": "embedded-query",
+      "name": "obsidian-embedded-query",
+      "title": "嵌入查询块与复用搜索结果",
+      "description": "在笔记内显示动态搜索结果，将表达式收藏为书签，或复制固定结果列表。",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "搜索",
+        "query",
+        "复制搜索结果",
+        "收藏当前搜索"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian 帮助 · 搜索",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E6%8F%92%E4%BB%B6/%E6%90%9C%E7%B4%A2.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 书签",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E6%8F%92%E4%BB%B6/%E4%B9%A6%E7%AD%BE.md"
+        }
+      ],
+      "path": "skills/productivity/obsidian/zh-CN/embedded-query/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/zh-CN/embedded-query/SKILL.md",
+      "webPath": "skills/productivity/obsidian/zh-CN/embedded-query/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/zh-CN/embedded-query/",
+      "assets": [
+        "skills/productivity/obsidian/zh-CN/embedded-query/assets/embedded-query.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/zh-CN/embeds",
+      "slug": "embeds",
+      "name": "obsidian-embeds",
+      "title": "笔记嵌入、图片尺寸与 PDF 页码",
+      "description": "嵌入持续更新的章节或块，缩放图片，设定 PDF 阅读器的起始页和高度。",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "附件",
+        "PDF",
+        "复制到选区的链接"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian 帮助 · 插入文件",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E9%93%BE%E6%8E%A5%E7%AC%94%E8%AE%B0%E4%B8%8E%E6%96%87%E4%BB%B6/%E6%8F%92%E5%85%A5%E6%96%87%E4%BB%B6.md"
+        },
+        {
+          "title": "Obsidian 帮助 · PDF",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E9%93%BE%E6%8E%A5%E7%AC%94%E8%AE%B0%E4%B8%8E%E6%96%87%E4%BB%B6/PDF.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 内部链接",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E9%93%BE%E6%8E%A5%E7%AC%94%E8%AE%B0%E4%B8%8E%E6%96%87%E4%BB%B6/%E5%86%85%E9%83%A8%E9%93%BE%E6%8E%A5.md"
+        }
+      ],
+      "path": "skills/productivity/obsidian/zh-CN/embeds/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/zh-CN/embeds/SKILL.md",
+      "webPath": "skills/productivity/obsidian/zh-CN/embeds/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/zh-CN/embeds/",
+      "assets": [
+        "skills/productivity/obsidian/zh-CN/embeds/assets/embeds.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/zh-CN/file-recovery",
+      "slug": "file-recovery",
+      "name": "obsidian-file-recovery",
+      "title": "本地快照间隔、差异比较与恢复",
+      "description": "查找 Markdown 或白板的早期内容，比较快照并恢复片段或整个文件。",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "文件恢复",
+        "快照生成间隔",
+        "快照",
+        "显示差异"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian 帮助 · 文件恢复",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E6%8F%92%E4%BB%B6/%E6%96%87%E4%BB%B6%E6%81%A2%E5%A4%8D.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 版本历史",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/Obsidian%20Sync/%E7%89%88%E6%9C%AC%E5%8E%86%E5%8F%B2.md"
+        }
+      ],
+      "path": "skills/productivity/obsidian/zh-CN/file-recovery/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/zh-CN/file-recovery/SKILL.md",
+      "webPath": "skills/productivity/obsidian/zh-CN/file-recovery/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/zh-CN/file-recovery/",
+      "assets": [
+        "skills/productivity/obsidian/zh-CN/file-recovery/assets/file-recovery.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/zh-CN/find-replace",
+      "slug": "find-replace",
+      "name": "obsidian-find-replace",
+      "title": "单篇笔记中查找、全选匹配项与替换",
+      "description": "逐项浏览、选中所有匹配项，或一次替换当前文件中的文字。",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "查找并替换",
+        "查找全部",
+        "全部替换"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian 帮助 · 查找与替换",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E7%BC%96%E8%BE%91%E4%B8%8E%E6%A0%BC%E5%BC%8F%E5%8C%96/%E6%9F%A5%E6%89%BE%E4%B8%8E%E6%9B%BF%E6%8D%A2.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 多光标模式",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E7%BC%96%E8%BE%91%E4%B8%8E%E6%A0%BC%E5%BC%8F%E5%8C%96/%E5%A4%9A%E5%85%89%E6%A0%87%E6%A8%A1%E5%BC%8F.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 搜索",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E6%8F%92%E4%BB%B6/%E6%90%9C%E7%B4%A2.md"
+        }
+      ],
+      "path": "skills/productivity/obsidian/zh-CN/find-replace/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/zh-CN/find-replace/SKILL.md",
+      "webPath": "skills/productivity/obsidian/zh-CN/find-replace/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/zh-CN/find-replace/",
+      "assets": [
+        "skills/productivity/obsidian/zh-CN/find-replace/assets/find-replace.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/zh-CN/footnotes-comments",
+      "slug": "footnotes-comments",
+      "name": "obsidian-footnotes-comments",
+      "title": "脚注引用、行内脚注与注释",
+      "description": "插入编号引用，在侧边栏检查脚注定义，并在阅读视图隐藏编辑注释。",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "插入脚注",
+        "脚注视图",
+        "注释/取消注释"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian 帮助 · 基本格式语法",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E7%BC%96%E8%BE%91%E4%B8%8E%E6%A0%BC%E5%BC%8F%E5%8C%96/%E5%9F%BA%E6%9C%AC%E6%A0%BC%E5%BC%8F%E8%AF%AD%E6%B3%95.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 脚注视图",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E6%8F%92%E4%BB%B6/%E8%84%9A%E6%B3%A8%E8%A7%86%E5%9B%BE.md"
+        }
+      ],
+      "path": "skills/productivity/obsidian/zh-CN/footnotes-comments/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/zh-CN/footnotes-comments/SKILL.md",
+      "webPath": "skills/productivity/obsidian/zh-CN/footnotes-comments/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/zh-CN/footnotes-comments/",
+      "assets": [
+        "skills/productivity/obsidian/zh-CN/footnotes-comments/assets/footnotes-comments.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/zh-CN/graph-filters",
+      "slug": "graph-filters",
+      "name": "obsidian-graph-filters",
+      "title": "全局与局部关系图谱、深度和颜色组",
+      "description": "用查询筛选节点，追踪链接方向，调整重叠颜色规则的优先级。",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "关系图谱",
+        "局部关系图谱",
+        "深度",
+        "颜色组"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian 帮助 · 关系图谱",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E6%8F%92%E4%BB%B6/%E5%85%B3%E7%B3%BB%E5%9B%BE%E8%B0%B1.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 搜索",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E6%8F%92%E4%BB%B6/%E6%90%9C%E7%B4%A2.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 标签页",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E7%94%A8%E6%88%B7%E7%95%8C%E9%9D%A2/%E6%A0%87%E7%AD%BE%E9%A1%B5.md"
+        }
+      ],
+      "path": "skills/productivity/obsidian/zh-CN/graph-filters/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/zh-CN/graph-filters/SKILL.md",
+      "webPath": "skills/productivity/obsidian/zh-CN/graph-filters/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/zh-CN/graph-filters/",
+      "assets": [
+        "skills/productivity/obsidian/zh-CN/graph-filters/assets/graph-filters.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/zh-CN/graph-forces",
+      "slug": "graph-forces",
+      "name": "obsidian-graph-forces",
+      "title": "图谱力度、文本淡出与连线显示",
+      "description": "调节节点间距，辨别连线方向，控制不同缩放级别下的文字显示。",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "力度",
+        "文本透明度",
+        "节点间的排斥力",
+        "连线长度"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian 帮助 · 关系图谱",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E6%8F%92%E4%BB%B6/%E5%85%B3%E7%B3%BB%E5%9B%BE%E8%B0%B1.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 书签",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E6%8F%92%E4%BB%B6/%E4%B9%A6%E7%AD%BE.md"
+        }
+      ],
+      "path": "skills/productivity/obsidian/zh-CN/graph-forces/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/zh-CN/graph-forces/SKILL.md",
+      "webPath": "skills/productivity/obsidian/zh-CN/graph-forces/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/zh-CN/graph-forces/",
+      "assets": [
+        "skills/productivity/obsidian/zh-CN/graph-forces/assets/graph-forces.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/zh-CN/heading-block-links",
+      "slug": "heading-block-links",
+      "name": "obsidian-heading-block-links",
+      "title": "小标题路径、块 ID 与页面预览",
+      "description": "链接到多级章节或单个段落，在全库查找候选项并就地预览。",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "重命名当前小标题",
+        "重命名当前块 ID",
+        "页面预览"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian 帮助 · 内部链接",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E9%93%BE%E6%8E%A5%E7%AC%94%E8%AE%B0%E4%B8%8E%E6%96%87%E4%BB%B6/%E5%86%85%E9%83%A8%E9%93%BE%E6%8E%A5.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 页面预览",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E6%8F%92%E4%BB%B6/%E9%A1%B5%E9%9D%A2%E9%A2%84%E8%A7%88.md"
+        }
+      ],
+      "path": "skills/productivity/obsidian/zh-CN/heading-block-links/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/zh-CN/heading-block-links/SKILL.md",
+      "webPath": "skills/productivity/obsidian/zh-CN/heading-block-links/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/zh-CN/heading-block-links/",
+      "assets": [
+        "skills/productivity/obsidian/zh-CN/heading-block-links/assets/heading-block-links.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/zh-CN/hotkeys-ribbon",
+      "slug": "hotkeys-ribbon",
+      "name": "obsidian-hotkeys-ribbon",
+      "title": "快捷键冲突与功能区显示",
+      "description": "按键查找冲突，恢复默认绑定，调整桌面功能区按钮的顺序与可见性。",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "快捷键",
+        "按快捷键筛选",
+        "功能区"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian 帮助 · 快捷键",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E7%94%A8%E6%88%B7%E7%95%8C%E9%9D%A2/%E5%BF%AB%E6%8D%B7%E9%94%AE.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 功能区",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E7%94%A8%E6%88%B7%E7%95%8C%E9%9D%A2/%E5%8A%9F%E8%83%BD%E5%8C%BA.md"
+        }
+      ],
+      "path": "skills/productivity/obsidian/zh-CN/hotkeys-ribbon/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/zh-CN/hotkeys-ribbon/SKILL.md",
+      "webPath": "skills/productivity/obsidian/zh-CN/hotkeys-ribbon/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/zh-CN/hotkeys-ribbon/",
+      "assets": [
+        "skills/productivity/obsidian/zh-CN/hotkeys-ribbon/assets/hotkeys-ribbon.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/zh-CN/internal-links",
+      "slug": "internal-links",
+      "name": "obsidian-internal-links",
+      "title": "Wiki 链接、Markdown 链接与路径解析",
+      "description": "选择自动生成链接的语法和路径长度，区分单处显示名与可复用的别名。",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "使用 Wiki 链接",
+        "内部链接类型",
+        "别名",
+        "始终更新内部链接"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian 帮助 · 内部链接",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E9%93%BE%E6%8E%A5%E7%AC%94%E8%AE%B0%E4%B8%8E%E6%96%87%E4%BB%B6/%E5%86%85%E9%83%A8%E9%93%BE%E6%8E%A5.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 别名",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E9%93%BE%E6%8E%A5%E7%AC%94%E8%AE%B0%E4%B8%8E%E6%96%87%E4%BB%B6/%E5%88%AB%E5%90%8D.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 设置",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E7%94%A8%E6%88%B7%E7%95%8C%E9%9D%A2/%E8%AE%BE%E7%BD%AE.md"
+        }
+      ],
+      "path": "skills/productivity/obsidian/zh-CN/internal-links/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/zh-CN/internal-links/SKILL.md",
+      "webPath": "skills/productivity/obsidian/zh-CN/internal-links/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/zh-CN/internal-links/",
+      "assets": [
+        "skills/productivity/obsidian/zh-CN/internal-links/assets/internal-links.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/zh-CN/link-mentions",
+      "slug": "link-mentions",
+      "name": "obsidian-link-mentions",
+      "title": "反向链接、出链与未链接提及",
+      "description": "双向检查链接，将名称匹配转为链接，在笔记底部显示反向引用。",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "反向链接",
+        "出链",
+        "提到当前文件名",
+        "在标签页中显示反向链接"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian 帮助 · 反向链接",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E6%8F%92%E4%BB%B6/%E5%8F%8D%E5%90%91%E9%93%BE%E6%8E%A5.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 出链",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E6%8F%92%E4%BB%B6/%E5%87%BA%E9%93%BE.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 别名",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E9%93%BE%E6%8E%A5%E7%AC%94%E8%AE%B0%E4%B8%8E%E6%96%87%E4%BB%B6/%E5%88%AB%E5%90%8D.md"
+        }
+      ],
+      "path": "skills/productivity/obsidian/zh-CN/link-mentions/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/zh-CN/link-mentions/SKILL.md",
+      "webPath": "skills/productivity/obsidian/zh-CN/link-mentions/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/zh-CN/link-mentions/",
+      "assets": [
+        "skills/productivity/obsidian/zh-CN/link-mentions/assets/link-mentions.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/zh-CN/linked-views",
+      "slug": "linked-views",
+      "name": "obsidian-linked-views",
+      "title": "关联标签页与同步阅读分屏",
+      "description": "将编辑区与阅读区配对，或让局部关系图谱、大纲、反向链接跟随指定标签页。",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "关联标签页…",
+        "打开当前笔记的…",
+        "局部关系图谱",
+        "大纲"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian 帮助 · 标签页",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E7%94%A8%E6%88%B7%E7%95%8C%E9%9D%A2/%E6%A0%87%E7%AD%BE%E9%A1%B5.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 编辑与预览笔记",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E7%BC%96%E8%BE%91%E4%B8%8E%E6%A0%BC%E5%BC%8F%E5%8C%96/%E7%BC%96%E8%BE%91%E4%B8%8E%E9%A2%84%E8%A7%88%E7%AC%94%E8%AE%B0.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 更多选项菜单",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E7%94%A8%E6%88%B7%E7%95%8C%E9%9D%A2/%E6%9B%B4%E5%A4%9A%E9%80%89%E9%A1%B9%E8%8F%9C%E5%8D%95.md"
+        }
+      ],
+      "path": "skills/productivity/obsidian/zh-CN/linked-views/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/zh-CN/linked-views/SKILL.md",
+      "webPath": "skills/productivity/obsidian/zh-CN/linked-views/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/zh-CN/linked-views/",
+      "assets": [
+        "skills/productivity/obsidian/zh-CN/linked-views/assets/linked-views.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/zh-CN/markdown-tables",
+      "slug": "markdown-tables",
+      "name": "obsidian-markdown-tables",
+      "title": "可视化表格编辑与 Markdown 对齐",
+      "description": "移动行、按列排序，在单元格中保留链接别名和图片尺寸的竖线。",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "插入表格",
+        "行",
+        "列",
+        "居中对齐"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian 帮助 · 高级格式语法",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E7%BC%96%E8%BE%91%E4%B8%8E%E6%A0%BC%E5%BC%8F%E5%8C%96/%E9%AB%98%E7%BA%A7%E6%A0%BC%E5%BC%8F%E8%AF%AD%E6%B3%95.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 编辑与预览笔记",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E7%BC%96%E8%BE%91%E4%B8%8E%E6%A0%BC%E5%BC%8F%E5%8C%96/%E7%BC%96%E8%BE%91%E4%B8%8E%E9%A2%84%E8%A7%88%E7%AC%94%E8%AE%B0.md"
+        }
+      ],
+      "path": "skills/productivity/obsidian/zh-CN/markdown-tables/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/zh-CN/markdown-tables/SKILL.md",
+      "webPath": "skills/productivity/obsidian/zh-CN/markdown-tables/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/zh-CN/markdown-tables/",
+      "assets": [
+        "skills/productivity/obsidian/zh-CN/markdown-tables/assets/markdown-tables.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/zh-CN/math-mermaid",
+      "slug": "math-mermaid",
+      "name": "obsidian-math-mermaid",
+      "title": "MathJax 公式与 Mermaid 图表",
+      "description": "渲染行内与独立公式，设置图表方向，并让 Mermaid 节点链接到笔记。",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "MathJax",
+        "LaTeX",
+        "Mermaid",
+        "插入数学块"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian 帮助 · 高级格式语法",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E7%BC%96%E8%BE%91%E4%B8%8E%E6%A0%BC%E5%BC%8F%E5%8C%96/%E9%AB%98%E7%BA%A7%E6%A0%BC%E5%BC%8F%E8%AF%AD%E6%B3%95.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 基本格式语法",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E7%BC%96%E8%BE%91%E4%B8%8E%E6%A0%BC%E5%BC%8F%E5%8C%96/%E5%9F%BA%E6%9C%AC%E6%A0%BC%E5%BC%8F%E8%AF%AD%E6%B3%95.md"
+        }
+      ],
+      "path": "skills/productivity/obsidian/zh-CN/math-mermaid/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/zh-CN/math-mermaid/SKILL.md",
+      "webPath": "skills/productivity/obsidian/zh-CN/math-mermaid/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/zh-CN/math-mermaid/",
+      "assets": [
+        "skills/productivity/obsidian/zh-CN/math-mermaid/assets/math-mermaid.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/zh-CN/multiple-cursors",
+      "slug": "multiple-cursors",
+      "name": "obsidian-multiple-cursors",
+      "title": "多光标、矩形选择与行交换",
+      "description": "同时编辑离散位置或纵向文本区域，为整行移动分配快捷键。",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "在上方添加光标",
+        "在下方添加光标",
+        "与上一行互换"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian 帮助 · 多光标模式",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E7%BC%96%E8%BE%91%E4%B8%8E%E6%A0%BC%E5%BC%8F%E5%8C%96/%E5%A4%9A%E5%85%89%E6%A0%87%E6%A8%A1%E5%BC%8F.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 编辑相关的快捷键",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E7%BC%96%E8%BE%91%E4%B8%8E%E6%A0%BC%E5%BC%8F%E5%8C%96/%E7%BC%96%E8%BE%91%E7%9B%B8%E5%85%B3%E7%9A%84%E5%BF%AB%E6%8D%B7%E9%94%AE.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 快捷键",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E7%94%A8%E6%88%B7%E7%95%8C%E9%9D%A2/%E5%BF%AB%E6%8D%B7%E9%94%AE.md"
+        }
+      ],
+      "path": "skills/productivity/obsidian/zh-CN/multiple-cursors/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/zh-CN/multiple-cursors/SKILL.md",
+      "webPath": "skills/productivity/obsidian/zh-CN/multiple-cursors/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/zh-CN/multiple-cursors/",
+      "assets": [
+        "skills/productivity/obsidian/zh-CN/multiple-cursors/assets/multiple-cursors.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/zh-CN/nested-tags",
+      "slug": "nested-tags",
+      "name": "obsidian-nested-tags",
+      "title": "嵌套标签树与组合搜索",
+      "description": "用斜杠组织层级标签，切换平铺与树状列表，点击组合筛选条件。",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "标签列表",
+        "显示嵌套情况",
+        "tag:"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian 帮助 · 标签",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E7%BC%96%E8%BE%91%E4%B8%8E%E6%A0%BC%E5%BC%8F%E5%8C%96/%E6%A0%87%E7%AD%BE.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 标签视图",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E6%8F%92%E4%BB%B6/%E6%A0%87%E7%AD%BE%E8%A7%86%E5%9B%BE.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 搜索",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E6%8F%92%E4%BB%B6/%E6%90%9C%E7%B4%A2.md"
+        }
+      ],
+      "path": "skills/productivity/obsidian/zh-CN/nested-tags/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/zh-CN/nested-tags/SKILL.md",
+      "webPath": "skills/productivity/obsidian/zh-CN/nested-tags/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/zh-CN/nested-tags/",
+      "assets": [
+        "skills/productivity/obsidian/zh-CN/nested-tags/assets/nested-tags.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/zh-CN/note-composer",
+      "slug": "note-composer",
+      "name": "obsidian-note-composer",
+      "title": "笔记重组中的选区提取与整篇合并",
+      "description": "移动选区或整篇笔记，控制插入位置，设置原文替代方式与模板。",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "笔记重组",
+        "将所选内容移动到其他笔记中",
+        "将当前笔记合并到其他笔记中",
+        "替代原文的方式"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian 帮助 · 笔记重组",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E6%8F%92%E4%BB%B6/%E7%AC%94%E8%AE%B0%E9%87%8D%E7%BB%84.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 内部链接",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E9%93%BE%E6%8E%A5%E7%AC%94%E8%AE%B0%E4%B8%8E%E6%96%87%E4%BB%B6/%E5%86%85%E9%83%A8%E9%93%BE%E6%8E%A5.md"
+        }
+      ],
+      "path": "skills/productivity/obsidian/zh-CN/note-composer/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/zh-CN/note-composer/SKILL.md",
+      "webPath": "skills/productivity/obsidian/zh-CN/note-composer/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/zh-CN/note-composer/",
+      "assets": [
+        "skills/productivity/obsidian/zh-CN/note-composer/assets/note-composer.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/zh-CN/outline-folding",
+      "slug": "outline-folding",
+      "name": "obsidian-outline-folding",
+      "title": "标题折叠、列表层级与大纲移动",
+      "description": "按光标位置或整篇笔记折叠内容，利用大纲移动完整章节。",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "折叠标题",
+        "折叠缩进",
+        "大纲"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian 帮助 · 折叠",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E7%BC%96%E8%BE%91%E4%B8%8E%E6%A0%BC%E5%BC%8F%E5%8C%96/%E6%8A%98%E5%8F%A0.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 大纲",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E6%8F%92%E4%BB%B6/%E5%A4%A7%E7%BA%B2.md"
+        }
+      ],
+      "path": "skills/productivity/obsidian/zh-CN/outline-folding/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/zh-CN/outline-folding/SKILL.md",
+      "webPath": "skills/productivity/obsidian/zh-CN/outline-folding/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/zh-CN/outline-folding/",
+      "assets": [
+        "skills/productivity/obsidian/zh-CN/outline-folding/assets/outline-folding.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/zh-CN/pdf-export",
+      "slug": "pdf-export",
+      "name": "obsidian-pdf-export",
+      "title": "PDF 页面尺寸、标题与打印样式",
+      "description": "设定纸张、页边距和缩放，用 CSS 单独控制打印页面。",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "导出为 PDF",
+        "页面尺寸",
+        "页边距",
+        "缩放百分比"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian 帮助 · PDF",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E9%93%BE%E6%8E%A5%E7%AC%94%E8%AE%B0%E4%B8%8E%E6%96%87%E4%BB%B6/PDF.md"
+        },
+        {
+          "title": "Obsidian 帮助 · CSS 代码片段",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E6%89%A9%E5%B1%95%20Obsidian/CSS%20%E4%BB%A3%E7%A0%81%E7%89%87%E6%AE%B5.md"
+        }
+      ],
+      "path": "skills/productivity/obsidian/zh-CN/pdf-export/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/zh-CN/pdf-export/SKILL.md",
+      "webPath": "skills/productivity/obsidian/zh-CN/pdf-export/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/zh-CN/pdf-export/",
+      "assets": [
+        "skills/productivity/obsidian/zh-CN/pdf-export/assets/pdf-export.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/zh-CN/pdf-navigation",
+      "slug": "pdf-navigation",
+      "name": "obsidian-pdf-navigation",
+      "title": "PDF 跨页显示、选区链接与区域语法",
+      "description": "设置奇偶页配对，复制带出处的引文，辨别内置页面嵌入与可选的矩形裁剪语法。",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "PDF",
+        "显示选项",
+        "复制为引用",
+        "复制到选区的链接"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian 帮助 · PDF",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E9%93%BE%E6%8E%A5%E7%AC%94%E8%AE%B0%E4%B8%8E%E6%96%87%E4%BB%B6/PDF.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 插入文件",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E9%93%BE%E6%8E%A5%E7%AC%94%E8%AE%B0%E4%B8%8E%E6%96%87%E4%BB%B6/%E6%8F%92%E5%85%A5%E6%96%87%E4%BB%B6.md"
+        },
+        {
+          "title": "PDF++ · Embedding rectangular selections",
+          "url": "https://ryotaushio.github.io/obsidian-pdf-plus/embedding-rectangular-selections.html"
+        }
+      ],
+      "path": "skills/productivity/obsidian/zh-CN/pdf-navigation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/zh-CN/pdf-navigation/SKILL.md",
+      "webPath": "skills/productivity/obsidian/zh-CN/pdf-navigation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/zh-CN/pdf-navigation/",
+      "assets": [
+        "skills/productivity/obsidian/zh-CN/pdf-navigation/assets/pdf-navigation.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/zh-CN/plugin-management",
+      "slug": "plugin-management",
+      "name": "obsidian-plugin-management",
+      "title": "核心插件、第三方插件与受限模式",
+      "description": "按仓库控制插件可用性，区分安装与启用，单独停用第三方扩展。",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "核心插件",
+        "第三方插件",
+        "安全模式",
+        "已安装插件"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian 帮助 · 插件",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E6%8F%92%E4%BB%B6/%E6%8F%92%E4%BB%B6.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 第三方插件",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E6%89%A9%E5%B1%95%20Obsidian/%E7%AC%AC%E4%B8%89%E6%96%B9%E6%8F%92%E4%BB%B6.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 插件安全",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E6%89%A9%E5%B1%95%20Obsidian/%E6%8F%92%E4%BB%B6%E5%AE%89%E5%85%A8.md"
+        },
+        {
+          "title": "Obsidian 桌面版界面译文",
+          "url": "https://github.com/obsidianmd/obsidian-translations/blob/master/translations/zh.txt"
+        }
+      ],
+      "path": "skills/productivity/obsidian/zh-CN/plugin-management/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/zh-CN/plugin-management/SKILL.md",
+      "webPath": "skills/productivity/obsidian/zh-CN/plugin-management/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/zh-CN/plugin-management/",
+      "assets": [
+        "skills/productivity/obsidian/zh-CN/plugin-management/assets/plugin-management.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/zh-CN/properties-sidebar",
+      "slug": "properties-sidebar",
+      "name": "obsidian-properties-sidebar",
+      "title": "当前笔记属性与全库属性管理",
+      "description": "在侧栏编辑当前笔记的值，查找属性使用位置并在全库重命名。",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "属性列表",
+        "显示所有笔记属性",
+        "显示当前笔记的属性列表"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian 帮助 · 属性列表",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E6%8F%92%E4%BB%B6/%E5%B1%9E%E6%80%A7%E5%88%97%E8%A1%A8.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 属性",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E7%BC%96%E8%BE%91%E4%B8%8E%E6%A0%BC%E5%BC%8F%E5%8C%96/%E5%B1%9E%E6%80%A7.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 别名",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E9%93%BE%E6%8E%A5%E7%AC%94%E8%AE%B0%E4%B8%8E%E6%96%87%E4%BB%B6/%E5%88%AB%E5%90%8D.md"
+        }
+      ],
+      "path": "skills/productivity/obsidian/zh-CN/properties-sidebar/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/zh-CN/properties-sidebar/SKILL.md",
+      "webPath": "skills/productivity/obsidian/zh-CN/properties-sidebar/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/zh-CN/properties-sidebar/",
+      "assets": [
+        "skills/productivity/obsidian/zh-CN/properties-sidebar/assets/properties-sidebar.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/zh-CN/property-types",
+      "slug": "property-types",
+      "name": "obsidian-property-types",
+      "title": "笔记属性类型与 YAML 元数据",
+      "description": "设定全库统一的属性类型，填写日期与列表，在字段界面和源码之间切换。",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "属性类型",
+        "YAML",
+        "复选框",
+        "日期 & 时间"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian 帮助 · 属性",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E7%BC%96%E8%BE%91%E4%B8%8E%E6%A0%BC%E5%BC%8F%E5%8C%96/%E5%B1%9E%E6%80%A7.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 属性列表",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E6%8F%92%E4%BB%B6/%E5%B1%9E%E6%80%A7%E5%88%97%E8%A1%A8.md"
+        }
+      ],
+      "path": "skills/productivity/obsidian/zh-CN/property-types/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/zh-CN/property-types/SKILL.md",
+      "webPath": "skills/productivity/obsidian/zh-CN/property-types/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/zh-CN/property-types/",
+      "assets": [
+        "skills/productivity/obsidian/zh-CN/property-types/assets/property-types.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/zh-CN/quick-switcher",
+      "slug": "quick-switcher",
+      "name": "obsidian-quick-switcher",
+      "title": "快速切换的打开位置与新建方式",
+      "description": "按名称或别名查找，在旁边打开匹配项，或按输入的完整名称新建笔记。",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "快速切换",
+        "别名",
+        "新标签页"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian 帮助 · 快速切换",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E6%8F%92%E4%BB%B6/%E5%BF%AB%E9%80%9F%E5%88%87%E6%8D%A2.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 别名",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E9%93%BE%E6%8E%A5%E7%AC%94%E8%AE%B0%E4%B8%8E%E6%96%87%E4%BB%B6/%E5%88%AB%E5%90%8D.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 标签页",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E7%94%A8%E6%88%B7%E7%95%8C%E9%9D%A2/%E6%A0%87%E7%AD%BE%E9%A1%B5.md"
+        },
+        {
+          "title": "Obsidian 桌面版界面译文",
+          "url": "https://github.com/obsidianmd/obsidian-translations/blob/master/translations/zh.txt"
+        }
+      ],
+      "path": "skills/productivity/obsidian/zh-CN/quick-switcher/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/zh-CN/quick-switcher/SKILL.md",
+      "webPath": "skills/productivity/obsidian/zh-CN/quick-switcher/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/zh-CN/quick-switcher/",
+      "assets": [
+        "skills/productivity/obsidian/zh-CN/quick-switcher/assets/quick-switcher.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/zh-CN/search-scope",
+      "slug": "search-scope",
+      "name": "obsidian-search-scope",
+      "title": "全库搜索运算符与文本范围",
+      "description": "限定路径、文件名和标签，再要求关键词出现在同一行、同一块或同一章节。",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "搜索",
+        "path:",
+        "section:",
+        "block:",
+        "line:"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian 帮助 · 搜索",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E6%8F%92%E4%BB%B6/%E6%90%9C%E7%B4%A2.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 标签",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E7%BC%96%E8%BE%91%E4%B8%8E%E6%A0%BC%E5%BC%8F%E5%8C%96/%E6%A0%87%E7%AD%BE.md"
+        }
+      ],
+      "path": "skills/productivity/obsidian/zh-CN/search-scope/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/zh-CN/search-scope/SKILL.md",
+      "webPath": "skills/productivity/obsidian/zh-CN/search-scope/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/zh-CN/search-scope/",
+      "assets": [
+        "skills/productivity/obsidian/zh-CN/search-scope/assets/search-scope.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/zh-CN/search-tasks-properties",
+      "slug": "search-tasks-properties",
+      "name": "obsidian-search-tasks-properties",
+      "title": "任务状态、属性查询与正则表达式",
+      "description": "搜索任务块和 YAML 值，区分属性缺失与空值，使用正则表达式匹配。",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "搜索",
+        "task-todo:",
+        "task-done:",
+        "regex",
+        "YAML"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian 帮助 · 搜索",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E6%8F%92%E4%BB%B6/%E6%90%9C%E7%B4%A2.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 属性",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E7%BC%96%E8%BE%91%E4%B8%8E%E6%A0%BC%E5%BC%8F%E5%8C%96/%E5%B1%9E%E6%80%A7.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 基本格式语法",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E7%BC%96%E8%BE%91%E4%B8%8E%E6%A0%BC%E5%BC%8F%E5%8C%96/%E5%9F%BA%E6%9C%AC%E6%A0%BC%E5%BC%8F%E8%AF%AD%E6%B3%95.md"
+        }
+      ],
+      "path": "skills/productivity/obsidian/zh-CN/search-tasks-properties/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/zh-CN/search-tasks-properties/SKILL.md",
+      "webPath": "skills/productivity/obsidian/zh-CN/search-tasks-properties/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/zh-CN/search-tasks-properties/",
+      "assets": [
+        "skills/productivity/obsidian/zh-CN/search-tasks-properties/assets/search-tasks-properties.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/zh-CN/slides",
+      "slug": "slides",
+      "name": "obsidian-slides",
+      "title": "幻灯片分隔符与演示控制",
+      "description": "用 Markdown 分隔页面并控制放映，区分 YAML 边界与幻灯片分隔线。",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "幻灯片",
+        "开始演示",
+        "Markdown"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian 帮助 · 幻灯片",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E6%8F%92%E4%BB%B6/%E5%B9%BB%E7%81%AF%E7%89%87.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 基本格式语法",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E7%BC%96%E8%BE%91%E4%B8%8E%E6%A0%BC%E5%BC%8F%E5%8C%96/%E5%9F%BA%E6%9C%AC%E6%A0%BC%E5%BC%8F%E8%AF%AD%E6%B3%95.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 属性",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E7%BC%96%E8%BE%91%E4%B8%8E%E6%A0%BC%E5%BC%8F%E5%8C%96/%E5%B1%9E%E6%80%A7.md"
+        }
+      ],
+      "path": "skills/productivity/obsidian/zh-CN/slides/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/zh-CN/slides/SKILL.md",
+      "webPath": "skills/productivity/obsidian/zh-CN/slides/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/zh-CN/slides/",
+      "assets": [
+        "skills/productivity/obsidian/zh-CN/slides/assets/slides.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/zh-CN/sync-history",
+      "slug": "sync-history",
+      "name": "obsidian-sync-history",
+      "title": "同步历史、已删除文件与配置版本",
+      "description": "区分最近同步活动与可恢复版本，找回已同步文件或配置。",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "显示同步历史",
+        "打开版本历史",
+        "已删除文件",
+        "配置文件的版本历史"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian 帮助 · 版本历史",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/Obsidian%20Sync/%E7%89%88%E6%9C%AC%E5%8E%86%E5%8F%B2.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 文件恢复",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E6%8F%92%E4%BB%B6/%E6%96%87%E4%BB%B6%E6%81%A2%E5%A4%8D.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 启动同步服务",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/Obsidian%20Sync/%E5%90%AF%E5%8A%A8%E5%90%8C%E6%AD%A5%E6%9C%8D%E5%8A%A1.md"
+        }
+      ],
+      "path": "skills/productivity/obsidian/zh-CN/sync-history/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/zh-CN/sync-history/SKILL.md",
+      "webPath": "skills/productivity/obsidian/zh-CN/sync-history/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/zh-CN/sync-history/",
+      "assets": [
+        "skills/productivity/obsidian/zh-CN/sync-history/assets/sync-history.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/zh-CN/sync-setup",
+      "slug": "sync-setup",
+      "name": "obsidian-sync-setup",
+      "title": "Obsidian 同步连接与选择性同步",
+      "description": "将多个本地仓库连接到同一远程仓库，按设备选择同步的附件、文件夹与设置。",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "同步",
+        "远程仓库",
+        "选择性同步",
+        "同步配置文件"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian 帮助 · 启动同步服务",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/Obsidian%20Sync/%E5%90%AF%E5%8A%A8%E5%90%8C%E6%AD%A5%E6%9C%8D%E5%8A%A1.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 本地仓库与远程仓库",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/Obsidian%20Sync/%E6%9C%AC%E5%9C%B0%E4%BB%93%E5%BA%93%E4%B8%8E%E8%BF%9C%E7%A8%8B%E4%BB%93%E5%BA%93.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 同步文件和设置",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/Obsidian%20Sync/%E5%90%8C%E6%AD%A5%E6%96%87%E4%BB%B6%E5%92%8C%E8%AE%BE%E7%BD%AE.md"
+        }
+      ],
+      "path": "skills/productivity/obsidian/zh-CN/sync-setup/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/zh-CN/sync-setup/SKILL.md",
+      "webPath": "skills/productivity/obsidian/zh-CN/sync-setup/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/zh-CN/sync-setup/",
+      "assets": [
+        "skills/productivity/obsidian/zh-CN/sync-setup/assets/sync-setup.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/zh-CN/tab-groups",
+      "slug": "tab-groups",
+      "name": "obsidian-tab-groups",
+      "title": "标签页组、堆叠与独立窗口",
+      "description": "分屏调整组宽，用修饰键指定链接去向，在同一仓库的窗口之间移动标签页。",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "左右分屏",
+        "上下分屏",
+        "堆叠标签页",
+        "移动至新窗口"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian 帮助 · 标签页",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E7%94%A8%E6%88%B7%E7%95%8C%E9%9D%A2/%E6%A0%87%E7%AD%BE%E9%A1%B5.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 弹出窗口",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E7%94%A8%E6%88%B7%E7%95%8C%E9%9D%A2/%E5%BC%B9%E5%87%BA%E7%AA%97%E5%8F%A3.md"
+        }
+      ],
+      "path": "skills/productivity/obsidian/zh-CN/tab-groups/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/zh-CN/tab-groups/SKILL.md",
+      "webPath": "skills/productivity/obsidian/zh-CN/tab-groups/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/zh-CN/tab-groups/",
+      "assets": [
+        "skills/productivity/obsidian/zh-CN/tab-groups/assets/tab-groups.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/zh-CN/templates",
+      "slug": "templates",
+      "name": "obsidian-templates",
+      "title": "模板插入与日期时间变量",
+      "description": "指定模板文件夹，在光标处展开变量，将模板属性合入当前笔记。",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "模板",
+        "插入模板",
+        "日期格式",
+        "时间格式"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian 帮助 · 模板",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E6%8F%92%E4%BB%B6/%E6%A8%A1%E6%9D%BF.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 属性",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E7%BC%96%E8%BE%91%E4%B8%8E%E6%A0%BC%E5%BC%8F%E5%8C%96/%E5%B1%9E%E6%80%A7.md"
+        }
+      ],
+      "path": "skills/productivity/obsidian/zh-CN/templates/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/zh-CN/templates/SKILL.md",
+      "webPath": "skills/productivity/obsidian/zh-CN/templates/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/zh-CN/templates/",
+      "assets": [
+        "skills/productivity/obsidian/zh-CN/templates/assets/templates.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/zh-CN/unique-notes",
+      "slug": "unique-notes",
+      "name": "obsidian-unique-notes",
+      "title": "时间戳笔记与卡片盒前缀",
+      "description": "选择时间戳精度，了解同名处理方式，为卡片笔记指定专用模板。",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "时间戳笔记生成器",
+        "时间戳格式",
+        "创建时间戳笔记",
+        "Zettelkasten"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian 帮助 · 时间戳笔记生成器",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E6%8F%92%E4%BB%B6/%E6%97%B6%E9%97%B4%E6%88%B3%E7%AC%94%E8%AE%B0%E7%94%9F%E6%88%90%E5%99%A8.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 模板",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E6%8F%92%E4%BB%B6/%E6%A8%A1%E6%9D%BF.md"
+        }
+      ],
+      "path": "skills/productivity/obsidian/zh-CN/unique-notes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/zh-CN/unique-notes/SKILL.md",
+      "webPath": "skills/productivity/obsidian/zh-CN/unique-notes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/zh-CN/unique-notes/",
+      "assets": [
+        "skills/productivity/obsidian/zh-CN/unique-notes/assets/unique-notes.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/zh-CN/uri-actions",
+      "slug": "uri-actions",
+      "name": "obsidian-uri-actions",
+      "title": "Obsidian URI 动作与路径编码",
+      "description": "复制直达链接，按名称或 ID 指定仓库，为跳转、搜索和新建笔记编码参数。",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "obsidian://",
+        "复制 Obsidian URI",
+        "URI"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian 帮助 · Obsidian URI",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E6%89%A9%E5%B1%95%20Obsidian/Obsidian%20URI.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 更多选项菜单",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E7%94%A8%E6%88%B7%E7%95%8C%E9%9D%A2/%E6%9B%B4%E5%A4%9A%E9%80%89%E9%A1%B9%E8%8F%9C%E5%8D%95.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 搜索",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E6%8F%92%E4%BB%B6/%E6%90%9C%E7%B4%A2.md"
+        }
+      ],
+      "path": "skills/productivity/obsidian/zh-CN/uri-actions/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/zh-CN/uri-actions/SKILL.md",
+      "webPath": "skills/productivity/obsidian/zh-CN/uri-actions/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/zh-CN/uri-actions/",
+      "assets": [
+        "skills/productivity/obsidian/zh-CN/uri-actions/assets/uri-actions.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/zh-CN/vault-switcher",
+      "slug": "vault-switcher",
+      "name": "obsidian-vault-switcher",
+      "title": "仓库切换、独立设置与目录迁移",
+      "description": "打开已有目录为仓库，切换独立仓库，通过管理窗口移动已关闭的仓库。",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "管理仓库",
+        "打开本地仓库",
+        "移动仓库…",
+        ".obsidian"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian 帮助 · 管理仓库",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E6%96%87%E4%BB%B6%E4%B8%8E%E6%96%87%E4%BB%B6%E5%A4%B9/%E7%AE%A1%E7%90%86%E4%BB%93%E5%BA%93.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 设置文件夹",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E6%96%87%E4%BB%B6%E4%B8%8E%E6%96%87%E4%BB%B6%E5%A4%B9/%E8%AE%BE%E7%BD%AE%E6%96%87%E4%BB%B6%E5%A4%B9.md"
+        },
+        {
+          "title": "Obsidian 帮助 · Obsidian 的储存机制",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E6%96%87%E4%BB%B6%E4%B8%8E%E6%96%87%E4%BB%B6%E5%A4%B9/Obsidian%20%E7%9A%84%E5%82%A8%E5%AD%98%E6%9C%BA%E5%88%B6.md"
+        }
+      ],
+      "path": "skills/productivity/obsidian/zh-CN/vault-switcher/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/zh-CN/vault-switcher/SKILL.md",
+      "webPath": "skills/productivity/obsidian/zh-CN/vault-switcher/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/zh-CN/vault-switcher/",
+      "assets": [
+        "skills/productivity/obsidian/zh-CN/vault-switcher/assets/vault-switcher.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/zh-CN/web-clipper",
+      "slug": "web-clipper",
+      "name": "obsidian-web-clipper",
+      "title": "Web Clipper 网页剪藏、模板字段与仓库选择",
+      "description": "剪藏选区或文章，将网页元数据映射到笔记，下载外链图片供离线使用。",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Web Clipper",
+        "Markdown",
+        "下载当前文件内的所有附件"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian 帮助 · 剪藏网页",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/Obsidian%20%E7%BD%91%E9%A1%B5%E5%89%AA%E8%97%8F%E5%99%A8/%E5%89%AA%E8%97%8F%E7%BD%91%E9%A1%B5.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 模板",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/Obsidian%20%E7%BD%91%E9%A1%B5%E5%89%AA%E8%97%8F%E5%99%A8/%E6%A8%A1%E6%9D%BF.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 变量",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/Obsidian%20%E7%BD%91%E9%A1%B5%E5%89%AA%E8%97%8F%E5%99%A8/%E5%8F%98%E9%87%8F.md"
+        },
+        {
+          "title": "Obsidian Web Clipper",
+          "url": "https://obsidian.md/clipper"
+        }
+      ],
+      "path": "skills/productivity/obsidian/zh-CN/web-clipper/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/zh-CN/web-clipper/SKILL.md",
+      "webPath": "skills/productivity/obsidian/zh-CN/web-clipper/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/zh-CN/web-clipper/",
+      "assets": [
+        "skills/productivity/obsidian/zh-CN/web-clipper/assets/web-clipper.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/zh-CN/web-viewer",
+      "slug": "web-viewer",
+      "name": "obsidian-web-viewer",
+      "title": "网页浏览器标签页、阅读与本地保存",
+      "description": "在桌面分屏中打开外部链接，简化网页显示，并将页面内容保存到仓库。",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.8+",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "网页浏览器",
+        "打开外部链接",
+        "阅读视图",
+        "保存到仓库"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian 帮助 · 网页查看器",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E6%8F%92%E4%BB%B6/%E7%BD%91%E9%A1%B5%E6%9F%A5%E7%9C%8B%E5%99%A8.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 标签页",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E7%94%A8%E6%88%B7%E7%95%8C%E9%9D%A2/%E6%A0%87%E7%AD%BE%E9%A1%B5.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 白板",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E6%8F%92%E4%BB%B6/%E7%99%BD%E6%9D%BF.md"
+        }
+      ],
+      "path": "skills/productivity/obsidian/zh-CN/web-viewer/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/zh-CN/web-viewer/SKILL.md",
+      "webPath": "skills/productivity/obsidian/zh-CN/web-viewer/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/zh-CN/web-viewer/",
+      "assets": [
+        "skills/productivity/obsidian/zh-CN/web-viewer/assets/web-viewer.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obsidian/zh-CN/workspace-layouts",
+      "slug": "workspace-layouts",
+      "name": "obsidian-workspace-layouts",
+      "title": "保存与切换工作区布局",
+      "description": "保存打开的文件、标签页组和侧边栏尺寸，按名称更新或加载布局。",
+      "app": "obsidian",
+      "appName": "Obsidian",
+      "appVersion": "1.7+",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "工作区",
+        "管理工作区布局",
+        "加载工作区布局"
+      ],
+      "sources": [
+        {
+          "title": "Obsidian 帮助 · 工作区",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E6%8F%92%E4%BB%B6/%E5%B7%A5%E4%BD%9C%E5%8C%BA.md"
+        },
+        {
+          "title": "Obsidian 帮助 · 标签页",
+          "url": "https://github.com/obsidianmd/obsidian-help/blob/master/zh/%E7%94%A8%E6%88%B7%E7%95%8C%E9%9D%A2/%E6%A0%87%E7%AD%BE%E9%A1%B5.md"
+        }
+      ],
+      "path": "skills/productivity/obsidian/zh-CN/workspace-layouts/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/obsidian/zh-CN/workspace-layouts/SKILL.md",
+      "webPath": "skills/productivity/obsidian/zh-CN/workspace-layouts/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/obsidian/zh-CN/workspace-layouts/",
+      "assets": [
+        "skills/productivity/obsidian/zh-CN/workspace-layouts/assets/workspace-layouts.svg"
       ],
       "imageCount": 1
     },
