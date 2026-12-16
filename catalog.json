@@ -17,6 +17,20 @@
         "en": "Design & UI",
         "zh-CN": "矢量与 UI 设计"
       }
+    },
+    {
+      "id": "video",
+      "labels": {
+        "en": "Video & VFX",
+        "zh-CN": "视频剪辑与后期"
+      }
+    },
+    {
+      "id": "office",
+      "labels": {
+        "en": "Office & Docs",
+        "zh-CN": "办公与演示"
+      }
     }
   ],
   "languages": [
@@ -110,6 +124,132 @@
       },
       "uniqueSkillCount": 10,
       "indexPath": "skills/image/photoshop/INDEX.md"
+    },
+    {
+      "id": "excel",
+      "name": "Microsoft Excel",
+      "shortName": "Excel",
+      "category": "office",
+      "aliases": [
+        "excel",
+        "Excel",
+        "Microsoft Excel",
+        "MS Excel",
+        "Excel 365",
+        "Excel for Mac",
+        "xlsx",
+        "spreadsheet",
+        "表格",
+        "电子表格",
+        "微软表格",
+        "数据透视表",
+        "PivotTable",
+        "Power Query"
+      ],
+      "description": {
+        "en": "Build workbooks with structured tables, dynamic formulas, Power Query, PivotTables and charts.",
+        "zh-CN": "用表格、动态数组公式和 Power Query 整理数据，用数据透视表和图表制作分析报表。"
+      },
+      "website": "https://www.microsoft.com/microsoft-365/excel",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "brandColor": "#107C41",
+      "icon": "skills/office/excel/icon.svg",
+      "languages": [
+        "en",
+        "zh-CN"
+      ],
+      "skillCounts": {
+        "en": 10,
+        "zh-CN": 10
+      },
+      "uniqueSkillCount": 10,
+      "indexPath": "skills/office/excel/INDEX.md"
+    },
+    {
+      "id": "after-effects",
+      "name": "Adobe After Effects",
+      "shortName": "After Effects",
+      "category": "video",
+      "aliases": [
+        "ae",
+        "AE",
+        "After Effects",
+        "Adobe After Effects",
+        "AfterEffects",
+        "Adobe AE",
+        "motion graphics",
+        "VFX",
+        "动效",
+        "后期特效",
+        "动态图形",
+        "视频合成",
+        "影视后期"
+      ],
+      "description": {
+        "en": "Animate motion graphics, track footage, and composite visual effects with layers, keyframes, and expressions.",
+        "zh-CN": "用图层、关键帧和表达式制作动态图形，跟踪实拍镜头并合成影视特效。"
+      },
+      "website": "https://www.adobe.com/products/aftereffects.html",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "brandColor": "#9999FF",
+      "icon": "skills/video/after-effects/icon.svg",
+      "languages": [
+        "en",
+        "zh-CN"
+      ],
+      "skillCounts": {
+        "en": 10,
+        "zh-CN": 10
+      },
+      "uniqueSkillCount": 10,
+      "indexPath": "skills/video/after-effects/INDEX.md"
+    },
+    {
+      "id": "capcut",
+      "name": "CapCut Desktop / 剪映专业版",
+      "shortName": "CapCut",
+      "category": "video",
+      "aliases": [
+        "capcut",
+        "CapCut Desktop",
+        "CapCut PC",
+        "CapCut for Mac",
+        "Jianying",
+        "剪映",
+        "剪映专业版",
+        "剪映电脑版",
+        "视频剪辑",
+        "短视频",
+        "video editing",
+        "short-form video"
+      ],
+      "description": {
+        "en": "Desktop video editing for beat-synced cuts, layered transitions, color grading, captions and dialogue mixing.",
+        "zh-CN": "桌面视频剪辑，涵盖变速卡点、多轨合成、蒙版转场、调色、字幕与人声混音。"
+      },
+      "website": "https://www.capcut.com/tools/desktop-video-editor",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "brandColor": "#00C9BF",
+      "icon": "skills/video/capcut/icon.svg",
+      "languages": [
+        "en",
+        "zh-CN"
+      ],
+      "skillCounts": {
+        "en": 10,
+        "zh-CN": 10
+      },
+      "uniqueSkillCount": 10,
+      "indexPath": "skills/video/capcut/INDEX.md"
     }
   ],
   "skills": [
@@ -2141,6 +2281,2880 @@
         "skills/image/photoshop/zh-CN/teal-orange-grading/assets/before-after.png"
       ],
       "imageCount": 3
+    },
+    {
+      "id": "excel/en/conditional-formatting-rows",
+      "slug": "conditional-formatting-rows",
+      "name": "excel-conditional-formatting-rows",
+      "title": "Highlight overdue invoices and duplicate IDs",
+      "description": "Use mixed references to color whole rows by deadline and mark duplicate invoice numbers independently.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "conditional formatting",
+        "mixed references",
+        "TODAY",
+        "COUNTIF",
+        "duplicates",
+        "deadlines"
+      ],
+      "sources": [
+        {
+          "title": "Use conditional formatting to highlight information in Excel | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/use-conditional-formatting-to-highlight-information-in-excel"
+        },
+        {
+          "title": "Use a formula to apply conditional formatting in Excel for Mac | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/use-a-formula-to-apply-conditional-formatting-in-excel-for-mac"
+        },
+        {
+          "title": "Highlight entire rows - Excel formula | Exceljet",
+          "url": "https://exceljet.net/formulas/highlight-entire-rows"
+        }
+      ],
+      "path": "skills/office/excel/en/conditional-formatting-rows/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/conditional-formatting-rows/SKILL.md",
+      "webPath": "skills/office/excel/en/conditional-formatting-rows/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/conditional-formatting-rows/",
+      "assets": [
+        "skills/office/excel/en/conditional-formatting-rows/assets/anchors.svg",
+        "skills/office/excel/en/conditional-formatting-rows/assets/invoices.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "excel/en/consolidate-by-label",
+      "slug": "consolidate-by-label",
+      "name": "excel-consolidate-by-label",
+      "title": "Consolidate out-of-order budgets by row and column labels",
+      "description": "Match departments and months across sheets with Consolidate and choose how the summary updates.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Consolidate",
+        "multiple worksheets",
+        "category labels",
+        "source links",
+        "3-D reference"
+      ],
+      "sources": [
+        {
+          "title": "Consolidate data in multiple worksheets | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/consolidate-data-in-multiple-worksheets"
+        },
+        {
+          "title": "Combine data from multiple sheets | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/combine-data-from-multiple-sheets"
+        },
+        {
+          "title": "Two-way lookup with INDEX and MATCH - Excel formula | Exceljet",
+          "url": "https://exceljet.net/formulas/two-way-lookup-with-index-and-match"
+        }
+      ],
+      "path": "skills/office/excel/en/consolidate-by-label/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/consolidate-by-label/SKILL.md",
+      "webPath": "skills/office/excel/en/consolidate-by-label/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/consolidate-by-label/",
+      "assets": [
+        "skills/office/excel/en/consolidate-by-label/assets/sources.svg",
+        "skills/office/excel/en/consolidate-by-label/assets/summary.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "excel/en/dependent-dropdowns",
+      "slug": "dependent-dropdowns",
+      "name": "excel-dependent-dropdowns",
+      "title": "Build dependent dropdowns from two spill ranges",
+      "description": "Use FILTER, UNIQUE and SORT to feed Data Validation lists and flag a stale child selection.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "dynamic arrays",
+        "FILTER",
+        "UNIQUE",
+        "SORT",
+        "Data Validation",
+        "dependent dropdown"
+      ],
+      "sources": [
+        {
+          "title": "Create a drop-down list | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/get-started/create-a-drop-down-list"
+        },
+        {
+          "title": "Dynamic array formulas and spilled array behavior | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/dynamic-array-formulas-and-spilled-array-behavior"
+        },
+        {
+          "title": "Dynamic array formulas in Excel | Exceljet",
+          "url": "https://exceljet.net/articles/dynamic-array-formulas-in-excel"
+        },
+        {
+          "title": "How to Create Dynamic Dependent Drop-Down Lists in Excel | Leila Gharani",
+          "url": "https://www.xelplus.com/excel-dynamic-dependent-drop-down-lists-exclude-blanks/"
+        }
+      ],
+      "path": "skills/office/excel/en/dependent-dropdowns/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/dependent-dropdowns/SKILL.md",
+      "webPath": "skills/office/excel/en/dependent-dropdowns/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/dependent-dropdowns/",
+      "assets": [
+        "skills/office/excel/en/dependent-dropdowns/assets/spill.svg",
+        "skills/office/excel/en/dependent-dropdowns/assets/dependent.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "excel/en/fill-blank-labels",
+      "slug": "fill-blank-labels",
+      "name": "excel-fill-blank-labels",
+      "title": "Fill blank group labels and freeze the results",
+      "description": "Select gaps with Go To Special, enter relative references in one pass and paste values before sorting.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Go To Special",
+        "blanks",
+        "fill down",
+        "Paste Special",
+        "data cleanup"
+      ],
+      "sources": [
+        {
+          "title": "Find and select cells that meet specific conditions in Excel | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/find-and-select-cells-that-meet-specific-conditions-in-excel"
+        },
+        {
+          "title": "Keyboard shortcuts in Excel | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/accessibility/excel/keyboard-shortcuts-in-excel"
+        },
+        {
+          "title": "How to fill in missing data part 2 (video) | Exceljet",
+          "url": "https://exceljet.net/videos/how-to-fill-in-missing-data-part-2"
+        }
+      ],
+      "path": "skills/office/excel/en/fill-blank-labels/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/fill-blank-labels/SKILL.md",
+      "webPath": "skills/office/excel/en/fill-blank-labels/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/fill-blank-labels/",
+      "assets": [
+        "skills/office/excel/en/fill-blank-labels/assets/blanks.svg",
+        "skills/office/excel/en/fill-blank-labels/assets/values.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "excel/en/multi-criteria-lookup",
+      "slug": "multi-criteria-lookup",
+      "name": "excel-multi-criteria-lookup",
+      "title": "Look up a price by two keys and apply a quantity discount",
+      "description": "Match a product and size with XLOOKUP or INDEX/MATCH, then find the nearest eligible discount tier.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "XLOOKUP",
+        "INDEX",
+        "MATCH",
+        "multiple criteria",
+        "approximate match"
+      ],
+      "sources": [
+        {
+          "title": "XLOOKUP function | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/functions/xlookup-function"
+        },
+        {
+          "title": "XLOOKUP with multiple criteria - Excel formula | Exceljet",
+          "url": "https://exceljet.net/formulas/xlookup-with-multiple-criteria"
+        },
+        {
+          "title": "INDEX and MATCH with multiple criteria - Excel formula | Exceljet",
+          "url": "https://exceljet.net/formulas/index-and-match-with-multiple-criteria"
+        },
+        {
+          "title": "XLOOKUP basic approximate match - Excel formula | Exceljet",
+          "url": "https://exceljet.net/formulas/xlookup-basic-approximate-match"
+        }
+      ],
+      "path": "skills/office/excel/en/multi-criteria-lookup/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/multi-criteria-lookup/SKILL.md",
+      "webPath": "skills/office/excel/en/multi-criteria-lookup/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/multi-criteria-lookup/",
+      "assets": [
+        "skills/office/excel/en/multi-criteria-lookup/assets/match.svg",
+        "skills/office/excel/en/multi-criteria-lookup/assets/tiers.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "excel/en/pivot-slicer-dashboard",
+      "slug": "pivot-slicer-dashboard",
+      "name": "excel-pivot-slicer-dashboard",
+      "title": "Compare profit by region and product with one slicer",
+      "description": "Connect two PivotTables to a single channel slicer and calculate profit from revenue and cost.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "PivotTable",
+        "slicer",
+        "calculated field",
+        "Report Connections",
+        "dashboard"
+      ],
+      "sources": [
+        {
+          "title": "Calculate values in a PivotTable | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/calculate-values-in-a-pivottable"
+        },
+        {
+          "title": "Use slicers to filter data | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/get-started/use-slicers-to-filter-data"
+        },
+        {
+          "title": "How to Create an Excel PivotChart with a Slicer | Leila Gharani",
+          "url": "https://www.xelplus.com/pivot-slicer-excel/"
+        }
+      ],
+      "path": "skills/office/excel/en/pivot-slicer-dashboard/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/pivot-slicer-dashboard/SKILL.md",
+      "webPath": "skills/office/excel/en/pivot-slicer-dashboard/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/pivot-slicer-dashboard/",
+      "assets": [
+        "skills/office/excel/en/pivot-slicer-dashboard/assets/fields.svg",
+        "skills/office/excel/en/pivot-slicer-dashboard/assets/linked.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "excel/en/power-query-unpivot-append",
+      "slug": "power-query-unpivot-append",
+      "name": "excel-power-query-unpivot-append",
+      "title": "Unpivot monthly columns and append two branches",
+      "description": "Turn two wide branch tables into a refreshable list of branch, SKU, month and amount in Power Query.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Power Query",
+        "Unpivot Other Columns",
+        "Append Queries",
+        "refresh",
+        "data cleaning"
+      ],
+      "sources": [
+        {
+          "title": "Unpivot columns (Power Query) | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/unpivot-columns-power-query"
+        },
+        {
+          "title": "Append queries (Power Query) | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/append-queries-power-query"
+        },
+        {
+          "title": "Import and shape data in Excel for Mac (Power Query) | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/import-and-shape-data-in-excel-for-mac-power-query"
+        },
+        {
+          "title": "Unpivot Columns to Rows in Excel with Power Query | Leila Gharani",
+          "url": "https://www.xelplus.com/excel-powerquery-transpose-unpivot/"
+        }
+      ],
+      "path": "skills/office/excel/en/power-query-unpivot-append/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/power-query-unpivot-append/SKILL.md",
+      "webPath": "skills/office/excel/en/power-query-unpivot-append/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/power-query-unpivot-append/",
+      "assets": [
+        "skills/office/excel/en/power-query-unpivot-append/assets/unpivot.svg",
+        "skills/office/excel/en/power-query-unpivot-append/assets/append.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "excel/en/print-repeating-headers",
+      "slug": "print-repeating-headers",
+      "name": "excel-print-repeating-headers",
+      "title": "Keep a wide report one page across with repeating headers",
+      "description": "Combine a print area, repeating title rows and width-only scaling for a readable multipage report.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Print Area",
+        "Print Titles",
+        "Page Setup",
+        "scaling",
+        "pagination"
+      ],
+      "sources": [
+        {
+          "title": "Set or clear a print area on a worksheet | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/set-or-clear-a-print-area-on-a-worksheet"
+        },
+        {
+          "title": "Print part of a sheet in Excel for Mac | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/print-part-of-a-sheet-in-excel-for-mac"
+        },
+        {
+          "title": "Repeat specific rows or columns on every printed page | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/repeat-specific-rows-or-columns-on-every-printed-page"
+        },
+        {
+          "title": "Print headings or titles on every page in Excel for Mac | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/print-headings-or-titles-on-every-page-in-excel-for-mac"
+        },
+        {
+          "title": "Scale the sheet size for printing in Excel for Mac | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/scale-the-sheet-size-for-printing-in-excel-for-mac"
+        },
+        {
+          "title": "Scale a worksheet | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/scale-a-worksheet"
+        }
+      ],
+      "path": "skills/office/excel/en/print-repeating-headers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/print-repeating-headers/SKILL.md",
+      "webPath": "skills/office/excel/en/print-repeating-headers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/print-repeating-headers/",
+      "assets": [
+        "skills/office/excel/en/print-repeating-headers/assets/area.svg",
+        "skills/office/excel/en/print-repeating-headers/assets/pages.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "excel/en/secondary-axis-combo",
+      "slug": "secondary-axis-combo",
+      "name": "excel-secondary-axis-combo",
+      "title": "Plot revenue and margin on a dual-axis combo chart",
+      "description": "Pair clustered columns with a margin line, then set independent currency and percentage scales.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "combo chart",
+        "secondary axis",
+        "clustered column",
+        "margin",
+        "axis bounds"
+      ],
+      "sources": [
+        {
+          "title": "Add or remove a secondary axis in a chart in Excel | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/office/excelexp/add-or-remove-a-secondary-axis-in-a-chart-in-excel"
+        },
+        {
+          "title": "Change the chart type of an existing chart | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/change-the-chart-type-of-an-existing-chart"
+        },
+        {
+          "title": "Change the scale of the vertical (value) axis in a chart | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/office/change-the-scale-of-the-vertical-value-axis-in-a-chart"
+        }
+      ],
+      "path": "skills/office/excel/en/secondary-axis-combo/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/secondary-axis-combo/SKILL.md",
+      "webPath": "skills/office/excel/en/secondary-axis-combo/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/secondary-axis-combo/",
+      "assets": [
+        "skills/office/excel/en/secondary-axis-combo/assets/chart.svg",
+        "skills/office/excel/en/secondary-axis-combo/assets/scales.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "excel/en/structured-table-totals",
+      "slug": "structured-table-totals",
+      "name": "excel-structured-table-totals",
+      "title": "Build an expanding order table with filter-aware totals",
+      "description": "Turn line amounts into a calculated column and compare visible sales with the full table total.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Excel table",
+        "structured references",
+        "calculated column",
+        "Total Row",
+        "SUBTOTAL"
+      ],
+      "sources": [
+        {
+          "title": "Using structured references with Excel tables | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/using-structured-references-with-excel-tables"
+        },
+        {
+          "title": "Total the data in an Excel table | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/get-started/total-the-data-in-an-excel-table"
+        },
+        {
+          "title": "Keyboard shortcuts in Excel | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/accessibility/excel/keyboard-shortcuts-in-excel"
+        },
+        {
+          "title": "Excel Tables | Exceljet",
+          "url": "https://exceljet.net/articles/excel-tables"
+        }
+      ],
+      "path": "skills/office/excel/en/structured-table-totals/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/structured-table-totals/SKILL.md",
+      "webPath": "skills/office/excel/en/structured-table-totals/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/structured-table-totals/",
+      "assets": [
+        "skills/office/excel/en/structured-table-totals/assets/column.svg",
+        "skills/office/excel/en/structured-table-totals/assets/filter.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "excel/zh-CN/conditional-formatting-rows",
+      "slug": "conditional-formatting-rows",
+      "name": "excel-conditional-formatting-rows",
+      "title": "用条件格式整行标记逾期发票并突出重复编号",
+      "description": "用混合引用区分逾期和临近到期的整行记录，再叠加重复编号的加粗规则。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "条件格式",
+        "混合引用",
+        "TODAY",
+        "COUNTIF",
+        "重复值",
+        "到期提醒"
+      ],
+      "sources": [
+        {
+          "title": "使用条件格式突出显示 Excel 中的信息 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/use-conditional-formatting-to-highlight-information-in-excel"
+        },
+        {
+          "title": "在 Excel for Mac 中使用公式来应用条件格式 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/use-a-formula-to-apply-conditional-formatting-in-excel-for-mac"
+        },
+        {
+          "title": "Highlight entire rows - Excel formula | Exceljet",
+          "url": "https://exceljet.net/formulas/highlight-entire-rows"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/conditional-formatting-rows/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/conditional-formatting-rows/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/conditional-formatting-rows/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/conditional-formatting-rows/",
+      "assets": [
+        "skills/office/excel/zh-CN/conditional-formatting-rows/assets/anchors.svg",
+        "skills/office/excel/zh-CN/conditional-formatting-rows/assets/invoices.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "excel/zh-CN/consolidate-by-label",
+      "slug": "consolidate-by-label",
+      "name": "excel-consolidate-by-label",
+      "title": "按行列标签合并多张顺序不同的预算表",
+      "description": "用合并计算按部门和月份匹配各工作表，按需保留汇总快照或建立源数据链接。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "合并计算",
+        "多工作表汇总",
+        "分类汇总",
+        "源数据链接",
+        "三维引用"
+      ],
+      "sources": [
+        {
+          "title": "对多个工作表中的数据进行合并 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/consolidate-data-in-multiple-worksheets"
+        },
+        {
+          "title": "合并多个工作表的数据 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/combine-data-from-multiple-sheets"
+        },
+        {
+          "title": "Two-way lookup with INDEX and MATCH - Excel formula | Exceljet",
+          "url": "https://exceljet.net/formulas/two-way-lookup-with-index-and-match"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/consolidate-by-label/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/consolidate-by-label/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/consolidate-by-label/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/consolidate-by-label/",
+      "assets": [
+        "skills/office/excel/zh-CN/consolidate-by-label/assets/sources.svg",
+        "skills/office/excel/zh-CN/consolidate-by-label/assets/summary.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "excel/zh-CN/dependent-dropdowns",
+      "slug": "dependent-dropdowns",
+      "name": "excel-dependent-dropdowns",
+      "title": "动态数组生成二级联动下拉菜单",
+      "description": "用 FILTER、UNIQUE 和 SORT 生成数据验证序列，切换类别后提示重选失效的商品。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "动态数组",
+        "FILTER",
+        "UNIQUE",
+        "SORT",
+        "数据验证",
+        "二级联动下拉菜单"
+      ],
+      "sources": [
+        {
+          "title": "创建下拉列表 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/get-started/create-a-drop-down-list"
+        },
+        {
+          "title": "动态数组公式和溢出的数组行为 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/dynamic-array-formulas-and-spilled-array-behavior"
+        },
+        {
+          "title": "Dynamic array formulas in Excel | Exceljet",
+          "url": "https://exceljet.net/articles/dynamic-array-formulas-in-excel"
+        },
+        {
+          "title": "How to Create Dynamic Dependent Drop-Down Lists in Excel | Leila Gharani",
+          "url": "https://www.xelplus.com/excel-dynamic-dependent-drop-down-lists-exclude-blanks/"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/dependent-dropdowns/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/dependent-dropdowns/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/dependent-dropdowns/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/dependent-dropdowns/",
+      "assets": [
+        "skills/office/excel/zh-CN/dependent-dropdowns/assets/spill.svg",
+        "skills/office/excel/zh-CN/dependent-dropdowns/assets/dependent.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "excel/zh-CN/fill-blank-labels",
+      "slug": "fill-blank-labels",
+      "name": "excel-fill-blank-labels",
+      "title": "用定位条件批量补齐空白分组并转成固定值",
+      "description": "选中空值，一次填入引用上一行的相对公式，再用选择性粘贴固定分组名称。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "定位条件",
+        "空值",
+        "批量填充",
+        "选择性粘贴",
+        "数据清洗"
+      ],
+      "sources": [
+        {
+          "title": "在 Excel 中查找和选择满足特定条件的单元格 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/find-and-select-cells-that-meet-specific-conditions-in-excel"
+        },
+        {
+          "title": "Excel 中的键盘快捷方式 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/accessibility/excel/keyboard-shortcuts-in-excel"
+        },
+        {
+          "title": "How to fill in missing data part 2 (video) | Exceljet",
+          "url": "https://exceljet.net/videos/how-to-fill-in-missing-data-part-2"
+        },
+        {
+          "title": "定位条件之如何在不相邻的空格快速填充函数或文本 | 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/7986952634"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/fill-blank-labels/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/fill-blank-labels/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/fill-blank-labels/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/fill-blank-labels/",
+      "assets": [
+        "skills/office/excel/zh-CN/fill-blank-labels/assets/blanks.svg",
+        "skills/office/excel/zh-CN/fill-blank-labels/assets/values.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "excel/zh-CN/multi-criteria-lookup",
+      "slug": "multi-criteria-lookup",
+      "name": "excel-multi-criteria-lookup",
+      "title": "双条件查单价，再按数量匹配阶梯折扣",
+      "description": "用 XLOOKUP 或 INDEX/MATCH 同时匹配商品和尺码，再按数量下限近似匹配折扣。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "XLOOKUP",
+        "INDEX",
+        "MATCH",
+        "多条件查找",
+        "近似匹配",
+        "阶梯折扣"
+      ],
+      "sources": [
+        {
+          "title": "XLOOKUP 函数 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/functions/xlookup-function"
+        },
+        {
+          "title": "XLOOKUP with multiple criteria - Excel formula | Exceljet",
+          "url": "https://exceljet.net/formulas/xlookup-with-multiple-criteria"
+        },
+        {
+          "title": "INDEX and MATCH with multiple criteria - Excel formula | Exceljet",
+          "url": "https://exceljet.net/formulas/index-and-match-with-multiple-criteria"
+        },
+        {
+          "title": "XLOOKUP basic approximate match - Excel formula | Exceljet",
+          "url": "https://exceljet.net/formulas/xlookup-basic-approximate-match"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/multi-criteria-lookup/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/multi-criteria-lookup/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/multi-criteria-lookup/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/multi-criteria-lookup/",
+      "assets": [
+        "skills/office/excel/zh-CN/multi-criteria-lookup/assets/match.svg",
+        "skills/office/excel/zh-CN/multi-criteria-lookup/assets/tiers.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "excel/zh-CN/pivot-slicer-dashboard",
+      "slug": "pivot-slicer-dashboard",
+      "name": "excel-pivot-slicer-dashboard",
+      "title": "用一个切片器联动地区和产品利润表",
+      "description": "在数据透视表中添加利润计算字段，用报表连接让两张透视表共用渠道切片器。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "数据透视表",
+        "切片器",
+        "计算字段",
+        "报表连接",
+        "仪表板"
+      ],
+      "sources": [
+        {
+          "title": "在数据透视表中计算值 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/calculate-values-in-a-pivottable"
+        },
+        {
+          "title": "使用切片器筛选数据 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/get-started/use-slicers-to-filter-data"
+        },
+        {
+          "title": "How to Create an Excel PivotChart with a Slicer | Leila Gharani",
+          "url": "https://www.xelplus.com/pivot-slicer-excel/"
+        },
+        {
+          "title": "Excel 表格中数据透视表如何设置报表连接（切片器联动） | 哔哩哔哩",
+          "url": "https://www.bilibili.com/video/BV1ZK4y1W73G/"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/pivot-slicer-dashboard/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/pivot-slicer-dashboard/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/pivot-slicer-dashboard/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/pivot-slicer-dashboard/",
+      "assets": [
+        "skills/office/excel/zh-CN/pivot-slicer-dashboard/assets/fields.svg",
+        "skills/office/excel/zh-CN/pivot-slicer-dashboard/assets/linked.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "excel/zh-CN/power-query-unpivot-append",
+      "slug": "power-query-unpivot-append",
+      "name": "excel-power-query-unpivot-append",
+      "title": "用 Power Query 逆透视月份列并追加分店数据",
+      "description": "将两家分店的月度宽表转为分店、货号、月份、金额四列明细，新增月份后可刷新。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Power Query",
+        "逆透视其他列",
+        "追加查询",
+        "数据清洗",
+        "全部刷新"
+      ],
+      "sources": [
+        {
+          "title": "逆透视列 (Power Query) | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/unpivot-columns-power-query"
+        },
+        {
+          "title": "追加查询 (Power Query) | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/append-queries-power-query"
+        },
+        {
+          "title": "在 Excel for Mac 中导入和形状数据 (Power Query) | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/import-and-shape-data-in-excel-for-mac-power-query"
+        },
+        {
+          "title": "Unpivot Columns to Rows in Excel with Power Query | Leila Gharani",
+          "url": "https://www.xelplus.com/excel-powerquery-transpose-unpivot/"
+        },
+        {
+          "title": "Power Query | Excel 复杂数据头疼？逆透视功能让你告别手动操作 | 哔哩哔哩",
+          "url": "https://www.bilibili.com/video/BV13ztmzgEAK/"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/power-query-unpivot-append/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/power-query-unpivot-append/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/power-query-unpivot-append/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/power-query-unpivot-append/",
+      "assets": [
+        "skills/office/excel/zh-CN/power-query-unpivot-append/assets/unpivot.svg",
+        "skills/office/excel/zh-CN/power-query-unpivot-append/assets/append.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "excel/zh-CN/print-repeating-headers",
+      "slug": "print-repeating-headers",
+      "name": "excel-print-repeating-headers",
+      "title": "打印宽表时每页重复表头，横向只占一页",
+      "description": "用打印区域排除备注列，设置顶端标题行并只限制页宽，让长表纵向自然分页。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "打印区域",
+        "打印标题",
+        "顶端标题行",
+        "页面设置",
+        "缩放",
+        "分页"
+      ],
+      "sources": [
+        {
+          "title": "设置或清除工作表上的打印区域 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/set-or-clear-a-print-area-on-a-worksheet"
+        },
+        {
+          "title": "在 Excel for Mac 中打印工作表的一部分 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/print-part-of-a-sheet-in-excel-for-mac"
+        },
+        {
+          "title": "在每个打印页上重复特定的行或列 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/repeat-specific-rows-or-columns-on-every-printed-page"
+        },
+        {
+          "title": "在 Excel for Mac 中打印每页上的标题或标题 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/print-headings-or-titles-on-every-page-in-excel-for-mac"
+        },
+        {
+          "title": "缩放工作表大小以在 Excel for Mac 中打印 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/scale-the-sheet-size-for-printing-in-excel-for-mac"
+        },
+        {
+          "title": "缩放工作表 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/scale-a-worksheet"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/print-repeating-headers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/print-repeating-headers/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/print-repeating-headers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/print-repeating-headers/",
+      "assets": [
+        "skills/office/excel/zh-CN/print-repeating-headers/assets/area.svg",
+        "skills/office/excel/zh-CN/print-repeating-headers/assets/pages.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "excel/zh-CN/secondary-axis-combo",
+      "slug": "secondary-axis-combo",
+      "name": "excel-secondary-axis-combo",
+      "title": "用次坐标轴组合图对照销售额与毛利率",
+      "description": "用簇状柱形图表示销售额，用折线表示毛利率，分别设置金额和百分比刻度。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "组合图",
+        "次坐标轴",
+        "簇状柱形图",
+        "折线图",
+        "毛利率",
+        "坐标轴刻度"
+      ],
+      "sources": [
+        {
+          "title": "在 Excel 图表中添加或删除次坐标轴 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/office/excelexp/add-or-remove-a-secondary-axis-in-a-chart-in-excel"
+        },
+        {
+          "title": "更改现有图表的图表类型 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/change-the-chart-type-of-an-existing-chart"
+        },
+        {
+          "title": "更改图表中的垂直（数值）轴的刻度 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/office/change-the-scale-of-the-vertical-value-axis-in-a-chart"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/secondary-axis-combo/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/secondary-axis-combo/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/secondary-axis-combo/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/secondary-axis-combo/",
+      "assets": [
+        "skills/office/excel/zh-CN/secondary-axis-combo/assets/chart.svg",
+        "skills/office/excel/zh-CN/secondary-axis-combo/assets/scales.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "excel/zh-CN/structured-table-totals",
+      "slug": "structured-table-totals",
+      "name": "excel-structured-table-totals",
+      "title": "用结构化引用自动填充订单金额并计算筛选占比",
+      "description": "用表格计算列逐行算金额，再用汇总行和 SUBTOTAL 对照可见金额与全部订单总额。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Excel 表格",
+        "结构化引用",
+        "计算列",
+        "汇总行",
+        "SUBTOTAL",
+        "筛选占比"
+      ],
+      "sources": [
+        {
+          "title": "对 Excel 表格使用结构化引用 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/using-structured-references-with-excel-tables"
+        },
+        {
+          "title": "汇总 Excel 表格中的数据 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/get-started/total-the-data-in-an-excel-table"
+        },
+        {
+          "title": "Excel 中的键盘快捷方式 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/accessibility/excel/keyboard-shortcuts-in-excel"
+        },
+        {
+          "title": "Excel Tables | Exceljet",
+          "url": "https://exceljet.net/articles/excel-tables"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/structured-table-totals/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/structured-table-totals/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/structured-table-totals/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/structured-table-totals/",
+      "assets": [
+        "skills/office/excel/zh-CN/structured-table-totals/assets/column.svg",
+        "skills/office/excel/zh-CN/structured-table-totals/assets/filter.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "after-effects/en/camera-tracked-title",
+      "slug": "camera-tracked-title",
+      "name": "after-effects-camera-tracked-title",
+      "title": "Anchor a 3D title to a tracked wall",
+      "description": "Solve a moving camera, fit a plane to stationary detail, and snap 3D text to a tracking null.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "3D Camera Tracker",
+        "Track Camera",
+        "null object",
+        "parenting",
+        "match move"
+      ],
+      "sources": [
+        {
+          "title": "Tracking 3D Camera Movement in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/work-with-3d-composition/3d-camera-tracker-effect/tracking-3d-camera-movement.html"
+        },
+        {
+          "title": "Adjust layer properties in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/work-with-layers/layer-properties/layer-properties.html"
+        }
+      ],
+      "path": "skills/video/after-effects/en/camera-tracked-title/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/camera-tracked-title/SKILL.md",
+      "webPath": "skills/video/after-effects/en/camera-tracked-title/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/camera-tracked-title/",
+      "assets": [
+        "skills/video/after-effects/en/camera-tracked-title/assets/plane.svg",
+        "skills/video/after-effects/en/camera-tracked-title/assets/parent.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "after-effects/en/expression-motion-rig",
+      "slug": "expression-motion-rig",
+      "name": "after-effects-expression-motion-rig",
+      "title": "Rig a looping badge with adjustable shake and spring-back",
+      "description": "Combine loopOut, a shared Slider Control and velocity-driven overshoot on separate transform properties.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "expressions",
+        "Slider Control",
+        "wiggle",
+        "loopOut",
+        "inertial bounce",
+        "velocityAtTime"
+      ],
+      "sources": [
+        {
+          "title": "Using expression controls",
+          "url": "https://helpx.adobe.com/after-effects/desktop/work-with-expressions/expression-controls/expression-controls.html"
+        },
+        {
+          "title": "Expression language in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/work-with-expressions/expression-language-reference/expression-language-reference.html"
+        },
+        {
+          "title": "School of Motion • How to Use the Loop Expression in After Effects",
+          "url": "https://schoolofmotion.com/blog/loop-expression-after-effects"
+        },
+        {
+          "title": "School of Motion • How to Use the Wiggle Expression in After Effects",
+          "url": "https://schoolofmotion.com/blog/wiggle-expression"
+        }
+      ],
+      "path": "skills/video/after-effects/en/expression-motion-rig/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/expression-motion-rig/SKILL.md",
+      "webPath": "skills/video/after-effects/en/expression-motion-rig/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/expression-motion-rig/",
+      "assets": [
+        "skills/video/after-effects/en/expression-motion-rig/assets/controls.svg",
+        "skills/video/after-effects/en/expression-motion-rig/assets/spring.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "after-effects/en/graph-editor-easing",
+      "slug": "graph-editor-easing",
+      "name": "after-effects-graph-editor-easing",
+      "title": "Shape a fast launch and soft landing in the Graph Editor",
+      "description": "Tune keyframe influence in the Speed Graph and use the Value Graph to catch unwanted overshoot.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Graph Editor",
+        "Easy Ease",
+        "Keyframe Velocity",
+        "Speed Graph",
+        "Value Graph",
+        "easing"
+      ],
+      "sources": [
+        {
+          "title": "Apply and control speed changes in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/speed-between-keyframes/speed.html"
+        },
+        {
+          "title": "Animation basics in Adobe After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/animation-basics/animation-basics.html"
+        },
+        {
+          "title": "School of Motion • Tutorial: Intro to the Graph Editor in After Effects",
+          "url": "https://schoolofmotion.com/blog/intro-to-the-graph-editor-in-after-effects"
+        }
+      ],
+      "path": "skills/video/after-effects/en/graph-editor-easing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/graph-editor-easing/SKILL.md",
+      "webPath": "skills/video/after-effects/en/graph-editor-easing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/graph-editor-easing/",
+      "assets": [
+        "skills/video/after-effects/en/graph-editor-easing/assets/speed.svg",
+        "skills/video/after-effects/en/graph-editor-easing/assets/value.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "after-effects/en/keylight-green-screen",
+      "slug": "keylight-green-screen",
+      "name": "after-effects-keylight-green-screen",
+      "title": "Key green screen while preserving fine hair",
+      "description": "Read Keylight’s Screen Matte, refine compressed edges with Key Cleaner and suppress reflected green separately.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Keylight",
+        "green screen",
+        "Screen Matte",
+        "Key Cleaner",
+        "Advanced Spill Suppressor"
+      ],
+      "sources": [
+        {
+          "title": "Keying effects in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/work-with-keying-effects/keying-effects.html"
+        },
+        {
+          "title": "School of Motion • Green Screen Editing in After Effects",
+          "url": "https://schoolofmotion.com/blog/free-easy-green-screen-editing-how-to-make-transparent-backgrounds-after-effects"
+        },
+        {
+          "title": "Video Copilot • Advanced Soft Keying",
+          "url": "https://www.videocopilot.net/tutorials/advanced_soft_keying/"
+        }
+      ],
+      "path": "skills/video/after-effects/en/keylight-green-screen/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/keylight-green-screen/SKILL.md",
+      "webPath": "skills/video/after-effects/en/keylight-green-screen/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/keylight-green-screen/",
+      "assets": [
+        "skills/video/after-effects/en/keylight-green-screen/assets/matte.png",
+        "skills/video/after-effects/en/keylight-green-screen/assets/pipeline.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "after-effects/en/mocha-screen-replacement",
+      "slug": "mocha-screen-replacement",
+      "name": "after-effects-mocha-screen-replacement",
+      "title": "Replace a moving screen with Mocha AE",
+      "description": "Track the bezel, align the planar surface to the active display, and export a Corner Pin to a replacement precomp.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Mocha AE",
+        "planar tracking",
+        "screen replacement",
+        "Corner Pin",
+        "X-Spline"
+      ],
+      "sources": [
+        {
+          "title": "Tracking and stabilization motion workflows in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/track-motion/tracking-stabilizing-motion-cs5.html"
+        },
+        {
+          "title": "Boris FX • Mocha 2025 User Guide",
+          "url": "https://borisfx.com/documentation/mocha/12.0.0/"
+        },
+        {
+          "title": "School of Motion • Using Mocha for Tracking and Clean Up in After Effects",
+          "url": "https://schoolofmotion.com/blog/mocha-tracking-clean-up-after-effects"
+        }
+      ],
+      "path": "skills/video/after-effects/en/mocha-screen-replacement/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/mocha-screen-replacement/SKILL.md",
+      "webPath": "skills/video/after-effects/en/mocha-screen-replacement/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/mocha-screen-replacement/",
+      "assets": [
+        "skills/video/after-effects/en/mocha-screen-replacement/assets/surface.svg",
+        "skills/video/after-effects/en/mocha-screen-replacement/assets/export.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "after-effects/en/precomp-null-rig",
+      "slug": "precomp-null-rig",
+      "name": "after-effects-precomp-null-rig",
+      "title": "Build a reusable lower third with a precomp and null",
+      "description": "Keep staggered title animation inside a precomp, position the group around a null pivot and branch an independent version.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Pre-compose",
+        "Null Object",
+        "Parent & Link",
+        "lower third",
+        "nesting",
+        "pivot"
+      ],
+      "sources": [
+        {
+          "title": "Precomposing, nesting, and pre-rendering After Effects compositions",
+          "url": "https://helpx.adobe.com/after-effects/desktop/work-with-compositions/precomposing-and-nesting/precomposing-nesting-pre-rendering.html"
+        },
+        {
+          "title": "Adjust layer properties in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/work-with-layers/layer-properties/layer-properties.html"
+        },
+        {
+          "title": "School of Motion • A Guide to Precomposing in After Effects",
+          "url": "https://schoolofmotion.com/blog/precomposing-in-after-effects"
+        }
+      ],
+      "path": "skills/video/after-effects/en/precomp-null-rig/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/precomp-null-rig/SKILL.md",
+      "webPath": "skills/video/after-effects/en/precomp-null-rig/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/precomp-null-rig/",
+      "assets": [
+        "skills/video/after-effects/en/precomp-null-rig/assets/hierarchy.svg",
+        "skills/video/after-effects/en/precomp-null-rig/assets/sources.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "after-effects/en/radial-trim-paths",
+      "slug": "radial-trim-paths",
+      "name": "after-effects-radial-trim-paths",
+      "title": "Animate a radial burst with Trim Paths and Repeater",
+      "description": "Trim one open stroke from both ends and rotate twelve copies around a common center.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "shape layers",
+        "Trim Paths",
+        "Repeater",
+        "radial burst",
+        "stroke"
+      ],
+      "sources": [
+        {
+          "title": "Paint and path operations, Shape attributes for shape layers",
+          "url": "https://helpx.adobe.com/after-effects/desktop/drawing-painting-and-paths/shapes-and-shape-attributes/shape-attributes-paint-operations-path.html"
+        }
+      ],
+      "path": "skills/video/after-effects/en/radial-trim-paths/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/radial-trim-paths/SKILL.md",
+      "webPath": "skills/video/after-effects/en/radial-trim-paths/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/radial-trim-paths/",
+      "assets": [
+        "skills/video/after-effects/en/radial-trim-paths/assets/trim.svg",
+        "skills/video/after-effects/en/radial-trim-paths/assets/repeater.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "after-effects/en/roto-brush-foreground",
+      "slug": "roto-brush-foreground",
+      "name": "after-effects-roto-brush-foreground",
+      "title": "Isolate moving hair and hands with Roto Brush 3",
+      "description": "Correct propagation at the first drifting frame, refine fine edges and freeze the foreground for a title composite.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Roto Brush 3",
+        "Refine Edge",
+        "rotoscoping",
+        "Reduce Chatter",
+        "Freeze"
+      ],
+      "sources": [
+        {
+          "title": "Roto Brush and Refine Matte in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/roto-brush-and-refine-matte/roto-brush/roto-brush-refine-matte.html"
+        }
+      ],
+      "path": "skills/video/after-effects/en/roto-brush-foreground/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/roto-brush-foreground/SKILL.md",
+      "webPath": "skills/video/after-effects/en/roto-brush-foreground/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/roto-brush-foreground/",
+      "assets": [
+        "skills/video/after-effects/en/roto-brush-foreground/assets/strokes.svg",
+        "skills/video/after-effects/en/roto-brush-foreground/assets/span.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "after-effects/en/shared-track-mattes",
+      "slug": "shared-track-mattes",
+      "name": "after-effects-shared-track-mattes",
+      "title": "Reveal two clips with one Alpha or Luma track matte",
+      "description": "Route one animated matte to two footage layers and invert one side for a complementary reveal.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Track Matte",
+        "Alpha Matte",
+        "Luma Matte",
+        "invert",
+        "transition"
+      ],
+      "sources": [
+        {
+          "title": "Track Mattes and Traveling Mattes",
+          "url": "https://helpx.adobe.com/after-effects/desktop/work-with-transparency-and-compositing/work-with-track-mattes-and-traveling-mattes/track-mattes-and-traveling-mattes.html"
+        },
+        {
+          "title": "School of Motion • How To Use Track Mattes in After Effects",
+          "url": "https://schoolofmotion.com/blog/how-to-use-track-mattes-in-after-effects"
+        }
+      ],
+      "path": "skills/video/after-effects/en/shared-track-mattes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/shared-track-mattes/SKILL.md",
+      "webPath": "skills/video/after-effects/en/shared-track-mattes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/shared-track-mattes/",
+      "assets": [
+        "skills/video/after-effects/en/shared-track-mattes/assets/routing.svg",
+        "skills/video/after-effects/en/shared-track-mattes/assets/channels.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "after-effects/en/time-remap-speed-ramp",
+      "slug": "time-remap-speed-ramp",
+      "name": "after-effects-time-remap-speed-ramp",
+      "title": "Ramp into slow motion without stopping the shot",
+      "description": "Map source frames to new beats with Time Remap, smooth the speed changes and interpolate missing frames.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Time Remapping",
+        "speed ramp",
+        "Value Graph",
+        "Pixel Motion",
+        "Frame Blending"
+      ],
+      "sources": [
+        {
+          "title": "Time-stretching and time-remapping",
+          "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/time-stretching-and-time-remapping/time-stretching-time-remapping.html"
+        },
+        {
+          "title": "Keyframe interpolation in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/animation-keyframes/keyframe-interpolation.html"
+        },
+        {
+          "title": "School of Motion • Quick Tip: Time Remapping in After Effects",
+          "url": "https://schoolofmotion.com/blog/time-remapping-in-after-effects"
+        },
+        {
+          "title": "Video Copilot • Time Remapping",
+          "url": "https://www.videocopilot.net/basic/06"
+        }
+      ],
+      "path": "skills/video/after-effects/en/time-remap-speed-ramp/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/time-remap-speed-ramp/SKILL.md",
+      "webPath": "skills/video/after-effects/en/time-remap-speed-ramp/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/time-remap-speed-ramp/",
+      "assets": [
+        "skills/video/after-effects/en/time-remap-speed-ramp/assets/mapping.svg",
+        "skills/video/after-effects/en/time-remap-speed-ramp/assets/ramp.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "after-effects/zh-CN/camera-tracked-title",
+      "slug": "camera-tracked-title",
+      "name": "after-effects-camera-tracked-title",
+      "title": "用 3D 摄像机跟踪器把文字贴到实拍墙面",
+      "description": "解算摄像机运动，用墙面跟踪点确定平面，再把三维文字吸附到跟踪空对象。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "3D 摄像机跟踪器",
+        "摄像机反求",
+        "空对象",
+        "父级和链接",
+        "文字合成"
+      ],
+      "sources": [
+        {
+          "title": "在 After Effects 中跟踪 3D 摄像机运动",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/work-with-3d-composition/3d-camera-tracker-effect/tracking-3d-camera-movement.html"
+        },
+        {
+          "title": "在 After Effects 中调整图层属性",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/work-with-layers/layer-properties/layer-properties.html"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/camera-tracked-title/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/camera-tracked-title/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/camera-tracked-title/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/camera-tracked-title/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/camera-tracked-title/assets/plane.svg",
+        "skills/video/after-effects/zh-CN/camera-tracked-title/assets/parent.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "after-effects/zh-CN/expression-motion-rig",
+      "slug": "expression-motion-rig",
+      "name": "after-effects-expression-motion-rig",
+      "title": "用表达式给徽标加循环摆动、可控抖动和惯性回弹",
+      "description": "分别用 loopOut、滑块控制和入帧速度驱动旋转、位置与缩放。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "表达式",
+        "滑块控制",
+        "wiggle",
+        "loopOut",
+        "惯性回弹",
+        "velocityAtTime"
+      ],
+      "sources": [
+        {
+          "title": "使用表达式控件",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/work-with-expressions/expression-controls/expression-controls.html"
+        },
+        {
+          "title": "After Effects 中的表达式语言",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/work-with-expressions/expression-language-reference/expression-language-reference.html"
+        },
+        {
+          "title": "School of Motion • How to Use the Loop Expression in After Effects",
+          "url": "https://schoolofmotion.com/blog/loop-expression-after-effects"
+        },
+        {
+          "title": "School of Motion • How to Use the Wiggle Expression in After Effects",
+          "url": "https://schoolofmotion.com/blog/wiggle-expression"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/expression-motion-rig/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/expression-motion-rig/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/expression-motion-rig/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/expression-motion-rig/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/expression-motion-rig/assets/controls.svg",
+        "skills/video/after-effects/zh-CN/expression-motion-rig/assets/spring.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "after-effects/zh-CN/graph-editor-easing",
+      "slug": "graph-editor-easing",
+      "name": "after-effects-graph-editor-easing",
+      "title": "用图表编辑器做快速起转、缓慢停稳的指针",
+      "description": "在速度图表中调整关键帧影响范围，再用值图表排查指针越过终点后回摆的问题。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "图表编辑器",
+        "缓动",
+        "关键帧速度",
+        "速度图表",
+        "值图表",
+        "动画曲线"
+      ],
+      "sources": [
+        {
+          "title": "在 After Effects 中应用和控制速度变化",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/animate-in-after-effects/speed-between-keyframes/speed.html"
+        },
+        {
+          "title": "Adobe After Effects 中的动画基础知识",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/animate-in-after-effects/animation-basics/animation-basics.html"
+        },
+        {
+          "title": "School of Motion • Tutorial: Intro to the Graph Editor in After Effects",
+          "url": "https://schoolofmotion.com/blog/intro-to-the-graph-editor-in-after-effects"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/graph-editor-easing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/graph-editor-easing/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/graph-editor-easing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/graph-editor-easing/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/graph-editor-easing/assets/speed.svg",
+        "skills/video/after-effects/zh-CN/graph-editor-easing/assets/value.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "after-effects/zh-CN/keylight-green-screen",
+      "slug": "keylight-green-screen",
+      "name": "after-effects-keylight-green-screen",
+      "title": "用 Keylight 抠绿幕并保留发丝",
+      "description": "通过屏幕遮罩分离前景，用抠像清除器修复压缩边缘，再单独去除绿色反光。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Keylight",
+        "绿幕抠像",
+        "屏幕遮罩",
+        "抠像清除器",
+        "高级溢出抑制器"
+      ],
+      "sources": [
+        {
+          "title": "After Effects 中的抠像效果",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/animate-in-after-effects/work-with-keying-effects/keying-effects.html"
+        },
+        {
+          "title": "School of Motion • Green Screen Editing in After Effects",
+          "url": "https://schoolofmotion.com/blog/free-easy-green-screen-editing-how-to-make-transparent-backgrounds-after-effects"
+        },
+        {
+          "title": "Video Copilot • Advanced Soft Keying",
+          "url": "https://www.videocopilot.net/tutorials/advanced_soft_keying/"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/keylight-green-screen/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/keylight-green-screen/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/keylight-green-screen/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/keylight-green-screen/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/keylight-green-screen/assets/matte.png",
+        "skills/video/after-effects/zh-CN/keylight-green-screen/assets/pipeline.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "after-effects/zh-CN/mocha-screen-replacement",
+      "slug": "mocha-screen-replacement",
+      "name": "after-effects-mocha-screen-replacement",
+      "title": "用 Mocha AE 做透视换屏",
+      "description": "跟踪屏幕边框，把平面四角对准显示区域，再将边角定位数据导出到替换画面预合成。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Mocha AE",
+        "平面跟踪",
+        "手机换屏",
+        "边角定位",
+        "透视"
+      ],
+      "sources": [
+        {
+          "title": "After Effects 中的跟踪和稳定运动工作流程",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/animate-in-after-effects/track-motion/tracking-stabilizing-motion-cs5.html"
+        },
+        {
+          "title": "Boris FX • Mocha 2025 User Guide",
+          "url": "https://borisfx.com/documentation/mocha/12.0.0/"
+        },
+        {
+          "title": "School of Motion • Using Mocha for Tracking and Clean Up in After Effects",
+          "url": "https://schoolofmotion.com/blog/mocha-tracking-clean-up-after-effects"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/mocha-screen-replacement/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/mocha-screen-replacement/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/mocha-screen-replacement/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/mocha-screen-replacement/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/mocha-screen-replacement/assets/surface.svg",
+        "skills/video/after-effects/zh-CN/mocha-screen-replacement/assets/export.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "after-effects/zh-CN/precomp-null-rig",
+      "slug": "precomp-null-rig",
+      "name": "after-effects-precomp-null-rig",
+      "title": "用预合成和空对象搭建可复用的人名条",
+      "description": "用预合成保留错开的入场动画，围绕空对象整体变换，再复制出能单独改字的版本。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "预合成",
+        "空对象",
+        "父级和链接",
+        "人名条",
+        "嵌套",
+        "锚点"
+      ],
+      "sources": [
+        {
+          "title": "After Effects 合成的预合成、嵌套和预渲染",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/work-with-compositions/precomposing-and-nesting/precomposing-nesting-pre-rendering.html"
+        },
+        {
+          "title": "在 After Effects 中调整图层属性",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/work-with-layers/layer-properties/layer-properties.html"
+        },
+        {
+          "title": "School of Motion • A Guide to Precomposing in After Effects",
+          "url": "https://schoolofmotion.com/blog/precomposing-in-after-effects"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/precomp-null-rig/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/precomp-null-rig/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/precomp-null-rig/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/precomp-null-rig/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/precomp-null-rig/assets/hierarchy.svg",
+        "skills/video/after-effects/zh-CN/precomp-null-rig/assets/sources.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "after-effects/zh-CN/radial-trim-paths",
+      "slug": "radial-trim-paths",
+      "name": "after-effects-radial-trim-paths",
+      "title": "用修剪路径和中继器制作放射线动效",
+      "description": "错开开放路径两端的修剪动画，再绕同一中心旋转复制出十二道向外迸发的短线。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "形状图层",
+        "修剪路径",
+        "中继器",
+        "放射线",
+        "描边",
+        "MG动画"
+      ],
+      "sources": [
+        {
+          "title": "形状图层的绘画和路径操作、形状属性",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/drawing-painting-and-paths/shapes-and-shape-attributes/shape-attributes-paint-operations-path.html"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/radial-trim-paths/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/radial-trim-paths/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/radial-trim-paths/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/radial-trim-paths/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/radial-trim-paths/assets/trim.svg",
+        "skills/video/after-effects/zh-CN/radial-trim-paths/assets/repeater.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "after-effects/zh-CN/roto-brush-foreground",
+      "slug": "roto-brush-foreground",
+      "name": "after-effects-roto-brush-foreground",
+      "title": "用 Roto 笔刷 3 分离发丝和手部前景",
+      "description": "在传播首次出错的帧修补选区，优化细边并冻结前景，让字幕从人物身后穿过。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Roto 笔刷 3",
+        "优化边缘",
+        "动态抠像",
+        "减少震颤",
+        "冻结"
+      ],
+      "sources": [
+        {
+          "title": "After Effects 中的 Roto 笔刷和调整遮罩",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/roto-brush-and-refine-matte/roto-brush/roto-brush-refine-matte.html"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/roto-brush-foreground/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/roto-brush-foreground/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/roto-brush-foreground/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/roto-brush-foreground/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/roto-brush-foreground/assets/strokes.svg",
+        "skills/video/after-effects/zh-CN/roto-brush-foreground/assets/span.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "after-effects/zh-CN/shared-track-mattes",
+      "slug": "shared-track-mattes",
+      "name": "after-effects-shared-track-mattes",
+      "title": "用一张 Alpha 或亮度轨道遮罩衔接两段视频",
+      "description": "让两层素材共用一个动态遮罩，反转其中一层，在文字或灰度纹理内外切换画面。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "轨道遮罩",
+        "Alpha 遮罩",
+        "亮度遮罩",
+        "反转",
+        "转场"
+      ],
+      "sources": [
+        {
+          "title": "轨道遮罩和移动遮罩",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/work-with-transparency-and-compositing/work-with-track-mattes-and-traveling-mattes/track-mattes-and-traveling-mattes.html"
+        },
+        {
+          "title": "School of Motion • How To Use Track Mattes in After Effects",
+          "url": "https://schoolofmotion.com/blog/how-to-use-track-mattes-in-after-effects"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/shared-track-mattes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/shared-track-mattes/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/shared-track-mattes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/shared-track-mattes/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/shared-track-mattes/assets/routing.svg",
+        "skills/video/after-effects/zh-CN/shared-track-mattes/assets/channels.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "after-effects/zh-CN/time-remap-speed-ramp",
+      "slug": "time-remap-speed-ramp",
+      "name": "after-effects-time-remap-speed-ramp",
+      "title": "用时间重映射做连续的快慢速转场",
+      "description": "将素材帧对齐新的节拍，用值图表平滑变速点，再用像素运动补帧。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "时间重映射",
+        "曲线变速",
+        "值图表",
+        "像素运动",
+        "帧混合",
+        "升格"
+      ],
+      "sources": [
+        {
+          "title": "时间拉伸和时间重映射",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/animate-in-after-effects/time-stretching-and-time-remapping/time-stretching-time-remapping.html"
+        },
+        {
+          "title": "After Effects 中的关键帧插值",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/animate-in-after-effects/animation-keyframes/keyframe-interpolation.html"
+        },
+        {
+          "title": "School of Motion • Quick Tip: Time Remapping in After Effects",
+          "url": "https://schoolofmotion.com/blog/time-remapping-in-after-effects"
+        },
+        {
+          "title": "Video Copilot • Time Remapping",
+          "url": "https://www.videocopilot.net/basic/06"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/time-remap-speed-ramp/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/time-remap-speed-ramp/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/time-remap-speed-ramp/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/time-remap-speed-ramp/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/time-remap-speed-ramp/assets/mapping.svg",
+        "skills/video/after-effects/zh-CN/time-remap-speed-ramp/assets/ramp.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "capcut/en/beat-speed-ramp",
+      "slug": "beat-speed-ramp",
+      "name": "capcut-beat-speed-ramp",
+      "title": "Land a speed ramp on a drum hit",
+      "description": "Shape a custom speed curve and align its slowest frame with a music marker after retiming.",
+      "app": "capcut",
+      "appName": "CapCut Desktop",
+      "appVersion": "",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "speed ramp",
+        "velocity",
+        "beat sync",
+        "Custom",
+        "slow motion"
+      ],
+      "sources": [
+        {
+          "title": "How to Do Velocity on CapCut and Make Your Videos Pop",
+          "url": "https://www.capcut.com/resource/how-to-do-velocity-on-capcut"
+        },
+        {
+          "title": "Speed Ramping + Beat Sync on CapCut PC · ESHAN EDITZ 2.0",
+          "url": "https://www.youtube.com/watch?v=5Sl5FuK-vhQ"
+        },
+        {
+          "title": "视频剪辑｜剪映电脑版曲线变速的玩法 · 哔哩哔哩",
+          "url": "https://www.bilibili.com/video/BV1Nz5VzNEKG/"
+        }
+      ],
+      "path": "skills/video/capcut/en/beat-speed-ramp/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/en/beat-speed-ramp/SKILL.md",
+      "webPath": "skills/video/capcut/en/beat-speed-ramp/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/en/beat-speed-ramp/",
+      "assets": [
+        "skills/video/capcut/en/beat-speed-ramp/assets/ramp.svg",
+        "skills/video/capcut/en/beat-speed-ramp/assets/beats.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "capcut/en/caption-highlights",
+      "slug": "caption-highlights",
+      "name": "capcut-caption-highlights",
+      "title": "Batch-style captions and punch in one keyword",
+      "description": "Correct auto captions by phrase, apply a shared style and animate one word on its own text layer.",
+      "app": "capcut",
+      "appName": "CapCut Desktop",
+      "appVersion": "",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "auto captions",
+        "Apply to all captions",
+        "keyword highlight",
+        "subtitles",
+        "text animation"
+      ],
+      "sources": [
+        {
+          "title": "How to Edit Subtitles in CapCut and Fix Their Timing",
+          "url": "https://www.capcut.com/resource/how-to-edit-subtitles-in-capcut"
+        },
+        {
+          "title": "Why Aren't Auto Captions Working in CapCut?",
+          "url": "https://www.capcut.com/help/auto-captions"
+        },
+        {
+          "title": "CapCut Captions Masterclass · Creative Suite Tutorials",
+          "url": "https://www.youtube.com/watch?v=t5yFQJy9ZLM"
+        },
+        {
+          "title": "十六集 如何批量处理字幕 · 哔哩哔哩",
+          "url": "https://www.bilibili.com/video/BV1uG411i7DP/"
+        }
+      ],
+      "path": "skills/video/capcut/en/caption-highlights/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/en/caption-highlights/SKILL.md",
+      "webPath": "skills/video/capcut/en/caption-highlights/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/en/caption-highlights/",
+      "assets": [
+        "skills/video/capcut/en/caption-highlights/assets/cues.svg",
+        "skills/video/capcut/en/caption-highlights/assets/pop.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "capcut/en/compound-clip-zoom",
+      "slug": "compound-clip-zoom",
+      "name": "capcut-compound-clip-zoom",
+      "title": "Ease a compound clip into a close-up",
+      "description": "Nest a shot, arrow and label, then shape Scale and Position graphs so the callout lands with the zoom.",
+      "app": "capcut",
+      "appName": "CapCut Desktop",
+      "appVersion": "",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "compound clip",
+        "keyframe graphs",
+        "ease out",
+        "zoom",
+        "motion"
+      ],
+      "sources": [
+        {
+          "title": "How to Use Ease Out in CapCut for Smooth Keyframe Animation",
+          "url": "https://www.capcut.com/resource/how-to-use-ease-out-in-capcut-keyframes"
+        },
+        {
+          "title": "CapCut PC Keyframe Graphs · Tongbos_EN",
+          "url": "https://www.youtube.com/watch?v=nVwTWbqaZJ8"
+        },
+        {
+          "title": "剪映专业版复合片段可以直接编辑了 · 哔哩哔哩",
+          "url": "https://www.bilibili.com/video/BV1R1421r7Eb/"
+        }
+      ],
+      "path": "skills/video/capcut/en/compound-clip-zoom/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/en/compound-clip-zoom/SKILL.md",
+      "webPath": "skills/video/capcut/en/compound-clip-zoom/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/en/compound-clip-zoom/",
+      "assets": [
+        "skills/video/capcut/en/compound-clip-zoom/assets/compound.svg",
+        "skills/video/capcut/en/compound-clip-zoom/assets/easing.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "capcut/en/dialogue-music-ducking",
+      "slug": "dialogue-music-ducking",
+      "name": "capcut-dialogue-music-ducking",
+      "title": "Level dialogue and duck music under speech",
+      "description": "Isolate speech when needed, normalize dialogue clips and build a four-point music dip around each phrase.",
+      "app": "capcut",
+      "appName": "CapCut Desktop",
+      "appVersion": "",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "audio ducking",
+        "Normalize loudness",
+        "vocal isolation",
+        "volume",
+        "voice-over"
+      ],
+      "sources": [
+        {
+          "title": "Loudness Normalization: Fix Uneven Volume",
+          "url": "https://www.capcut.com/tools/loudness-normalization"
+        },
+        {
+          "title": "How to Add Keyframes in CapCut PC (2025) – Complete Guide",
+          "url": "https://www.capcut.com/resource/how-to-add-keyframes-in-capcut"
+        },
+        {
+          "title": "CapCut Audio Ducking Tutorial · Metics Media+",
+          "url": "https://www.youtube.com/watch?v=UwkwhHNJaa8"
+        },
+        {
+          "title": "如何快速统一音量 · 哔哩哔哩",
+          "url": "https://www.bilibili.com/video/BV18P411h7bj/"
+        }
+      ],
+      "path": "skills/video/capcut/en/dialogue-music-ducking/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/en/dialogue-music-ducking/SKILL.md",
+      "webPath": "skills/video/capcut/en/dialogue-music-ducking/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/en/dialogue-music-ducking/",
+      "assets": [
+        "skills/video/capcut/en/dialogue-music-ducking/assets/tracks.svg",
+        "skills/video/capcut/en/dialogue-music-ducking/assets/envelope.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "capcut/en/foreground-mask-wipe",
+      "slug": "foreground-mask-wipe",
+      "name": "capcut-foreground-mask-wipe",
+      "title": "Hide a scene change behind a passing post",
+      "description": "Animate a straight mask edge across an overlap and match it to a foreground object frame by frame.",
+      "app": "capcut",
+      "appName": "CapCut Desktop",
+      "appVersion": "",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "mask transition",
+        "wipe",
+        "Horizontal",
+        "feather",
+        "keyframes"
+      ],
+      "sources": [
+        {
+          "title": "Show One Moving Detail with a Mask in CapCut",
+          "url": "https://www.capcut.com/resource/show-one-moving-detail-with-a-mask-still-and-motion-layering-in-capcut"
+        },
+        {
+          "title": "Smooth Masking Transition in CapCut PC · Rebecca Sun",
+          "url": "https://www.youtube.com/watch?v=wU0mOy7kfLw"
+        },
+        {
+          "title": "学好蒙版必会5大技巧，剪映蒙版关键帧联合运用 · 哔哩哔哩",
+          "url": "https://www.bilibili.com/video/BV1bUkoYREWn/"
+        }
+      ],
+      "path": "skills/video/capcut/en/foreground-mask-wipe/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/en/foreground-mask-wipe/SKILL.md",
+      "webPath": "skills/video/capcut/en/foreground-mask-wipe/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/en/foreground-mask-wipe/",
+      "assets": [
+        "skills/video/capcut/en/foreground-mask-wipe/assets/overlap.svg",
+        "skills/video/capcut/en/foreground-mask-wipe/assets/wipe.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "capcut/en/freeze-cutout-reveal",
+      "slug": "freeze-cutout-reveal",
+      "name": "capcut-freeze-cutout-reveal",
+      "title": "Bring in a frozen cutout before the cut",
+      "description": "Animate a cutout of the next shot’s first frame over the outgoing shot and match it to live motion.",
+      "app": "capcut",
+      "appName": "CapCut Desktop",
+      "appVersion": "",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "freeze frame",
+        "cutout transition",
+        "Auto removal",
+        "match cut",
+        "keyframes"
+      ],
+      "sources": [
+        {
+          "title": "How to Freeze Frame a Video in CapCut",
+          "url": "https://www.capcut.com/resource/how-to-freeze-frame-a-video-in-capcut"
+        },
+        {
+          "title": "Smooth Freeze Cutout Transition in CapCut PC · Rebecca Sun",
+          "url": "https://www.youtube.com/watch?v=UEKjzDNIwok"
+        },
+        {
+          "title": "剪映人物定格出场动画 · 哔哩哔哩",
+          "url": "https://www.bilibili.com/video/BV15G411M7Wy/"
+        }
+      ],
+      "path": "skills/video/capcut/en/freeze-cutout-reveal/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/en/freeze-cutout-reveal/SKILL.md",
+      "webPath": "skills/video/capcut/en/freeze-cutout-reveal/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/en/freeze-cutout-reveal/",
+      "assets": [
+        "skills/video/capcut/en/freeze-cutout-reveal/assets/bridge.svg",
+        "skills/video/capcut/en/freeze-cutout-reveal/assets/poses.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "capcut/en/green-screen-key",
+      "slug": "green-screen-key",
+      "name": "capcut-green-screen-key",
+      "title": "Key a green screen without losing fine edges",
+      "description": "Combine a rough mask with Chroma key and tune the edge against contrasting backgrounds.",
+      "app": "capcut",
+      "appName": "CapCut Desktop",
+      "appVersion": "",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Chroma key",
+        "green screen",
+        "Remove BG",
+        "mask",
+        "feather"
+      ],
+      "sources": [
+        {
+          "title": "How to Remove Green Screen in CapCut: A 2025 Guide",
+          "url": "https://www.capcut.com/resource/how-to-remove-green-screen-in-capcut"
+        },
+        {
+          "title": "How Can I Fix the Chroma Key Feature Not Working in CapCut?",
+          "url": "https://www.capcut.com/help/chroma-key-feature"
+        },
+        {
+          "title": "How to Remove Green Screen on Capcut PC · Northern Viking Everyday",
+          "url": "https://www.youtube.com/watch?v=zDsEoEKDrrA"
+        },
+        {
+          "title": "剪映通过颜色抠图，色度抠图 · 哔哩哔哩",
+          "url": "https://www.bilibili.com/video/BV1a7MSzYEeS/"
+        }
+      ],
+      "path": "skills/video/capcut/en/green-screen-key/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/en/green-screen-key/SKILL.md",
+      "webPath": "skills/video/capcut/en/green-screen-key/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/en/green-screen-key/",
+      "assets": [
+        "skills/video/capcut/en/green-screen-key/assets/sample.svg",
+        "skills/video/capcut/en/green-screen-key/assets/edges.svg",
+        "skills/video/capcut/en/green-screen-key/assets/before-after.png"
+      ],
+      "imageCount": 3
+    },
+    {
+      "id": "capcut/en/hsl-curve-grade",
+      "slug": "hsl-curve-grade",
+      "name": "capcut-hsl-curve-grade",
+      "title": "Cool a blue backdrop and keep skin warm",
+      "description": "Shift blue toward cyan with HSL, then set contrast with a three-point master curve.",
+      "app": "capcut",
+      "appName": "CapCut Desktop",
+      "appVersion": "",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "color grading",
+        "HSL",
+        "curves",
+        "cyan",
+        "skin tones"
+      ],
+      "sources": [
+        {
+          "title": "Master Color Grading in CapCut: Achieve Cinematic Quality Easily",
+          "url": "https://www.capcut.com/resource/capcut-color-grading"
+        },
+        {
+          "title": "Master Capcut Color Grading in 30 Minutes · Content Creators",
+          "url": "https://www.youtube.com/watch?v=6ZQLtduEbZ4"
+        },
+        {
+          "title": "1分钟学会HSL调色案例 · 电脑版剪映剪辑入门技巧 · 哔哩哔哩",
+          "url": "https://www.bilibili.com/video/BV17DK26jExW/"
+        }
+      ],
+      "path": "skills/video/capcut/en/hsl-curve-grade/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/en/hsl-curve-grade/SKILL.md",
+      "webPath": "skills/video/capcut/en/hsl-curve-grade/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/en/hsl-curve-grade/",
+      "assets": [
+        "skills/video/capcut/en/hsl-curve-grade/assets/hsl.svg",
+        "skills/video/capcut/en/hsl-curve-grade/assets/curve.svg",
+        "skills/video/capcut/en/hsl-curve-grade/assets/before-after.png"
+      ],
+      "imageCount": 3
+    },
+    {
+      "id": "capcut/en/text-behind-subject",
+      "slug": "text-behind-subject",
+      "name": "capcut-text-behind-subject",
+      "title": "Tuck a moving title behind a person",
+      "description": "Use a compound clip and a synchronized Auto removal layer to let a person occlude animated type.",
+      "app": "capcut",
+      "appName": "CapCut Desktop",
+      "appVersion": "",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "text behind subject",
+        "Auto removal",
+        "compound clip",
+        "title",
+        "depth"
+      ],
+      "sources": [
+        {
+          "title": "How to Put Text Behind a Person in CapCut 2026: The Viral Depth Effect",
+          "url": "https://www.capcut.com/resource/how-to-put-text-behind-a-person-in-capcut"
+        },
+        {
+          "title": "How To Add Text Behind Object In CapCut PC · CapCut PC",
+          "url": "https://www.youtube.com/watch?v=KTilsaiMook"
+        },
+        {
+          "title": "文字在人物背后效果，只需3步 · 哔哩哔哩",
+          "url": "https://www.bilibili.com/video/BV1S24y1F7Ej/"
+        }
+      ],
+      "path": "skills/video/capcut/en/text-behind-subject/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/en/text-behind-subject/SKILL.md",
+      "webPath": "skills/video/capcut/en/text-behind-subject/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/en/text-behind-subject/",
+      "assets": [
+        "skills/video/capcut/en/text-behind-subject/assets/stack.svg",
+        "skills/video/capcut/en/text-behind-subject/assets/travel.svg",
+        "skills/video/capcut/en/text-behind-subject/assets/before-after.png"
+      ],
+      "imageCount": 3
+    },
+    {
+      "id": "capcut/en/tracked-callout",
+      "slug": "tracked-callout",
+      "name": "capcut-tracked-callout",
+      "title": "Track a callout through a brief occlusion",
+      "description": "Attach a text label to a moving detail and restart the track after an obstruction to prevent drift.",
+      "app": "capcut",
+      "appName": "CapCut Desktop",
+      "appVersion": "",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "motion tracking",
+        "callout",
+        "text tracking",
+        "occlusion",
+        "drift"
+      ],
+      "sources": [
+        {
+          "title": "Motion Tracking Text for Moving Objects in Video",
+          "url": "https://www.capcut.com/create/motion-tracking-text-moving-objects-video"
+        },
+        {
+          "title": "Motion Tracking in After Effects: Track Moving Objects with Ease",
+          "url": "https://www.capcut.com/resource/motion-tracking-after-effects"
+        },
+        {
+          "title": "Text Motion Tracking in CapCut PC · Guidie",
+          "url": "https://www.youtube.com/watch?v=L_Tugj4VkAI"
+        },
+        {
+          "title": "电脑剪映跟踪功能使用方法 · 哔哩哔哩",
+          "url": "https://www.bilibili.com/video/BV1dmTEzmENy/"
+        }
+      ],
+      "path": "skills/video/capcut/en/tracked-callout/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/en/tracked-callout/SKILL.md",
+      "webPath": "skills/video/capcut/en/tracked-callout/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/en/tracked-callout/",
+      "assets": [
+        "skills/video/capcut/en/tracked-callout/assets/target.svg",
+        "skills/video/capcut/en/tracked-callout/assets/passes.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "capcut/zh-CN/beat-speed-ramp",
+      "slug": "beat-speed-ramp",
+      "name": "capcut-beat-speed-ramp",
+      "title": "用曲线变速把腾空瞬间卡在重拍上",
+      "description": "用自定义曲线控制起跳和落地速度，变速后再把最高点对齐音乐鼓点。",
+      "app": "capcut",
+      "appName": "剪映专业版",
+      "appVersion": "",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "曲线变速",
+        "自定义",
+        "变速卡点",
+        "慢动作",
+        "踩点"
+      ],
+      "sources": [
+        {
+          "title": "剪映创作课堂",
+          "url": "https://www.capcut.cn/learning"
+        },
+        {
+          "title": "视频剪辑｜剪映电脑版曲线变速的玩法 · 哔哩哔哩",
+          "url": "https://www.bilibili.com/video/BV1Nz5VzNEKG/"
+        },
+        {
+          "title": "Speed Ramping + Beat Sync on CapCut PC · ESHAN EDITZ 2.0",
+          "url": "https://www.youtube.com/watch?v=5Sl5FuK-vhQ"
+        },
+        {
+          "title": "How to Do Velocity on CapCut and Make Your Videos Pop",
+          "url": "https://www.capcut.com/resource/how-to-do-velocity-on-capcut"
+        }
+      ],
+      "path": "skills/video/capcut/zh-CN/beat-speed-ramp/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/zh-CN/beat-speed-ramp/SKILL.md",
+      "webPath": "skills/video/capcut/zh-CN/beat-speed-ramp/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/zh-CN/beat-speed-ramp/",
+      "assets": [
+        "skills/video/capcut/zh-CN/beat-speed-ramp/assets/ramp.svg",
+        "skills/video/capcut/zh-CN/beat-speed-ramp/assets/beats.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "capcut/zh-CN/caption-highlights",
+      "slug": "caption-highlights",
+      "name": "capcut-caption-highlights",
+      "title": "批量统一字幕样式，单独弹出关键词",
+      "description": "校正智能字幕的断句和时间，再用独立文本轨给重读词做回弹动画。",
+      "app": "capcut",
+      "appName": "剪映专业版",
+      "appVersion": "",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "智能字幕",
+        "识别字幕",
+        "应用到全部",
+        "关键词",
+        "弹字动画"
+      ],
+      "sources": [
+        {
+          "title": "剪映专业版 · 电脑端功能介绍",
+          "url": "https://www.capcut.cn/"
+        },
+        {
+          "title": "十六集 如何批量处理字幕 · 哔哩哔哩",
+          "url": "https://www.bilibili.com/video/BV1uG411i7DP/"
+        },
+        {
+          "title": "CapCut Captions Masterclass · Creative Suite Tutorials",
+          "url": "https://www.youtube.com/watch?v=t5yFQJy9ZLM"
+        },
+        {
+          "title": "How to Edit Subtitles in CapCut and Fix Their Timing",
+          "url": "https://www.capcut.com/resource/how-to-edit-subtitles-in-capcut"
+        }
+      ],
+      "path": "skills/video/capcut/zh-CN/caption-highlights/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/zh-CN/caption-highlights/SKILL.md",
+      "webPath": "skills/video/capcut/zh-CN/caption-highlights/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/zh-CN/caption-highlights/",
+      "assets": [
+        "skills/video/capcut/zh-CN/caption-highlights/assets/cues.svg",
+        "skills/video/capcut/zh-CN/caption-highlights/assets/pop.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "capcut/zh-CN/compound-clip-zoom",
+      "slug": "compound-clip-zoom",
+      "name": "capcut-compound-clip-zoom",
+      "title": "复合片段整体推近与关键帧缓出",
+      "description": "把产品、箭头和标注合成一层，再用相同的缓出曲线控制缩放和位置。",
+      "app": "capcut",
+      "appName": "剪映专业版",
+      "appVersion": "",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "复合片段",
+        "关键帧曲线",
+        "缓出",
+        "运镜",
+        "推近"
+      ],
+      "sources": [
+        {
+          "title": "剪映创作课堂",
+          "url": "https://www.capcut.cn/learning"
+        },
+        {
+          "title": "剪映专业版复合片段可以直接编辑了 · 哔哩哔哩",
+          "url": "https://www.bilibili.com/video/BV1R1421r7Eb/"
+        },
+        {
+          "title": "CapCut PC Keyframe Graphs · Tongbos_EN",
+          "url": "https://www.youtube.com/watch?v=nVwTWbqaZJ8"
+        },
+        {
+          "title": "How to Use Ease Out in CapCut for Smooth Keyframe Animation",
+          "url": "https://www.capcut.com/resource/how-to-use-ease-out-in-capcut-keyframes"
+        }
+      ],
+      "path": "skills/video/capcut/zh-CN/compound-clip-zoom/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/zh-CN/compound-clip-zoom/SKILL.md",
+      "webPath": "skills/video/capcut/zh-CN/compound-clip-zoom/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/zh-CN/compound-clip-zoom/",
+      "assets": [
+        "skills/video/capcut/zh-CN/compound-clip-zoom/assets/compound.svg",
+        "skills/video/capcut/zh-CN/compound-clip-zoom/assets/easing.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "capcut/zh-CN/dialogue-music-ducking",
+      "slug": "dialogue-music-ducking",
+      "name": "capcut-dialogue-music-ducking",
+      "title": "统一口播响度，用关键帧压低配乐",
+      "description": "先分离人声、统一多段口播响度，再用四个音量关键帧给每句话让出空间。",
+      "app": "capcut",
+      "appName": "剪映专业版",
+      "appVersion": "",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "人声分离",
+        "响度统一",
+        "音量关键帧",
+        "背景音乐",
+        "口播混音"
+      ],
+      "sources": [
+        {
+          "title": "剪映专业版 · 电脑端功能介绍",
+          "url": "https://www.capcut.cn/"
+        },
+        {
+          "title": "如何快速统一音量 · 哔哩哔哩",
+          "url": "https://www.bilibili.com/video/BV18P411h7bj/"
+        },
+        {
+          "title": "CapCut Audio Ducking Tutorial · Metics Media+",
+          "url": "https://www.youtube.com/watch?v=UwkwhHNJaa8"
+        },
+        {
+          "title": "Loudness Normalization: Fix Uneven Volume",
+          "url": "https://www.capcut.com/tools/loudness-normalization"
+        }
+      ],
+      "path": "skills/video/capcut/zh-CN/dialogue-music-ducking/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/zh-CN/dialogue-music-ducking/SKILL.md",
+      "webPath": "skills/video/capcut/zh-CN/dialogue-music-ducking/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/zh-CN/dialogue-music-ducking/",
+      "assets": [
+        "skills/video/capcut/zh-CN/dialogue-music-ducking/assets/tracks.svg",
+        "skills/video/capcut/zh-CN/dialogue-music-ducking/assets/envelope.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "capcut/zh-CN/foreground-mask-wipe",
+      "slug": "foreground-mask-wipe",
+      "name": "capcut-foreground-mask-wipe",
+      "title": "用前景立柱做无缝遮挡转场",
+      "description": "用线性蒙版跟随前景边缘，在立柱经过的位置逐帧露出下一镜。",
+      "app": "capcut",
+      "appName": "剪映专业版",
+      "appVersion": "",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "遮挡转场",
+        "线性蒙版",
+        "关键帧",
+        "羽化",
+        "运镜"
+      ],
+      "sources": [
+        {
+          "title": "剪映创作课堂",
+          "url": "https://www.capcut.cn/learning"
+        },
+        {
+          "title": "学好蒙版必会5大技巧，剪映蒙版关键帧联合运用 · 哔哩哔哩",
+          "url": "https://www.bilibili.com/video/BV1bUkoYREWn/"
+        },
+        {
+          "title": "Smooth Masking Transition in CapCut PC · Rebecca Sun",
+          "url": "https://www.youtube.com/watch?v=wU0mOy7kfLw"
+        },
+        {
+          "title": "Show One Moving Detail with a Mask in CapCut",
+          "url": "https://www.capcut.com/resource/show-one-moving-detail-with-a-mask-still-and-motion-layering-in-capcut"
+        }
+      ],
+      "path": "skills/video/capcut/zh-CN/foreground-mask-wipe/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/zh-CN/foreground-mask-wipe/SKILL.md",
+      "webPath": "skills/video/capcut/zh-CN/foreground-mask-wipe/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/zh-CN/foreground-mask-wipe/",
+      "assets": [
+        "skills/video/capcut/zh-CN/foreground-mask-wipe/assets/overlap.svg",
+        "skills/video/capcut/zh-CN/foreground-mask-wipe/assets/wipe.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "capcut/zh-CN/freeze-cutout-reveal",
+      "slug": "freeze-cutout-reveal",
+      "name": "capcut-freeze-cutout-reveal",
+      "title": "用下一镜首帧做人物定格入场",
+      "description": "把下一镜首帧抠成人物定格，提前滑入上一镜，在切点接回真人动作。",
+      "app": "capcut",
+      "appName": "剪映专业版",
+      "appVersion": "",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "定格转场",
+        "人物出场",
+        "智能抠像",
+        "首帧",
+        "关键帧"
+      ],
+      "sources": [
+        {
+          "title": "剪映创作课堂",
+          "url": "https://www.capcut.cn/learning"
+        },
+        {
+          "title": "剪映人物定格出场动画 · 哔哩哔哩",
+          "url": "https://www.bilibili.com/video/BV15G411M7Wy/"
+        },
+        {
+          "title": "Smooth Freeze Cutout Transition in CapCut PC · Rebecca Sun",
+          "url": "https://www.youtube.com/watch?v=UEKjzDNIwok"
+        },
+        {
+          "title": "How to Freeze Frame a Video in CapCut",
+          "url": "https://www.capcut.com/resource/how-to-freeze-frame-a-video-in-capcut"
+        }
+      ],
+      "path": "skills/video/capcut/zh-CN/freeze-cutout-reveal/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/zh-CN/freeze-cutout-reveal/SKILL.md",
+      "webPath": "skills/video/capcut/zh-CN/freeze-cutout-reveal/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/zh-CN/freeze-cutout-reveal/",
+      "assets": [
+        "skills/video/capcut/zh-CN/freeze-cutout-reveal/assets/bridge.svg",
+        "skills/video/capcut/zh-CN/freeze-cutout-reveal/assets/poses.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "capcut/zh-CN/green-screen-key",
+      "slug": "green-screen-key",
+      "name": "capcut-green-screen-key",
+      "title": "绿幕色度抠图与发丝修边",
+      "description": "先用矩形蒙版排除灯架和暗角，再取色抠掉绿幕，用深浅底色检查边缘。",
+      "app": "capcut",
+      "appName": "剪映专业版",
+      "appVersion": "",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "色度抠图",
+        "绿幕",
+        "抠像",
+        "蒙版",
+        "羽化"
+      ],
+      "sources": [
+        {
+          "title": "剪映专业版 · 电脑端功能介绍",
+          "url": "https://www.capcut.cn/"
+        },
+        {
+          "title": "剪映通过颜色抠图，色度抠图 · 哔哩哔哩",
+          "url": "https://www.bilibili.com/video/BV1a7MSzYEeS/"
+        },
+        {
+          "title": "How to Remove Green Screen on Capcut PC · Northern Viking Everyday",
+          "url": "https://www.youtube.com/watch?v=zDsEoEKDrrA"
+        },
+        {
+          "title": "How to Remove Green Screen in CapCut: A 2025 Guide",
+          "url": "https://www.capcut.com/resource/how-to-remove-green-screen-in-capcut"
+        }
+      ],
+      "path": "skills/video/capcut/zh-CN/green-screen-key/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/zh-CN/green-screen-key/SKILL.md",
+      "webPath": "skills/video/capcut/zh-CN/green-screen-key/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/zh-CN/green-screen-key/",
+      "assets": [
+        "skills/video/capcut/zh-CN/green-screen-key/assets/sample.svg",
+        "skills/video/capcut/zh-CN/green-screen-key/assets/edges.svg",
+        "skills/video/capcut/zh-CN/green-screen-key/assets/before-after.png"
+      ],
+      "imageCount": 3
+    },
+    {
+      "id": "capcut/zh-CN/hsl-curve-grade",
+      "slug": "hsl-curve-grade",
+      "name": "capcut-hsl-curve-grade",
+      "title": "用 HSL 和曲线调出青蓝背景与暖肤色",
+      "description": "把蓝色往青色偏移，单独提亮橙色，再用三点曲线拉开明暗。",
+      "app": "capcut",
+      "appName": "剪映专业版",
+      "appVersion": "",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "电影感调色",
+        "HSL",
+        "曲线",
+        "青橙色",
+        "肤色"
+      ],
+      "sources": [
+        {
+          "title": "剪映创作课堂",
+          "url": "https://www.capcut.cn/learning"
+        },
+        {
+          "title": "1分钟学会HSL调色案例 · 电脑版剪映剪辑入门技巧 · 哔哩哔哩",
+          "url": "https://www.bilibili.com/video/BV17DK26jExW/"
+        },
+        {
+          "title": "Master Capcut Color Grading in 30 Minutes · Content Creators",
+          "url": "https://www.youtube.com/watch?v=6ZQLtduEbZ4"
+        },
+        {
+          "title": "Master Color Grading in CapCut: Achieve Cinematic Quality Easily",
+          "url": "https://www.capcut.com/resource/capcut-color-grading"
+        }
+      ],
+      "path": "skills/video/capcut/zh-CN/hsl-curve-grade/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/zh-CN/hsl-curve-grade/SKILL.md",
+      "webPath": "skills/video/capcut/zh-CN/hsl-curve-grade/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/zh-CN/hsl-curve-grade/",
+      "assets": [
+        "skills/video/capcut/zh-CN/hsl-curve-grade/assets/hsl.svg",
+        "skills/video/capcut/zh-CN/hsl-curve-grade/assets/curve.svg",
+        "skills/video/capcut/zh-CN/hsl-curve-grade/assets/before-after.png"
+      ],
+      "imageCount": 3
+    },
+    {
+      "id": "capcut/zh-CN/text-behind-subject",
+      "slug": "text-behind-subject",
+      "name": "capcut-text-behind-subject",
+      "title": "让横移大字从人物身后穿过",
+      "description": "用复合片段收纳文字和底片，在上轨用智能抠像遮住经过人物的字。",
+      "app": "capcut",
+      "appName": "剪映专业版",
+      "appVersion": "",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "人物遮挡文字",
+        "智能抠像",
+        "复合片段",
+        "文字穿插",
+        "关键帧"
+      ],
+      "sources": [
+        {
+          "title": "剪映专业版 · 电脑端功能介绍",
+          "url": "https://www.capcut.cn/"
+        },
+        {
+          "title": "文字在人物背后效果，只需3步 · 哔哩哔哩",
+          "url": "https://www.bilibili.com/video/BV1S24y1F7Ej/"
+        },
+        {
+          "title": "How To Add Text Behind Object In CapCut PC · CapCut PC",
+          "url": "https://www.youtube.com/watch?v=KTilsaiMook"
+        },
+        {
+          "title": "How to Put Text Behind a Person in CapCut 2026: The Viral Depth Effect",
+          "url": "https://www.capcut.com/resource/how-to-put-text-behind-a-person-in-capcut"
+        }
+      ],
+      "path": "skills/video/capcut/zh-CN/text-behind-subject/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/zh-CN/text-behind-subject/SKILL.md",
+      "webPath": "skills/video/capcut/zh-CN/text-behind-subject/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/zh-CN/text-behind-subject/",
+      "assets": [
+        "skills/video/capcut/zh-CN/text-behind-subject/assets/stack.svg",
+        "skills/video/capcut/zh-CN/text-behind-subject/assets/travel.svg",
+        "skills/video/capcut/zh-CN/text-behind-subject/assets/before-after.png"
+      ],
+      "imageCount": 3
+    },
+    {
+      "id": "capcut/zh-CN/tracked-callout",
+      "slug": "tracked-callout",
+      "name": "capcut-tracked-callout",
+      "title": "让文字跟踪骑手，遮挡后重新锁定",
+      "description": "用运动跟踪把文字标注绑到头盔贴纸上，分两段跟踪避免遮挡后跑偏。",
+      "app": "capcut",
+      "appName": "剪映专业版",
+      "appVersion": "",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "运动跟踪",
+        "文字跟踪",
+        "标注",
+        "遮挡",
+        "跟踪漂移"
+      ],
+      "sources": [
+        {
+          "title": "剪映专业版 · 电脑端功能介绍",
+          "url": "https://www.capcut.cn/"
+        },
+        {
+          "title": "电脑剪映跟踪功能使用方法 · 哔哩哔哩",
+          "url": "https://www.bilibili.com/video/BV1dmTEzmENy/"
+        },
+        {
+          "title": "Text Motion Tracking in CapCut PC · Guidie",
+          "url": "https://www.youtube.com/watch?v=L_Tugj4VkAI"
+        },
+        {
+          "title": "Motion Tracking Text for Moving Objects in Video",
+          "url": "https://www.capcut.com/create/motion-tracking-text-moving-objects-video"
+        }
+      ],
+      "path": "skills/video/capcut/zh-CN/tracked-callout/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/zh-CN/tracked-callout/SKILL.md",
+      "webPath": "skills/video/capcut/zh-CN/tracked-callout/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/zh-CN/tracked-callout/",
+      "assets": [
+        "skills/video/capcut/zh-CN/tracked-callout/assets/target.svg",
+        "skills/video/capcut/zh-CN/tracked-callout/assets/passes.svg"
+      ],
+      "imageCount": 2
     }
   ]
 }

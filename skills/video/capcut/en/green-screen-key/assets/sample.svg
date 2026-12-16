@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 380" font-family="Inter, Arial, PingFang SC, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title">
+<title id="title">Sample near the subject</title>
+<rect x="0" y="0" width="960" height="380" rx="18" fill="#101b2b" stroke="none" stroke-width="2"/>
+<rect x="32" y="27" width="6" height="30" rx="3" fill="#55e6c3" stroke="none" stroke-width="2"/>
+<text x="54" y="52" fill="#f2f7ff" font-size="29" text-anchor="start" font-weight="700">Sample near the subject</text>
+<text x="924" y="51" fill="#55e6c3" font-size="20" text-anchor="end" font-weight="600">Rectangle mask</text>
+<path d="M32 79L928 79" stroke="#33465c" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="34" y="103" width="474" height="252" rx="9" fill="#298352" stroke="none" stroke-width="2"/>
+<rect x="110" y="116" width="324" height="225" rx="4" fill="#30bb69" stroke="none" stroke-width="2"/>
+<circle cx="374" cy="169" r="34" fill="#87e888" stroke="none" stroke-width="2"/>
+<path d="M46 325l26 -48 23 48M72 277V151M46 142L90 120 99 173 57 182Z" stroke="#101b2b" stroke-width="7" fill="#101b2b" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(268 144) scale(1.02)">
+<path d="M-101 193 Q-101 139 -70 127 L-33 111 12 105 62 130Q89 141 94 193Z" stroke="none" stroke-width="0" fill="#dd593a" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-28 77L-33 124 Q-14 139 16 116 L12 85Z" stroke="none" stroke-width="0" fill="#ba5038" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-36 42Q-33 7 7 9Q41 12 40 53L49 69L40 72Q39 102 23 102Q-6 103 -24 86Z" stroke="none" stroke-width="0" fill="#f4a069" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="-32" cy="36" r="31" fill="#202743" stroke="none" stroke-width="2"/>
+<path d="M-24 86Q-55 80 -49 41Q-42 -4 4 0Q35 -1 47 31Q13 26 0 48L-2 62 -12 64Q-14 54 -21 59L-17 75Z" stroke="none" stroke-width="0" fill="#17243c" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="-14" cy="66" r="9" fill="#f4a069" stroke="none" stroke-width="2"/>
+<path d="M22 48l10 1M24 57l6 0M31 82l7 -1" stroke="#492039" stroke-width="3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-63 130Q-31 155 14 135M-76 158l0 32" stroke="#fa9065" stroke-width="6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-6 73Q-3 98 15 99L-5 108Z" stroke="none" stroke-width="0" fill="#da6742" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<rect x="110" y="116" width="324" height="225" rx="4" fill="none" stroke="#f2f7ff" stroke-width="3"/>
+<circle cx="177" cy="204" r="12" fill="none" stroke="#101b2b" stroke-width="5"/>
+<circle cx="177" cy="204" r="12" fill="none" stroke="#55e6c3" stroke-width="3"/>
+<circle cx="375" cy="169" r="12" fill="none" stroke="#101b2b" stroke-width="5"/>
+<circle cx="375" cy="169" r="12" fill="none" stroke="#ffbf71" stroke-width="3"/>
+<circle cx="81" cy="217" r="12" fill="none" stroke="#101b2b" stroke-width="5"/>
+<circle cx="81" cy="217" r="12" fill="none" stroke="#ff8687" stroke-width="3"/>
+<circle cx="563" cy="127" r="9" fill="#55e6c3" stroke="none" stroke-width="2"/>
+<text x="588" y="133" fill="#55e6c3" font-size="23" text-anchor="start" font-weight="600">Mid-green</text>
+<text x="588" y="165" fill="#bdccde" font-size="20" text-anchor="start" font-weight="600">Sample here</text>
+<circle cx="563" cy="213" r="9" fill="#ffbf71" stroke="none" stroke-width="2"/>
+<text x="588" y="219" fill="#ffbf71" font-size="23" text-anchor="start" font-weight="600">Hotspot</text>
+<text x="588" y="251" fill="#bdccde" font-size="20" text-anchor="start" font-weight="600">Avoid bright outliers</text>
+<circle cx="563" cy="299" r="9" fill="#ff8687" stroke="none" stroke-width="2"/>
+<text x="588" y="305" fill="#ff8687" font-size="23" text-anchor="start" font-weight="600">Stand and corner</text>
+<text x="588" y="337" fill="#bdccde" font-size="20" text-anchor="start" font-weight="600">Exclude with mask</text>
+</svg>

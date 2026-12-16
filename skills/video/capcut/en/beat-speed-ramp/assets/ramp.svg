@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 380" font-family="Inter, Arial, PingFang SC, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title">
+<title id="title">Custom speed curve</title>
+<rect x="0" y="0" width="960" height="380" rx="18" fill="#101b2b" stroke="none" stroke-width="2"/>
+<rect x="32" y="27" width="6" height="30" rx="3" fill="#55e6c3" stroke="none" stroke-width="2"/>
+<text x="54" y="52" fill="#f2f7ff" font-size="29" text-anchor="start" font-weight="700">Custom speed curve</text>
+<text x="924" y="51" fill="#55e6c3" font-size="20" text-anchor="end" font-weight="600">Speed ×  /  source frames</text>
+<path d="M32 79L928 79" stroke="#33465c" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="91" y="137" fill="#bdccde" font-size="20" text-anchor="end" font-weight="600">2×</text>
+<path d="M112 130L914 130" stroke="#33465c" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 6"/>
+<text x="91" y="195" fill="#bdccde" font-size="20" text-anchor="end" font-weight="600">1.5×</text>
+<path d="M112 188L914 188" stroke="#33465c" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 6"/>
+<text x="91" y="253" fill="#bdccde" font-size="20" text-anchor="end" font-weight="600">1×</text>
+<path d="M112 246L914 246" stroke="#33465c" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="91" y="311" fill="#bdccde" font-size="20" text-anchor="end" font-weight="600">0.5×</text>
+<path d="M112 304L914 304" stroke="#33465c" stroke-width="2" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 6"/>
+<path d="M116 246C192 246 221 130 310 130S430 304 510 304S616 188 714 188S838 246 910 246" stroke="#55e6c3" stroke-width="5" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="116" cy="246" r="8" fill="#55e6c3" stroke="#101b2b" stroke-width="3"/>
+<circle cx="310" cy="130" r="8" fill="#55e6c3" stroke="#101b2b" stroke-width="3"/>
+<text x="310" y="110" fill="#f2f7ff" font-size="21" text-anchor="middle" font-weight="600">Rise</text>
+<circle cx="510" cy="304" r="8" fill="#ffbf71" stroke="#101b2b" stroke-width="3"/>
+<text x="510" y="346" fill="#ffbf71" font-size="21" text-anchor="middle" font-weight="600">Apex</text>
+<circle cx="714" cy="188" r="8" fill="#55e6c3" stroke="#101b2b" stroke-width="3"/>
+<text x="714" y="168" fill="#f2f7ff" font-size="21" text-anchor="middle" font-weight="600">Fall</text>
+<circle cx="910" cy="246" r="8" fill="#55e6c3" stroke="#101b2b" stroke-width="3"/>
+</svg>

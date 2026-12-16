@@ -31,3 +31,46 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 - **[Responsive columns with layout guides and constraints](./skills/design/figma/en/responsive-columns/SKILL.md)** — Anchor a panel to eight stretch columns, then adapt it to a four-column mobile frame.
 - **[Swipe to reveal a row action with Smart animate](./skills/design/figma/en/swipe-reveal/SKILL.md)** — Slide a message row over a stationary archive action using matched layers, clipping and On drag.
 - **[Light and dark themes with variable aliases](./skills/design/figma/en/variable-themes/SKILL.md)** — Map semantic design tokens to palette colors and switch a frame between Light and Dark while its children inherit the mode.
+
+## Video & VFX (`video`)
+
+### [Adobe After Effects](./skills/video/after-effects/en/INDEX.md)
+
+- **[Anchor a 3D title to a tracked wall](./skills/video/after-effects/en/camera-tracked-title/SKILL.md)** — Solve a moving camera, fit a plane to stationary detail, and snap 3D text to a tracking null.
+- **[Rig a looping badge with adjustable shake and spring-back](./skills/video/after-effects/en/expression-motion-rig/SKILL.md)** — Combine loopOut, a shared Slider Control and velocity-driven overshoot on separate transform properties.
+- **[Shape a fast launch and soft landing in the Graph Editor](./skills/video/after-effects/en/graph-editor-easing/SKILL.md)** — Tune keyframe influence in the Speed Graph and use the Value Graph to catch unwanted overshoot.
+- **[Key green screen while preserving fine hair](./skills/video/after-effects/en/keylight-green-screen/SKILL.md)** — Read Keylight’s Screen Matte, refine compressed edges with Key Cleaner and suppress reflected green separately.
+- **[Replace a moving screen with Mocha AE](./skills/video/after-effects/en/mocha-screen-replacement/SKILL.md)** — Track the bezel, align the planar surface to the active display, and export a Corner Pin to a replacement precomp.
+- **[Build a reusable lower third with a precomp and null](./skills/video/after-effects/en/precomp-null-rig/SKILL.md)** — Keep staggered title animation inside a precomp, position the group around a null pivot and branch an independent version.
+- **[Animate a radial burst with Trim Paths and Repeater](./skills/video/after-effects/en/radial-trim-paths/SKILL.md)** — Trim one open stroke from both ends and rotate twelve copies around a common center.
+- **[Isolate moving hair and hands with Roto Brush 3](./skills/video/after-effects/en/roto-brush-foreground/SKILL.md)** — Correct propagation at the first drifting frame, refine fine edges and freeze the foreground for a title composite.
+- **[Reveal two clips with one Alpha or Luma track matte](./skills/video/after-effects/en/shared-track-mattes/SKILL.md)** — Route one animated matte to two footage layers and invert one side for a complementary reveal.
+- **[Ramp into slow motion without stopping the shot](./skills/video/after-effects/en/time-remap-speed-ramp/SKILL.md)** — Map source frames to new beats with Time Remap, smooth the speed changes and interpolate missing frames.
+
+### [CapCut Desktop / 剪映专业版](./skills/video/capcut/en/INDEX.md)
+
+- **[Land a speed ramp on a drum hit](./skills/video/capcut/en/beat-speed-ramp/SKILL.md)** — Shape a custom speed curve and align its slowest frame with a music marker after retiming.
+- **[Batch-style captions and punch in one keyword](./skills/video/capcut/en/caption-highlights/SKILL.md)** — Correct auto captions by phrase, apply a shared style and animate one word on its own text layer.
+- **[Ease a compound clip into a close-up](./skills/video/capcut/en/compound-clip-zoom/SKILL.md)** — Nest a shot, arrow and label, then shape Scale and Position graphs so the callout lands with the zoom.
+- **[Level dialogue and duck music under speech](./skills/video/capcut/en/dialogue-music-ducking/SKILL.md)** — Isolate speech when needed, normalize dialogue clips and build a four-point music dip around each phrase.
+- **[Hide a scene change behind a passing post](./skills/video/capcut/en/foreground-mask-wipe/SKILL.md)** — Animate a straight mask edge across an overlap and match it to a foreground object frame by frame.
+- **[Bring in a frozen cutout before the cut](./skills/video/capcut/en/freeze-cutout-reveal/SKILL.md)** — Animate a cutout of the next shot’s first frame over the outgoing shot and match it to live motion.
+- **[Key a green screen without losing fine edges](./skills/video/capcut/en/green-screen-key/SKILL.md)** — Combine a rough mask with Chroma key and tune the edge against contrasting backgrounds.
+- **[Cool a blue backdrop and keep skin warm](./skills/video/capcut/en/hsl-curve-grade/SKILL.md)** — Shift blue toward cyan with HSL, then set contrast with a three-point master curve.
+- **[Tuck a moving title behind a person](./skills/video/capcut/en/text-behind-subject/SKILL.md)** — Use a compound clip and a synchronized Auto removal layer to let a person occlude animated type.
+- **[Track a callout through a brief occlusion](./skills/video/capcut/en/tracked-callout/SKILL.md)** — Attach a text label to a moving detail and restart the track after an obstruction to prevent drift.
+
+## Office & Docs (`office`)
+
+### [Microsoft Excel](./skills/office/excel/en/INDEX.md)
+
+- **[Highlight overdue invoices and duplicate IDs](./skills/office/excel/en/conditional-formatting-rows/SKILL.md)** — Use mixed references to color whole rows by deadline and mark duplicate invoice numbers independently.
+- **[Consolidate out-of-order budgets by row and column labels](./skills/office/excel/en/consolidate-by-label/SKILL.md)** — Match departments and months across sheets with Consolidate and choose how the summary updates.
+- **[Build dependent dropdowns from two spill ranges](./skills/office/excel/en/dependent-dropdowns/SKILL.md)** — Use FILTER, UNIQUE and SORT to feed Data Validation lists and flag a stale child selection.
+- **[Fill blank group labels and freeze the results](./skills/office/excel/en/fill-blank-labels/SKILL.md)** — Select gaps with Go To Special, enter relative references in one pass and paste values before sorting.
+- **[Look up a price by two keys and apply a quantity discount](./skills/office/excel/en/multi-criteria-lookup/SKILL.md)** — Match a product and size with XLOOKUP or INDEX/MATCH, then find the nearest eligible discount tier.
+- **[Compare profit by region and product with one slicer](./skills/office/excel/en/pivot-slicer-dashboard/SKILL.md)** — Connect two PivotTables to a single channel slicer and calculate profit from revenue and cost.
+- **[Unpivot monthly columns and append two branches](./skills/office/excel/en/power-query-unpivot-append/SKILL.md)** — Turn two wide branch tables into a refreshable list of branch, SKU, month and amount in Power Query.
+- **[Keep a wide report one page across with repeating headers](./skills/office/excel/en/print-repeating-headers/SKILL.md)** — Combine a print area, repeating title rows and width-only scaling for a readable multipage report.
+- **[Plot revenue and margin on a dual-axis combo chart](./skills/office/excel/en/secondary-axis-combo/SKILL.md)** — Pair clustered columns with a margin line, then set independent currency and percentage scales.
+- **[Build an expanding order table with filter-aware totals](./skills/office/excel/en/structured-table-totals/SKILL.md)** — Turn line amounts into a calculated column and compare visible sales with the full table total.
