@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Arial, sans-serif" role="img" aria-labelledby="title">
+<title id="title">一个主键匹配多个外键</title>
+<rect x="0" y="0" width="960" height="360" rx="18" fill="#101b2b" stroke="none" stroke-width="2"/>
+<rect x="32" y="28" width="6" height="30" rx="3" fill="#55e6c3" stroke="none" stroke-width="2"/>
+<text x="54" y="51.8" font-size="28" font-weight="700" text-anchor="start" fill="#f2f7ff">一个主键匹配多个外键</text>
+<text x="927" y="48.6" font-size="19" font-weight="700" text-anchor="end" fill="#55e6c3">数据模型</text>
+<path d="M32 78 H928" fill="none" stroke="#33465c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="32" y="121" width="165" height="47" rx="4" fill="#283e57" stroke="none" stroke-width="2"/>
+<text x="114.5" y="151.5" font-size="20" font-weight="700" text-anchor="middle" fill="#bccee4">编号</text>
+<rect x="200" y="121" width="121" height="47" rx="4" fill="#283e57" stroke="none" stroke-width="2"/>
+<text x="260.5" y="151.5" font-size="20" font-weight="700" text-anchor="middle" fill="#bccee4">组别</text>
+<rect x="32" y="171" width="165" height="47" rx="4" fill="#16463f" stroke="none" stroke-width="2"/>
+<text x="114.5" y="202.2" font-size="22" font-weight="700" text-anchor="middle" fill="#55e6c3">001</text>
+<rect x="200" y="171" width="121" height="47" rx="4" fill="#1d2c40" stroke="none" stroke-width="2"/>
+<text x="260.5" y="202.2" font-size="22" font-weight="400" text-anchor="middle" fill="#f2f7ff">甲</text>
+<rect x="32" y="221" width="165" height="47" rx="4" fill="#1d3853" stroke="none" stroke-width="2"/>
+<text x="114.5" y="252.2" font-size="22" font-weight="700" text-anchor="middle" fill="#83c4ff">002</text>
+<rect x="200" y="221" width="121" height="47" rx="4" fill="#1d2c40" stroke="none" stroke-width="2"/>
+<text x="260.5" y="252.2" font-size="22" font-weight="400" text-anchor="middle" fill="#f2f7ff">乙</text>
+<rect x="635" y="121" width="187" height="47" rx="4" fill="#283e57" stroke="none" stroke-width="2"/>
+<text x="728.5" y="151.5" font-size="20" font-weight="700" text-anchor="middle" fill="#bccee4">关联编号</text>
+<rect x="825" y="121" width="99" height="47" rx="4" fill="#283e57" stroke="none" stroke-width="2"/>
+<text x="874.5" y="151.5" font-size="20" font-weight="700" text-anchor="middle" fill="#bccee4">金额</text>
+<rect x="635" y="171" width="187" height="47" rx="4" fill="#16463f" stroke="none" stroke-width="2"/>
+<text x="728.5" y="202.2" font-size="22" font-weight="700" text-anchor="middle" fill="#55e6c3">001</text>
+<rect x="825" y="171" width="99" height="47" rx="4" fill="#1d2c40" stroke="none" stroke-width="2"/>
+<text x="874.5" y="202.2" font-size="22" font-weight="400" text-anchor="middle" fill="#f2f7ff">40</text>
+<rect x="635" y="221" width="187" height="47" rx="4" fill="#16463f" stroke="none" stroke-width="2"/>
+<text x="728.5" y="252.2" font-size="22" font-weight="700" text-anchor="middle" fill="#55e6c3">001</text>
+<rect x="825" y="221" width="99" height="47" rx="4" fill="#1d2c40" stroke="none" stroke-width="2"/>
+<text x="874.5" y="252.2" font-size="22" font-weight="400" text-anchor="middle" fill="#f2f7ff">60</text>
+<rect x="635" y="271" width="187" height="47" rx="4" fill="#1d3853" stroke="none" stroke-width="2"/>
+<text x="728.5" y="302.2" font-size="22" font-weight="700" text-anchor="middle" fill="#83c4ff">002</text>
+<rect x="825" y="271" width="99" height="47" rx="4" fill="#1d2c40" stroke="none" stroke-width="2"/>
+<text x="874.5" y="302.2" font-size="22" font-weight="400" text-anchor="middle" fill="#f2f7ff">75</text>
+<path d="M324 195 H478 V245 H635 M478 195 H635" fill="none" stroke="#55e6c3" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="359" y="177.0" font-size="20" font-weight="700" text-anchor="middle" fill="#55e6c3">1</text>
+<text x="585" y="177.0" font-size="20" font-weight="700" text-anchor="middle" fill="#55e6c3">多</text>
+<text x="320" y="315.0" font-size="20" font-weight="700" text-anchor="middle" fill="#bccee4">编号 001  →  40 + 60 = 100</text>
+</svg>

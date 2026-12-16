@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Arial, sans-serif" role="img" aria-labelledby="title">
+<title id="title">包含当月首日，不含下月首日</title>
+<rect x="0" y="0" width="960" height="360" rx="18" fill="#101b2b" stroke="none" stroke-width="2"/>
+<rect x="32" y="28" width="6" height="30" rx="3" fill="#55e6c3" stroke="none" stroke-width="2"/>
+<text x="54" y="51.8" font-size="28" font-weight="700" text-anchor="start" fill="#f2f7ff">包含当月首日，不含下月首日</text>
+<text x="927" y="48.6" font-size="19" font-weight="700" text-anchor="end" fill="#55e6c3">SUMIFS</text>
+<path d="M32 78 H928" fill="none" stroke="#33465c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M95 225 H900" fill="none" stroke="#33465c" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M191 225 H743" fill="none" stroke="#55e6c3" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="191" cy="225" r="9" fill="#55e6c3"/>
+<circle cx="743" cy="225" r="10" fill="#ffb592"/>
+<circle cx="743" cy="225" r="6" fill="#101b2b"/>
+<text x="191" y="178.0" font-size="20" font-weight="700" text-anchor="middle" fill="#55e6c3">≥ B$1</text>
+<text x="743" y="178.0" font-size="20" font-weight="700" text-anchor="middle" fill="#ffb592">&lt; EDATE(B$1,1)</text>
+<text x="191" y="284.0" font-size="20" font-weight="700" text-anchor="middle" fill="#bccee4">1 月 1 日  ·  00:00</text>
+<text x="743" y="284.0" font-size="20" font-weight="700" text-anchor="middle" fill="#bccee4">2 月 1 日  ·  00:00</text>
+<text x="465" y="127.0" font-size="20" font-weight="700" text-anchor="middle" fill="#f2f7ff">一月状态为启用的行</text>
+</svg>

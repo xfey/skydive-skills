@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, Arial, sans-serif" role="img" aria-labelledby="title">
+<title id="title">The threshold comparison changes the branch</title>
+<rect x="0" y="0" width="960" height="360" rx="18" fill="#101b2b" stroke="none" stroke-width="2"/>
+<rect x="32" y="28" width="6" height="30" rx="3" fill="#55e6c3" stroke="none" stroke-width="2"/>
+<text x="54" y="51.5" font-size="27" font-weight="700" text-anchor="start" fill="#f2f7ff">The threshold comparison changes the branch</text>
+<text x="927" y="48.3" font-size="18" font-weight="700" text-anchor="end" fill="#55e6c3">Formula Auditing</text>
+<path d="M32 78 H928" fill="none" stroke="#33465c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="32" y="110" width="200" height="84" rx="8" fill="#1d2c40" stroke="#33465c" stroke-width="2"/>
+<text x="132.0" y="139.0" font-size="20" font-weight="700" text-anchor="middle" fill="#bccee4">Input · A2</text>
+<text x="132.0" y="174.4" font-size="24" font-weight="700" text-anchor="middle" fill="#83c4ff">5</text>
+<rect x="32" y="234" width="200" height="84" rx="8" fill="#1d2c40" stroke="#33465c" stroke-width="2"/>
+<text x="132.0" y="263.0" font-size="20" font-weight="700" text-anchor="middle" fill="#bccee4">Input · B2</text>
+<text x="132.0" y="298.4" font-size="24" font-weight="700" text-anchor="middle" fill="#83c4ff">20</text>
+<rect x="347" y="172" width="220" height="84" rx="8" fill="#1d2c40" stroke="#33465c" stroke-width="2"/>
+<text x="457.0" y="201.0" font-size="20" font-weight="700" text-anchor="middle" fill="#bccee4">C2 = A2 × B2</text>
+<text x="457.0" y="236.4" font-size="24" font-weight="700" text-anchor="middle" fill="#55e6c3">100</text>
+<path d="M232 152 H280 V276 H232" fill="none" stroke="#83c4ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M280 214 L347 214 m-10 -7 l10 7 -10 7" fill="none" stroke="#83c4ff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M567 214 H620 V152 M620 214 V276" fill="none" stroke="#33465c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M620 152 L682 152 m-10 -7 l10 7 -10 7" fill="none" stroke="#ffb592" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="682" y="110" width="244" height="84" rx="8" fill="#1d2c40" stroke="#33465c" stroke-width="2"/>
+<text x="804.0" y="139.0" font-size="20" font-weight="700" text-anchor="middle" fill="#bccee4">100 &gt; 100</text>
+<text x="804.0" y="174.4" font-size="24" font-weight="700" text-anchor="middle" fill="#ffb592">FALSE  →  100</text>
+<path d="M620 276 L682 276 m-10 -7 l10 7 -10 7" fill="none" stroke="#55e6c3" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="682" y="234" width="244" height="84" rx="8" fill="#1d2c40" stroke="#33465c" stroke-width="2"/>
+<text x="804.0" y="263.0" font-size="20" font-weight="700" text-anchor="middle" fill="#bccee4">100 ≥ 100</text>
+<text x="804.0" y="298.4" font-size="24" font-weight="700" text-anchor="middle" fill="#55e6c3">TRUE  →  90</text>
+</svg>

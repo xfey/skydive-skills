@@ -1,7 +1,7 @@
 ---
 name: excel-print-repeating-headers
-title: "Keep a wide report one page across with repeating headers"
-description: "Combine a print area, repeating title rows and width-only scaling for a readable multipage report."
+title: "Print area, repeating titles and single-page width scaling"
+description: "Repeat headers across vertical page breaks while constraining only the printed width."
 app: excel
 app_name: Microsoft Excel
 app_version: Microsoft 365
@@ -24,9 +24,9 @@ sources:
     url: "https://support.microsoft.com/en-us/excel/scale-a-worksheet"
 ---
 
-# Keep a wide report one page across with repeating headers
+# Print area, repeating titles and single-page width scaling
 
-The report occupies **A1:H240**. Row 1 holds the title, row 2 the column names and J:K the working notes. Keep the notes off the printout.
+Print area controls what prints. Print titles repeat selected rows or columns. Scaling controls how many pages the area occupies. The example uses A1:H240 with two header rows.
 
 1. Select **A1:H240**. On Mac choose `File > Print Area > Set Print Area`. On Windows use `Page Layout > Print Area > Set Print Area`. Use one continuous block. Separate print areas start on separate pages.
 2. On Mac choose `Page Layout > Page Setup > Sheet`. On Windows use `Page Layout > Print Titles`. Under **Print titles**, set **Rows to repeat at top** to `$1:$2`. To repeat only the column names after page 1, use `$2:$2` instead.

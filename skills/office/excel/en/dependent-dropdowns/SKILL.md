@@ -1,7 +1,7 @@
 ---
 name: excel-dependent-dropdowns
-title: "Build dependent dropdowns from two spill ranges"
-description: "Use FILTER, UNIQUE and SORT to feed Data Validation lists and flag a stale child selection."
+title: "Data Validation lists linked by dynamic spill references"
+description: "Use SORT, UNIQUE and FILTER as list sources and flag stale selections with XMATCH."
 app: excel
 app_name: Microsoft Excel
 app_version: Microsoft 365
@@ -20,9 +20,9 @@ sources:
     url: "https://www.xelplus.com/excel-dynamic-dependent-drop-down-lists-exclude-blanks/"
 ---
 
-# Build dependent dropdowns from two spill ranges
+# Data Validation lists linked by dynamic spill references
 
-On one sheet put category and item pairs in **A2:B100**. Reserve **E2** for category and **F2** for item. Leave H2:I100 empty and outside any Excel table.
+**List** validation accepts a spill reference. A2:B100 holds parent and child values. E2 and F2 are the two selectors. Reserve H2:I100 outside any Excel table for the two formulas.
 
 1. In **H2** enter `=SORT(UNIQUE(FILTER(A2:A100,A2:A100<>"")))`. Excel spills the sorted categories down. If `#SPILL!` appears, clear the obstructing cells or unmerge them.
 2. Select **E2** and open `Data > Data Validation > Settings`. If the Mac button reads **Validate**, use that. Set **Allow** to **List**, **Source** to `=$H$2#` and enable **In-cell dropdown**. Pick a category. The `#` includes the entire spill as it grows or shrinks.
@@ -33,4 +33,4 @@ On one sheet put category and item pairs in **A2:B100**. Reserve **E2** for cate
 4. Repeat **List** validation on **F2** with source `=$I$2#`. Under **Error Alert**, turn on the alert and select **Stop** to reject invalid typed items.
 5. Changing **E2** leaves the previous **F2** value in place. In **G2** enter `=IF(AND(F2<>"",ISNA(XMATCH(F2,I2#))),"Reselect item","")` to flag an item missing from the new list.
 
-![Changing Tea to Coffee rebuilds the item list and flags the previous selection](./assets/dependent.svg)
+![The child list updates while a stale selection remains in F2](./assets/dependent.svg)

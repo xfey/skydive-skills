@@ -1,7 +1,7 @@
 ---
 name: excel-structured-table-totals
-title: "Build an expanding order table with filter-aware totals"
-description: "Turn line amounts into a calculated column and compare visible sales with the full table total."
+title: "Excel table calculated columns and filter-aware totals with SUBTOTAL"
+description: "Use current-row references, automatic formula fill and SUBTOTAL function numbers 9 and 109."
 app: excel
 app_name: Microsoft Excel
 app_version: Microsoft 365
@@ -20,17 +20,17 @@ sources:
     url: "https://exceljet.net/articles/excel-tables"
 ---
 
-# Build an expanding order table with filter-aware totals
+# Excel table calculated columns and filter-aware totals with SUBTOTAL
 
-Start with **Region, Qty, Price, Amount** in A1:D1. Enter orders in A:C and leave the Amount cells blank.
+Structured references follow table growth. A1:D1 contains **Group, Factor, Weight, Result**. Leave the result column empty for the calculated field.
 
-1. Select the range including column D. Press **Cmd+T** (Windows **Ctrl+T**) or choose `Insert > Table`. Check **My table has headers**. On the **Table Design** tab (also called **Table** on Mac), set **Table Name** to `Orders`.
-2. In the first Amount cell enter `=ROUND([@Qty]*[@Price],2)`. Excel fills the calculated column. The `@` selects the current row. Press **Tab** in the last cell of the last row to append an order with the formula already in place.
+1. Select the range including column D. Press **Cmd+T** (Windows **Ctrl+T**) or choose `Insert > Table`. Check **My table has headers**. On the **Table Design** tab (also called **Table** on Mac), set **Table Name** to `DataSet`.
+2. In the first Result cell enter `=ROUND([@Factor]*[@Weight],2)`. The `@` selects the current row. Excel fills the column and extends the formula when you press **Tab** in the bottom-right data cell.
 
-![Each order uses its own quantity and price as the table expands](./assets/column.svg)
+![Current-row references fill each new row](./assets/column.svg)
 
-3. On the same table tab enable **Total Row**. Open the Amount total dropdown and select **Sum**. Excel writes `=SUBTOTAL(109,[Amount])`. Code **109** excludes filtered rows and manually hidden rows.
-4. Outside the table enter `=SUM(Orders[Amount])` in **G2**. The column reference excludes both header and Total Row. In **G3** enter `=IFERROR(SUBTOTAL(109,Orders[Amount])/G2,0)` and apply **Percentage**.
-5. Filter **Region** to **East**. With 60 and 90 visible and 50 hidden, the Total Row reads **150**, G2 stays **200** and G3 shows **75%**.
+3. On the same table tab enable **Total Row**. Open the Result total dropdown and select **Sum**. Excel writes `=SUBTOTAL(109,[Result])`. Code **109** excludes filtered rows and manually hidden rows.
+4. Outside the table enter `=SUM(DataSet[Result])` in **G2**. The column reference excludes both header and Total Row. In **G3** enter `=IFERROR(SUBTOTAL(109,DataSet[Result])/G2,0)` and apply **Percentage**.
+5. Filter Group to A. With 60 and 90 visible and 50 filtered out, G3 is 75%. Use function number `9` to include manually hidden rows or `109` to exclude them. Both ignore filtered-out rows.
 
-![A Region filter changes the subtotal and visible share while all sales stay at 200](./assets/filter.svg)
+![Filtering changes SUBTOTAL while SUM retains all rows](./assets/filter.svg)

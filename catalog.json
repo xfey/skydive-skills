@@ -259,10 +259,10 @@
         "zh-CN"
       ],
       "skillCounts": {
-        "en": 10,
-        "zh-CN": 10
+        "en": 62,
+        "zh-CN": 62
       },
-      "uniqueSkillCount": 10,
+      "uniqueSkillCount": 62,
       "indexPath": "skills/office/excel/INDEX.md"
     },
     {
@@ -13487,11 +13487,56 @@
       "imageCount": 2
     },
     {
+      "id": "excel/en/advanced-filter-extract",
+      "slug": "advanced-filter-extract",
+      "name": "excel-advanced-filter-extract",
+      "title": "Advanced Filter criteria ranges and unique record extraction",
+      "description": "Repeat a field header for range tests, combine criteria by row and copy distinct results.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Advanced Filter",
+        "unique records",
+        "AND",
+        "OR",
+        "criteria range"
+      ],
+      "sources": [
+        {
+          "title": "Filter by using advanced criteria | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/filter-by-using-advanced-criteria"
+        },
+        {
+          "title": "Filter for unique values or remove duplicate values | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/get-started/filter-for-unique-values-or-remove-duplicate-values"
+        },
+        {
+          "title": "Advanced Filter in Excel - Complete Tutorial",
+          "url": "https://www.excel-easy.com/examples/advanced-filter.html"
+        }
+      ],
+      "path": "skills/office/excel/en/advanced-filter-extract/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/advanced-filter-extract/SKILL.md",
+      "webPath": "skills/office/excel/en/advanced-filter-extract/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/advanced-filter-extract/",
+      "assets": [
+        "skills/office/excel/en/advanced-filter-extract/assets/advanced-filter-extract.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "excel/en/conditional-formatting-rows",
       "slug": "conditional-formatting-rows",
       "name": "excel-conditional-formatting-rows",
-      "title": "Highlight overdue invoices and duplicate IDs",
-      "description": "Use mixed references to color whole rows by deadline and mark duplicate invoice numbers independently.",
+      "title": "Formula-based conditional formatting with mixed references and rule priority",
+      "description": "Anchor columns for row-wide fills, set Applies to ranges and control how overlapping rules combine.",
       "app": "excel",
       "appName": "Microsoft Excel",
       "appVersion": "Microsoft 365",
@@ -13521,6 +13566,10 @@
         {
           "title": "Highlight entire rows - Excel formula | Exceljet",
           "url": "https://exceljet.net/formulas/highlight-entire-rows"
+        },
+        {
+          "title": "Keyboard shortcuts in Excel | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/accessibility/excel/keyboard-shortcuts-in-excel"
         }
       ],
       "path": "skills/office/excel/en/conditional-formatting-rows/SKILL.md",
@@ -13537,8 +13586,8 @@
       "id": "excel/en/consolidate-by-label",
       "slug": "consolidate-by-label",
       "name": "excel-consolidate-by-label",
-      "title": "Consolidate out-of-order budgets by row and column labels",
-      "description": "Match departments and months across sheets with Consolidate and choose how the summary updates.",
+      "title": "Consolidate by row and column labels across worksheets",
+      "description": "Match labels across differently ordered ranges and choose between a snapshot and linked detail.",
       "app": "excel",
       "appName": "Microsoft Excel",
       "appVersion": "Microsoft 365",
@@ -13580,11 +13629,144 @@
       "imageCount": 2
     },
     {
+      "id": "excel/en/copy-visible-summary",
+      "slug": "copy-visible-summary",
+      "name": "excel-copy-visible-summary",
+      "title": "Visible cells only and Paste Values for filtered or collapsed ranges",
+      "description": "Exclude hidden rows and columns and paste a contiguous snapshot without formulas.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Visible cells only",
+        "Go To Special",
+        "Paste Values",
+        "outline"
+      ],
+      "sources": [
+        {
+          "title": "Copy visible cells only | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/copy-visible-cells-only"
+        },
+        {
+          "title": "Paste options | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/paste-options"
+        },
+        {
+          "title": "Group or ungroup data in a PivotTable | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/get-started/group-or-ungroup-data-in-a-pivottable"
+        },
+        {
+          "title": "Keyboard shortcuts in Excel | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/accessibility/excel/keyboard-shortcuts-in-excel"
+        }
+      ],
+      "path": "skills/office/excel/en/copy-visible-summary/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/copy-visible-summary/SKILL.md",
+      "webPath": "skills/office/excel/en/copy-visible-summary/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/copy-visible-summary/",
+      "assets": [
+        "skills/office/excel/en/copy-visible-summary/assets/copy-visible-summary.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/en/custom-number-units",
+      "slug": "custom-number-units",
+      "name": "excel-custom-number-units",
+      "title": "Custom number formats for scaling, conditional colors and Chinese units",
+      "description": "Compare display scaling with numeric conversion for 万 and 亿, and use color and condition codes.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Custom number format",
+        "millions",
+        "万",
+        "亿",
+        "color codes"
+      ],
+      "sources": [
+        {
+          "title": "Review guidelines for customizing a number format | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/review-guidelines-for-customizing-a-number-format"
+        },
+        {
+          "title": "Excel custom number formats | Exceljet",
+          "url": "https://exceljet.net/articles/custom-number-formats"
+        },
+        {
+          "title": "Excel 数字格式 6 个应用实例 - 懒人Excel",
+          "url": "https://www.lanrenexcel.com/6-excel-number-format-examples/"
+        }
+      ],
+      "path": "skills/office/excel/en/custom-number-units/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/custom-number-units/SKILL.md",
+      "webPath": "skills/office/excel/en/custom-number-units/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/custom-number-units/",
+      "assets": [
+        "skills/office/excel/en/custom-number-units/assets/custom-number-units.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/en/data-model-relationships",
+      "slug": "data-model-relationships",
+      "name": "excel-data-model-relationships",
+      "title": "Data Model relationships and multi-table PivotTables",
+      "description": "Map foreign keys to unique primary keys and aggregate related tables in Excel for Windows.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Data Model",
+        "relationships",
+        "PivotTable",
+        "foreign key"
+      ],
+      "sources": [
+        {
+          "title": "Create a relationship between tables in Excel | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/create-a-relationship-between-tables-in-excel"
+        },
+        {
+          "title": "Power Pivot - overview and learning | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/power-pivot-overview-and-learning"
+        }
+      ],
+      "path": "skills/office/excel/en/data-model-relationships/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/data-model-relationships/SKILL.md",
+      "webPath": "skills/office/excel/en/data-model-relationships/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/data-model-relationships/",
+      "assets": [
+        "skills/office/excel/en/data-model-relationships/assets/model.svg",
+        "skills/office/excel/en/data-model-relationships/assets/data-model-relationships.svg"
+      ],
+      "imageCount": 2
+    },
+    {
       "id": "excel/en/dependent-dropdowns",
       "slug": "dependent-dropdowns",
       "name": "excel-dependent-dropdowns",
-      "title": "Build dependent dropdowns from two spill ranges",
-      "description": "Use FILTER, UNIQUE and SORT to feed Data Validation lists and flag a stale child selection.",
+      "title": "Data Validation lists linked by dynamic spill references",
+      "description": "Use SORT, UNIQUE and FILTER as list sources and flag stale selections with XMATCH.",
       "app": "excel",
       "appName": "Microsoft Excel",
       "appVersion": "Microsoft 365",
@@ -13631,11 +13813,63 @@
       "imageCount": 2
     },
     {
+      "id": "excel/en/dynamic-named-chart",
+      "slug": "dynamic-named-chart",
+      "name": "excel-dynamic-named-chart",
+      "title": "Dynamic chart series with INDEX-based named ranges",
+      "description": "Use a shared row count to extend named ranges for series values and categories together.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Defined names",
+        "INDEX",
+        "dynamic chart",
+        "COUNTA"
+      ],
+      "sources": [
+        {
+          "title": "Names in formulas | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/names-in-formulas"
+        },
+        {
+          "title": "INDEX function | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/functions/index-function"
+        },
+        {
+          "title": "Select data for a chart | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/select-data-for-a-chart"
+        },
+        {
+          "title": "Excel 定义动态名称教程 - 懒人Excel",
+          "url": "https://www.lanrenexcel.com/excel-dynamic-name/"
+        },
+        {
+          "title": "Keyboard shortcuts in Excel | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/accessibility/excel/keyboard-shortcuts-in-excel"
+        }
+      ],
+      "path": "skills/office/excel/en/dynamic-named-chart/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/dynamic-named-chart/SKILL.md",
+      "webPath": "skills/office/excel/en/dynamic-named-chart/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/dynamic-named-chart/",
+      "assets": [
+        "skills/office/excel/en/dynamic-named-chart/assets/dynamic-named-chart.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "excel/en/fill-blank-labels",
       "slug": "fill-blank-labels",
       "name": "excel-fill-blank-labels",
-      "title": "Fill blank group labels and freeze the results",
-      "description": "Select gaps with Go To Special, enter relative references in one pass and paste values before sorting.",
+      "title": "Go To Special for blank cells and relative fill-down formulas",
+      "description": "Select discontiguous blanks, enter relative references in one pass and replace formulas with values before sorting.",
       "app": "excel",
       "appName": "Microsoft Excel",
       "appVersion": "Microsoft 365",
@@ -13677,11 +13911,566 @@
       "imageCount": 2
     },
     {
+      "id": "excel/en/filter-ranked-orders",
+      "slug": "filter-ranked-orders",
+      "name": "excel-filter-ranked-orders",
+      "title": "FILTER, SORTBY and TAKE for multi-key top-N results",
+      "description": "Combine Boolean filters, define tie-breaking keys and limit the number of returned rows.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "FILTER",
+        "SORTBY",
+        "TAKE",
+        "top N",
+        "spill range"
+      ],
+      "sources": [
+        {
+          "title": "FILTER function | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/functions/filter-function"
+        },
+        {
+          "title": "SORTBY function | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/functions/sortby-function"
+        },
+        {
+          "title": "TAKE function | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/functions/take-function"
+        },
+        {
+          "title": "Excel FILTER function | Exceljet",
+          "url": "https://exceljet.net/functions/filter-function"
+        },
+        {
+          "title": "Dynamic array formulas and spilled array behavior | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/dynamic-array-formulas-and-spilled-array-behavior"
+        }
+      ],
+      "path": "skills/office/excel/en/filter-ranked-orders/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/filter-ranked-orders/SKILL.md",
+      "webPath": "skills/office/excel/en/filter-ranked-orders/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/filter-ranked-orders/",
+      "assets": [
+        "skills/office/excel/en/filter-ranked-orders/assets/filter-ranked-orders.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/en/freeze-compare-views",
+      "slug": "freeze-compare-views",
+      "name": "excel-freeze-compare-views",
+      "title": "Freeze Panes and saved filter layouts in Custom Views",
+      "description": "Choose the first scrolling cell on either platform and save hidden rows, columns and filters on Windows.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Freeze Panes",
+        "Custom Views",
+        "filters",
+        "hidden columns"
+      ],
+      "sources": [
+        {
+          "title": "Freeze panes to lock rows and columns | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/get-started/freeze-panes-to-lock-rows-and-columns"
+        },
+        {
+          "title": "Freeze panes to lock the first row or column in Excel for Mac | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/freeze-panes-to-lock-the-first-row-or-column-in-excel-for-mac"
+        },
+        {
+          "title": "Create, apply, or delete a custom view | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/create-apply-or-delete-a-custom-view"
+        },
+        {
+          "title": "Freeze Panes in Excel - Complete Tutorial",
+          "url": "https://www.excel-easy.com/examples/freeze-panes.html"
+        }
+      ],
+      "path": "skills/office/excel/en/freeze-compare-views/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/freeze-compare-views/SKILL.md",
+      "webPath": "skills/office/excel/en/freeze-compare-views/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/freeze-compare-views/",
+      "assets": [
+        "skills/office/excel/en/freeze-compare-views/assets/freeze-compare-views.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/en/gantt-stacked-bars",
+      "slug": "gantt-stacked-bars",
+      "name": "excel-gantt-stacked-bars",
+      "title": "Gantt charts with stacked bars and a hidden start series",
+      "description": "Use dates as offsets, reverse the category order and set the date axis minimum.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Gantt chart",
+        "stacked bar",
+        "dates",
+        "axis minimum"
+      ],
+      "sources": [
+        {
+          "title": "Present your data in a Gantt chart in Excel | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/present-your-data-in-a-gantt-chart-in-excel"
+        },
+        {
+          "title": "Gantt Chart in Excel - Made Simple",
+          "url": "https://www.excel-easy.com/examples/gantt-chart.html"
+        }
+      ],
+      "path": "skills/office/excel/en/gantt-stacked-bars/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/gantt-stacked-bars/SKILL.md",
+      "webPath": "skills/office/excel/en/gantt-stacked-bars/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/gantt-stacked-bars/",
+      "assets": [
+        "skills/office/excel/en/gantt-stacked-bars/assets/gantt-stacked-bars.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/en/goal-seek-break-even",
+      "slug": "goal-seek-break-even",
+      "name": "excel-goal-seek-break-even",
+      "title": "Goal Seek for a single changing input",
+      "description": "Work backward from a formula target, keep or revert the solution and check integer boundaries.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Goal Seek",
+        "What-If Analysis",
+        "target value"
+      ],
+      "sources": [
+        {
+          "title": "Use Goal Seek to find the result you want by adjusting an input value | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/use-goal-seek-to-find-the-result-you-want-by-adjusting-an-input-value"
+        },
+        {
+          "title": "Goal Seek in Excel - Made Simple",
+          "url": "https://www.excel-easy.com/examples/goal-seek.html"
+        }
+      ],
+      "path": "skills/office/excel/en/goal-seek-break-even/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/goal-seek-break-even/SKILL.md",
+      "webPath": "skills/office/excel/en/goal-seek-break-even/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/goal-seek-break-even/",
+      "assets": [
+        "skills/office/excel/en/goal-seek-break-even/assets/goal.svg",
+        "skills/office/excel/en/goal-seek-break-even/assets/goal-seek-break-even.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "excel/en/groupby-pivotby-sales",
+      "slug": "groupby-pivotby-sales",
+      "name": "excel-groupby-pivotby-sales",
+      "title": "GROUPBY and PIVOTBY dynamic summaries and cross-tabs",
+      "description": "Set field headers, sort direction, filter arrays and total depth in spill formulas.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "GROUPBY",
+        "PIVOTBY",
+        "dynamic arrays",
+        "cross-tab"
+      ],
+      "sources": [
+        {
+          "title": "GROUPBY function | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/functions/groupby-function"
+        },
+        {
+          "title": "PIVOTBY function | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/functions/pivotby-function"
+        },
+        {
+          "title": "Excel GROUPBY function | Exceljet",
+          "url": "https://exceljet.net/functions/groupby-function"
+        },
+        {
+          "title": "Dynamic array formulas and spilled array behavior | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/dynamic-array-formulas-and-spilled-array-behavior"
+        }
+      ],
+      "path": "skills/office/excel/en/groupby-pivotby-sales/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/groupby-pivotby-sales/SKILL.md",
+      "webPath": "skills/office/excel/en/groupby-pivotby-sales/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/groupby-pivotby-sales/",
+      "assets": [
+        "skills/office/excel/en/groupby-pivotby-sales/assets/groupby-pivotby-sales.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/en/grouped-sheet-formulas",
+      "slug": "grouped-sheet-formulas",
+      "name": "excel-grouped-sheet-formulas",
+      "title": "Grouped worksheets for simultaneous formula and format edits",
+      "description": "Select contiguous or separate tabs and apply the same relative formulas to matching ranges.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Group worksheets",
+        "Ungroup Sheets",
+        "formulas",
+        "monthly templates"
+      ],
+      "sources": [
+        {
+          "title": "Group worksheets | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/group-worksheets"
+        },
+        {
+          "title": "Group Worksheets in Excel - Complete Tutorial",
+          "url": "https://www.excel-easy.com/examples/group-worksheets.html"
+        }
+      ],
+      "path": "skills/office/excel/en/grouped-sheet-formulas/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/grouped-sheet-formulas/SKILL.md",
+      "webPath": "skills/office/excel/en/grouped-sheet-formulas/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/grouped-sheet-formulas/",
+      "assets": [
+        "skills/office/excel/en/grouped-sheet-formulas/assets/grouped-sheet-formulas.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/en/histogram-bin-limits",
+      "slug": "histogram-bin-limits",
+      "name": "excel-histogram-bin-limits",
+      "title": "Histogram bin widths and overflow thresholds",
+      "description": "Set fixed intervals and check which bins include observations exactly on a boundary.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Histogram",
+        "bin width",
+        "outliers",
+        "frequency"
+      ],
+      "sources": [
+        {
+          "title": "Create a histogram | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/create-a-histogram"
+        },
+        {
+          "title": "Histogram in Excel - Made Simple",
+          "url": "https://www.excel-easy.com/examples/histogram.html"
+        }
+      ],
+      "path": "skills/office/excel/en/histogram-bin-limits/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/histogram-bin-limits/SKILL.md",
+      "webPath": "skills/office/excel/en/histogram-bin-limits/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/histogram-bin-limits/",
+      "assets": [
+        "skills/office/excel/en/histogram-bin-limits/assets/histogram-bin-limits.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/en/irregular-cash-flows",
+      "slug": "irregular-cash-flows",
+      "name": "excel-irregular-cash-flows",
+      "title": "XIRR and XNPV for irregular cash-flow dates",
+      "description": "Pair amounts with dates, set a discount rate and check the XIRR result against a zero net present value.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "XIRR",
+        "XNPV",
+        "cash flow",
+        "annual return"
+      ],
+      "sources": [
+        {
+          "title": "XIRR function | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/functions/xirr-function"
+        },
+        {
+          "title": "XNPV function | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/functions/xnpv-function"
+        },
+        {
+          "title": "Excel XIRR 函数 - 懒人Excel",
+          "url": "https://www.lanrenexcel.com/excel-xirr-function/"
+        }
+      ],
+      "path": "skills/office/excel/en/irregular-cash-flows/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/irregular-cash-flows/SKILL.md",
+      "webPath": "skills/office/excel/en/irregular-cash-flows/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/irregular-cash-flows/",
+      "assets": [
+        "skills/office/excel/en/irregular-cash-flows/assets/irregular-cash-flows.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/en/let-lambda-tier-fee",
+      "slug": "let-lambda-tier-fee",
+      "name": "excel-let-lambda-tier-fee",
+      "title": "LET variables and reusable named LAMBDA functions",
+      "description": "Bind intermediate results, test parameter order and register a callable formula with Define Name.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "LET",
+        "LAMBDA",
+        "Define Name",
+        "parameter binding"
+      ],
+      "sources": [
+        {
+          "title": "LET function | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/functions/let-function"
+        },
+        {
+          "title": "LAMBDA function | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/functions/lambda-function"
+        },
+        {
+          "title": "Excel LAMBDA function | Exceljet",
+          "url": "https://exceljet.net/functions/lambda-function"
+        },
+        {
+          "title": "Keyboard shortcuts in Excel | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/accessibility/excel/keyboard-shortcuts-in-excel"
+        }
+      ],
+      "path": "skills/office/excel/en/let-lambda-tier-fee/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/let-lambda-tier-fee/SKILL.md",
+      "webPath": "skills/office/excel/en/let-lambda-tier-fee/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/let-lambda-tier-fee/",
+      "assets": [
+        "skills/office/excel/en/let-lambda-tier-fee/assets/lambda.svg",
+        "skills/office/excel/en/let-lambda-tier-fee/assets/let-lambda-tier-fee.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "excel/en/loan-amortization",
+      "slug": "loan-amortization",
+      "name": "excel-loan-amortization",
+      "title": "PMT, IPMT and PPMT for fixed-payment amortization",
+      "description": "Align rate and period units, apply cash-flow signs and calculate principal outstanding by period.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "PMT",
+        "IPMT",
+        "PPMT",
+        "amortization"
+      ],
+      "sources": [
+        {
+          "title": "PMT function | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/functions/pmt-function"
+        },
+        {
+          "title": "IPMT function | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/functions/ipmt-function"
+        },
+        {
+          "title": "PPMT function | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/functions/ppmt-function"
+        },
+        {
+          "title": "Excel PMT 函数 - 懒人Excel",
+          "url": "https://www.lanrenexcel.com/excel-pmt-function/"
+        },
+        {
+          "title": "Loan Amortization Schedule in Excel - Made Simple",
+          "url": "https://www.excel-easy.com/examples/loan-amortization-schedule.html"
+        },
+        {
+          "title": "Keyboard shortcuts in Excel | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/accessibility/excel/keyboard-shortcuts-in-excel"
+        }
+      ],
+      "path": "skills/office/excel/en/loan-amortization/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/loan-amortization/SKILL.md",
+      "webPath": "skills/office/excel/en/loan-amortization/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/loan-amortization/",
+      "assets": [
+        "skills/office/excel/en/loan-amortization/assets/loan-amortization.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/en/monthly-calendar-grid",
+      "slug": "monthly-calendar-grid",
+      "name": "excel-monthly-calendar-grid",
+      "title": "SEQUENCE and WEEKDAY for dynamic calendar grids",
+      "description": "Calculate the start of a week and apply formula rules across a six-week spill range.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "SEQUENCE",
+        "WEEKDAY",
+        "calendar",
+        "conditional formatting"
+      ],
+      "sources": [
+        {
+          "title": "SEQUENCE function | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/functions/sequence-function"
+        },
+        {
+          "title": "WEEKDAY function | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/functions/weekday-function"
+        },
+        {
+          "title": "Dynamic calendar formula - Excel formula | Exceljet",
+          "url": "https://exceljet.net/formulas/dynamic-calendar-formula"
+        },
+        {
+          "title": "Excel WEEKDAY 函数 - 懒人Excel",
+          "url": "https://www.lanrenexcel.com/excel-weekday-function/"
+        }
+      ],
+      "path": "skills/office/excel/en/monthly-calendar-grid/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/monthly-calendar-grid/SKILL.md",
+      "webPath": "skills/office/excel/en/monthly-calendar-grid/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/monthly-calendar-grid/",
+      "assets": [
+        "skills/office/excel/en/monthly-calendar-grid/assets/monthly-calendar-grid.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/en/monthly-criteria-report",
+      "slug": "monthly-criteria-report",
+      "name": "excel-monthly-criteria-report",
+      "title": "SUMIFS and COUNTIFS with mixed references and date boundaries",
+      "description": "Lock row and column headers independently and use an exclusive upper bound for timestamps.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "SUMIFS",
+        "COUNTIFS",
+        "EDATE",
+        "mixed references"
+      ],
+      "sources": [
+        {
+          "title": "SUMIFS function | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/functions/sumifs-function"
+        },
+        {
+          "title": "COUNTIFS function | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/functions/countifs-function"
+        },
+        {
+          "title": "Excel 根据日期按月汇总公式 - 懒人Excel",
+          "url": "https://www.lanrenexcel.com/month-sum/"
+        },
+        {
+          "title": "Keyboard shortcuts in Excel | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/accessibility/excel/keyboard-shortcuts-in-excel"
+        }
+      ],
+      "path": "skills/office/excel/en/monthly-criteria-report/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/monthly-criteria-report/SKILL.md",
+      "webPath": "skills/office/excel/en/monthly-criteria-report/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/monthly-criteria-report/",
+      "assets": [
+        "skills/office/excel/en/monthly-criteria-report/assets/monthly.svg",
+        "skills/office/excel/en/monthly-criteria-report/assets/monthly-criteria-report.svg"
+      ],
+      "imageCount": 2
+    },
+    {
       "id": "excel/en/multi-criteria-lookup",
       "slug": "multi-criteria-lookup",
       "name": "excel-multi-criteria-lookup",
-      "title": "Look up a price by two keys and apply a quantity discount",
-      "description": "Match a product and size with XLOOKUP or INDEX/MATCH, then find the nearest eligible discount tier.",
+      "title": "Multi-criteria lookups and approximate matches with XLOOKUP and INDEX/MATCH",
+      "description": "Multiply Boolean arrays for exact matches and set XLOOKUP’s match mode for lower or upper bounds.",
       "app": "excel",
       "appName": "Microsoft Excel",
       "appVersion": "Microsoft 365",
@@ -13714,6 +14503,10 @@
         {
           "title": "XLOOKUP basic approximate match - Excel formula | Exceljet",
           "url": "https://exceljet.net/formulas/xlookup-basic-approximate-match"
+        },
+        {
+          "title": "Keyboard shortcuts in Excel | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/accessibility/excel/keyboard-shortcuts-in-excel"
         }
       ],
       "path": "skills/office/excel/en/multi-criteria-lookup/SKILL.md",
@@ -13727,11 +14520,227 @@
       "imageCount": 2
     },
     {
+      "id": "excel/en/outline-nested-subtotals",
+      "slug": "outline-nested-subtotals",
+      "name": "excel-outline-nested-subtotals",
+      "title": "Nested Subtotal groups and worksheet outline levels",
+      "description": "Sort outer and inner keys, preserve existing subtotals and expand or remove outline levels.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Subtotal",
+        "Outline",
+        "grouping",
+        "nested totals"
+      ],
+      "sources": [
+        {
+          "title": "Insert subtotals in a list of data in a worksheet | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/insert-subtotals-in-a-list-of-data-in-a-worksheet"
+        },
+        {
+          "title": "Group or ungroup data in a PivotTable | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/get-started/group-or-ungroup-data-in-a-pivottable"
+        }
+      ],
+      "path": "skills/office/excel/en/outline-nested-subtotals/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/outline-nested-subtotals/SKILL.md",
+      "webPath": "skills/office/excel/en/outline-nested-subtotals/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/outline-nested-subtotals/",
+      "assets": [
+        "skills/office/excel/en/outline-nested-subtotals/assets/outline-nested-subtotals.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/en/overnight-timesheet",
+      "slug": "overnight-timesheet",
+      "name": "excel-overnight-timesheet",
+      "title": "Elapsed time with MOD and cumulative [h]:mm formats",
+      "description": "Calculate midnight crossings, display totals above 24 hours and convert day fractions into decimal hours.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "elapsed time",
+        "MOD",
+        "elapsed hours",
+        "decimal hours"
+      ],
+      "sources": [
+        {
+          "title": "Add or subtract time in Excel | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/add-or-subtract-time-in-excel"
+        },
+        {
+          "title": "Time Sheet Calculator in Excel - Made Simple",
+          "url": "https://www.excel-easy.com/examples/time-sheet.html"
+        },
+        {
+          "title": "Calculate hours between two times - Excel formula | Exceljet",
+          "url": "https://exceljet.net/formulas/calculate-hours-between-two-times"
+        },
+        {
+          "title": "Excel 日期和时间基础 - 懒人Excel",
+          "url": "https://www.lanrenexcel.com/excel-date-and-time-basics/"
+        },
+        {
+          "title": "Review guidelines for customizing a number format | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/review-guidelines-for-customizing-a-number-format"
+        }
+      ],
+      "path": "skills/office/excel/en/overnight-timesheet/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/overnight-timesheet/SKILL.md",
+      "webPath": "skills/office/excel/en/overnight-timesheet/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/overnight-timesheet/",
+      "assets": [
+        "skills/office/excel/en/overnight-timesheet/assets/overnight-timesheet.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/en/pivot-group-dates-bands",
+      "slug": "pivot-group-dates-bands",
+      "name": "excel-pivot-group-dates-bands",
+      "title": "PivotTable grouping by date periods and numeric intervals",
+      "description": "Combine date levels and define numeric start, end and interval settings on separate axes.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "PivotTable",
+        "Group",
+        "quarters",
+        "bins",
+        "frequency"
+      ],
+      "sources": [
+        {
+          "title": "Group or ungroup data in a PivotTable | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/get-started/group-or-ungroup-data-in-a-pivottable"
+        },
+        {
+          "title": "Group Pivot Table Items in Excel - Made Simple",
+          "url": "https://www.excel-easy.com/examples/group-pivot-table-items.html"
+        },
+        {
+          "title": "Excel 数据透视表教程：数据透视表 4 个区域及其变化规律 - 懒人Excel",
+          "url": "https://www.lanrenexcel.com/pivot-table-tutorial-4-area/"
+        }
+      ],
+      "path": "skills/office/excel/en/pivot-group-dates-bands/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/pivot-group-dates-bands/SKILL.md",
+      "webPath": "skills/office/excel/en/pivot-group-dates-bands/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/pivot-group-dates-bands/",
+      "assets": [
+        "skills/office/excel/en/pivot-group-dates-bands/assets/pivot-group-dates-bands.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/en/pivot-parent-running-total",
+      "slug": "pivot-parent-running-total",
+      "name": "excel-pivot-parent-running-total",
+      "title": "PivotTable Show Values As for parent shares and running totals",
+      "description": "Repeat a value field to compare raw totals, each item's share of its parent and a running total by base field.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "PivotTable",
+        "Show Values As",
+        "parent row",
+        "running total"
+      ],
+      "sources": [
+        {
+          "title": "Show different calculations in PivotTable value fields | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/show-different-calculations-in-pivottable-value-fields"
+        },
+        {
+          "title": "Excel 数据透视表教程：数据透视表 4 个区域及其变化规律 - 懒人Excel",
+          "url": "https://www.lanrenexcel.com/pivot-table-tutorial-4-area/"
+        }
+      ],
+      "path": "skills/office/excel/en/pivot-parent-running-total/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/pivot-parent-running-total/SKILL.md",
+      "webPath": "skills/office/excel/en/pivot-parent-running-total/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/pivot-parent-running-total/",
+      "assets": [
+        "skills/office/excel/en/pivot-parent-running-total/assets/pivot-parent-running-total.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/en/pivot-report-filter-pages",
+      "slug": "pivot-report-filter-pages",
+      "name": "excel-pivot-report-filter-pages",
+      "title": "PivotTable worksheets with Show Report Filter Pages",
+      "description": "Generate a sheet for each report filter item and distinguish refreshing data from creating new sheets.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "PivotTable",
+        "Show Report Filter Pages",
+        "split worksheets"
+      ],
+      "sources": [
+        {
+          "title": "Filter data in a PivotTable | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/get-started/filter-data-in-a-pivottable"
+        },
+        {
+          "title": "Excel 数据透视表教程：数据透视表 4 个区域及其变化规律 - 懒人Excel",
+          "url": "https://www.lanrenexcel.com/pivot-table-tutorial-4-area/"
+        }
+      ],
+      "path": "skills/office/excel/en/pivot-report-filter-pages/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/pivot-report-filter-pages/SKILL.md",
+      "webPath": "skills/office/excel/en/pivot-report-filter-pages/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/pivot-report-filter-pages/",
+      "assets": [
+        "skills/office/excel/en/pivot-report-filter-pages/assets/pivot-report-filter-pages.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "excel/en/pivot-slicer-dashboard",
       "slug": "pivot-slicer-dashboard",
       "name": "excel-pivot-slicer-dashboard",
-      "title": "Compare profit by region and product with one slicer",
-      "description": "Connect two PivotTables to a single channel slicer and calculate profit from revenue and cost.",
+      "title": "PivotTable calculated fields and slicer report connections",
+      "description": "Create a calculated field and link a slicer to PivotTables that share a cache.",
       "app": "excel",
       "appName": "Microsoft Excel",
       "appVersion": "Microsoft 365",
@@ -13773,11 +14782,352 @@
       "imageCount": 2
     },
     {
+      "id": "excel/en/pivot-timeline-kpi",
+      "slug": "pivot-timeline-kpi",
+      "name": "excel-pivot-timeline-kpi",
+      "title": "PivotTable Timeline filters and GETPIVOTDATA references",
+      "description": "Filter a continuous date range and retrieve visible values by field and item instead of worksheet position.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "PivotTable",
+        "Timeline",
+        "GETPIVOTDATA",
+        "dashboard"
+      ],
+      "sources": [
+        {
+          "title": "Create a PivotTable timeline to filter dates | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/create-a-pivottable-timeline-to-filter-dates"
+        },
+        {
+          "title": "GETPIVOTDATA function | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/functions/getpivotdata-function"
+        },
+        {
+          "title": "GETPIVOTDATA function in Excel - Made Simple",
+          "url": "https://www.excel-easy.com/examples/getpivotdata.html"
+        }
+      ],
+      "path": "skills/office/excel/en/pivot-timeline-kpi/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/pivot-timeline-kpi/SKILL.md",
+      "webPath": "skills/office/excel/en/pivot-timeline-kpi/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/pivot-timeline-kpi/",
+      "assets": [
+        "skills/office/excel/en/pivot-timeline-kpi/assets/timeline.svg",
+        "skills/office/excel/en/pivot-timeline-kpi/assets/pivot-timeline-kpi.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "excel/en/pivot-year-over-year",
+      "slug": "pivot-year-over-year",
+      "name": "excel-pivot-year-over-year",
+      "title": "PivotTable Difference From and % Difference From for year-over-year comparisons",
+      "description": "Set the base field and previous item to compare corresponding periods and handle missing or zero baselines.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "PivotTable",
+        "YoY",
+        "Difference From",
+        "previous year"
+      ],
+      "sources": [
+        {
+          "title": "Show different calculations in PivotTable value fields | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/show-different-calculations-in-pivottable-value-fields"
+        }
+      ],
+      "path": "skills/office/excel/en/pivot-year-over-year/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/pivot-year-over-year/SKILL.md",
+      "webPath": "skills/office/excel/en/pivot-year-over-year/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/pivot-year-over-year/",
+      "assets": [
+        "skills/office/excel/en/pivot-year-over-year/assets/pivot-year-over-year.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/en/pivotchart-top-products",
+      "slug": "pivotchart-top-products",
+      "name": "excel-pivotchart-top-products",
+      "title": "PivotChart ranking with Top 10 value filters",
+      "description": "Rank aggregated items by a value field and update the chart with report filters.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "PivotChart",
+        "Top 10",
+        "Value Filters",
+        "ranking"
+      ],
+      "sources": [
+        {
+          "title": "Create a PivotChart | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/get-started/create-a-pivotchart"
+        },
+        {
+          "title": "Filter data in a PivotTable | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/get-started/filter-data-in-a-pivottable"
+        },
+        {
+          "title": "Excel 数据透视表教程：数据透视表 4 个区域及其变化规律 - 懒人Excel",
+          "url": "https://www.lanrenexcel.com/pivot-table-tutorial-4-area/"
+        }
+      ],
+      "path": "skills/office/excel/en/pivotchart-top-products/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/pivotchart-top-products/SKILL.md",
+      "webPath": "skills/office/excel/en/pivotchart-top-products/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/pivotchart-top-products/",
+      "assets": [
+        "skills/office/excel/en/pivotchart-top-products/assets/pivotchart-top-products.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/en/power-pivot-margin-measure",
+      "slug": "power-pivot-margin-measure",
+      "name": "excel-power-pivot-margin-measure",
+      "title": "Power Pivot DAX measures for ratios of totals",
+      "description": "Use SUM and DIVIDE to recalculate ratios for subtotals, grand totals and filtered contexts.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Power Pivot",
+        "DAX",
+        "measures",
+        "DIVIDE",
+        "ratio of totals"
+      ],
+      "sources": [
+        {
+          "title": "Measures in Power Pivot | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/measures-in-power-pivot"
+        },
+        {
+          "title": "Create a Measure in Power Pivot | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/create-a-measure-in-power-pivot"
+        },
+        {
+          "title": "Start the Power Pivot add-in for Excel | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/start-the-power-pivot-add-in-for-excel"
+        }
+      ],
+      "path": "skills/office/excel/en/power-pivot-margin-measure/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/power-pivot-margin-measure/SKILL.md",
+      "webPath": "skills/office/excel/en/power-pivot-margin-measure/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/power-pivot-margin-measure/",
+      "assets": [
+        "skills/office/excel/en/power-pivot-margin-measure/assets/power-pivot-margin-measure.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/en/power-query-folder-combine",
+      "slug": "power-query-folder-combine",
+      "name": "excel-power-query-folder-combine",
+      "title": "Power Query folder imports and sample file transformations",
+      "description": "Filter files before combining, edit the shared transformation and retain source filenames on refresh.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Power Query",
+        "From Folder",
+        "Combine Files",
+        "sample file",
+        "refresh"
+      ],
+      "sources": [
+        {
+          "title": "Import data from a folder with multiple files (Power Query) | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/import-data-from-a-folder-with-multiple-files-power-query"
+        },
+        {
+          "title": "Import and shape data in Excel for Mac (Power Query) | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/import-and-shape-data-in-excel-for-mac-power-query"
+        }
+      ],
+      "path": "skills/office/excel/en/power-query-folder-combine/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/power-query-folder-combine/SKILL.md",
+      "webPath": "skills/office/excel/en/power-query-folder-combine/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/power-query-folder-combine/",
+      "assets": [
+        "skills/office/excel/en/power-query-folder-combine/assets/folder.svg",
+        "skills/office/excel/en/power-query-folder-combine/assets/power-query-folder-combine.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "excel/en/power-query-latest-record",
+      "slug": "power-query-latest-record",
+      "name": "excel-power-query-latest-record",
+      "title": "Power Query Group By and sorted record selection",
+      "description": "Use All Rows and Table.Sort to keep an entire record per key and resolve tied timestamps.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Power Query",
+        "Group By",
+        "All Rows",
+        "Table.Sort",
+        "deduplication"
+      ],
+      "sources": [
+        {
+          "title": "Group rows of data (Power Query) | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/group-rows-of-data-power-query"
+        },
+        {
+          "title": "Add a custom column (Power Query) | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/add-a-custom-column-power-query"
+        },
+        {
+          "title": "Import and shape data in Excel for Mac (Power Query) | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/import-and-shape-data-in-excel-for-mac-power-query"
+        }
+      ],
+      "path": "skills/office/excel/en/power-query-latest-record/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/power-query-latest-record/SKILL.md",
+      "webPath": "skills/office/excel/en/power-query-latest-record/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/power-query-latest-record/",
+      "assets": [
+        "skills/office/excel/en/power-query-latest-record/assets/power-query-latest-record.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/en/power-query-locale-errors",
+      "slug": "power-query-locale-errors",
+      "name": "excel-power-query-locale-errors",
+      "title": "Power Query type conversion by locale and error isolation",
+      "description": "Apply separate date and number locales and reference the converted query to isolate invalid rows.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Power Query",
+        "Using Locale",
+        "Keep Errors",
+        "date conversion"
+      ],
+      "sources": [
+        {
+          "title": "Set a locale or region for data (Power Query) | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/set-a-locale-or-region-for-data-power-query"
+        },
+        {
+          "title": "Add or change data types (Power Query) | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/add-or-change-data-types-power-query"
+        },
+        {
+          "title": "Remove or keep rows with errors (Power Query) | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/remove-or-keep-rows-with-errors-power-query"
+        }
+      ],
+      "path": "skills/office/excel/en/power-query-locale-errors/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/power-query-locale-errors/SKILL.md",
+      "webPath": "skills/office/excel/en/power-query-locale-errors/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/power-query-locale-errors/",
+      "assets": [
+        "skills/office/excel/en/power-query-locale-errors/assets/power-query-locale-errors.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/en/power-query-merge-audit",
+      "slug": "power-query-merge-audit",
+      "name": "excel-power-query-merge-audit",
+      "title": "Power Query left outer and left anti joins",
+      "description": "Match single or composite keys, expand nested tables and distinguish unmatched rows from empty field values.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Power Query",
+        "Merge Queries",
+        "Left Outer",
+        "Left Anti",
+        "reconciliation"
+      ],
+      "sources": [
+        {
+          "title": "Merge queries (Power Query) | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/merge-queries-power-query"
+        },
+        {
+          "title": "Import and shape data in Excel for Mac (Power Query) | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/import-and-shape-data-in-excel-for-mac-power-query"
+        }
+      ],
+      "path": "skills/office/excel/en/power-query-merge-audit/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/power-query-merge-audit/SKILL.md",
+      "webPath": "skills/office/excel/en/power-query-merge-audit/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/power-query-merge-audit/",
+      "assets": [
+        "skills/office/excel/en/power-query-merge-audit/assets/joins.svg",
+        "skills/office/excel/en/power-query-merge-audit/assets/power-query-merge-audit.svg"
+      ],
+      "imageCount": 2
+    },
+    {
       "id": "excel/en/power-query-unpivot-append",
       "slug": "power-query-unpivot-append",
       "name": "excel-power-query-unpivot-append",
-      "title": "Unpivot monthly columns and append two branches",
-      "description": "Turn two wide branch tables into a refreshable list of branch, SKU, month and amount in Power Query.",
+      "title": "Power Query Unpivot Other Columns and Append Queries",
+      "description": "Preserve key columns, convert variable headers to rows and append queries by column name.",
       "app": "excel",
       "appName": "Microsoft Excel",
       "appVersion": "Microsoft 365",
@@ -13826,8 +15176,8 @@
       "id": "excel/en/print-repeating-headers",
       "slug": "print-repeating-headers",
       "name": "excel-print-repeating-headers",
-      "title": "Keep a wide report one page across with repeating headers",
-      "description": "Combine a print area, repeating title rows and width-only scaling for a readable multipage report.",
+      "title": "Print area, repeating titles and single-page width scaling",
+      "description": "Repeat headers across vertical page breaks while constraining only the printed width.",
       "app": "excel",
       "appName": "Microsoft Excel",
       "appVersion": "Microsoft 365",
@@ -13881,11 +15231,408 @@
       "imageCount": 2
     },
     {
+      "id": "excel/en/protect-input-cells",
+      "slug": "protect-input-cells",
+      "name": "excel-protect-input-cells",
+      "title": "Protect Sheet with unlocked input ranges and hidden formulas",
+      "description": "Set cell protection flags, restrict selection and control which ranges remain editable.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Protect Sheet",
+        "Locked",
+        "Hidden",
+        "input cells"
+      ],
+      "sources": [
+        {
+          "title": "Protect a worksheet | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/protect-a-worksheet"
+        },
+        {
+          "title": "Excel 锁定单元格 - 懒人Excel",
+          "url": "https://www.lanrenexcel.com/excel-lock-cell/"
+        },
+        {
+          "title": "Protect a Sheet in Excel - Made Simple",
+          "url": "https://www.excel-easy.com/examples/protect-sheet.html"
+        }
+      ],
+      "path": "skills/office/excel/en/protect-input-cells/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/protect-input-cells/SKILL.md",
+      "webPath": "skills/office/excel/en/protect-input-cells/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/protect-input-cells/",
+      "assets": [
+        "skills/office/excel/en/protect-input-cells/assets/protect-input-cells.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/en/reconcile-list-counts",
+      "slug": "reconcile-list-counts",
+      "name": "excel-reconcile-list-counts",
+      "title": "Two-list reconciliation with UNIQUE, VSTACK and COUNTIF",
+      "description": "Build a union of keys and filter count differences, including repeated keys present in both lists.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "UNIQUE",
+        "VSTACK",
+        "COUNTIF",
+        "reconciliation",
+        "duplicate counts"
+      ],
+      "sources": [
+        {
+          "title": "UNIQUE function | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/functions/unique-function"
+        },
+        {
+          "title": "VSTACK function | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/functions/vstack-function"
+        },
+        {
+          "title": "COUNTIFS function | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/functions/countifs-function"
+        },
+        {
+          "title": "Excel 使用公式提取不重复数据 - 懒人Excel",
+          "url": "https://www.lanrenexcel.com/excel-formula-extract-unique-values/"
+        },
+        {
+          "title": "Dynamic array formulas and spilled array behavior | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/dynamic-array-formulas-and-spilled-array-behavior"
+        }
+      ],
+      "path": "skills/office/excel/en/reconcile-list-counts/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/reconcile-list-counts/SKILL.md",
+      "webPath": "skills/office/excel/en/reconcile-list-counts/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/reconcile-list-counts/",
+      "assets": [
+        "skills/office/excel/en/reconcile-list-counts/assets/reconcile-list-counts.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/en/record-relative-macro",
+      "slug": "record-relative-macro",
+      "name": "excel-record-relative-macro",
+      "title": "Macro Recorder relative references and storage options",
+      "description": "Record offsets from the active cell and choose between a macro-enabled file and the Personal Macro Workbook.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Macro Recorder",
+        "relative references",
+        "VBA",
+        "xlsm"
+      ],
+      "sources": [
+        {
+          "title": "Automate tasks with the Macro Recorder | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/automate-tasks-with-the-macro-recorder"
+        },
+        {
+          "title": "Run a macro in Excel | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/run-a-macro-in-excel"
+        },
+        {
+          "title": "Copy your macros to a Personal Macro Workbook | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/copy-your-macros-to-a-personal-macro-workbook"
+        },
+        {
+          "title": "Excel 录制宏并查看宏代码 - 懒人Excel",
+          "url": "https://www.lanrenexcel.com/excel-record-macro/"
+        },
+        {
+          "title": "Macro Recorder in Excel - Complete Tutorial",
+          "url": "https://www.excel-easy.com/vba/examples/macro-recorder.html"
+        }
+      ],
+      "path": "skills/office/excel/en/record-relative-macro/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/record-relative-macro/SKILL.md",
+      "webPath": "skills/office/excel/en/record-relative-macro/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/record-relative-macro/",
+      "assets": [
+        "skills/office/excel/en/record-relative-macro/assets/record-relative-macro.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/en/regex-order-codes",
+      "slug": "regex-order-codes",
+      "name": "excel-regex-order-codes",
+      "title": "REGEXEXTRACT, REGEXREPLACE and REGEXTEST for text cleanup",
+      "description": "Control match boundaries, case sensitivity and capture mode before validating the normalized text.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "REGEXEXTRACT",
+        "REGEXREPLACE",
+        "REGEXTEST",
+        "PCRE2"
+      ],
+      "sources": [
+        {
+          "title": "REGEXEXTRACT Function | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/functions/regexextract-function"
+        },
+        {
+          "title": "REGEXREPLACE Function | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/functions/regexreplace-function"
+        },
+        {
+          "title": "REGEXTEST Function | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/functions/regextest-function"
+        },
+        {
+          "title": "Excel REGEXEXTRACT function | Exceljet",
+          "url": "https://exceljet.net/functions/regexextract-function"
+        }
+      ],
+      "path": "skills/office/excel/en/regex-order-codes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/regex-order-codes/SKILL.md",
+      "webPath": "skills/office/excel/en/regex-order-codes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/regex-order-codes/",
+      "assets": [
+        "skills/office/excel/en/regex-order-codes/assets/regex-order-codes.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/en/regression-analysis-toolpak",
+      "slug": "regression-analysis-toolpak",
+      "name": "excel-regression-analysis-toolpak",
+      "title": "Analysis ToolPak linear regression and residual plots",
+      "description": "Set dependent and independent ranges, interpret coefficients and inspect the residual output.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Analysis ToolPak",
+        "Regression",
+        "coefficients",
+        "residuals"
+      ],
+      "sources": [
+        {
+          "title": "Load the Analysis ToolPak in Excel | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/load-the-analysis-toolpak-in-excel"
+        },
+        {
+          "title": "Use the Analysis ToolPak to perform complex data analysis | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/use-the-analysis-toolpak-to-perform-complex-data-analysis"
+        },
+        {
+          "title": "Regression Analysis in Excel - Complete Tutorial",
+          "url": "https://www.excel-easy.com/examples/regression.html"
+        }
+      ],
+      "path": "skills/office/excel/en/regression-analysis-toolpak/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/regression-analysis-toolpak/SKILL.md",
+      "webPath": "skills/office/excel/en/regression-analysis-toolpak/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/regression-analysis-toolpak/",
+      "assets": [
+        "skills/office/excel/en/regression-analysis-toolpak/assets/regression-analysis-toolpak.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/en/repair-workbook-links",
+      "slug": "repair-workbook-links",
+      "name": "excel-repair-workbook-links",
+      "title": "Workbook Links source replacement and external reference repair",
+      "description": "Locate linked formulas, refresh their values and distinguish replacing a source from breaking a link.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Workbook Links",
+        "Change Source",
+        "external references"
+      ],
+      "sources": [
+        {
+          "title": "Manage workbook links | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/manage-workbook-links"
+        },
+        {
+          "title": "External References in Excel - Complete Tutorial",
+          "url": "https://www.excel-easy.com/examples/external-references.html"
+        }
+      ],
+      "path": "skills/office/excel/en/repair-workbook-links/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/repair-workbook-links/SKILL.md",
+      "webPath": "skills/office/excel/en/repair-workbook-links/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/repair-workbook-links/",
+      "assets": [
+        "skills/office/excel/en/repair-workbook-links/assets/repair-workbook-links.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/en/scan-running-balance",
+      "slug": "scan-running-balance",
+      "name": "excel-scan-running-balance",
+      "title": "SCAN and LAMBDA for cumulative arrays and threshold detection",
+      "description": "Supply an initial value, carry the result between rows and use XLOOKUP to locate the first threshold crossing.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "SCAN",
+        "LAMBDA",
+        "accumulator",
+        "threshold"
+      ],
+      "sources": [
+        {
+          "title": "SCAN function | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/functions/scan-function"
+        },
+        {
+          "title": "Excel SCAN function | Exceljet",
+          "url": "https://exceljet.net/functions/scan-function"
+        }
+      ],
+      "path": "skills/office/excel/en/scan-running-balance/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/scan-running-balance/SKILL.md",
+      "webPath": "skills/office/excel/en/scan-running-balance/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/scan-running-balance/",
+      "assets": [
+        "skills/office/excel/en/scan-running-balance/assets/scan-running-balance.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/en/scenario-comparison",
+      "slug": "scenario-comparison",
+      "name": "excel-scenario-comparison",
+      "title": "Scenario Manager input sets and summary reports",
+      "description": "Store multiple input sets, switch the active values and compare result cells in a static summary.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Scenario Manager",
+        "What-If Analysis",
+        "Scenario Summary"
+      ],
+      "sources": [
+        {
+          "title": "Switch between various sets of values by using scenarios | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/switch-between-various-sets-of-values-by-using-scenarios"
+        },
+        {
+          "title": "What-If Analysis in Excel - Complete Tutorial",
+          "url": "https://www.excel-easy.com/data-analysis/what-if-analysis.html"
+        }
+      ],
+      "path": "skills/office/excel/en/scenario-comparison/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/scenario-comparison/SKILL.md",
+      "webPath": "skills/office/excel/en/scenario-comparison/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/scenario-comparison/",
+      "assets": [
+        "skills/office/excel/en/scenario-comparison/assets/scenario-comparison.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/en/seasonal-forecast-sheet",
+      "slug": "seasonal-forecast-sheet",
+      "name": "excel-seasonal-forecast-sheet",
+      "title": "Forecast Sheet seasonality, backtesting and FORECAST.ETS",
+      "description": "Set forecast dates and interval bounds, then compare withheld observations with predictions.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Forecast Sheet",
+        "FORECAST.ETS",
+        "seasonality",
+        "confidence interval"
+      ],
+      "sources": [
+        {
+          "title": "Create a forecast in Excel for Windows | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/create-a-forecast-in-excel-for-windows"
+        },
+        {
+          "title": "FORECAST.ETS function | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/functions/forecast-ets-function"
+        }
+      ],
+      "path": "skills/office/excel/en/seasonal-forecast-sheet/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/seasonal-forecast-sheet/SKILL.md",
+      "webPath": "skills/office/excel/en/seasonal-forecast-sheet/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/seasonal-forecast-sheet/",
+      "assets": [
+        "skills/office/excel/en/seasonal-forecast-sheet/assets/seasonal-forecast-sheet.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "excel/en/secondary-axis-combo",
       "slug": "secondary-axis-combo",
       "name": "excel-secondary-axis-combo",
-      "title": "Plot revenue and margin on a dual-axis combo chart",
-      "description": "Pair clustered columns with a margin line, then set independent currency and percentage scales.",
+      "title": "Combo charts with a secondary axis and independent scales",
+      "description": "Assign a percentage series to the secondary axis and configure bounds, major units and number formats independently.",
       "app": "excel",
       "appName": "Microsoft Excel",
       "appVersion": "Microsoft 365",
@@ -13899,7 +15646,7 @@
         "combo chart",
         "secondary axis",
         "clustered column",
-        "margin",
+        "percentage",
         "axis bounds"
       ],
       "sources": [
@@ -13927,11 +15674,242 @@
       "imageCount": 2
     },
     {
+      "id": "excel/en/shared-sheet-views",
+      "slug": "shared-sheet-views",
+      "name": "excel-shared-sheet-views",
+      "title": "Sheet View and Show Changes in shared workbooks",
+      "description": "Save independent sorts and filters and inspect shared cell edits by range.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Sheet View",
+        "Show Changes",
+        "co-authoring",
+        "OneDrive"
+      ],
+      "sources": [
+        {
+          "title": "Create and manage Sheet Views in Excel | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/create-and-manage-sheet-views-in-excel"
+        },
+        {
+          "title": "Show changes made in a workbook | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/show-changes-that-were-made-in-a-workbook"
+        },
+        {
+          "title": "Collaborate on Excel workbooks at the same time with co-authoring | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/get-started/collaborate-on-excel-workbooks-at-the-same-time-with-co-authoring"
+        }
+      ],
+      "path": "skills/office/excel/en/shared-sheet-views/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/shared-sheet-views/SKILL.md",
+      "webPath": "skills/office/excel/en/shared-sheet-views/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/shared-sheet-views/",
+      "assets": [
+        "skills/office/excel/en/shared-sheet-views/assets/shared-sheet-views.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/en/solver-production-mix",
+      "slug": "solver-production-mix",
+      "name": "excel-solver-production-mix",
+      "title": "Solver linear optimization with integer constraints",
+      "description": "Connect a SUMPRODUCT objective to variable cells and configure Simplex LP bounds and integer constraints.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Solver",
+        "Simplex LP",
+        "SUMPRODUCT",
+        "integer constraints"
+      ],
+      "sources": [
+        {
+          "title": "Define and solve a problem by using Solver | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/define-and-solve-a-problem-by-using-solver"
+        },
+        {
+          "title": "Load the Solver Add-in in Excel | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/load-the-solver-add-in-in-excel"
+        },
+        {
+          "title": "Solver in Excel - Complete Tutorial",
+          "url": "https://www.excel-easy.com/data-analysis/solver.html"
+        }
+      ],
+      "path": "skills/office/excel/en/solver-production-mix/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/solver-production-mix/SKILL.md",
+      "webPath": "skills/office/excel/en/solver-production-mix/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/solver-production-mix/",
+      "assets": [
+        "skills/office/excel/en/solver-production-mix/assets/solver.svg",
+        "skills/office/excel/en/solver-production-mix/assets/solver-production-mix.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "excel/en/sparklines-shared-scale",
+      "slug": "sparklines-shared-scale",
+      "name": "excel-sparklines-shared-scale",
+      "title": "Sparkline groups, shared axis bounds and point markers",
+      "description": "Compare multiple rows on a common scale and mark each series minimum.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Sparklines",
+        "line",
+        "shared axis",
+        "low point"
+      ],
+      "sources": [
+        {
+          "title": "Use sparklines to show data trends | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/get-started/use-sparklines-to-show-data-trends"
+        },
+        {
+          "title": "Sparklines in Excel - Complete Tutorial",
+          "url": "https://www.excel-easy.com/examples/sparklines.html"
+        }
+      ],
+      "path": "skills/office/excel/en/sparklines-shared-scale/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/sparklines-shared-scale/SKILL.md",
+      "webPath": "skills/office/excel/en/sparklines-shared-scale/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/sparklines-shared-scale/",
+      "assets": [
+        "skills/office/excel/en/sparklines-shared-scale/assets/sparklines-shared-scale.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/en/split-clean-rejoin-tags",
+      "slug": "split-clean-rejoin-tags",
+      "name": "excel-split-clean-rejoin-tags",
+      "title": "TEXTSPLIT and TEXTJOIN with mixed delimiters and deduplication",
+      "description": "Normalize delimiters, split into rows, trim whitespace and join distinct values in first-seen order.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "TEXTSPLIT",
+        "TEXTJOIN",
+        "SUBSTITUTE",
+        "UNIQUE",
+        "tags"
+      ],
+      "sources": [
+        {
+          "title": "TEXTSPLIT function | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/functions/textsplit-function"
+        },
+        {
+          "title": "TEXTJOIN function | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/functions/textjoin-function"
+        },
+        {
+          "title": "Excel TEXTJOIN 函数 - 懒人Excel",
+          "url": "https://www.lanrenexcel.com/excel-textjoin-function/"
+        },
+        {
+          "title": "Keyboard shortcuts in Excel | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/accessibility/excel/keyboard-shortcuts-in-excel"
+        }
+      ],
+      "path": "skills/office/excel/en/split-clean-rejoin-tags/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/split-clean-rejoin-tags/SKILL.md",
+      "webPath": "skills/office/excel/en/split-clean-rejoin-tags/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/split-clean-rejoin-tags/",
+      "assets": [
+        "skills/office/excel/en/split-clean-rejoin-tags/assets/split-clean-rejoin-tags.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/en/stack-branch-tables",
+      "slug": "stack-branch-tables",
+      "name": "excel-stack-branch-tables",
+      "title": "VSTACK and HSTACK with column reordering and source labels",
+      "description": "Align array columns with CHOOSECOLS and generate a label for every row before stacking.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "VSTACK",
+        "HSTACK",
+        "CHOOSECOLS",
+        "dynamic arrays"
+      ],
+      "sources": [
+        {
+          "title": "VSTACK function | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/functions/vstack-function"
+        },
+        {
+          "title": "HSTACK function | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/functions/hstack-function"
+        },
+        {
+          "title": "Excel VSTACK function | Exceljet",
+          "url": "https://exceljet.net/functions/vstack-function"
+        },
+        {
+          "title": "Keyboard shortcuts in Excel | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/accessibility/excel/keyboard-shortcuts-in-excel"
+        },
+        {
+          "title": "Dynamic array formulas and spilled array behavior | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/dynamic-array-formulas-and-spilled-array-behavior"
+        }
+      ],
+      "path": "skills/office/excel/en/stack-branch-tables/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/stack-branch-tables/SKILL.md",
+      "webPath": "skills/office/excel/en/stack-branch-tables/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/stack-branch-tables/",
+      "assets": [
+        "skills/office/excel/en/stack-branch-tables/assets/stack.svg",
+        "skills/office/excel/en/stack-branch-tables/assets/stack-branch-tables.svg"
+      ],
+      "imageCount": 2
+    },
+    {
       "id": "excel/en/structured-table-totals",
       "slug": "structured-table-totals",
       "name": "excel-structured-table-totals",
-      "title": "Build an expanding order table with filter-aware totals",
-      "description": "Turn line amounts into a calculated column and compare visible sales with the full table total.",
+      "title": "Excel table calculated columns and filter-aware totals with SUBTOTAL",
+      "description": "Use current-row references, automatic formula fill and SUBTOTAL function numbers 9 and 109.",
       "app": "excel",
       "appName": "Microsoft Excel",
       "appVersion": "Microsoft 365",
@@ -13977,11 +15955,404 @@
       "imageCount": 2
     },
     {
+      "id": "excel/en/text-columns-flash-fill",
+      "slug": "text-columns-flash-fill",
+      "name": "excel-text-columns-flash-fill",
+      "title": "Text to Columns and pattern-based Flash Fill",
+      "description": "Configure delimiters and text types in the wizard, then infer new output from adjacent examples.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Text to Columns",
+        "Flash Fill",
+        "delimiters",
+        "leading zeros"
+      ],
+      "sources": [
+        {
+          "title": "Split text into different columns with the Convert Text to Columns Wizard | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/get-started/split-text-into-different-columns-with-the-convert-text-to-columns-wizard"
+        },
+        {
+          "title": "Using Flash Fill in Excel | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/using-flash-fill-in-excel"
+        },
+        {
+          "title": "Text to Columns in Excel - Complete Tutorial",
+          "url": "https://www.excel-easy.com/examples/text-to-columns.html"
+        },
+        {
+          "title": "Flash Fill in Excel - Complete Tutorial",
+          "url": "https://www.excel-easy.com/examples/flash-fill.html"
+        }
+      ],
+      "path": "skills/office/excel/en/text-columns-flash-fill/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/text-columns-flash-fill/SKILL.md",
+      "webPath": "skills/office/excel/en/text-columns-flash-fill/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/text-columns-flash-fill/",
+      "assets": [
+        "skills/office/excel/en/text-columns-flash-fill/assets/text-columns-flash-fill.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/en/trace-evaluate-formula",
+      "slug": "trace-evaluate-formula",
+      "name": "excel-trace-evaluate-formula",
+      "title": "Formula Auditing with Trace Precedents and Evaluate Formula",
+      "description": "Follow dependency arrows and step through nested expressions to inspect a logical test.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Formula Auditing",
+        "Trace Precedents",
+        "Evaluate Formula"
+      ],
+      "sources": [
+        {
+          "title": "Display the relationships between formulas and cells | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/display-the-relationships-between-formulas-and-cells"
+        },
+        {
+          "title": "Evaluate a nested formula one step at a time | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/evaluate-a-nested-formula-one-step-at-a-time"
+        },
+        {
+          "title": "Formula Auditing in Excel - Complete Tutorial",
+          "url": "https://www.excel-easy.com/examples/formula-auditing.html"
+        }
+      ],
+      "path": "skills/office/excel/en/trace-evaluate-formula/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/trace-evaluate-formula/SKILL.md",
+      "webPath": "skills/office/excel/en/trace-evaluate-formula/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/trace-evaluate-formula/",
+      "assets": [
+        "skills/office/excel/en/trace-evaluate-formula/assets/trace-evaluate-formula.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/en/utf8-csv-identifiers",
+      "slug": "utf8-csv-identifiers",
+      "name": "excel-utf8-csv-identifiers",
+      "title": "UTF-8 CSV import and text column type control",
+      "description": "Set File Origin and disable automatic type conversion to preserve Chinese text, leading zeros and long identifiers.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "UTF-8",
+        "CSV",
+        "Power Query",
+        "leading zeros",
+        "text import"
+      ],
+      "sources": [
+        {
+          "title": "Opening CSV UTF-8 files correctly in Excel | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/opening-csv-utf-8-files-correctly-in-excel"
+        },
+        {
+          "title": "Keeping leading zeros and large numbers | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/keeping-leading-zeros-and-large-numbers"
+        },
+        {
+          "title": "Import and shape data in Excel for Mac (Power Query) | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/import-and-shape-data-in-excel-for-mac-power-query"
+        }
+      ],
+      "path": "skills/office/excel/en/utf8-csv-identifiers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/utf8-csv-identifiers/SKILL.md",
+      "webPath": "skills/office/excel/en/utf8-csv-identifiers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/utf8-csv-identifiers/",
+      "assets": [
+        "skills/office/excel/en/utf8-csv-identifiers/assets/utf8-csv-identifiers.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/en/validate-unique-codes",
+      "slug": "validate-unique-codes",
+      "name": "excel-validate-unique-codes",
+      "title": "Custom Data Validation for fixed-length unique identifiers",
+      "description": "Combine a formula rule and Stop alert, then audit pasted values that may bypass validation.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Data Validation",
+        "COUNTIF",
+        "unique codes",
+        "Stop"
+      ],
+      "sources": [
+        {
+          "title": "Apply data validation to cells | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/get-started/apply-data-validation-to-cells"
+        },
+        {
+          "title": "Data validation unique values only - Excel formula | Exceljet",
+          "url": "https://exceljet.net/formulas/data-validation-unique-values-only"
+        }
+      ],
+      "path": "skills/office/excel/en/validate-unique-codes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/validate-unique-codes/SKILL.md",
+      "webPath": "skills/office/excel/en/validate-unique-codes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/validate-unique-codes/",
+      "assets": [
+        "skills/office/excel/en/validate-unique-codes/assets/validate-unique-codes.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/en/waterfall-profit-bridge",
+      "slug": "waterfall-profit-bridge",
+      "name": "excel-waterfall-profit-bridge",
+      "title": "Waterfall charts with intermediate totals and connectors",
+      "description": "Set individual data points as totals so intermediate and final values start at the baseline.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Waterfall",
+        "Set as Total",
+        "connector lines",
+        "running totals"
+      ],
+      "sources": [
+        {
+          "title": "Create a waterfall chart | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/create-a-waterfall-chart"
+        }
+      ],
+      "path": "skills/office/excel/en/waterfall-profit-bridge/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/waterfall-profit-bridge/SKILL.md",
+      "webPath": "skills/office/excel/en/waterfall-profit-bridge/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/waterfall-profit-bridge/",
+      "assets": [
+        "skills/office/excel/en/waterfall-profit-bridge/assets/waterfall-profit-bridge.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/en/weighted-unit-cost",
+      "slug": "weighted-unit-cost",
+      "name": "excel-weighted-unit-cost",
+      "title": "Conditional weighted averages with SUMPRODUCT and SUMIF",
+      "description": "Apply the same criterion to the weighted sum and total weight and handle zero denominators.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "SUMPRODUCT",
+        "weighted average",
+        "weighted sum",
+        "criteria"
+      ],
+      "sources": [
+        {
+          "title": "SUMPRODUCT function | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/functions/sumproduct-function"
+        },
+        {
+          "title": "Weighted average - Excel formula | Exceljet",
+          "url": "https://exceljet.net/formulas/weighted-average"
+        },
+        {
+          "title": "Excel SUMPRODUCT 函数 - 懒人Excel",
+          "url": "https://www.lanrenexcel.com/excel-sumproduct-function/"
+        },
+        {
+          "title": "Keyboard shortcuts in Excel | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/accessibility/excel/keyboard-shortcuts-in-excel"
+        }
+      ],
+      "path": "skills/office/excel/en/weighted-unit-cost/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/weighted-unit-cost/SKILL.md",
+      "webPath": "skills/office/excel/en/weighted-unit-cost/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/weighted-unit-cost/",
+      "assets": [
+        "skills/office/excel/en/weighted-unit-cost/assets/weighted-unit-cost.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/en/what-if-data-tables",
+      "slug": "what-if-data-tables",
+      "name": "excel-what-if-data-tables",
+      "title": "One- and two-variable Data Tables for sensitivity analysis",
+      "description": "Map row and column test values to model inputs and recalculate a complete sensitivity matrix.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "What-If Analysis",
+        "Data Table",
+        "sensitivity",
+        "two variables"
+      ],
+      "sources": [
+        {
+          "title": "Calculate multiple results by using a data table | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/calculate-multiple-results-by-using-a-data-table"
+        },
+        {
+          "title": "Calculate multiple results by using a data table in Excel for Mac | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/calculate-multiple-results-by-using-a-data-table-in-excel-for-mac"
+        },
+        {
+          "title": "Data Tables in Excel - Complete Tutorial",
+          "url": "https://www.excel-easy.com/examples/data-tables.html"
+        }
+      ],
+      "path": "skills/office/excel/en/what-if-data-tables/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/what-if-data-tables/SKILL.md",
+      "webPath": "skills/office/excel/en/what-if-data-tables/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/what-if-data-tables/",
+      "assets": [
+        "skills/office/excel/en/what-if-data-tables/assets/table.svg",
+        "skills/office/excel/en/what-if-data-tables/assets/what-if-data-tables.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "excel/en/workday-custom-calendar",
+      "slug": "workday-custom-calendar",
+      "name": "excel-workday-custom-calendar",
+      "title": "WORKDAY.INTL and NETWORKDAYS.INTL with custom work calendars",
+      "description": "Define a weekend mask, exclude holidays and handle irregular working weekends with a date list.",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "WORKDAY.INTL",
+        "NETWORKDAYS.INTL",
+        "holidays",
+        "deadlines"
+      ],
+      "sources": [
+        {
+          "title": "WORKDAY.INTL function | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/functions/workday-intl-function"
+        },
+        {
+          "title": "NETWORKDAYS.INTL function | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/excel/functions/networkdays-intl-function"
+        },
+        {
+          "title": "Excel WORKDAY.INTL 函数 - 懒人Excel",
+          "url": "https://www.lanrenexcel.com/excel-workday-intl-function/"
+        }
+      ],
+      "path": "skills/office/excel/en/workday-custom-calendar/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/en/workday-custom-calendar/SKILL.md",
+      "webPath": "skills/office/excel/en/workday-custom-calendar/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/en/workday-custom-calendar/",
+      "assets": [
+        "skills/office/excel/en/workday-custom-calendar/assets/workday-custom-calendar.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/zh-CN/advanced-filter-extract",
+      "slug": "advanced-filter-extract",
+      "name": "excel-advanced-filter-extract",
+      "title": "高级筛选：与或条件区域及不重复记录提取",
+      "description": "用重复表头限定区间，按行组合与或条件，将不重复结果复制到其他区域。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "高级筛选",
+        "不重复记录",
+        "与或条件",
+        "条件区域"
+      ],
+      "sources": [
+        {
+          "title": "使用高级条件筛选 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/filter-by-using-advanced-criteria"
+        },
+        {
+          "title": "筛选唯一值或删除重复值 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/get-started/filter-for-unique-values-or-remove-duplicate-values"
+        },
+        {
+          "title": "Advanced Filter in Excel - Complete Tutorial",
+          "url": "https://www.excel-easy.com/examples/advanced-filter.html"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/advanced-filter-extract/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/advanced-filter-extract/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/advanced-filter-extract/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/advanced-filter-extract/",
+      "assets": [
+        "skills/office/excel/zh-CN/advanced-filter-extract/assets/advanced-filter-extract.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "excel/zh-CN/conditional-formatting-rows",
       "slug": "conditional-formatting-rows",
       "name": "excel-conditional-formatting-rows",
-      "title": "用条件格式整行标记逾期发票并突出重复编号",
-      "description": "用混合引用区分逾期和临近到期的整行记录，再叠加重复编号的加粗规则。",
+      "title": "条件格式公式：混合引用整行高亮与多规则优先级",
+      "description": "用混合引用按行判断，设置规则应用范围，控制填充色与字体规则的优先级和叠加方式。",
       "app": "excel",
       "appName": "Microsoft Excel",
       "appVersion": "Microsoft 365",
@@ -14011,6 +16382,10 @@
         {
           "title": "Highlight entire rows - Excel formula | Exceljet",
           "url": "https://exceljet.net/formulas/highlight-entire-rows"
+        },
+        {
+          "title": "Excel 中的键盘快捷方式 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/accessibility/excel/keyboard-shortcuts-in-excel"
         }
       ],
       "path": "skills/office/excel/zh-CN/conditional-formatting-rows/SKILL.md",
@@ -14027,8 +16402,8 @@
       "id": "excel/zh-CN/consolidate-by-label",
       "slug": "consolidate-by-label",
       "name": "excel-consolidate-by-label",
-      "title": "按行列标签合并多张顺序不同的预算表",
-      "description": "用合并计算按部门和月份匹配各工作表，按需保留汇总快照或建立源数据链接。",
+      "title": "合并计算：按首行与最左列跨表汇总",
+      "description": "按标签匹配顺序不同的区域，区分静态汇总、源数据链接和同位置求和。",
       "app": "excel",
       "appName": "Microsoft Excel",
       "appVersion": "Microsoft 365",
@@ -14070,11 +16445,144 @@
       "imageCount": 2
     },
     {
+      "id": "excel/zh-CN/copy-visible-summary",
+      "slug": "copy-visible-summary",
+      "name": "excel-copy-visible-summary",
+      "title": "定位可见单元格：复制折叠或筛选后的数值",
+      "description": "排除隐藏行列，将可见结果紧凑粘贴为不带公式的数值。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "可见单元格",
+        "定位条件",
+        "粘贴数值",
+        "分级显示"
+      ],
+      "sources": [
+        {
+          "title": "仅复制可见的单元格 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/copy-visible-cells-only"
+        },
+        {
+          "title": "粘贴选项 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/paste-options"
+        },
+        {
+          "title": "对数据透视表中的数据进行分组或取消分组 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/get-started/group-or-ungroup-data-in-a-pivottable"
+        },
+        {
+          "title": "Excel 中的键盘快捷方式 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/accessibility/excel/keyboard-shortcuts-in-excel"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/copy-visible-summary/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/copy-visible-summary/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/copy-visible-summary/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/copy-visible-summary/",
+      "assets": [
+        "skills/office/excel/zh-CN/copy-visible-summary/assets/copy-visible-summary.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/zh-CN/custom-number-units",
+      "slug": "custom-number-units",
+      "name": "excel-custom-number-units",
+      "title": "自定义数字格式：百万缩放、万亿单位与条件颜色",
+      "description": "区分逗号显示缩放和万、亿数值换算，设置正负零分段及条件颜色代码。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "自定义数字格式",
+        "百万",
+        "万",
+        "亿",
+        "颜色代码"
+      ],
+      "sources": [
+        {
+          "title": "查看有关自定义数字格式的准则 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/review-guidelines-for-customizing-a-number-format"
+        },
+        {
+          "title": "Excel custom number formats | Exceljet",
+          "url": "https://exceljet.net/articles/custom-number-formats"
+        },
+        {
+          "title": "Excel 数字格式 6 个应用实例 - 懒人Excel",
+          "url": "https://www.lanrenexcel.com/6-excel-number-format-examples/"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/custom-number-units/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/custom-number-units/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/custom-number-units/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/custom-number-units/",
+      "assets": [
+        "skills/office/excel/zh-CN/custom-number-units/assets/custom-number-units.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/zh-CN/data-model-relationships",
+      "slug": "data-model-relationships",
+      "name": "excel-data-model-relationships",
+      "title": "数据模型：一对多关系与多表数据透视表",
+      "description": "在 Windows 版中关联外键与唯一主键，跨表拖放字段并识别未匹配记录。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "数据模型",
+        "关系",
+        "数据透视表",
+        "外键"
+      ],
+      "sources": [
+        {
+          "title": "在 Excel 中创建两个表之间的关系 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/create-a-relationship-between-tables-in-excel"
+        },
+        {
+          "title": "PowerPivot - 概述和学习 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/power-pivot-overview-and-learning"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/data-model-relationships/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/data-model-relationships/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/data-model-relationships/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/data-model-relationships/",
+      "assets": [
+        "skills/office/excel/zh-CN/data-model-relationships/assets/model.svg",
+        "skills/office/excel/zh-CN/data-model-relationships/assets/data-model-relationships.svg"
+      ],
+      "imageCount": 2
+    },
+    {
       "id": "excel/zh-CN/dependent-dropdowns",
       "slug": "dependent-dropdowns",
       "name": "excel-dependent-dropdowns",
-      "title": "动态数组生成二级联动下拉菜单",
-      "description": "用 FILTER、UNIQUE 和 SORT 生成数据验证序列，切换类别后提示重选失效的商品。",
+      "title": "数据验证：用溢出引用建立联动下拉列表",
+      "description": "用 SORT、UNIQUE、FILTER 生成两级序列来源，借助 XMATCH 检出已失效的选择。",
       "app": "excel",
       "appName": "Microsoft Excel",
       "appVersion": "Microsoft 365",
@@ -14121,11 +16629,63 @@
       "imageCount": 2
     },
     {
+      "id": "excel/zh-CN/dynamic-named-chart",
+      "slug": "dynamic-named-chart",
+      "name": "excel-dynamic-named-chart",
+      "title": "动态图表：用 INDEX 定义可扩展的系列与轴标签",
+      "description": "用同一行数计算两个名称的引用终点，使系列值和分类轴标签同步扩展。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "定义名称",
+        "INDEX",
+        "动态图表",
+        "COUNTA"
+      ],
+      "sources": [
+        {
+          "title": "公式中的名称 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/names-in-formulas"
+        },
+        {
+          "title": "INDEX 函数 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/functions/index-function"
+        },
+        {
+          "title": "为图表选择数据 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/select-data-for-a-chart"
+        },
+        {
+          "title": "Excel 定义动态名称教程 - 懒人Excel",
+          "url": "https://www.lanrenexcel.com/excel-dynamic-name/"
+        },
+        {
+          "title": "Excel 中的键盘快捷方式 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/accessibility/excel/keyboard-shortcuts-in-excel"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/dynamic-named-chart/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/dynamic-named-chart/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/dynamic-named-chart/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/dynamic-named-chart/",
+      "assets": [
+        "skills/office/excel/zh-CN/dynamic-named-chart/assets/dynamic-named-chart.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "excel/zh-CN/fill-blank-labels",
       "slug": "fill-blank-labels",
       "name": "excel-fill-blank-labels",
-      "title": "用定位条件批量补齐空白分组并转成固定值",
-      "description": "选中空值，一次填入引用上一行的相对公式，再用选择性粘贴固定分组名称。",
+      "title": "定位条件：批量填充空值与选择性粘贴数值",
+      "description": "定位不连续的空单元格，批量引用上一行，在排序前将公式转换为数值。",
       "app": "excel",
       "appName": "Microsoft Excel",
       "appVersion": "Microsoft 365",
@@ -14171,11 +16731,566 @@
       "imageCount": 2
     },
     {
+      "id": "excel/zh-CN/filter-ranked-orders",
+      "slug": "filter-ranked-orders",
+      "name": "excel-filter-ranked-orders",
+      "title": "FILTER、SORTBY 与 TAKE：多条件筛选和前 N 项",
+      "description": "组合布尔条件，设置同值时的次级排序键，限制返回行数并处理空结果。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "FILTER",
+        "SORTBY",
+        "TAKE",
+        "前十名",
+        "溢出区域"
+      ],
+      "sources": [
+        {
+          "title": "FILTER 函数 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/functions/filter-function"
+        },
+        {
+          "title": "SORTBY 函数 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/functions/sortby-function"
+        },
+        {
+          "title": "TAKE 函数 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/functions/take-function"
+        },
+        {
+          "title": "Excel FILTER function | Exceljet",
+          "url": "https://exceljet.net/functions/filter-function"
+        },
+        {
+          "title": "动态数组公式和溢出的数组行为 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/dynamic-array-formulas-and-spilled-array-behavior"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/filter-ranked-orders/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/filter-ranked-orders/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/filter-ranked-orders/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/filter-ranked-orders/",
+      "assets": [
+        "skills/office/excel/zh-CN/filter-ranked-orders/assets/filter-ranked-orders.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/zh-CN/freeze-compare-views",
+      "slug": "freeze-compare-views",
+      "name": "excel-freeze-compare-views",
+      "title": "冻结窗格与自定义视图：行列锁定及筛选布局",
+      "description": "按活动单元格同时冻结行列，在 Windows 版保存隐藏行列及筛选设置。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "冻结窗格",
+        "自定义视图",
+        "筛选",
+        "隐藏列"
+      ],
+      "sources": [
+        {
+          "title": "冻结窗格以锁定行和列 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/get-started/freeze-panes-to-lock-rows-and-columns"
+        },
+        {
+          "title": "在 Excel for Mac 中冻结窗格以锁定首行或首列 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/freeze-panes-to-lock-the-first-row-or-column-in-excel-for-mac"
+        },
+        {
+          "title": "创建、应用或删除自定义视图 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/create-apply-or-delete-a-custom-view"
+        },
+        {
+          "title": "Freeze Panes in Excel - Complete Tutorial",
+          "url": "https://www.excel-easy.com/examples/freeze-panes.html"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/freeze-compare-views/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/freeze-compare-views/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/freeze-compare-views/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/freeze-compare-views/",
+      "assets": [
+        "skills/office/excel/zh-CN/freeze-compare-views/assets/freeze-compare-views.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/zh-CN/gantt-stacked-bars",
+      "slug": "gantt-stacked-bars",
+      "name": "excel-gantt-stacked-bars",
+      "title": "甘特图：堆积条形图、隐藏起始系列与日期轴",
+      "description": "用日期序列号控制偏移，反转类别顺序并设置时间轴下限。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "甘特图",
+        "堆积条形图",
+        "日期",
+        "坐标轴最小值"
+      ],
+      "sources": [
+        {
+          "title": "在 Excel 中使用甘特图显示数据 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/present-your-data-in-a-gantt-chart-in-excel"
+        },
+        {
+          "title": "Gantt Chart in Excel - Made Simple",
+          "url": "https://www.excel-easy.com/examples/gantt-chart.html"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/gantt-stacked-bars/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/gantt-stacked-bars/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/gantt-stacked-bars/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/gantt-stacked-bars/",
+      "assets": [
+        "skills/office/excel/zh-CN/gantt-stacked-bars/assets/gantt-stacked-bars.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/zh-CN/goal-seek-break-even",
+      "slug": "goal-seek-break-even",
+      "name": "excel-goal-seek-break-even",
+      "title": "单变量求解：目标单元格、目标值与可变单元格",
+      "description": "从公式目标值反推单个输入，选择保留或还原结果并检查整数边界。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "单变量求解",
+        "模拟分析",
+        "目标值"
+      ],
+      "sources": [
+        {
+          "title": "使用“目标查找”通过调整输入值来查找所需的结果 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/use-goal-seek-to-find-the-result-you-want-by-adjusting-an-input-value"
+        },
+        {
+          "title": "Goal Seek in Excel - Made Simple",
+          "url": "https://www.excel-easy.com/examples/goal-seek.html"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/goal-seek-break-even/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/goal-seek-break-even/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/goal-seek-break-even/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/goal-seek-break-even/",
+      "assets": [
+        "skills/office/excel/zh-CN/goal-seek-break-even/assets/goal.svg",
+        "skills/office/excel/zh-CN/goal-seek-break-even/assets/goal-seek-break-even.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "excel/zh-CN/groupby-pivotby-sales",
+      "slug": "groupby-pivotby-sales",
+      "name": "excel-groupby-pivotby-sales",
+      "title": "GROUPBY 与 PIVOTBY：动态分组汇总与交叉表",
+      "description": "控制标题、排序方向、筛选数组和总计层级，生成自动重算的汇总区域。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "GROUPBY",
+        "PIVOTBY",
+        "动态数组",
+        "交叉汇总"
+      ],
+      "sources": [
+        {
+          "title": "GROUPBY 函数 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/functions/groupby-function"
+        },
+        {
+          "title": "PIVOTBY 函数 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/functions/pivotby-function"
+        },
+        {
+          "title": "Excel GROUPBY function | Exceljet",
+          "url": "https://exceljet.net/functions/groupby-function"
+        },
+        {
+          "title": "动态数组公式和溢出的数组行为 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/dynamic-array-formulas-and-spilled-array-behavior"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/groupby-pivotby-sales/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/groupby-pivotby-sales/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/groupby-pivotby-sales/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/groupby-pivotby-sales/",
+      "assets": [
+        "skills/office/excel/zh-CN/groupby-pivotby-sales/assets/groupby-pivotby-sales.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/zh-CN/grouped-sheet-formulas",
+      "slug": "grouped-sheet-formulas",
+      "name": "excel-grouped-sheet-formulas",
+      "title": "工作表组合：跨表同步填充公式与设置格式",
+      "description": "组合相邻或不相邻的工作表，同步编辑相同位置并保留各表的相对引用。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "工作表组合",
+        "取消组合工作表",
+        "批量公式",
+        "月报模板"
+      ],
+      "sources": [
+        {
+          "title": "分组工作表 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/group-worksheets"
+        },
+        {
+          "title": "Group Worksheets in Excel - Complete Tutorial",
+          "url": "https://www.excel-easy.com/examples/group-worksheets.html"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/grouped-sheet-formulas/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/grouped-sheet-formulas/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/grouped-sheet-formulas/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/grouped-sheet-formulas/",
+      "assets": [
+        "skills/office/excel/zh-CN/grouped-sheet-formulas/assets/grouped-sheet-formulas.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/zh-CN/histogram-bin-limits",
+      "slug": "histogram-bin-limits",
+      "name": "excel-histogram-bin-limits",
+      "title": "直方图：箱宽度、下溢箱与溢出箱",
+      "description": "设置固定区间和两端阈值，用边界值核对各箱的计数规则。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "直方图",
+        "箱宽度",
+        "异常值",
+        "频数"
+      ],
+      "sources": [
+        {
+          "title": "创建直方图 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/create-a-histogram"
+        },
+        {
+          "title": "Histogram in Excel - Made Simple",
+          "url": "https://www.excel-easy.com/examples/histogram.html"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/histogram-bin-limits/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/histogram-bin-limits/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/histogram-bin-limits/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/histogram-bin-limits/",
+      "assets": [
+        "skills/office/excel/zh-CN/histogram-bin-limits/assets/histogram-bin-limits.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/zh-CN/irregular-cash-flows",
+      "slug": "irregular-cash-flows",
+      "name": "excel-irregular-cash-flows",
+      "title": "XIRR 与 XNPV：不定期现金流的年化收益与折现",
+      "description": "按日期匹配现金流，指定折现率，并用净现值为零的条件复核内部收益率。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "XIRR",
+        "XNPV",
+        "不定期现金流",
+        "年化收益率"
+      ],
+      "sources": [
+        {
+          "title": "XIRR 函数 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/functions/xirr-function"
+        },
+        {
+          "title": "XNPV 函数 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/functions/xnpv-function"
+        },
+        {
+          "title": "Excel XIRR 函数 - 懒人Excel",
+          "url": "https://www.lanrenexcel.com/excel-xirr-function/"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/irregular-cash-flows/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/irregular-cash-flows/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/irregular-cash-flows/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/irregular-cash-flows/",
+      "assets": [
+        "skills/office/excel/zh-CN/irregular-cash-flows/assets/irregular-cash-flows.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/zh-CN/let-lambda-tier-fee",
+      "slug": "let-lambda-tier-fee",
+      "name": "excel-let-lambda-tier-fee",
+      "title": "LET 与 LAMBDA：局部变量与工作簿自定义函数",
+      "description": "用 LET 保存中间结果，就地测试 LAMBDA 参数顺序，再通过定义名称注册函数。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "LET",
+        "LAMBDA",
+        "定义名称",
+        "参数绑定"
+      ],
+      "sources": [
+        {
+          "title": "LET 函数 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/functions/let-function"
+        },
+        {
+          "title": "LAMBDA 函数 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/functions/lambda-function"
+        },
+        {
+          "title": "Excel LAMBDA function | Exceljet",
+          "url": "https://exceljet.net/functions/lambda-function"
+        },
+        {
+          "title": "Excel 中的键盘快捷方式 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/accessibility/excel/keyboard-shortcuts-in-excel"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/let-lambda-tier-fee/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/let-lambda-tier-fee/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/let-lambda-tier-fee/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/let-lambda-tier-fee/",
+      "assets": [
+        "skills/office/excel/zh-CN/let-lambda-tier-fee/assets/lambda.svg",
+        "skills/office/excel/zh-CN/let-lambda-tier-fee/assets/let-lambda-tier-fee.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "excel/zh-CN/loan-amortization",
+      "slug": "loan-amortization",
+      "name": "excel-loan-amortization",
+      "title": "PMT、IPMT 与 PPMT：等额本息与逐期摊还",
+      "description": "统一利率和期数单位，处理现金流方向，逐期拆分本息并计算剩余本金。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "PMT",
+        "IPMT",
+        "PPMT",
+        "等额本息"
+      ],
+      "sources": [
+        {
+          "title": "PMT 函数 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/functions/pmt-function"
+        },
+        {
+          "title": "IPMT 函数 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/functions/ipmt-function"
+        },
+        {
+          "title": "PPMT 函数 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/functions/ppmt-function"
+        },
+        {
+          "title": "Excel PMT 函数 - 懒人Excel",
+          "url": "https://www.lanrenexcel.com/excel-pmt-function/"
+        },
+        {
+          "title": "Loan Amortization Schedule in Excel - Made Simple",
+          "url": "https://www.excel-easy.com/examples/loan-amortization-schedule.html"
+        },
+        {
+          "title": "Excel 中的键盘快捷方式 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/accessibility/excel/keyboard-shortcuts-in-excel"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/loan-amortization/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/loan-amortization/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/loan-amortization/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/loan-amortization/",
+      "assets": [
+        "skills/office/excel/zh-CN/loan-amortization/assets/loan-amortization.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/zh-CN/monthly-calendar-grid",
+      "slug": "monthly-calendar-grid",
+      "name": "excel-monthly-calendar-grid",
+      "title": "SEQUENCE 与 WEEKDAY：动态月历与日期标记",
+      "description": "按指定星期计算月历起点，用条件格式标记六周溢出区域中的跨月日期和指定日期。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "SEQUENCE",
+        "WEEKDAY",
+        "动态日历",
+        "条件格式"
+      ],
+      "sources": [
+        {
+          "title": "SEQUENCE 函数 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/functions/sequence-function"
+        },
+        {
+          "title": "WEEKDAY 函数 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/functions/weekday-function"
+        },
+        {
+          "title": "Dynamic calendar formula - Excel formula | Exceljet",
+          "url": "https://exceljet.net/formulas/dynamic-calendar-formula"
+        },
+        {
+          "title": "Excel WEEKDAY 函数 - 懒人Excel",
+          "url": "https://www.lanrenexcel.com/excel-weekday-function/"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/monthly-calendar-grid/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/monthly-calendar-grid/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/monthly-calendar-grid/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/monthly-calendar-grid/",
+      "assets": [
+        "skills/office/excel/zh-CN/monthly-calendar-grid/assets/monthly-calendar-grid.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/zh-CN/monthly-criteria-report",
+      "slug": "monthly-criteria-report",
+      "name": "excel-monthly-criteria-report",
+      "title": "SUMIFS 与 COUNTIFS：多条件汇总与日期区间",
+      "description": "分别锁定行列标题，以含起点、不含终点的时间区间统计金额和笔数。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "SUMIFS",
+        "COUNTIFS",
+        "EDATE",
+        "混合引用"
+      ],
+      "sources": [
+        {
+          "title": "SUMIFS 函数 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/functions/sumifs-function"
+        },
+        {
+          "title": "COUNTIFS 函数 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/functions/countifs-function"
+        },
+        {
+          "title": "Excel 根据日期按月汇总公式 - 懒人Excel",
+          "url": "https://www.lanrenexcel.com/month-sum/"
+        },
+        {
+          "title": "Excel 中的键盘快捷方式 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/accessibility/excel/keyboard-shortcuts-in-excel"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/monthly-criteria-report/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/monthly-criteria-report/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/monthly-criteria-report/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/monthly-criteria-report/",
+      "assets": [
+        "skills/office/excel/zh-CN/monthly-criteria-report/assets/monthly.svg",
+        "skills/office/excel/zh-CN/monthly-criteria-report/assets/monthly-criteria-report.svg"
+      ],
+      "imageCount": 2
+    },
+    {
       "id": "excel/zh-CN/multi-criteria-lookup",
       "slug": "multi-criteria-lookup",
       "name": "excel-multi-criteria-lookup",
-      "title": "双条件查单价，再按数量匹配阶梯折扣",
-      "description": "用 XLOOKUP 或 INDEX/MATCH 同时匹配商品和尺码，再按数量下限近似匹配折扣。",
+      "title": "多条件查找与区间近似匹配（XLOOKUP / INDEX+MATCH）",
+      "description": "将多个条件相乘定位匹配行，按区间下限或上限设置 XLOOKUP 的匹配模式。",
       "app": "excel",
       "appName": "Microsoft Excel",
       "appVersion": "Microsoft 365",
@@ -14191,7 +17306,7 @@
         "MATCH",
         "多条件查找",
         "近似匹配",
-        "阶梯折扣"
+        "区间匹配"
       ],
       "sources": [
         {
@@ -14209,6 +17324,10 @@
         {
           "title": "XLOOKUP basic approximate match - Excel formula | Exceljet",
           "url": "https://exceljet.net/formulas/xlookup-basic-approximate-match"
+        },
+        {
+          "title": "Excel 中的键盘快捷方式 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/accessibility/excel/keyboard-shortcuts-in-excel"
         }
       ],
       "path": "skills/office/excel/zh-CN/multi-criteria-lookup/SKILL.md",
@@ -14222,11 +17341,227 @@
       "imageCount": 2
     },
     {
+      "id": "excel/zh-CN/outline-nested-subtotals",
+      "slug": "outline-nested-subtotals",
+      "name": "excel-outline-nested-subtotals",
+      "title": "分类汇总：嵌套分组与分级显示",
+      "description": "按外层和内层键排序，保留已有分类汇总，按级别展开或移除汇总。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "分类汇总",
+        "分级显示",
+        "分组",
+        "多级汇总"
+      ],
+      "sources": [
+        {
+          "title": "在工作表内的数据列表中插入分类汇总 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/insert-subtotals-in-a-list-of-data-in-a-worksheet"
+        },
+        {
+          "title": "对数据透视表中的数据进行分组或取消分组 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/get-started/group-or-ungroup-data-in-a-pivottable"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/outline-nested-subtotals/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/outline-nested-subtotals/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/outline-nested-subtotals/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/outline-nested-subtotals/",
+      "assets": [
+        "skills/office/excel/zh-CN/outline-nested-subtotals/assets/outline-nested-subtotals.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/zh-CN/overnight-timesheet",
+      "slug": "overnight-timesheet",
+      "name": "excel-overnight-timesheet",
+      "title": "跨日时间差：MOD 与累计时长格式 [h]:mm",
+      "description": "处理跨零点时间差，显示超过 24 小时的合计，并将日期小数换算成小时数。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "时间差",
+        "MOD",
+        "跨日",
+        "累计时长"
+      ],
+      "sources": [
+        {
+          "title": "在 Excel 中加减时间 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/add-or-subtract-time-in-excel"
+        },
+        {
+          "title": "Time Sheet Calculator in Excel - Made Simple",
+          "url": "https://www.excel-easy.com/examples/time-sheet.html"
+        },
+        {
+          "title": "Calculate hours between two times - Excel formula | Exceljet",
+          "url": "https://exceljet.net/formulas/calculate-hours-between-two-times"
+        },
+        {
+          "title": "Excel 日期和时间基础 - 懒人Excel",
+          "url": "https://www.lanrenexcel.com/excel-date-and-time-basics/"
+        },
+        {
+          "title": "查看有关自定义数字格式的准则 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/review-guidelines-for-customizing-a-number-format"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/overnight-timesheet/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/overnight-timesheet/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/overnight-timesheet/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/overnight-timesheet/",
+      "assets": [
+        "skills/office/excel/zh-CN/overnight-timesheet/assets/overnight-timesheet.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/zh-CN/pivot-group-dates-bands",
+      "slug": "pivot-group-dates-bands",
+      "name": "excel-pivot-group-dates-bands",
+      "title": "数据透视表：日期周期与数值区间组合",
+      "description": "组合年、季度等时间层级，在另一轴设置数值区间的起点、终点和步长。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "数据透视表",
+        "组合",
+        "季度",
+        "区间",
+        "频数"
+      ],
+      "sources": [
+        {
+          "title": "对数据透视表中的数据进行分组或取消分组 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/get-started/group-or-ungroup-data-in-a-pivottable"
+        },
+        {
+          "title": "Group Pivot Table Items in Excel - Made Simple",
+          "url": "https://www.excel-easy.com/examples/group-pivot-table-items.html"
+        },
+        {
+          "title": "Excel 数据透视表教程：数据透视表 4 个区域及其变化规律 - 懒人Excel",
+          "url": "https://www.lanrenexcel.com/pivot-table-tutorial-4-area/"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/pivot-group-dates-bands/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/pivot-group-dates-bands/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/pivot-group-dates-bands/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/pivot-group-dates-bands/",
+      "assets": [
+        "skills/office/excel/zh-CN/pivot-group-dates-bands/assets/pivot-group-dates-bands.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/zh-CN/pivot-parent-running-total",
+      "slug": "pivot-parent-running-total",
+      "name": "excel-pivot-parent-running-total",
+      "title": "数据透视表值显示方式：父行汇总百分比与累计值",
+      "description": "重复添加值字段，并排显示原值、父项占比和按基本字段计算的累计值。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "数据透视表",
+        "值显示方式",
+        "父行汇总百分比",
+        "累计"
+      ],
+      "sources": [
+        {
+          "title": "在数据透视表值字段中显示不同的计算 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/show-different-calculations-in-pivottable-value-fields"
+        },
+        {
+          "title": "Excel 数据透视表教程：数据透视表 4 个区域及其变化规律 - 懒人Excel",
+          "url": "https://www.lanrenexcel.com/pivot-table-tutorial-4-area/"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/pivot-parent-running-total/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/pivot-parent-running-total/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/pivot-parent-running-total/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/pivot-parent-running-total/",
+      "assets": [
+        "skills/office/excel/zh-CN/pivot-parent-running-total/assets/pivot-parent-running-total.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/zh-CN/pivot-report-filter-pages",
+      "slug": "pivot-report-filter-pages",
+      "name": "excel-pivot-report-filter-pages",
+      "title": "数据透视表：按报表筛选项拆分工作表",
+      "description": "按筛选字段的项目批量生成同布局分表，区分刷新现有数据和新增工作表。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "数据透视表",
+        "显示报表筛选页",
+        "拆分工作表"
+      ],
+      "sources": [
+        {
+          "title": "筛选数据透视表中的数据 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/get-started/filter-data-in-a-pivottable"
+        },
+        {
+          "title": "Excel 数据透视表教程：数据透视表 4 个区域及其变化规律 - 懒人Excel",
+          "url": "https://www.lanrenexcel.com/pivot-table-tutorial-4-area/"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/pivot-report-filter-pages/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/pivot-report-filter-pages/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/pivot-report-filter-pages/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/pivot-report-filter-pages/",
+      "assets": [
+        "skills/office/excel/zh-CN/pivot-report-filter-pages/assets/pivot-report-filter-pages.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "excel/zh-CN/pivot-slicer-dashboard",
       "slug": "pivot-slicer-dashboard",
       "name": "excel-pivot-slicer-dashboard",
-      "title": "用一个切片器联动地区和产品利润表",
-      "description": "在数据透视表中添加利润计算字段，用报表连接让两张透视表共用渠道切片器。",
+      "title": "数据透视表：计算字段与切片器报表连接",
+      "description": "用源字段建立计算字段，通过报表连接让切片器控制共用缓存的多张数据透视表。",
       "app": "excel",
       "appName": "Microsoft Excel",
       "appVersion": "Microsoft 365",
@@ -14272,11 +17607,352 @@
       "imageCount": 2
     },
     {
+      "id": "excel/zh-CN/pivot-timeline-kpi",
+      "slug": "pivot-timeline-kpi",
+      "name": "excel-pivot-timeline-kpi",
+      "title": "数据透视表：日程表筛选与 GETPIVOTDATA 取值",
+      "description": "用日程表筛选连续日期区间，按字段名和项目名提取可见汇总值。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "数据透视表",
+        "日程表",
+        "GETPIVOTDATA",
+        "看板"
+      ],
+      "sources": [
+        {
+          "title": "创建数据透视表日程表以筛选日期 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/create-a-pivottable-timeline-to-filter-dates"
+        },
+        {
+          "title": "GETPIVOTDATA 函数 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/functions/getpivotdata-function"
+        },
+        {
+          "title": "GETPIVOTDATA function in Excel - Made Simple",
+          "url": "https://www.excel-easy.com/examples/getpivotdata.html"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/pivot-timeline-kpi/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/pivot-timeline-kpi/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/pivot-timeline-kpi/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/pivot-timeline-kpi/",
+      "assets": [
+        "skills/office/excel/zh-CN/pivot-timeline-kpi/assets/timeline.svg",
+        "skills/office/excel/zh-CN/pivot-timeline-kpi/assets/pivot-timeline-kpi.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "excel/zh-CN/pivot-year-over-year",
+      "slug": "pivot-year-over-year",
+      "name": "excel-pivot-year-over-year",
+      "title": "数据透视表：用差异与差异百分比计算同比",
+      "description": "设置基本字段和上一项，对齐同期数据并识别基期缺失或为零的情况。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "数据透视表",
+        "同比",
+        "差异百分比",
+        "上一个"
+      ],
+      "sources": [
+        {
+          "title": "在数据透视表值字段中显示不同的计算 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/show-different-calculations-in-pivottable-value-fields"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/pivot-year-over-year/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/pivot-year-over-year/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/pivot-year-over-year/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/pivot-year-over-year/",
+      "assets": [
+        "skills/office/excel/zh-CN/pivot-year-over-year/assets/pivot-year-over-year.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/zh-CN/pivotchart-top-products",
+      "slug": "pivotchart-top-products",
+      "name": "excel-pivotchart-top-products",
+      "title": "数据透视图：前 N 项值筛选与动态排序",
+      "description": "按值字段的汇总结果筛选前 N 项，随报表筛选条件切换图表排名。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "数据透视图",
+        "前十项",
+        "值筛选",
+        "排名"
+      ],
+      "sources": [
+        {
+          "title": "创建数据透视图 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/get-started/create-a-pivotchart"
+        },
+        {
+          "title": "筛选数据透视表中的数据 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/get-started/filter-data-in-a-pivottable"
+        },
+        {
+          "title": "Excel 数据透视表教程：数据透视表 4 个区域及其变化规律 - 懒人Excel",
+          "url": "https://www.lanrenexcel.com/pivot-table-tutorial-4-area/"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/pivotchart-top-products/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/pivotchart-top-products/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/pivotchart-top-products/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/pivotchart-top-products/",
+      "assets": [
+        "skills/office/excel/zh-CN/pivotchart-top-products/assets/pivotchart-top-products.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/zh-CN/power-pivot-margin-measure",
+      "slug": "power-pivot-margin-measure",
+      "name": "excel-power-pivot-margin-measure",
+      "title": "Power Pivot：用 DAX 度量值计算汇总比率",
+      "description": "用 SUM 和 DIVIDE 按当前筛选上下文重算小计、总计和比率，处理零分母。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Power Pivot",
+        "DAX",
+        "度量值",
+        "DIVIDE",
+        "汇总比率"
+      ],
+      "sources": [
+        {
+          "title": "PowerPivot 中的度量值 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/measures-in-power-pivot"
+        },
+        {
+          "title": "在 Power Pivot 中创建度量值 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/create-a-measure-in-power-pivot"
+        },
+        {
+          "title": "为 Excel 启动 Power Pivot 加载项 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/start-the-power-pivot-add-in-for-excel"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/power-pivot-margin-measure/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/power-pivot-margin-measure/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/power-pivot-margin-measure/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/power-pivot-margin-measure/",
+      "assets": [
+        "skills/office/excel/zh-CN/power-pivot-margin-measure/assets/power-pivot-margin-measure.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/zh-CN/power-query-folder-combine",
+      "slug": "power-query-folder-combine",
+      "name": "excel-power-query-folder-combine",
+      "title": "Power Query：从文件夹合并文件与转换示例文件",
+      "description": "先筛选文件清单，再编辑共用的示例转换，刷新时保留每行来源文件名。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Power Query",
+        "从文件夹",
+        "合并文件",
+        "示例文件",
+        "刷新"
+      ],
+      "sources": [
+        {
+          "title": "从包含多个文件的文件夹导入数据 (Power Query) | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/import-data-from-a-folder-with-multiple-files-power-query"
+        },
+        {
+          "title": "在 Excel for Mac 中导入和形状数据 (Power Query) | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/import-and-shape-data-in-excel-for-mac-power-query"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/power-query-folder-combine/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/power-query-folder-combine/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/power-query-folder-combine/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/power-query-folder-combine/",
+      "assets": [
+        "skills/office/excel/zh-CN/power-query-folder-combine/assets/folder.svg",
+        "skills/office/excel/zh-CN/power-query-folder-combine/assets/power-query-folder-combine.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "excel/zh-CN/power-query-latest-record",
+      "slug": "power-query-latest-record",
+      "name": "excel-power-query-latest-record",
+      "title": "Power Query：分组依据与组内排序取首行",
+      "description": "用所有行保留组内明细，通过 Table.Sort 多列排序，为每个键取出完整记录。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Power Query",
+        "分组依据",
+        "所有行",
+        "Table.Sort",
+        "去重"
+      ],
+      "sources": [
+        {
+          "title": "对数据行进行分组 (Power Query) | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/group-rows-of-data-power-query"
+        },
+        {
+          "title": "添加自定义列 (Power Query) | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/add-a-custom-column-power-query"
+        },
+        {
+          "title": "在 Excel for Mac 中导入和形状数据 (Power Query) | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/import-and-shape-data-in-excel-for-mac-power-query"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/power-query-latest-record/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/power-query-latest-record/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/power-query-latest-record/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/power-query-latest-record/",
+      "assets": [
+        "skills/office/excel/zh-CN/power-query-latest-record/assets/power-query-latest-record.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/zh-CN/power-query-locale-errors",
+      "slug": "power-query-locale-errors",
+      "name": "excel-power-query-locale-errors",
+      "title": "Power Query：按区域设置转换类型与保留错误",
+      "description": "分别设置日期和数字的源地区，引用转换结果，单独保留出错行。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Power Query",
+        "使用区域设置",
+        "保留错误",
+        "日期转换"
+      ],
+      "sources": [
+        {
+          "title": "设置数据 (Power Query) 的区域设置 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/set-a-locale-or-region-for-data-power-query"
+        },
+        {
+          "title": "添加或更改数据类型 (Power Query) | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/add-or-change-data-types-power-query"
+        },
+        {
+          "title": "删除或保留有错误的行 (Power Query) | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/remove-or-keep-rows-with-errors-power-query"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/power-query-locale-errors/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/power-query-locale-errors/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/power-query-locale-errors/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/power-query-locale-errors/",
+      "assets": [
+        "skills/office/excel/zh-CN/power-query-locale-errors/assets/power-query-locale-errors.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/zh-CN/power-query-merge-audit",
+      "slug": "power-query-merge-audit",
+      "name": "excel-power-query-merge-audit",
+      "title": "Power Query：左外部联接与左反联接",
+      "description": "按单键或复合键匹配，展开嵌套表，区分未匹配记录与已匹配的空字段。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Power Query",
+        "合并查询",
+        "左外部",
+        "左反",
+        "对账"
+      ],
+      "sources": [
+        {
+          "title": "合并查询 (Power Query) | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/merge-queries-power-query"
+        },
+        {
+          "title": "在 Excel for Mac 中导入和形状数据 (Power Query) | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/import-and-shape-data-in-excel-for-mac-power-query"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/power-query-merge-audit/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/power-query-merge-audit/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/power-query-merge-audit/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/power-query-merge-audit/",
+      "assets": [
+        "skills/office/excel/zh-CN/power-query-merge-audit/assets/joins.svg",
+        "skills/office/excel/zh-CN/power-query-merge-audit/assets/power-query-merge-audit.svg"
+      ],
+      "imageCount": 2
+    },
+    {
       "id": "excel/zh-CN/power-query-unpivot-append",
       "slug": "power-query-unpivot-append",
       "name": "excel-power-query-unpivot-append",
-      "title": "用 Power Query 逆透视月份列并追加分店数据",
-      "description": "将两家分店的月度宽表转为分店、货号、月份、金额四列明细，新增月份后可刷新。",
+      "title": "Power Query：逆透视其他列与追加查询",
+      "description": "保留标识列，将其余列的标题转为行值，再按列名对齐并追加查询。",
       "app": "excel",
       "appName": "Microsoft Excel",
       "appVersion": "Microsoft 365",
@@ -14329,8 +18005,8 @@
       "id": "excel/zh-CN/print-repeating-headers",
       "slug": "print-repeating-headers",
       "name": "excel-print-repeating-headers",
-      "title": "打印宽表时每页重复表头，横向只占一页",
-      "description": "用打印区域排除备注列，设置顶端标题行并只限制页宽，让长表纵向自然分页。",
+      "title": "页面设置：打印区域、重复标题与单页宽度缩放",
+      "description": "设置顶端标题行，限制横向页数并保留纵向分页，区分自动缩放与手动分页符。",
       "app": "excel",
       "appName": "Microsoft Excel",
       "appVersion": "Microsoft 365",
@@ -14385,11 +18061,408 @@
       "imageCount": 2
     },
     {
+      "id": "excel/zh-CN/protect-input-cells",
+      "slug": "protect-input-cells",
+      "name": "excel-protect-input-cells",
+      "title": "保护工作表：解锁输入区域与隐藏公式",
+      "description": "设置锁定和隐藏属性，限制可选区域，保留允许编辑的单元格。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "保护工作表",
+        "锁定",
+        "隐藏",
+        "录入区域"
+      ],
+      "sources": [
+        {
+          "title": "保护工作表 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/protect-a-worksheet"
+        },
+        {
+          "title": "Excel 锁定单元格 - 懒人Excel",
+          "url": "https://www.lanrenexcel.com/excel-lock-cell/"
+        },
+        {
+          "title": "Protect a Sheet in Excel - Made Simple",
+          "url": "https://www.excel-easy.com/examples/protect-sheet.html"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/protect-input-cells/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/protect-input-cells/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/protect-input-cells/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/protect-input-cells/",
+      "assets": [
+        "skills/office/excel/zh-CN/protect-input-cells/assets/protect-input-cells.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/zh-CN/reconcile-list-counts",
+      "slug": "reconcile-list-counts",
+      "name": "excel-reconcile-list-counts",
+      "title": "双表核对：合并唯一键与比较出现次数",
+      "description": "合并两列键并去重，按出现次数筛出缺项和重复次数不一致的记录。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "UNIQUE",
+        "VSTACK",
+        "COUNTIF",
+        "对账",
+        "重复次数"
+      ],
+      "sources": [
+        {
+          "title": "UNIQUE 函数 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/functions/unique-function"
+        },
+        {
+          "title": "VSTACK 函数 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/functions/vstack-function"
+        },
+        {
+          "title": "COUNTIFS 函数 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/functions/countifs-function"
+        },
+        {
+          "title": "Excel 使用公式提取不重复数据 - 懒人Excel",
+          "url": "https://www.lanrenexcel.com/excel-formula-extract-unique-values/"
+        },
+        {
+          "title": "动态数组公式和溢出的数组行为 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/dynamic-array-formulas-and-spilled-array-behavior"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/reconcile-list-counts/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/reconcile-list-counts/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/reconcile-list-counts/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/reconcile-list-counts/",
+      "assets": [
+        "skills/office/excel/zh-CN/reconcile-list-counts/assets/reconcile-list-counts.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/zh-CN/record-relative-macro",
+      "slug": "record-relative-macro",
+      "name": "excel-record-relative-macro",
+      "title": "录制宏：相对引用与宏保存位置",
+      "description": "以活动单元格为起点录制相对操作，区分当前工作簿和个人宏工作簿。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "录制宏",
+        "相对引用",
+        "VBA",
+        "启用宏的工作簿"
+      ],
+      "sources": [
+        {
+          "title": "使用宏录制器自动执行任务 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/automate-tasks-with-the-macro-recorder"
+        },
+        {
+          "title": "在 Excel 中运行宏 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/run-a-macro-in-excel"
+        },
+        {
+          "title": "创建并保存一个工作簿中的所有宏 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/copy-your-macros-to-a-personal-macro-workbook"
+        },
+        {
+          "title": "Excel 录制宏并查看宏代码 - 懒人Excel",
+          "url": "https://www.lanrenexcel.com/excel-record-macro/"
+        },
+        {
+          "title": "Macro Recorder in Excel - Complete Tutorial",
+          "url": "https://www.excel-easy.com/vba/examples/macro-recorder.html"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/record-relative-macro/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/record-relative-macro/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/record-relative-macro/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/record-relative-macro/",
+      "assets": [
+        "skills/office/excel/zh-CN/record-relative-macro/assets/record-relative-macro.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/zh-CN/regex-order-codes",
+      "slug": "regex-order-codes",
+      "name": "excel-regex-order-codes",
+      "title": "正则文本处理：提取、替换与整串验证",
+      "description": "设置匹配边界、大小写和返回模式，清理分隔符后验证完整字符串。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "REGEXEXTRACT",
+        "REGEXREPLACE",
+        "REGEXTEST",
+        "正则表达式"
+      ],
+      "sources": [
+        {
+          "title": "REGEXEXTRACT 函数 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/functions/regexextract-function"
+        },
+        {
+          "title": "REGEXREPLACE 函数 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/functions/regexreplace-function"
+        },
+        {
+          "title": "REGEXTEST 函数 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/functions/regextest-function"
+        },
+        {
+          "title": "Excel REGEXEXTRACT function | Exceljet",
+          "url": "https://exceljet.net/functions/regexextract-function"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/regex-order-codes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/regex-order-codes/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/regex-order-codes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/regex-order-codes/",
+      "assets": [
+        "skills/office/excel/zh-CN/regex-order-codes/assets/regex-order-codes.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/zh-CN/regression-analysis-toolpak",
+      "slug": "regression-analysis-toolpak",
+      "name": "excel-regression-analysis-toolpak",
+      "title": "分析工具库：线性回归与残差图",
+      "description": "指定因变量与自变量区域，读取回归系数，检查预测值和残差分布。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "分析工具库",
+        "回归",
+        "系数",
+        "残差"
+      ],
+      "sources": [
+        {
+          "title": "在 Excel 中加载分析工具库 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/load-the-analysis-toolpak-in-excel"
+        },
+        {
+          "title": "使用分析工具库执行复杂数据分析 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/use-the-analysis-toolpak-to-perform-complex-data-analysis"
+        },
+        {
+          "title": "Regression Analysis in Excel - Complete Tutorial",
+          "url": "https://www.excel-easy.com/examples/regression.html"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/regression-analysis-toolpak/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/regression-analysis-toolpak/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/regression-analysis-toolpak/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/regression-analysis-toolpak/",
+      "assets": [
+        "skills/office/excel/zh-CN/regression-analysis-toolpak/assets/regression-analysis-toolpak.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/zh-CN/repair-workbook-links",
+      "slug": "repair-workbook-links",
+      "name": "excel-repair-workbook-links",
+      "title": "工作簿链接：查找外部引用、更新与更改源",
+      "description": "定位外部公式并刷新数值，区分更改源和断开链接对公式的影响。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "工作簿链接",
+        "更改源",
+        "外部引用"
+      ],
+      "sources": [
+        {
+          "title": "管理工作簿链接 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/manage-workbook-links"
+        },
+        {
+          "title": "External References in Excel - Complete Tutorial",
+          "url": "https://www.excel-easy.com/examples/external-references.html"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/repair-workbook-links/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/repair-workbook-links/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/repair-workbook-links/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/repair-workbook-links/",
+      "assets": [
+        "skills/office/excel/zh-CN/repair-workbook-links/assets/repair-workbook-links.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/zh-CN/scan-running-balance",
+      "slug": "scan-running-balance",
+      "name": "excel-scan-running-balance",
+      "title": "SCAN 与 LAMBDA：逐行累计与首次越界定位",
+      "description": "指定初值并逐行传递累计结果，用 XLOOKUP 查找首次越界的位置。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "SCAN",
+        "LAMBDA",
+        "累计值",
+        "阈值"
+      ],
+      "sources": [
+        {
+          "title": "SCAN 函数 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/functions/scan-function"
+        },
+        {
+          "title": "Excel SCAN function | Exceljet",
+          "url": "https://exceljet.net/functions/scan-function"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/scan-running-balance/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/scan-running-balance/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/scan-running-balance/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/scan-running-balance/",
+      "assets": [
+        "skills/office/excel/zh-CN/scan-running-balance/assets/scan-running-balance.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/zh-CN/scenario-comparison",
+      "slug": "scenario-comparison",
+      "name": "excel-scenario-comparison",
+      "title": "方案管理器：可变单元格与方案摘要",
+      "description": "保存多组输入值，切换活动方案并在静态摘要中比较结果单元格。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "方案管理器",
+        "模拟分析",
+        "方案摘要"
+      ],
+      "sources": [
+        {
+          "title": "使用方案在各种值集之间切换 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/switch-between-various-sets-of-values-by-using-scenarios"
+        },
+        {
+          "title": "What-If Analysis in Excel - Complete Tutorial",
+          "url": "https://www.excel-easy.com/data-analysis/what-if-analysis.html"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/scenario-comparison/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/scenario-comparison/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/scenario-comparison/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/scenario-comparison/",
+      "assets": [
+        "skills/office/excel/zh-CN/scenario-comparison/assets/scenario-comparison.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/zh-CN/seasonal-forecast-sheet",
+      "slug": "seasonal-forecast-sheet",
+      "name": "excel-seasonal-forecast-sheet",
+      "title": "预测工作表：季节性、回测与 FORECAST.ETS",
+      "description": "指定预测起止日期、季节周期和置信区间，留出历史数据检验预测偏差。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "预测工作表",
+        "FORECAST.ETS",
+        "季节性",
+        "置信区间"
+      ],
+      "sources": [
+        {
+          "title": "在 Excel for Windows 中创建预测 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/create-a-forecast-in-excel-for-windows"
+        },
+        {
+          "title": "FORECAST.ETS 函数 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/functions/forecast-ets-function"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/seasonal-forecast-sheet/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/seasonal-forecast-sheet/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/seasonal-forecast-sheet/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/seasonal-forecast-sheet/",
+      "assets": [
+        "skills/office/excel/zh-CN/seasonal-forecast-sheet/assets/seasonal-forecast-sheet.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "excel/zh-CN/secondary-axis-combo",
       "slug": "secondary-axis-combo",
       "name": "excel-secondary-axis-combo",
-      "title": "用次坐标轴组合图对照销售额与毛利率",
-      "description": "用簇状柱形图表示销售额，用折线表示毛利率，分别设置金额和百分比刻度。",
+      "title": "组合图：次坐标轴与双轴刻度设置",
+      "description": "将百分比系列绘制在次坐标轴上，分别设置两轴的边界、主要单位和数字格式。",
       "app": "excel",
       "appName": "Microsoft Excel",
       "appVersion": "Microsoft 365",
@@ -14404,7 +18477,7 @@
         "次坐标轴",
         "簇状柱形图",
         "折线图",
-        "毛利率",
+        "百分比",
         "坐标轴刻度"
       ],
       "sources": [
@@ -14432,11 +18505,242 @@
       "imageCount": 2
     },
     {
+      "id": "excel/zh-CN/shared-sheet-views",
+      "slug": "shared-sheet-views",
+      "name": "excel-shared-sheet-views",
+      "title": "协作工作簿：工作表视图与显示更改",
+      "description": "单独保存排序和筛选布局，按区域追踪共享单元格的修改记录。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "工作表视图",
+        "显示更改",
+        "共同创作",
+        "OneDrive"
+      ],
+      "sources": [
+        {
+          "title": "在 Excel 中创建和管理工作表视图 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/create-and-manage-sheet-views-in-excel"
+        },
+        {
+          "title": "显示工作簿中所做的更改 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/show-changes-that-were-made-in-a-workbook"
+        },
+        {
+          "title": "通过共同创作功能同时协作处理 Excel 工作簿 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/get-started/collaborate-on-excel-workbooks-at-the-same-time-with-co-authoring"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/shared-sheet-views/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/shared-sheet-views/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/shared-sheet-views/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/shared-sheet-views/",
+      "assets": [
+        "skills/office/excel/zh-CN/shared-sheet-views/assets/shared-sheet-views.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/zh-CN/solver-production-mix",
+      "slug": "solver-production-mix",
+      "name": "excel-solver-production-mix",
+      "title": "规划求解：线性目标、约束条件与整数解",
+      "description": "用 SUMPRODUCT 关联目标与决策变量，设置线性约束、非负下限和整数条件。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "规划求解",
+        "单纯线性规划",
+        "SUMPRODUCT",
+        "整数约束"
+      ],
+      "sources": [
+        {
+          "title": "运用“规划求解”定义并求解问题 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/define-and-solve-a-problem-by-using-solver"
+        },
+        {
+          "title": "在 Excel 中加载规划求解加载项 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/load-the-solver-add-in-in-excel"
+        },
+        {
+          "title": "Solver in Excel - Complete Tutorial",
+          "url": "https://www.excel-easy.com/data-analysis/solver.html"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/solver-production-mix/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/solver-production-mix/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/solver-production-mix/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/solver-production-mix/",
+      "assets": [
+        "skills/office/excel/zh-CN/solver-production-mix/assets/solver.svg",
+        "skills/office/excel/zh-CN/solver-production-mix/assets/solver-production-mix.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "excel/zh-CN/sparklines-shared-scale",
+      "slug": "sparklines-shared-scale",
+      "name": "excel-sparklines-shared-scale",
+      "title": "迷你图：组合、统一纵轴与数据点标记",
+      "description": "为多行迷你图统一纵轴上下限，标记各系列最低点以比较波动幅度。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "迷你图",
+        "折线",
+        "统一坐标轴",
+        "低点"
+      ],
+      "sources": [
+        {
+          "title": "使用迷你图显示数据趋势 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/get-started/use-sparklines-to-show-data-trends"
+        },
+        {
+          "title": "Sparklines in Excel - Complete Tutorial",
+          "url": "https://www.excel-easy.com/examples/sparklines.html"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/sparklines-shared-scale/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/sparklines-shared-scale/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/sparklines-shared-scale/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/sparklines-shared-scale/",
+      "assets": [
+        "skills/office/excel/zh-CN/sparklines-shared-scale/assets/sparklines-shared-scale.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/zh-CN/split-clean-rejoin-tags",
+      "slug": "split-clean-rejoin-tags",
+      "name": "excel-split-clean-rejoin-tags",
+      "title": "TEXTSPLIT 与 TEXTJOIN：混合分隔符拆分、去重和合并",
+      "description": "统一中英文分隔符，纵向拆分并清除空格，再按首次出现顺序合并不重复项。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "TEXTSPLIT",
+        "TEXTJOIN",
+        "SUBSTITUTE",
+        "UNIQUE",
+        "标签清洗"
+      ],
+      "sources": [
+        {
+          "title": "TEXTSPLIT 函数 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/functions/textsplit-function"
+        },
+        {
+          "title": "TEXTJOIN 函数 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/functions/textjoin-function"
+        },
+        {
+          "title": "Excel TEXTJOIN 函数 - 懒人Excel",
+          "url": "https://www.lanrenexcel.com/excel-textjoin-function/"
+        },
+        {
+          "title": "Excel 中的键盘快捷方式 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/accessibility/excel/keyboard-shortcuts-in-excel"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/split-clean-rejoin-tags/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/split-clean-rejoin-tags/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/split-clean-rejoin-tags/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/split-clean-rejoin-tags/",
+      "assets": [
+        "skills/office/excel/zh-CN/split-clean-rejoin-tags/assets/split-clean-rejoin-tags.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/zh-CN/stack-branch-tables",
+      "slug": "stack-branch-tables",
+      "name": "excel-stack-branch-tables",
+      "title": "VSTACK 与 HSTACK：列重排、数组拼接与来源标记",
+      "description": "用 CHOOSECOLS 统一列序，逐行生成来源标签，避免数组高度不一致产生填充值。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "VSTACK",
+        "HSTACK",
+        "CHOOSECOLS",
+        "动态数组"
+      ],
+      "sources": [
+        {
+          "title": "VSTACK 函数 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/functions/vstack-function"
+        },
+        {
+          "title": "HSTACK 函数 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/functions/hstack-function"
+        },
+        {
+          "title": "Excel VSTACK function | Exceljet",
+          "url": "https://exceljet.net/functions/vstack-function"
+        },
+        {
+          "title": "Excel 中的键盘快捷方式 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/accessibility/excel/keyboard-shortcuts-in-excel"
+        },
+        {
+          "title": "动态数组公式和溢出的数组行为 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/dynamic-array-formulas-and-spilled-array-behavior"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/stack-branch-tables/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/stack-branch-tables/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/stack-branch-tables/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/stack-branch-tables/",
+      "assets": [
+        "skills/office/excel/zh-CN/stack-branch-tables/assets/stack.svg",
+        "skills/office/excel/zh-CN/stack-branch-tables/assets/stack-branch-tables.svg"
+      ],
+      "imageCount": 2
+    },
+    {
       "id": "excel/zh-CN/structured-table-totals",
       "slug": "structured-table-totals",
       "name": "excel-structured-table-totals",
-      "title": "用结构化引用自动填充订单金额并计算筛选占比",
-      "description": "用表格计算列逐行算金额，再用汇总行和 SUBTOTAL 对照可见金额与全部订单总额。",
+      "title": "Excel 表格：结构化引用、计算列与筛选汇总",
+      "description": "用当前行引用自动填充计算列，对比 SUBTOTAL 参数 9 和 109 对隐藏行的处理。",
       "app": "excel",
       "appName": "Microsoft Excel",
       "appVersion": "Microsoft 365",
@@ -14481,6 +18785,355 @@
         "skills/office/excel/zh-CN/structured-table-totals/assets/filter.svg"
       ],
       "imageCount": 2
+    },
+    {
+      "id": "excel/zh-CN/text-columns-flash-fill",
+      "slug": "text-columns-flash-fill",
+      "name": "excel-text-columns-flash-fill",
+      "title": "分列与快速填充：分隔符、列类型和示例模式",
+      "description": "用分列向导控制分隔符和列类型，再通过相邻示例提取或重排字段。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "分列",
+        "快速填充",
+        "分隔符号",
+        "前导零"
+      ],
+      "sources": [
+        {
+          "title": "使用“文本分列向导”将文本拆分为不同的列 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/get-started/split-text-into-different-columns-with-the-convert-text-to-columns-wizard"
+        },
+        {
+          "title": "使用 Excel 中的“快速填充” | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/using-flash-fill-in-excel"
+        },
+        {
+          "title": "Text to Columns in Excel - Complete Tutorial",
+          "url": "https://www.excel-easy.com/examples/text-to-columns.html"
+        },
+        {
+          "title": "Flash Fill in Excel - Complete Tutorial",
+          "url": "https://www.excel-easy.com/examples/flash-fill.html"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/text-columns-flash-fill/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/text-columns-flash-fill/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/text-columns-flash-fill/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/text-columns-flash-fill/",
+      "assets": [
+        "skills/office/excel/zh-CN/text-columns-flash-fill/assets/text-columns-flash-fill.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/zh-CN/trace-evaluate-formula",
+      "slug": "trace-evaluate-formula",
+      "name": "excel-trace-evaluate-formula",
+      "title": "公式审核：追踪引用、追踪从属与公式求值",
+      "description": "沿箭头追踪多级依赖，分步查看嵌套表达式和逻辑测试的求值过程。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "公式审核",
+        "追踪引用单元格",
+        "公式求值"
+      ],
+      "sources": [
+        {
+          "title": "显示公式与单元格之间的关系 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/display-the-relationships-between-formulas-and-cells"
+        },
+        {
+          "title": "对嵌套公式进行分步求值 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/evaluate-a-nested-formula-one-step-at-a-time"
+        },
+        {
+          "title": "Formula Auditing in Excel - Complete Tutorial",
+          "url": "https://www.excel-easy.com/examples/formula-auditing.html"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/trace-evaluate-formula/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/trace-evaluate-formula/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/trace-evaluate-formula/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/trace-evaluate-formula/",
+      "assets": [
+        "skills/office/excel/zh-CN/trace-evaluate-formula/assets/trace-evaluate-formula.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/zh-CN/utf8-csv-identifiers",
+      "slug": "utf8-csv-identifiers",
+      "name": "excel-utf8-csv-identifiers",
+      "title": "UTF-8 CSV 导入：字符编码与文本列类型",
+      "description": "指定文件编码并控制类型检测，保留中文、前导零和超过 15 位的编号。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "UTF-8",
+        "CSV",
+        "Power Query",
+        "前导零",
+        "中文乱码"
+      ],
+      "sources": [
+        {
+          "title": "在 Excel 中正确打开 CSV UTF-8 文件 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/opening-csv-utf-8-files-correctly-in-excel"
+        },
+        {
+          "title": "保留前导零和大数 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/keeping-leading-zeros-and-large-numbers"
+        },
+        {
+          "title": "在 Excel for Mac 中导入和形状数据 (Power Query) | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/import-and-shape-data-in-excel-for-mac-power-query"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/utf8-csv-identifiers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/utf8-csv-identifiers/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/utf8-csv-identifiers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/utf8-csv-identifiers/",
+      "assets": [
+        "skills/office/excel/zh-CN/utf8-csv-identifiers/assets/utf8-csv-identifiers.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/zh-CN/validate-unique-codes",
+      "slug": "validate-unique-codes",
+      "name": "excel-validate-unique-codes",
+      "title": "自定义数据验证：限定位数、字符类型与唯一性",
+      "description": "组合文本、长度和重复检查，设置停止警告，并复核可能绕过验证的粘贴数据。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "数据验证",
+        "COUNTIF",
+        "唯一编号",
+        "停止"
+      ],
+      "sources": [
+        {
+          "title": "将数据有效性应用于单元格 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/get-started/apply-data-validation-to-cells"
+        },
+        {
+          "title": "Data validation unique values only - Excel formula | Exceljet",
+          "url": "https://exceljet.net/formulas/data-validation-unique-values-only"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/validate-unique-codes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/validate-unique-codes/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/validate-unique-codes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/validate-unique-codes/",
+      "assets": [
+        "skills/office/excel/zh-CN/validate-unique-codes/assets/validate-unique-codes.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/zh-CN/waterfall-profit-bridge",
+      "slug": "waterfall-profit-bridge",
+      "name": "excel-waterfall-profit-bridge",
+      "title": "瀑布图：增减项、中间汇总与连接线",
+      "description": "将指定数据点设为汇总，使小计和总计从零轴起算，保留中间变动柱。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "瀑布图",
+        "设为汇总",
+        "连接线",
+        "累计变动"
+      ],
+      "sources": [
+        {
+          "title": "创建瀑布图 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/create-a-waterfall-chart"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/waterfall-profit-bridge/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/waterfall-profit-bridge/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/waterfall-profit-bridge/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/waterfall-profit-bridge/",
+      "assets": [
+        "skills/office/excel/zh-CN/waterfall-profit-bridge/assets/waterfall-profit-bridge.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/zh-CN/weighted-unit-cost",
+      "slug": "weighted-unit-cost",
+      "name": "excel-weighted-unit-cost",
+      "title": "SUMPRODUCT 与 SUMIF：按条件计算加权平均值",
+      "description": "为加权和与权重合计指定相同条件，处理权重合计为零的情形。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "SUMPRODUCT",
+        "加权平均",
+        "加权和",
+        "条件汇总"
+      ],
+      "sources": [
+        {
+          "title": "SUMPRODUCT 函数 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/functions/sumproduct-function"
+        },
+        {
+          "title": "Weighted average - Excel formula | Exceljet",
+          "url": "https://exceljet.net/formulas/weighted-average"
+        },
+        {
+          "title": "Excel SUMPRODUCT 函数 - 懒人Excel",
+          "url": "https://www.lanrenexcel.com/excel-sumproduct-function/"
+        },
+        {
+          "title": "Excel 中的键盘快捷方式 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/accessibility/excel/keyboard-shortcuts-in-excel"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/weighted-unit-cost/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/weighted-unit-cost/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/weighted-unit-cost/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/weighted-unit-cost/",
+      "assets": [
+        "skills/office/excel/zh-CN/weighted-unit-cost/assets/weighted-unit-cost.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "excel/zh-CN/what-if-data-tables",
+      "slug": "what-if-data-tables",
+      "name": "excel-what-if-data-tables",
+      "title": "模拟运算表：单变量与双变量敏感性分析",
+      "description": "区分行输入与列输入，指定模型变量和输出公式，生成敏感性矩阵。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "模拟分析",
+        "模拟运算表",
+        "敏感性分析",
+        "双变量"
+      ],
+      "sources": [
+        {
+          "title": "使用模拟运算表计算多个结果 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/calculate-multiple-results-by-using-a-data-table"
+        },
+        {
+          "title": "使用 Excel for Mac 中的数据表计算多个结果 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/calculate-multiple-results-by-using-a-data-table-in-excel-for-mac"
+        },
+        {
+          "title": "Data Tables in Excel - Complete Tutorial",
+          "url": "https://www.excel-easy.com/examples/data-tables.html"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/what-if-data-tables/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/what-if-data-tables/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/what-if-data-tables/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/what-if-data-tables/",
+      "assets": [
+        "skills/office/excel/zh-CN/what-if-data-tables/assets/table.svg",
+        "skills/office/excel/zh-CN/what-if-data-tables/assets/what-if-data-tables.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "excel/zh-CN/workday-custom-calendar",
+      "slug": "workday-custom-calendar",
+      "name": "excel-workday-custom-calendar",
+      "title": "WORKDAY.INTL 与 NETWORKDAYS.INTL：自定义工作日历",
+      "description": "用七位掩码自定义周末，排除节假日，用实际工作日清单处理调休补班。",
+      "app": "excel",
+      "appName": "Microsoft Excel",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "WORKDAY.INTL",
+        "NETWORKDAYS.INTL",
+        "调休",
+        "工作日"
+      ],
+      "sources": [
+        {
+          "title": "WORKDAY.INTL 函数 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/functions/workday-intl-function"
+        },
+        {
+          "title": "NETWORKDAYS.INTL 函数 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/excel/functions/networkdays-intl-function"
+        },
+        {
+          "title": "Excel WORKDAY.INTL 函数 - 懒人Excel",
+          "url": "https://www.lanrenexcel.com/excel-workday-intl-function/"
+        }
+      ],
+      "path": "skills/office/excel/zh-CN/workday-custom-calendar/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/excel/zh-CN/workday-custom-calendar/SKILL.md",
+      "webPath": "skills/office/excel/zh-CN/workday-custom-calendar/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/excel/zh-CN/workday-custom-calendar/",
+      "assets": [
+        "skills/office/excel/zh-CN/workday-custom-calendar/assets/workday-custom-calendar.svg"
+      ],
+      "imageCount": 1
     },
     {
       "id": "after-effects/en/camera-tracked-title",

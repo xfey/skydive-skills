@@ -1,7 +1,7 @@
 ---
 name: excel-multi-criteria-lookup
-title: "Look up a price by two keys and apply a quantity discount"
-description: "Match a product and size with XLOOKUP or INDEX/MATCH, then find the nearest eligible discount tier."
+title: "Multi-criteria lookups and approximate matches with XLOOKUP and INDEX/MATCH"
+description: "Multiply Boolean arrays for exact matches and set XLOOKUP’s match mode for lower or upper bounds."
 app: excel
 app_name: Microsoft Excel
 app_version: Microsoft 365
@@ -18,19 +18,21 @@ sources:
     url: "https://exceljet.net/formulas/index-and-match-with-multiple-criteria"
   - title: "XLOOKUP basic approximate match - Excel formula | Exceljet"
     url: "https://exceljet.net/formulas/xlookup-basic-approximate-match"
+  - title: "Keyboard shortcuts in Excel | Microsoft Support"
+    url: "https://support.microsoft.com/en-us/accessibility/excel/keyboard-shortcuts-in-excel"
 ---
 
-# Look up a price by two keys and apply a quantity discount
+# Multi-criteria lookups and approximate matches with XLOOKUP and INDEX/MATCH
 
-Use **A2:C4** for product, size and unit price. Enter a product in **F2**, size in **G2** and order quantity in **H2**. Keep the three lookup ranges the same height.
+**Exact match** uses parallel key ranges A2:A4 and B2:B4, criteria F2 and G2 and results C2:C4. **Approximate match** uses one numeric lookup value in H2 and a separate threshold table.
 
-1. In **I2** enter `=XLOOKUP(1,($A$2:$A$4=F2)*($B$2:$B$4=G2),$C$2:$C$4,"No match")`. Each comparison returns a column of TRUE and FALSE values. Multiplication produces 1 only where both tests pass. The first 1 wins.
-2. For the same search with INDEX/MATCH use `=INDEX($C$2:$C$4,MATCH(1,($A$2:$A$4=F2)*($B$2:$B$4=G2),0))`. In Microsoft 365 press **Return** (Windows **Enter**). MATCH returns the relative row or `#N/A`.
+1. In **I2** enter `=XLOOKUP(1,($A$2:$A$4=F2)*($B$2:$B$4=G2),$C$2:$C$4,"No match")`. Each comparison returns a column of TRUE and FALSE values. Multiplication produces 1 only where both tests pass. The first 1 wins. Set the sixth XLOOKUP argument to `-1` to search from the last row instead.
+2. Use `=INDEX($C$2:$C$4,MATCH(1,($A$2:$A$4=F2)*($B$2:$B$4=G2),0))` for the same result. MATCH returns a relative position or `#N/A`. While editing a reference use Cmd+T (Windows F4) to cycle the anchors.
 
-![Only the second price row matches both Tee and size M](./assets/match.svg)
+![The product of both Boolean tests is 1 only in the second row](./assets/match.svg)
 
-3. Put quantity floors **1, 10, 50** in **K2:K4** and rates **0%, 5%, 12%** in **L2:L4**. Select both columns including their headers, choose `Data > Sort` and sort by minimum quantity, **Smallest to Largest**.
-4. Format **J2** as **Percentage** and enter `=XLOOKUP(H2,$K$2:$K$4,$L$2:$L$4,NA(),-1)`. The fifth argument `-1` accepts an exact or next smaller floor. **37** gets **5%**, **50** gets **12%**, and **0** returns `#N/A`. With ascending floors, `=INDEX($L$2:$L$4,MATCH(H2,$K$2:$K$4,1))` gives the same tiers.
-5. In **M2** calculate `=IF(ISNUMBER(I2),ROUND(H2*I2*(1-J2),2),I2)`. For 37 medium tees at 20 each, the order total after discount is **703.00**.
+3. For interval matching, put lower bounds **1, 10, 50** in K2:K4 and results **0%, 5%, 12%** in L2:L4. For MATCH with mode 1, sort both columns together using `Data > Sort > Smallest to Largest` on the bounds.
+4. In J2 use `=XLOOKUP(H2,$K$2:$K$4,$L$2:$L$4,NA(),-1)`. Match mode `-1` takes an exact or next smaller key. Use `1` for upper bounds and `0` for exact matches only.
+5. With ascending lower bounds, `=INDEX($L$2:$L$4,MATCH(H2,$K$2:$K$4,1))` returns 5% for 37 and 12% for 50. A value below the first bound returns `#N/A`. MATCH and XLOOKUP use different signs for this mode.
 
-![The 37-unit order falls between the 10 and 50 thresholds](./assets/tiers.svg)
+![The largest lower bound at or below 37 is 10](./assets/tiers.svg)
