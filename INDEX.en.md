@@ -3493,6 +3493,66 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 - **[Worker environment variables and secrets](./skills/web/cloudflare/en/worker-secrets/SKILL.md)** — Choose visible runtime configuration or a write-only secret and rotate it across versions.
 - **[BIND zone file import and export](./skills/web/cloudflare/en/zone-files/SKILL.md)** — Preserve absolute targets and Cloudflare proxy attributes across a bulk DNS edit.
 
+### [Google Analytics 4](./skills/web/ga4/en/INDEX.md)
+
+- **[Account and property roles and data restrictions](./skills/web/ga4/en/access-management/SKILL.md)** — Grant access at the intended level and trace inherited roles or missing financial metrics.
+- **[User acquisition versus traffic acquisition](./skills/web/ga4/en/acquisition-scope/SKILL.md)** — Choose First user or Session dimensions when a returning visitor changes channels.
+- **[Attribution models and last-click comparison](./skills/web/ga4/en/attribution-models/SKILL.md)** — Compare fractional channel credit with paid and organic last click for one outcome.
+- **[Key event attribution paths and touchpoints](./skills/web/ga4/en/attribution-paths/SKILL.md)** — Separate channels that initiate, assist and close paths to a key event.
+- **[Reporting attribution and lookback windows](./skills/web/ga4/en/attribution-settings/SKILL.md)** — Control eligible touchpoints and distinguish retroactive model changes from future windows.
+- **[Audience entry and refresh triggers](./skills/web/ga4/en/audience-triggers/SKILL.md)** — Generate an event when a user qualifies and control repeat triggers for existing members.
+- **[Audience membership and exclusion groups](./skills/web/ga4/en/audiences/SKILL.md)** — Set the condition scope, exclusion policy and duration for a rolling audience.
+- **[BigQuery daily and streaming exports](./skills/web/ga4/en/bigquery-export/SKILL.md)** — Choose a dataset location, stream coverage and delivery cadence for raw events.
+- **[Calculated metrics and formula fields](./skills/web/ga4/en/calculated-metrics/SKILL.md)** — Build a reusable ratio from existing totals and choose its display unit.
+- **[Account and property change history](./skills/web/ga4/en/change-history/SKILL.md)** — Find who changed a setting and inspect its previous and current values.
+- **[Custom channel groups and UTM rule order](./skills/web/ga4/en/channel-groups/SKILL.md)** — Classify tagged campaigns with first-match rules and compare historical channel assignments.
+- **[Cohort inclusion and return calculations](./skills/web/ga4/en/cohort-exploration/SKILL.md)** — Compare standard, rolling and cumulative return criteria by acquisition week.
+- **[Consent mode signals by data stream](./skills/web/ga4/en/consent-settings/SKILL.md)** — Trace missing analytics storage, advertising and personalization signals to their source.
+- **[Content groups in Pages and screens](./skills/web/ga4/en/content-groups/SKILL.md)** — Roll up URLs by section using the built-in content_group parameter.
+- **[Create an event from matching interactions](./skills/web/ga4/en/create-event/SKILL.md)** — Derive a second event from selected page views while retaining the original signal.
+- **[Cross-domain measurement and linker checks](./skills/web/ga4/en/cross-domain/SKILL.md)** — Preserve the same visitor and session across tagged domains and trace lost linker parameters.
+- **[Event, user and item custom dimensions](./skills/web/ga4/en/custom-dimensions/SKILL.md)** — Expose collected parameters and user properties as selectable report fields.
+- **[Custom insights and anomaly alerts](./skills/web/ga4/en/custom-insights/SKILL.md)** — Evaluate a fixed threshold or an unexpected change and notify property users.
+- **[Custom metrics and units of measurement](./skills/web/ga4/en/custom-metrics/SKILL.md)** — Aggregate numeric event parameters with consistent units and access restrictions.
+- **[Detail report dimensions, metrics and charts](./skills/web/ga4/en/customize-report/SKILL.md)** — Change the default dimension, sort order and charts and save a reusable copy.
+- **[Data deletion requests and cancellation window](./skills/web/ga4/en/data-deletion/SKILL.md)** — Limit a deletion to specific fields and preview its effect before the grace period closes.
+- **[Sampling, privacy thresholds and data quality](./skills/web/ga4/en/data-quality/SKILL.md)** — Read the quality indicator and choose a date adjustment that addresses the actual limitation.
+- **[Data retention for longer explorations](./skills/web/ga4/en/data-retention/SKILL.md)** — Extend eligible event history from two to fourteen months and separate user resets from event expiry.
+- **[Web and app streams and the measurement ID](./skills/web/ga4/en/data-streams/SKILL.md)** — Match a Google tag to its web destination or register a mobile app with Firebase.
+- **[DebugView timeline and parameter inspection](./skills/web/ga4/en/debugview/SKILL.md)** — Isolate one debug device and inspect events, key events and current user properties.
+- **[Developer traffic and debug exclusions](./skills/web/ga4/en/developer-traffic/SKILL.md)** — Keep DebugView usable while removing debug sessions from production reporting.
+- **[Ecommerce purchases and item quantities](./skills/web/ga4/en/ecommerce-purchases/SKILL.md)** — Separate item views, cart additions, units purchased and transactions.
+- **[Event frequency and page or screen views](./skills/web/ga4/en/engagement-events/SKILL.md)** — Trace repeat activity and isolate an interaction by page path.
+- **[Enhanced measurement switches and automatic events](./skills/web/ga4/en/enhanced-measurement/SKILL.md)** — Map web interactions to collected events and spot duplicate page views.
+- **[Free-form tables and tab settings](./skills/web/ga4/en/free-form/SKILL.md)** — Import fields into Variables and arrange a cross-tab with local filters.
+- **[Trended funnels, elapsed time and next actions](./skills/web/ga4/en/funnel-diagnostics/SKILL.md)** — Locate a drop-off by date and inspect what users did immediately after each step.
+- **[Funnel entry rules and ordered steps](./skills/web/ga4/en/funnel-steps/SKILL.md)** — Distinguish open entry, consecutive events and time-limited progression.
+- **[Google Ads linking and auto-tagging](./skills/web/ga4/en/google-ads/SKILL.md)** — Connect the intended Ads customer and keep campaign identifiers through redirects.
+- **[Google signals and regional collection](./skills/web/ga4/en/google-signals/SKILL.md)** — Control regional signals collection and diagnose missing demographics.
+- **[Internal IP rules and permanent data filters](./skills/web/ga4/en/internal-traffic/SKILL.md)** — Test an office network label before excluding incoming events from the property.
+- **[Key events and counting methods](./skills/web/ga4/en/key-events/SKILL.md)** — Mark an outcome and decide how repeated occurrences contribute within one session.
+- **[Landing pages and session sources](./skills/web/ga4/en/landing-page/SKILL.md)** — Identify entry URLs and evaluate downstream outcomes by channel.
+- **[Modify event names, parameters and rule order](./skills/web/ga4/en/modify-event/SKILL.md)** — Correct incoming events in place and control which changes later rules receive.
+- **[Forward paths and reverse paths from an ending point](./skills/web/ga4/en/path-exploration/SKILL.md)** — Expand subsequent actions or trace the steps immediately before an outcome.
+- **[Predictive audiences and model eligibility](./skills/web/ga4/en/predictive-audiences/SKILL.md)** — Choose an eligible prediction template and diagnose unavailable purchase or churn estimates.
+- **[Realtime overview and user snapshots](./skills/web/ga4/en/realtime/SKILL.md)** — Check incoming traffic and distinguish a random user snapshot from a selected debug device.
+- **[Comparison conditions and saved subsets](./skills/web/ga4/en/report-comparisons/SKILL.md)** — Combine multiple dimension values and compare slices side by side.
+- **[Date ranges and weekday-matched comparisons](./skills/web/ga4/en/report-dates/SKILL.md)** — Choose consecutive periods or match weekdays to avoid mistaking a weekend effect for a trend.
+- **[Report Library and published collections](./skills/web/ga4/en/report-library/SKILL.md)** — Place saved reports into topics and restore missing navigation sections.
+- **[Blended, observed and device-based reporting](./skills/web/ga4/en/reporting-identity/SKILL.md)** — Compare identity methods and determine whether a privacy threshold still applies.
+- **[Summary cards and the Reports snapshot](./skills/web/ga4/en/reports-snapshot/SKILL.md)** — Create a card in a detail report and place it on the property’s opening report.
+- **[Retention overview and return cohorts](./skills/web/ga4/en/retention-overview/SKILL.md)** — Read day-based retention curves separately from engagement among returning users.
+- **[Site search parameters and form interactions](./skills/web/ga4/en/search-and-forms/SKILL.md)** — Capture custom query keys and distinguish form starts, submits and accepted leads.
+- **[Search Console links and report publication](./skills/web/ga4/en/search-console/SKILL.md)** — Match a verified site to one web stream and reveal query and landing-page reports.
+- **[Segment overlap and exclusive intersections](./skills/web/ga4/en/segment-overlap/SKILL.md)** — Read a Venn diagram and turn an intersecting group into a reusable user segment.
+- **[User, session and event segments](./skills/web/ga4/en/segment-scopes/SKILL.md)** — Control which surrounding interactions survive the same condition.
+- **[Sequence segments and audience creation](./skills/web/ga4/en/sequence-audience/SKILL.md)** — Require ordered steps within a time limit and reuse the user rule for ongoing membership.
+- **[Session timeout and engaged session timer](./skills/web/ga4/en/session-timers/SKILL.md)** — Separate idle gaps that start new sessions from the time threshold for engagement.
+- **[Report links, PDF, CSV and Google Sheets](./skills/web/ga4/en/share-export/SKILL.md)** — Choose a live report link or a portable copy and account for tabular row limits.
+- **[Unwanted referrals from payment gateways](./skills/web/ga4/en/unwanted-referrals/SKILL.md)** — Keep third-party return hops from replacing a campaign source.
+- **[User lifetime, acquisition and percentiles](./skills/web/ga4/en/user-lifetime/SKILL.md)** — Compare lifetime value distributions for users active in a selected window.
+- **[Free-form charts and breakdowns](./skills/web/ga4/en/visualizations/SKILL.md)** — Switch chart types and remap dimensions, axis metrics and time intervals.
+
 ### [GitHub Web](./skills/web/github-web/en/INDEX.md)
 
 - **[Account SSH and GPG public keys](./skills/web/github-web/en/account-keys/SKILL.md)** — Separate authentication keys from signing keys and review account registrations.

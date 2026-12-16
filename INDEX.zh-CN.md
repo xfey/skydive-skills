@@ -3493,6 +3493,66 @@
 - **[Worker 环境变量与机密](./skills/web/cloudflare/zh-CN/worker-secrets/SKILL.md)** — 选择可见运行配置或只写机密，并跨版本轮换。
 - **[BIND 区域文件导入与导出](./skills/web/cloudflare/zh-CN/zone-files/SKILL.md)** — 批量编辑 DNS 时保留完整目标域名和 Cloudflare 代理属性。
 
+### [Google Analytics 4](./skills/web/ga4/zh-CN/INDEX.md)
+
+- **[账号与媒体资源角色及数据限制](./skills/web/ga4/zh-CN/access-management/SKILL.md)** — 按目标层级授权，排查继承角色与财务指标缺失。
+- **[用户获取与会话流量获取](./skills/web/ga4/zh-CN/acquisition-scope/SKILL.md)** — 访客回访时更换渠道，按问题选择首次互动或会话维度。
+- **[归因模型与最终点击对比](./skills/web/ga4/zh-CN/attribution-models/SKILL.md)** — 对同一结果比较按比例分配的功劳与付费和自然渠道最终点击归因。
+- **[关键事件归因路径与接触点](./skills/web/ga4/zh-CN/attribution-paths/SKILL.md)** — 区分发起、辅助和完成关键事件路径的渠道。
+- **[报告归因与关键事件回溯期](./skills/web/ga4/zh-CN/attribution-settings/SKILL.md)** — 设定哪些接触点可获功劳，区分模型追溯与回溯期的生效时间。
+- **[加入与刷新受众群体时触发事件](./skills/web/ga4/zh-CN/audience-triggers/SKILL.md)** — 用户满足条件时生成事件，并控制已有成员是否再次触发。
+- **[受众群体成员资格与排除组](./skills/web/ga4/zh-CN/audiences/SKILL.md)** — 指定纳入范围、排除方式和成员资格有效期，持续更新受众群体。
+- **[BigQuery 每天导出与流式导出](./skills/web/ga4/zh-CN/bigquery-export/SKILL.md)** — 为原始事件选择数据集位置、导出数据流与交付频率。
+- **[计算指标与公式字段](./skills/web/ga4/zh-CN/calculated-metrics/SKILL.md)** — 用现有汇总指标构造可复用的比率并选择显示单位。
+- **[账号与媒体资源更改历史记录](./skills/web/ga4/zh-CN/change-history/SKILL.md)** — 定位设置更改者，对照修改前后的值。
+- **[自定义渠道组与 UTM 规则顺序](./skills/web/ga4/zh-CN/channel-groups/SKILL.md)** — 按首个命中规则归类带标记的广告系列，对比历史渠道归属。
+- **[同类群组计入与返回计算](./skills/web/ga4/zh-CN/cohort-exploration/SKILL.md)** — 按获取周比较标准、滚动和累计返回口径。
+- **[逐个数据流核对意见征求模式信号](./skills/web/ga4/zh-CN/consent-settings/SKILL.md)** — 定位分析存储、广告与个性化意见征求信号缺失的环节。
+- **[网页和屏幕报告中的内容组](./skills/web/ga4/zh-CN/content-groups/SKILL.md)** — 通过内置 content_group 参数按栏目汇总网址。
+- **[根据匹配条件创建事件](./skills/web/ga4/zh-CN/create-event/SKILL.md)** — 筛选特定网页浏览生成新事件，同时保留来源事件。
+- **[跨网域衡量与链接参数检查](./skills/web/ga4/zh-CN/cross-domain/SKILL.md)** — 让多个已部署代码的网域沿用访客和会话标识，定位链接参数丢失的位置。
+- **[事件、用户和商品级自定义维度](./skills/web/ga4/zh-CN/custom-dimensions/SKILL.md)** — 将已收集的参数和用户属性注册为可选的报告字段。
+- **[自定义数据分析与异常提醒](./skills/web/ga4/zh-CN/custom-insights/SKILL.md)** — 按固定阈值或异常变化触发提醒，通知媒体资源用户。
+- **[自定义指标与衡量单位](./skills/web/ga4/zh-CN/custom-metrics/SKILL.md)** — 按统一单位汇总数值型事件参数，并设置数据访问限制。
+- **[详细报告的维度、指标与图表](./skills/web/ga4/zh-CN/customize-report/SKILL.md)** — 调整默认维度、排序和图表，另存可复用的报告。
+- **[数据删除请求与取消期限](./skills/web/ga4/zh-CN/data-deletion/SKILL.md)** — 将删除限定到指定字段，在宽限期结束前预览影响。
+- **[抽样、最低数据量与数据质量](./skills/web/ga4/zh-CN/data-quality/SKILL.md)** — 查看质量提示，根据限制类型选择扩大或缩小日期范围。
+- **[延长探索所用的数据保留期](./skills/web/ga4/zh-CN/data-retention/SKILL.md)** — 将符合条件的事件保留期从 2 个月改为 14 个月，区分用户重置与事件到期。
+- **[网站与应用数据流及衡量 ID](./skills/web/ga4/zh-CN/data-streams/SKILL.md)** — 核对 Google 代码的网站目标，或通过 Firebase 注册移动应用。
+- **[调试视图时间轴与参数检查](./skills/web/ga4/zh-CN/debugview/SKILL.md)** — 锁定一台调试设备，检查事件、关键事件与当前用户属性。
+- **[开发者流量与调试排除](./skills/web/ga4/zh-CN/developer-traffic/SKILL.md)** — 保留调试视图的排错能力，同时从正式报告中排除调试流量。
+- **[电子商务购买与商品件数](./skills/web/ga4/zh-CN/ecommerce-purchases/SKILL.md)** — 区分商品浏览、加购、购买件数和交易笔数。
+- **[事件频次与网页或屏幕浏览量](./skills/web/ga4/zh-CN/engagement-events/SKILL.md)** — 区分重复活动与覆盖人数，按网页路径定位互动。
+- **[增强型衡量的开关与自动事件](./skills/web/ga4/zh-CN/enhanced-measurement/SKILL.md)** — 核对网站互动对应的事件，排查网页浏览量重复问题。
+- **[自由形式表格与标签设置](./skills/web/ga4/zh-CN/free-form/SKILL.md)** — 在变量中导入字段，为交叉表设置行列与局部过滤条件。
+- **[趋势漏斗、所用时间与后续操作](./skills/web/ga4/zh-CN/funnel-diagnostics/SKILL.md)** — 按日期定位流失，查看用户完成每一步后的操作。
+- **[漏斗入口与步骤顺序](./skills/web/ga4/zh-CN/funnel-steps/SKILL.md)** — 区分开放入口、相邻事件与限时推进。
+- **[Google Ads 关联与自动标记](./skills/web/ga4/zh-CN/google-ads/SKILL.md)** — 关联指定 Ads 客户账号，并在重定向时保留广告系列标识。
+- **[Google 信号与分区域收集](./skills/web/ga4/zh-CN/google-signals/SKILL.md)** — 按区域控制 Google 信号收集，排查受众特征数据缺失。
+- **[内部 IP 规则与永久性数据过滤](./skills/web/ga4/zh-CN/internal-traffic/SKILL.md)** — 先验证办公网络标记，再从媒体资源排除传入事件。
+- **[关键事件与统计方法](./skills/web/ga4/zh-CN/key-events/SKILL.md)** — 标记重要结果，并设定会话中重复触发时的统计方法。
+- **[着陆页与会话来源](./skills/web/ga4/zh-CN/landing-page/SKILL.md)** — 定位入口网址，按渠道评估进入后发生的关键事件。
+- **[修改事件名、参数与规则顺序](./skills/web/ga4/zh-CN/modify-event/SKILL.md)** — 直接修正传入事件，控制后续规则接收的值。
+- **[从起点正向探索与从终点反向回溯](./skills/web/ga4/zh-CN/path-exploration/SKILL.md)** — 展开后续操作，或从结果反查此前步骤。
+- **[预测性受众群体与模型资格](./skills/web/ga4/zh-CN/predictive-audiences/SKILL.md)** — 选择可用的预测模板，排查购买或流失预测不可用的原因。
+- **[实时概览与用户概况](./skills/web/ga4/zh-CN/realtime/SKILL.md)** — 检查传入流量，区分随机用户概况与指定调试设备。
+- **[比较项条件与保存复用](./skills/web/ga4/zh-CN/report-comparisons/SKILL.md)** — 组合多个维度值，并排比较不同数据子集。
+- **[日期范围与星期匹配比较](./skills/web/ga4/zh-CN/report-dates/SKILL.md)** — 选择连续时段或匹配星期，避免把周末效应误判为趋势。
+- **[报告库与集合发布](./skills/web/ga4/zh-CN/report-library/SKILL.md)** — 将已保存报告放入主题，恢复缺失的导航栏目。
+- **[混合、实测与基于设备的报告 ID](./skills/web/ga4/zh-CN/reporting-identity/SKILL.md)** — 比较身份识别方式，确认是否仍受最低数据量限制。
+- **[摘要卡与报告概况](./skills/web/ga4/zh-CN/reports-snapshot/SKILL.md)** — 先在详细报告中定义卡片，再放入媒体资源的报告首页。
+- **[留存率概览与回访同类群组](./skills/web/ga4/zh-CN/retention-overview/SKILL.md)** — 分别解读按天计算的留存曲线与回访用户互动度。
+- **[网站搜索参数与表单互动](./skills/web/ga4/zh-CN/search-and-forms/SKILL.md)** — 识别自定义查询键，区分开始填表、提交和成功受理。
+- **[关联 Search Console 并发布报告](./skills/web/ga4/zh-CN/search-console/SKILL.md)** — 将已验证网站与一个网站数据流配对，显示查询及着陆页报告。
+- **[细分重叠与独有交集](./skills/web/ga4/zh-CN/segment-overlap/SKILL.md)** — 解读维恩图，并将交集转为可复用的用户细分。
+- **[用户、会话与事件细分](./skills/web/ga4/zh-CN/segment-scopes/SKILL.md)** — 对同一条件选择不同范围，确定保留哪些相关互动。
+- **[序列细分与生成受众群体](./skills/web/ga4/zh-CN/sequence-audience/SKILL.md)** — 按时限规定步骤顺序，将用户规则用于持续更新的受众群体。
+- **[会话超时与感兴趣的会话计时器](./skills/web/ga4/zh-CN/session-timers/SKILL.md)** — 区分触发新会话的闲置间隔和判定互动的时间门槛。
+- **[报告链接、PDF、CSV 与 Google 表格](./skills/web/ga4/zh-CN/share-export/SKILL.md)** — 选择在线报告链接或静态副本，核对表格导出行数上限。
+- **[排除支付网关的多余引荐流量](./skills/web/ga4/zh-CN/unwanted-referrals/SKILL.md)** — 避免第三方支付跳转回来时覆盖广告系列来源。
+- **[用户生命周期、首次获取与百分位](./skills/web/ga4/zh-CN/user-lifetime/SKILL.md)** — 比较指定期间内活跃用户的生命周期价值分布。
+- **[自由形式图表与细分维度](./skills/web/ga4/zh-CN/visualizations/SKILL.md)** — 切换图表，重新分配细分维度、坐标轴指标与时间间隔。
+
 ### [GitHub Web](./skills/web/github-web/zh-CN/INDEX.md)
 
 - **[帐户 SSH 与 GPG 公钥](./skills/web/github-web/zh-CN/account-keys/SKILL.md)** — 区分身份验证与签名密钥，核对帐户登记的公钥。

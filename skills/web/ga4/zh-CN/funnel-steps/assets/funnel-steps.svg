@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 252" width="960" height="252" role="img" lang="zh-CN" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" text-anchor="middle">
+<title>漏斗入口与步骤顺序</title><desc>步骤 A → view_item → 封闭漏斗入口 · 步骤 B → add_to_cart → 开放时也可进入 · 步骤 C → purchase → 从 B 按序推进</desc>
+<rect x="0" y="0" width="960" height="252" rx="20" opacity="1" fill="#0A1322"/>
+<rect x="25" y="14" width="290" height="224" rx="14" opacity="1" fill="#15253A"/>
+<text x="170" y="54" font-size="22" font-weight="700" fill="#72C6FF">步骤 A</text>
+<g transform="translate(80 72)"><rect x="15.0" y="6" width="150" height="12" rx="3" opacity="1" fill="#72C6FF"/><rect x="37.0" y="23" width="106" height="12" rx="3" opacity="0.48" fill="#526883"/><rect x="57.5" y="40" width="65" height="12" rx="3" opacity="0.48" fill="#526883"/></g>
+<text x="170" y="169" font-size="21" font-weight="600" fill="#F7FAFF">view_item</text>
+<text x="170" y="207" font-size="20" font-weight="500" fill="#C3D2E7">封闭漏斗入口</text>
+<rect x="335" y="14" width="290" height="224" rx="14" opacity="1" fill="#15253A"/>
+<text x="480" y="54" font-size="22" font-weight="700" fill="#53DFBF">步骤 B</text>
+<g transform="translate(390 72)"><rect x="15.0" y="6" width="150" height="12" rx="3" opacity="0.48" fill="#526883"/><rect x="37.0" y="23" width="106" height="12" rx="3" opacity="1" fill="#53DFBF"/><rect x="57.5" y="40" width="65" height="12" rx="3" opacity="0.48" fill="#526883"/></g>
+<text x="480" y="169" font-size="21" font-weight="600" fill="#F7FAFF">add_to_cart</text>
+<text x="480" y="207" font-size="20" font-weight="500" fill="#C3D2E7">开放时也可进入</text>
+<circle cx="325" cy="102" r="16" opacity="1" fill="#0A1322"/><g transform="translate(325 102) scale(1 1)"><path d="M-7 0H7M1 -6L7 0 1 6" fill="none" stroke="#BCCFE6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<rect x="645" y="14" width="290" height="224" rx="14" opacity="1" fill="#15253A"/>
+<text x="790" y="54" font-size="22" font-weight="700" fill="#FFBB58">步骤 C</text>
+<g transform="translate(700 72)"><rect x="15.0" y="6" width="150" height="12" rx="3" opacity="0.48" fill="#526883"/><rect x="37.0" y="23" width="106" height="12" rx="3" opacity="0.48" fill="#526883"/><rect x="57.5" y="40" width="65" height="12" rx="3" opacity="1" fill="#FFBB58"/></g>
+<text x="790" y="169" font-size="21" font-weight="600" fill="#F7FAFF">purchase</text>
+<text x="790" y="207" font-size="20" font-weight="500" fill="#C3D2E7">从 B 按序推进</text>
+<circle cx="635" cy="102" r="16" opacity="1" fill="#0A1322"/><g transform="translate(635 102) scale(1 1)"><path d="M-7 0H7M1 -6L7 0 1 6" fill="none" stroke="#BCCFE6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+</svg>

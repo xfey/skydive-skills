@@ -1,0 +1,157 @@
+{
+  "id": "ga4",
+  "name": "Google Analytics 4",
+  "shortName": "GA4",
+  "category": "web",
+  "aliases": [
+    "GA4",
+    "Google Analytics",
+    "Analytics 4",
+    "Google Analytics 4 Web",
+    "Google Analytics（分析）",
+    "谷歌分析",
+    "谷歌分析 4"
+  ],
+  "description": {
+    "en": "Configure Google Analytics 4 measurement, analyze acquisition and engagement, explore journeys and manage attribution, privacy and integrations.",
+    "zh-CN": "配置 Google Analytics 4 衡量规则，解读流量获取与互动数据，探索用户路径，管理归因、隐私和产品关联。"
+  },
+  "website": "https://analytics.google.com/",
+  "os": [
+    "macos",
+    "windows",
+    "linux"
+  ],
+  "brandColor": "#E37400",
+  "sections": [
+    {
+      "id": "collection",
+      "title": {
+        "en": "Collection",
+        "zh-CN": "数据收集"
+      },
+      "skills": [
+        "data-streams",
+        "enhanced-measurement",
+        "search-and-forms",
+        "cross-domain",
+        "unwanted-referrals",
+        "internal-traffic",
+        "developer-traffic",
+        "session-timers"
+      ]
+    },
+    {
+      "id": "events",
+      "title": {
+        "en": "Events",
+        "zh-CN": "事件与字段"
+      },
+      "skills": [
+        "create-event",
+        "modify-event",
+        "key-events",
+        "custom-dimensions",
+        "custom-metrics",
+        "calculated-metrics",
+        "channel-groups"
+      ]
+    },
+    {
+      "id": "reports",
+      "title": {
+        "en": "Reports",
+        "zh-CN": "标准报告"
+      },
+      "skills": [
+        "realtime",
+        "acquisition-scope",
+        "engagement-events",
+        "landing-page",
+        "content-groups",
+        "ecommerce-purchases",
+        "retention-overview"
+      ]
+    },
+    {
+      "id": "customize",
+      "title": {
+        "en": "Report Tools",
+        "zh-CN": "报告工具"
+      },
+      "skills": [
+        "report-dates",
+        "report-comparisons",
+        "customize-report",
+        "reports-snapshot",
+        "report-library",
+        "share-export",
+        "custom-insights",
+        "data-quality"
+      ]
+    },
+    {
+      "id": "explore",
+      "title": {
+        "en": "Explore",
+        "zh-CN": "探索"
+      },
+      "skills": [
+        "free-form",
+        "visualizations",
+        "funnel-steps",
+        "funnel-diagnostics",
+        "path-exploration",
+        "cohort-exploration",
+        "user-lifetime",
+        "data-retention"
+      ]
+    },
+    {
+      "id": "segments",
+      "title": {
+        "en": "Segments & Audiences",
+        "zh-CN": "细分与受众"
+      },
+      "skills": [
+        "segment-scopes",
+        "sequence-audience",
+        "segment-overlap",
+        "audiences",
+        "audience-triggers",
+        "predictive-audiences"
+      ]
+    },
+    {
+      "id": "advertising",
+      "title": {
+        "en": "Ads & Links",
+        "zh-CN": "广告与关联"
+      },
+      "skills": [
+        "attribution-paths",
+        "attribution-models",
+        "attribution-settings",
+        "google-ads",
+        "search-console",
+        "bigquery-export"
+      ]
+    },
+    {
+      "id": "admin",
+      "title": {
+        "en": "Admin",
+        "zh-CN": "诊断与管理"
+      },
+      "skills": [
+        "debugview",
+        "google-signals",
+        "reporting-identity",
+        "consent-settings",
+        "data-deletion",
+        "access-management",
+        "change-history"
+      ]
+    }
+  ]
+}

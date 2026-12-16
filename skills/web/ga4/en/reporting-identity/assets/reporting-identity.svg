@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 252" width="960" height="252" role="img" lang="en" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" text-anchor="middle">
+<title>Blended, observed and device-based reporting</title><desc>Blended → User-ID → Device ID → Then modeling · Observed → User-ID → Device → No modeling · Device-based → Device ID only → Ignores User-ID</desc>
+<rect x="0" y="0" width="960" height="252" rx="20" opacity="1" fill="#0A1322"/>
+<rect x="25" y="14" width="290" height="224" rx="14" opacity="1" fill="#15253A"/>
+<text x="170" y="54" font-size="22" font-weight="700" fill="#72C6FF">Blended</text>
+<g transform="translate(80 72)"><path d="M35 30H145" fill="none" stroke="#436080" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="35" cy="30" r="19" opacity="1" fill="#72C6FF"/><text x="35" y="36" font-size="16" font-weight="700" fill="#102236">ID</text><circle cx="90" cy="30" r="19" opacity="1" fill="#72C6FF"/><text x="90" y="36" font-size="16" font-weight="700" fill="#102236">D</text><circle cx="145" cy="30" r="19" opacity="1" fill="#72C6FF"/><text x="145" y="36" font-size="16" font-weight="700" fill="#102236">M</text></g>
+<text x="170" y="169" font-size="21" font-weight="600" fill="#F7FAFF">User-ID → Device ID</text>
+<text x="170" y="207" font-size="20" font-weight="500" fill="#C3D2E7">Then modeling</text>
+<rect x="335" y="14" width="290" height="224" rx="14" opacity="1" fill="#15253A"/>
+<text x="480" y="54" font-size="22" font-weight="700" fill="#53DFBF">Observed</text>
+<g transform="translate(390 72)"><path d="M35 30H145" fill="none" stroke="#436080" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="35" cy="30" r="19" opacity="1" fill="#53DFBF"/><text x="35" y="36" font-size="16" font-weight="700" fill="#102236">ID</text><circle cx="90" cy="30" r="19" opacity="1" fill="#53DFBF"/><text x="90" y="36" font-size="16" font-weight="700" fill="#102236">D</text><circle cx="145" cy="30" r="19" opacity="1" fill="#26374D"/><text x="145" y="36" font-size="16" font-weight="700" fill="#8A9CB1">M</text></g>
+<text x="480" y="169" font-size="21" font-weight="600" fill="#F7FAFF">User-ID → Device</text>
+<text x="480" y="207" font-size="20" font-weight="500" fill="#C3D2E7">No modeling</text>
+<rect x="645" y="14" width="290" height="224" rx="14" opacity="1" fill="#15253A"/>
+<text x="790" y="54" font-size="22" font-weight="700" fill="#FFBB58">Device-based</text>
+<g transform="translate(700 72)"><path d="M35 30H145" fill="none" stroke="#436080" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="35" cy="30" r="19" opacity="1" fill="#26374D"/><text x="35" y="36" font-size="16" font-weight="700" fill="#8A9CB1">ID</text><circle cx="90" cy="30" r="19" opacity="1" fill="#FFBB58"/><text x="90" y="36" font-size="16" font-weight="700" fill="#102236">D</text><circle cx="145" cy="30" r="19" opacity="1" fill="#26374D"/><text x="145" y="36" font-size="16" font-weight="700" fill="#8A9CB1">M</text></g>
+<text x="790" y="169" font-size="21" font-weight="600" fill="#F7FAFF">Device ID only</text>
+<text x="790" y="207" font-size="20" font-weight="500" fill="#C3D2E7">Ignores User-ID</text>
+</svg>

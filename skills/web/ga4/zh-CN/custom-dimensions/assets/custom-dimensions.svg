@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 252" width="960" height="252" role="img" lang="zh-CN" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" text-anchor="middle">
+<title>事件、用户和商品级自定义维度</title><desc>事件 → form_id → 每次提交 · 用户 → member_tier → 用户属性 · 商品 → item_color → items 数组内</desc>
+<rect x="0" y="0" width="960" height="252" rx="20" opacity="1" fill="#0A1322"/>
+<rect x="25" y="14" width="290" height="224" rx="14" opacity="1" fill="#15253A"/>
+<text x="170" y="54" font-size="22" font-weight="700" fill="#72C6FF">事件</text>
+<g transform="translate(80 72)"><circle cx="30" cy="30" r="9" opacity="1" fill="#526883"/><circle cx="60" cy="30" r="9" opacity="1" fill="#526883"/><circle cx="90" cy="30" r="9" opacity="1" fill="#72C6FF"/><circle cx="120" cy="30" r="9" opacity="1" fill="#526883"/><circle cx="150" cy="30" r="9" opacity="1" fill="#526883"/></g>
+<text x="170" y="169" font-size="21" font-weight="600" fill="#F7FAFF">form_id</text>
+<text x="170" y="207" font-size="20" font-weight="500" fill="#C3D2E7">每次提交</text>
+<rect x="335" y="14" width="290" height="224" rx="14" opacity="1" fill="#15253A"/>
+<text x="480" y="54" font-size="22" font-weight="700" fill="#53DFBF">用户</text>
+<g transform="translate(390 72)"><circle cx="90" cy="15" r="12" opacity="1" fill="#53DFBF"/><path d="M65 48C65 24 115 24 115 48H65" fill="none" stroke="#53DFBF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="480" y="169" font-size="21" font-weight="600" fill="#F7FAFF">member_tier</text>
+<text x="480" y="207" font-size="20" font-weight="500" fill="#C3D2E7">用户属性</text>
+<rect x="645" y="14" width="290" height="224" rx="14" opacity="1" fill="#15253A"/>
+<text x="790" y="54" font-size="22" font-weight="700" fill="#FFBB58">商品</text>
+<g transform="translate(700 72)"><rect x="20" y="6" width="140" height="48" rx="8" opacity="0.2" fill="#FFBB58"/><rect x="28" y="15" width="27" height="30" rx="4" opacity="1" fill="#526883"/><rect x="60" y="15" width="27" height="30" rx="4" opacity="1" fill="#FFBB58"/><rect x="92" y="15" width="27" height="30" rx="4" opacity="1" fill="#526883"/><rect x="124" y="15" width="27" height="30" rx="4" opacity="1" fill="#526883"/></g>
+<text x="790" y="169" font-size="21" font-weight="600" fill="#F7FAFF">item_color</text>
+<text x="790" y="207" font-size="20" font-weight="500" fill="#C3D2E7">items 数组内</text>
+</svg>

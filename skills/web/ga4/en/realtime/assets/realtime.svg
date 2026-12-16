@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 252" width="960" height="252" role="img" lang="en" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" text-anchor="middle">
+<title>Realtime overview and user snapshots</title><desc>Last 5 min → Active users → Recent arrival · Last 30 min → Events by name → Rolling activity · User snapshot → One visitor → Device and events</desc>
+<rect x="0" y="0" width="960" height="252" rx="20" opacity="1" fill="#0A1322"/>
+<rect x="25" y="14" width="290" height="224" rx="14" opacity="1" fill="#15253A"/>
+<text x="170" y="54" font-size="22" font-weight="700" fill="#72C6FF">Last 5 min</text>
+<g transform="translate(80 72)"><path d="M10 52H170" fill="none" stroke="#526883" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 44L44 24 71 36 104 21 126 30 161 9" fill="none" stroke="#72C6FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="161" cy="9" r="9" opacity="0.22" fill="#72C6FF"/><circle cx="161" cy="9" r="4" opacity="1" fill="#72C6FF"/></g>
+<text x="170" y="169" font-size="21" font-weight="600" fill="#F7FAFF">Active users</text>
+<text x="170" y="207" font-size="20" font-weight="500" fill="#C3D2E7">Recent arrival</text>
+<rect x="335" y="14" width="290" height="224" rx="14" opacity="1" fill="#15253A"/>
+<text x="480" y="54" font-size="22" font-weight="700" fill="#53DFBF">Last 30 min</text>
+<g transform="translate(390 72)"><rect x="20" y="43" width="12" height="13" rx="3" opacity="1" fill="#526883"/><rect x="38" y="36" width="12" height="20" rx="3" opacity="1" fill="#526883"/><rect x="56" y="26" width="12" height="30" rx="3" opacity="1" fill="#526883"/><rect x="74" y="8" width="12" height="48" rx="3" opacity="1" fill="#53DFBF"/><rect x="92" y="31" width="12" height="25" rx="3" opacity="1" fill="#526883"/><rect x="110" y="38" width="12" height="18" rx="3" opacity="1" fill="#526883"/><rect x="128" y="47" width="12" height="9" rx="3" opacity="1" fill="#526883"/><rect x="146" y="50" width="12" height="6" rx="3" opacity="1" fill="#526883"/></g>
+<text x="480" y="169" font-size="21" font-weight="600" fill="#F7FAFF">Events by name</text>
+<text x="480" y="207" font-size="20" font-weight="500" fill="#C3D2E7">Rolling activity</text>
+<rect x="645" y="14" width="290" height="224" rx="14" opacity="1" fill="#15253A"/>
+<text x="790" y="54" font-size="22" font-weight="700" fill="#FFBB58">User snapshot</text>
+<g transform="translate(700 72)"><path d="M10 52H170" fill="none" stroke="#526883" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 37L42 33 74 41 101 22 126 34 161 9" fill="none" stroke="#FFBB58" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="161" cy="9" r="9" opacity="0.22" fill="#FFBB58"/><circle cx="161" cy="9" r="4" opacity="1" fill="#FFBB58"/></g>
+<text x="790" y="169" font-size="21" font-weight="600" fill="#F7FAFF">One visitor</text>
+<text x="790" y="207" font-size="20" font-weight="500" fill="#C3D2E7">Device and events</text>
+</svg>
