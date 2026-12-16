@@ -35,6 +35,8 @@ CATEGORIES: dict[str, dict[str, str]] = {
     "data": {"en": "Data & Analytics", "zh-CN": "数据分析与可视化"},
     "dev": {"en": "Developer GUI Tools", "zh-CN": "开发与调试工具"},
     "system": {"en": "OS & Utilities", "zh-CN": "系统与效率工具"},
+    "web": {"en": "Web & Cloud", "zh-CN": "网页与云服务"},
+    "games": {"en": "Games", "zh-CN": "游戏"},
 }
 
 LANG_LABELS: dict[str, str] = {

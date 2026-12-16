@@ -156,6 +156,8 @@ def main():
         "design": "矢量与 UI", "video": "视频剪辑", "3d": "3D 建模",
         "audio": "音频制作", "office": "办公演示", "productivity": "效率笔记", "data": "数据分析",
         "system": "系统工具",
+        "web": "网页云台",
+        "games": "游戏",
     }.items():
         if key in categories:
             categories[key]["zh-CN"] = label
