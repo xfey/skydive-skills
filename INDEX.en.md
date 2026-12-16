@@ -711,3 +711,60 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 - **[Picture transparency and gradient masks](./skills/office/powerpoint/en/transparency-mask/SKILL.md)** — Fade an entire bitmap, expose one color or simulate a directional fade against a solid background.
 - **[Video start modes, bookmarks and triggered playback](./skills/office/powerpoint/en/video-bookmarks/SKILL.md)** — Start a video from a shape or synchronize a slide effect to a point on the video timeline.
 - **[Summary, Section and Slide Zoom return behavior](./skills/office/powerpoint/en/zoom-navigation/SKILL.md)** — Build a navigable overview and choose where playback continues after each thumbnail jump.
+
+### [Microsoft Word](./skills/office/word/en/INDEX.md)
+
+- **[Accessibility Checker, heading order and alternative text](./skills/office/word/en/accessibility-checker/SKILL.md)** — Navigate reported issues and repair document structure, image descriptions and table header semantics.
+- **[AutoText, Quick Parts and reusable building blocks](./skills/office/word/en/autotext-building-blocks/SKILL.md)** — Capture formatted selections, choose the storage template and replace an existing reusable entry.
+- **[Bookmarks and live cross-references](./skills/office/word/en/bookmarks-cross-references/SKILL.md)** — Reference a named range, heading or caption and repair an expanded or deleted reference target.
+- **[Caption sequences and tables of figures](./skills/office/word/en/captions-figures/SKILL.md)** — Build separate figure and table sequences, include heading numbers and regenerate caption lists by label.
+- **[Citation sources and generated bibliographies](./skills/office/word/en/citations-bibliography/SKILL.md)** — Reuse source records, adjust page locators on individual citations and refresh a formatted bibliography.
+- **[Columns, balancing and manual column breaks](./skills/office/word/en/columns-breaks/SKILL.md)** — Confine columns to a text range, set unequal widths and control where text advances to the next column.
+- **[Modern comments, mentions and resolved threads](./skills/office/word/en/comment-threads/SKILL.md)** — Post anchored comments, notify collaborators and retrieve resolved discussions in list view.
+- **[Compare documents and combine reviewer copies](./skills/office/word/en/compare-combine/SKILL.md)** — Generate differences from two versions or consolidate existing revisions from multiple reviewers.
+- **[Developer controls, placeholders and list choices](./skills/office/word/en/content-controls/SKILL.md)** — Configure content control properties and distinguish modern Windows controls from Mac form fields.
+- **[Custom table of contents and style-level mapping](./skills/office/word/en/custom-toc/SKILL.md)** — Map source styles to TOC levels, format generated entries and choose the appropriate update scope.
+- **[Document Inspector and hidden revision data](./skills/office/word/en/document-inspector/SKILL.md)** — Identify hidden content and metadata, remove selected categories and distinguish removal from markup display.
+- **[Drawing canvas, connectors and Selection Pane order](./skills/office/word/en/drawing-selection/SKILL.md)** — Attach connector endpoints to shapes, select obscured objects and adjust stacking independently of grouping.
+- **[UnicodeMath and LaTeX equation conversion](./skills/office/word/en/equation-input/SKILL.md)** — Switch linear input modes, group fractions and matrices, and convert Word equations to editable two-dimensional notation.
+- **[Centered equations with right-aligned SEQ numbers](./skills/office/word/en/equation-numbering/SKILL.md)** — Align an equation independently of its number and keep the counter live for later cross-references.
+- **[Mail merge from Excel and recipient rules](./skills/office/word/en/excel-mail-merge/SKILL.md)** — Connect a worksheet, filter the recipient set, insert conditional text and produce individual merged records.
+- **[Field codes, updates, locking and unlinking](./skills/office/word/en/field-controls/SKILL.md)** — Create real field braces, inspect code and result views, and choose between pausing updates and converting to text.
+- **[Font embedding and editable character subsets](./skills/office/word/en/font-embedding/SKILL.md)** — Choose full fonts or used glyphs for a portable document and recognize licensing and substitution limits.
+- **[Format-only replacement and style migration](./skills/office/word/en/format-style-replace/SKILL.md)** — Replace a paragraph style without retyping text or apply character formatting only to wildcard matches.
+- **[Formatting marks, Reveal Formatting and Style Inspector](./skills/office/word/en/formatting-diagnostics/SKILL.md)** — Read nonprinting characters and distinguish style definitions from direct formatting on a selection.
+- **[Header and footer inheritance across sections](./skills/office/word/en/header-footer-links/SKILL.md)** — Control first, odd and even variants independently and detach just one section’s header or footer.
+- **[Mark Entry, XE fields and alphabetical indexes](./skills/office/word/en/index-entries/SKILL.md)** — Mark terms, subentries and ranges, then build a sorted index with consolidated page references.
+- **[Mailing label grids and Next Record rules](./skills/office/word/en/label-merge/SKILL.md)** — Populate a label grid from one cell design and advance exactly once between adjacent records.
+- **[Line number intervals, restarts and paragraph exclusions](./skills/office/word/en/line-numbering/SKILL.md)** — Set a line-count interval, restart per page or section and exclude selected paragraphs from numbering.
+- **[Linked text boxes and overflow direction](./skills/office/word/en/linked-text-boxes/SKILL.md)** — Route overflow through a chain of text boxes and break the chain without losing the source text.
+- **[MERGEFIELD number and date format switches](./skills/office/word/en/merge-field-switches/SKILL.md)** — Apply Word field switches to numeric and date values read from Excel and diagnose misplaced formatting.
+- **[Mirror margins, binding gutter and usable width](./skills/office/word/en/mirror-margins/SKILL.md)** — Calculate facing-page text width and reserve extra space along the binding edge.
+- **[Mixed portrait and landscape sections](./skills/office/word/en/mixed-orientation/SKILL.md)** — Rotate one page range while controlling header links and the page sequence on both boundaries.
+- **[Multilevel lists linked to heading styles](./skills/office/word/en/multilevel-headings/SKILL.md)** — Bind heading styles to one list definition and construct restartable compound numbers from level placeholders.
+- **[Nested IF fields and conditional page text](./skills/office/word/en/nested-if-fields/SKILL.md)** — Compare live field results and return different text for the final page of a continuous page sequence.
+- **[Footnote and endnote numbering and separators](./skills/office/word/en/note-separators/SKILL.md)** — Set note placement, restart numbering by section and edit normal and continuation separators in Draft view.
+- **[Outline levels and Navigation Pane moves](./skills/office/word/en/outline-navigation/SKILL.md)** — Reorder whole branches, expose selected heading depths and promote paragraphs without rewriting numbering.
+- **[Page number formats, restarts and section totals](./skills/office/word/en/page-number-formats/SKILL.md)** — Switch numeral formats between sections and choose a section or document page count for the denominator.
+- **[Paragraph pagination and widow control](./skills/office/word/en/paragraph-pagination/SKILL.md)** — Distinguish line, paragraph and adjacent-paragraph constraints when text flows across pages.
+- **[Paste Special, embedded Excel objects and links](./skills/office/word/en/paste-special-excel/SKILL.md)** — Choose a static Word table, an editable workbook copy or a range linked to a saved Excel file.
+- **[PDF export with heading bookmarks and structure tags](./skills/office/word/en/pdf-bookmarks/SKILL.md)** — Choose a PDF conversion route, export a heading outline and control whether revision markup appears.
+- **[Restrict Editing, exceptions and form protection](./skills/office/word/en/restrict-editing/SKILL.md)** — Restrict changes to selected ranges or form fields and distinguish Windows exceptions from Mac protection modes.
+- **[Section breaks, page parity and section formatting](./skills/office/word/en/section-breaks/SKILL.md)** — Select a section start by page position and preserve the intended layout when merging sections.
+- **[Line spacing, indents and document grid alignment](./skills/office/word/en/spacing-grid/SKILL.md)** — Resolve uneven line heights by separating paragraph spacing, line pitch and section grid constraints.
+- **[Special characters, clipboard content and matched text](./skills/office/word/en/special-replace/SKILL.md)** — Distinguish paragraph breaks, line breaks and inline graphics and reuse the entire match or Clipboard in a replacement.
+- **[Split windows and synchronized side-by-side scrolling](./skills/office/word/en/split-compare-windows/SKILL.md)** — Choose independent views of one document or scroll two document windows together on Windows.
+- **[Paragraph, character and linked styles](./skills/office/word/en/style-types/SKILL.md)** — Choose a style type by selection scope and control which changes propagate to dependent styles.
+- **[Running headers with the StyleRef field](./skills/office/word/en/styleref-headers/SKILL.md)** — Retrieve the first or last matching heading on a page and display its number separately from its text.
+- **[Table formulas, positional arguments and field updates](./skills/office/word/en/table-formulas/SKILL.md)** — Calculate with directional ranges or cell addresses and refresh formula fields after changing inputs.
+- **[Repeating table headers and row breaks](./skills/office/word/en/table-pagination/SKILL.md)** — Repeat leading rows across automatic page breaks and control whether a single row or a group can split.
+- **[Preferred width, AutoFit and column resizing](./skills/office/word/en/table-widths/SKILL.md)** — Choose a sizing policy, constrain the table width and resize adjacent columns with predictable effects.
+- **[Tab alignment, decimal stops and leaders](./skills/office/word/en/tabs-leaders/SKILL.md)** — Place exact paragraph stops and fill the gap to a right-aligned or decimal-aligned value.
+- **[Word templates, Normal.dotm and the style Organizer](./skills/office/word/en/template-organizer/SKILL.md)** — Separate document creation from template editing and copy named styles between files without replacing all defaults.
+- **[Text-to-table separators and multi-key sorting](./skills/office/word/en/text-table-conversion/SKILL.md)** — Convert delimited paragraphs into columns, sort intact rows by data type and recover delimited text.
+- **[Themes, style sets and paragraph spacing presets](./skills/office/word/en/themes-style-sets/SKILL.md)** — Coordinate theme fonts and colors with style definitions and document-wide spacing presets.
+- **[Three-line tables and selective borders](./skills/office/word/en/three-line-tables/SKILL.md)** — Apply heavier outer rules and a lighter header rule while retaining nonprinting cell guides.
+- **[Track Changes, markup views and locked tracking](./skills/office/word/en/track-changes/SKILL.md)** — Separate change recording from markup visibility and decide which revisions to keep or discard.
+- **[Watermark placement and section page borders](./skills/office/word/en/watermark-page-borders/SKILL.md)** — Isolate a header-anchored watermark and set border scope and offsets for a section.
+- **[Wildcard groups, repetition and replacement order](./skills/office/word/en/wildcard-groups/SKILL.md)** — Capture variable-length text with Word wildcards and rebuild each match from numbered groups.
+- **[Picture wrapping, edit points and object anchors](./skills/office/word/en/wrap-anchors/SKILL.md)** — Shape a text contour around a floating picture and separate its page position from its paragraph anchor.

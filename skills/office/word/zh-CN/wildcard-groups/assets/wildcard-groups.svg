@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="302" viewBox="0 0 960 302" lang="zh-CN" role="img" aria-labelledby="title desc" font-family="Arial, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<title id="title">替换为 \3/\2/\1 · 2026-12-08 → 08/12/2026</title>
+<desc id="desc">年 → 2026 · 月 → 12 · 日 → 08</desc>
+<rect x="0" y="0" width="960" height="302" rx="18" fill="#0f1929" stroke="none" stroke-width="1.5"/>
+<rect x="29" y="23" width="6" height="28" rx="3" fill="#77bfff" stroke="none" stroke-width="1.5"/>
+<text x="49" y="46" text-anchor="start" fill="#f2f7ff" font-size="25" font-weight="700">替换为 \3/\2/\1 · 2026-12-08 → 08/12/2026</text>
+<rect x="883" y="20" width="46" height="34" rx="7" fill="#2359ab" stroke="none" stroke-width="1.5"/>
+<text x="906" y="45" text-anchor="middle" fill="#f2f7ff" font-size="23" font-weight="700">W</text>
+<path d="M30 69h900" fill="none" stroke="#405675" stroke-width="1.5"/>
+<rect x="31" y="88" width="288" height="191" rx="12" fill="#192b42" stroke="none" stroke-width="1.5"/>
+<text x="175" y="119" text-anchor="middle" fill="#77bfff" font-size="21" font-weight="700">年</text>
+<text x="175" y="258" text-anchor="middle" fill="#f2f7ff" font-size="19" font-weight="500">2026</text>
+<g transform="translate(175 182)">
+<text x="0" y="-15" text-anchor="middle" fill="#f2f7ff" font-size="22" font-weight="500">([0-9]{4})</text>
+<path d="M-78 -3h156" fill="none" stroke="#77bfff" stroke-width="2"/>
+<text x="0" y="31" text-anchor="middle" fill="#77bfff" font-size="24" font-weight="700">\1</text>
+</g>
+<rect x="336" y="88" width="288" height="191" rx="12" fill="#192b42" stroke="none" stroke-width="1.5"/>
+<text x="480" y="119" text-anchor="middle" fill="#60e1c4" font-size="21" font-weight="700">月</text>
+<text x="480" y="258" text-anchor="middle" fill="#f2f7ff" font-size="19" font-weight="500">12</text>
+<g transform="translate(480 182)">
+<text x="0" y="-15" text-anchor="middle" fill="#f2f7ff" font-size="22" font-weight="500">([0-9]{1,2})</text>
+<path d="M-78 -3h156" fill="none" stroke="#60e1c4" stroke-width="2"/>
+<text x="0" y="31" text-anchor="middle" fill="#60e1c4" font-size="24" font-weight="700">\2</text>
+</g>
+<rect x="641" y="88" width="288" height="191" rx="12" fill="#192b42" stroke="none" stroke-width="1.5"/>
+<text x="785" y="119" text-anchor="middle" fill="#ffca80" font-size="21" font-weight="700">日</text>
+<text x="785" y="258" text-anchor="middle" fill="#f2f7ff" font-size="19" font-weight="500">08</text>
+<g transform="translate(785 182)">
+<text x="0" y="-15" text-anchor="middle" fill="#f2f7ff" font-size="22" font-weight="500">([0-9]{1,2})</text>
+<path d="M-78 -3h156" fill="none" stroke="#ffca80" stroke-width="2"/>
+<text x="0" y="31" text-anchor="middle" fill="#ffca80" font-size="24" font-weight="700">\3</text>
+</g>
+</svg>

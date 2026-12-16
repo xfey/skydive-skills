@@ -711,3 +711,60 @@
 - **[图片透明度与渐变蒙版](./skills/office/powerpoint/zh-CN/transparency-mask/SKILL.md)** — 整体淡化位图、将单色设为透明，或在纯色背景上模拟定向渐隐。
 - **[视频启动方式、书签与触发播放](./skills/office/powerpoint/zh-CN/video-bookmarks/SKILL.md)** — 通过形状启动视频，或让幻灯片动画与视频时间点同步。
 - **[摘要、节与幻灯片缩放定位的返回规则](./skills/office/powerpoint/zh-CN/zoom-navigation/SKILL.md)** — 创建可跳转的总览，指定从缩略图进入目标后如何继续放映。
+
+### [Microsoft Word](./skills/office/word/zh-CN/INDEX.md)
+
+- **[辅助功能检查器、标题顺序与替换文字](./skills/office/word/zh-CN/accessibility-checker/SKILL.md)** — 定位检查器报告的问题，修复标题结构、图片说明和表头语义。
+- **[自动图文集、文档部件与构建基块](./skills/office/word/zh-CN/autotext-building-blocks/SKILL.md)** — 保存带格式的选区，指定存储模板并更新已有的可复用条目。
+- **[书签与动态交叉引用](./skills/office/word/zh-CN/bookmarks-cross-references/SKILL.md)** — 引用命名范围、标题或题注，修复范围扩张或目标已丢失的引用。
+- **[题注序列与图表目录](./skills/office/word/zh-CN/captions-figures/SKILL.md)** — 分开维护图、表编号，引用章节号并按标签更新图表目录。
+- **[引文源管理与自动生成书目](./skills/office/word/zh-CN/citations-bibliography/SKILL.md)** — 重复使用文献源，单独设置引文页码，按所选样式更新书目。
+- **[分栏、栏高平衡与手动分栏符](./skills/office/word/zh-CN/columns-breaks/SKILL.md)** — 为局部文字分栏，分别设置栏宽并指定文字转入下一栏的位置。
+- **[新式批注、提及与已解决的讨论](./skills/office/word/zh-CN/comment-threads/SKILL.md)** — 给选区添加批注、通知协作者，并在列表视图找回已解决的讨论。
+- **[比较文档与合并审阅副本](./skills/office/word/zh-CN/compare-combine/SKILL.md)** — 从两个版本生成差异，或汇总多位审阅者已有的修订记录。
+- **[开发工具、内容控件与列表选项](./skills/office/word/zh-CN/content-controls/SKILL.md)** — 设置内容控件属性，区分 Windows 新式控件与 Mac 窗体域。
+- **[自定义目录与样式级别映射](./skills/office/word/zh-CN/custom-toc/SKILL.md)** — 把源样式映射到目录级别，设置生成条目的格式并选择更新范围。
+- **[文档检查器与隐藏的修订信息](./skills/office/word/zh-CN/document-inspector/SKILL.md)** — 定位隐藏内容和元数据，按类别删除，区分真正移除与隐藏标记。
+- **[绘图画布、连接符与选择窗格层次](./skills/office/word/zh-CN/drawing-selection/SKILL.md)** — 将连接符端点吸附到形状，选取被遮挡的对象，分别控制堆叠顺序与组合。
+- **[UnicodeMath 与 LaTeX 公式转换](./skills/office/word/zh-CN/equation-input/SKILL.md)** — 切换线性输入方式，组合分式与矩阵，把 Word 公式转换为可编辑的二维排版。
+- **[公式居中与 SEQ 编号右对齐](./skills/office/word/zh-CN/equation-numbering/SKILL.md)** — 让公式居中、编号靠右，保留可更新且可交叉引用的序号。
+- **[Excel 数据源邮件合并与收件人规则](./skills/office/word/zh-CN/excel-mail-merge/SKILL.md)** — 连接工作表，筛选收件人，用条件插入文字并生成逐条合并的结果。
+- **[域代码、更新、锁定与解除链接](./skills/office/word/zh-CN/field-controls/SKILL.md)** — 插入真正的域括号，切换代码和结果，区分暂停更新与转为静态文字。
+- **[嵌入字体与可编辑字符范围](./skills/office/word/zh-CN/font-embedding/SKILL.md)** — 在整套字体和已用字符之间选择，识别嵌入权限与字体替换限制。
+- **[只替换格式与批量迁移样式](./skills/office/word/zh-CN/format-style-replace/SKILL.md)** — 保留原文批量替换段落样式，或只为通配符命中的字符设置格式。
+- **[编辑标记、显示格式与样式检查器](./skills/office/word/zh-CN/formatting-diagnostics/SKILL.md)** — 识别非打印字符，区分样式定义和选区上的直接格式。
+- **[跨节页眉页脚与链接到前一节](./skills/office/word/zh-CN/header-footer-links/SKILL.md)** — 分别管理首页、奇数页和偶数页，单独断开某一节的页眉或页脚。
+- **[标记索引项、XE 域与索引编排](./skills/office/word/zh-CN/index-entries/SKILL.md)** — 标记术语、次索引项和页码范围，生成排序并合并重复页码的索引。
+- **[邮件合并标签网格与下一条记录规则](./skills/office/word/zh-CN/label-merge/SKILL.md)** — 从首格同步整页标签版式，用下一条记录规则逐格切换数据行。
+- **[行号间隔、重新编号与段落排除](./skills/office/word/zh-CN/line-numbering/SKILL.md)** — 设置行号显示间隔，按页或节重新计数，让指定段落不参与编号。
+- **[文本框链接与溢出方向](./skills/office/word/zh-CN/linked-text-boxes/SKILL.md)** — 按指定顺序让文字溢出到后续文本框，断开链接时保留源文字。
+- **[MERGEFIELD 数字与日期格式开关](./skills/office/word/zh-CN/merge-field-switches/SKILL.md)** — 用 Word 域开关控制 Excel 数值和日期的合并显示，定位格式失效的原因。
+- **[对称页边距、装订线与版心宽度](./skills/office/word/zh-CN/mirror-margins/SKILL.md)** — 计算对开页的版心宽度，在装订侧额外预留空间。
+- **[纵横混排与独立页眉页码](./skills/office/word/zh-CN/mixed-orientation/SKILL.md)** — 只让指定范围横排，同时控制前后两处分节的页眉链接和页码连续性。
+- **[多级列表与标题样式绑定](./skills/office/word/zh-CN/multilevel-headings/SKILL.md)** — 把各级标题样式绑定到同一个列表，用级别占位符组合编号并设置重新起算条件。
+- **[嵌套 IF 域与条件页码文字](./skills/office/word/zh-CN/nested-if-fields/SKILL.md)** — 比较动态域的结果，让连续编号文档的末页返回不同文字。
+- **[脚注尾注编号与分隔线](./skills/office/word/zh-CN/note-separators/SKILL.md)** — 选择注释位置，按节重新编号，并在草稿视图中编辑普通和延续分隔符。
+- **[大纲级别与导航窗格中的章节移动](./skills/office/word/zh-CN/outline-navigation/SKILL.md)** — 移动整组章节、按深度显示标题，调整大纲级别时让关联编号自行更新。
+- **[页码格式、重新编号与节内总页数](./skills/office/word/zh-CN/page-number-formats/SKILL.md)** — 按节切换数字格式和起始页码，选择本节或全文的页数作为分母。
+- **[段落换行和分页与孤行控制](./skills/office/word/zh-CN/paragraph-pagination/SKILL.md)** — 区分行、段落和相邻段落的分页约束，定位页末大块空白的原因。
+- **[选择性粘贴、嵌入 Excel 对象与链接](./skills/office/word/zh-CN/paste-special-excel/SKILL.md)** — 在静态 Word 表格、可编辑工作簿副本与链接到 Excel 文件的区域之间选择。
+- **[导出带标题书签与结构标记的 PDF](./skills/office/word/zh-CN/pdf-bookmarks/SKILL.md)** — 选择 PDF 转换方式，导出标题大纲并控制是否包含修订标记。
+- **[限制编辑、例外项与保护表单](./skills/office/word/zh-CN/restrict-editing/SKILL.md)** — 限定可修改的区域或表单域，区分 Windows 例外项与 Mac 文档保护模式。
+- **[分节符、奇偶页与节格式](./skills/office/word/zh-CN/section-breaks/SKILL.md)** — 按起始页位置选择分节符，合并节时保留所需页面设置。
+- **[行距、缩进与文档网格对齐](./skills/office/word/zh-CN/spacing-grid/SKILL.md)** — 区分段间距、行距与节网格的约束，排查行高不一致的问题。
+- **[特殊字符、剪贴板内容与查找的文字](./skills/office/word/zh-CN/special-replace/SKILL.md)** — 区分段落、手动换行与嵌入式图形，替换时复用匹配内容或剪贴板。
+- **[拆分窗口、并排查看与同步滚动](./skills/office/word/zh-CN/split-compare-windows/SKILL.md)** — 在同一文档中独立浏览两处内容，或在 Windows 同步滚动两个文档窗口。
+- **[段落样式、字符样式与链接样式](./skills/office/word/zh-CN/style-types/SKILL.md)** — 按选区范围选择样式类型，用样式基准控制格式如何传递给派生样式。
+- **[用 StyleRef 域生成动态页眉](./skills/office/word/zh-CN/styleref-headers/SKILL.md)** — 提取页面上第一个或最后一个匹配标题，分别显示标题编号和文字。
+- **[表格公式、位置参数与域更新](./skills/office/word/zh-CN/table-formulas/SKILL.md)** — 用方向参数或单元格地址计算，在输入变化后更新公式域。
+- **[重复标题行与表格跨页断行](./skills/office/word/zh-CN/table-pagination/SKILL.md)** — 在自动分页处重复表头，控制单行或一组表格行能否跨页。
+- **[首选宽度、自动调整与列宽联动](./skills/office/word/zh-CN/table-widths/SKILL.md)** — 选择列宽策略，限制表格总宽并控制拖动列线时相邻列的变化。
+- **[制表位对齐、小数点与前导符](./skills/office/word/zh-CN/tabs-leaders/SKILL.md)** — 精确定位段落制表位，用前导符填满到右对齐或小数点对齐位置的空白。
+- **[Word 模板、Normal.dotm 与样式管理器](./skills/office/word/zh-CN/template-organizer/SKILL.md)** — 区分基于模板新建文档与编辑模板，按名称在文件间复制样式。
+- **[文本与表格转换及多关键字排序](./skills/office/word/zh-CN/text-table-conversion/SKILL.md)** — 按分隔符将段落拆成表格列，按数据类型整行排序，再转换回分隔文本。
+- **[主题、样式集与段落间距预设](./skills/office/word/zh-CN/themes-style-sets/SKILL.md)** — 让主题字体、主题颜色与样式定义配合，统一调整文档的段落间距。
+- **[三线表与局部边框](./skills/office/word/zh-CN/three-line-tables/SKILL.md)** — 分别设置较粗的顶底线和较细的表头线，保留不打印的单元格辅助线。
+- **[修订、标记视图与锁定跟踪](./skills/office/word/zh-CN/track-changes/SKILL.md)** — 分清修订记录和标记显示的作用，决定保留或撤销哪些改动。
+- **[水印位置与分节页面边框](./skills/office/word/zh-CN/watermark-page-borders/SKILL.md)** — 单独设置锚定在页眉的水印，调整页面边框的应用范围与边距。
+- **[通配符分组、重复次数与替换顺序](./skills/office/word/zh-CN/wildcard-groups/SKILL.md)** — 用 Word 通配符捕获变长文字，按组号重新组合每个匹配项。
+- **[图片文字环绕、编辑顶点与对象锚点](./skills/office/word/zh-CN/wrap-anchors/SKILL.md)** — 沿浮动图片轮廓调整文字流向，区分页面位置和段落锚点。

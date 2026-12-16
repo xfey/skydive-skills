@@ -351,6 +351,48 @@
       "indexPath": "skills/office/powerpoint/INDEX.md"
     },
     {
+      "id": "word",
+      "name": "Microsoft Word",
+      "shortName": "Word",
+      "category": "office",
+      "aliases": [
+        "word",
+        "Word",
+        "Microsoft Word",
+        "MS Word",
+        "Word 365",
+        "Word for Mac",
+        "docx",
+        "doc",
+        "word processor",
+        "文字处理",
+        "文档排版",
+        "微软 Word",
+        "邮件合并"
+      ],
+      "description": {
+        "en": "Structure Word documents with styles and sections, automate references and mail merge, and review revisions for publication.",
+        "zh-CN": "用样式和分节组织 Word 文档，自动编排目录、题注和交叉引用，处理修订、邮件合并和出版输出。"
+      },
+      "website": "https://www.microsoft.com/microsoft-365/word",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "brandColor": "#185ABD",
+      "icon": "skills/office/word/icon.svg",
+      "languages": [
+        "en",
+        "zh-CN"
+      ],
+      "skillCounts": {
+        "en": 54,
+        "zh-CN": 54
+      },
+      "uniqueSkillCount": 54,
+      "indexPath": "skills/office/word/INDEX.md"
+    },
+    {
       "id": "after-effects",
       "name": "Adobe After Effects",
       "shortName": "After Effects",
@@ -37003,6 +37045,4500 @@
       "webUrl": "https://xfey.github.io/skydive-skills/skills/office/powerpoint/zh-CN/zoom-navigation/",
       "assets": [
         "skills/office/powerpoint/zh-CN/zoom-navigation/assets/zoom-navigation.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/en/accessibility-checker",
+      "slug": "accessibility-checker",
+      "name": "word-accessibility-checker",
+      "title": "Accessibility Checker, heading order and alternative text",
+      "description": "Navigate reported issues and repair document structure, image descriptions and table header semantics.",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Check Accessibility",
+        "Alt Text",
+        "Heading styles",
+        "Table headers"
+      ],
+      "sources": [
+        {
+          "title": "Make your Word documents accessible to people with disabilities | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/accessibility/word/make-your-word-documents-accessible-to-people-with-disabilities"
+        },
+        {
+          "title": "WebAIM: Microsoft Word - Creating Accessible Documents",
+          "url": "https://webaim.org/techniques/word/"
+        }
+      ],
+      "path": "skills/office/word/en/accessibility-checker/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/en/accessibility-checker/SKILL.md",
+      "webPath": "skills/office/word/en/accessibility-checker/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/en/accessibility-checker/",
+      "assets": [
+        "skills/office/word/en/accessibility-checker/assets/accessibility-checker.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/en/autotext-building-blocks",
+      "slug": "autotext-building-blocks",
+      "name": "word-autotext-building-blocks",
+      "title": "AutoText, Quick Parts and reusable building blocks",
+      "description": "Capture formatted selections, choose the storage template and replace an existing reusable entry.",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "AutoText",
+        "Quick Parts",
+        "Building Blocks Organizer",
+        "Template"
+      ],
+      "sources": [
+        {
+          "title": "Use Quick Parts and AutoText in Word and Outlook | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/use-quick-parts-and-autotext-in-word-and-outlook"
+        },
+        {
+          "title": "Keyboard shortcuts in Word | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word"
+        }
+      ],
+      "path": "skills/office/word/en/autotext-building-blocks/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/en/autotext-building-blocks/SKILL.md",
+      "webPath": "skills/office/word/en/autotext-building-blocks/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/en/autotext-building-blocks/",
+      "assets": [
+        "skills/office/word/en/autotext-building-blocks/assets/autotext-building-blocks.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/en/bookmarks-cross-references",
+      "slug": "bookmarks-cross-references",
+      "name": "word-bookmarks-cross-references",
+      "title": "Bookmarks and live cross-references",
+      "description": "Reference a named range, heading or caption and repair an expanded or deleted reference target.",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Bookmark",
+        "Cross-reference",
+        "REF",
+        "PAGEREF"
+      ],
+      "sources": [
+        {
+          "title": "Create a cross-reference | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/create-a-cross-reference"
+        },
+        {
+          "title": "Add or delete bookmarks in a Word document or classic Outlook message | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/add-or-delete-bookmarks-in-a-word-document-or-outlook-message"
+        },
+        {
+          "title": "Keyboard shortcuts in Word | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word"
+        }
+      ],
+      "path": "skills/office/word/en/bookmarks-cross-references/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/en/bookmarks-cross-references/SKILL.md",
+      "webPath": "skills/office/word/en/bookmarks-cross-references/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/en/bookmarks-cross-references/",
+      "assets": [
+        "skills/office/word/en/bookmarks-cross-references/assets/bookmarks-cross-references.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/en/captions-figures",
+      "slug": "captions-figures",
+      "name": "word-captions-figures",
+      "title": "Caption sequences and tables of figures",
+      "description": "Build separate figure and table sequences, include heading numbers and regenerate caption lists by label.",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Caption",
+        "SEQ",
+        "Table of Figures",
+        "Chapter number"
+      ],
+      "sources": [
+        {
+          "title": "Add, format, or delete captions in Word | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/add-format-or-delete-captions-in-word"
+        },
+        {
+          "title": "Insert a table of figures | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/insert-a-table-of-figures"
+        }
+      ],
+      "path": "skills/office/word/en/captions-figures/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/en/captions-figures/SKILL.md",
+      "webPath": "skills/office/word/en/captions-figures/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/en/captions-figures/",
+      "assets": [
+        "skills/office/word/en/captions-figures/assets/captions-figures.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/en/citations-bibliography",
+      "slug": "citations-bibliography",
+      "name": "word-citations-bibliography",
+      "title": "Citation sources and generated bibliographies",
+      "description": "Reuse source records, adjust page locators on individual citations and refresh a formatted bibliography.",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Citations",
+        "Manage Sources",
+        "Bibliography",
+        "Citation Style"
+      ],
+      "sources": [
+        {
+          "title": "Create a bibliography, citations, and references | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/training/create-a-bibliography-citations-and-references"
+        },
+        {
+          "title": "List of field codes in Word | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/list-of-field-codes-in-word"
+        }
+      ],
+      "path": "skills/office/word/en/citations-bibliography/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/en/citations-bibliography/SKILL.md",
+      "webPath": "skills/office/word/en/citations-bibliography/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/en/citations-bibliography/",
+      "assets": [
+        "skills/office/word/en/citations-bibliography/assets/citations-bibliography.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/en/columns-breaks",
+      "slug": "columns-breaks",
+      "name": "word-columns-breaks",
+      "title": "Columns, balancing and manual column breaks",
+      "description": "Confine columns to a text range, set unequal widths and control where text advances to the next column.",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Columns",
+        "Column Break",
+        "Continuous",
+        "Equal column width"
+      ],
+      "sources": [
+        {
+          "title": "Insert a column break | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/insert-a-column-break"
+        },
+        {
+          "title": "Insert a section break | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/insert-a-section-break"
+        },
+        {
+          "title": "Keyboard shortcuts in Word | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word"
+        }
+      ],
+      "path": "skills/office/word/en/columns-breaks/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/en/columns-breaks/SKILL.md",
+      "webPath": "skills/office/word/en/columns-breaks/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/en/columns-breaks/",
+      "assets": [
+        "skills/office/word/en/columns-breaks/assets/columns-breaks.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/en/comment-threads",
+      "slug": "comment-threads",
+      "name": "word-comment-threads",
+      "title": "Modern comments, mentions and resolved threads",
+      "description": "Post anchored comments, notify collaborators and retrieve resolved discussions in list view.",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "New Comment",
+        "Post",
+        "Resolve thread",
+        "List view"
+      ],
+      "sources": [
+        {
+          "title": "Using Modern comments in Word | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/using-modern-comments-in-word"
+        },
+        {
+          "title": "Keyboard shortcuts in Word | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word"
+        }
+      ],
+      "path": "skills/office/word/en/comment-threads/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/en/comment-threads/SKILL.md",
+      "webPath": "skills/office/word/en/comment-threads/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/en/comment-threads/",
+      "assets": [
+        "skills/office/word/en/comment-threads/assets/comment-threads.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/en/compare-combine",
+      "slug": "compare-combine",
+      "name": "word-compare-combine",
+      "title": "Compare documents and combine reviewer copies",
+      "description": "Generate differences from two versions or consolidate existing revisions from multiple reviewers.",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Compare",
+        "Combine",
+        "Legal blackline",
+        "Revisions"
+      ],
+      "sources": [
+        {
+          "title": "Compare document differences using the legal blackline option | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/compare-document-differences-using-the-legal-blackline-option"
+        },
+        {
+          "title": "Combine document revisions | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/combine-document-revisions"
+        }
+      ],
+      "path": "skills/office/word/en/compare-combine/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/en/compare-combine/SKILL.md",
+      "webPath": "skills/office/word/en/compare-combine/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/en/compare-combine/",
+      "assets": [
+        "skills/office/word/en/compare-combine/assets/compare-combine.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/en/content-controls",
+      "slug": "content-controls",
+      "name": "word-content-controls",
+      "title": "Developer controls, placeholders and list choices",
+      "description": "Configure content control properties and distinguish modern Windows controls from Mac form fields.",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Developer",
+        "Content Controls",
+        "Design Mode",
+        "Combo Box"
+      ],
+      "sources": [
+        {
+          "title": "Create a form in Word that users can complete or print | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/create-a-form-in-word-that-users-can-complete-or-print"
+        },
+        {
+          "title": "Save a Word document as a template | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/save-a-word-document-as-a-template"
+        }
+      ],
+      "path": "skills/office/word/en/content-controls/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/en/content-controls/SKILL.md",
+      "webPath": "skills/office/word/en/content-controls/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/en/content-controls/",
+      "assets": [
+        "skills/office/word/en/content-controls/assets/content-controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/en/custom-toc",
+      "slug": "custom-toc",
+      "name": "word-custom-toc",
+      "title": "Custom table of contents and style-level mapping",
+      "description": "Map source styles to TOC levels, format generated entries and choose the appropriate update scope.",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Custom Table of Contents",
+        "TOC",
+        "Show levels",
+        "Tab leader"
+      ],
+      "sources": [
+        {
+          "title": "Insert a table of contents | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/training/insert-a-table-of-contents"
+        },
+        {
+          "title": "Format or customize a table of contents in Word | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/format-or-customize-a-table-of-contents-in-word"
+        },
+        {
+          "title": "Complex Documents - Microsoft Word Intermediate User's Guide - Table of Contents - Table of Authorities - Cross-References",
+          "url": "https://www.addbalance.com/usersguide/complex_documents.htm"
+        }
+      ],
+      "path": "skills/office/word/en/custom-toc/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/en/custom-toc/SKILL.md",
+      "webPath": "skills/office/word/en/custom-toc/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/en/custom-toc/",
+      "assets": [
+        "skills/office/word/en/custom-toc/assets/custom-toc.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/en/document-inspector",
+      "slug": "document-inspector",
+      "name": "word-document-inspector",
+      "title": "Document Inspector and hidden revision data",
+      "description": "Identify hidden content and metadata, remove selected categories and distinguish removal from markup display.",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Document Inspector",
+        "Document Properties",
+        "Hidden Text",
+        "Remove All"
+      ],
+      "sources": [
+        {
+          "title": "Remove hidden data and personal information by inspecting documents, presentations, or workbooks | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/office/collab-files/remove-hidden-data-and-personal-information-by-inspecting-documents-presentations-or-workbooks"
+        },
+        {
+          "title": "Track changes in Word | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/training/track-changes-in-word"
+        }
+      ],
+      "path": "skills/office/word/en/document-inspector/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/en/document-inspector/SKILL.md",
+      "webPath": "skills/office/word/en/document-inspector/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/en/document-inspector/",
+      "assets": [
+        "skills/office/word/en/document-inspector/assets/document-inspector.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/en/drawing-selection",
+      "slug": "drawing-selection",
+      "name": "word-drawing-selection",
+      "title": "Drawing canvas, connectors and Selection Pane order",
+      "description": "Attach connector endpoints to shapes, select obscured objects and adjust stacking independently of grouping.",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Drawing Canvas",
+        "Connectors",
+        "Selection Pane",
+        "Group"
+      ],
+      "sources": [
+        {
+          "title": "Add a drawing to a document | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/add-a-drawing-to-a-document"
+        },
+        {
+          "title": "Select a shape or other object in Word | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/select-a-shape-or-other-object-in-word"
+        },
+        {
+          "title": "Wrap text and move pictures in Word | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/wrap-text-and-move-pictures-in-word"
+        }
+      ],
+      "path": "skills/office/word/en/drawing-selection/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/en/drawing-selection/SKILL.md",
+      "webPath": "skills/office/word/en/drawing-selection/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/en/drawing-selection/",
+      "assets": [
+        "skills/office/word/en/drawing-selection/assets/drawing-selection.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/en/equation-input",
+      "slug": "equation-input",
+      "name": "word-equation-input",
+      "title": "UnicodeMath and LaTeX equation conversion",
+      "description": "Switch linear input modes, group fractions and matrices, and convert Word equations to editable two-dimensional notation.",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Equation",
+        "UnicodeMath",
+        "LaTeX",
+        "Professional"
+      ],
+      "sources": [
+        {
+          "title": "Linear format equations using UnicodeMath and LaTeX in Word | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/linear-format-equations-using-unicodemath-and-latex-in-word"
+        },
+        {
+          "title": "Keyboard shortcuts in Word | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word"
+        }
+      ],
+      "path": "skills/office/word/en/equation-input/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/en/equation-input/SKILL.md",
+      "webPath": "skills/office/word/en/equation-input/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/en/equation-input/",
+      "assets": [
+        "skills/office/word/en/equation-input/assets/equation-input.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/en/equation-numbering",
+      "slug": "equation-numbering",
+      "name": "word-equation-numbering",
+      "title": "Centered equations with right-aligned SEQ numbers",
+      "description": "Align an equation independently of its number and keep the counter live for later cross-references.",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Equation numbering",
+        "SEQ",
+        "Center tab",
+        "Right tab"
+      ],
+      "sources": [
+        {
+          "title": "Linear format equations using UnicodeMath and LaTeX in Word | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/linear-format-equations-using-unicodemath-and-latex-in-word"
+        },
+        {
+          "title": "Insert or add tab stops in Word | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/insert-or-add-tab-stops"
+        },
+        {
+          "title": "Field codes: Seq (Sequence) field | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/field-codes-seq-sequence-field"
+        }
+      ],
+      "path": "skills/office/word/en/equation-numbering/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/en/equation-numbering/SKILL.md",
+      "webPath": "skills/office/word/en/equation-numbering/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/en/equation-numbering/",
+      "assets": [
+        "skills/office/word/en/equation-numbering/assets/equation-numbering.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/en/excel-mail-merge",
+      "slug": "excel-mail-merge",
+      "name": "word-excel-mail-merge",
+      "title": "Mail merge from Excel and recipient rules",
+      "description": "Connect a worksheet, filter the recipient set, insert conditional text and produce individual merged records.",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Mail Merge",
+        "Select Recipients",
+        "If Then Else",
+        "Finish and Merge"
+      ],
+      "sources": [
+        {
+          "title": "Mail merge using an Excel spreadsheet in Word | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/mail-merge-using-an-excel-spreadsheet"
+        },
+        {
+          "title": "Use mail merge for bulk email, letters, labels, and envelopes in Word | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/use-mail-merge-for-bulk-email-letters-labels-and-envelopes"
+        },
+        {
+          "title": "Set the rules for a mail merge | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/set-the-rules-for-a-mail-merge"
+        }
+      ],
+      "path": "skills/office/word/en/excel-mail-merge/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/en/excel-mail-merge/SKILL.md",
+      "webPath": "skills/office/word/en/excel-mail-merge/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/en/excel-mail-merge/",
+      "assets": [
+        "skills/office/word/en/excel-mail-merge/assets/excel-mail-merge.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/en/field-controls",
+      "slug": "field-controls",
+      "name": "word-field-controls",
+      "title": "Field codes, updates, locking and unlinking",
+      "description": "Create real field braces, inspect code and result views, and choose between pausing updates and converting to text.",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Field codes",
+        "Update Field",
+        "Lock field",
+        "Unlink field"
+      ],
+      "sources": [
+        {
+          "title": "Insert, edit, and view fields in Word | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/insert-edit-and-view-fields-in-word"
+        },
+        {
+          "title": "Keyboard shortcuts in Word | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word"
+        },
+        {
+          "title": "Update fields | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/update-fields"
+        }
+      ],
+      "path": "skills/office/word/en/field-controls/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/en/field-controls/SKILL.md",
+      "webPath": "skills/office/word/en/field-controls/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/en/field-controls/",
+      "assets": [
+        "skills/office/word/en/field-controls/assets/field-controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/en/font-embedding",
+      "slug": "font-embedding",
+      "name": "word-font-embedding",
+      "title": "Font embedding and editable character subsets",
+      "description": "Choose full fonts or used glyphs for a portable document and recognize licensing and substitution limits.",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Embed fonts",
+        "Font subset",
+        "OpenType",
+        "TrueType"
+      ],
+      "sources": [
+        {
+          "title": "Benefits of embedding custom fonts | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/office/fonts/benefits-of-embedding-custom-fonts"
+        },
+        {
+          "title": "Save or convert to PDF or XPS in Office Desktop apps | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/office/collab-files/save-or-convert-to-pdf-or-xps-in-office-desktop-apps"
+        }
+      ],
+      "path": "skills/office/word/en/font-embedding/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/en/font-embedding/SKILL.md",
+      "webPath": "skills/office/word/en/font-embedding/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/en/font-embedding/",
+      "assets": [
+        "skills/office/word/en/font-embedding/assets/font-embedding.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/en/format-style-replace",
+      "slug": "format-style-replace",
+      "name": "word-format-style-replace",
+      "title": "Format-only replacement and style migration",
+      "description": "Replace a paragraph style without retyping text or apply character formatting only to wildcard matches.",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Replace",
+        "Format",
+        "Style",
+        "No Formatting"
+      ],
+      "sources": [
+        {
+          "title": "Find and replace text in Word | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/training/find-and-replace-text-in-word"
+        },
+        {
+          "title": "Customize or create new styles in Word | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/customize-or-create-new-styles"
+        }
+      ],
+      "path": "skills/office/word/en/format-style-replace/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/en/format-style-replace/SKILL.md",
+      "webPath": "skills/office/word/en/format-style-replace/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/en/format-style-replace/",
+      "assets": [
+        "skills/office/word/en/format-style-replace/assets/format-style-replace.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/en/formatting-diagnostics",
+      "slug": "formatting-diagnostics",
+      "name": "word-formatting-diagnostics",
+      "title": "Formatting marks, Reveal Formatting and Style Inspector",
+      "description": "Read nonprinting characters and distinguish style definitions from direct formatting on a selection.",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Show/Hide",
+        "Reveal Formatting",
+        "Style Inspector",
+        "Direct formatting"
+      ],
+      "sources": [
+        {
+          "title": "Show or hide tab marks in Word | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/show-or-hide-tab-marks-in-word"
+        },
+        {
+          "title": "Keyboard shortcuts in Word | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word"
+        },
+        {
+          "title": "Understanding Styles in Microsoft Word - A Tutorial in the Intermediate Users Guide to Microsoft Word",
+          "url": "https://www.addbalance.com/usersguide/styles.htm"
+        }
+      ],
+      "path": "skills/office/word/en/formatting-diagnostics/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/en/formatting-diagnostics/SKILL.md",
+      "webPath": "skills/office/word/en/formatting-diagnostics/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/en/formatting-diagnostics/",
+      "assets": [
+        "skills/office/word/en/formatting-diagnostics/assets/formatting-diagnostics.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/en/header-footer-links",
+      "slug": "header-footer-links",
+      "name": "word-header-footer-links",
+      "title": "Header and footer inheritance across sections",
+      "description": "Control first, odd and even variants independently and detach just one section’s header or footer.",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Link to Previous",
+        "Different First Page",
+        "Odd and Even",
+        "Same as Previous"
+      ],
+      "sources": [
+        {
+          "title": "Link to previous | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/link-to-previous"
+        },
+        {
+          "title": "Configure headers and footers for different sections of a Word document | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/configure-headers-and-footers-for-different-sections-of-a-word-document"
+        },
+        {
+          "title": "How can I get a different header/footer on the second page?",
+          "url": "https://www.addbalance.com/word/headersfooters.htm"
+        }
+      ],
+      "path": "skills/office/word/en/header-footer-links/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/en/header-footer-links/SKILL.md",
+      "webPath": "skills/office/word/en/header-footer-links/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/en/header-footer-links/",
+      "assets": [
+        "skills/office/word/en/header-footer-links/assets/header-footer-links.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/en/index-entries",
+      "slug": "index-entries",
+      "name": "word-index-entries",
+      "title": "Mark Entry, XE fields and alphabetical indexes",
+      "description": "Mark terms, subentries and ranges, then build a sorted index with consolidated page references.",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Mark Entry",
+        "XE",
+        "INDEX",
+        "Subentry"
+      ],
+      "sources": [
+        {
+          "title": "Create and update an index in Word | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/create-and-update-an-index"
+        },
+        {
+          "title": "List of field codes in Word | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/list-of-field-codes-in-word"
+        }
+      ],
+      "path": "skills/office/word/en/index-entries/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/en/index-entries/SKILL.md",
+      "webPath": "skills/office/word/en/index-entries/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/en/index-entries/",
+      "assets": [
+        "skills/office/word/en/index-entries/assets/index-entries.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/en/label-merge",
+      "slug": "label-merge",
+      "name": "word-label-merge",
+      "title": "Mailing label grids and Next Record rules",
+      "description": "Populate a label grid from one cell design and advance exactly once between adjacent records.",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Labels",
+        "Update Labels",
+        "Next Record",
+        "Mail Merge"
+      ],
+      "sources": [
+        {
+          "title": "Print labels for your mailing list | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/training/print-labels-for-your-mailing-list"
+        },
+        {
+          "title": "Set the rules for a mail merge | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/set-the-rules-for-a-mail-merge"
+        }
+      ],
+      "path": "skills/office/word/en/label-merge/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/en/label-merge/SKILL.md",
+      "webPath": "skills/office/word/en/label-merge/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/en/label-merge/",
+      "assets": [
+        "skills/office/word/en/label-merge/assets/label-merge.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/en/line-numbering",
+      "slug": "line-numbering",
+      "name": "word-line-numbering",
+      "title": "Line number intervals, restarts and paragraph exclusions",
+      "description": "Set a line-count interval, restart per page or section and exclude selected paragraphs from numbering.",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Line Numbers",
+        "Count by",
+        "Restart Each Section",
+        "Suppress line numbers"
+      ],
+      "sources": [
+        {
+          "title": "Add or remove line numbers | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/add-or-remove-line-numbers"
+        },
+        {
+          "title": "Insert a section break | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/insert-a-section-break"
+        }
+      ],
+      "path": "skills/office/word/en/line-numbering/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/en/line-numbering/SKILL.md",
+      "webPath": "skills/office/word/en/line-numbering/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/en/line-numbering/",
+      "assets": [
+        "skills/office/word/en/line-numbering/assets/line-numbering.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/en/linked-text-boxes",
+      "slug": "linked-text-boxes",
+      "name": "word-linked-text-boxes",
+      "title": "Linked text boxes and overflow direction",
+      "description": "Route overflow through a chain of text boxes and break the chain without losing the source text.",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Create Link",
+        "Break Link",
+        "Text Box",
+        "Overflow"
+      ],
+      "sources": [
+        {
+          "title": "Add, copy, or remove a text box in Word | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/add-copy-or-remove-a-text-box-in-word"
+        },
+        {
+          "title": "Select a shape or other object in Word | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/select-a-shape-or-other-object-in-word"
+        }
+      ],
+      "path": "skills/office/word/en/linked-text-boxes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/en/linked-text-boxes/SKILL.md",
+      "webPath": "skills/office/word/en/linked-text-boxes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/en/linked-text-boxes/",
+      "assets": [
+        "skills/office/word/en/linked-text-boxes/assets/linked-text-boxes.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/en/merge-field-switches",
+      "slug": "merge-field-switches",
+      "name": "word-merge-field-switches",
+      "title": "MERGEFIELD number and date format switches",
+      "description": "Apply Word field switches to numeric and date values read from Excel and diagnose misplaced formatting.",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "MERGEFIELD",
+        "Numeric picture",
+        "Date switch",
+        "Mail Merge"
+      ],
+      "sources": [
+        {
+          "title": "Format field results | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/format-field-results"
+        },
+        {
+          "title": "Field codes: MergeField field | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/field-codes-mergefield-field"
+        },
+        {
+          "title": "Mail merge using an Excel spreadsheet in Word | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/mail-merge-using-an-excel-spreadsheet"
+        }
+      ],
+      "path": "skills/office/word/en/merge-field-switches/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/en/merge-field-switches/SKILL.md",
+      "webPath": "skills/office/word/en/merge-field-switches/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/en/merge-field-switches/",
+      "assets": [
+        "skills/office/word/en/merge-field-switches/assets/merge-field-switches.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/en/mirror-margins",
+      "slug": "mirror-margins",
+      "name": "word-mirror-margins",
+      "title": "Mirror margins, binding gutter and usable width",
+      "description": "Calculate facing-page text width and reserve extra space along the binding edge.",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Mirror margins",
+        "Gutter",
+        "Inside",
+        "Outside"
+      ],
+      "sources": [
+        {
+          "title": "Set mirror margins for facing pages | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/set-mirror-margins-for-facing-pages"
+        },
+        {
+          "title": "Use section breaks to change the layout or formatting in one section of your Word document | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/use-section-breaks-to-change-the-layout-or-formatting-in-one-section-of-your-word-document"
+        }
+      ],
+      "path": "skills/office/word/en/mirror-margins/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/en/mirror-margins/SKILL.md",
+      "webPath": "skills/office/word/en/mirror-margins/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/en/mirror-margins/",
+      "assets": [
+        "skills/office/word/en/mirror-margins/assets/mirror-margins.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/en/mixed-orientation",
+      "slug": "mixed-orientation",
+      "name": "word-mixed-orientation",
+      "title": "Mixed portrait and landscape sections",
+      "description": "Rotate one page range while controlling header links and the page sequence on both boundaries.",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Orientation",
+        "Landscape",
+        "This section",
+        "Page Setup"
+      ],
+      "sources": [
+        {
+          "title": "Change page orientation to landscape or portrait | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/change-page-orientation-to-landscape-or-portrait"
+        },
+        {
+          "title": "Use section breaks to change the layout or formatting in one section of your Word document | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/use-section-breaks-to-change-the-layout-or-formatting-in-one-section-of-your-word-document"
+        },
+        {
+          "title": "Link to previous | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/link-to-previous"
+        }
+      ],
+      "path": "skills/office/word/en/mixed-orientation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/en/mixed-orientation/SKILL.md",
+      "webPath": "skills/office/word/en/mixed-orientation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/en/mixed-orientation/",
+      "assets": [
+        "skills/office/word/en/mixed-orientation/assets/mixed-orientation.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/en/multilevel-headings",
+      "slug": "multilevel-headings",
+      "name": "word-multilevel-headings",
+      "title": "Multilevel lists linked to heading styles",
+      "description": "Bind heading styles to one list definition and construct restartable compound numbers from level placeholders.",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Multilevel List",
+        "Link level to style",
+        "Restart list",
+        "Outline numbering"
+      ],
+      "sources": [
+        {
+          "title": "Number your headings | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/number-your-headings"
+        },
+        {
+          "title": "How to create numbered headings or outline numbering in Word 2007 and Word 2010 | ShaunaKelly.com",
+          "url": "https://shaunakelly.com/word/numbering/numbering20072010.html"
+        },
+        {
+          "title": "Define new bullets, numbers, and multilevel lists | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/define-new-bullets-numbers-and-multilevel-lists"
+        }
+      ],
+      "path": "skills/office/word/en/multilevel-headings/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/en/multilevel-headings/SKILL.md",
+      "webPath": "skills/office/word/en/multilevel-headings/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/en/multilevel-headings/",
+      "assets": [
+        "skills/office/word/en/multilevel-headings/assets/multilevel-headings.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/en/nested-if-fields",
+      "slug": "nested-if-fields",
+      "name": "word-nested-if-fields",
+      "title": "Nested IF fields and conditional page text",
+      "description": "Compare live field results and return different text for the final page of a continuous page sequence.",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "IF field",
+        "PAGE",
+        "NUMPAGES",
+        "Nested fields"
+      ],
+      "sources": [
+        {
+          "title": "Field codes: IF field | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/field-codes-if-field"
+        },
+        {
+          "title": "Insert, edit, and view fields in Word | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/insert-edit-and-view-fields-in-word"
+        },
+        {
+          "title": "Using Fields in Microsoft Word - a Tutorial in the Intermediate Users' Guide to Microsoft Word",
+          "url": "https://www.addbalance.com/usersguide/fields.htm"
+        }
+      ],
+      "path": "skills/office/word/en/nested-if-fields/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/en/nested-if-fields/SKILL.md",
+      "webPath": "skills/office/word/en/nested-if-fields/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/en/nested-if-fields/",
+      "assets": [
+        "skills/office/word/en/nested-if-fields/assets/nested-if-fields.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/en/note-separators",
+      "slug": "note-separators",
+      "name": "word-note-separators",
+      "title": "Footnote and endnote numbering and separators",
+      "description": "Set note placement, restart numbering by section and edit normal and continuation separators in Draft view.",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Footnotes",
+        "Endnotes",
+        "Show Notes",
+        "Footnote Separator"
+      ],
+      "sources": [
+        {
+          "title": "Delete a footnote, endnote, or separator | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/delete-a-footnote-endnote-or-separator"
+        },
+        {
+          "title": "Keyboard shortcuts in Word | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word"
+        }
+      ],
+      "path": "skills/office/word/en/note-separators/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/en/note-separators/SKILL.md",
+      "webPath": "skills/office/word/en/note-separators/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/en/note-separators/",
+      "assets": [
+        "skills/office/word/en/note-separators/assets/note-separators.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/en/outline-navigation",
+      "slug": "outline-navigation",
+      "name": "word-outline-navigation",
+      "title": "Outline levels and Navigation Pane moves",
+      "description": "Reorder whole branches, expose selected heading depths and promote paragraphs without rewriting numbering.",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Outline View",
+        "Navigation Pane",
+        "Promote",
+        "Show Level"
+      ],
+      "sources": [
+        {
+          "title": "Use the Navigation pane in Word | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/use-the-navigation-pane-in-word"
+        },
+        {
+          "title": "Keyboard shortcuts in Word | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word"
+        }
+      ],
+      "path": "skills/office/word/en/outline-navigation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/en/outline-navigation/SKILL.md",
+      "webPath": "skills/office/word/en/outline-navigation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/en/outline-navigation/",
+      "assets": [
+        "skills/office/word/en/outline-navigation/assets/outline-navigation.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/en/page-number-formats",
+      "slug": "page-number-formats",
+      "name": "word-page-number-formats",
+      "title": "Page number formats, restarts and section totals",
+      "description": "Switch numeral formats between sections and choose a section or document page count for the denominator.",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Format Page Numbers",
+        "PAGE",
+        "SECTIONPAGES",
+        "NUMPAGES"
+      ],
+      "sources": [
+        {
+          "title": "Start page numbering later in your document | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/start-page-numbering-later-in-your-document"
+        },
+        {
+          "title": "Add different page numbers or number formats to different sections in Word for Mac | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/add-different-page-numbers-or-number-formats-to-different-sections-in-word-for-mac"
+        },
+        {
+          "title": "How can I get a different header/footer on the second page?",
+          "url": "https://www.addbalance.com/word/headersfooters.htm"
+        }
+      ],
+      "path": "skills/office/word/en/page-number-formats/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/en/page-number-formats/SKILL.md",
+      "webPath": "skills/office/word/en/page-number-formats/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/en/page-number-formats/",
+      "assets": [
+        "skills/office/word/en/page-number-formats/assets/page-number-formats.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/en/paragraph-pagination",
+      "slug": "paragraph-pagination",
+      "name": "word-paragraph-pagination",
+      "title": "Paragraph pagination and widow control",
+      "description": "Distinguish line, paragraph and adjacent-paragraph constraints when text flows across pages.",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Keep with next",
+        "Keep lines together",
+        "Widow/Orphan control",
+        "Page break before"
+      ],
+      "sources": [
+        {
+          "title": "Use Line and Page Breaks settings in Word | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/line-and-page-breaks"
+        },
+        {
+          "title": "Keyboard shortcuts in Word | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word"
+        },
+        {
+          "title": "Adjust indents and spacing | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/adjust-indents-and-spacing"
+        }
+      ],
+      "path": "skills/office/word/en/paragraph-pagination/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/en/paragraph-pagination/SKILL.md",
+      "webPath": "skills/office/word/en/paragraph-pagination/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/en/paragraph-pagination/",
+      "assets": [
+        "skills/office/word/en/paragraph-pagination/assets/paragraph-pagination.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/en/paste-special-excel",
+      "slug": "paste-special-excel",
+      "name": "word-paste-special-excel",
+      "title": "Paste Special, embedded Excel objects and links",
+      "description": "Choose a static Word table, an editable workbook copy or a range linked to a saved Excel file.",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Paste Special",
+        "Paste Link",
+        "Excel Worksheet Object",
+        "Embed"
+      ],
+      "sources": [
+        {
+          "title": "Paste Special | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/paste-special"
+        },
+        {
+          "title": "Insert an object in Word or Outlook | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/insert-an-object-in-word-or-outlook"
+        }
+      ],
+      "path": "skills/office/word/en/paste-special-excel/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/en/paste-special-excel/SKILL.md",
+      "webPath": "skills/office/word/en/paste-special-excel/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/en/paste-special-excel/",
+      "assets": [
+        "skills/office/word/en/paste-special-excel/assets/paste-special-excel.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/en/pdf-bookmarks",
+      "slug": "pdf-bookmarks",
+      "name": "word-pdf-bookmarks",
+      "title": "PDF export with heading bookmarks and structure tags",
+      "description": "Choose a PDF conversion route, export a heading outline and control whether revision markup appears.",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "PDF",
+        "Create bookmarks using",
+        "Headings",
+        "Document structure tags"
+      ],
+      "sources": [
+        {
+          "title": "Save or convert to PDF or XPS in Office Desktop apps | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/office/collab-files/save-or-convert-to-pdf-or-xps-in-office-desktop-apps"
+        },
+        {
+          "title": "WebAIM: PDF Accessibility - Converting Documents to PDF",
+          "url": "https://webaim.org/techniques/acrobat/converting"
+        }
+      ],
+      "path": "skills/office/word/en/pdf-bookmarks/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/en/pdf-bookmarks/SKILL.md",
+      "webPath": "skills/office/word/en/pdf-bookmarks/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/en/pdf-bookmarks/",
+      "assets": [
+        "skills/office/word/en/pdf-bookmarks/assets/pdf-bookmarks.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/en/restrict-editing",
+      "slug": "restrict-editing",
+      "name": "word-restrict-editing",
+      "title": "Restrict Editing, exceptions and form protection",
+      "description": "Restrict changes to selected ranges or form fields and distinguish Windows exceptions from Mac protection modes.",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Restrict Editing",
+        "Exceptions",
+        "Read only",
+        "Protect Form"
+      ],
+      "sources": [
+        {
+          "title": "Allow changes to parts of a protected Word document | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/allow-changes-to-parts-of-a-protected-word-document"
+        },
+        {
+          "title": "Create a form in Word that users can complete or print | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/create-a-form-in-word-that-users-can-complete-or-print"
+        }
+      ],
+      "path": "skills/office/word/en/restrict-editing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/en/restrict-editing/SKILL.md",
+      "webPath": "skills/office/word/en/restrict-editing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/en/restrict-editing/",
+      "assets": [
+        "skills/office/word/en/restrict-editing/assets/restrict-editing.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/en/section-breaks",
+      "slug": "section-breaks",
+      "name": "word-section-breaks",
+      "title": "Section breaks, page parity and section formatting",
+      "description": "Select a section start by page position and preserve the intended layout when merging sections.",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Section Break",
+        "Continuous",
+        "Odd Page",
+        "Even Page"
+      ],
+      "sources": [
+        {
+          "title": "Insert a section break | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/insert-a-section-break"
+        },
+        {
+          "title": "Use section breaks to change the layout or formatting in one section of your Word document | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/use-section-breaks-to-change-the-layout-or-formatting-in-one-section-of-your-word-document"
+        }
+      ],
+      "path": "skills/office/word/en/section-breaks/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/en/section-breaks/SKILL.md",
+      "webPath": "skills/office/word/en/section-breaks/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/en/section-breaks/",
+      "assets": [
+        "skills/office/word/en/section-breaks/assets/section-breaks.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/en/spacing-grid",
+      "slug": "spacing-grid",
+      "name": "word-spacing-grid",
+      "title": "Line spacing, indents and document grid alignment",
+      "description": "Resolve uneven line heights by separating paragraph spacing, line pitch and section grid constraints.",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Line spacing",
+        "Exactly",
+        "Snap to grid",
+        "Hanging indent"
+      ],
+      "sources": [
+        {
+          "title": "Adjust indents and spacing | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/adjust-indents-and-spacing"
+        },
+        {
+          "title": "Keyboard shortcuts in Word | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word"
+        }
+      ],
+      "path": "skills/office/word/en/spacing-grid/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/en/spacing-grid/SKILL.md",
+      "webPath": "skills/office/word/en/spacing-grid/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/en/spacing-grid/",
+      "assets": [
+        "skills/office/word/en/spacing-grid/assets/spacing-grid.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/en/special-replace",
+      "slug": "special-replace",
+      "name": "word-special-replace",
+      "title": "Special characters, clipboard content and matched text",
+      "description": "Distinguish paragraph breaks, line breaks and inline graphics and reuse the entire match or Clipboard in a replacement.",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Special",
+        "Paragraph mark",
+        "Manual line break",
+        "Clipboard",
+        "Replace All"
+      ],
+      "sources": [
+        {
+          "title": "Find and replace text in Word | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/training/find-and-replace-text-in-word"
+        },
+        {
+          "title": "Finding and replacing characters using wildcards",
+          "url": "https://wordmvp.com/FAQs/General/UsingWildcards.htm"
+        }
+      ],
+      "path": "skills/office/word/en/special-replace/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/en/special-replace/SKILL.md",
+      "webPath": "skills/office/word/en/special-replace/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/en/special-replace/",
+      "assets": [
+        "skills/office/word/en/special-replace/assets/special-replace.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/en/split-compare-windows",
+      "slug": "split-compare-windows",
+      "name": "word-split-compare-windows",
+      "title": "Split windows and synchronized side-by-side scrolling",
+      "description": "Choose independent views of one document or scroll two document windows together on Windows.",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Split",
+        "New Window",
+        "View Side by Side",
+        "Synchronous Scrolling"
+      ],
+      "sources": [
+        {
+          "title": "Keyboard shortcuts in Word | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word"
+        },
+        {
+          "title": "View and compare documents side by side | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/view-and-compare-documents-side-by-side"
+        }
+      ],
+      "path": "skills/office/word/en/split-compare-windows/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/en/split-compare-windows/SKILL.md",
+      "webPath": "skills/office/word/en/split-compare-windows/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/en/split-compare-windows/",
+      "assets": [
+        "skills/office/word/en/split-compare-windows/assets/split-compare-windows.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/en/style-types",
+      "slug": "style-types",
+      "name": "word-style-types",
+      "title": "Paragraph, character and linked styles",
+      "description": "Choose a style type by selection scope and control which changes propagate to dependent styles.",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Styles",
+        "Linked styles",
+        "Heading 1",
+        "Based on"
+      ],
+      "sources": [
+        {
+          "title": "Customize or create new styles in Word | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/customize-or-create-new-styles"
+        },
+        {
+          "title": "Understanding Styles in Microsoft Word - A Tutorial in the Intermediate Users Guide to Microsoft Word",
+          "url": "https://www.addbalance.com/usersguide/styles.htm"
+        },
+        {
+          "title": "Keyboard shortcuts in Word | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word"
+        }
+      ],
+      "path": "skills/office/word/en/style-types/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/en/style-types/SKILL.md",
+      "webPath": "skills/office/word/en/style-types/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/en/style-types/",
+      "assets": [
+        "skills/office/word/en/style-types/assets/style-types.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/en/styleref-headers",
+      "slug": "styleref-headers",
+      "name": "word-styleref-headers",
+      "title": "Running headers with the StyleRef field",
+      "description": "Retrieve the first or last matching heading on a page and display its number separately from its text.",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "StyleRef",
+        "Running header",
+        "Heading 1",
+        "Field codes"
+      ],
+      "sources": [
+        {
+          "title": "Field codes: StyleRef field | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/field-codes-styleref-field"
+        },
+        {
+          "title": "Using Fields in Microsoft Word - a Tutorial in the Intermediate Users' Guide to Microsoft Word",
+          "url": "https://www.addbalance.com/usersguide/fields.htm"
+        }
+      ],
+      "path": "skills/office/word/en/styleref-headers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/en/styleref-headers/SKILL.md",
+      "webPath": "skills/office/word/en/styleref-headers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/en/styleref-headers/",
+      "assets": [
+        "skills/office/word/en/styleref-headers/assets/styleref-headers.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/en/table-formulas",
+      "slug": "table-formulas",
+      "name": "word-table-formulas",
+      "title": "Table formulas, positional arguments and field updates",
+      "description": "Calculate with directional ranges or cell addresses and refresh formula fields after changing inputs.",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Formula",
+        "SUM ABOVE",
+        "A1 references",
+        "Number format"
+      ],
+      "sources": [
+        {
+          "title": "Use a formula in a Word table | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/use-a-formula-in-a-word-table"
+        },
+        {
+          "title": "Using Tables for Organizing and Formatting in Microsoft Word",
+          "url": "https://www.addbalance.com/usersguide/tables.htm"
+        }
+      ],
+      "path": "skills/office/word/en/table-formulas/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/en/table-formulas/SKILL.md",
+      "webPath": "skills/office/word/en/table-formulas/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/en/table-formulas/",
+      "assets": [
+        "skills/office/word/en/table-formulas/assets/table-formulas.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/en/table-pagination",
+      "slug": "table-pagination",
+      "name": "word-table-pagination",
+      "title": "Repeating table headers and row breaks",
+      "description": "Repeat leading rows across automatic page breaks and control whether a single row or a group can split.",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Repeat Header Rows",
+        "Table Properties",
+        "Allow row to break across pages",
+        "Keep with next"
+      ],
+      "sources": [
+        {
+          "title": "Repeat table header on subsequent pages in Word | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/repeat-table-header-on-subsequent-pages"
+        },
+        {
+          "title": "Set or change table properties | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/office/security-privacy/set-or-change-table-properties"
+        }
+      ],
+      "path": "skills/office/word/en/table-pagination/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/en/table-pagination/SKILL.md",
+      "webPath": "skills/office/word/en/table-pagination/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/en/table-pagination/",
+      "assets": [
+        "skills/office/word/en/table-pagination/assets/table-pagination.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/en/table-widths",
+      "slug": "table-widths",
+      "name": "word-table-widths",
+      "title": "Preferred width, AutoFit and column resizing",
+      "description": "Choose a sizing policy, constrain the table width and resize adjacent columns with predictable effects.",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "AutoFit",
+        "Preferred width",
+        "Fixed Column Width",
+        "Cell margins"
+      ],
+      "sources": [
+        {
+          "title": "Set or change table properties | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/office/security-privacy/set-or-change-table-properties"
+        },
+        {
+          "title": "Resize a table, column, or row | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/resize-a-table-column-or-row"
+        },
+        {
+          "title": "Keyboard shortcuts in Word | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word"
+        }
+      ],
+      "path": "skills/office/word/en/table-widths/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/en/table-widths/SKILL.md",
+      "webPath": "skills/office/word/en/table-widths/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/en/table-widths/",
+      "assets": [
+        "skills/office/word/en/table-widths/assets/table-widths.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/en/tabs-leaders",
+      "slug": "tabs-leaders",
+      "name": "word-tabs-leaders",
+      "title": "Tab alignment, decimal stops and leaders",
+      "description": "Place exact paragraph stops and fill the gap to a right-aligned or decimal-aligned value.",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Tabs",
+        "Leader",
+        "Decimal tab",
+        "Ruler"
+      ],
+      "sources": [
+        {
+          "title": "Insert or add tab stops in Word | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/insert-or-add-tab-stops"
+        },
+        {
+          "title": "Show dots or leaders between tabs | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/show-dots-or-leaders-between-tabs"
+        },
+        {
+          "title": "Keyboard shortcuts in Word | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word"
+        }
+      ],
+      "path": "skills/office/word/en/tabs-leaders/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/en/tabs-leaders/SKILL.md",
+      "webPath": "skills/office/word/en/tabs-leaders/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/en/tabs-leaders/",
+      "assets": [
+        "skills/office/word/en/tabs-leaders/assets/tabs-leaders.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/en/template-organizer",
+      "slug": "template-organizer",
+      "name": "word-template-organizer",
+      "title": "Word templates, Normal.dotm and the style Organizer",
+      "description": "Separate document creation from template editing and copy named styles between files without replacing all defaults.",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "DOTX",
+        "Normal.dotm",
+        "Organizer",
+        "Templates and Add-ins"
+      ],
+      "sources": [
+        {
+          "title": "Save a Word document as a template | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/save-a-word-document-as-a-template"
+        },
+        {
+          "title": "Understanding Styles in Microsoft Word - A Tutorial in the Intermediate Users Guide to Microsoft Word",
+          "url": "https://www.addbalance.com/usersguide/styles.htm"
+        }
+      ],
+      "path": "skills/office/word/en/template-organizer/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/en/template-organizer/SKILL.md",
+      "webPath": "skills/office/word/en/template-organizer/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/en/template-organizer/",
+      "assets": [
+        "skills/office/word/en/template-organizer/assets/template-organizer.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/en/text-table-conversion",
+      "slug": "text-table-conversion",
+      "name": "word-text-table-conversion",
+      "title": "Text-to-table separators and multi-key sorting",
+      "description": "Convert delimited paragraphs into columns, sort intact rows by data type and recover delimited text.",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Convert Text to Table",
+        "Sort",
+        "Header row",
+        "Convert to Text"
+      ],
+      "sources": [
+        {
+          "title": "Convert text to a table or a table to text | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/convert-text-to-a-table-or-a-table-to-text"
+        },
+        {
+          "title": "Sort the contents of a table | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/sort-the-contents-of-a-table"
+        }
+      ],
+      "path": "skills/office/word/en/text-table-conversion/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/en/text-table-conversion/SKILL.md",
+      "webPath": "skills/office/word/en/text-table-conversion/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/en/text-table-conversion/",
+      "assets": [
+        "skills/office/word/en/text-table-conversion/assets/text-table-conversion.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/en/themes-style-sets",
+      "slug": "themes-style-sets",
+      "name": "word-themes-style-sets",
+      "title": "Themes, style sets and paragraph spacing presets",
+      "description": "Coordinate theme fonts and colors with style definitions and document-wide spacing presets.",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Themes",
+        "Style Set",
+        "Theme Fonts",
+        "Document Formatting"
+      ],
+      "sources": [
+        {
+          "title": "Change a theme and make it the default in Word or Excel | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/office/foundations-experiences/change-a-theme-and-make-it-the-default-in-word-or-excel"
+        },
+        {
+          "title": "Customize or create new styles in Word | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/customize-or-create-new-styles"
+        },
+        {
+          "title": "Understanding Styles in Microsoft Word - A Tutorial in the Intermediate Users Guide to Microsoft Word",
+          "url": "https://www.addbalance.com/usersguide/styles.htm"
+        }
+      ],
+      "path": "skills/office/word/en/themes-style-sets/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/en/themes-style-sets/SKILL.md",
+      "webPath": "skills/office/word/en/themes-style-sets/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/en/themes-style-sets/",
+      "assets": [
+        "skills/office/word/en/themes-style-sets/assets/themes-style-sets.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/en/three-line-tables",
+      "slug": "three-line-tables",
+      "name": "word-three-line-tables",
+      "title": "Three-line tables and selective borders",
+      "description": "Apply heavier outer rules and a lighter header rule while retaining nonprinting cell guides.",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Borders and Shading",
+        "Line Weight",
+        "Three-line table",
+        "Gridlines"
+      ],
+      "sources": [
+        {
+          "title": "Set or change table properties | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/office/security-privacy/set-or-change-table-properties"
+        },
+        {
+          "title": "Using Tables for Organizing and Formatting in Microsoft Word",
+          "url": "https://www.addbalance.com/usersguide/tables.htm"
+        }
+      ],
+      "path": "skills/office/word/en/three-line-tables/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/en/three-line-tables/SKILL.md",
+      "webPath": "skills/office/word/en/three-line-tables/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/en/three-line-tables/",
+      "assets": [
+        "skills/office/word/en/three-line-tables/assets/three-line-tables.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/en/track-changes",
+      "slug": "track-changes",
+      "name": "word-track-changes",
+      "title": "Track Changes, markup views and locked tracking",
+      "description": "Separate change recording from markup visibility and decide which revisions to keep or discard.",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Track Changes",
+        "Simple Markup",
+        "Lock Tracking",
+        "Accept",
+        "Reject"
+      ],
+      "sources": [
+        {
+          "title": "Track changes in Word | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/training/track-changes-in-word"
+        },
+        {
+          "title": "Keyboard shortcuts in Word | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/accessibility/word/keyboard-shortcuts-in-word"
+        }
+      ],
+      "path": "skills/office/word/en/track-changes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/en/track-changes/SKILL.md",
+      "webPath": "skills/office/word/en/track-changes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/en/track-changes/",
+      "assets": [
+        "skills/office/word/en/track-changes/assets/track-changes.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/en/watermark-page-borders",
+      "slug": "watermark-page-borders",
+      "name": "word-watermark-page-borders",
+      "title": "Watermark placement and section page borders",
+      "description": "Isolate a header-anchored watermark and set border scope and offsets for a section.",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Watermark",
+        "Page Borders",
+        "Measure from",
+        "Header"
+      ],
+      "sources": [
+        {
+          "title": "Insert a watermark | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/training/insert-a-watermark"
+        },
+        {
+          "title": "Add a border to a page | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/training/add-a-border-to-a-page"
+        }
+      ],
+      "path": "skills/office/word/en/watermark-page-borders/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/en/watermark-page-borders/SKILL.md",
+      "webPath": "skills/office/word/en/watermark-page-borders/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/en/watermark-page-borders/",
+      "assets": [
+        "skills/office/word/en/watermark-page-borders/assets/watermark-page-borders.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/en/wildcard-groups",
+      "slug": "wildcard-groups",
+      "name": "word-wildcard-groups",
+      "title": "Wildcard groups, repetition and replacement order",
+      "description": "Capture variable-length text with Word wildcards and rebuild each match from numbered groups.",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Use wildcards",
+        "Capture groups",
+        "Backreferences",
+        "Character ranges"
+      ],
+      "sources": [
+        {
+          "title": "Find and replace text in Word | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/training/find-and-replace-text-in-word"
+        },
+        {
+          "title": "Finding and replacing characters using wildcards",
+          "url": "https://wordmvp.com/FAQs/General/UsingWildcards.htm"
+        }
+      ],
+      "path": "skills/office/word/en/wildcard-groups/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/en/wildcard-groups/SKILL.md",
+      "webPath": "skills/office/word/en/wildcard-groups/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/en/wildcard-groups/",
+      "assets": [
+        "skills/office/word/en/wildcard-groups/assets/wildcard-groups.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/en/wrap-anchors",
+      "slug": "wrap-anchors",
+      "name": "word-wrap-anchors",
+      "title": "Picture wrapping, edit points and object anchors",
+      "description": "Shape a text contour around a floating picture and separate its page position from its paragraph anchor.",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Wrap Text",
+        "Edit Wrap Points",
+        "Lock anchor",
+        "Move with text"
+      ],
+      "sources": [
+        {
+          "title": "Wrap text around a picture in Word | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/training/wrap-text-around-a-picture-in-word"
+        },
+        {
+          "title": "Wrap text and move pictures in Word | Microsoft Support",
+          "url": "https://support.microsoft.com/en-us/word/wrap-text-and-move-pictures-in-word"
+        }
+      ],
+      "path": "skills/office/word/en/wrap-anchors/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/en/wrap-anchors/SKILL.md",
+      "webPath": "skills/office/word/en/wrap-anchors/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/en/wrap-anchors/",
+      "assets": [
+        "skills/office/word/en/wrap-anchors/assets/wrap-anchors.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/zh-CN/accessibility-checker",
+      "slug": "accessibility-checker",
+      "name": "word-accessibility-checker",
+      "title": "辅助功能检查器、标题顺序与替换文字",
+      "description": "定位检查器报告的问题，修复标题结构、图片说明和表头语义。",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "检查辅助功能",
+        "替换文字",
+        "标题样式",
+        "标题行"
+      ],
+      "sources": [
+        {
+          "title": "使 Word 文档便于残疾人士访问 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/accessibility/word/make-your-word-documents-accessible-to-people-with-disabilities"
+        },
+        {
+          "title": "WebAIM: Microsoft Word - Creating Accessible Documents",
+          "url": "https://webaim.org/techniques/word/"
+        }
+      ],
+      "path": "skills/office/word/zh-CN/accessibility-checker/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/zh-CN/accessibility-checker/SKILL.md",
+      "webPath": "skills/office/word/zh-CN/accessibility-checker/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/zh-CN/accessibility-checker/",
+      "assets": [
+        "skills/office/word/zh-CN/accessibility-checker/assets/accessibility-checker.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/zh-CN/autotext-building-blocks",
+      "slug": "autotext-building-blocks",
+      "name": "word-autotext-building-blocks",
+      "title": "自动图文集、文档部件与构建基块",
+      "description": "保存带格式的选区，指定存储模板并更新已有的可复用条目。",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "自动图文集",
+        "文档部件",
+        "快速部件",
+        "构建基块管理器",
+        "模板"
+      ],
+      "sources": [
+        {
+          "title": "在 Word 和 Outlook 中使用“快速部件”和自动图文集 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/use-quick-parts-and-autotext-in-word-and-outlook"
+        },
+        {
+          "title": "Word 中的键盘快捷方式 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/accessibility/word/keyboard-shortcuts-in-word"
+        }
+      ],
+      "path": "skills/office/word/zh-CN/autotext-building-blocks/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/zh-CN/autotext-building-blocks/SKILL.md",
+      "webPath": "skills/office/word/zh-CN/autotext-building-blocks/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/zh-CN/autotext-building-blocks/",
+      "assets": [
+        "skills/office/word/zh-CN/autotext-building-blocks/assets/autotext-building-blocks.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/zh-CN/bookmarks-cross-references",
+      "slug": "bookmarks-cross-references",
+      "name": "word-bookmarks-cross-references",
+      "title": "书签与动态交叉引用",
+      "description": "引用命名范围、标题或题注，修复范围扩张或目标已丢失的引用。",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "书签",
+        "交叉引用",
+        "REF",
+        "PAGEREF"
+      ],
+      "sources": [
+        {
+          "title": "创建交叉引用 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/create-a-cross-reference"
+        },
+        {
+          "title": "在 Word 文档或经典 Outlook 邮件中添加或删除书签 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/add-or-delete-bookmarks-in-a-word-document-or-outlook-message"
+        },
+        {
+          "title": "Word 中的键盘快捷方式 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/accessibility/word/keyboard-shortcuts-in-word"
+        }
+      ],
+      "path": "skills/office/word/zh-CN/bookmarks-cross-references/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/zh-CN/bookmarks-cross-references/SKILL.md",
+      "webPath": "skills/office/word/zh-CN/bookmarks-cross-references/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/zh-CN/bookmarks-cross-references/",
+      "assets": [
+        "skills/office/word/zh-CN/bookmarks-cross-references/assets/bookmarks-cross-references.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/zh-CN/captions-figures",
+      "slug": "captions-figures",
+      "name": "word-captions-figures",
+      "title": "题注序列与图表目录",
+      "description": "分开维护图、表编号，引用章节号并按标签更新图表目录。",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "题注",
+        "SEQ",
+        "图表目录",
+        "章节号"
+      ],
+      "sources": [
+        {
+          "title": "在 Word 中添加、删除标题或设置其格式 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/add-format-or-delete-captions-in-word"
+        },
+        {
+          "title": "插入图表目录 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/insert-a-table-of-figures"
+        }
+      ],
+      "path": "skills/office/word/zh-CN/captions-figures/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/zh-CN/captions-figures/SKILL.md",
+      "webPath": "skills/office/word/zh-CN/captions-figures/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/zh-CN/captions-figures/",
+      "assets": [
+        "skills/office/word/zh-CN/captions-figures/assets/captions-figures.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/zh-CN/citations-bibliography",
+      "slug": "citations-bibliography",
+      "name": "word-citations-bibliography",
+      "title": "引文源管理与自动生成书目",
+      "description": "重复使用文献源，单独设置引文页码，按所选样式更新书目。",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "引文",
+        "管理源",
+        "书目",
+        "引文样式"
+      ],
+      "sources": [
+        {
+          "title": "创建书目、引文和参考 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/training/create-a-bibliography-citations-and-references"
+        },
+        {
+          "title": "Word 中的域代码列表 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/list-of-field-codes-in-word"
+        }
+      ],
+      "path": "skills/office/word/zh-CN/citations-bibliography/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/zh-CN/citations-bibliography/SKILL.md",
+      "webPath": "skills/office/word/zh-CN/citations-bibliography/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/zh-CN/citations-bibliography/",
+      "assets": [
+        "skills/office/word/zh-CN/citations-bibliography/assets/citations-bibliography.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/zh-CN/columns-breaks",
+      "slug": "columns-breaks",
+      "name": "word-columns-breaks",
+      "title": "分栏、栏高平衡与手动分栏符",
+      "description": "为局部文字分栏，分别设置栏宽并指定文字转入下一栏的位置。",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "分栏",
+        "分栏符",
+        "连续",
+        "栏宽相等"
+      ],
+      "sources": [
+        {
+          "title": "插入分栏符 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/insert-a-column-break"
+        },
+        {
+          "title": "插入分节符 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/insert-a-section-break"
+        },
+        {
+          "title": "Word 中的键盘快捷方式 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/accessibility/word/keyboard-shortcuts-in-word"
+        }
+      ],
+      "path": "skills/office/word/zh-CN/columns-breaks/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/zh-CN/columns-breaks/SKILL.md",
+      "webPath": "skills/office/word/zh-CN/columns-breaks/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/zh-CN/columns-breaks/",
+      "assets": [
+        "skills/office/word/zh-CN/columns-breaks/assets/columns-breaks.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/zh-CN/comment-threads",
+      "slug": "comment-threads",
+      "name": "word-comment-threads",
+      "title": "新式批注、提及与已解决的讨论",
+      "description": "给选区添加批注、通知协作者，并在列表视图找回已解决的讨论。",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "新建批注",
+        "发布",
+        "解决线程",
+        "列表视图"
+      ],
+      "sources": [
+        {
+          "title": "在 Word 中使用新式注释 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/using-modern-comments-in-word"
+        },
+        {
+          "title": "Word 中的键盘快捷方式 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/accessibility/word/keyboard-shortcuts-in-word"
+        }
+      ],
+      "path": "skills/office/word/zh-CN/comment-threads/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/zh-CN/comment-threads/SKILL.md",
+      "webPath": "skills/office/word/zh-CN/comment-threads/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/zh-CN/comment-threads/",
+      "assets": [
+        "skills/office/word/zh-CN/comment-threads/assets/comment-threads.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/zh-CN/compare-combine",
+      "slug": "compare-combine",
+      "name": "word-compare-combine",
+      "title": "比较文档与合并审阅副本",
+      "description": "从两个版本生成差异，或汇总多位审阅者已有的修订记录。",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "比较",
+        "合并",
+        "法律黑线",
+        "修订"
+      ],
+      "sources": [
+        {
+          "title": "使用法律黑线选项比较文档差异 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/compare-document-differences-using-the-legal-blackline-option"
+        },
+        {
+          "title": "合并文档修订 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/combine-document-revisions"
+        }
+      ],
+      "path": "skills/office/word/zh-CN/compare-combine/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/zh-CN/compare-combine/SKILL.md",
+      "webPath": "skills/office/word/zh-CN/compare-combine/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/zh-CN/compare-combine/",
+      "assets": [
+        "skills/office/word/zh-CN/compare-combine/assets/compare-combine.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/zh-CN/content-controls",
+      "slug": "content-controls",
+      "name": "word-content-controls",
+      "title": "开发工具、内容控件与列表选项",
+      "description": "设置内容控件属性，区分 Windows 新式控件与 Mac 窗体域。",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "开发工具",
+        "内容控件",
+        "设计模式",
+        "组合框"
+      ],
+      "sources": [
+        {
+          "title": "在 Word 中创建用户可以填写或打印的表单 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/create-a-form-in-word-that-users-can-complete-or-print"
+        },
+        {
+          "title": "创建新模板 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/save-a-word-document-as-a-template"
+        }
+      ],
+      "path": "skills/office/word/zh-CN/content-controls/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/zh-CN/content-controls/SKILL.md",
+      "webPath": "skills/office/word/zh-CN/content-controls/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/zh-CN/content-controls/",
+      "assets": [
+        "skills/office/word/zh-CN/content-controls/assets/content-controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/zh-CN/custom-toc",
+      "slug": "custom-toc",
+      "name": "word-custom-toc",
+      "title": "自定义目录与样式级别映射",
+      "description": "把源样式映射到目录级别，设置生成条目的格式并选择更新范围。",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "自定义目录",
+        "目录级别",
+        "显示级别",
+        "制表符前导符"
+      ],
+      "sources": [
+        {
+          "title": "插入目录 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/training/insert-a-table-of-contents"
+        },
+        {
+          "title": "在 Word 中设置目录格式或自定义 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/format-or-customize-a-table-of-contents-in-word"
+        },
+        {
+          "title": "Complex Documents - Microsoft Word Intermediate User's Guide - Table of Contents - Table of Authorities - Cross-References",
+          "url": "https://www.addbalance.com/usersguide/complex_documents.htm"
+        }
+      ],
+      "path": "skills/office/word/zh-CN/custom-toc/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/zh-CN/custom-toc/SKILL.md",
+      "webPath": "skills/office/word/zh-CN/custom-toc/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/zh-CN/custom-toc/",
+      "assets": [
+        "skills/office/word/zh-CN/custom-toc/assets/custom-toc.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/zh-CN/document-inspector",
+      "slug": "document-inspector",
+      "name": "word-document-inspector",
+      "title": "文档检查器与隐藏的修订信息",
+      "description": "定位隐藏内容和元数据，按类别删除，区分真正移除与隐藏标记。",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "文档检查器",
+        "文档属性",
+        "隐藏文字",
+        "全部删除"
+      ],
+      "sources": [
+        {
+          "title": "通过检查文档、演示文稿或工作簿删除隐藏数据和个人信息 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/office/collab-files/remove-hidden-data-and-personal-information-by-inspecting-documents-presentations-or-workbooks"
+        },
+        {
+          "title": "Word 中的修订 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/training/track-changes-in-word"
+        }
+      ],
+      "path": "skills/office/word/zh-CN/document-inspector/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/zh-CN/document-inspector/SKILL.md",
+      "webPath": "skills/office/word/zh-CN/document-inspector/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/zh-CN/document-inspector/",
+      "assets": [
+        "skills/office/word/zh-CN/document-inspector/assets/document-inspector.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/zh-CN/drawing-selection",
+      "slug": "drawing-selection",
+      "name": "word-drawing-selection",
+      "title": "绘图画布、连接符与选择窗格层次",
+      "description": "将连接符端点吸附到形状，选取被遮挡的对象，分别控制堆叠顺序与组合。",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "绘图画布",
+        "连接符",
+        "选择窗格",
+        "组合"
+      ],
+      "sources": [
+        {
+          "title": "向文档添加绘图 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/add-a-drawing-to-a-document"
+        },
+        {
+          "title": "在 Word 中选择形状或其他对象 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/select-a-shape-or-other-object-in-word"
+        },
+        {
+          "title": "在 Word 中换行文本和移动图片 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/wrap-text-and-move-pictures-in-word"
+        }
+      ],
+      "path": "skills/office/word/zh-CN/drawing-selection/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/zh-CN/drawing-selection/SKILL.md",
+      "webPath": "skills/office/word/zh-CN/drawing-selection/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/zh-CN/drawing-selection/",
+      "assets": [
+        "skills/office/word/zh-CN/drawing-selection/assets/drawing-selection.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/zh-CN/equation-input",
+      "slug": "equation-input",
+      "name": "word-equation-input",
+      "title": "UnicodeMath 与 LaTeX 公式转换",
+      "description": "切换线性输入方式，组合分式与矩阵，把 Word 公式转换为可编辑的二维排版。",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "公式",
+        "UnicodeMath",
+        "LaTeX",
+        "专业型"
+      ],
+      "sources": [
+        {
+          "title": "Word 中使用 UnicodeMath 和 LaTeX 的线性格式公式 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/linear-format-equations-using-unicodemath-and-latex-in-word"
+        },
+        {
+          "title": "Word 中的键盘快捷方式 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/accessibility/word/keyboard-shortcuts-in-word"
+        }
+      ],
+      "path": "skills/office/word/zh-CN/equation-input/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/zh-CN/equation-input/SKILL.md",
+      "webPath": "skills/office/word/zh-CN/equation-input/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/zh-CN/equation-input/",
+      "assets": [
+        "skills/office/word/zh-CN/equation-input/assets/equation-input.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/zh-CN/equation-numbering",
+      "slug": "equation-numbering",
+      "name": "word-equation-numbering",
+      "title": "公式居中与 SEQ 编号右对齐",
+      "description": "让公式居中、编号靠右，保留可更新且可交叉引用的序号。",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "公式编号",
+        "SEQ 域",
+        "居中制表位",
+        "右对齐制表位"
+      ],
+      "sources": [
+        {
+          "title": "Word 中使用 UnicodeMath 和 LaTeX 的线性格式公式 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/linear-format-equations-using-unicodemath-and-latex-in-word"
+        },
+        {
+          "title": "在 Word 中插入或添加制表位 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/insert-or-add-tab-stops"
+        },
+        {
+          "title": "域代码：Seq (Sequence) 字段 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/field-codes-seq-sequence-field"
+        }
+      ],
+      "path": "skills/office/word/zh-CN/equation-numbering/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/zh-CN/equation-numbering/SKILL.md",
+      "webPath": "skills/office/word/zh-CN/equation-numbering/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/zh-CN/equation-numbering/",
+      "assets": [
+        "skills/office/word/zh-CN/equation-numbering/assets/equation-numbering.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/zh-CN/excel-mail-merge",
+      "slug": "excel-mail-merge",
+      "name": "word-excel-mail-merge",
+      "title": "Excel 数据源邮件合并与收件人规则",
+      "description": "连接工作表，筛选收件人，用条件插入文字并生成逐条合并的结果。",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "邮件合并",
+        "选择收件人",
+        "如果则否则",
+        "完成并合并"
+      ],
+      "sources": [
+        {
+          "title": "在 Word 中使用 Excel 电子表格进行邮件合并 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/mail-merge-using-an-excel-spreadsheet"
+        },
+        {
+          "title": "在 Word 中对批量电子邮件、信件、标签和信封使用邮件合并 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/use-mail-merge-for-bulk-email-letters-labels-and-envelopes"
+        },
+        {
+          "title": "设置邮件合并规则 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/set-the-rules-for-a-mail-merge"
+        }
+      ],
+      "path": "skills/office/word/zh-CN/excel-mail-merge/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/zh-CN/excel-mail-merge/SKILL.md",
+      "webPath": "skills/office/word/zh-CN/excel-mail-merge/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/zh-CN/excel-mail-merge/",
+      "assets": [
+        "skills/office/word/zh-CN/excel-mail-merge/assets/excel-mail-merge.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/zh-CN/field-controls",
+      "slug": "field-controls",
+      "name": "word-field-controls",
+      "title": "域代码、更新、锁定与解除链接",
+      "description": "插入真正的域括号，切换代码和结果，区分暂停更新与转为静态文字。",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "域代码",
+        "更新域",
+        "锁定域",
+        "解除域链接"
+      ],
+      "sources": [
+        {
+          "title": "在 Word 中插入、编辑和查看字段 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/insert-edit-and-view-fields-in-word"
+        },
+        {
+          "title": "Word 中的键盘快捷方式 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/accessibility/word/keyboard-shortcuts-in-word"
+        },
+        {
+          "title": "更新字段 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/update-fields"
+        }
+      ],
+      "path": "skills/office/word/zh-CN/field-controls/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/zh-CN/field-controls/SKILL.md",
+      "webPath": "skills/office/word/zh-CN/field-controls/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/zh-CN/field-controls/",
+      "assets": [
+        "skills/office/word/zh-CN/field-controls/assets/field-controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/zh-CN/font-embedding",
+      "slug": "font-embedding",
+      "name": "word-font-embedding",
+      "title": "嵌入字体与可编辑字符范围",
+      "description": "在整套字体和已用字符之间选择，识别嵌入权限与字体替换限制。",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "嵌入字体",
+        "字符子集",
+        "OpenType",
+        "TrueType"
+      ],
+      "sources": [
+        {
+          "title": "嵌入自定义字体的好处 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/office/fonts/benefits-of-embedding-custom-fonts"
+        },
+        {
+          "title": "在 Office 桌面应用中保存或转换为 PDF 或 XPS | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/office/collab-files/save-or-convert-to-pdf-or-xps-in-office-desktop-apps"
+        }
+      ],
+      "path": "skills/office/word/zh-CN/font-embedding/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/zh-CN/font-embedding/SKILL.md",
+      "webPath": "skills/office/word/zh-CN/font-embedding/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/zh-CN/font-embedding/",
+      "assets": [
+        "skills/office/word/zh-CN/font-embedding/assets/font-embedding.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/zh-CN/format-style-replace",
+      "slug": "format-style-replace",
+      "name": "word-format-style-replace",
+      "title": "只替换格式与批量迁移样式",
+      "description": "保留原文批量替换段落样式，或只为通配符命中的字符设置格式。",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "替换",
+        "格式",
+        "样式",
+        "不限定格式"
+      ],
+      "sources": [
+        {
+          "title": "查找和替换Word中的文本 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/training/find-and-replace-text-in-word"
+        },
+        {
+          "title": "在 Word 中自定义或创建新样式 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/customize-or-create-new-styles"
+        }
+      ],
+      "path": "skills/office/word/zh-CN/format-style-replace/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/zh-CN/format-style-replace/SKILL.md",
+      "webPath": "skills/office/word/zh-CN/format-style-replace/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/zh-CN/format-style-replace/",
+      "assets": [
+        "skills/office/word/zh-CN/format-style-replace/assets/format-style-replace.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/zh-CN/formatting-diagnostics",
+      "slug": "formatting-diagnostics",
+      "name": "word-formatting-diagnostics",
+      "title": "编辑标记、显示格式与样式检查器",
+      "description": "识别非打印字符，区分样式定义和选区上的直接格式。",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "显示或隐藏编辑标记",
+        "显示格式",
+        "样式检查器",
+        "直接格式"
+      ],
+      "sources": [
+        {
+          "title": "在Word中显示或隐藏制表符 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/show-or-hide-tab-marks-in-word"
+        },
+        {
+          "title": "Word 中的键盘快捷方式 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/accessibility/word/keyboard-shortcuts-in-word"
+        },
+        {
+          "title": "Understanding Styles in Microsoft Word - A Tutorial in the Intermediate Users Guide to Microsoft Word",
+          "url": "https://www.addbalance.com/usersguide/styles.htm"
+        }
+      ],
+      "path": "skills/office/word/zh-CN/formatting-diagnostics/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/zh-CN/formatting-diagnostics/SKILL.md",
+      "webPath": "skills/office/word/zh-CN/formatting-diagnostics/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/zh-CN/formatting-diagnostics/",
+      "assets": [
+        "skills/office/word/zh-CN/formatting-diagnostics/assets/formatting-diagnostics.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/zh-CN/header-footer-links",
+      "slug": "header-footer-links",
+      "name": "word-header-footer-links",
+      "title": "跨节页眉页脚与链接到前一节",
+      "description": "分别管理首页、奇数页和偶数页，单独断开某一节的页眉或页脚。",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "链接到前一节",
+        "首页不同",
+        "奇偶页不同",
+        "与上一节相同"
+      ],
+      "sources": [
+        {
+          "title": "链接到上一个 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/link-to-previous"
+        },
+        {
+          "title": "为 Word 文档的不同部分配置页眉和页脚 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/configure-headers-and-footers-for-different-sections-of-a-word-document"
+        },
+        {
+          "title": "How can I get a different header/footer on the second page?",
+          "url": "https://www.addbalance.com/word/headersfooters.htm"
+        }
+      ],
+      "path": "skills/office/word/zh-CN/header-footer-links/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/zh-CN/header-footer-links/SKILL.md",
+      "webPath": "skills/office/word/zh-CN/header-footer-links/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/zh-CN/header-footer-links/",
+      "assets": [
+        "skills/office/word/zh-CN/header-footer-links/assets/header-footer-links.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/zh-CN/index-entries",
+      "slug": "index-entries",
+      "name": "word-index-entries",
+      "title": "标记索引项、XE 域与索引编排",
+      "description": "标记术语、次索引项和页码范围，生成排序并合并重复页码的索引。",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "标记索引项",
+        "XE 域",
+        "索引",
+        "次索引项"
+      ],
+      "sources": [
+        {
+          "title": "在 Word 中创建和更新索引 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/create-and-update-an-index"
+        },
+        {
+          "title": "Word 中的域代码列表 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/list-of-field-codes-in-word"
+        }
+      ],
+      "path": "skills/office/word/zh-CN/index-entries/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/zh-CN/index-entries/SKILL.md",
+      "webPath": "skills/office/word/zh-CN/index-entries/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/zh-CN/index-entries/",
+      "assets": [
+        "skills/office/word/zh-CN/index-entries/assets/index-entries.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/zh-CN/label-merge",
+      "slug": "label-merge",
+      "name": "word-label-merge",
+      "title": "邮件合并标签网格与下一条记录规则",
+      "description": "从首格同步整页标签版式，用下一条记录规则逐格切换数据行。",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "标签",
+        "更新标签",
+        "下一条记录",
+        "邮件合并"
+      ],
+      "sources": [
+        {
+          "title": "打印邮寄列表的标签 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/training/print-labels-for-your-mailing-list"
+        },
+        {
+          "title": "设置邮件合并规则 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/set-the-rules-for-a-mail-merge"
+        }
+      ],
+      "path": "skills/office/word/zh-CN/label-merge/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/zh-CN/label-merge/SKILL.md",
+      "webPath": "skills/office/word/zh-CN/label-merge/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/zh-CN/label-merge/",
+      "assets": [
+        "skills/office/word/zh-CN/label-merge/assets/label-merge.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/zh-CN/line-numbering",
+      "slug": "line-numbering",
+      "name": "word-line-numbering",
+      "title": "行号间隔、重新编号与段落排除",
+      "description": "设置行号显示间隔，按页或节重新计数，让指定段落不参与编号。",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "行号",
+        "行号间隔",
+        "每节重新编号",
+        "取消行号"
+      ],
+      "sources": [
+        {
+          "title": "添加或删除行号 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/add-or-remove-line-numbers"
+        },
+        {
+          "title": "插入分节符 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/insert-a-section-break"
+        }
+      ],
+      "path": "skills/office/word/zh-CN/line-numbering/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/zh-CN/line-numbering/SKILL.md",
+      "webPath": "skills/office/word/zh-CN/line-numbering/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/zh-CN/line-numbering/",
+      "assets": [
+        "skills/office/word/zh-CN/line-numbering/assets/line-numbering.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/zh-CN/linked-text-boxes",
+      "slug": "linked-text-boxes",
+      "name": "word-linked-text-boxes",
+      "title": "文本框链接与溢出方向",
+      "description": "按指定顺序让文字溢出到后续文本框，断开链接时保留源文字。",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "创建链接",
+        "断开链接",
+        "文本框",
+        "文字溢出"
+      ],
+      "sources": [
+        {
+          "title": "在 Word 中添加、复制或删除文本框 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/add-copy-or-remove-a-text-box-in-word"
+        },
+        {
+          "title": "在 Word 中选择形状或其他对象 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/select-a-shape-or-other-object-in-word"
+        }
+      ],
+      "path": "skills/office/word/zh-CN/linked-text-boxes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/zh-CN/linked-text-boxes/SKILL.md",
+      "webPath": "skills/office/word/zh-CN/linked-text-boxes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/zh-CN/linked-text-boxes/",
+      "assets": [
+        "skills/office/word/zh-CN/linked-text-boxes/assets/linked-text-boxes.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/zh-CN/merge-field-switches",
+      "slug": "merge-field-switches",
+      "name": "word-merge-field-switches",
+      "title": "MERGEFIELD 数字与日期格式开关",
+      "description": "用 Word 域开关控制 Excel 数值和日期的合并显示，定位格式失效的原因。",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "合并域",
+        "数字图片开关",
+        "日期格式",
+        "邮件合并"
+      ],
+      "sources": [
+        {
+          "title": "设置域结果格式 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/format-field-results"
+        },
+        {
+          "title": "字段代码：MergeField 字段 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/field-codes-mergefield-field"
+        },
+        {
+          "title": "在 Word 中使用 Excel 电子表格进行邮件合并 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/mail-merge-using-an-excel-spreadsheet"
+        }
+      ],
+      "path": "skills/office/word/zh-CN/merge-field-switches/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/zh-CN/merge-field-switches/SKILL.md",
+      "webPath": "skills/office/word/zh-CN/merge-field-switches/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/zh-CN/merge-field-switches/",
+      "assets": [
+        "skills/office/word/zh-CN/merge-field-switches/assets/merge-field-switches.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/zh-CN/mirror-margins",
+      "slug": "mirror-margins",
+      "name": "word-mirror-margins",
+      "title": "对称页边距、装订线与版心宽度",
+      "description": "计算对开页的版心宽度，在装订侧额外预留空间。",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "对称页边距",
+        "装订线",
+        "内侧",
+        "外侧"
+      ],
+      "sources": [
+        {
+          "title": "设置对开页的页边距 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/set-mirror-margins-for-facing-pages"
+        },
+        {
+          "title": "使用分节符更改 Word 文档某一部分中的布局或格式 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/use-section-breaks-to-change-the-layout-or-formatting-in-one-section-of-your-word-document"
+        }
+      ],
+      "path": "skills/office/word/zh-CN/mirror-margins/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/zh-CN/mirror-margins/SKILL.md",
+      "webPath": "skills/office/word/zh-CN/mirror-margins/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/zh-CN/mirror-margins/",
+      "assets": [
+        "skills/office/word/zh-CN/mirror-margins/assets/mirror-margins.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/zh-CN/mixed-orientation",
+      "slug": "mixed-orientation",
+      "name": "word-mixed-orientation",
+      "title": "纵横混排与独立页眉页码",
+      "description": "只让指定范围横排，同时控制前后两处分节的页眉链接和页码连续性。",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "纸张方向",
+        "横向",
+        "本节",
+        "页面设置"
+      ],
+      "sources": [
+        {
+          "title": "将页面方向更改为横向或纵向 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/change-page-orientation-to-landscape-or-portrait"
+        },
+        {
+          "title": "使用分节符更改 Word 文档某一部分中的布局或格式 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/use-section-breaks-to-change-the-layout-or-formatting-in-one-section-of-your-word-document"
+        },
+        {
+          "title": "链接到上一个 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/link-to-previous"
+        }
+      ],
+      "path": "skills/office/word/zh-CN/mixed-orientation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/zh-CN/mixed-orientation/SKILL.md",
+      "webPath": "skills/office/word/zh-CN/mixed-orientation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/zh-CN/mixed-orientation/",
+      "assets": [
+        "skills/office/word/zh-CN/mixed-orientation/assets/mixed-orientation.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/zh-CN/multilevel-headings",
+      "slug": "multilevel-headings",
+      "name": "word-multilevel-headings",
+      "title": "多级列表与标题样式绑定",
+      "description": "把各级标题样式绑定到同一个列表，用级别占位符组合编号并设置重新起算条件。",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "多级列表",
+        "将级别链接到样式",
+        "重新开始列表",
+        "标题编号"
+      ],
+      "sources": [
+        {
+          "title": "对标题编号 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/number-your-headings"
+        },
+        {
+          "title": "How to create numbered headings or outline numbering in Word 2007 and Word 2010 | ShaunaKelly.com",
+          "url": "https://shaunakelly.com/word/numbering/numbering20072010.html"
+        },
+        {
+          "title": "定义新的项目符号、编号和多级列表 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/define-new-bullets-numbers-and-multilevel-lists"
+        }
+      ],
+      "path": "skills/office/word/zh-CN/multilevel-headings/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/zh-CN/multilevel-headings/SKILL.md",
+      "webPath": "skills/office/word/zh-CN/multilevel-headings/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/zh-CN/multilevel-headings/",
+      "assets": [
+        "skills/office/word/zh-CN/multilevel-headings/assets/multilevel-headings.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/zh-CN/nested-if-fields",
+      "slug": "nested-if-fields",
+      "name": "word-nested-if-fields",
+      "title": "嵌套 IF 域与条件页码文字",
+      "description": "比较动态域的结果，让连续编号文档的末页返回不同文字。",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "IF 域",
+        "PAGE",
+        "NUMPAGES",
+        "嵌套域"
+      ],
+      "sources": [
+        {
+          "title": "域代码：IF 字段 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/field-codes-if-field"
+        },
+        {
+          "title": "在 Word 中插入、编辑和查看字段 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/insert-edit-and-view-fields-in-word"
+        },
+        {
+          "title": "Using Fields in Microsoft Word - a Tutorial in the Intermediate Users' Guide to Microsoft Word",
+          "url": "https://www.addbalance.com/usersguide/fields.htm"
+        }
+      ],
+      "path": "skills/office/word/zh-CN/nested-if-fields/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/zh-CN/nested-if-fields/SKILL.md",
+      "webPath": "skills/office/word/zh-CN/nested-if-fields/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/zh-CN/nested-if-fields/",
+      "assets": [
+        "skills/office/word/zh-CN/nested-if-fields/assets/nested-if-fields.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/zh-CN/note-separators",
+      "slug": "note-separators",
+      "name": "word-note-separators",
+      "title": "脚注尾注编号与分隔线",
+      "description": "选择注释位置，按节重新编号，并在草稿视图中编辑普通和延续分隔符。",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "脚注",
+        "尾注",
+        "显示备注",
+        "脚注分隔符"
+      ],
+      "sources": [
+        {
+          "title": "删除脚注、尾注或分隔符 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/delete-a-footnote-endnote-or-separator"
+        },
+        {
+          "title": "Word 中的键盘快捷方式 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/accessibility/word/keyboard-shortcuts-in-word"
+        },
+        {
+          "title": "如何删除 Word 文档中的脚注/尾注分隔线？",
+          "url": "https://zh-cn.extendoffice.com/documents/word/5515-word-remove-line-from-footnote.html"
+        }
+      ],
+      "path": "skills/office/word/zh-CN/note-separators/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/zh-CN/note-separators/SKILL.md",
+      "webPath": "skills/office/word/zh-CN/note-separators/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/zh-CN/note-separators/",
+      "assets": [
+        "skills/office/word/zh-CN/note-separators/assets/note-separators.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/zh-CN/outline-navigation",
+      "slug": "outline-navigation",
+      "name": "word-outline-navigation",
+      "title": "大纲级别与导航窗格中的章节移动",
+      "description": "移动整组章节、按深度显示标题，调整大纲级别时让关联编号自行更新。",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "大纲视图",
+        "导航窗格",
+        "提升",
+        "显示级别"
+      ],
+      "sources": [
+        {
+          "title": "在 Word 中使用导航窗格 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/use-the-navigation-pane-in-word"
+        },
+        {
+          "title": "Word 中的键盘快捷方式 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/accessibility/word/keyboard-shortcuts-in-word"
+        }
+      ],
+      "path": "skills/office/word/zh-CN/outline-navigation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/zh-CN/outline-navigation/SKILL.md",
+      "webPath": "skills/office/word/zh-CN/outline-navigation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/zh-CN/outline-navigation/",
+      "assets": [
+        "skills/office/word/zh-CN/outline-navigation/assets/outline-navigation.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/zh-CN/page-number-formats",
+      "slug": "page-number-formats",
+      "name": "word-page-number-formats",
+      "title": "页码格式、重新编号与节内总页数",
+      "description": "按节切换数字格式和起始页码，选择本节或全文的页数作为分母。",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "设置页码格式",
+        "起始页码",
+        "PAGE",
+        "SECTIONPAGES",
+        "NUMPAGES"
+      ],
+      "sources": [
+        {
+          "title": "在文档的后面开始页码编号 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/start-page-numbering-later-in-your-document"
+        },
+        {
+          "title": "向 Word for Mac 中的不同分区添加不同的页码或编号格式 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/add-different-page-numbers-or-number-formats-to-different-sections-in-word-for-mac"
+        },
+        {
+          "title": "How can I get a different header/footer on the second page?",
+          "url": "https://www.addbalance.com/word/headersfooters.htm"
+        }
+      ],
+      "path": "skills/office/word/zh-CN/page-number-formats/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/zh-CN/page-number-formats/SKILL.md",
+      "webPath": "skills/office/word/zh-CN/page-number-formats/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/zh-CN/page-number-formats/",
+      "assets": [
+        "skills/office/word/zh-CN/page-number-formats/assets/page-number-formats.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/zh-CN/paragraph-pagination",
+      "slug": "paragraph-pagination",
+      "name": "word-paragraph-pagination",
+      "title": "段落换行和分页与孤行控制",
+      "description": "区分行、段落和相邻段落的分页约束，定位页末大块空白的原因。",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "与下段同页",
+        "段中不分页",
+        "孤行控制",
+        "段前分页"
+      ],
+      "sources": [
+        {
+          "title": "在 Word 中使用换行和分页设置 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/line-and-page-breaks"
+        },
+        {
+          "title": "Word 中的键盘快捷方式 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/accessibility/word/keyboard-shortcuts-in-word"
+        },
+        {
+          "title": "调整缩进和间距 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/adjust-indents-and-spacing"
+        }
+      ],
+      "path": "skills/office/word/zh-CN/paragraph-pagination/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/zh-CN/paragraph-pagination/SKILL.md",
+      "webPath": "skills/office/word/zh-CN/paragraph-pagination/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/zh-CN/paragraph-pagination/",
+      "assets": [
+        "skills/office/word/zh-CN/paragraph-pagination/assets/paragraph-pagination.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/zh-CN/paste-special-excel",
+      "slug": "paste-special-excel",
+      "name": "word-paste-special-excel",
+      "title": "选择性粘贴、嵌入 Excel 对象与链接",
+      "description": "在静态 Word 表格、可编辑工作簿副本与链接到 Excel 文件的区域之间选择。",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "选择性粘贴",
+        "粘贴链接",
+        "Excel 工作表对象",
+        "嵌入"
+      ],
+      "sources": [
+        {
+          "title": "选择性粘贴 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/paste-special"
+        },
+        {
+          "title": "在 Word 或 Outlook 中插入对象 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/insert-an-object-in-word-or-outlook"
+        }
+      ],
+      "path": "skills/office/word/zh-CN/paste-special-excel/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/zh-CN/paste-special-excel/SKILL.md",
+      "webPath": "skills/office/word/zh-CN/paste-special-excel/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/zh-CN/paste-special-excel/",
+      "assets": [
+        "skills/office/word/zh-CN/paste-special-excel/assets/paste-special-excel.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/zh-CN/pdf-bookmarks",
+      "slug": "pdf-bookmarks",
+      "name": "word-pdf-bookmarks",
+      "title": "导出带标题书签与结构标记的 PDF",
+      "description": "选择 PDF 转换方式，导出标题大纲并控制是否包含修订标记。",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "PDF",
+        "创建书签时使用",
+        "标题",
+        "文档结构标记"
+      ],
+      "sources": [
+        {
+          "title": "在 Office 桌面应用中保存或转换为 PDF 或 XPS | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/office/collab-files/save-or-convert-to-pdf-or-xps-in-office-desktop-apps"
+        },
+        {
+          "title": "WebAIM: PDF Accessibility - Converting Documents to PDF",
+          "url": "https://webaim.org/techniques/acrobat/converting"
+        }
+      ],
+      "path": "skills/office/word/zh-CN/pdf-bookmarks/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/zh-CN/pdf-bookmarks/SKILL.md",
+      "webPath": "skills/office/word/zh-CN/pdf-bookmarks/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/zh-CN/pdf-bookmarks/",
+      "assets": [
+        "skills/office/word/zh-CN/pdf-bookmarks/assets/pdf-bookmarks.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/zh-CN/restrict-editing",
+      "slug": "restrict-editing",
+      "name": "word-restrict-editing",
+      "title": "限制编辑、例外项与保护表单",
+      "description": "限定可修改的区域或表单域，区分 Windows 例外项与 Mac 文档保护模式。",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "限制编辑",
+        "例外项",
+        "只读",
+        "保护表单"
+      ],
+      "sources": [
+        {
+          "title": "允许对受保护的Word文档的一部分进行更改 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/allow-changes-to-parts-of-a-protected-word-document"
+        },
+        {
+          "title": "在 Word 中创建用户可以填写或打印的表单 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/create-a-form-in-word-that-users-can-complete-or-print"
+        }
+      ],
+      "path": "skills/office/word/zh-CN/restrict-editing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/zh-CN/restrict-editing/SKILL.md",
+      "webPath": "skills/office/word/zh-CN/restrict-editing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/zh-CN/restrict-editing/",
+      "assets": [
+        "skills/office/word/zh-CN/restrict-editing/assets/restrict-editing.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/zh-CN/section-breaks",
+      "slug": "section-breaks",
+      "name": "word-section-breaks",
+      "title": "分节符、奇偶页与节格式",
+      "description": "按起始页位置选择分节符，合并节时保留所需页面设置。",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "分节符",
+        "连续",
+        "奇数页",
+        "偶数页"
+      ],
+      "sources": [
+        {
+          "title": "插入分节符 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/insert-a-section-break"
+        },
+        {
+          "title": "使用分节符更改 Word 文档某一部分中的布局或格式 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/use-section-breaks-to-change-the-layout-or-formatting-in-one-section-of-your-word-document"
+        }
+      ],
+      "path": "skills/office/word/zh-CN/section-breaks/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/zh-CN/section-breaks/SKILL.md",
+      "webPath": "skills/office/word/zh-CN/section-breaks/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/zh-CN/section-breaks/",
+      "assets": [
+        "skills/office/word/zh-CN/section-breaks/assets/section-breaks.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/zh-CN/spacing-grid",
+      "slug": "spacing-grid",
+      "name": "word-spacing-grid",
+      "title": "行距、缩进与文档网格对齐",
+      "description": "区分段间距、行距与节网格的约束，排查行高不一致的问题。",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "行距",
+        "固定值",
+        "对齐到网格",
+        "悬挂缩进"
+      ],
+      "sources": [
+        {
+          "title": "调整缩进和间距 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/adjust-indents-and-spacing"
+        },
+        {
+          "title": "Word 中的键盘快捷方式 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/accessibility/word/keyboard-shortcuts-in-word"
+        }
+      ],
+      "path": "skills/office/word/zh-CN/spacing-grid/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/zh-CN/spacing-grid/SKILL.md",
+      "webPath": "skills/office/word/zh-CN/spacing-grid/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/zh-CN/spacing-grid/",
+      "assets": [
+        "skills/office/word/zh-CN/spacing-grid/assets/spacing-grid.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/zh-CN/special-replace",
+      "slug": "special-replace",
+      "name": "word-special-replace",
+      "title": "特殊字符、剪贴板内容与查找的文字",
+      "description": "区分段落、手动换行与嵌入式图形，替换时复用匹配内容或剪贴板。",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "特殊格式",
+        "段落标记",
+        "手动换行符",
+        "剪贴板",
+        "全部替换"
+      ],
+      "sources": [
+        {
+          "title": "查找和替换Word中的文本 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/training/find-and-replace-text-in-word"
+        },
+        {
+          "title": "Finding and replacing characters using wildcards",
+          "url": "https://wordmvp.com/FAQs/General/UsingWildcards.htm"
+        }
+      ],
+      "path": "skills/office/word/zh-CN/special-replace/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/zh-CN/special-replace/SKILL.md",
+      "webPath": "skills/office/word/zh-CN/special-replace/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/zh-CN/special-replace/",
+      "assets": [
+        "skills/office/word/zh-CN/special-replace/assets/special-replace.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/zh-CN/split-compare-windows",
+      "slug": "split-compare-windows",
+      "name": "word-split-compare-windows",
+      "title": "拆分窗口、并排查看与同步滚动",
+      "description": "在同一文档中独立浏览两处内容，或在 Windows 同步滚动两个文档窗口。",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "拆分",
+        "新建窗口",
+        "并排查看",
+        "同步滚动"
+      ],
+      "sources": [
+        {
+          "title": "Word 中的键盘快捷方式 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/accessibility/word/keyboard-shortcuts-in-word"
+        },
+        {
+          "title": "并排查看文档、比较文档 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/view-and-compare-documents-side-by-side"
+        }
+      ],
+      "path": "skills/office/word/zh-CN/split-compare-windows/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/zh-CN/split-compare-windows/SKILL.md",
+      "webPath": "skills/office/word/zh-CN/split-compare-windows/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/zh-CN/split-compare-windows/",
+      "assets": [
+        "skills/office/word/zh-CN/split-compare-windows/assets/split-compare-windows.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/zh-CN/style-types",
+      "slug": "style-types",
+      "name": "word-style-types",
+      "title": "段落样式、字符样式与链接样式",
+      "description": "按选区范围选择样式类型，用样式基准控制格式如何传递给派生样式。",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "样式",
+        "链接样式",
+        "标题 1",
+        "样式基准"
+      ],
+      "sources": [
+        {
+          "title": "在 Word 中自定义或创建新样式 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/customize-or-create-new-styles"
+        },
+        {
+          "title": "Understanding Styles in Microsoft Word - A Tutorial in the Intermediate Users Guide to Microsoft Word",
+          "url": "https://www.addbalance.com/usersguide/styles.htm"
+        },
+        {
+          "title": "Word 中的键盘快捷方式 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/accessibility/word/keyboard-shortcuts-in-word"
+        }
+      ],
+      "path": "skills/office/word/zh-CN/style-types/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/zh-CN/style-types/SKILL.md",
+      "webPath": "skills/office/word/zh-CN/style-types/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/zh-CN/style-types/",
+      "assets": [
+        "skills/office/word/zh-CN/style-types/assets/style-types.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/zh-CN/styleref-headers",
+      "slug": "styleref-headers",
+      "name": "word-styleref-headers",
+      "title": "用 StyleRef 域生成动态页眉",
+      "description": "提取页面上第一个或最后一个匹配标题，分别显示标题编号和文字。",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "StyleRef 域",
+        "动态页眉",
+        "标题 1",
+        "域代码"
+      ],
+      "sources": [
+        {
+          "title": "字段代码：StyleRef 字段 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/field-codes-styleref-field"
+        },
+        {
+          "title": "Using Fields in Microsoft Word - a Tutorial in the Intermediate Users' Guide to Microsoft Word",
+          "url": "https://www.addbalance.com/usersguide/fields.htm"
+        },
+        {
+          "title": "如何在 Word 文档的页眉或页脚中添加章节标题？",
+          "url": "https://zh-cn.extendoffice.com/documents/word/5449-word-add-chapter-title-to-header.html"
+        }
+      ],
+      "path": "skills/office/word/zh-CN/styleref-headers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/zh-CN/styleref-headers/SKILL.md",
+      "webPath": "skills/office/word/zh-CN/styleref-headers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/zh-CN/styleref-headers/",
+      "assets": [
+        "skills/office/word/zh-CN/styleref-headers/assets/styleref-headers.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/zh-CN/table-formulas",
+      "slug": "table-formulas",
+      "name": "word-table-formulas",
+      "title": "表格公式、位置参数与域更新",
+      "description": "用方向参数或单元格地址计算，在输入变化后更新公式域。",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "公式",
+        "上方求和",
+        "单元格引用",
+        "数字格式"
+      ],
+      "sources": [
+        {
+          "title": "在 Word 表格中使用公式 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/use-a-formula-in-a-word-table"
+        },
+        {
+          "title": "Using Tables for Organizing and Formatting in Microsoft Word",
+          "url": "https://www.addbalance.com/usersguide/tables.htm"
+        }
+      ],
+      "path": "skills/office/word/zh-CN/table-formulas/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/zh-CN/table-formulas/SKILL.md",
+      "webPath": "skills/office/word/zh-CN/table-formulas/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/zh-CN/table-formulas/",
+      "assets": [
+        "skills/office/word/zh-CN/table-formulas/assets/table-formulas.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/zh-CN/table-pagination",
+      "slug": "table-pagination",
+      "name": "word-table-pagination",
+      "title": "重复标题行与表格跨页断行",
+      "description": "在自动分页处重复表头，控制单行或一组表格行能否跨页。",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "重复标题行",
+        "表格属性",
+        "允许跨页断行",
+        "与下段同页"
+      ],
+      "sources": [
+        {
+          "title": "在 Word 中后续页面上重复表标题 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/repeat-table-header-on-subsequent-pages"
+        },
+        {
+          "title": "设置或更改表格属性 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/office/security-privacy/set-or-change-table-properties"
+        },
+        {
+          "title": "如何防止表格在 Word 中跨页断开？",
+          "url": "https://zh-cn.extendoffice.com/documents/word/4543-word-keep-table-rows-on-same-page.html"
+        }
+      ],
+      "path": "skills/office/word/zh-CN/table-pagination/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/zh-CN/table-pagination/SKILL.md",
+      "webPath": "skills/office/word/zh-CN/table-pagination/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/zh-CN/table-pagination/",
+      "assets": [
+        "skills/office/word/zh-CN/table-pagination/assets/table-pagination.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/zh-CN/table-widths",
+      "slug": "table-widths",
+      "name": "word-table-widths",
+      "title": "首选宽度、自动调整与列宽联动",
+      "description": "选择列宽策略，限制表格总宽并控制拖动列线时相邻列的变化。",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "自动调整",
+        "首选宽度",
+        "固定列宽",
+        "单元格边距"
+      ],
+      "sources": [
+        {
+          "title": "设置或更改表格属性 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/office/security-privacy/set-or-change-table-properties"
+        },
+        {
+          "title": "调整表格、列或行的大小 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/resize-a-table-column-or-row"
+        },
+        {
+          "title": "Word 中的键盘快捷方式 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/accessibility/word/keyboard-shortcuts-in-word"
+        }
+      ],
+      "path": "skills/office/word/zh-CN/table-widths/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/zh-CN/table-widths/SKILL.md",
+      "webPath": "skills/office/word/zh-CN/table-widths/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/zh-CN/table-widths/",
+      "assets": [
+        "skills/office/word/zh-CN/table-widths/assets/table-widths.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/zh-CN/tabs-leaders",
+      "slug": "tabs-leaders",
+      "name": "word-tabs-leaders",
+      "title": "制表位对齐、小数点与前导符",
+      "description": "精确定位段落制表位，用前导符填满到右对齐或小数点对齐位置的空白。",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "制表位",
+        "前导符",
+        "小数点对齐",
+        "标尺"
+      ],
+      "sources": [
+        {
+          "title": "在 Word 中插入或添加制表位 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/insert-or-add-tab-stops"
+        },
+        {
+          "title": "在制表位之间显示点或前导符 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/show-dots-or-leaders-between-tabs"
+        },
+        {
+          "title": "Word 中的键盘快捷方式 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/accessibility/word/keyboard-shortcuts-in-word"
+        }
+      ],
+      "path": "skills/office/word/zh-CN/tabs-leaders/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/zh-CN/tabs-leaders/SKILL.md",
+      "webPath": "skills/office/word/zh-CN/tabs-leaders/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/zh-CN/tabs-leaders/",
+      "assets": [
+        "skills/office/word/zh-CN/tabs-leaders/assets/tabs-leaders.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/zh-CN/template-organizer",
+      "slug": "template-organizer",
+      "name": "word-template-organizer",
+      "title": "Word 模板、Normal.dotm 与样式管理器",
+      "description": "区分基于模板新建文档与编辑模板，按名称在文件间复制样式。",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "DOTX",
+        "Normal.dotm",
+        "管理器",
+        "模板和加载项"
+      ],
+      "sources": [
+        {
+          "title": "创建新模板 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/save-a-word-document-as-a-template"
+        },
+        {
+          "title": "Understanding Styles in Microsoft Word - A Tutorial in the Intermediate Users Guide to Microsoft Word",
+          "url": "https://www.addbalance.com/usersguide/styles.htm"
+        }
+      ],
+      "path": "skills/office/word/zh-CN/template-organizer/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/zh-CN/template-organizer/SKILL.md",
+      "webPath": "skills/office/word/zh-CN/template-organizer/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/zh-CN/template-organizer/",
+      "assets": [
+        "skills/office/word/zh-CN/template-organizer/assets/template-organizer.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/zh-CN/text-table-conversion",
+      "slug": "text-table-conversion",
+      "name": "word-text-table-conversion",
+      "title": "文本与表格转换及多关键字排序",
+      "description": "按分隔符将段落拆成表格列，按数据类型整行排序，再转换回分隔文本。",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "文本转换成表格",
+        "排序",
+        "标题行",
+        "表格转换成文本"
+      ],
+      "sources": [
+        {
+          "title": "将文本转换成表格或将表格转换成文本 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/convert-text-to-a-table-or-a-table-to-text"
+        },
+        {
+          "title": "对表格内容排序 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/sort-the-contents-of-a-table"
+        }
+      ],
+      "path": "skills/office/word/zh-CN/text-table-conversion/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/zh-CN/text-table-conversion/SKILL.md",
+      "webPath": "skills/office/word/zh-CN/text-table-conversion/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/zh-CN/text-table-conversion/",
+      "assets": [
+        "skills/office/word/zh-CN/text-table-conversion/assets/text-table-conversion.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/zh-CN/themes-style-sets",
+      "slug": "themes-style-sets",
+      "name": "word-themes-style-sets",
+      "title": "主题、样式集与段落间距预设",
+      "description": "让主题字体、主题颜色与样式定义配合，统一调整文档的段落间距。",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "主题",
+        "样式集",
+        "主题字体",
+        "文档格式"
+      ],
+      "sources": [
+        {
+          "title": "更改主题并将其设为 Word 或 Excel 中的默认主题 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/office/foundations-experiences/change-a-theme-and-make-it-the-default-in-word-or-excel"
+        },
+        {
+          "title": "在 Word 中自定义或创建新样式 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/customize-or-create-new-styles"
+        },
+        {
+          "title": "Understanding Styles in Microsoft Word - A Tutorial in the Intermediate Users Guide to Microsoft Word",
+          "url": "https://www.addbalance.com/usersguide/styles.htm"
+        }
+      ],
+      "path": "skills/office/word/zh-CN/themes-style-sets/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/zh-CN/themes-style-sets/SKILL.md",
+      "webPath": "skills/office/word/zh-CN/themes-style-sets/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/zh-CN/themes-style-sets/",
+      "assets": [
+        "skills/office/word/zh-CN/themes-style-sets/assets/themes-style-sets.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/zh-CN/three-line-tables",
+      "slug": "three-line-tables",
+      "name": "word-three-line-tables",
+      "title": "三线表与局部边框",
+      "description": "分别设置较粗的顶底线和较细的表头线，保留不打印的单元格辅助线。",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "边框和底纹",
+        "线宽",
+        "三线表",
+        "网格线"
+      ],
+      "sources": [
+        {
+          "title": "设置或更改表格属性 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/office/security-privacy/set-or-change-table-properties"
+        },
+        {
+          "title": "Using Tables for Organizing and Formatting in Microsoft Word",
+          "url": "https://www.addbalance.com/usersguide/tables.htm"
+        }
+      ],
+      "path": "skills/office/word/zh-CN/three-line-tables/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/zh-CN/three-line-tables/SKILL.md",
+      "webPath": "skills/office/word/zh-CN/three-line-tables/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/zh-CN/three-line-tables/",
+      "assets": [
+        "skills/office/word/zh-CN/three-line-tables/assets/three-line-tables.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/zh-CN/track-changes",
+      "slug": "track-changes",
+      "name": "word-track-changes",
+      "title": "修订、标记视图与锁定跟踪",
+      "description": "分清修订记录和标记显示的作用，决定保留或撤销哪些改动。",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "修订",
+        "简单标记",
+        "锁定跟踪",
+        "接受",
+        "拒绝"
+      ],
+      "sources": [
+        {
+          "title": "Word 中的修订 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/training/track-changes-in-word"
+        },
+        {
+          "title": "Word 中的键盘快捷方式 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/accessibility/word/keyboard-shortcuts-in-word"
+        }
+      ],
+      "path": "skills/office/word/zh-CN/track-changes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/zh-CN/track-changes/SKILL.md",
+      "webPath": "skills/office/word/zh-CN/track-changes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/zh-CN/track-changes/",
+      "assets": [
+        "skills/office/word/zh-CN/track-changes/assets/track-changes.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/zh-CN/watermark-page-borders",
+      "slug": "watermark-page-borders",
+      "name": "word-watermark-page-borders",
+      "title": "水印位置与分节页面边框",
+      "description": "单独设置锚定在页眉的水印，调整页面边框的应用范围与边距。",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "水印",
+        "页面边框",
+        "度量依据",
+        "页眉"
+      ],
+      "sources": [
+        {
+          "title": "插入水印 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/training/insert-a-watermark"
+        },
+        {
+          "title": "为页面添加边框 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/training/add-a-border-to-a-page"
+        },
+        {
+          "title": "插入水印只在 Word 文档的某些页面上，而不是所有页面",
+          "url": "https://zh-cn.extendoffice.com/documents/word/5605-word-watermark-certain-pages.html"
+        }
+      ],
+      "path": "skills/office/word/zh-CN/watermark-page-borders/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/zh-CN/watermark-page-borders/SKILL.md",
+      "webPath": "skills/office/word/zh-CN/watermark-page-borders/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/zh-CN/watermark-page-borders/",
+      "assets": [
+        "skills/office/word/zh-CN/watermark-page-borders/assets/watermark-page-borders.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/zh-CN/wildcard-groups",
+      "slug": "wildcard-groups",
+      "name": "word-wildcard-groups",
+      "title": "通配符分组、重复次数与替换顺序",
+      "description": "用 Word 通配符捕获变长文字，按组号重新组合每个匹配项。",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "使用通配符",
+        "分组",
+        "反向引用",
+        "字符范围"
+      ],
+      "sources": [
+        {
+          "title": "查找和替换Word中的文本 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/training/find-and-replace-text-in-word"
+        },
+        {
+          "title": "Finding and replacing characters using wildcards",
+          "url": "https://wordmvp.com/FAQs/General/UsingWildcards.htm"
+        }
+      ],
+      "path": "skills/office/word/zh-CN/wildcard-groups/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/zh-CN/wildcard-groups/SKILL.md",
+      "webPath": "skills/office/word/zh-CN/wildcard-groups/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/zh-CN/wildcard-groups/",
+      "assets": [
+        "skills/office/word/zh-CN/wildcard-groups/assets/wildcard-groups.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "word/zh-CN/wrap-anchors",
+      "slug": "wrap-anchors",
+      "name": "word-wrap-anchors",
+      "title": "图片文字环绕、编辑顶点与对象锚点",
+      "description": "沿浮动图片轮廓调整文字流向，区分页面位置和段落锚点。",
+      "app": "word",
+      "appName": "Microsoft Word",
+      "appVersion": "Microsoft 365",
+      "category": "office",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "环绕文字",
+        "编辑环绕顶点",
+        "锁定标记",
+        "对象随文字移动"
+      ],
+      "sources": [
+        {
+          "title": "在 Word 中使文字环绕图片 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/training/wrap-text-around-a-picture-in-word"
+        },
+        {
+          "title": "在 Word 中换行文本和移动图片 | Microsoft Support",
+          "url": "https://support.microsoft.com/zh-cn/word/wrap-text-and-move-pictures-in-word"
+        }
+      ],
+      "path": "skills/office/word/zh-CN/wrap-anchors/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/office/word/zh-CN/wrap-anchors/SKILL.md",
+      "webPath": "skills/office/word/zh-CN/wrap-anchors/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/office/word/zh-CN/wrap-anchors/",
+      "assets": [
+        "skills/office/word/zh-CN/wrap-anchors/assets/wrap-anchors.svg"
       ],
       "imageCount": 1
     },
