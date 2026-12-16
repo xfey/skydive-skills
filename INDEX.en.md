@@ -1915,3 +1915,68 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 - **[Manual and wildcard unions](./skills/data/tableau/en/wildcard-union/SKILL.md)** — Append rows across matching files or sheets and reconcile columns with different headers.
 - **[LOOKUP offsets and moving windows](./skills/data/tableau/en/window-offsets/SKILL.md)** — Locate a neighbor, sum a bounded frame or average the last three marks in partition order.
 - **[Dynamic Zone Visibility and sheet swapping](./skills/data/tableau/en/zone-visibility/SKILL.md)** — Switch entire sheets or containers with complementary Boolean fields and a single parameter.
+
+## OS & Utilities (`system`)
+
+### [Apple Shortcuts](./skills/system/macos-shortcuts/en/INDEX.md)
+
+- **[Action connections and intermediate previews](./skills/system/macos-shortcuts/en/action-connections/SKILL.md)** — Trace implicit input and inspect a value before another action converts it.
+- **[Action library, inspector and run controls](./skills/system/macos-shortcuts/en/action-editor/SKILL.md)** — Arrange actions, switch sidebars and stop a test run from the keyboard.
+- **[Split Screen and app visibility controls](./skills/system/macos-shortcuts/en/app-layout/SKILL.md)** — Pair two apps and distinguish hiding a workspace from quitting its apps.
+- **[Run AppleScript with input lists and records](./skills/system/macos-shortcuts/en/applescript/SKILL.md)** — Read the action’s input list and expose an AppleScript record as a dictionary.
+- **[Make Archive and Extract Archive](./skills/system/macos-shortcuts/en/archives/SKILL.md)** — Control archive membership and choose where expanded items are saved.
+- **[Time, app and device triggers in macOS Tahoe](./skills/system/macos-shortcuts/en/automation-triggers/SKILL.md)** — Pair an event with an existing shortcut and choose when it needs confirmation.
+- **[Import and inspect Automator workflows](./skills/system/macos-shortcuts/en/automator-import/SKILL.md)** — Convert a .workflow file and locate actions that need a native replacement.
+- **[Base64 encoding, decoding and file hashes](./skills/system/macos-shortcuts/en/base64-hash/SKILL.md)** — Keep the original bytes distinct from their text representation when calculating a digest.
+- **[Choose from List with multiple selection](./skills/system/macos-shortcuts/en/choose-list/SKILL.md)** — Start with everything checked and return the selected objects or dictionary values.
+- **[Clipboard input, Local Only and expiration](./skills/system/macos-shortcuts/en/clipboard/SKILL.md)** — Read the current clipboard once and control the lifetime of a new copy.
+- **[Combine Images direction, grid and spacing](./skills/system/macos-shortcuts/en/combine-images/SKILL.md)** — Arrange an ordered image list on one canvas and predict the output dimensions.
+- **[Run shortcuts from Terminal with typed input and output](./skills/system/macos-shortcuts/en/command-line/SKILL.md)** — List, inspect and invoke a shortcut while preserving file input and selecting an output format.
+- **[Crop Image anchors and Overlay Image placement](./skills/system/macos-shortcuts/en/crop-overlay/SKILL.md)** — Set the crop rectangle, then control the foreground and background independently.
+- **[Adjust Date and Get Time Between Dates](./skills/system/macos-shortcuts/en/date-arithmetic/SKILL.md)** — Apply calendar offsets, measure intervals and convert Unix timestamps before formatting.
+- **[Format Date with custom ICU patterns](./skills/system/macos-shortcuts/en/date-format/SKILL.md)** — Distinguish month and minute fields, calendar years and literal separators.
+- **[Build typed dictionaries and parse JSON](./skills/system/macos-shortcuts/en/dictionary-json/SKILL.md)** — Preserve numbers, booleans, arrays and nested objects through JSON conversion.
+- **[Nested keys and Set Dictionary Value](./skills/system/macos-shortcuts/en/dictionary-paths/SKILL.md)** — Read a dotted key path and propagate a modified child dictionary back to its parent.
+- **[Encode Media audio, video and speed settings](./skills/system/macos-shortcuts/en/encode-media/SKILL.md)** — Extract an audio track or choose video size and playback speed before saving.
+- **[Filter Files by metadata, sort order and limit](./skills/system/macos-shortcuts/en/filter-files/SKILL.md)** — Narrow an existing file list and keep the newest or largest matches.
+- **[Set Focus, display, sound and Wi-Fi controls](./skills/system/macos-shortcuts/en/focus-display/SKILL.md)** — Specify a target state, a duration or a toggle and restore numeric levels.
+- **[File references and recursive folder contents](./skills/system/macos-shortcuts/en/folder-contents/SKILL.md)** — Select a fixed file or enumerate the contents of a supplied folder at runtime.
+- **[Custom folders and smart collections](./skills/system/macos-shortcuts/en/folders-collections/SKILL.md)** — Reorganize shortcuts while preserving their menu bar and Quick Action assignments.
+- **[If, Otherwise and multiple conditions](./skills/system/macos-shortcuts/en/if-conditions/SKILL.md)** — Combine typed comparisons with Any or All and retrieve the executed branch’s output.
+- **[Setup and import questions for shared shortcuts](./skills/system/macos-shortcuts/en/import-questions/SKILL.md)** — Replace personal parameters with recipient-supplied values during setup.
+- **[Shortcut Input and the no-input fallback](./skills/system/macos-shortcuts/en/input-fallback/SKILL.md)** — Configure the receive action for both selection-based and standalone runs.
+- **[Run JavaScript for Mac Automation (JXA)](./skills/system/macos-shortcuts/en/jxa/SKILL.md)** — Use the run handler to transform a list or query a scriptable Mac app.
+- **[Global keyboard shortcuts and Spotlight actions](./skills/system/macos-shortcuts/en/keyboard-spotlight/SKILL.md)** — Assign or remove a system-wide key combination and launch by name.
+- **[List construction, one-based indices and ranges](./skills/system/macos-shortcuts/en/list-index/SKILL.md)** — Preserve mixed objects and extract one item or an inclusive slice automatically.
+- **[Magic Variables and their source actions](./skills/system/macos-shortcuts/en/magic-variables/SKILL.md)** — Bind a field to an earlier result, trace the token and clear a binding.
+- **[Set Variable and Add to Variable across loops](./skills/system/macos-shortcuts/en/manual-variables/SKILL.md)** — Decide when to overwrite one value, accumulate items or reuse a Magic Variable.
+- **[Menu bar, Dock wrappers and widgets](./skills/system/macos-shortcuts/en/menu-bar-dock/SKILL.md)** — Choose a persistent launcher for a shortcut or an ordered collection.
+- **[Choose from Menu and branch results](./skills/system/macos-shortcuts/en/menu-branches/SKILL.md)** — Route one choice to its own actions and merge results at End Menu.
+- **[Make PDF, split pages and reassemble selections](./skills/system/macos-shortcuts/en/pdf-pages/SKILL.md)** — Control page order by manipulating a list of single-page PDFs.
+- **[PDF text extraction and image compression](./skills/system/macos-shortcuts/en/pdf-text-size/SKILL.md)** — Read the document’s text layer separately from reducing the size of embedded images.
+- **[Per-shortcut privacy and advanced permissions](./skills/system/macos-shortcuts/en/privacy-permissions/SKILL.md)** — Revoke a saved grant and distinguish app-wide script and data-sharing controls.
+- **[Finder Quick Actions and the Services menu](./skills/system/macos-shortcuts/en/quick-actions/SKILL.md)** — Expose a shortcut to selected files, folders or text in other apps.
+- **[Match Text and numbered capture groups](./skills/system/macos-shortcuts/en/regex-groups/SKILL.md)** — Keep match objects intact until Get Group from Matched Text extracts a capture.
+- **[Replace Text with regular expressions](./skills/system/macos-shortcuts/en/regex-replace/SKILL.md)** — Reorder captures, constrain matches to line boundaries and preserve unmatched text.
+- **[Repeat counts, Repeat Item and collected results](./skills/system/macos-shortcuts/en/repeat-results/SKILL.md)** — Track an item and its index independently and return one result per iteration.
+- **[Resize Image and Convert Image settings](./skills/system/macos-shortcuts/en/resize-convert/SKILL.md)** — Control pixel dimensions separately from output format, quality and metadata.
+- **[Make Rich Text from Markdown or HTML](./skills/system/macos-shortcuts/en/rich-text/SKILL.md)** — Render markup and keep formatting when passing the result to another app.
+- **[Run Shortcut with structured input and output](./skills/system/macos-shortcuts/en/run-shortcut/SKILL.md)** — Call a reusable shortcut with named arguments and return a dictionary to its caller.
+- **[Ask Each Time and typed input prompts](./skills/system/macos-shortcuts/en/runtime-input/SKILL.md)** — Prompt for one action parameter or capture one answer for repeated use.
+- **[Run JavaScript on an active Safari webpage](./skills/system/macos-shortcuts/en/safari-javascript/SKILL.md)** — Pass a live page through Services and return a value with completion().
+- **[Save File destinations, overwrites and Rename File](./skills/system/macos-shortcuts/en/save-rename/SKILL.md)** — Name a generated result or rename an existing file in place.
+- **[Take Screenshot and Live Text recognition](./skills/system/macos-shortcuts/en/screenshot-ocr/SKILL.md)** — Choose a full screen, region or window and extract text from the captured image.
+- **[iCloud links and .shortcut export audiences](./skills/system/macos-shortcuts/en/share-export/SKILL.md)** — Choose a link or file, specify who can import it and locate private sharing settings.
+- **[Share Sheet and Receive What’s On Screen](./skills/system/macos-shortcuts/en/share-screen/SKILL.md)** — Choose explicit sharing or retrieve the current item from a supported app.
+- **[Run Shell Script through stdin or arguments](./skills/system/macos-shortcuts/en/shell-input/SKILL.md)** — Select a shell, preserve argument boundaries and capture standard output.
+- **[Sign exported .shortcut files in Terminal](./skills/system/macos-shortcuts/en/sign-shortcut/SKILL.md)** — Choose a signing mode and write a separate signed file for import.
+- **[Split Text and Combine Text separators](./skills/system/macos-shortcuts/en/split-combine/SKILL.md)** — Turn a string into list items and join them with a different delimiter.
+- **[Stop and Output, Stop Shortcut and Nothing](./skills/system/macos-shortcuts/en/stop-nothing/SKILL.md)** — Return early or break an implicit connection while keeping the next action runnable.
+- **[Duplicate a shortcut and control iCloud Sync](./skills/system/macos-shortcuts/en/sync-duplicates/SKILL.md)** — Keep an editable variant and understand which library changes reach other devices.
+- **[Type conversion and property extraction](./skills/system/macos-shortcuts/en/type-properties/SKILL.md)** — Use the variable editor to extract different properties from one content object.
+- **[URL Encode, Expand URL and Open URLs](./skills/system/macos-shortcuts/en/url-encoding/SKILL.md)** — Escape individual query values, resolve redirects and choose the receiving app.
+- **[Get Contents of URL methods, headers and request bodies](./skills/system/macos-shortcuts/en/url-requests/SKILL.md)** — Configure GET queries or send typed JSON, form fields and binary files.
+- **[Shortcuts URL schemes and x-callback-url](./skills/system/macos-shortcuts/en/url-schemes/SKILL.md)** — Open an editor, run a named shortcut with input or return text to the calling app.
+- **[Use Model input, Follow Up and typed output](./skills/system/macos-shortcuts/en/use-model/SKILL.md)** — Feed an earlier result to Apple Intelligence and choose how its response enters the workflow.
+- **[Wait, Wait to Return and nonblocking feedback](./skills/system/macos-shortcuts/en/wait-comment/SKILL.md)** — Choose a timed delay, a return to Shortcuts or a confirmation dialog.
+- **[Find, move and resize windows across displays](./skills/system/macos-shortcuts/en/window-layout/SKILL.md)** — Target the intended window before applying display, position and size controls.

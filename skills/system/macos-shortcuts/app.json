@@ -1,0 +1,161 @@
+{
+  "id": "macos-shortcuts",
+  "name": "Apple Shortcuts",
+  "shortName": "Shortcuts",
+  "category": "system",
+  "aliases": [
+    "Shortcuts",
+    "Apple Shortcuts",
+    "Shortcuts for Mac",
+    "macOS Shortcuts",
+    "Siri Shortcuts",
+    "快捷指令",
+    "Mac 快捷指令",
+    "苹果快捷指令",
+    "捷径",
+    ".shortcut"
+  ],
+  "description": {
+    "en": "Build Mac workflows with actions, variables and scripts, then run them from Finder, Spotlight or an automation.",
+    "zh-CN": "在 Mac 上用操作、变量和脚本构建工作流程，通过访达、聚焦或自动化运行快捷指令。"
+  },
+  "website": "https://support.apple.com/guide/shortcuts-mac/welcome/mac",
+  "os": [
+    "macos"
+  ],
+  "brandColor": "#6359F5",
+  "sections": [
+    {
+      "id": "editor",
+      "title": {
+        "en": "Editor & Launch",
+        "zh-CN": "编辑与启动"
+      },
+      "skills": [
+        "action-editor",
+        "action-connections",
+        "folders-collections",
+        "quick-actions",
+        "share-screen",
+        "input-fallback",
+        "keyboard-spotlight",
+        "menu-bar-dock",
+        "automation-triggers"
+      ]
+    },
+    {
+      "id": "variables",
+      "title": {
+        "en": "Variables & Collections",
+        "zh-CN": "变量与集合"
+      },
+      "skills": [
+        "magic-variables",
+        "type-properties",
+        "manual-variables",
+        "clipboard",
+        "list-index",
+        "dictionary-json",
+        "dictionary-paths"
+      ]
+    },
+    {
+      "id": "flow",
+      "title": {
+        "en": "Prompts & Flow",
+        "zh-CN": "交互与流程"
+      },
+      "skills": [
+        "runtime-input",
+        "choose-list",
+        "menu-branches",
+        "if-conditions",
+        "repeat-results",
+        "run-shortcut",
+        "stop-nothing",
+        "wait-comment"
+      ]
+    },
+    {
+      "id": "text",
+      "title": {
+        "en": "Text & Dates",
+        "zh-CN": "文本与日期"
+      },
+      "skills": [
+        "split-combine",
+        "regex-groups",
+        "regex-replace",
+        "rich-text",
+        "date-format",
+        "date-arithmetic",
+        "use-model"
+      ]
+    },
+    {
+      "id": "files",
+      "title": {
+        "en": "Files & PDF",
+        "zh-CN": "文件与文稿"
+      },
+      "skills": [
+        "folder-contents",
+        "filter-files",
+        "save-rename",
+        "archives",
+        "pdf-pages",
+        "pdf-text-size"
+      ]
+    },
+    {
+      "id": "media",
+      "title": {
+        "en": "Media & Desktop",
+        "zh-CN": "媒体与桌面"
+      },
+      "skills": [
+        "resize-convert",
+        "crop-overlay",
+        "combine-images",
+        "screenshot-ocr",
+        "encode-media",
+        "window-layout",
+        "app-layout",
+        "focus-display"
+      ]
+    },
+    {
+      "id": "integration",
+      "title": {
+        "en": "Web & Scripting",
+        "zh-CN": "网页与脚本"
+      },
+      "skills": [
+        "url-requests",
+        "url-encoding",
+        "url-schemes",
+        "base64-hash",
+        "shell-input",
+        "applescript",
+        "jxa",
+        "safari-javascript",
+        "command-line"
+      ]
+    },
+    {
+      "id": "sharing",
+      "title": {
+        "en": "Library & Sharing",
+        "zh-CN": "资料库与共享"
+      },
+      "skills": [
+        "sync-duplicates",
+        "automator-import",
+        "privacy-permissions",
+        "import-questions",
+        "share-export",
+        "sign-shortcut"
+      ]
+    }
+  ]
+}

@@ -1915,3 +1915,68 @@
 - **[手动并集与通配符并集](./skills/data/tableau/zh-CN/wildcard-union/SKILL.md)** — 按名称模式追加文件或工作表中的行，并合并表头不一致的列。
 - **[LOOKUP 偏移与移动窗口](./skills/data/tableau/zh-CN/window-offsets/SKILL.md)** — 按分区顺序查找相邻值、求指定区间的和或计算最近三个标记的平均值。
 - **[动态区域可见性与工作表切换](./skills/data/tableau/zh-CN/zone-visibility/SKILL.md)** — 用一个参数和互补的布尔字段切换整张工作表或整个容器。
+
+## 系统与效率工具 (`system`)
+
+### [Apple Shortcuts](./skills/system/macos-shortcuts/zh-CN/INDEX.md)
+
+- **[操作连接与中间结果预览](./skills/system/macos-shortcuts/zh-CN/action-connections/SKILL.md)** — 沿连接线追踪隐式输入，在下一操作转换内容前预览数据。
+- **[操作库、检查器与运行控制](./skills/system/macos-shortcuts/zh-CN/action-editor/SKILL.md)** — 用键盘切换边栏，排列操作并中止试运行。
+- **[分屏与 App 显示控制](./skills/system/macos-shortcuts/zh-CN/app-layout/SKILL.md)** — 配对两个 App，区分隐藏窗口和退出应用的效果。
+- **[运行 AppleScript 并传入列表、返回记录](./skills/system/macos-shortcuts/zh-CN/applescript/SKILL.md)** — 读取操作输入列表，将 AppleScript 记录作为词典输出。
+- **[制作归档与解压缩归档](./skills/system/macos-shortcuts/zh-CN/archives/SKILL.md)** — 控制归档包含的项目，并指定解压后各项的存储位置。
+- **[macOS Tahoe 的时间、App 与设备触发器](./skills/system/macos-shortcuts/zh-CN/automation-triggers/SKILL.md)** — 将事件关联到现有快捷指令，并选择何时需要确认。
+- **[导入并检查“自动操作”工作流程](./skills/system/macos-shortcuts/zh-CN/automator-import/SKILL.md)** — 转换 .workflow 文件，定位需用原生操作替换的步骤。
+- **[Base64 编解码与文件哈希](./skills/system/macos-shortcuts/zh-CN/base64-hash/SKILL.md)** — 区分原始字节和编码后的文本，选择正确的摘要输入。
+- **[从列表中选取多项](./skills/system/macos-shortcuts/zh-CN/choose-list/SKILL.md)** — 默认勾选全部项目，返回所选对象或对应的词典值。
+- **[剪贴板输入、仅限本地与到期时间](./skills/system/macos-shortcuts/zh-CN/clipboard/SKILL.md)** — 读取一次当前剪贴板，并限制新拷贝内容的有效期。
+- **[拼接图像的方向、网格与间距](./skills/system/macos-shortcuts/zh-CN/combine-images/SKILL.md)** — 在同一画布排列有序图像列表并推算输出尺寸。
+- **[从终端调用快捷指令并指定输入输出类型](./skills/system/macos-shortcuts/zh-CN/command-line/SKILL.md)** — 列出、查看和运行快捷指令，保留文件输入并指定输出格式。
+- **[裁剪图像锚点与叠放图像的位置](./skills/system/macos-shortcuts/zh-CN/crop-overlay/SKILL.md)** — 设定裁剪矩形，分别指定前景图与背景图。
+- **[调整日期与获取日期之间的时间](./skills/system/macos-shortcuts/zh-CN/date-arithmetic/SKILL.md)** — 按日历偏移日期、计算间隔，并在格式化前转换 Unix 时间戳。
+- **[用 ICU 自定义模式格式化日期](./skills/system/macos-shortcuts/zh-CN/date-format/SKILL.md)** — 区分月份和分钟、日历年和周年，并插入固定分隔字符。
+- **[构建带类型的词典并解析 JSON](./skills/system/macos-shortcuts/zh-CN/dictionary-json/SKILL.md)** — 在 JSON 转换中保留数字、布尔值、数组和嵌套对象。
+- **[嵌套键与设定词典值](./skills/system/macos-shortcuts/zh-CN/dictionary-paths/SKILL.md)** — 按点分隔的键路径读取数据，再把修改后的子词典写回父词典。
+- **[编码媒体的音频、视频与速度设置](./skills/system/macos-shortcuts/zh-CN/encode-media/SKILL.md)** — 提取音轨，或在存储前指定视频尺寸与播放速度。
+- **[按元数据过滤文件、排序并限制数量](./skills/system/macos-shortcuts/zh-CN/filter-files/SKILL.md)** — 缩小已有文件列表的范围，保留最新或最大的匹配项。
+- **[专注模式、显示、音量与无线局域网控制](./skills/system/macos-shortcuts/zh-CN/focus-display/SKILL.md)** — 指定目标状态、持续时间或切换方式，并恢复原先的数值。
+- **[文件引用与递归获取文件夹内容](./skills/system/macos-shortcuts/zh-CN/folder-contents/SKILL.md)** — 引用固定文件，或运行时列出传入文件夹的内容。
+- **[自定义文件夹与智能精选集](./skills/system/macos-shortcuts/zh-CN/folders-collections/SKILL.md)** — 整理快捷指令，同时保留菜单栏和快速操作的分配。
+- **[如果、否则与多重条件](./skills/system/macos-shortcuts/zh-CN/if-conditions/SKILL.md)** — 用任一或全部组合不同类型的条件，读取实际执行分支的输出。
+- **[共享快捷指令的设置与导入问题](./skills/system/macos-shortcuts/zh-CN/import-questions/SKILL.md)** — 在设置时让接收者填写参数，避免共享个人信息。
+- **[快捷指令输入与无输入时的处理](./skills/system/macos-shortcuts/zh-CN/input-fallback/SKILL.md)** — 用同一接收操作兼容所选内容和独立启动。
+- **[运行用于 Mac 自动化的 JavaScript（JXA）](./skills/system/macos-shortcuts/zh-CN/jxa/SKILL.md)** — 用 run 处理程序转换列表，或查询支持脚本的 Mac App。
+- **[全局键盘快捷键与聚焦操作](./skills/system/macos-shortcuts/zh-CN/keyboard-spotlight/SKILL.md)** — 分配或移除全局按键组合，也可通过名称启动。
+- **[列表构建、从 1 开始的索引与范围](./skills/system/macos-shortcuts/zh-CN/list-index/SKILL.md)** — 保留不同类型的对象，自动取出单项或包含两端的区间。
+- **[魔法变量与来源操作](./skills/system/macos-shortcuts/zh-CN/magic-variables/SKILL.md)** — 将栏位关联到较早的输出，追溯记号来源或清除绑定。
+- **[循环内外的设定变量与添加到变量](./skills/system/macos-shortcuts/zh-CN/manual-variables/SKILL.md)** — 区分覆盖单值、逐项累积和复用魔法变量。
+- **[菜单栏、程序坞启动器与小组件](./skills/system/macos-shortcuts/zh-CN/menu-bar-dock/SKILL.md)** — 为单个快捷指令或有序精选集选择常驻入口。
+- **[从菜单中选取与分支结果](./skills/system/macos-shortcuts/zh-CN/menu-branches/SKILL.md)** — 让每个选项执行各自的操作，并在结束菜单处汇合。
+- **[制作 PDF、拆分页面与重组所选页](./skills/system/macos-shortcuts/zh-CN/pdf-pages/SKILL.md)** — 通过调整单页 PDF 列表控制页面顺序。
+- **[提取 PDF 文本与压缩图像](./skills/system/macos-shortcuts/zh-CN/pdf-text-size/SKILL.md)** — 分别处理文稿的文本层与内嵌图像大小。
+- **[单条快捷指令的隐私与高级权限](./skills/system/macos-shortcuts/zh-CN/privacy-permissions/SKILL.md)** — 撤销已记住的授权，并区分 App 级的脚本与数据共享设置。
+- **[访达快速操作与服务菜单](./skills/system/macos-shortcuts/zh-CN/quick-actions/SKILL.md)** — 让其他 App 对所选文件、文件夹或文本运行快捷指令。
+- **[匹配文本与编号捕获组](./skills/system/macos-shortcuts/zh-CN/regex-groups/SKILL.md)** — 保留匹配对象，供“从匹配的文本中获取组”读取捕获内容。
+- **[用正则表达式替换文本](./skills/system/macos-shortcuts/zh-CN/regex-replace/SKILL.md)** — 重排捕获组，限定行首行尾并保留未匹配内容。
+- **[重复次数、重复项目与重复结果](./skills/system/macos-shortcuts/zh-CN/repeat-results/SKILL.md)** — 分别引用当前项目及其序号，汇集每轮的输出。
+- **[调整图像大小与转换图像设置](./skills/system/macos-shortcuts/zh-CN/resize-convert/SKILL.md)** — 分别设定像素尺寸、输出格式、质量与元数据。
+- **[从 Markdown 或 HTML 制作多信息文本](./skills/system/macos-shortcuts/zh-CN/rich-text/SKILL.md)** — 将标记转换为带格式的内容，传递给其他 App 时保留样式。
+- **[运行快捷指令并传递结构化输入输出](./skills/system/macos-shortcuts/zh-CN/run-shortcut/SKILL.md)** — 将命名参数传入子快捷指令，并向调用方返回词典。
+- **[每次均询问与指定输入类型](./skills/system/macos-shortcuts/zh-CN/runtime-input/SKILL.md)** — 在单个参数处询问，或收集一次回答供多处复用。
+- **[在活跃的 Safari 浏览器网页上运行 JavaScript](./skills/system/macos-shortcuts/zh-CN/safari-javascript/SKILL.md)** — 通过服务传入活动网页，用 completion() 返回结果。
+- **[存储位置、覆盖与重新命名文件](./skills/system/macos-shortcuts/zh-CN/save-rename/SKILL.md)** — 区分为输出命名与修改磁盘上已有文件的名称。
+- **[截屏与实况文本识别](./skills/system/macos-shortcuts/zh-CN/screenshot-ocr/SKILL.md)** — 截取全屏、区域或窗口，从截图中识别文本。
+- **[iCloud 链接与 .shortcut 导出对象](./skills/system/macos-shortcuts/zh-CN/share-export/SKILL.md)** — 选择链接或文件，指定可导入的人并找到私人共享设置。
+- **[共享表单与接收屏幕内容](./skills/system/macos-shortcuts/zh-CN/share-screen/SKILL.md)** — 区分主动共享的选区和受支持 App 提供的当前屏幕项目。
+- **[运行 Shell 脚本的标准输入与参数](./skills/system/macos-shortcuts/zh-CN/shell-input/SKILL.md)** — 选取 Shell，保留各参数边界并获取标准输出。
+- **[在终端中为导出的 .shortcut 文件签名](./skills/system/macos-shortcuts/zh-CN/sign-shortcut/SKILL.md)** — 选择签名模式，生成可供导入的独立签名文件。
+- **[拆分文本与合并文本的分隔符](./skills/system/macos-shortcuts/zh-CN/split-combine/SKILL.md)** — 将字符串拆成列表，再用不同分隔符连接。
+- **[停止并输出、停止快捷指令与无](./skills/system/macos-shortcuts/zh-CN/stop-nothing/SKILL.md)** — 提前返回结果，或仅切断隐式连接并继续运行。
+- **[复制快捷指令与控制 iCloud 同步](./skills/system/macos-shortcuts/zh-CN/sync-duplicates/SKILL.md)** — 保留可独立编辑的副本，区分会同步到其他设备的资料库更改。
+- **[类型转换与属性提取](./skills/system/macos-shortcuts/zh-CN/type-properties/SKILL.md)** — 在变量编辑器中用不同类型读取同一对象的属性。
+- **[URL 编码、展开 URL 与打开 URL](./skills/system/macos-shortcuts/zh-CN/url-encoding/SKILL.md)** — 转义单个查询值，解析重定向并交给对应 App 打开。
+- **[获取 URL 内容的方法、标头与请求体](./skills/system/macos-shortcuts/zh-CN/url-requests/SKILL.md)** — 配置 GET 查询，或发送带类型的 JSON、表单字段及二进制文件。
+- **[快捷指令 URL 方案与 x-callback-url](./skills/system/macos-shortcuts/zh-CN/url-schemes/SKILL.md)** — 打开编辑器、带输入运行指定快捷指令，或将文本返回调用 App。
+- **[使用模型的输入、跟进与输出类型](./skills/system/macos-shortcuts/zh-CN/use-model/SKILL.md)** — 将先前的结果传给 Apple 智能，指定回答如何进入后续流程。
+- **[等待、等待返回与不中断的反馈](./skills/system/macos-shortcuts/zh-CN/wait-comment/SKILL.md)** — 按固定时间、切回快捷指令或确认对话框控制暂停方式。
+- **[跨显示器查找、移动和调整窗口大小](./skills/system/macos-shortcuts/zh-CN/window-layout/SKILL.md)** — 先定位目标窗口，再设定显示器、位置和大小。
