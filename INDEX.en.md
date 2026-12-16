@@ -1042,6 +1042,63 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 
 ## Productivity & Notes (`productivity`)
 
+### [Notion](./skills/productivity/notion/en/INDEX.md)
+
+- **[Slash commands and the block action menu](./skills/productivity/notion/en/block-actions/SKILL.md)** — Insert a block, convert existing content or apply one action to a selection.
+- **[Board groups, sub-groups and empty columns](./skills/productivity/notion/en/board-groups/SKILL.md)** — A board uses one property for columns and another for horizontal lanes.
+- **[Page buttons, block placement and action order](./skills/productivity/notion/en/button-blocks/SKILL.md)** — A page button runs a reusable sequence at its location. A database button runs in the context of a row.
+- **[Calendar dates and timeline ranges](./skills/productivity/notion/en/calendar-timeline/SKILL.md)** — Calendar cards occupy days. Timeline bars encode the start and end of an interval.
+- **[Bar and line charts, grouping and cumulative totals](./skills/productivity/notion/en/chart-axes/SKILL.md)** — The X axis defines buckets and their order. The Y axis measures each bucket or its running total.
+- **[Column drop guides and nested layouts](./skills/productivity/notion/en/column-layouts/SKILL.md)** — The length and orientation of the blue guide determine where a dragged block lands.
+- **[Inline comments, page threads and reopening discussions](./skills/productivity/notion/en/comment-threads/SKILL.md)** — An inline thread follows selected content. Page discussions remain attached to the whole document.
+- **[CSV import, column mapping and merge behavior](./skills/productivity/notion/en/csv-merge/SKILL.md)** — CSV rows become pages and columns become properties. Both import paths append records.
+- **[Dashboard widgets and filters across sources](./skills/productivity/notion/en/dashboard-views/SKILL.md)** — Business and Enterprise dashboards combine views from multiple databases in one layout.
+- **[Database page rules and property access](./skills/productivity/notion/en/database-access/SKILL.md)** — On Business and Enterprise, page rules grant access to records and property rules control individual columns.
+- **[Database automation triggers and action scope](./skills/productivity/notion/en/database-automations/SKILL.md)** — An automation evaluates database events and applies one or more actions to the trigger page or other records.
+- **[Database button properties and current-page variables](./skills/productivity/notion/en/database-buttons/SKILL.md)** — One button definition is shared by all rows. Each click supplies its own page context.
+- **[Database page layouts, pinned properties and tabs](./skills/productivity/notion/en/database-layouts/SKILL.md)** — One layout controls every existing and future page in a database across all views.
+- **[Full-page databases, inline blocks and record opening](./skills/productivity/notion/en/database-placement/SKILL.md)** — Database placement and the way individual records open are separate settings.
+- **[Database defaults and repeating templates](./skills/productivity/notion/en/database-templates/SKILL.md)** — Defaults choose the content of a new page. Repetition creates pages on a schedule.
+- **[Desktop tabs, windows and Command Search](./skills/productivity/notion/en/desktop-navigation/SKILL.md)** — A Notion desktop window holds one workspace. In the web app the browser manages tabs and windows.
+- **[Markdown, HTML and folder imports](./skills/productivity/notion/en/document-import/SKILL.md)** — Document import converts markup to editable blocks. A ZIP can preserve a directory hierarchy and local assets.
+- **[Donut slices, legends and chart drill-down](./skills/productivity/notion/en/donut-charts/SKILL.md)** — Donuts partition a measure by category and let you inspect the records behind a segment.
+- **[Inline and block equations with KaTeX](./skills/productivity/notion/en/equations/SKILL.md)** — Use inline math inside prose or a separate block for a display equation.
+- **[Advanced filter groups and sort precedence](./skills/productivity/notion/en/filters-sorts/SKILL.md)** — Filters decide membership. Sort precedence resolves ties among matching rows.
+- **[Form access, anonymity and response permissions](./skills/productivity/notion/en/form-access/SKILL.md)** — Who can fill out a form, whose name is recorded and who can reopen a response are separate controls.
+- **[Form questions, property mapping and conditional logic](./skills/productivity/notion/en/form-builder/SKILL.md)** — Each form question writes to a database property. Each submission creates one page.
+- **[Date arithmetic, range endpoints and formatted output](./skills/productivity/notion/en/formula-dates/SKILL.md)** — Date functions return different types. Choose a date for scheduling, a number for elapsed time or text for a label.
+- **[Formula editor, property tokens and local variables](./skills/productivity/notion/en/formula-editor/SKILL.md)** — Formulas 2.0 evaluates one expression per row and preserves numbers, dates, lists and page references.
+- **[Clamped progress bars and styled status badges](./skills/productivity/notion/en/formula-progress/SKILL.md)** — Keep a numeric ratio for sorting and derive text for display in a second formula.
+- **[Formula lists across relations with filter, map and sum](./skills/productivity/notion/en/formula-relation-lists/SKILL.md)** — A relation returns a list of pages even when limited to one page. Formulas 2.0 can read each page’s properties directly.
+- **[Toggle headings, callouts and table of contents](./skills/productivity/notion/en/headings-and-callouts/SKILL.md)** — Heading level controls outline depth. Block indentation controls which content folds.
+- **[Linked database views and source switching](./skills/productivity/notion/en/linked-views/SKILL.md)** — Views keep their own filters, sorts and groups. Linked pages and property definitions still belong to the source.
+- **[List rows, gallery previews and feed cards](./skills/productivity/notion/en/list-gallery-feed/SKILL.md)** — Choose among compact metadata, visual previews and a scrollable discussion surface for the same pages.
+- **[Map pins and place property selection](./skills/productivity/notion/en/map-view/SKILL.md)** — A map plots one place property per view and displays up to 100 items at once.
+- **[Markdown triggers and keyboard block editing](./skills/productivity/notion/en/markdown-shortcuts/SKILL.md)** — The start of a block accepts structural prefixes. Paired markers format text within it.
+- **[Page and person mentions, backlinks and reminders](./skills/productivity/notion/en/mentions-backlinks/SKILL.md)** — An @ mention can link to a page, notify a person or carry a scheduled reminder.
+- **[Mermaid diagrams in code blocks](./skills/productivity/notion/en/mermaid-diagrams/SKILL.md)** — The code block’s language determines whether Mermaid source can render as a diagram.
+- **[Desktop offline pages, database limits and sync](./skills/productivity/notion/en/offline-pages/SKILL.md)** — Offline downloads belong to a device. The desktop and mobile apps support them, while the web browser requires a connection.
+- **[Markdown and CSV, HTML and scaled PDF exports](./skills/productivity/notion/en/page-export/SKILL.md)** — Choose structured files for reuse, HTML for browsing or a paginated PDF for fixed output.
+- **[Page appearance, page lock and database lock](./skills/productivity/notion/en/page-style-lock/SKILL.md)** — Page styling affects the current document. The two lock switches protect different kinds of edits.
+- **[Quick Find, search filters and keyboard focus](./skills/productivity/notion/en/quick-find/SKILL.md)** — Choose a search scope according to where the matching text lives.
+- **[Relation direction, page limits and display modes](./skills/productivity/notion/en/relations/SKILL.md)** — A relation stores page references. Direction determines where those links can be edited.
+- **[Rollup inputs, counts, percentages and ranges](./skills/productivity/notion/en/rollups/SKILL.md)** — Each rollup follows one relation, reads one property and applies a calculation per source page.
+- **[Guest invitations, general access and permission levels](./skills/productivity/notion/en/sharing-guests/SKILL.md)** — A guest receives access to specific pages. General access can extend the same content to a larger audience.
+- **[Simple table sizing, merges and database conversion](./skills/productivity/notion/en/simple-tables/SKILL.md)** — Use a table block for a fixed grid and convert it when rows need their own pages.
+- **[Site headers, navigation and custom domains](./skills/productivity/notion/en/site-customization/SKILL.md)** — Site customization controls the public header. Domain mapping connects a hostname you already own.
+- **[Site publishing, indexing and template duplication](./skills/productivity/notion/en/site-publishing/SKILL.md)** — Publishing creates a public site with separate controls for discovery and duplication.
+- **[Status groups and conditional colors](./skills/productivity/notion/en/status-and-color/SKILL.md)** — Status labels belong to three fixed groups. Conditional colors add a separate display rule per view.
+- **[Sub-item nesting, filtering and parent operations](./skills/productivity/notion/en/sub-items/SKILL.md)** — Sub-items are database pages with their own properties and a parent link.
+- **[Synced blocks, originals and detached copies](./skills/productivity/notion/en/synced-blocks/SKILL.md)** — Every linked instance edits the same content. Access follows the page holding the original.
+- **[Table visibility, frozen columns and calculations](./skills/productivity/notion/en/table-columns/SKILL.md)** — A database column corresponds to a property. Each table view controls how it is shown and summarized.
+- **[Teamspace membership and inherited permissions](./skills/productivity/notion/en/teamspaces/SKILL.md)** — Teamspace type controls discovery and joining. Page permissions determine what members can do inside.
+- **[Self-referential filters in database templates](./skills/productivity/notion/en/template-linked-filters/SKILL.md)** — Bind an embedded view to each newly created parent through a relation filter.
+- **[Timeline dependencies and automatic date shifts](./skills/productivity/notion/en/timeline-dependencies/SKILL.md)** — A dependency orders two pages in time. The shift policy determines whether moving the predecessor also moves the successor.
+- **[Automatic IDs, prefixes and direct links](./skills/productivity/notion/en/unique-id/SKILL.md)** — IDs identify pages independently of the current sort order and visible row number.
+- **[Version history and database restore scope](./skills/productivity/notion/en/version-history/SKILL.md)** — Restore an entire snapshot or copy selected content from an earlier revision.
+- **[Webhook actions, property selection and headers](./skills/productivity/notion/en/webhook-actions/SKILL.md)** — Paid plans can send an HTTP POST from a button or database automation to a receiving URL.
+- **[Wiki ownership, verification badges and expiry](./skills/productivity/notion/en/wiki-verification/SKILL.md)** — Verification marks reviewed pages in search and mentions and assigns responsibility for renewal.
+
 ### [Obsidian](./skills/productivity/obsidian/en/INDEX.md)
 
 - **[Themes, CSS snippets and per-note classes](./skills/productivity/obsidian/en/appearance-snippets/SKILL.md)** — Switch themes, reload local stylesheets and restrict a rule to notes with a matching cssclasses value.

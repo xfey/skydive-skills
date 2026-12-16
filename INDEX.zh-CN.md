@@ -1042,6 +1042,63 @@
 
 ## 效率与笔记 (`productivity`)
 
+### [Notion](./skills/productivity/notion/zh-CN/INDEX.md)
+
+- **[斜杠命令与区块操作菜单](./skills/productivity/notion/zh-CN/block-actions/SKILL.md)** — 用斜杠插入或转换区块，批量修改选中内容。
+- **[看板分组、子分组与空列](./skills/productivity/notion/zh-CN/board-groups/SKILL.md)** — 看板用一个属性划分列，再用另一个属性划分横向分区。
+- **[页面按钮、区块插入位置与执行顺序](./skills/productivity/notion/zh-CN/button-blocks/SKILL.md)** — 页面按钮在所在位置运行一组操作，数据库按钮则以当前记录为上下文。
+- **[日历日期与时间轴区间](./skills/productivity/notion/zh-CN/calendar-timeline/SKILL.md)** — 日历卡片落在具体日期上，时间轴条形两端表示区间起止。
+- **[条形图与折线图的坐标轴、分组和累积值](./skills/productivity/notion/zh-CN/chart-axes/SKILL.md)** — X 轴确定分桶及顺序，Y 轴表示各桶数值或累计值。
+- **[分栏拖放指示线与嵌套分栏](./skills/productivity/notion/zh-CN/column-layouts/SKILL.md)** — 蓝色指示线的方向和跨度决定区块落在哪一层、哪一栏。
+- **[行内评论、页面会话与重新打开讨论](./skills/productivity/notion/zh-CN/comment-threads/SKILL.md)** — 行内会话定位到所选内容，页面讨论则附在整个文档上。
+- **[导入 CSV、列映射与合并行为](./skills/productivity/notion/zh-CN/csv-merge/SKILL.md)** — CSV 每行生成一个页面，每列对应一个属性。两种导入路径都会新增记录。
+- **[管理面板小组件与跨信息源筛选](./skills/productivity/notion/zh-CN/dashboard-views/SKILL.md)** — 商业版与企业版可在管理面板中组合多个数据库的视图。
+- **[数据库页面规则与属性访问权限](./skills/productivity/notion/zh-CN/database-access/SKILL.md)** — 商业版与企业版可用页面规则授予记录访问权限，再用属性规则限制具体列。
+- **[数据库自动化触发条件与操作范围](./skills/productivity/notion/zh-CN/database-automations/SKILL.md)** — 自动化根据数据库事件判断是否执行，对触发页或其他记录运行一组操作。
+- **[数据库按钮属性与当前页面变量](./skills/productivity/notion/zh-CN/database-buttons/SKILL.md)** — 各行共用一套按钮定义，每次点击传入所在行的页面。
+- **[数据库页面布局、固定属性与选项卡](./skills/productivity/notion/zh-CN/database-layouts/SKILL.md)** — 同一数据库的所有视图共用页面布局，已有和新建页面都适用。
+- **[整页数据库、行内区块与记录打开方式](./skills/productivity/notion/zh-CN/database-placement/SKILL.md)** — 数据库所在位置与单条记录的打开方式可分别设置。
+- **[数据库默认模板与重复模板](./skills/productivity/notion/zh-CN/database-templates/SKILL.md)** — 默认模板决定新建页面的内容，重复模板按时间表直接生成页面。
+- **[桌面端选项卡、窗口与命令搜索](./skills/productivity/notion/zh-CN/desktop-navigation/SKILL.md)** — Notion 桌面端每个窗口对应一个工作空间，网页版由浏览器管理选项卡与窗口。
+- **[Markdown、HTML 与文件夹导入](./skills/productivity/notion/zh-CN/document-import/SKILL.md)** — 文档导入将标记转换为可编辑区块，ZIP 可保留目录层级和本地资源。
+- **[环状图切片、图例与明细下钻](./skills/productivity/notion/zh-CN/donut-charts/SKILL.md)** — 环状图按类别拆分指标，点击切片可查看对应记录。
+- **[KaTeX 行内公式与独立公式区块](./skills/productivity/notion/zh-CN/equations/SKILL.md)** — 短公式随段落排版，独立公式区块可单独移动和编辑。
+- **[高级筛选分组与多级排序优先级](./skills/productivity/notion/zh-CN/filters-sorts/SKILL.md)** — 筛选决定哪些行入选，排序优先级决定同值行的先后。
+- **[表单填写权限、匿名回复与提交访问权限](./skills/productivity/notion/zh-CN/form-access/SKILL.md)** — 填写资格、是否记录身份以及能否重新打开回复由不同设置控制。
+- **[表单问题、属性映射与条件逻辑](./skills/productivity/notion/zh-CN/form-builder/SKILL.md)** — 每个问题对应数据库属性，每次提交生成一个页面。
+- **[日期运算、区间端点与文本格式](./skills/productivity/notion/zh-CN/formula-dates/SKILL.md)** — 日期函数返回不同类型。排期用日期，计算间隔用数字，标签用文本。
+- **[公式编辑器、属性引用与局部变量](./skills/productivity/notion/zh-CN/formula-editor/SKILL.md)** — Formulas 2.0 逐行计算表达式，保留数字、日期、列表和页面引用等类型。
+- **[限制进度范围与生成彩色状态标签](./skills/productivity/notion/zh-CN/formula-progress/SKILL.md)** — 保留数字比例用于排序，另用公式生成展示文本。
+- **[用 filter、map、sum 直接计算关联列表](./skills/productivity/notion/zh-CN/formula-relation-lists/SKILL.md)** — 即使限制为一页，关联返回的仍是页面列表。Formulas 2.0 可直接读取各页属性。
+- **[折叠标题、标注与目录层级](./skills/productivity/notion/zh-CN/headings-and-callouts/SKILL.md)** — 标题级别决定目录层次，区块缩进决定折叠范围。
+- **[数据库链接视图与数据源切换](./skills/productivity/notion/zh-CN/linked-views/SKILL.md)** — 每个链接视图独立筛选、排序和分组，页面与属性定义仍归源数据库所有。
+- **[列表行、画廊预览与动态卡片](./skills/productivity/notion/zh-CN/list-gallery-feed/SKILL.md)** — 同一组页面可紧凑显示属性、平铺预览，或纵向浏览并评论。
+- **[地图标记与地点属性选择](./skills/productivity/notion/zh-CN/map-view/SKILL.md)** — 每个地图视图依据一个地点属性定位，同时最多显示 100 条记录。
+- **[Markdown 自动格式与区块编辑快捷键](./skills/productivity/notion/zh-CN/markdown-shortcuts/SKILL.md)** — 行首标记决定区块类型，成对标记只改变其中的文字格式。
+- **[页面与人员提及、反向链接和提醒](./skills/productivity/notion/zh-CN/mentions-backlinks/SKILL.md)** — 输入 @ 可链接页面、通知成员或设置定时提醒。
+- **[代码区块中的 Mermaid 图表](./skills/productivity/notion/zh-CN/mermaid-diagrams/SKILL.md)** — 代码区块的语言设置决定 Mermaid 源码能否渲染为图表。
+- **[桌面端离线页面、数据库限制与同步](./skills/productivity/notion/zh-CN/offline-pages/SKILL.md)** — 离线下载按设备保存。桌面和移动应用支持离线，网页版需要网络连接。
+- **[Markdown 与 CSV、HTML 及 PDF 缩放导出](./skills/productivity/notion/zh-CN/page-export/SKILL.md)** — 按用途选择可复用的结构化文件、供浏览的 HTML 或固定分页的 PDF。
+- **[页面外观、锁定页面与锁定数据库](./skills/productivity/notion/zh-CN/page-style-lock/SKILL.md)** — 页面样式作用于当前文档，两种锁定开关限制的编辑范围不同。
+- **[快速查找、搜索筛选与键盘焦点](./skills/productivity/notion/zh-CN/quick-find/SKILL.md)** — 根据文字所在位置选择搜索范围。
+- **[关联方向、页面数量限制与显示方式](./skills/productivity/notion/zh-CN/relations/SKILL.md)** — 关联存储页面引用，方向决定在哪些位置可以编辑连接。
+- **[汇总输入、计数、百分比与范围](./skills/productivity/notion/zh-CN/rollups/SKILL.md)** — 每个汇总沿一个关联读取一个属性，再为每个源页面独立计算。
+- **[访客邀请、常规访问权限与权限级别](./skills/productivity/notion/zh-CN/sharing-guests/SKILL.md)** — 访客按页面获得权限，常规访问权限可进一步扩大可见范围。
+- **[简单表格尺寸、合并与数据库转换](./skills/productivity/notion/zh-CN/simple-tables/SKILL.md)** — 表格区块适合固定网格，需要逐行打开页面时可转为数据库。
+- **[网站页首、导航与自定义域名](./skills/productivity/notion/zh-CN/site-customization/SKILL.md)** — 网站自定义设置控制公开页首，域名映射负责连接已有主机名。
+- **[网站发布、搜索引擎索引与模板复制](./skills/productivity/notion/zh-CN/site-publishing/SKILL.md)** — 发布会创建公开网站，搜索发现与模板复制可分别控制。
+- **[状态分类与条件颜色](./skills/productivity/notion/zh-CN/status-and-color/SKILL.md)** — 状态标签归属三个固定类别，各视图还可独立设置条件颜色。
+- **[子项嵌套、筛选范围与父项操作](./skills/productivity/notion/zh-CN/sub-items/SKILL.md)** — 子项是拥有独立属性并关联父项的数据库页面。
+- **[同步区块、原始位置与取消同步](./skills/productivity/notion/zh-CN/synced-blocks/SKILL.md)** — 各同步位置共用一份内容，访问权限取决于原始区块所在页面。
+- **[表格属性可见性、冻结列与列计算](./skills/productivity/notion/zh-CN/table-columns/SKILL.md)** — 数据库一列对应一个属性，各表格视图分别决定显示方式和统计口径。
+- **[团队协作区成员资格与权限继承](./skills/productivity/notion/zh-CN/teamspaces/SKILL.md)** — 团队协作区类型决定能否发现和加入，页面权限决定成员能执行的操作。
+- **[数据库模板内链接视图的自引用筛选](./skills/productivity/notion/zh-CN/template-linked-filters/SKILL.md)** — 通过关联筛选让嵌入视图随新建父页面自动绑定。
+- **[时间轴依赖项与日期自动偏移](./skills/productivity/notion/zh-CN/timeline-dependencies/SKILL.md)** — 依赖项规定页面之间的先后关系。偏移策略决定前项改期时后项是否跟随。
+- **[自动编号、ID 前缀与直达链接](./skills/productivity/notion/zh-CN/unique-id/SKILL.md)** — ID 标识页面，不受当前排序和可见行号影响。
+- **[版本历史记录与数据库恢复范围](./skills/productivity/notion/zh-CN/version-history/SKILL.md)** — 可以恢复整个快照，也可以仅从旧版复制部分内容。
+- **[Webhook 操作、属性选择与自定义标头](./skills/productivity/notion/zh-CN/webhook-actions/SKILL.md)** — 付费方案可用按钮或数据库自动化向接收网址发送 HTTP POST 请求。
+- **[Wikis 百科所有者、验证标记与到期提醒](./skills/productivity/notion/zh-CN/wiki-verification/SKILL.md)** — 验证标记出现在搜索与提及中，到期时由页面所有者负责续验。
+
 ### [Obsidian](./skills/productivity/obsidian/zh-CN/INDEX.md)
 
 - **[主题、CSS 样式代码片段与单篇笔记样式](./skills/productivity/obsidian/zh-CN/appearance-snippets/SKILL.md)** — 切换主题，重新加载本地样式表，用 cssclasses 限定规则生效的笔记。
