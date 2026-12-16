@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" role="img" aria-labelledby="title desc" font-family="Arial, PingFang SC, Noto Sans CJK SC, DejaVu Sans, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">REGEX 条件与捕获组</title>
+<desc id="desc">输入 → AB-12 CD-34 → 2 个匹配项 · 出现次数 → −1 → CD-34 · 捕获组 → 1 → 34</desc>
+<rect x="0" y="0" width="960" height="320" rx="22" fill="#0b1727" stroke="none" stroke-width="2"/>
+<rect x="27" y="36" width="6" height="13" rx="2" fill="#65ecae" stroke="none" stroke-width="2"/>
+<rect x="36" y="25" width="6" height="24" rx="2" fill="#65ecae" stroke="none" stroke-width="2"/>
+<rect x="45" y="31" width="6" height="18" rx="2" fill="#65ecae" stroke="none" stroke-width="2"/>
+<rect x="54" y="19" width="6" height="30" rx="2" fill="#65ecae" stroke="none" stroke-width="2"/>
+<text x="80" y="44" font-size="26" font-weight="600" text-anchor="start" fill="#f2f7fd" data-width="853">REGEX 条件与捕获组</text>
+<rect x="24" y="68" width="292" height="230" rx="16" fill="#122339" stroke="#223b53" stroke-width="1"/>
+<text x="170" y="102" font-size="22" font-weight="600" text-anchor="middle" fill="#79c7ff" data-width="265">输入</text>
+<g transform="translate(64 119)">
+<rect x="7" y="20" width="45" height="42" rx="6" fill="#36516b" stroke="none" stroke-width="2"/>
+<text x="29.5" y="48.0" font-size="19" font-weight="600" text-anchor="middle" fill="#f2f7fd" data-width="41.0">AB</text>
+<rect x="58" y="20" width="45" height="42" rx="6" fill="#36516b" stroke="none" stroke-width="2"/>
+<text x="80.5" y="48.0" font-size="19" font-weight="600" text-anchor="middle" fill="#f2f7fd" data-width="41.0">12</text>
+<rect x="109" y="20" width="45" height="42" rx="6" fill="#36516b" stroke="none" stroke-width="2"/>
+<text x="131.5" y="48.0" font-size="19" font-weight="600" text-anchor="middle" fill="#f2f7fd" data-width="41.0">CD</text>
+<rect x="160" y="20" width="45" height="42" rx="6" fill="#36516b" stroke="none" stroke-width="2"/>
+<text x="182.5" y="48.0" font-size="19" font-weight="600" text-anchor="middle" fill="#f2f7fd" data-width="41.0">34</text>
+</g>
+<text x="170" y="237" font-size="23" font-weight="600" text-anchor="middle" fill="#f2f7fd" data-width="265">AB-12 CD-34</text>
+<text x="170" y="273" font-size="20" font-weight="500" text-anchor="middle" fill="#b5cadd" data-width="265">2 个匹配项</text>
+<rect x="334" y="68" width="292" height="230" rx="16" fill="#122339" stroke="#223b53" stroke-width="1"/>
+<text x="480" y="102" font-size="22" font-weight="600" text-anchor="middle" fill="#ffcb72" data-width="265">出现次数</text>
+<g transform="translate(374 119)">
+<rect x="7" y="20" width="45" height="42" rx="6" fill="#36516b" stroke="none" stroke-width="2"/>
+<text x="29.5" y="48.0" font-size="19" font-weight="600" text-anchor="middle" fill="#f2f7fd" data-width="41.0">AB</text>
+<rect x="58" y="20" width="45" height="42" rx="6" fill="#36516b" stroke="none" stroke-width="2"/>
+<text x="80.5" y="48.0" font-size="19" font-weight="600" text-anchor="middle" fill="#f2f7fd" data-width="41.0">12</text>
+<rect x="109" y="20" width="45" height="42" rx="6" fill="#ffcb72" stroke="none" stroke-width="2"/>
+<text x="131.5" y="48.0" font-size="19" font-weight="600" text-anchor="middle" fill="#0b1727" data-width="41.0">CD</text>
+<rect x="160" y="20" width="45" height="42" rx="6" fill="#ffcb72" stroke="none" stroke-width="2"/>
+<text x="182.5" y="48.0" font-size="19" font-weight="600" text-anchor="middle" fill="#0b1727" data-width="41.0">34</text>
+</g>
+<text x="480" y="237" font-size="23" font-weight="600" text-anchor="middle" fill="#f2f7fd" data-width="265">−1</text>
+<text x="480" y="273" font-size="20" font-weight="500" text-anchor="middle" fill="#b5cadd" data-width="265">CD-34</text>
+<rect x="644" y="68" width="292" height="230" rx="16" fill="#122339" stroke="#223b53" stroke-width="1"/>
+<text x="790" y="102" font-size="22" font-weight="600" text-anchor="middle" fill="#65ecae" data-width="265">捕获组</text>
+<g transform="translate(684 119)">
+<rect x="7" y="20" width="45" height="42" rx="6" fill="#36516b" stroke="none" stroke-width="2"/>
+<text x="29.5" y="48.0" font-size="19" font-weight="600" text-anchor="middle" fill="#f2f7fd" data-width="41.0">AB</text>
+<rect x="58" y="20" width="45" height="42" rx="6" fill="#36516b" stroke="none" stroke-width="2"/>
+<text x="80.5" y="48.0" font-size="19" font-weight="600" text-anchor="middle" fill="#f2f7fd" data-width="41.0">12</text>
+<rect x="109" y="20" width="45" height="42" rx="6" fill="#36516b" stroke="none" stroke-width="2"/>
+<text x="131.5" y="48.0" font-size="19" font-weight="600" text-anchor="middle" fill="#f2f7fd" data-width="41.0">CD</text>
+<rect x="160" y="20" width="45" height="42" rx="6" fill="#65ecae" stroke="none" stroke-width="2"/>
+<text x="182.5" y="48.0" font-size="19" font-weight="600" text-anchor="middle" fill="#0b1727" data-width="41.0">34</text>
+</g>
+<text x="790" y="237" font-size="23" font-weight="600" text-anchor="middle" fill="#f2f7fd" data-width="265">1</text>
+<text x="790" y="273" font-size="20" font-weight="500" text-anchor="middle" fill="#b5cadd" data-width="265">34</text>
+</svg>

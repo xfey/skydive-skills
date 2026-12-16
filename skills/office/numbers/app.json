@@ -1,0 +1,170 @@
+{
+  "id": "numbers",
+  "name": "Apple Numbers",
+  "shortName": "Numbers",
+  "category": "office",
+  "aliases": [
+    "numbers",
+    "Apple Numbers",
+    "Numbers for Mac",
+    "iWork Numbers",
+    "Numbers 表格",
+    "苹果表格",
+    "电子表格",
+    ".numbers",
+    ".nmbtemplate"
+  ],
+  "description": {
+    "en": "Arrange independent tables on a sheet, build calculations and controls, and explore data with categories, pivot tables and interactive charts.",
+    "zh-CN": "在工作表上自由排列独立表格，设置公式与交互控制，用分类、数据透视表和交互式图表分析数据。"
+  },
+  "website": "https://www.apple.com/numbers/",
+  "os": [
+    "macos"
+  ],
+  "brandColor": "#20AE50",
+  "sections": [
+    {
+      "id": "tables",
+      "title": {
+        "en": "Tables",
+        "zh-CN": "表格"
+      },
+      "skills": [
+        "sheet-canvas",
+        "table-selection",
+        "headers-footers",
+        "table-growth",
+        "transpose",
+        "merge-cells",
+        "table-styles",
+        "borders-banding",
+        "autofill",
+        "instant-calculations"
+      ]
+    },
+    {
+      "id": "cells",
+      "title": {
+        "en": "Cells",
+        "zh-CN": "单元格"
+      },
+      "skills": [
+        "checkboxes",
+        "star-ratings",
+        "sliders-steppers",
+        "pop-up-menus",
+        "number-formats",
+        "custom-formats",
+        "date-duration",
+        "conditional-highlighting"
+      ]
+    },
+    {
+      "id": "formulas",
+      "title": {
+        "en": "Formulas",
+        "zh-CN": "公式"
+      },
+      "skills": [
+        "formula-editor",
+        "absolute-references",
+        "named-references",
+        "formula-results",
+        "lookup",
+        "conditional-aggregates",
+        "spilled-arrays",
+        "array-sorting",
+        "let-lambda",
+        "market-functions",
+        "regex-extraction",
+        "text-delimiters"
+      ]
+    },
+    {
+      "id": "organize",
+      "title": {
+        "en": "Organize",
+        "zh-CN": "整理"
+      },
+      "skills": [
+        "smart-categories",
+        "category-groups",
+        "summary-rows",
+        "multi-column-sort",
+        "quick-filter",
+        "filter-rules"
+      ]
+    },
+    {
+      "id": "pivot",
+      "title": {
+        "en": "Pivot Tables",
+        "zh-CN": "数据透视"
+      },
+      "skills": [
+        "pivot-source",
+        "pivot-fields",
+        "pivot-groups",
+        "pivot-calculations",
+        "pivot-filters",
+        "pivot-refresh",
+        "pivot-charts"
+      ]
+    },
+    {
+      "id": "charts",
+      "title": {
+        "en": "Charts",
+        "zh-CN": "图表"
+      },
+      "skills": [
+        "chart-references",
+        "interactive-charts",
+        "mixed-axis",
+        "scatter-bubble",
+        "error-bars",
+        "trendlines",
+        "radar",
+        "axis-reference-lines",
+        "chart-labels"
+      ]
+    },
+    {
+      "id": "layout",
+      "title": {
+        "en": "Layout",
+        "zh-CN": "布局"
+      },
+      "skills": [
+        "align-guides",
+        "group-lock",
+        "shape-operations",
+        "image-gallery",
+        "equations",
+        "sheet-links",
+        "print-scaling",
+        "page-headers-pdf"
+      ]
+    },
+    {
+      "id": "files",
+      "title": {
+        "en": "Files",
+        "zh-CN": "文件"
+      },
+      "skills": [
+        "delimited-import",
+        "fixed-width",
+        "excel-exchange",
+        "custom-templates",
+        "passwords",
+        "version-history",
+        "icloud-sharing",
+        "activity-comments",
+        "shortcuts",
+        "applescript"
+      ]
+    }
+  ]
+}

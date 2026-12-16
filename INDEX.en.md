@@ -1708,6 +1708,79 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 - **[Text and table delivery by paragraph, bullet group or row](./skills/office/keynote/en/text-table-builds/SKILL.md)** — Divide a single text box or table into separately timed reveals and exits.
 - **[Transparent movie export with Apple ProRes 4444](./skills/office/keynote/en/transparent-prores/SKILL.md)** — Preserve the alpha channel of animated objects for compositing over other footage.
 
+### [Apple Numbers](./skills/office/numbers/en/INDEX.md)
+
+- **[Preserve row and column references](./skills/office/numbers/en/absolute-references/SKILL.md)** — Control which coordinates change when a formula is filled down or across.
+- **[Activity, participant cursors and cell comments](./skills/office/numbers/en/activity-comments/SKILL.md)** — Locate recent edits, configure notifications and navigate comment threads from the keyboard.
+- **[Alignment guides, coordinates and spacing](./skills/office/numbers/en/align-guides/SKILL.md)** — Position objects numerically, distribute equal gaps and pin guides to the sheet.
+- **[Inspect Numbers objects in Script Editor](./skills/office/numbers/en/applescript/SKILL.md)** — Use the scripting dictionary to target the correct document, sheet, table and cell.
+- **[SORT and SORTBY array order](./skills/office/numbers/en/array-sorting/SKILL.md)** — Produce a sorted copy using an internal column, external key or sequence of tie-breakers.
+- **[Autofill handles and sequence patterns](./skills/office/numbers/en/autofill/SKILL.md)** — Extend a formula, repeat a format or extrapolate two seed values with the keyboard.
+- **[Axis scales and reference lines](./skills/office/numbers/en/axis-reference-lines/SKILL.md)** — Set consistent value limits and mark fixed thresholds or computed statistics.
+- **[Cell borders, gridlines and alternate rows](./skills/office/numbers/en/borders-banding/SKILL.md)** — Style selected edges independently from the table outline and row banding.
+- **[Manual groups and date granularity](./skills/office/numbers/en/category-groups/SKILL.md)** — Group selected rows directly or change how an existing date column is bucketed.
+- **[Series labels and stacked totals](./skills/office/numbers/en/chart-labels/SKILL.md)** — Format individual points, preserve source formats and label the total above a stack.
+- **[Chart references, orientation and hidden data](./skills/office/numbers/en/chart-references/SKILL.md)** — Build a chart from several tables and edit the plotted range, series order and visibility.
+- **[Checkbox states and batch toggles](./skills/office/numbers/en/checkboxes/SKILL.md)** — Set mixed selections consistently and use the resulting Boolean values in formulas.
+- **[SUMIFS and COUNTIFS criteria pairs](./skills/office/numbers/en/conditional-aggregates/SKILL.md)** — Align test ranges and construct numeric or text criteria from editable cells.
+- **[Conditional highlighting and rule priority](./skills/office/numbers/en/conditional-highlighting/SKILL.md)** — Compare cells with moving thresholds, prioritize overlapping matches and reuse rule sets.
+- **[Custom number, date and text tokens](./skills/office/numbers/en/custom-formats/SKILL.md)** — Compose reusable displays with token menus, literal text and conditional number rules.
+- **[Custom templates and the template chooser](./skills/office/numbers/en/custom-templates/SKILL.md)** — Preserve a reusable sheet structure in My Templates or a portable template file.
+- **[Date, time and duration arithmetic](./skills/office/numbers/en/date-duration/SKILL.md)** — Subtract timestamps across midnight and choose consistent units for elapsed time.
+- **[CSV and TSV delimiter and decimal handling](./skills/office/numbers/en/delimited-import/SKILL.md)** — Repair split fields, quoted text and regional number interpretation before editing.
+- **[LaTeX and MathML equation objects](./skills/office/numbers/en/equations/SKILL.md)** — Insert typeset mathematics inline or freely on the sheet and reopen its source.
+- **[Error bars on independent axes](./skills/office/numbers/en/error-bars/SKILL.md)** — Specify uncertainty direction and distinguish a constant interval from proportional variation.
+- **[Excel import and worksheet mapping](./skills/office/numbers/en/excel-exchange/SKILL.md)** — Map several Numbers tables to Excel worksheets and preserve unsupported outputs as values.
+- **[All, any and reusable filter rules](./skills/office/numbers/en/filter-rules/SKILL.md)** — Combine text, number and date tests and suspend the full filter set without deleting it.
+- **[Fixed-width boundaries and text export](./skills/office/numbers/en/fixed-width/SKILL.md)** — Place column breaks by character count and decide how multiple tables become text files.
+- **[Formula Editor and argument tokens](./skills/office/numbers/en/formula-editor/SKILL.md)** — Insert functions, replace references and trace a syntax error to its source cell.
+- **[Compare values and paste formula results](./skills/office/numbers/en/formula-results/SKILL.md)** — Turn a comparison into a Boolean result and freeze calculated values for reuse.
+- **[Layer, group and lock canvas objects](./skills/office/numbers/en/group-lock/SKILL.md)** — Manage the stacking order, select group members and protect a table against accidental edits.
+- **[Header rows, header columns and footer totals](./skills/office/numbers/en/headers-footers/SKILL.md)** — Convert edge cells into labels, freeze them for scrolling and keep totals aligned with growing columns.
+- **[iCloud collaboration and participant access](./skills/office/numbers/en/icloud-sharing/SKILL.md)** — Separate link access, editing rights and permission to invite more people.
+- **[Image gallery frames and ordering](./skills/office/numbers/en/image-gallery/SKILL.md)** — Cycle through images in one footprint and adjust each crop and description independently.
+- **[Instant calculations and drag-to-insert formulas](./skills/office/numbers/en/instant-calculations/SKILL.md)** — Inspect selection statistics and turn a window-bottom result into a live table formula.
+- **[Interactive charts and dataset controls](./skills/office/numbers/en/interactive-charts/SKILL.md)** — Step through related datasets with a slider or buttons and adjust which dimension changes.
+- **[LET variables and LAMBDA calculations with MAP](./skills/office/numbers/en/let-lambda/SKILL.md)** — Name intermediate values, test a local function and apply it across a range in Numbers 14.4 or later.
+- **[XLOOKUP and two-way INDEX with MATCH](./skills/office/numbers/en/lookup/SKILL.md)** — Choose match direction, handle missing keys and resolve row and column positions separately.
+- **[Stock quotes and historical exchange rates](./skills/office/numbers/en/market-functions/SKILL.md)** — Select quote attributes, retrieve a dated close and apply exchange rates in the correct direction.
+- **[Merge, unmerge and address cells](./skills/office/numbers/en/merge-cells/SKILL.md)** — Predict how merging changes typed values, fills and formula ranges.
+- **[Mixed and two-axis charts](./skills/office/numbers/en/mixed-axis/SKILL.md)** — Combine columns and lines and separate series whose units require independent scales.
+- **[Multi-column sorting and selected rows](./skills/office/numbers/en/multi-column-sort/SKILL.md)** — Set sort scope and resolve ties using rules in priority order.
+- **[Header names and cross-sheet references](./skills/office/numbers/en/named-references/SKILL.md)** — Resolve duplicate labels by qualifying a range with its table and sheet names.
+- **[Numeric precision, percentages and accounting](./skills/office/numbers/en/number-formats/SKILL.md)** — Separate displayed decimal places from the value used in calculations.
+- **[Page margins, numbering and PDF output](./skills/office/numbers/en/page-headers-pdf/SKILL.md)** — Customize running headers, restart numbering and preserve print pagination in a PDF.
+- **[Spreadsheet passwords, Touch ID and exports](./skills/office/numbers/en/passwords/SKILL.md)** — Control who can open a spreadsheet and choose whether exported copies inherit its password.
+- **[Pivot summaries, percentages and running totals](./skills/office/numbers/en/pivot-calculations/SKILL.md)** — Separate the aggregation function from the denominator, accumulation order or comparison base.
+- **[Pivot charts from totals and value fields](./skills/office/numbers/en/pivot-charts/SKILL.md)** — Plot a chosen summary level and redirect the chart when the pivot layout changes.
+- **[Pivot fields, nesting and swapping axes](./skills/office/numbers/en/pivot-fields/SKILL.md)** — Route fields to Rows, Columns and Values and change the layout of multiple measures.
+- **[Pivot filters and highest or lowest groups](./skills/office/numbers/en/pivot-filters/SKILL.md)** — Filter field members and isolate top or bottom totals after grouping.
+- **[Pivot date groups, labels and totals](./skills/office/numbers/en/pivot-groups/SKILL.md)** — Group a time field, sort by an aggregate and control subtotal and grand total visibility.
+- **[Refresh, drill into source rows and copy a snapshot](./skills/office/numbers/en/pivot-refresh/SKILL.md)** — Distinguish a recalculated pivot, the records behind one value and a static formatted copy.
+- **[Pivot source ranges and sheet placement](./skills/office/numbers/en/pivot-source/SKILL.md)** — Choose the full source or selected cells and place the result on a new or existing sheet.
+- **[Pop-up menus from existing values](./skills/office/numbers/en/pop-up-menus/SKILL.md)** — Build a deduplicated list, set a default and choose items without leaving the keyboard.
+- **[Print view, content scale and table headers](./skills/office/numbers/en/print-scaling/SKILL.md)** — Fit a multi-table sheet to page width and repeat headers across vertical page breaks.
+- **[Quick Filter and value checklists](./skills/office/numbers/en/quick-filter/SKILL.md)** — Hide specific values, isolate checked items and locate the generated filter rules.
+- **[Radar grids, radial lines and series outlines](./skills/office/numbers/en/radar/SKILL.md)** — Map categories to spokes and compare overlapping profiles with fills and strokes.
+- **[REGEX conditions and capture groups](./skills/office/numbers/en/regex-extraction/SKILL.md)** — Match ICU patterns and extract a specific occurrence or a subgroup from text.
+- **[Scatter pairs, shared X values and bubble size](./skills/office/numbers/en/scatter-bubble/SKILL.md)** — Assign numeric coordinates independently from a third magnitude dimension.
+- **[Shape combinations and editable paths](./skills/office/numbers/en/shape-operations/SKILL.md)** — Cut out overlaps, break apart vector components and edit individual points.
+- **[Sheets and independent tables](./skills/office/numbers/en/sheet-canvas/SKILL.md)** — Navigate a freeform sheet, move whole tables and detach a range into a separate grid.
+- **[Sheet links and object navigation](./skills/office/numbers/en/sheet-links/SKILL.md)** — Turn text or shapes into internal destinations and manage automatic link detection.
+- **[Numbers actions in macOS Shortcuts](./skills/office/numbers/en/shortcuts/SKILL.md)** — Choose a target table, pass ordered values to a new row and route an exported file.
+- **[Sliders, steppers and increments](./skills/office/numbers/en/sliders-steppers/SKILL.md)** — Constrain interactive inputs to a range and expose each step at the right precision.
+- **[Smart Categories and nested groups](./skills/office/numbers/en/smart-categories/SKILL.md)** — Group records by source columns and rearrange up to five levels without moving fields.
+- **[Spilled arrays, FILTER and UNIQUE](./skills/office/numbers/en/spilled-arrays/SKILL.md)** — Return a variable-sized block from one formula and reference the full result with #.
+- **[Star ratings and numeric scores](./skills/office/numbers/en/star-ratings/SKILL.md)** — Enter half stars, adjust several ratings together and aggregate the underlying scores.
+- **[Summary rows, subtotals and visible copies](./skills/office/numbers/en/summary-rows/SKILL.md)** — Apply a calculation to peer groups and copy a compact summary without detail rows.
+- **[Table expansion and row sizing](./skills/office/numbers/en/table-growth/SKILL.md)** — Insert rows at the cursor, grow the grid at its edges and fit dimensions to content.
+- **[Body selections and table navigation](./skills/office/numbers/en/table-selection/SKILL.md)** — Switch between a table and its cells, exclude headers and extend a range to populated edges.
+- **[Table styles and local overrides](./skills/office/numbers/en/table-styles/SKILL.md)** — Save a reusable preset, clear exceptions or update every table sharing a style.
+- **[TEXTBEFORE and TEXTAFTER delimiters](./skills/office/numbers/en/text-delimiters/SKILL.md)** — Split at the first, last or pattern-defined boundary without a helper column.
+- **[Transpose rows and columns](./skills/office/numbers/en/transpose/SKILL.md)** — Exchange the axes of one table and account for headers, footers and linked data.
+- **[Trendline equations and R²](./skills/office/numbers/en/trendlines/SKILL.md)** — Display a fitted relationship and interpret fit quality on a selected series.
+- **[Version history and selective recovery](./skills/office/numbers/en/version-history/SKILL.md)** — Recover one object, restore a copy or replace the current spreadsheet with an earlier save.
+
 ### [Microsoft PowerPoint](./skills/office/powerpoint/en/INDEX.md)
 
 - **[Accessibility Checker, reading order and alt text](./skills/office/powerpoint/en/accessibility-order/SKILL.md)** — Control how assistive technology announces slides, decorative shapes and meaningful graphics.

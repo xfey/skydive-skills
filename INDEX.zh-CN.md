@@ -1708,6 +1708,79 @@
 - **[按段落、项目符号组或表格行播放构件](./skills/office/keynote/zh-CN/text-table-builds/SKILL.md)** — 将一个文本框或表格拆成可单独计时的出现或消失步骤。
 - **[用 Apple ProRes 4444 导出透明背景影片](./skills/office/keynote/zh-CN/transparent-prores/SKILL.md)** — 为动画对象保留 Alpha 通道，便于叠加到其他视频画面上。
 
+### [Apple Numbers](./skills/office/numbers/zh-CN/INDEX.md)
+
+- **[保留行和列引用](./skills/office/numbers/zh-CN/absolute-references/SKILL.md)** — 控制向下或横向填充公式时随位置变化的坐标。
+- **[活动、参与者光标与单元格批注](./skills/office/numbers/zh-CN/activity-comments/SKILL.md)** — 定位最近的编辑，配置通知，并用键盘浏览批注对话。
+- **[对齐参考线、坐标与间距](./skills/office/numbers/zh-CN/align-guides/SKILL.md)** — 用坐标放置对象，均匀分布间距并在工作表上保留参考线。
+- **[在脚本编辑器中查看 Numbers 表格对象](./skills/office/numbers/zh-CN/applescript/SKILL.md)** — 通过脚本词典准确定位文稿、工作表、表格和单元格。
+- **[SORT 与 SORTBY 数组排序](./skills/office/numbers/zh-CN/array-sorting/SKILL.md)** — 按内部列、外部键或多个次级条件生成排序副本。
+- **[自动填充控制柄与序列规律](./skills/office/numbers/zh-CN/autofill/SKILL.md)** — 用键盘延伸公式、复制格式，或按两个起始值推算序列。
+- **[坐标轴标度与参照线](./skills/office/numbers/zh-CN/axis-reference-lines/SKILL.md)** — 统一数值上下限，标出固定阈值或根据数据计算的统计量。
+- **[单元格边框、网格线与隔行颜色](./skills/office/numbers/zh-CN/borders-banding/SKILL.md)** — 分别设置所选边缘、表格外框与隔行底色。
+- **[手动群组与日期粒度](./skills/office/numbers/zh-CN/category-groups/SKILL.md)** — 直接将所选行成组，或更改日期列的分组单位。
+- **[序列标签与堆叠合计](./skills/office/numbers/zh-CN/chart-labels/SKILL.md)** — 设置单个数据点，沿用来源格式并在堆叠上方标记合计。
+- **[图表引用、绘制方向与隐藏数据](./skills/office/numbers/zh-CN/chart-references/SKILL.md)** — 用多个表格创建图表，调整绘制范围、序列顺序与可见数据。
+- **[复选框状态与批量切换](./skills/office/numbers/zh-CN/checkboxes/SKILL.md)** — 统一设置混合选区，在公式中使用复选框的布尔值。
+- **[SUMIFS 与 COUNTIFS 多条件组合](./skills/office/numbers/zh-CN/conditional-aggregates/SKILL.md)** — 对齐测试范围，用可编辑的单元格构建数字或文本条件。
+- **[条件高亮标记与规则优先级](./skills/office/numbers/zh-CN/conditional-highlighting/SKILL.md)** — 用动态阈值比较单元格，为重叠条件排序并复用规则组。
+- **[自定义数字、日期与文本符号](./skills/office/numbers/zh-CN/custom-formats/SKILL.md)** — 用符号菜单、固定文字和数字条件规则组合可复用的显示格式。
+- **[自定义模板与模板选取器](./skills/office/numbers/zh-CN/custom-templates/SKILL.md)** — 把可复用的工作表结构存入“我的模板”或独立模板文件。
+- **[日期、时间与持续时间运算](./skills/office/numbers/zh-CN/date-duration/SKILL.md)** — 计算跨午夜的时间差，为持续时间设定统一单位。
+- **[CSV、TSV 分隔符与小数点](./skills/office/numbers/zh-CN/delimited-import/SKILL.md)** — 编辑前修正字段拆分、带引号的文本和地区数字格式。
+- **[LaTeX 与 MathML 方程对象](./skills/office/numbers/zh-CN/equations/SKILL.md)** — 将排版后的数学方程嵌入文本或自由放在工作表上，再次打开源码编辑。
+- **[独立坐标轴上的误差线](./skills/office/numbers/zh-CN/error-bars/SKILL.md)** — 指定误差方向，区分固定区间与按比例变化的误差。
+- **[Excel 导入与工作表映射](./skills/office/numbers/zh-CN/excel-exchange/SKILL.md)** — 将多张 Numbers 表格映射到 Excel 工作表，把不兼容的结果保留为值。
+- **[全部、任一与可复用过滤规则](./skills/office/numbers/zh-CN/filter-rules/SKILL.md)** — 组合文本、数字和日期条件，临时停用全部过滤规则并保留设置。
+- **[固定宽度分栏与文本导出](./skills/office/numbers/zh-CN/fixed-width/SKILL.md)** — 按字符数设置分栏位置，决定如何将多个表格输出为文本文件。
+- **[公式编辑器与参数符号](./skills/office/numbers/zh-CN/formula-editor/SKILL.md)** — 插入函数、替换引用，并追踪语法错误所指向的单元格。
+- **[比较数值与粘贴公式结果](./skills/office/numbers/zh-CN/formula-results/SKILL.md)** — 将比较结果表示为布尔值，再把计算结果固定为可复用的数值。
+- **[对象层叠、成组与锁定](./skills/office/numbers/zh-CN/group-lock/SKILL.md)** — 管理叠放次序，选择组内对象并防止意外编辑表格。
+- **[表头行、表头列与表尾合计](./skills/office/numbers/zh-CN/headers-footers/SKILL.md)** — 把边缘单元格设为标签，滚动时冻结表头，让合计随正文列扩展。
+- **[iCloud 协作与参与者权限](./skills/office/numbers/zh-CN/icloud-sharing/SKILL.md)** — 分别设置链接访问、编辑权和邀请其他参与者的权限。
+- **[图像画廊画框与排序](./skills/office/numbers/zh-CN/image-gallery/SKILL.md)** — 在同一区域轮换显示多张图像，分别调整取景与描述。
+- **[即时计算与拖移插入公式](./skills/office/numbers/zh-CN/instant-calculations/SKILL.md)** — 查看选区统计值，把窗口底部的即时计算结果拖入表格生成动态公式。
+- **[交互式图表与数据集控制](./skills/office/numbers/zh-CN/interactive-charts/SKILL.md)** — 用滑块或按钮逐个浏览相关数据集，并切换变化的维度。
+- **[LET 变量与 MAP 中的 LAMBDA 计算](./skills/office/numbers/zh-CN/let-lambda/SKILL.md)** — 在 Numbers 表格 14.4 或更高版本中命名中间值，测试局部函数并将其应用到范围内。
+- **[XLOOKUP 与 INDEX、MATCH 双向查找](./skills/office/numbers/zh-CN/lookup/SKILL.md)** — 选择查找方向，处理缺失键值，并分别定位行和列。
+- **[股票报价与历史汇率](./skills/office/numbers/zh-CN/market-functions/SKILL.md)** — 选取报价属性，查询指定日期的收盘数据，并按正确方向应用汇率。
+- **[合并、取消合并与单元格地址](./skills/office/numbers/zh-CN/merge-cells/SKILL.md)** — 判断合并对数据类型、填充和公式范围的影响。
+- **[混合图与双轴图](./skills/office/numbers/zh-CN/mixed-axis/SKILL.md)** — 组合柱形与折线，为单位不同的序列分别设置标度。
+- **[多列排序与所选行排序](./skills/office/numbers/zh-CN/multi-column-sort/SKILL.md)** — 限定排序范围，按规则优先级处理相同值。
+- **[表头名称与跨工作表引用](./skills/office/numbers/zh-CN/named-references/SKILL.md)** — 用表格和工作表名称限定范围，区分重名标签。
+- **[数字精度、百分比与会计样式](./skills/office/numbers/zh-CN/number-formats/SKILL.md)** — 区分显示的小数位数与参与计算的实际数值。
+- **[页边空白、页码与 PDF 输出](./skills/office/numbers/zh-CN/page-headers-pdf/SKILL.md)** — 自定页眉页脚、重设起始页码，将打印分页保留到 PDF。
+- **[电子表格密码、触控 ID 与导出密码](./skills/office/numbers/zh-CN/passwords/SKILL.md)** — 控制文件打开权限，决定导出副本是否沿用原密码。
+- **[透视汇总、百分比与按字段总计](./skills/office/numbers/zh-CN/pivot-calculations/SKILL.md)** — 区分汇总函数、百分比分母、累计顺序与比较基准。
+- **[根据合计与值字段创建透视图表](./skills/office/numbers/zh-CN/pivot-charts/SKILL.md)** — 绘制指定汇总层级，并在透视布局改变后重新指定图表数据。
+- **[透视字段、嵌套与交换行列](./skills/office/numbers/zh-CN/pivot-fields/SKILL.md)** — 将字段分配给行、列和值，更改多个数值字段的布局。
+- **[透视过滤与最高、最低群组](./skills/office/numbers/zh-CN/pivot-filters/SKILL.md)** — 过滤字段成员，在分组后单独提取排名靠前或靠后的合计。
+- **[透视日期分组、标签与合计](./skills/office/numbers/zh-CN/pivot-groups/SKILL.md)** — 按日期字段分组，按汇总值排序，分别控制合计和总计的显示。
+- **[刷新、追溯来源行与拷贝快照](./skills/office/numbers/zh-CN/pivot-refresh/SKILL.md)** — 区分重新计算的数据透视表、单个值背后的记录和带格式的静态副本。
+- **[数据透视表来源范围与工作表位置](./skills/office/numbers/zh-CN/pivot-source/SKILL.md)** — 选择整表或所选单元格作为来源，将结果放到新工作表或当前工作表。
+- **[从已有值创建弹出式菜单](./skills/office/numbers/zh-CN/pop-up-menus/SKILL.md)** — 把已有数据变成去重列表，设定默认项并用键盘选择。
+- **[打印视图、内容比例与表格表头](./skills/office/numbers/zh-CN/print-scaling/SKILL.md)** — 将含多张表格的工作表缩放至页面宽度，在纵向分页处重复表头。
+- **[快速过滤与值列表](./skills/office/numbers/zh-CN/quick-filter/SKILL.md)** — 隐藏指定值，单独查看已选项并找到自动生成的过滤规则。
+- **[雷达网格、射线与序列外框](./skills/office/numbers/zh-CN/radar/SKILL.md)** — 将类别映射到射线，使用填充和描边比较重叠轮廓。
+- **[REGEX 条件与捕获组](./skills/office/numbers/zh-CN/regex-extraction/SKILL.md)** — 匹配 ICU 模式，从文本中提取指定匹配项或子组。
+- **[散点坐标、共享 X 值与气泡大小](./skills/office/numbers/zh-CN/scatter-bubble/SKILL.md)** — 分别指定数值坐标以及表示大小的第三个维度。
+- **[组合形状与可编辑路径](./skills/office/numbers/zh-CN/shape-operations/SKILL.md)** — 裁切重叠区域，拆分矢量组件并编辑各个点。
+- **[工作表与独立表格](./skills/office/numbers/zh-CN/sheet-canvas/SKILL.md)** — 在自由布局的工作表中跳转、移动整张表格，或把一块数据拆成独立表格。
+- **[工作表链接与对象导航](./skills/office/numbers/zh-CN/sheet-links/SKILL.md)** — 将文本或形状设为工作表导航入口，控制自动链接识别。
+- **[macOS 快捷指令中的 Numbers 表格操作](./skills/office/numbers/zh-CN/shortcuts/SKILL.md)** — 指定目标表格，按顺序向新行传值，并指定导出文件的去向。
+- **[滑块、步进器与增量](./skills/office/numbers/zh-CN/sliders-steppers/SKILL.md)** — 限定交互输入范围，设置足够的小数位以区分每一步。
+- **[智能分类与嵌套群组](./skills/office/numbers/zh-CN/smart-categories/SKILL.md)** — 按来源列将记录分组，无需移动字段即可重排最多五个层级。
+- **[溢出数组、FILTER 与 UNIQUE](./skills/office/numbers/zh-CN/spilled-arrays/SKILL.md)** — 用一个公式返回大小可变的区域，并用 # 引用完整结果。
+- **[星级评分与数值分数](./skills/office/numbers/zh-CN/star-ratings/SKILL.md)** — 输入半星，同时调整多个评分，并汇总底层分数。
+- **[摘要行、小计与可见数据副本](./skills/office/numbers/zh-CN/summary-rows/SKILL.md)** — 对同级群组应用计算，单独拷贝折叠后的摘要。
+- **[扩展表格与调整行列大小](./skills/office/numbers/zh-CN/table-growth/SKILL.md)** — 在光标处插入行列，从边缘扩展表格，按内容调整尺寸。
+- **[正文选区与表格导航](./skills/office/numbers/zh-CN/table-selection/SKILL.md)** — 在表格与单元格之间切换选择，排除表头，并把选区扩展到有值的边界。
+- **[表格样式与局部覆盖](./skills/office/numbers/zh-CN/table-styles/SKILL.md)** — 存储可复用的预置，清除个别覆盖，或同步更新采用同一样式的表格。
+- **[TEXTBEFORE 与 TEXTAFTER 分隔提取](./skills/office/numbers/zh-CN/text-delimiters/SKILL.md)** — 按首个、末个或模式定义的边界拆分文本，无需辅助列。
+- **[转置行与列](./skills/office/numbers/zh-CN/transpose/SKILL.md)** — 对调单张表格的两个方向，处理表头、表尾和关联数据。
+- **[趋势线方程与 R² 数值](./skills/office/numbers/zh-CN/trendlines/SKILL.md)** — 显示拟合关系并解读所选序列的拟合程度。
+- **[版本历史与选择性恢复](./skills/office/numbers/zh-CN/version-history/SKILL.md)** — 取回单个对象、恢复副本，或以先前存储的版本替换当前电子表格。
+
 ### [Microsoft PowerPoint](./skills/office/powerpoint/zh-CN/INDEX.md)
 
 - **[辅助功能检查器、阅读顺序与替换文字](./skills/office/powerpoint/zh-CN/accessibility-order/SKILL.md)** — 设置辅助技术朗读页面、装饰形状及信息图形的顺序和内容。

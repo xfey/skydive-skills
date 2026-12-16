@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" role="img" aria-labelledby="title desc" font-family="Arial, PingFang SC, Noto Sans CJK SC, DejaVu Sans, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">智能分类与嵌套群组</title>
+<desc id="desc">主类别 → 地区 → A · B · 子类别 → 类型 → X · Y · 层级 → A → X · Y → B → X · Y</desc>
+<rect x="0" y="0" width="960" height="320" rx="22" fill="#0b1727" stroke="none" stroke-width="2"/>
+<rect x="27" y="36" width="6" height="13" rx="2" fill="#65ecae" stroke="none" stroke-width="2"/>
+<rect x="36" y="25" width="6" height="24" rx="2" fill="#65ecae" stroke="none" stroke-width="2"/>
+<rect x="45" y="31" width="6" height="18" rx="2" fill="#65ecae" stroke="none" stroke-width="2"/>
+<rect x="54" y="19" width="6" height="30" rx="2" fill="#65ecae" stroke="none" stroke-width="2"/>
+<text x="80" y="44" font-size="26" font-weight="600" text-anchor="start" fill="#f2f7fd" data-width="853">智能分类与嵌套群组</text>
+<rect x="24" y="68" width="292" height="230" rx="16" fill="#122339" stroke="#223b53" stroke-width="1"/>
+<text x="170" y="102" font-size="22" font-weight="600" text-anchor="middle" fill="#79c7ff" data-width="265">主类别</text>
+<g transform="translate(64 119)">
+<rect x="27" y="0" width="54" height="30" rx="5" fill="#79c7ff" stroke="none" stroke-width="2"/>
+<text x="54" y="22" font-size="19" font-weight="600" text-anchor="middle" fill="#0b1727" data-width="260">A</text>
+<rect x="131" y="0" width="54" height="30" rx="5" fill="#79c7ff" stroke="none" stroke-width="2"/>
+<text x="158" y="22" font-size="19" font-weight="600" text-anchor="middle" fill="#0b1727" data-width="260">B</text>
+</g>
+<text x="170" y="237" font-size="23" font-weight="600" text-anchor="middle" fill="#f2f7fd" data-width="265">地区</text>
+<text x="170" y="273" font-size="20" font-weight="500" text-anchor="middle" fill="#b5cadd" data-width="265">A · B</text>
+<rect x="334" y="68" width="292" height="230" rx="16" fill="#122339" stroke="#223b53" stroke-width="1"/>
+<text x="480" y="102" font-size="22" font-weight="600" text-anchor="middle" fill="#ffcb72" data-width="265">子类别</text>
+<g transform="translate(374 119)">
+<rect x="27" y="0" width="54" height="30" rx="5" fill="#ffcb72" stroke="none" stroke-width="2"/>
+<text x="54" y="22" font-size="19" font-weight="600" text-anchor="middle" fill="#0b1727" data-width="260">A</text>
+<polyline points="54,31 54,42 29,42 29,55" fill="none" stroke="#36516b" stroke-width="3"/>
+<polyline points="54,42 79,42 79,55" fill="none" stroke="#36516b" stroke-width="3"/>
+<rect x="10" y="54" width="38" height="28" rx="5" fill="#36516b" stroke="none" stroke-width="2"/>
+<text x="29" y="74" font-size="17" font-weight="600" text-anchor="middle" fill="#f2f7fd" data-width="260">X</text>
+<rect x="60" y="54" width="38" height="28" rx="5" fill="#36516b" stroke="none" stroke-width="2"/>
+<text x="79" y="74" font-size="17" font-weight="600" text-anchor="middle" fill="#f2f7fd" data-width="260">Y</text>
+<rect x="131" y="0" width="54" height="30" rx="5" fill="#ffcb72" stroke="none" stroke-width="2"/>
+<text x="158" y="22" font-size="19" font-weight="600" text-anchor="middle" fill="#0b1727" data-width="260">B</text>
+<polyline points="158,31 158,42 133,42 133,55" fill="none" stroke="#36516b" stroke-width="3"/>
+<polyline points="158,42 183,42 183,55" fill="none" stroke="#36516b" stroke-width="3"/>
+<rect x="114" y="54" width="38" height="28" rx="5" fill="#36516b" stroke="none" stroke-width="2"/>
+<text x="133" y="74" font-size="17" font-weight="600" text-anchor="middle" fill="#f2f7fd" data-width="260">X</text>
+<rect x="164" y="54" width="38" height="28" rx="5" fill="#36516b" stroke="none" stroke-width="2"/>
+<text x="183" y="74" font-size="17" font-weight="600" text-anchor="middle" fill="#f2f7fd" data-width="260">Y</text>
+</g>
+<text x="480" y="237" font-size="23" font-weight="600" text-anchor="middle" fill="#f2f7fd" data-width="265">类型</text>
+<text x="480" y="273" font-size="20" font-weight="500" text-anchor="middle" fill="#b5cadd" data-width="265">X · Y</text>
+<rect x="644" y="68" width="292" height="230" rx="16" fill="#122339" stroke="#223b53" stroke-width="1"/>
+<text x="790" y="102" font-size="22" font-weight="600" text-anchor="middle" fill="#65ecae" data-width="265">层级</text>
+<g transform="translate(684 119)">
+<rect x="27" y="0" width="54" height="30" rx="5" fill="#65ecae" stroke="none" stroke-width="2"/>
+<text x="54" y="22" font-size="19" font-weight="600" text-anchor="middle" fill="#0b1727" data-width="260">A</text>
+<polyline points="54,31 54,42 29,42 29,55" fill="none" stroke="#36516b" stroke-width="3"/>
+<polyline points="54,42 79,42 79,55" fill="none" stroke="#36516b" stroke-width="3"/>
+<rect x="10" y="54" width="38" height="28" rx="5" fill="#36516b" stroke="none" stroke-width="2"/>
+<text x="29" y="74" font-size="17" font-weight="600" text-anchor="middle" fill="#f2f7fd" data-width="260">X</text>
+<rect x="60" y="54" width="38" height="28" rx="5" fill="#36516b" stroke="none" stroke-width="2"/>
+<text x="79" y="74" font-size="17" font-weight="600" text-anchor="middle" fill="#f2f7fd" data-width="260">Y</text>
+<rect x="131" y="0" width="54" height="30" rx="5" fill="#65ecae" stroke="none" stroke-width="2"/>
+<text x="158" y="22" font-size="19" font-weight="600" text-anchor="middle" fill="#0b1727" data-width="260">B</text>
+<polyline points="158,31 158,42 133,42 133,55" fill="none" stroke="#36516b" stroke-width="3"/>
+<polyline points="158,42 183,42 183,55" fill="none" stroke="#36516b" stroke-width="3"/>
+<rect x="114" y="54" width="38" height="28" rx="5" fill="#36516b" stroke="none" stroke-width="2"/>
+<text x="133" y="74" font-size="17" font-weight="600" text-anchor="middle" fill="#f2f7fd" data-width="260">X</text>
+<rect x="164" y="54" width="38" height="28" rx="5" fill="#36516b" stroke="none" stroke-width="2"/>
+<text x="183" y="74" font-size="17" font-weight="600" text-anchor="middle" fill="#f2f7fd" data-width="260">Y</text>
+</g>
+<text x="790" y="237" font-size="23" font-weight="600" text-anchor="middle" fill="#f2f7fd" data-width="265">A → X · Y</text>
+<text x="790" y="273" font-size="20" font-weight="500" text-anchor="middle" fill="#b5cadd" data-width="265">B → X · Y</text>
+</svg>
