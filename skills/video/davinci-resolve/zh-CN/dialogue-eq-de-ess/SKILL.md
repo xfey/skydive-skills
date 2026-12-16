@@ -1,6 +1,6 @@
 ---
 name: davinci-resolve-dialogue-eq-de-ess
-title: "用均衡器和去齿音修整对白"
+title: "Fairlight 轨道均衡器与窄带去齿音"
 description: "用窄带扫频找到房间共振，再用 Fairlight FX 去齿音插件处理刺耳的嘶声。"
 app: davinci-resolve
 app_name: "DaVinci Resolve"
@@ -18,9 +18,9 @@ sources:
     url: "https://www.youtube.com/watch?v=ABMOxmjreGI"
 ---
 
-# 用均衡器和去齿音修整对白
+# Fairlight 轨道均衡器与窄带去齿音
 
-麦克风位置一致时可用轨道均衡器统一处理。只有几句齿音明显时，把去齿音插件放在对应片段上。
+轨道均衡器持续改变整轨频谱。片段去齿音器在齿音触发时衰减选定频段。钟形滤波器的 Q 值越高，带宽越窄。
 
 1. 按 **Shift+7** 到 `Fairlight`，循环播放同时有元音和齿音的一句。双击 `调音台` 轨道的均衡器图，将 `频段1` 设为高通，从 **70 Hz** 试起。元音变薄时降低截止频率。
 2. 将 `频段3` 设为钟形，**Q 值 5**，临时提升 **6 dB**，在 **200–500 Hz** 扫听箱体共鸣。找到最明显的频点后改为 **衰减 2–4 dB**，与旁路均衡器时比较。

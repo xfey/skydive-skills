@@ -1,6 +1,6 @@
 ---
 name: davinci-resolve-fairlight-mix-minus
-title: "Deliver a stereo mix and a dialogue-free M&E track"
+title: "FlexBus routing for full mix and M&E stereo outputs"
 description: "Route dialogue around a music-and-effects bus and map both stereo versions into one master."
 app: davinci-resolve
 app_name: "DaVinci Resolve"
@@ -18,13 +18,13 @@ sources:
     url: "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
 ---
 
-# Deliver a stereo mix and a dialogue-free M&E track
+# FlexBus routing for full mix and M&E stereo outputs
 
-For dubbing, keep dialogue and its reverb out of the music-and-effects mix. Restore missing footsteps or room tone from separate effects tracks.
+A mix-minus bus excludes dialogue and its returns. Route each source through one subgroup so the full mix sums **DX + ME** exactly once.
 
-1. In a FlexBus project open `Fairlight > Bus Format`. Name the stereo main **FULL**. Click `Add Bus` twice. Name both stereo busses **DX** and **ME**.
+1. Press **Shift+7** in a FlexBus project and open `Fairlight > Bus Format`. Name the stereo main **FULL**. Click `Add Bus` twice. Name both stereo busses **DX** and **ME**.
 2. In `Mixer > Bus Outputs` click **+** on speech tracks and choose DX. Send music and effects tracks to ME. Click the right edge of each original FULL assignment and choose `Remove Bus Output` so no track feeds FULL twice.
-3. On DX and ME add FULL as their output. In `Control Room` monitor ME alone through a dialogue scene, then switch back to FULL. Move any audible dialogue returns to DX.
+3. On DX and ME add FULL as their output. In `Control Room` monitor ME alone during speech, then switch back to FULL. Move any audible dialogue returns to DX.
 
 ![DX and ME each reach FULL once, with no dialogue path to ME](./assets/bus.svg)
 

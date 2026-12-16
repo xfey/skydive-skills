@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 340" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" role="img" aria-labelledby="title">
+<title id="title">Fusion Polygon masks and Paint Mode operations</title>
+<rect x="0" y="0" width="960" height="340" rx="18" fill="#101b2b" stroke="none" stroke-width="2" opacity="1"/>
+<rect x="32" y="26" width="6" height="32" rx="3" fill="#55e6c3" stroke="none" stroke-width="2" opacity="1"/>
+<text x="55" y="52" font-size="27" fill="#f0f5fe" text-anchor="start" font-weight="700">Fusion Polygon masks and Paint Mode operations</text>
+<text x="925" y="51" font-size="19" fill="#55e6c3" text-anchor="end" font-weight="700">Fusion</text>
+<path d="M32 78 L928 78" stroke="#3a516e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="171" y="116" font-size="23" fill="#55e6c3" text-anchor="middle" font-weight="700">Merge</text>
+<clipPath id="left0"><circle cx="138" cy="207" r="62"/></clipPath>
+<circle cx="138" cy="207" r="62" fill="#55e6c3" stroke="#bdd0e6" stroke-width="3"/>
+<circle cx="204" cy="207" r="62" fill="#55e6c3" stroke="#bdd0e6" stroke-width="3"/>
+<circle cx="138" cy="207" r="62" fill="none" stroke="#bdd0e6" stroke-width="3"/>
+<circle cx="204" cy="207" r="62" fill="none" stroke="#bdd0e6" stroke-width="3"/>
+<text x="171" y="311" font-size="20" fill="#f0f5fe" text-anchor="middle" font-weight="700">A + B</text>
+<text x="481" y="116" font-size="23" fill="#ff8797" text-anchor="middle" font-weight="700">Subtract</text>
+<clipPath id="left1"><circle cx="448" cy="207" r="62"/></clipPath>
+<circle cx="448" cy="207" r="62" fill="#ff8797" stroke="#bdd0e6" stroke-width="3"/>
+<circle cx="514" cy="207" r="62" fill="#1e334c" stroke="#bdd0e6" stroke-width="3"/>
+<circle cx="448" cy="207" r="62" fill="none" stroke="#bdd0e6" stroke-width="3"/>
+<circle cx="514" cy="207" r="62" fill="none" stroke="#bdd0e6" stroke-width="3"/>
+<text x="481" y="311" font-size="20" fill="#f0f5fe" text-anchor="middle" font-weight="700">A − B</text>
+<text x="791" y="116" font-size="23" fill="#70baff" text-anchor="middle" font-weight="700">Multiply</text>
+<clipPath id="left2"><circle cx="758" cy="207" r="62"/></clipPath>
+<circle cx="758" cy="207" r="62" fill="#1e334c" stroke="#bdd0e6" stroke-width="3"/>
+<circle cx="824" cy="207" r="62" clip-path="url(#left2)" fill="#70baff"/>
+<circle cx="758" cy="207" r="62" fill="none" stroke="#bdd0e6" stroke-width="3"/>
+<circle cx="824" cy="207" r="62" fill="none" stroke="#bdd0e6" stroke-width="3"/>
+<text x="791" y="311" font-size="20" fill="#f0f5fe" text-anchor="middle" font-weight="700">A × B</text>
+</svg>

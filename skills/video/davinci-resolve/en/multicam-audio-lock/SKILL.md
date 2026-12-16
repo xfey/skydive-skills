@@ -1,6 +1,6 @@
 ---
 name: davinci-resolve-multicam-audio-lock
-title: "Cut synced multicam angles over one continuous mix"
+title: "Multicam Angle Sync, video-only cuts and angle switching"
 description: "Sync angles by sound, hold the best audio and replace camera cuts without splitting the mix."
 app: davinci-resolve
 app_name: "DaVinci Resolve"
@@ -16,16 +16,16 @@ sources:
     url: "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
 ---
 
-# Cut synced multicam angles over one continuous mix
+# Multicam Angle Sync, video-only cuts and angle switching
 
-Use takes with overlapping scratch audio. A board mix recorded on one camera can play uninterrupted through every cut.
+The Multicam viewer targets video, audio or both. A cut creates a new edit point. Switching replaces the angle across the current segment.
 
 1. In `Media Pool`, right-click the bin containing only the angles → `Create New Multicam Clip Using Selected Bin`. Set `Angle Sync > Sound`, `Channel > Automatic` and `Multicam Audio > Source Audio Channels`.
-2. If applause gives a false match, mark the same clap with **I** in each source and rebuild with `Angle Sync > In`. Edit the multicam clip into the timeline.
+2. If audio lacks a unique transient, mark the same clap with **I** in each source and rebuild with `Angle Sync > In`. Edit the multicam clip into the timeline.
 
 ![Different camera start times align on the same clap](./assets/sync.svg)
 
-3. On `Edit` choose `Multicam` in the source viewer mode menu. Select the audio-only button, then **Option-click** (Windows **Alt-click**) the board-mix angle. Select the leftmost `Video` button.
+3. On `Edit` (**Shift+4**) choose `Multicam` in the source viewer mode menu. Select the audio-only button, then **Option-click** (Windows **Alt-click**) the desired audio angle. Select the leftmost `Video` button.
 4. Play and press **1**, **2**, **3** on the top row to cut angles. To replace one shot without an extra cut, park inside it and **Option-click** (Windows **Alt-click**) a different tile.
 
 ![Camera cuts change picture while the selected audio stays continuous](./assets/angles.svg)

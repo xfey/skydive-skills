@@ -1,6 +1,6 @@
 ---
 name: davinci-resolve-voice-sidechain-ducking
-title: "对白降噪、背景音乐侧链闪避与 −14 LUFS 混音"
+title: "Fairlight 侧链闪避与 −14 LUFS 整体响度"
 description: "采集底噪，用对白触发音乐压缩，再用 Fairlight 响度计测量整段节目。"
 app: davinci-resolve
 app_name: "DaVinci Resolve"
@@ -20,9 +20,9 @@ sources:
     url: "https://www.youtube.com/watch?v=y2Vnp_XyRI4"
 ---
 
-# 对白降噪、背景音乐侧链闪避与 −14 LUFS 混音
+# Fairlight 侧链闪避与 −14 LUFS 整体响度
 
-对白放 **A1**，音乐放 **A2**。本例网络交付目标为 **整体响度 −14 LUFS、真峰值 ≤ −1 dBTP**。
+**A1** 对白触发 **A2** 音乐压缩器的检测电路，增益衰减仅作用于 A2。网络交付目标示例为 **整体响度 −14 LUFS、真峰值 ≤ −1 dBTP**。
 
 1. 按 **Shift+7** 到 `Fairlight`。从 `特效 > Fairlight FX` 将 `Noise Reduction`（降噪）拖到对白片段。选 `手动`，点 `采集`，只播放底噪，在人声开始前再点一次结束采集。
 2. 在 `调音台` 双击 A2 的 `动态` 图，开启 `压缩器`。在 `侧链` 中将来源（Source）选为 A1 并开启（On）。短暂打开监听（Listen）确认检测信号是对白，再关闭。

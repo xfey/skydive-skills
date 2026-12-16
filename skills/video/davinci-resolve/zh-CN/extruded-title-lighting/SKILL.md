@@ -1,6 +1,6 @@
 ---
 name: davinci-resolve-extruded-title-lighting
-title: "制作带挤出厚度与灯光的三维标题"
+title: "三维文字挤出、场景照明与渲染器 3D 输出"
 description: "用 Text 3D、摄像机与平行光创建立体文字，渲染为二维图像后叠加到实拍画面。"
 app: davinci-resolve
 app_name: "DaVinci Resolve"
@@ -16,11 +16,11 @@ sources:
     url: "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
 ---
 
-# 制作带挤出厚度与灯光的三维标题
+# 三维文字挤出、场景照明与渲染器 3D 输出
 
-让产品标题缓慢转正，露出倒角高光。三维检视器可见灯光时，最终渲染器仍可能没有启用灯光。
+**合并 3D** 汇集几何体、摄像机和灯光。**渲染器 3D** 将场景投影为 RGBA 图像，渲染照明与三维检视器的预览照明分开控制。
 
-1. 在 `Fusion` 点节点区空白处，按 **Shift+Space** 添加 `Text 3D`（三维文字）。输入短标题，在 `Extrusion`（挤出）中试用深度 **0.08**、倒角深度 **0.01**。接入 `Merge 3D`（合并3D）。
+1. 按 **Shift+5** 到 `Fusion`，点节点区空白处，按 **Shift+Space** 添加 `Text 3D`（三维文字）。输入短标题，在 `Extrusion`（挤出）中试用深度 **0.08**、倒角深度 **0.01**。接入 `Merge 3D`（合并3D）。
 2. 将 `Camera 3D`（摄像机）和 `Directional Light`（平行光）分别接入同一个合并3D。摄像机移至 **Z = 3**，朝向原点。灯光绕 Y 轴转约 **30°** 照亮侧面。
 
 ![俯视图中的摄像机、平行光和挤出文字](./assets/rig.svg)

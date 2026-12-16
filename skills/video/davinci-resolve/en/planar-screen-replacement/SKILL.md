@@ -1,7 +1,7 @@
 ---
 name: davinci-resolve-planar-screen-replacement
-title: "Replace a moving screen with Planar Tracker"
-description: "Track a rigid bezel, corner-pin new footage and exclude fingers from the motion analysis in Fusion."
+title: "Planar Tracker perspective solve, occlusion mask and Corner Pin"
+description: "Track rigid texture, exclude occlusions from analysis and pin a second image to four independent corners in Fusion."
 app: davinci-resolve
 app_name: "DaVinci Resolve"
 app_version: "20"
@@ -18,18 +18,18 @@ sources:
     url: "https://www.youtube.com/watch?v=F-Pr1GGmyVU"
 ---
 
-# Replace a moving screen with Planar Tracker
+# Planar Tracker perspective solve, occlusion mask and Corner Pin
 
-Use an insert cropped to the screen aspect ratio. The tracking polygon and the four display corners serve different purposes.
+The tracking polygon selects texture for the motion solve. Corner Pin defines where the insert lands at reference time. Match the insert to the plane’s undistorted aspect ratio.
 
 1. Open the shot in `Fusion` (**Shift+5**). Select `MediaIn1`, press **Shift+Space**, add `Planar Tracker` and press **1**. Find a sharp frame with all corners visible. Click `Reference Time > Set`.
-2. In `Track` mode select `Motion Type > Perspective`. Draw around fixed detail on the bezel. Exclude changing screen content. For a passing finger, animate a Polygon into the white `Occlusion Mask` input.
-3. Click `Track to End`, `Go`, then `Track to Start`. Preview `Steady`. If the bezel slides, redraw the pattern and retrack before positioning the insert.
+2. In `Track` mode select `Motion Type > Perspective`. Draw around fixed coplanar detail. Exclude reflections and changing detail. For a moving obstruction, animate a Polygon into the white `Occlusion Mask` input.
+3. Click `Track to End`, `Go`, then `Track to Start`. Preview `Steady`. If the texture slides, redraw the pattern and retrack before positioning the insert.
 
 ![Track the textured bezel and pin to the inner corners](./assets/plane.svg)
 
 4. Return to the reference frame and set `Operation Mode > Corner Pin`. Drag the new clip from `Media Pool` into empty node space. Connect `MediaIn2` to green `Corner Pin 1`. Set `Merge Mode > FG over BG`.
-5. Drag all four pins to the inner display edges. The white mask only excludes tracking data. To bring a finger back, merge the original above the result with an animated finger mask on the Merge’s blue input.
+5. Drag all four pins to the target corners. The white mask only excludes tracking data. To restore an occluding object, merge the original above the result with an animated foreground mask on the Merge’s blue input.
 
 ![Original to orange, screen insert to green and output to MediaOut](./assets/pin.svg)
 

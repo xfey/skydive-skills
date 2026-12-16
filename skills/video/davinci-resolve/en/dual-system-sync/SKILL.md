@@ -1,14 +1,14 @@
 ---
 name: davinci-resolve-dual-system-sync
-title: "Sync recorder WAVs and isolate the lavalier channel"
-description: "Keep reference audio through waveform synchronization and map only the desired mono channel into the edit."
+title: "Auto Sync Audio and mono channel mapping"
+description: "Sync by waveform or timecode, retain embedded audio and map a linked recorder channel to mono."
 app: davinci-resolve
 app_name: "DaVinci Resolve"
 app_version: "20"
 category: video
 lang: en
 os: [macos, windows]
-tags: [dual system, waveform sync, channel mapping, lavalier]
+tags: [dual system, waveform sync, channel mapping, mono]
 sources:
   - title: "Blackmagic Design · DaVinci Resolve 20 Editor’s Guide"
     url: "https://documents.blackmagicdesign.com/UserManuals/DaVinci-Resolve-20-Editors-Guide.pdf"
@@ -16,17 +16,17 @@ sources:
     url: "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
 ---
 
-# Sync recorder WAVs and isolate the lavalier channel
+# Auto Sync Audio and mono channel mapping
 
-Configure source clips before editing an interview. The example pairs camera stereo with a four-channel recorder WAV.
+**Auto Sync Audio** links sound to the source clip. With embedded channels retained, linked channels follow them in the source list.
 
-1. On `Media` (**Shift+2**) right-click the WAV → `Clip Attributes > Audio`. Note the source order, for example **Mix L, Mix R, Boom, Lav**. Listen to identify unnamed channels.
-2. Select the matching camera clips and WAVs in `Media Pool`. Right-click → `Auto Sync Audio`. Choose `Synchronize using > Waveform` and enable `Retain embedded audio` plus `Retain video metadata`.
+1. On `Media` (**Shift+2**) right-click the WAV → `Clip Attributes > Audio`. Read the channel order and identify the required mono input.
+2. Select video and audio in the Media Pool, right-click → `Auto Sync Audio`. Use `Timecode` for matching clocks or `Waveform` for common audio. Enable `Retain embedded audio` and `Retain video metadata`.
 
 ![Scratch and recorder waveforms align on a shared transient](./assets/wav.svg)
 
 3. Check `Synced Audio` in list view. If one take fails, retry only that pair and set `Use channel number` to the track carrying the slate clearly.
-4. Select just the synced videos with the same layout. In `Inspector > File > Audio Configuration` deselect the stereo pair and linked channels 3–5. Channel **6** now carries recorder input **4** alone.
-5. Play a plosive in the source viewer. If a hollow double remains, check that neither camera scratch nor the recorder mix is still active alongside the lav.
+4. For synced clips with matching layouts open `Inspector > File > Audio Configuration`. Enable only the mono source required. Two embedded channels plus WAV input **4** gives source **6**.
+5. For a stereo assignment instead, map left and right separately in `Clip Attributes > Audio`. Duplicating a delayed scratch track alongside the synced channel causes comb filtering.
 
-![Two embedded and four linked channels leave one active mono mic](./assets/channels.svg)
+![WAV channel four follows two embedded channels as mono input six](./assets/channels.svg)

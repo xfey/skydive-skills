@@ -1,7 +1,7 @@
 ---
 name: davinci-resolve-magic-mask-title
-title: "Place a title behind a moving subject with Magic Mask 2"
-description: "Stack a masked duplicate over Text+ and route its blue key to Alpha Output in Resolve Studio 20."
+title: "AI Magic Mask 2 tracking and Alpha Output wiring"
+description: "Track a selection in Studio, refine individual frames and route the key separately from RGB for timeline compositing."
 app: davinci-resolve
 app_name: "DaVinci Resolve"
 app_version: "20"
@@ -18,18 +18,18 @@ sources:
     url: "https://www.youtube.com/watch?v=DmQKedj3r2E"
 ---
 
-# Place a title behind a moving subject with Magic Mask 2
+# AI Magic Mask 2 tracking and Alpha Output wiring
 
-For a walk-through title, V1 supplies the entire picture and V3 restores only the person in front of the letters.
+A mask limits the correction on its node. **Alpha Output** exposes the key as clip opacity so lower tracks show through.
 
-1. On `Edit` (**Shift+4**), hold **Option** (Windows **Alt**) and drag the V1 video straight up to V3. Snap both ends to V1. Place `Effects > Titles > Text+` on V2 and size the title across the subject.
+1. On `Edit` (**Shift+4**) place the foreground above the background. For an intervening graphic, **Option-drag** (Windows **Alt-drag**) V1 to V3 in sync and put `Effects > Titles > Text+` on V2.
 
 ![Aligned picture, title and masked foreground tracks](./assets/stack.svg)
 
-2. On `Color` (**Shift+6**) select the **V3** clip. Open `AI Magic Mask 2`. On a clear frame click the torso with +. Use − inside any background picked up between the arms. Click `Toggle Mask Overlay`.
+2. On `Color` (**Shift+6**) select the foreground and open `AI Magic Mask 2`. Use **+** clicks to include detail and **−** clicks to exclude it. Enable `Toggle Mask Overlay`.
 3. Click `Track Forward and Reverse`. On a missed frame use the + or − paint brush for a one-frame repair. For a longer error refine the clicks and track the affected range again.
 4. Right-click empty node space → `Add Alpha Output`. Connect the mask node’s blue square to the blue output on the right. Keep the green RGB path intact. Turn off the overlay.
 
 ![Green image and blue key follow separate paths out of V3](./assets/alpha.svg)
 
-5. If the title vanishes everywhere, disable V1 and V2 briefly. V3 should show the isolated subject. A full picture means the key is missing or solid white.
+5. White reveals the upper clip, black exposes lower tracks. If the entire frame stays opaque, check the blue connection and look for a solid white matte.

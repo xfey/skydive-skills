@@ -1,6 +1,6 @@
 ---
 name: davinci-resolve-log-cst-node-tree
-title: "用双 CST 节点为索尼 S-Log3 素材调色"
+title: "双 CST 调色流程从索尼 S-Log3 经达芬奇宽色域到 Rec.709"
 description: "把相机 Log 转入 DaVinci 宽色域，在两个色彩空间转换节点之间调色，再映射到 Rec.709 Gamma 2.4。"
 app: davinci-resolve
 app_name: "DaVinci Resolve"
@@ -20,7 +20,7 @@ sources:
     url: "https://www.youtube.com/watch?v=CtSBVKmHkjU"
 ---
 
-# 用双 CST 节点为索尼 S-Log3 素材调色
+# 双 CST 调色流程从索尼 S-Log3 经达芬奇宽色域到 Rec.709
 
 本例使用未烧录 LUT 的 **S-Gamut3.Cine / S-Log3** 素材。先核对拍摄记录，同为 S-Log3 的 S-Gamut3 素材需要另一套色域矩阵。
 

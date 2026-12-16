@@ -1,7 +1,7 @@
 ---
 name: davinci-resolve-tracked-window-relight
-title: "Relight a moving face with a tracked Power Window"
-description: "Follow a face with a feathered ellipse and repair drift through a brief occlusion in Frame mode."
+title: "Power Window softness and Tracker Clip versus Frame modes"
+description: "Set window falloff, constrain tracked motion and keyframe local drift repairs without shifting the whole track."
 app: davinci-resolve
 app_name: "DaVinci Resolve"
 app_version: "20"
@@ -18,16 +18,16 @@ sources:
     url: "https://www.youtube.com/watch?v=GYQXqrYOVl8"
 ---
 
-# Relight a moving face with a tracked Power Window
+# Power Window softness and Tracker Clip versus Frame modes
 
-For a backlit portrait, keep the bright sky steady as the subject moves. Start on a clear frame near the middle of the move.
+**Clip** offsets the window across the track. **Frame** lets you animate local offsets relative to the tracked path.
 
-1. On `Color`, press **Option+S** (Windows **Alt+S**). Choose `Window > Circle` and stretch it into an ellipse over the cheeks. Drag the red softness handles until the falloff spans the jaw.
-2. In `Tracker > Window`, keep `Pan` and `Tilt` on. Enable `Zoom` for a walk toward camera. Turn off `Rotate` and `3D` for a straight move. Click `Track Forward and Reverse`.
+1. On `Color` (**Shift+6**) press **Option+S** (Windows **Alt+S**). Choose `Window > Circle`. Stretch the outline to fit the region and drag the red softness handles to set falloff.
+2. In `Tracker > Window`, keep `Pan` and `Tilt` on. Enable `Zoom` for scale changes. Turn off `Rotate` and `3D` for a straight move. Click `Track Forward and Reverse`.
 
-![Softness spans the jaw while the center follows the cheeks](./assets/window.svg)
+![Window core and feathered outer boundary](./assets/window.svg)
 
-3. For drift behind a hand, switch `Clip` to `Frame` in the tracker. Add keyframes at the last good and first recovered frames. Between them reposition the ellipse on the worst frame. Refine midway if needed.
-4. Use `Primaries > Gamma` to lift midtones by **0.03** as a starting point. Toggle **Cmd+D** (Windows **Ctrl+D**) in motion. If a bright rim follows the jaw, widen softness and reduce the lift.
+3. For drift during an occlusion, switch `Clip` to `Frame` in the tracker. Add keyframes at the last good and first recovered frames. Between them reposition the ellipse on the worst frame. Refine midway if needed.
+4. Use `Primaries > Gamma` to lift midtones by **0.03** as a starting point. Toggle **Cmd+D** (Windows **Ctrl+D**) in motion. If a bright rim follows the contour, widen softness and reduce the lift.
 
 ![Two good frames anchor a local position correction](./assets/repair.svg)

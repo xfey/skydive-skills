@@ -1,14 +1,14 @@
 ---
 name: davinci-resolve-dual-system-sync
-title: "同步外录 WAV 并单独提取领夹麦"
-description: "波形同步时保留机内参考声，再从链接的多通道录音中选出需要的单声道。"
+title: "自动同步音频与单声道映射"
+description: "按波形或时间码同步，保留内嵌音频，再将外录声道映射为单声道。"
 app: davinci-resolve
 app_name: "DaVinci Resolve"
 app_version: "20"
 category: video
 lang: zh-CN
 os: [macos, windows]
-tags: [双系统录音, 波形同步, 声道映射, 领夹麦]
+tags: [双系统录音, 波形同步, 声道映射, 单声道]
 sources:
   - title: "Blackmagic Design · DaVinci Resolve 18 剪辑师指南"
     url: "https://documents.blackmagicdesign.com/cn/UserManuals/DaVinci-Resolve-18-Editors-Guide.pdf"
@@ -18,17 +18,17 @@ sources:
     url: "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
 ---
 
-# 同步外录 WAV 并单独提取领夹麦
+# 自动同步音频与单声道映射
 
-剪访谈前先配置源片段。本例将机内立体声与四通道外录 WAV 配对。
+**自动同步音频** 将外录声音链接到源片段。保留内嵌音频时，链接声道排在内嵌声道之后。
 
-1. 按 **Shift+2** 到 `媒体` 页，右键点击 WAV → `片段属性 > 音频`，记下源通道顺序，例如 **混音左、混音右、挑杆、领夹**。未命名的通道逐一试听。
-2. 在 `媒体池` 多选对应视频和 WAV，右键选 `自动同步音频`。按波形同步，勾选保留内嵌音频和保留视频元数据。
+1. 按 **Shift+2** 到 `媒体` 页，右键点击 WAV → `片段属性 > 音频`，按源声道顺序确认所需的单声道输入。
+2. 在媒体池多选视频和录音，右键选 `自动同步音频`。共用时钟选 `时间码`，录有共同声音选 `波形`。勾选保留内嵌音频与保留视频元数据。
 
 ![机内和外录波形按同一瞬态对齐](./assets/wav.svg)
 
 3. 在列表视图查看 `同步的音频` 列。单条失败时只选该组重试，指定打板声清楚的声道编号。
-4. 仅选声道布局相同的已同步视频。在 `检查器 > 文件 > 音频配置` 中取消机内立体声和链接声道 3–5，只保留第 **6** 声道，即录音机输入 **4**。
-5. 在源片段检视器听爆破音。若声音发空或有重影，检查是否还同时启用了机内声或外录混音。
+4. 选中声道布局相同的已同步片段，打开 `检查器 > 文件 > 音频配置`。只启用所需的单声道。保留两个内嵌声道时，WAV 的第 **4** 路对应源片段第 **6** 路。
+5. 需要立体声时，在 `片段属性 > 音频` 分别指定左右声道。同步声道与略有延迟的机内参考声叠加会产生梳状滤波。
 
-![两路内嵌和四路链接音频中仅启用一路领夹麦](./assets/channels.svg)
+![两路内嵌和四路链接音频中仅启用外录第四路](./assets/channels.svg)

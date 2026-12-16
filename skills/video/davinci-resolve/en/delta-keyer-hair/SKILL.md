@@ -1,6 +1,6 @@
 ---
 name: davinci-resolve-delta-keyer-hair
-title: "Keep fine hair with Delta Keyer and two mattes"
+title: "Delta Keyer thresholds, Garbage Matte and Solid Matte"
 description: "Clean uneven green screen edges with separate garbage and solid mattes while keeping soft alpha detail."
 app: davinci-resolve
 app_name: "DaVinci Resolve"
@@ -16,17 +16,17 @@ sources:
     url: "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
 ---
 
-# Keep fine hair with Delta Keyer and two mattes
+# Delta Keyer thresholds, Garbage Matte and Solid Matte
 
-When a stand crosses the frame edge and a reflective button keys out, solve each locally. Global threshold changes can erase fine hair.
+Threshold adjusts the entire key. **Garbage Matte** forces unwanted regions transparent. **Solid Matte** restores opacity locally without hardening fine edges.
 
-1. Select the green-screen `MediaIn1` in `Fusion`. Press **Shift+Space** → `Delta Keyer`. Drag the `Background Color` eyedropper to representative green near the hair. View the keyer with **1**.
-2. Show Alpha in the viewer. In `Matte > Threshold` raise the low end just enough to clear the background, then lower the high end to fill the body. Keep gray strands around the hair.
+1. Select the green-screen `MediaIn1` in `Fusion` (**Shift+5**). Press **Shift+Space** → `Delta Keyer`. Drag the `Background Color` eyedropper to representative green near the subject. View the keyer with **1**.
+2. Show Alpha in the viewer. In `Matte > Threshold` raise the low end just enough to clear the background, then lower the high end to fill the body. Preserve gray at translucent edges.
 
 ![Black background, white core and translucent gray hair](./assets/matte.svg)
 
-3. Draw a `Polygon` around the stand. Hold **Option** (Windows **Alt**) and drag its output onto Delta Keyer and choose `Garbage Matte`. Animate the shape if it approaches the subject.
-4. Draw a second tight mask inside the button and connect to `Solid Matte`. Keep it inside the silhouette throughout the shot. Return the viewer to RGB.
+3. Draw a `Polygon` around unwanted foreground detail. Hold **Option** (Windows **Alt**) and drag its output onto Delta Keyer and choose `Garbage Matte`. Animate the shape if it approaches the subject.
+4. Draw a second tight mask around a hole in the opaque core and connect to `Solid Matte`. Keep it inside the silhouette throughout the shot. Return the viewer to RGB.
 5. Feed the keyed result into the green foreground of `Merge` and the new plate into yellow background. Connect Merge to `MediaOut1`. Toggle between dark and bright plates to expose fringes.
 
 ![Garbage subtracts the stand and Solid fills a pinhole](./assets/masks.svg)

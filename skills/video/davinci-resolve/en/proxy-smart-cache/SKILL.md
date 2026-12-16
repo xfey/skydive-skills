@@ -1,6 +1,6 @@
 ---
 name: davinci-resolve-proxy-smart-cache
-title: "Combine Proxy Media with Smart Render Cache"
+title: "Proxy Media, Smart Render Cache and original-media delivery"
 description: "Decode lighter media while editing, cache heavy grades and return to camera originals for finishing."
 app: davinci-resolve
 app_name: "DaVinci Resolve"
@@ -20,7 +20,7 @@ sources:
     url: "https://www.youtube.com/watch?v=WjVmiGEmD14"
 ---
 
-# Combine Proxy Media with Smart Render Cache
+# Proxy Media, Smart Render Cache and original-media delivery
 
 Proxies accelerate source decoding across timelines. Render Cache stores the result of image processing at a particular point in the edit.
 

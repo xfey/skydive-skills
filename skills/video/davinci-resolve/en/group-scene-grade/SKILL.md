@@ -1,7 +1,7 @@
 ---
 name: davinci-resolve-group-scene-grade
-title: "Grade a scene in Group Pre-Clip and Post-Clip"
-description: "Split a camera correction, per-shot trims and a scene look across three processing stages."
+title: "Group Pre-Clip, Clip, Group Post-Clip and Timeline grades"
+description: "Separate shared input corrections, local trims and output looks across four node graphs."
 app: davinci-resolve
 app_name: "DaVinci Resolve"
 app_version: "20"
@@ -16,17 +16,17 @@ sources:
     url: "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
 ---
 
-# Grade a scene in Group Pre-Clip and Post-Clip
+# Group Pre-Clip, Clip, Group Post-Clip and Timeline grades
 
-For two cameras in one room, group by camera **within** the scene. A clip can belong to only one group at a time.
+Color processes the four graphs in sequence. Each clip can belong to one group at a time. Group edits propagate to every member.
 
-1. On `Color` hold **Cmd** (Windows **Ctrl**) and select the A-camera thumbnails. Right-click → `Add Into New Group` and name it **Room A**. Repeat for **Room B**.
-2. Above the node editor select `Group Pre-Clip`. Correct a persistent lens cast with `Temp` and `Tint`. Switch between two A shots to judge the common change. Repeat independently for B.
-3. Switch to `Clip`. Adjust exposure on each shot using `Offset` against the same gray wall. Put tracked windows here so every shot keeps its own motion.
+1. On `Color` (**Shift+6**) hold **Cmd** (Windows **Ctrl**) to select thumbnails. Right-click → `Add Into New Group`. Group by common input or by shared treatment.
+2. Choose `Group Pre-Clip` above the node editor. Correct a common cast with `Temp` and `Tint`. The result feeds every member’s Clip graph.
+3. Switch to `Clip`. Adjust `Offset` independently and keep tracked windows here so each clip has its own motion.
 
 ![Camera correction precedes local trims and the shared scene treatment](./assets/stages.svg)
 
-4. On A choose `Group Post-Clip`. Set the scene contrast and saturation, then right-click the viewer → `Grab Still`. Label the still **Room POST**.
-5. Select B, open its empty `Group Post-Clip` graph and middle-click that still. This copies the look once. Subsequent changes in A stay in A. Keep `Timeline` for corrections that include every scene.
+4. In `Group Post-Clip` adjust contrast and saturation after local corrections. Use `Timeline` for processing across all groups and ungrouped clips.
+5. To reuse a post-clip treatment, right-click the viewer → `Grab Still`. Open another group’s empty Post-Clip graph and middle-click the still in Gallery. The copy remains independent.
 
 ![A gallery still copies the post-clip look between two groups](./assets/copy.svg)

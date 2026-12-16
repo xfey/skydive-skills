@@ -1,7 +1,7 @@
 ---
 name: davinci-resolve-split-slip-slide-trims
-title: "Shape J and L cuts with rolls, slips and slides"
-description: "Offset a dialogue cut and retime a reaction shot without changing the scene duration."
+title: "Trim Edit Mode for roll, slip, slide and split edits"
+description: "Roll an audio seam for J and L cuts, slip source frames or slide a clip by trimming its neighbors."
 app: davinci-resolve
 app_name: "DaVinci Resolve"
 app_version: "20"
@@ -16,16 +16,16 @@ sources:
     url: "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
 ---
 
-# Shape J and L cuts with rolls, slips and slides
+# Trim Edit Mode for roll, slip, slide and split edits
 
-Start with two adjacent sync clips on V1/A1 and extra source frames beyond both trims. Leave room tone under the cut.
+Roll changes one shared boundary. Slip changes source In and Out together. Slide moves two boundaries. All three preserve the overall duration within available handles.
 
-1. On `Edit` turn off `Linked Selection` with **Shift+Cmd+L** (Windows **Shift+Ctrl+L**). Press **T**. Center the roll cursor on the **audio** seam so both sides highlight.
-2. Roll A1 left **8 frames** for a J-cut. The next line starts over the listener. Roll right of the picture cut for an L-cut, carrying the outgoing voice under the reaction. Press **/** to preview the edit.
+1. On `Edit` (**Shift+4**) turn off `Linked Selection` with **Shift+Cmd+L** (Windows **Shift+Ctrl+L**). Press **T**. Center the roll cursor on the **audio** seam so both sides highlight.
+2. Roll A1 left of the video cut for a **J-cut** (incoming audio starts early), right for an **L-cut** (outgoing audio continues). Press **/** to preview.
 
 ![The audio seam leads or trails a fixed picture cut](./assets/split.svg)
 
-3. For a video-only cutaway between two shots, drag its upper body in Trim Edit mode to **slip**. In the four-up viewer watch the top pair for new source In and Out frames. Both timeline cuts stay put.
-4. Drag the same clip’s bottom name bar to **slide** the chosen action later. Its source frames stay fixed while the preceding shot grows and the following one shrinks. Press **A** and re-enable Linked Selection.
+3. Drag the upper body of an interior clip in Trim Edit mode to **slip**. In the four-up viewer watch the top pair for new source In and Out frames. Both timeline cuts stay put.
+4. Drag the same clip’s bottom name bar to **slide** the whole clip later. Its source frames stay fixed while the preceding shot grows and the following one shrinks. Press **A** and re-enable Linked Selection.
 
 ![Slip changes the source range and slide moves both boundaries](./assets/trim.svg)

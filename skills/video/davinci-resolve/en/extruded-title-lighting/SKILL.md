@@ -1,6 +1,6 @@
 ---
 name: davinci-resolve-extruded-title-lighting
-title: "Light and composite an extruded 3D title"
+title: "Text 3D extrusion, lighting and Renderer 3D output"
 description: "Build a camera and light rig around Text 3D and render it over live video in Fusion."
 app: davinci-resolve
 app_name: "DaVinci Resolve"
@@ -16,11 +16,11 @@ sources:
     url: "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
 ---
 
-# Light and composite an extruded 3D title
+# Text 3D extrusion, lighting and Renderer 3D output
 
-A slow turn reveals the bevel on a product title. A 3D viewer can show lights that are still disabled in the final render.
+**Merge 3D** combines geometry, cameras and lights. **Renderer 3D** projects the scene into an RGBA image and controls lighting independently of the 3D viewer.
 
-1. On `Fusion` click empty node space. Use **Shift+Space** to add `Text 3D`. Enter a short word. In `Extrusion` try **0.08** depth and **0.01** bevel depth. Feed the text into `Merge 3D`.
+1. On `Fusion` (**Shift+5**) click empty node space. Use **Shift+Space** to add `Text 3D`. Enter a short word. In `Extrusion` try **0.08** depth and **0.01** bevel depth. Feed the text into `Merge 3D`.
 2. Connect `Camera 3D` and `Directional Light` as separate inputs to the same Merge 3D. Move the camera to **Z = 3** facing the origin. Rotate the light about **30°** on Y to reveal side faces.
 
 ![Camera, light and extruded letters in a top view](./assets/rig.svg)

@@ -1,6 +1,6 @@
 ---
 name: davinci-resolve-voice-sidechain-ducking
-title: "Clean dialogue and duck music for a −14 LUFS mix"
+title: "Fairlight sidechain ducking and −14 LUFS integrated loudness"
 description: "Learn room noise, drive music compression from dialogue and measure the complete mix in Fairlight."
 app: davinci-resolve
 app_name: "DaVinci Resolve"
@@ -18,9 +18,9 @@ sources:
     url: "https://www.youtube.com/watch?v=49olrme1dcc"
 ---
 
-# Clean dialogue and duck music for a −14 LUFS mix
+# Fairlight sidechain ducking and −14 LUFS integrated loudness
 
-Use separate dialogue **A1** and music **A2** tracks. Here **−14 LUFS integrated** and **≤ −1 dBTP** are example web delivery targets.
+Dialogue on **A1** drives the detector of the music compressor on **A2**. Gain reduction affects A2 alone. **−14 LUFS integrated** and **≤ −1 dBTP** are example web targets.
 
 1. Open `Fairlight` (**Shift+7**). Drag `Effects > Fairlight FX > Noise Reduction` onto the dialogue clip. In `Manual` mode turn on `Learn`, play room tone alone and turn Learn off before speech begins.
 2. In `Mixer` double-click A2’s `Dynamics` graph. Enable `Compressor`. Under `Sidechain` choose `Source > A1` and enable `On`. Toggle `Listen` briefly to confirm speech reaches the detector.

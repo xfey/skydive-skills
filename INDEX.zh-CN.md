@@ -303,30 +303,70 @@
 
 ### [DaVinci Resolve](./skills/video/davinci-resolve/zh-CN/INDEX.md)
 
-- **[导出带透明通道的可复用标题母版](./skills/video/davinci-resolve/zh-CN/alpha-graphics-master/SKILL.md)** — 单个片段导出时保留半透明边缘，排查直接与预乘 Alpha 解读不一致造成的黑白边。
-- **[交付双语外挂 SRT 和单语烧录审片版](./skills/video/davinci-resolve/zh-CN/bilingual-subtitle-delivery/SKILL.md)** — 无字母版配套导出两条独立字幕文件，审片版只烧录指定语言。
-- **[用 Delta 键控器与双蒙版保留发丝](./skills/video/davinci-resolve/zh-CN/delta-keyer-hair/SKILL.md)** — 分别用垃圾蒙版和实色蒙版清理绿幕杂物与主体破洞，保留半透明发丝。
-- **[用均衡器和去齿音修整对白](./skills/video/davinci-resolve/zh-CN/dialogue-eq-de-ess/SKILL.md)** — 用窄带扫频找到房间共振，再用 Fairlight FX 去齿音插件处理刺耳的嘶声。
-- **[同步外录 WAV 并单独提取领夹麦](./skills/video/davinci-resolve/zh-CN/dual-system-sync/SKILL.md)** — 波形同步时保留机内参考声，再从链接的多通道录音中选出需要的单声道。
-- **[用动态关键帧补偿镜头内的曝光变化](./skills/video/davinci-resolve/zh-CN/dynamic-exposure-trim/SKILL.md)** — 只给一个校正器打关键帧，参照波形图稳定光线变化过程中的曝光。
-- **[制作带挤出厚度与灯光的三维标题](./skills/video/davinci-resolve/zh-CN/extruded-title-lighting/SKILL.md)** — 用 Text 3D、摄像机与平行光创建立体文字，渲染为二维图像后叠加到实拍画面。
-- **[用 FlexBus 交付立体声全混与无对白 M&E](./skills/video/davinci-resolve/zh-CN/fairlight-mix-minus/SKILL.md)** — 让对白绕过音乐音效总线，将全混和无对白版本映射到同一母版的两条立体声音轨。
-- **[用片段前群组和片段后群组统一场景调色](./skills/video/davinci-resolve/zh-CN/group-scene-grade/SKILL.md)** — 用三个处理阶段分别管理相机校正、单镜头微调和场景风格。
-- **[批量导出带前后余量和独立文件名的调色片段](./skills/video/davinci-resolve/zh-CN/individual-clip-handles/SKILL.md)** — 把同一素材多次使用的区间分别输出，保留额外帧供后续修改切点。
-- **[用柯达 2383 印片 LUT 和光晕做胶片质感](./skills/video/davinci-resolve/zh-CN/kodak-2383-halation/SKILL.md)** — 用 Cineon 信号驱动 D65 印片 LUT，再用 Studio 的光晕特效单独调整高光暖边。
-- **[用双 CST 节点为索尼 S-Log3 素材调色](./skills/video/davinci-resolve/zh-CN/log-cst-node-tree/SKILL.md)** — 把相机 Log 转入 DaVinci 宽色域，在两个色彩空间转换节点之间调色，再映射到 Rec.709 Gamma 2.4。
-- **[用神奇遮罩 2 制作人物遮挡文字](./skills/video/davinci-resolve/zh-CN/magic-mask-title/SKILL.md)** — 在 Studio 20 中把抠出的人物叠在 Text+ 上方，将蓝色键信号连接到 Alpha 输出。
-- **[多机位按声音同步并保持主音轨连续](./skills/video/davinci-resolve/zh-CN/multicam-audio-lock/SKILL.md)** — 按声音同步各机位，保留最佳录音，在不切断混音的情况下更换角度。
-- **[用平面跟踪器替换运动屏幕](./skills/video/davinci-resolve/zh-CN/planar-screen-replacement/SKILL.md)** — 用 Fusion 跟踪屏幕边框，四角定位新画面，并排除手指对运动分析的干扰。
-- **[组合代理媒体与智能渲染缓存](./skills/video/davinci-resolve/zh-CN/proxy-smart-cache/SKILL.md)** — 剪辑时用轻量代理，调色时缓存高负载效果，精修交付前切回摄影机原片。
-- **[用重定时曲线与光流制作平滑变速](./skills/video/davinci-resolve/zh-CN/retime-speed-ramp/SKILL.md)** — 用两个速度点框住慢动作，在 Resolve 20 关键帧面板中调整变速曲线和插帧。
-- **[用 RGB 分量图和共享节点匹配正反打](./skills/video/davinci-resolve/zh-CN/shot-match-shared-nodes/SKILL.md)** — 用静帧划像比较正反打，独立校正各机位，再同步整场戏的风格。
-- **[用 HSL 限定器和外部节点分离肤色与背景](./skills/video/davinci-resolve/zh-CN/skin-tone-outside-node/SKILL.md)** — 细化肤色蒙版，用矢量示波器判断偏色，再用反向键信号单独压冷背景。
-- **[用卷动、滑移和滑动修剪 J 切与 L 切](./skills/video/davinci-resolve/zh-CN/split-slip-slide-trims/SKILL.md)** — 错开对白声画切点，调整反应镜头的内容和落点，同时保持场景总时长。
-- **[稳定后克隆修掉移动平面上的跟踪标记](./skills/video/davinci-resolve/zh-CN/steady-clone-paint/SKILL.md)** — 先稳定纹理平面，克隆相邻像素，再反转稳定变换恢复运动。
-- **[用时域和空域降噪清理低照度素材](./skills/video/davinci-resolve/zh-CN/temporal-spatial-denoise/SKILL.md)** — 在 Studio 中分开处理彩噪与亮度噪点，用突出显示差异检查误删的纹理。
-- **[用跟踪窗口为移动的人脸局部补光](./skills/video/davinci-resolve/zh-CN/tracked-window-relight/SKILL.md)** — 用柔边椭圆跟随人脸，在帧模式下手动修正遮挡造成的漂移。
-- **[对白降噪、背景音乐侧链闪避与 −14 LUFS 混音](./skills/video/davinci-resolve/zh-CN/voice-sidechain-ducking/SKILL.md)** — 采集底噪，用对白触发音乐压缩，再用 Fairlight 响度计测量整段节目。
+- **[调整片段的覆盖范围与复合片段的嵌套](./skills/video/davinci-resolve/zh-CN/adjustment-compound-clips/SKILL.md)** — 在下方多条轨道上统一应用效果，或把指定片段封装为可以进入编辑的嵌套时间线。
+- **[Fairlight ADR 提示列表、引导音路由与分层录音](./skills/video/davinci-resolve/zh-CN/adr-cues-recording/SKILL.md)** — 定义提示范围，分配录音输入和倒数提示音，再分层录制和试听多个镜次。
+- **[QuickTime 导出 Alpha 与直接、预乘模式](./skills/video/davinci-resolve/zh-CN/alpha-graphics-master/SKILL.md)** — 单个片段导出时保留半透明边缘，排查直接与预乘 Alpha 解读不一致造成的黑白边。
+- **[片段音量标准化与交付响度优化](./skills/video/davinci-resolve/zh-CN/audio-normalization/SKILL.md)** — 保留片段相对音量或分别设定增益，选择交付时如何满足响度与峰值限制。
+- **[音频转录与基于文本的时间线剪辑](./skills/video/davinci-resolve/zh-CN/audio-transcription-editing/SKILL.md)** — 按转录文字标记源区间，组合选段，再切到时间线转录模式联动剪辑。
+- **[字幕设置中的多轨 SRT 外挂与单轨烧录](./skills/video/davinci-resolve/zh-CN/bilingual-subtitle-delivery/SKILL.md)** — 无字母版配套导出两条独立字幕文件，审片版只烧录指定语言。
+- **[Camera RAW 解码覆盖与 BRAW 边车元数据](./skills/video/davinci-resolve/zh-CN/camera-raw-decode/SKILL.md)** — 设置项目解码默认值，按片段覆盖白平衡和曝光，并区分项目调色数据与外部边车文件。
+- **[更改片段速度、倒放与冻结帧](./skills/video/davinci-resolve/zh-CN/clip-speed-freeze/SKILL.md)** — 设置恒定速度与波纹时长，区分整段冻结和局部定格。
+- **[克隆工具的多目标复制与校验和验证](./skills/video/davinci-resolve/zh-CN/clone-tool-checksums/SKILL.md)** — 将源文件夹同时复制到多个磁盘，按各目标的报告验证副本。
+- **[色彩切片的中心、密度与减色饱和度](./skills/video/davinci-resolve/zh-CN/color-slice-density/SKILL.md)** — 调整七个重叠色相区间的取样权重，分别控制密度与色相偏转。
+- **[色彩扭曲器的色相饱和度网格与锁点](./skills/video/davinci-resolve/zh-CN/color-warper-web/SKILL.md)** — 按角度改变色相，沿半径调整饱和度，并锁住邻近色样。
+- **[自定义曲线的通道联动与强度](./skills/video/davinci-resolve/zh-CN/custom-curve-channels/SKILL.md)** — 用锚点塑造对比度，解除 RGB 通道联动，并在保留曲线形状的前提下缩放校正强度。
+- **[快编页源磁带、智能插入与波纹覆盖](./skills/video/davinci-resolve/zh-CN/cut-source-tape-edits/SKILL.md)** — 连续浏览整个媒体夹，区分最近切点插入与改变时长的覆盖。
+- **[快编页同步媒体夹与按时间码源媒体覆盖](./skills/video/davinci-resolve/zh-CN/cut-sync-bin/SKILL.md)** — 同步各机位素材，在连续底层剪辑上按同步位置叠加其他机位。
+- **[视频与完整数据电平及色彩空间标签](./skills/video/davinci-resolve/zh-CN/data-levels-tags/SKILL.md)** — 区分源文件解读、监看范围、编码电平与色彩元数据，定位对比度偏差。
+- **[Delta 键控器的阈值、垃圾蒙版与实色蒙版](./skills/video/davinci-resolve/zh-CN/delta-keyer-hair/SKILL.md)** — 分别用垃圾蒙版和实色蒙版清理绿幕杂物与主体破洞，保留半透明发丝。
+- **[Fairlight 轨道均衡器与窄带去齿音](./skills/video/davinci-resolve/zh-CN/dialogue-eq-de-ess/SKILL.md)** — 用窄带扫频找到房间共振，再用 Fairlight FX 去齿音插件处理刺耳的嘶声。
+- **[自动同步音频与单声道映射](./skills/video/davinci-resolve/zh-CN/dual-system-sync/SKILL.md)** — 按波形或时间码同步，保留内嵌音频，再将外录声道映射为单声道。
+- **[调色页动态与静态关键帧的曝光补偿](./skills/video/davinci-resolve/zh-CN/dynamic-exposure-trim/SKILL.md)** — 只给一个校正器打关键帧，参照波形图稳定光线变化过程中的曝光。
+- **[剪辑页关键帧面板与贝塞尔曲线时序](./skills/video/davinci-resolve/zh-CN/edit-keyframe-curves/SKILL.md)** — 筛选动画参数，移动成组关键帧，在保持端点值时调整加速度。
+- **[弹性声波保音高变速](./skills/video/davinci-resolve/zh-CN/elastic-wave-retiming/SKILL.md)** — 固定两侧时间点，移动中间瞬态，在保持音高的前提下局部伸缩音频。
+- **[三维文字挤出、场景照明与渲染器 3D 输出](./skills/video/davinci-resolve/zh-CN/extruded-title-lighting/SKILL.md)** — 用 Text 3D、摄像机与平行光创建立体文字，渲染为二维图像后叠加到实拍画面。
+- **[Fairlight 输入分配、录音待命与监听](./skills/video/davinci-resolve/zh-CN/fairlight-input-patching/SKILL.md)** — 将硬件输入分配给轨道声道，选择待命、播放与录音时的监听源。
+- **[Fairlight 自动化的写入、修剪、吸附与锁存](./skills/video/davinci-resolve/zh-CN/fairlight-mix-automation/SKILL.md)** — 选择绝对或相对录制，设置松开推子和停止播放时的自动化行为。
+- **[FlexBus 全混与国际声双立体声总线路由](./skills/video/davinci-resolve/zh-CN/fairlight-mix-minus/SKILL.md)** — 让对白绕过音乐音效总线，将全混和无对白版本映射到同一母版的两条立体声音轨。
+- **[胶片外观创建器的色彩混合与特效混合](./skills/video/davinci-resolve/zh-CN/film-look-creator/SKILL.md)** — 分开调节基础胶片响应、色彩调整与空间特效，提取可写入 LUT 的部分。
+- **[Fusion 媒体输入、合并模式与媒体输出](./skills/video/davinci-resolve/zh-CN/fusion-merge-pipeline/SKILL.md)** — 连接背景、前景和遮罩输入，区分 Alpha 合成与 RGB 混合算法。
+- **[Fusion 点跟踪器的图案搜索与运动匹配](./skills/video/davinci-resolve/zh-CN/fusion-point-tracker/SKILL.md)** — 设置图案框与搜索框，选择单点或双点跟踪，把运动应用于前景或用于稳定背景。
+- **[Fusion 多边形遮罩与绘制模式运算](./skills/video/davinci-resolve/zh-CN/fusion-polygon-masks/SKILL.md)** — 串联遮罩，用相减挖空，用相乘取柔边交集，再限制效果区域。
+- **[Fusion 样条线编辑器的切线与独立手柄](./skills/video/davinci-resolve/zh-CN/fusion-spline-handles/SKILL.md)** — 单独显示动画通道，调整贝塞尔切线，分开控制进入和离开关键帧的速度。
+- **[片段前群组、片段、片段后群组与时间线调色顺序](./skills/video/davinci-resolve/zh-CN/group-scene-grade/SKILL.md)** — 用四级节点图区分组内输入校正、单片段微调、群组风格和整条时间线处理。
+- **[HDR 色轮的区域边界与衰减](./skills/video/davinci-resolve/zh-CN/hdr-wheel-zones/SKILL.md)** — 依据输入直方图按光圈档位划分暗部与亮部范围，并调整重叠区的过渡。
+- **[色相对色相、饱和度、亮度与亮度对饱和度曲线](./skills/video/davinci-resolve/zh-CN/hsl-curves/SKILL.md)** — 用三个取样点限定范围，按输入颜色偏移色相、改变饱和度或调整亮度。
+- **[多个单独片段导出的头尾余量与独特文件名](./skills/video/davinci-resolve/zh-CN/individual-clip-handles/SKILL.md)** — 把同一素材多次使用的区间分别输出，保留额外帧供后续修改切点。
+- **[键混合器的遮罩并集、相减与交集](./skills/video/davinci-resolve/zh-CN/key-mixer-mattes/SKILL.md)** — 组合多路独立的蓝色键输出，用结果限制单个 RGB 校正节点。
+- **[柯达 2383 D65 印片 LUT、Cineon 转换与光晕](./skills/video/davinci-resolve/zh-CN/kodak-2383-halation/SKILL.md)** — 用 Cineon 信号驱动 D65 印片 LUT，再用 Studio 的光晕特效单独调整高光暖边。
+- **[双 CST 调色流程从索尼 S-Log3 经达芬奇宽色域到 Rec.709](./skills/video/davinci-resolve/zh-CN/log-cst-node-tree/SKILL.md)** — 把相机 Log 转入 DaVinci 宽色域，在两个色彩空间转换节点之间调色，再映射到 Rec.709 Gamma 2.4。
+- **[AI 神奇遮罩 2 跟踪与 Alpha 输出接线](./skills/video/davinci-resolve/zh-CN/magic-mask-title/SKILL.md)** — 在 Studio 中跟踪选区、逐帧修补，并将键信号与 RGB 分开输出到时间线合成。
+- **[媒体管理的复制、转码与修剪余量](./skills/video/davinci-resolve/zh-CN/media-management-trim/SKILL.md)** — 集中时间线所用素材，保留额外帧并选择是否让时间线重新链接到副本。
+- **[多机位角度同步、纯视频剪切与角度替换](./skills/video/davinci-resolve/zh-CN/multicam-audio-lock/SKILL.md)** — 按声音同步各机位，保留最佳录音，在不切断混音的情况下更换角度。
+- **[并行混合器与图层混合器的输入优先级](./skills/video/davinci-resolve/zh-CN/parallel-layer-mixers/SKILL.md)** — 从同一 RGB 输入分支，按同等权重混合或按图层顺序合成重叠校正。
+- **[粘贴属性与不同片长的关键帧时序](./skills/video/davinci-resolve/zh-CN/paste-attributes-timing/SKILL.md)** — 向多个片段传递指定检查器参数，保留原动画时序或按目标时长缩放。
+- **[平面跟踪器的透视解算、遮挡蒙版与四角定位](./skills/video/davinci-resolve/zh-CN/planar-screen-replacement/SKILL.md)** — 依据刚性纹理跟踪运动，排除遮挡对分析的干扰，并用四个角点定位替换图像。
+- **[项目存档的媒体选项与 .dra 恢复](./skills/video/davinci-resolve/zh-CN/project-archive-dra/SKILL.md)** — 为可移植存档选择原片或代理媒体，恢复项目后保留存档目录中的媒体链接。
+- **[实时保存、项目备份与时间线恢复](./skills/video/davinci-resolve/zh-CN/project-timeline-backups/SKILL.md)** — 设置历史版本保留周期，恢复旧项目、单条时间线或已删除的时间线。
+- **[代理媒体、智能渲染缓存与原片交付](./skills/video/davinci-resolve/zh-CN/proxy-smart-cache/SKILL.md)** — 剪辑时用轻量代理，调色时缓存高负载效果，精修交付前切回摄影机原片。
+- **[重新链接所选片段、更改源文件夹与套底锁定](./skills/video/davinci-resolve/zh-CN/relink-source-folders/SKILL.md)** — 重映射目录结构未变的路径，搜索移位素材，或单独修正时间线错配片段。
+- **[替换与适配填充的剪辑点对齐](./skills/video/davinci-resolve/zh-CN/replace-fit-to-fill/SKILL.md)** — 保持原速对齐两个播放头，或让标记的源区间变速适配固定的时间线范围。
+- **[达芬奇色彩管理的输入、时间线与输出转换](./skills/video/davinci-resolve/zh-CN/resolve-color-management/SKILL.md)** — 为不同摄影机指定源色彩空间，选择自动或自定义转换并设置交付色彩空间。
+- **[变速控制的速度曲线、源帧位置与光流插帧](./skills/video/davinci-resolve/zh-CN/retime-speed-ramp/SKILL.md)** — 用速度点分段，区分速度曲线高度与帧位置曲线斜率，用贝塞尔手柄控制过渡并选择插帧方式。
+- **[场景剪切探测的阈值与剪切点筛选](./skills/video/davinci-resolve/zh-CN/scene-cut-detection/SKILL.md)** — 按置信度峰值拆分扁平视频，导入前剔除误判并补上漏切点。
+- **[RGB 分量图匹配、画廊划像与共享节点](./skills/video/davinci-resolve/zh-CN/shot-match-shared-nodes/SKILL.md)** — 对照静帧逐片段校正，并用共享节点联动对比度调整。
+- **[HSL 限定器、肤色指示线与外部节点反选](./skills/video/davinci-resolve/zh-CN/skin-tone-outside-node/SKILL.md)** — 细化肤色蒙版，用矢量示波器判断偏色，再用反向键信号单独压冷背景。
+- **[智能媒体夹规则与关键词元数据](./skills/video/davinci-resolve/zh-CN/smart-bin-keywords/SKILL.md)** — 批量添加关键词，嵌套全部与任一条件，建立动态筛选。
+- **[修剪编辑模式的卷动、滑移、滑动与声画分离剪辑](./skills/video/davinci-resolve/zh-CN/split-slip-slide-trims/SKILL.md)** — 卷动音频切点形成 J 切或 L 切，用滑移改变源帧，用滑动联动修剪相邻片段。
+- **[画面稳定的运动模型与裁切限制](./skills/video/davinci-resolve/zh-CN/stabilization-modes/SKILL.md)** — 选择运动模型，平衡运镜平滑度、边缘裁切与校正强度。
+- **[平面跟踪器稳定、绘制克隆与反向变换](./skills/video/davinci-resolve/zh-CN/steady-clone-paint/SKILL.md)** — 先稳定纹理平面，克隆相邻像素，再反转稳定变换恢复运动。
+- **[镜次选择器的滑移、波纹与完成镜次](./skills/video/davinci-resolve/zh-CN/take-selector/SKILL.md)** — 在同一切点存放备选镜次，滑移对齐源区间，决定切换时是否波纹移动后续剪辑。
+- **[运动特效的时域降噪与空域降噪](./skills/video/davinci-resolve/zh-CN/temporal-spatial-denoise/SKILL.md)** — 在 Studio 中分开处理彩噪与亮度噪点，用突出显示差异检查误删的纹理。
+- **[Text+ 跟随器的字符延迟与动画顺序](./skills/video/davinci-resolve/zh-CN/text-plus-follower/SKILL.md)** — 用一组文字关键帧驱动逐字动画，设置固定字符间隔或固定首尾延迟。
+- **[窗口柔化与跟踪器的片段、帧模式](./skills/video/davinci-resolve/zh-CN/tracked-window-relight/SKILL.md)** — 设置窗口柔化，约束跟踪运动类型，并用关键帧局部修正漂移，保持其他帧的位置。
+- **[人声分离与对白平衡器控制](./skills/video/davinci-resolve/zh-CN/voice-isolation-leveler/SKILL.md)** — 在片段或轨道级分离人声与背景声，分别处理过响与过轻的对白。
+- **[Fairlight 侧链闪避与 −14 LUFS 整体响度](./skills/video/davinci-resolve/zh-CN/voice-sidechain-ducking/SKILL.md)** — 采集底噪，用对白触发音乐压缩，再用 Fairlight 响度计测量整段节目。
+- **[XML 与 AAF 套底及往返交付预设](./skills/video/davinci-resolve/zh-CN/xml-aaf-roundtrip/SKILL.md)** — 用交换文件引用的媒体或预载原片套底，并为画面或声音后期生成回传文件。
 
 ### [Adobe Premiere Pro](./skills/video/premiere-pro/zh-CN/INDEX.md)
 

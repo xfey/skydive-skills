@@ -1,6 +1,6 @@
 ---
 name: davinci-resolve-log-cst-node-tree
-title: "Grade Sony S-Log3 with two CST nodes"
+title: "Dual CST grading from Sony S-Log3 through DWG to Rec.709"
 description: "Transform camera Log into DaVinci Wide Gamut, grade there and map the result to Rec.709 Gamma 2.4."
 app: davinci-resolve
 app_name: "DaVinci Resolve"
@@ -18,7 +18,7 @@ sources:
     url: "https://www.youtube.com/watch?v=CtSBVKmHkjU"
 ---
 
-# Grade Sony S-Log3 with two CST nodes
+# Dual CST grading from Sony S-Log3 through DWG to Rec.709
 
 This recipe assumes **S-Gamut3.Cine / S-Log3** footage without a baked-in LUT. Check the gamut in the camera report. S-Gamut3 uses a different matrix.
 

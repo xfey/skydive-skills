@@ -1,6 +1,6 @@
 ---
 name: davinci-resolve-fairlight-mix-minus
-title: "用 FlexBus 交付立体声全混与无对白 M&E"
+title: "FlexBus 全混与国际声双立体声总线路由"
 description: "让对白绕过音乐音效总线，将全混和无对白版本映射到同一母版的两条立体声音轨。"
 app: davinci-resolve
 app_name: "DaVinci Resolve"
@@ -20,11 +20,11 @@ sources:
     url: "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
 ---
 
-# 用 FlexBus 交付立体声全混与无对白 M&E
+# FlexBus 全混与国际声双立体声总线路由
 
-为配音制作国际声时，把对白及其混响排除在音乐音效之外。对白里夹带的脚步声或环境声需另铺音效。
+国际声总线排除对白及其混响返回。各轨仅经一条分组总线送到主输出，使 **DX + ME** 只相加一次。
 
-1. 在灵活总线项目中打开 `Fairlight > 总线格式`，将立体声主总线命名为 **FULL**。点两次 `添加总线`，新增两条立体声总线 **DX** 和 **ME**。
+1. 在灵活总线项目中按 **Shift+7**，打开 `Fairlight > 总线格式`，将立体声主总线命名为 **FULL**。点两次 `添加总线`，新增两条立体声总线 **DX** 和 **ME**。
 2. 在 `调音台 > 总线输出` 点对白轨的 **+** 选 DX，音乐、音效轨选 ME。点击各轨原有 FULL 分配块的右侧并移除该总线输出，避免信号重复送到 FULL。
 3. 把 DX 和 ME 的输出都指定为 FULL。在 `控制室监听` 中单听 ME 的对白段落，再切回 FULL。若听到人声尾音，把对白混响返回轨改送 DX。
 
