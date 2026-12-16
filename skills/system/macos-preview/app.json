@@ -1,0 +1,126 @@
+{
+  "id": "macos-preview",
+  "name": "Apple Preview",
+  "shortName": "Preview",
+  "category": "system",
+  "aliases": [
+    "Preview",
+    "Preview for Mac",
+    "macOS Preview",
+    "Preview.app",
+    "预览",
+    "Mac 预览",
+    "苹果预览"
+  ],
+  "description": {
+    "en": "Organize and redact PDFs, sign forms, edit images in batches, scan documents and inspect 3D scenes on Mac.",
+    "zh-CN": "在 Mac 上整理与编校 PDF、签署表单、批量编辑图像、扫描文稿并查看三维场景。"
+  },
+  "website": "https://support.apple.com/guide/preview/welcome/mac",
+  "os": [
+    "macos"
+  ],
+  "brandColor": "#2689E6",
+  "sections": [
+    {
+      "id": "pages",
+      "title": {
+        "en": "Pages",
+        "zh-CN": "页面"
+      },
+      "skills": [
+        "reading-modes",
+        "navigation",
+        "find-select",
+        "page-order",
+        "merge-insert",
+        "extract-pages",
+        "pdf-crop"
+      ]
+    },
+    {
+      "id": "markup",
+      "title": {
+        "en": "Markup",
+        "zh-CN": "标记"
+      },
+      "skills": [
+        "form-fields",
+        "signatures",
+        "highlights-notes",
+        "shape-handles",
+        "annotation-inspector",
+        "live-text"
+      ]
+    },
+    {
+      "id": "pdf-output",
+      "title": {
+        "en": "PDF Output",
+        "zh-CN": "PDF 输出"
+      },
+      "skills": [
+        "redaction",
+        "pdf-permissions",
+        "quartz-filters",
+        "flatten-pdf",
+        "print-layout"
+      ]
+    },
+    {
+      "id": "images",
+      "title": {
+        "en": "Images",
+        "zh-CN": "图像"
+      },
+      "skills": [
+        "image-selections",
+        "background-removal",
+        "image-size",
+        "adjust-color",
+        "color-profiles"
+      ]
+    },
+    {
+      "id": "files",
+      "title": {
+        "en": "Files",
+        "zh-CN": "文件"
+      },
+      "skills": [
+        "batch-transform",
+        "batch-export",
+        "export-formats",
+        "photo-metadata",
+        "frames-pages",
+        "version-history"
+      ]
+    },
+    {
+      "id": "capture",
+      "title": {
+        "en": "Capture",
+        "zh-CN": "采集"
+      },
+      "skills": [
+        "clipboard-image",
+        "screenshot",
+        "camera-import",
+        "scanner"
+      ]
+    },
+    {
+      "id": "three-d",
+      "title": {
+        "en": "3D",
+        "zh-CN": "三维"
+      },
+      "skills": [
+        "scene-views",
+        "scene-hierarchy",
+        "scene-transform",
+        "scene-export"
+      ]
+    }
+  ]
+}

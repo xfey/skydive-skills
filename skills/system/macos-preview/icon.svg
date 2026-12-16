@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Preview">
+  <defs>
+    <linearGradient id="tile" x2=".35" y2="1">
+      <stop stop-color="#62dafa"/><stop offset="1" stop-color="#1251ae"/>
+    </linearGradient>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#196ece"/><stop offset="1" stop-color="#99ecff"/>
+    </linearGradient>
+    <linearGradient id="glass" x2="1" y2="1">
+      <stop stop-color="#fff" stop-opacity=".85"/><stop offset=".55" stop-color="#abf2ff" stop-opacity=".16"/><stop offset="1" stop-color="#34a4ff" stop-opacity=".65"/>
+    </linearGradient>
+  </defs>
+  <rect x="5" y="5" width="118" height="118" rx="27" fill="url(#tile)"/>
+  <rect x="28" y="23" width="71" height="79" rx="6" transform="rotate(12 64 62)" fill="#bce5ff" stroke="#e4f8ff" stroke-width="2"/>
+  <g transform="rotate(-10 57 61)">
+    <rect x="21" y="22" width="72" height="81" rx="6" fill="#fff"/>
+    <rect x="26" y="27" width="62" height="64" rx="2" fill="url(#sky)"/>
+    <circle cx="42" cy="43" r="8" fill="#fff1b3"/>
+    <path d="M26 77 54 46 78 76V91H26Z" fill="#3282af"/>
+    <path d="m41 60 13-14 14 17-13-6-6 6-1-5Z" fill="white"/>
+    <path d="M26 82 51 73 74 55 88 69V91H26Z" fill="#104883"/>
+  </g>
+  <path d="m89 84 19 22" stroke="#123363" stroke-width="13" stroke-linecap="round"/>
+  <path d="m89 83 19 22" stroke="#d8efff" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="76" cy="68" r="25" fill="url(#glass)" stroke="#123363" stroke-width="9"/>
+  <circle cx="76" cy="68" r="25" fill="none" stroke="#edf9ff" stroke-width="5"/>
+  <path d="M60 66q2-12 14-14" fill="none" stroke="white" stroke-width="4" stroke-linecap="round"/>
+</svg>

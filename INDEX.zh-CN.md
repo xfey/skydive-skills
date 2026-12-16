@@ -2327,6 +2327,46 @@
 
 ## 系统与效率工具 (`system`)
 
+### [Apple Preview](./skills/system/macos-preview/zh-CN/INDEX.md)
+
+- **[直方图色阶与颜色调整](./skills/system/macos-preview/zh-CN/adjust-color/SKILL.md)** — 设定黑场、中间调与白场，再微调色彩和细节。
+- **[用注解检查器定位与批量删除注解](./skills/system/macos-preview/zh-CN/annotation-inspector/SKILL.md)** — 跨页查找对象、成组选择，并设置新注解的署名。
+- **[即时 Alpha 与自动移除背景](./skills/system/macos-preview/zh-CN/background-removal/SKILL.md)** — 拖移控制颜色容差，或让“预览”自动分离主体。
+- **[批量转换格式与多图合成 PDF](./skills/system/macos-preview/zh-CN/batch-export/SKILL.md)** — 逐张输出转换后的文件，或将所选图像合成一份 PDF。
+- **[批量调整大小、旋转与翻转](./skills/system/macos-preview/zh-CN/batch-transform/SKILL.md)** — 在同一缩略图边栏中指定一组要处理的图像文件。
+- **[连续互通相机与选择性导入照片](./skills/system/macos-preview/zh-CN/camera-import/SKILL.md)** — 导入新照片、校正后的扫描文稿或选定的相机原片。
+- **[从剪贴板新建与局部拷贝](./skills/system/macos-preview/zh-CN/clipboard-image/SKILL.md)** — 将拷贝的区域或剪贴板中的截屏转为独立文稿。
+- **[软打样与指派颜色描述文件](./skills/system/macos-preview/zh-CN/color-profiles/SKILL.md)** — 模拟其他设备的显示效果，或更改已存颜色数值的解释方式。
+- **[扩展导出格式与 TIFF 压缩](./skills/system/macos-preview/zh-CN/export-formats/SKILL.md)** — 显示较早格式，并按需选择质量、透明度或无损压缩。
+- **[提取 PDF 页面或将单页转为图像](./skills/system/macos-preview/zh-CN/extract-pages/SKILL.md)** — 按用途提取原页面、生成打印副本或导出位图。
+- **[短语搜索与分栏选择](./skills/system/macos-preview/zh-CN/find-select/SKILL.md)** — 按出现次数排列 PDF 搜索结果，单独拷贝一列文本。
+- **[可编辑 PDF 导出与打印展平](./skills/system/macos-preview/zh-CN/flatten-pdf/SKILL.md)** — 按需保留可编辑注解，或将可见标记与栏位值固定在交付副本上。
+- **[交互式栏位、自动填充与文本框](./skills/system/macos-preview/zh-CN/form-fields/SKILL.md)** — 用“联系人”资料填充匹配的栏位，在静态表单上定位文本。
+- **[提取动画 GIF 帧与 TIFF 单页](./skills/system/macos-preview/zh-CN/frames-pages/SKILL.md)** — 展开多图像文件，单独保存静态画面并保留原文件。
+- **[高亮标记模式、备注与对话气泡](./skills/system/macos-preview/zh-CN/highlights-notes/SKILL.md)** — 连续标出多段文字，选用可折叠的备注或常显的对话气泡。
+- **[选择工具、智能套索与图像裁剪](./skills/system/macos-preview/zh-CN/image-selections/SKILL.md)** — 沿复杂边缘描绘、反向选择，或按测量尺寸裁剪矩形。
+- **[重新采样、分辨率与打印尺寸](./skills/system/macos-preview/zh-CN/image-size/SKILL.md)** — 区分图像的像素尺寸与预期打印尺寸，按需调整。
+- **[实况文本、翻译与扫描页识别](./skills/system/macos-preview/zh-CN/live-text/SKILL.md)** — 选取图像中的字符、打开识别出的链接或翻译节选。
+- **[合并 PDF 与插入页面](./skills/system/macos-preview/zh-CN/merge-insert/SKILL.md)** — 在指定位置插入整个文件、选定页面、扫描件或空白页。
+- **[目录、书签与逻辑页码](./skills/system/macos-preview/zh-CN/navigation/SKILL.md)** — 通过文稿目录、自设书签或印刷页码定位 PDF 页面。
+- **[缩图清单、页面排序与旋转](./skills/system/macos-preview/zh-CN/page-order/SKILL.md)** — 成组移动或旋转所选 PDF 页面，保留其余页面的顺序与方向。
+- **[PDF 裁剪边界与恢复](./skills/system/macos-preview/zh-CN/pdf-crop/SKILL.md)** — 测量页面可见区域，了解边界外仍保留的内容。
+- **[打开密码与所有者权限](./skills/system/macos-preview/zh-CN/pdf-permissions/SKILL.md)** — 控制谁能阅读 PDF，以及哪些操作需要所有者密码。
+- **[检查 EXIF 与移除 GPS 坐标](./skills/system/macos-preview/zh-CN/photo-metadata/SKILL.md)** — 查看相机元数据，区分移除位置与全面清理元数据。
+- **[打印缩放与每张多页](./skills/system/macos-preview/zh-CN/print-layout/SKILL.md)** — 完整打印图像、填满纸张，或将多张原稿排到一张纸上。
+- **[Quartz 滤镜与 PDF 压缩](./skills/system/macos-preview/zh-CN/quartz-filters/SKILL.md)** — 导出时权衡扫描细节、灰度、文件大小和网页加载速度。
+- **[页面布局与精确缩放](./skills/system/macos-preview/zh-CN/reading-modes/SKILL.md)** — 对照跨页、放大局部，或设定屏幕上 100% 的显示比例。
+- **[永久编校与 PDF 隐藏内容](./skills/system/macos-preview/zh-CN/redaction/SKILL.md)** — 移除敏感页面内容，并检查文稿其他位置是否仍有副本。
+- **[平板扫描、双面送纸与插入 PDF](./skills/system/macos-preview/zh-CN/scanner/SKILL.md)** — 选择扫描模式，并将扫描页直接插到选定 PDF 页面之后。
+- **[USDZ 打包与相机视角导出](./skills/system/macos-preview/zh-CN/scene-export/SKILL.md)** — 在 macOS 27 中导出场景包、图像序列、影片或空间照片。
+- **[对象层级、成组与可见性](./skills/system/macos-preview/zh-CN/scene-hierarchy/SKILL.md)** — 在 macOS 27 的 USD 场景中管理父子关系、引用和注解位置。
+- **[3D 操纵器、吸附与舞台大小](./skills/system/macos-preview/zh-CN/scene-transform/SKILL.md)** — 在 macOS 27 中沿轴变换、复制图元或调整场景方向。
+- **[3D 相机、渲染器与播放](./skills/system/macos-preview/zh-CN/scene-views/SKILL.md)** — 在 macOS 27 中为 USD 场景取景、对比光照并定位单帧。
+- **[区域、窗口与定时截屏](./skills/system/macos-preview/zh-CN/screenshot/SKILL.md)** — 直接在“预览”中截屏，或设置延迟以捕捉短暂显示的界面。
+- **[速写识别、形状控制柄与缩放镜头](./skills/system/macos-preview/zh-CN/shape-handles/SKILL.md)** — 将单笔速写转为几何形状，分别控制镜头尺寸与放大倍数。
+- **[采集、放置与管理签名](./skills/system/macos-preview/zh-CN/signatures/SKILL.md)** — 选择采集设备、调整签名大小并管理保存的签名。
+- **[自动保存、文件锁定与恢复副本](./skills/system/macos-preview/zh-CN/version-history/SKILL.md)** — 提取较早版本的内容，同时保留当前修订。
+
 ### [Apple Shortcuts](./skills/system/macos-shortcuts/zh-CN/INDEX.md)
 
 - **[操作连接与中间结果预览](./skills/system/macos-shortcuts/zh-CN/action-connections/SKILL.md)** — 沿连接线追踪隐式输入，在下一操作转换内容前预览数据。

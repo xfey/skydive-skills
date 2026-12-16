@@ -4965,6 +4965,143 @@
       ]
     },
     {
+      "id": "macos-preview",
+      "name": "Apple Preview",
+      "shortName": "Preview",
+      "category": "system",
+      "aliases": [
+        "Preview",
+        "Preview for Mac",
+        "macOS Preview",
+        "Preview.app",
+        "预览",
+        "Mac 预览",
+        "苹果预览"
+      ],
+      "description": {
+        "en": "Organize and redact PDFs, sign forms, edit images in batches, scan documents and inspect 3D scenes on Mac.",
+        "zh-CN": "在 Mac 上整理与编校 PDF、签署表单、批量编辑图像、扫描文稿并查看三维场景。"
+      },
+      "website": "https://support.apple.com/guide/preview/welcome/mac",
+      "os": [
+        "macos"
+      ],
+      "brandColor": "#2689E6",
+      "icon": "skills/system/macos-preview/icon.svg",
+      "languages": [
+        "en",
+        "zh-CN"
+      ],
+      "skillCounts": {
+        "en": 37,
+        "zh-CN": 37
+      },
+      "uniqueSkillCount": 37,
+      "indexPath": "skills/system/macos-preview/INDEX.md",
+      "sections": [
+        {
+          "id": "pages",
+          "title": {
+            "en": "Pages",
+            "zh-CN": "页面"
+          },
+          "skills": [
+            "reading-modes",
+            "navigation",
+            "find-select",
+            "page-order",
+            "merge-insert",
+            "extract-pages",
+            "pdf-crop"
+          ]
+        },
+        {
+          "id": "markup",
+          "title": {
+            "en": "Markup",
+            "zh-CN": "标记"
+          },
+          "skills": [
+            "form-fields",
+            "signatures",
+            "highlights-notes",
+            "shape-handles",
+            "annotation-inspector",
+            "live-text"
+          ]
+        },
+        {
+          "id": "pdf-output",
+          "title": {
+            "en": "PDF Output",
+            "zh-CN": "PDF 输出"
+          },
+          "skills": [
+            "redaction",
+            "pdf-permissions",
+            "quartz-filters",
+            "flatten-pdf",
+            "print-layout"
+          ]
+        },
+        {
+          "id": "images",
+          "title": {
+            "en": "Images",
+            "zh-CN": "图像"
+          },
+          "skills": [
+            "image-selections",
+            "background-removal",
+            "image-size",
+            "adjust-color",
+            "color-profiles"
+          ]
+        },
+        {
+          "id": "files",
+          "title": {
+            "en": "Files",
+            "zh-CN": "文件"
+          },
+          "skills": [
+            "batch-transform",
+            "batch-export",
+            "export-formats",
+            "photo-metadata",
+            "frames-pages",
+            "version-history"
+          ]
+        },
+        {
+          "id": "capture",
+          "title": {
+            "en": "Capture",
+            "zh-CN": "采集"
+          },
+          "skills": [
+            "clipboard-image",
+            "screenshot",
+            "camera-import",
+            "scanner"
+          ]
+        },
+        {
+          "id": "three-d",
+          "title": {
+            "en": "3D",
+            "zh-CN": "三维"
+          },
+          "skills": [
+            "scene-views",
+            "scene-hierarchy",
+            "scene-transform",
+            "scene-export"
+          ]
+        }
+      ]
+    },
+    {
       "id": "macos-shortcuts",
       "name": "Apple Shortcuts",
       "shortName": "Shortcuts",
@@ -167524,6 +167661,3128 @@
       ],
       "imageCount": 1,
       "section": "workspace"
+    },
+    {
+      "id": "macos-preview/en/adjust-color",
+      "slug": "adjust-color",
+      "name": "macos-preview-adjust-color",
+      "title": "Histogram levels and color adjustments",
+      "description": "Set black, midtone and white points before fine-tuning color and detail.",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Adjust Color",
+        "Auto Levels",
+        "Exposure",
+        "Reset All"
+      ],
+      "sources": [
+        {
+          "title": "Annotate an image · Apple Support",
+          "url": "https://support.apple.com/guide/preview/annotate-an-image-prvw1501/mac"
+        },
+        {
+          "title": "Revert changes to PDFs and images · Apple Support",
+          "url": "https://support.apple.com/guide/preview/revert-changes-to-pdfs-and-images-prvwf4697c5a/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/en/adjust-color/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/en/adjust-color/SKILL.md",
+      "webPath": "skills/system/macos-preview/en/adjust-color/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/en/adjust-color/",
+      "assets": [
+        "skills/system/macos-preview/en/adjust-color/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "images"
+    },
+    {
+      "id": "macos-preview/en/annotation-inspector",
+      "slug": "annotation-inspector",
+      "name": "macos-preview-annotation-inspector",
+      "title": "Review and delete annotations in Inspector",
+      "description": "Find objects across pages, select a group and control attribution on new comments.",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Annotations Inspector",
+        "Highlights and Notes",
+        "Add name to annotations"
+      ],
+      "sources": [
+        {
+          "title": "View information about PDFs and images · Apple Support",
+          "url": "https://support.apple.com/guide/preview/view-information-about-pdfs-and-images-prvw9c94f0a4/mac"
+        },
+        {
+          "title": "Add notes and speech bubbles to a PDF · Apple Support",
+          "url": "https://support.apple.com/guide/preview/add-notes-and-speech-bubbles-to-a-pdf-prvw7450efd7/mac"
+        },
+        {
+          "title": "Annotate a PDF · Apple Support",
+          "url": "https://support.apple.com/guide/preview/annotate-a-pdf-prvw11580/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/en/annotation-inspector/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/en/annotation-inspector/SKILL.md",
+      "webPath": "skills/system/macos-preview/en/annotation-inspector/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/en/annotation-inspector/",
+      "assets": [
+        "skills/system/macos-preview/en/annotation-inspector/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "markup"
+    },
+    {
+      "id": "macos-preview/en/background-removal",
+      "slug": "background-removal",
+      "name": "macos-preview-background-removal",
+      "title": "Instant Alpha and automatic background removal",
+      "description": "Choose a color tolerance by dragging or let Preview isolate the subject.",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Instant Alpha",
+        "Remove Background",
+        "PNG"
+      ],
+      "sources": [
+        {
+          "title": "Remove a background or extract an image · Apple Support",
+          "url": "https://support.apple.com/guide/preview/remove-a-background-or-extract-an-image-prvw15636/mac"
+        },
+        {
+          "title": "Annotate an image · Apple Support",
+          "url": "https://support.apple.com/guide/preview/annotate-an-image-prvw1501/mac"
+        },
+        {
+          "title": "Keyboard shortcuts · Apple Support",
+          "url": "https://support.apple.com/guide/preview/keyboard-shortcuts-cpprvw0003/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/en/background-removal/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/en/background-removal/SKILL.md",
+      "webPath": "skills/system/macos-preview/en/background-removal/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/en/background-removal/",
+      "assets": [
+        "skills/system/macos-preview/en/background-removal/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "images"
+    },
+    {
+      "id": "macos-preview/en/batch-export",
+      "slug": "batch-export",
+      "name": "macos-preview-batch-export",
+      "title": "Batch conversion and image sets as PDF",
+      "description": "Write a separate converted file per image or collect the selection in one PDF.",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Export Selected Images",
+        "Quality",
+        "Selection in Preview"
+      ],
+      "sources": [
+        {
+          "title": "Convert image file types · Apple Support",
+          "url": "https://support.apple.com/guide/preview/convert-image-file-types-prvw1012/mac"
+        },
+        {
+          "title": "Print PDFs and images · Apple Support",
+          "url": "https://support.apple.com/guide/preview/print-pdfs-and-images-prvw15175/mac"
+        },
+        {
+          "title": "Change Preview settings · Apple Support",
+          "url": "https://support.apple.com/guide/preview/change-preview-settings-prvw5518ecc0/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/en/batch-export/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/en/batch-export/SKILL.md",
+      "webPath": "skills/system/macos-preview/en/batch-export/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/en/batch-export/",
+      "assets": [
+        "skills/system/macos-preview/en/batch-export/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "files"
+    },
+    {
+      "id": "macos-preview/en/batch-transform",
+      "slug": "batch-transform",
+      "name": "macos-preview-batch-transform",
+      "title": "Batch resize, rotate and flip",
+      "description": "Target a group of image files from one thumbnail sidebar.",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Open groups of files in the same window",
+        "Adjust Size",
+        "Flip Horizontal"
+      ],
+      "sources": [
+        {
+          "title": "Change Preview settings · Apple Support",
+          "url": "https://support.apple.com/guide/preview/change-preview-settings-prvw5518ecc0/mac"
+        },
+        {
+          "title": "Crop, resize, or rotate an image · Apple Support",
+          "url": "https://support.apple.com/guide/preview/crop-resize-or-rotate-an-image-prvw2015/mac"
+        },
+        {
+          "title": "Keyboard shortcuts · Apple Support",
+          "url": "https://support.apple.com/guide/preview/keyboard-shortcuts-cpprvw0003/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/en/batch-transform/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/en/batch-transform/SKILL.md",
+      "webPath": "skills/system/macos-preview/en/batch-transform/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/en/batch-transform/",
+      "assets": [
+        "skills/system/macos-preview/en/batch-transform/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "files"
+    },
+    {
+      "id": "macos-preview/en/camera-import",
+      "slug": "camera-import",
+      "name": "macos-preview-camera-import",
+      "title": "Continuity Camera and selective photo import",
+      "description": "Bring in a new photo, a corrected document scan or selected camera originals.",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Import from iPhone or iPad",
+        "Scan Documents",
+        "Import All"
+      ],
+      "sources": [
+        {
+          "title": "Import images from a camera · Apple Support",
+          "url": "https://support.apple.com/guide/preview/import-images-from-a-camera-prvw28007/mac"
+        },
+        {
+          "title": "Insert sketches, photos, and scans from iPhone or iPad · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/mchl9aebdc99/mac"
+        },
+        {
+          "title": "Scan a document or image · Apple Support",
+          "url": "https://support.apple.com/guide/preview/scan-a-document-or-image-prvw28034/11.0/mac/15.0"
+        }
+      ],
+      "path": "skills/system/macos-preview/en/camera-import/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/en/camera-import/SKILL.md",
+      "webPath": "skills/system/macos-preview/en/camera-import/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/en/camera-import/",
+      "assets": [
+        "skills/system/macos-preview/en/camera-import/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "capture"
+    },
+    {
+      "id": "macos-preview/en/clipboard-image",
+      "slug": "clipboard-image",
+      "name": "macos-preview-clipboard-image",
+      "title": "New from Clipboard and region copies",
+      "description": "Turn a copied area or clipboard screenshot into an independent document.",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "New from Clipboard",
+        "Rectangular Selection",
+        "Paste"
+      ],
+      "sources": [
+        {
+          "title": "Annotate an image · Apple Support",
+          "url": "https://support.apple.com/guide/preview/annotate-an-image-prvw1501/mac"
+        },
+        {
+          "title": "Select and copy text in a PDF · Apple Support",
+          "url": "https://support.apple.com/guide/preview/select-and-copy-text-in-a-pdf-prvw1020/mac"
+        },
+        {
+          "title": "Convert image file types · Apple Support",
+          "url": "https://support.apple.com/guide/preview/convert-image-file-types-prvw1012/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/en/clipboard-image/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/en/clipboard-image/SKILL.md",
+      "webPath": "skills/system/macos-preview/en/clipboard-image/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/en/clipboard-image/",
+      "assets": [
+        "skills/system/macos-preview/en/clipboard-image/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "capture"
+    },
+    {
+      "id": "macos-preview/en/color-profiles",
+      "slug": "color-profiles",
+      "name": "macos-preview-color-profiles",
+      "title": "Soft proofing and assigning color profiles",
+      "description": "Simulate another device or change how saved color values are interpreted.",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Soft Proof with Profile",
+        "Assign Profile",
+        "ColorSync"
+      ],
+      "sources": [
+        {
+          "title": "See what an image looks like on another device · Apple Support",
+          "url": "https://support.apple.com/guide/preview/image-device-prvw1098/mac"
+        },
+        {
+          "title": "Apply a color profile to an image · Apple Support",
+          "url": "https://support.apple.com/guide/preview/apply-a-color-profile-to-an-image-prvw41540291/mac"
+        },
+        {
+          "title": "View information about PDFs and images · Apple Support",
+          "url": "https://support.apple.com/guide/preview/view-information-about-pdfs-and-images-prvw9c94f0a4/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/en/color-profiles/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/en/color-profiles/SKILL.md",
+      "webPath": "skills/system/macos-preview/en/color-profiles/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/en/color-profiles/",
+      "assets": [
+        "skills/system/macos-preview/en/color-profiles/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "images"
+    },
+    {
+      "id": "macos-preview/en/export-formats",
+      "slug": "export-formats",
+      "name": "macos-preview-export-formats",
+      "title": "Extended export formats and TIFF compression",
+      "description": "Reveal older formats and choose quality, transparency or lossless compression.",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Format",
+        "OpenEXR",
+        "TIFF",
+        "Compression"
+      ],
+      "sources": [
+        {
+          "title": "Convert image file types · Apple Support",
+          "url": "https://support.apple.com/guide/preview/convert-image-file-types-prvw1012/mac"
+        },
+        {
+          "title": "Export PDFs and images · Apple Support",
+          "url": "https://support.apple.com/guide/preview/export-pdfs-and-images-prvw0e8da223/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/en/export-formats/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/en/export-formats/SKILL.md",
+      "webPath": "skills/system/macos-preview/en/export-formats/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/en/export-formats/",
+      "assets": [
+        "skills/system/macos-preview/en/export-formats/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "files"
+    },
+    {
+      "id": "macos-preview/en/extract-pages",
+      "slug": "extract-pages",
+      "name": "macos-preview-extract-pages",
+      "title": "Extract PDF pages or render a page as an image",
+      "description": "Choose between a page subset, a printed copy and a raster image.",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Selection in Preview",
+        "Save as PDF",
+        "PNG"
+      ],
+      "sources": [
+        {
+          "title": "Add, delete, or move PDF pages · Apple Support",
+          "url": "https://support.apple.com/guide/preview/add-delete-or-move-pdf-pages-prvw11793/mac"
+        },
+        {
+          "title": "Print PDFs and images · Apple Support",
+          "url": "https://support.apple.com/guide/preview/print-pdfs-and-images-prvw15175/mac"
+        },
+        {
+          "title": "Remove a background or extract an image · Apple Support",
+          "url": "https://support.apple.com/guide/preview/remove-a-background-or-extract-an-image-prvw15636/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/en/extract-pages/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/en/extract-pages/SKILL.md",
+      "webPath": "skills/system/macos-preview/en/extract-pages/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/en/extract-pages/",
+      "assets": [
+        "skills/system/macos-preview/en/extract-pages/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "pages"
+    },
+    {
+      "id": "macos-preview/en/find-select",
+      "slug": "find-select",
+      "name": "macos-preview-find-select",
+      "title": "Phrase search and column selection",
+      "description": "Rank PDF matches by frequency and copy one column without adjacent text.",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Any Match",
+        "Search Rank",
+        "Text Selection"
+      ],
+      "sources": [
+        {
+          "title": "Find text in PDFs · Apple Support",
+          "url": "https://support.apple.com/guide/preview/find-text-in-pdfs-prvw2014/mac"
+        },
+        {
+          "title": "Select and copy text in a PDF · Apple Support",
+          "url": "https://support.apple.com/guide/preview/select-and-copy-text-in-a-pdf-prvw1020/mac"
+        },
+        {
+          "title": "If you can’t select or copy text in a PDF · Apple Support",
+          "url": "https://support.apple.com/guide/preview/if-you-cant-select-or-copy-text-in-a-pdf-prvw1499/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/en/find-select/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/en/find-select/SKILL.md",
+      "webPath": "skills/system/macos-preview/en/find-select/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/en/find-select/",
+      "assets": [
+        "skills/system/macos-preview/en/find-select/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "pages"
+    },
+    {
+      "id": "macos-preview/en/flatten-pdf",
+      "slug": "flatten-pdf",
+      "name": "macos-preview-flatten-pdf",
+      "title": "Editable PDF export and flattened print copies",
+      "description": "Keep annotations adjustable or fix the visible marks and field values in a separate copy.",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Export as PDF",
+        "Save as PDF",
+        "Show Notes"
+      ],
+      "sources": [
+        {
+          "title": "Annotate a PDF · Apple Support",
+          "url": "https://support.apple.com/guide/preview/annotate-a-pdf-prvw11580/mac"
+        },
+        {
+          "title": "Print PDFs and images · Apple Support",
+          "url": "https://support.apple.com/guide/preview/print-pdfs-and-images-prvw15175/mac"
+        },
+        {
+          "title": "Fill out and sign PDF forms · Apple Support",
+          "url": "https://support.apple.com/guide/preview/fill-out-and-sign-pdf-forms-prvw35725/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/en/flatten-pdf/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/en/flatten-pdf/SKILL.md",
+      "webPath": "skills/system/macos-preview/en/flatten-pdf/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/en/flatten-pdf/",
+      "assets": [
+        "skills/system/macos-preview/en/flatten-pdf/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "pdf-output"
+    },
+    {
+      "id": "macos-preview/en/form-fields",
+      "slug": "form-fields",
+      "name": "macos-preview-form-fields",
+      "title": "Interactive fields, AutoFill and text boxes",
+      "description": "Fill matching fields from Contacts and position text on flat forms.",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "AutoFill Form",
+        "Choose Other",
+        "Text Box Tool"
+      ],
+      "sources": [
+        {
+          "title": "Fill out and sign PDF forms · Apple Support",
+          "url": "https://support.apple.com/guide/preview/fill-out-and-sign-pdf-forms-prvw35725/mac"
+        },
+        {
+          "title": "Annotate a PDF · Apple Support",
+          "url": "https://support.apple.com/guide/preview/annotate-a-pdf-prvw11580/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/en/form-fields/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/en/form-fields/SKILL.md",
+      "webPath": "skills/system/macos-preview/en/form-fields/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/en/form-fields/",
+      "assets": [
+        "skills/system/macos-preview/en/form-fields/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "markup"
+    },
+    {
+      "id": "macos-preview/en/frames-pages",
+      "slug": "frames-pages",
+      "name": "macos-preview-frames-pages",
+      "title": "Extract animated GIF frames and TIFF pages",
+      "description": "Expand a multi-image file and save an individual still without replacing the container.",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Animated GIF",
+        "Multipage TIFF",
+        "New from Clipboard"
+      ],
+      "sources": [
+        {
+          "title": "View an animated GIF’s frames · Apple Support",
+          "url": "https://support.apple.com/guide/preview/view-an-animated-gifs-frames-prvw1016/mac"
+        },
+        {
+          "title": "Annotate an image · Apple Support",
+          "url": "https://support.apple.com/guide/preview/annotate-an-image-prvw1501/mac"
+        },
+        {
+          "title": "Convert image file types · Apple Support",
+          "url": "https://support.apple.com/guide/preview/convert-image-file-types-prvw1012/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/en/frames-pages/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/en/frames-pages/SKILL.md",
+      "webPath": "skills/system/macos-preview/en/frames-pages/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/en/frames-pages/",
+      "assets": [
+        "skills/system/macos-preview/en/frames-pages/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "files"
+    },
+    {
+      "id": "macos-preview/en/highlights-notes",
+      "slug": "highlights-notes",
+      "name": "macos-preview-highlights-notes",
+      "title": "Highlight mode, notes and speech bubbles",
+      "description": "Mark successive passages and choose between collapsible notes and visible callouts.",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Highlight",
+        "Strikethrough",
+        "Speech Bubble"
+      ],
+      "sources": [
+        {
+          "title": "Highlight, underline, and strike out text · Apple Support",
+          "url": "https://support.apple.com/guide/preview/highlight-underline-and-strike-out-text-prvw757d4d5b/mac"
+        },
+        {
+          "title": "Add notes and speech bubbles to a PDF · Apple Support",
+          "url": "https://support.apple.com/guide/preview/add-notes-and-speech-bubbles-to-a-pdf-prvw7450efd7/mac"
+        },
+        {
+          "title": "Print PDFs and images · Apple Support",
+          "url": "https://support.apple.com/guide/preview/print-pdfs-and-images-prvw15175/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/en/highlights-notes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/en/highlights-notes/SKILL.md",
+      "webPath": "skills/system/macos-preview/en/highlights-notes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/en/highlights-notes/",
+      "assets": [
+        "skills/system/macos-preview/en/highlights-notes/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "markup"
+    },
+    {
+      "id": "macos-preview/en/image-selections",
+      "slug": "image-selections",
+      "name": "macos-preview-image-selections",
+      "title": "Selection tools, Smart Lasso and image crops",
+      "description": "Trace complex edges, invert a selection or crop to a measured rectangle.",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Elliptical Selection",
+        "Smart Lasso",
+        "Invert Selection",
+        "Crop"
+      ],
+      "sources": [
+        {
+          "title": "Annotate an image · Apple Support",
+          "url": "https://support.apple.com/guide/preview/annotate-an-image-prvw1501/mac"
+        },
+        {
+          "title": "Remove a background or extract an image · Apple Support",
+          "url": "https://support.apple.com/guide/preview/remove-a-background-or-extract-an-image-prvw15636/mac"
+        },
+        {
+          "title": "Crop, resize, or rotate an image · Apple Support",
+          "url": "https://support.apple.com/guide/preview/crop-resize-or-rotate-an-image-prvw2015/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/en/image-selections/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/en/image-selections/SKILL.md",
+      "webPath": "skills/system/macos-preview/en/image-selections/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/en/image-selections/",
+      "assets": [
+        "skills/system/macos-preview/en/image-selections/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "images"
+    },
+    {
+      "id": "macos-preview/en/image-size",
+      "slug": "image-size",
+      "name": "macos-preview-image-size",
+      "title": "Resampling, resolution and print size",
+      "description": "Change pixel dimensions independently from the intended physical print size.",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Adjust Size",
+        "Resample image",
+        "Scale proportionally",
+        "Fit into"
+      ],
+      "sources": [
+        {
+          "title": "Crop, resize, or rotate an image · Apple Support",
+          "url": "https://support.apple.com/guide/preview/crop-resize-or-rotate-an-image-prvw2015/mac"
+        },
+        {
+          "title": "View information about PDFs and images · Apple Support",
+          "url": "https://support.apple.com/guide/preview/view-information-about-pdfs-and-images-prvw9c94f0a4/mac"
+        },
+        {
+          "title": "Change Preview settings · Apple Support",
+          "url": "https://support.apple.com/guide/preview/change-preview-settings-prvw5518ecc0/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/en/image-size/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/en/image-size/SKILL.md",
+      "webPath": "skills/system/macos-preview/en/image-size/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/en/image-size/",
+      "assets": [
+        "skills/system/macos-preview/en/image-size/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "images"
+    },
+    {
+      "id": "macos-preview/en/live-text",
+      "slug": "live-text",
+      "name": "macos-preview-live-text",
+      "title": "Live Text, translation and scanned pages",
+      "description": "Select characters in an image, follow detected links or translate an excerpt.",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Live Text",
+        "Text Selection",
+        "Translate"
+      ],
+      "sources": [
+        {
+          "title": "Interact with text in a photo · Apple Support",
+          "url": "https://support.apple.com/guide/preview/interact-with-text-in-a-photo-prvw625a5b2c/mac"
+        },
+        {
+          "title": "Select and copy text in a PDF · Apple Support",
+          "url": "https://support.apple.com/guide/preview/select-and-copy-text-in-a-pdf-prvw1020/mac"
+        },
+        {
+          "title": "Remove a background or extract an image · Apple Support",
+          "url": "https://support.apple.com/guide/preview/remove-a-background-or-extract-an-image-prvw15636/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/en/live-text/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/en/live-text/SKILL.md",
+      "webPath": "skills/system/macos-preview/en/live-text/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/en/live-text/",
+      "assets": [
+        "skills/system/macos-preview/en/live-text/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "markup"
+    },
+    {
+      "id": "macos-preview/en/merge-insert",
+      "slug": "merge-insert",
+      "name": "macos-preview-merge-insert",
+      "title": "Merge PDFs and insert pages",
+      "description": "Place a file, selected pages, a scan or a blank sheet at a precise boundary.",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Page from File",
+        "Blank Page",
+        "Thumbnails"
+      ],
+      "sources": [
+        {
+          "title": "Combine PDFs · Apple Support",
+          "url": "https://support.apple.com/guide/preview/combine-pdfs-prvw43696/mac"
+        },
+        {
+          "title": "Add, delete, or move PDF pages · Apple Support",
+          "url": "https://support.apple.com/guide/preview/add-delete-or-move-pdf-pages-prvw11793/mac"
+        },
+        {
+          "title": "Scan a document or image · Apple Support",
+          "url": "https://support.apple.com/guide/preview/scan-a-document-or-image-prvw28034/11.0/mac/15.0"
+        }
+      ],
+      "path": "skills/system/macos-preview/en/merge-insert/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/en/merge-insert/SKILL.md",
+      "webPath": "skills/system/macos-preview/en/merge-insert/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/en/merge-insert/",
+      "assets": [
+        "skills/system/macos-preview/en/merge-insert/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "pages"
+    },
+    {
+      "id": "macos-preview/en/navigation",
+      "slug": "navigation",
+      "name": "macos-preview-navigation",
+      "title": "Contents, bookmarks and logical page numbers",
+      "description": "Navigate a PDF by its outline, personal bookmarks or printed page labels.",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Table of Contents",
+        "Add Bookmark",
+        "Go to Page"
+      ],
+      "sources": [
+        {
+          "title": "Bookmark PDF pages · Apple Support",
+          "url": "https://support.apple.com/guide/preview/bookmark-pdf-pages-prvw1087/mac"
+        },
+        {
+          "title": "View PDFs and images · Apple Support",
+          "url": "https://support.apple.com/guide/preview/view-pdfs-and-images-prvw11470/mac"
+        },
+        {
+          "title": "If Go to Page shows the wrong page of a PDF · Apple Support",
+          "url": "https://support.apple.com/guide/preview/if-go-to-page-shows-the-wrong-page-of-a-pdf-prvw18524/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/en/navigation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/en/navigation/SKILL.md",
+      "webPath": "skills/system/macos-preview/en/navigation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/en/navigation/",
+      "assets": [
+        "skills/system/macos-preview/en/navigation/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "pages"
+    },
+    {
+      "id": "macos-preview/en/page-order",
+      "slug": "page-order",
+      "name": "macos-preview-page-order",
+      "title": "Contact Sheet, page order and rotation",
+      "description": "Move or turn selected PDF pages together without changing the rest.",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Thumbnails",
+        "Contact Sheet",
+        "Rotate Left"
+      ],
+      "sources": [
+        {
+          "title": "Add, delete, or move PDF pages · Apple Support",
+          "url": "https://support.apple.com/guide/preview/add-delete-or-move-pdf-pages-prvw11793/mac"
+        },
+        {
+          "title": "Crop or rotate a PDF · Apple Support",
+          "url": "https://support.apple.com/guide/preview/crop-or-rotate-a-pdf-prvw11567/mac"
+        },
+        {
+          "title": "View PDFs and images · Apple Support",
+          "url": "https://support.apple.com/guide/preview/view-pdfs-and-images-prvw11470/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/en/page-order/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/en/page-order/SKILL.md",
+      "webPath": "skills/system/macos-preview/en/page-order/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/en/page-order/",
+      "assets": [
+        "skills/system/macos-preview/en/page-order/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "pages"
+    },
+    {
+      "id": "macos-preview/en/pdf-crop",
+      "slug": "pdf-crop",
+      "name": "macos-preview-pdf-crop",
+      "title": "PDF crop bounds and recovery",
+      "description": "Measure a visible page area and understand what survives outside it.",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Crop Inspector",
+        "Rectangular Selection",
+        "Undo Crop"
+      ],
+      "sources": [
+        {
+          "title": "Crop or rotate a PDF · Apple Support",
+          "url": "https://support.apple.com/guide/preview/crop-or-rotate-a-pdf-prvw11567/mac"
+        },
+        {
+          "title": "View information about PDFs and images · Apple Support",
+          "url": "https://support.apple.com/guide/preview/view-information-about-pdfs-and-images-prvw9c94f0a4/mac"
+        },
+        {
+          "title": "Revert changes to PDFs and images · Apple Support",
+          "url": "https://support.apple.com/guide/preview/revert-changes-to-pdfs-and-images-prvwf4697c5a/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/en/pdf-crop/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/en/pdf-crop/SKILL.md",
+      "webPath": "skills/system/macos-preview/en/pdf-crop/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/en/pdf-crop/",
+      "assets": [
+        "skills/system/macos-preview/en/pdf-crop/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "pages"
+    },
+    {
+      "id": "macos-preview/en/pdf-permissions",
+      "slug": "pdf-permissions",
+      "name": "macos-preview-pdf-permissions",
+      "title": "Open passwords and owner permissions",
+      "description": "Control who can read a PDF and which actions require the owner password.",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Require Password To Open Document",
+        "Owner Password",
+        "Edit Permissions"
+      ],
+      "sources": [
+        {
+          "title": "Password-protect a PDF · Apple Support",
+          "url": "https://support.apple.com/guide/preview/password-protect-a-pdf-prvw587dd90f/mac"
+        },
+        {
+          "title": "View information about PDFs and images · Apple Support",
+          "url": "https://support.apple.com/guide/preview/view-information-about-pdfs-and-images-prvw9c94f0a4/mac"
+        },
+        {
+          "title": "If you can’t select or copy text in a PDF · Apple Support",
+          "url": "https://support.apple.com/guide/preview/if-you-cant-select-or-copy-text-in-a-pdf-prvw1499/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/en/pdf-permissions/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/en/pdf-permissions/SKILL.md",
+      "webPath": "skills/system/macos-preview/en/pdf-permissions/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/en/pdf-permissions/",
+      "assets": [
+        "skills/system/macos-preview/en/pdf-permissions/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "pdf-output"
+    },
+    {
+      "id": "macos-preview/en/photo-metadata",
+      "slug": "photo-metadata",
+      "name": "macos-preview-photo-metadata",
+      "title": "Inspect EXIF and remove GPS coordinates",
+      "description": "Read camera metadata and distinguish location removal from a complete metadata cleanup.",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "More Info",
+        "Exif",
+        "TIFF",
+        "GPS",
+        "Remove Location Info"
+      ],
+      "sources": [
+        {
+          "title": "View information about PDFs and images · Apple Support",
+          "url": "https://support.apple.com/guide/preview/view-information-about-pdfs-and-images-prvw9c94f0a4/mac"
+        },
+        {
+          "title": "See where a photo was taken · Apple Support",
+          "url": "https://support.apple.com/guide/preview/see-where-a-photo-was-taken-prvw19865/mac"
+        },
+        {
+          "title": "Annotate an image · Apple Support",
+          "url": "https://support.apple.com/guide/preview/annotate-an-image-prvw1501/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/en/photo-metadata/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/en/photo-metadata/SKILL.md",
+      "webPath": "skills/system/macos-preview/en/photo-metadata/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/en/photo-metadata/",
+      "assets": [
+        "skills/system/macos-preview/en/photo-metadata/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "files"
+    },
+    {
+      "id": "macos-preview/en/print-layout",
+      "slug": "print-layout",
+      "name": "macos-preview-print-layout",
+      "title": "Print scaling and multiple pages per sheet",
+      "description": "Fit complete images, fill the paper or arrange several originals on one sheet.",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Scale to Fit",
+        "Copies per page",
+        "Pages per Sheet"
+      ],
+      "sources": [
+        {
+          "title": "Print PDFs and images · Apple Support",
+          "url": "https://support.apple.com/guide/preview/print-pdfs-and-images-prvw15175/mac"
+        },
+        {
+          "title": "Change Preview settings · Apple Support",
+          "url": "https://support.apple.com/guide/preview/change-preview-settings-prvw5518ecc0/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/en/print-layout/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/en/print-layout/SKILL.md",
+      "webPath": "skills/system/macos-preview/en/print-layout/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/en/print-layout/",
+      "assets": [
+        "skills/system/macos-preview/en/print-layout/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "pdf-output"
+    },
+    {
+      "id": "macos-preview/en/quartz-filters",
+      "slug": "quartz-filters",
+      "name": "macos-preview-quartz-filters",
+      "title": "Quartz filters and PDF compression",
+      "description": "Balance scan detail, grayscale, file size and web loading at export.",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Reduce File Size",
+        "Gray Tone",
+        "Create Linearized PDF"
+      ],
+      "sources": [
+        {
+          "title": "Add effects to a PDF · Apple Support",
+          "url": "https://support.apple.com/guide/preview/add-effects-to-a-pdf-prvw1510/mac"
+        },
+        {
+          "title": "Reduce the size of a PDF · Apple Support",
+          "url": "https://support.apple.com/guide/preview/reduce-the-size-of-a-pdf-prvw1509/mac"
+        },
+        {
+          "title": "Add or modify Quartz filters · Apple Support",
+          "url": "https://support.apple.com/guide/colorsync-utility/add-or-modify-quartz-filters-csync006/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/en/quartz-filters/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/en/quartz-filters/SKILL.md",
+      "webPath": "skills/system/macos-preview/en/quartz-filters/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/en/quartz-filters/",
+      "assets": [
+        "skills/system/macos-preview/en/quartz-filters/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "pdf-output"
+    },
+    {
+      "id": "macos-preview/en/reading-modes",
+      "slug": "reading-modes",
+      "name": "macos-preview-reading-modes",
+      "title": "Page layouts and precision zoom",
+      "description": "Compare spreads, magnify a detail or define what 100% means on screen.",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Two Pages",
+        "Zoom to Selection",
+        "Show Magnifier"
+      ],
+      "sources": [
+        {
+          "title": "View PDFs and images · Apple Support",
+          "url": "https://support.apple.com/guide/preview/view-pdfs-and-images-prvw11470/mac"
+        },
+        {
+          "title": "Keyboard shortcuts · Apple Support",
+          "url": "https://support.apple.com/guide/preview/keyboard-shortcuts-cpprvw0003/mac"
+        },
+        {
+          "title": "Display a PDF as a slideshow · Apple Support",
+          "url": "https://support.apple.com/guide/preview/display-a-pdf-as-a-slideshow-prvw3b268798/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/en/reading-modes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/en/reading-modes/SKILL.md",
+      "webPath": "skills/system/macos-preview/en/reading-modes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/en/reading-modes/",
+      "assets": [
+        "skills/system/macos-preview/en/reading-modes/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "pages"
+    },
+    {
+      "id": "macos-preview/en/redaction",
+      "slug": "redaction",
+      "name": "macos-preview-redaction",
+      "title": "Permanent redaction and hidden PDF content",
+      "description": "Remove sensitive page content and check what remains elsewhere in the document.",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Redact",
+        "Redaction Selection",
+        "Table of Contents"
+      ],
+      "sources": [
+        {
+          "title": "Annotate a PDF · Apple Support",
+          "url": "https://support.apple.com/guide/preview/annotate-a-pdf-prvw11580/mac"
+        },
+        {
+          "title": "Find text in PDFs · Apple Support",
+          "url": "https://support.apple.com/guide/preview/find-text-in-pdfs-prvw2014/mac"
+        },
+        {
+          "title": "Crop or rotate a PDF · Apple Support",
+          "url": "https://support.apple.com/guide/preview/crop-or-rotate-a-pdf-prvw11567/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/en/redaction/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/en/redaction/SKILL.md",
+      "webPath": "skills/system/macos-preview/en/redaction/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/en/redaction/",
+      "assets": [
+        "skills/system/macos-preview/en/redaction/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "pdf-output"
+    },
+    {
+      "id": "macos-preview/en/scanner",
+      "slug": "scanner",
+      "name": "macos-preview-scanner",
+      "title": "Flatbed scans, duplex feeding and PDF insertion",
+      "description": "Control scanner modes and place a scan directly after a selected PDF page.",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Import from Scanner",
+        "Document Feeder",
+        "Duplex",
+        "Page from Scanner"
+      ],
+      "sources": [
+        {
+          "title": "Scan a document or image · Apple Support",
+          "url": "https://support.apple.com/guide/preview/scan-a-document-or-image-prvw28034/11.0/mac/15.0"
+        },
+        {
+          "title": "Add, delete, or move PDF pages · Apple Support",
+          "url": "https://support.apple.com/guide/preview/add-delete-or-move-pdf-pages-prvw11793/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/en/scanner/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/en/scanner/SKILL.md",
+      "webPath": "skills/system/macos-preview/en/scanner/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/en/scanner/",
+      "assets": [
+        "skills/system/macos-preview/en/scanner/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "capture"
+    },
+    {
+      "id": "macos-preview/en/scene-export",
+      "slug": "scene-export",
+      "name": "macos-preview-scene-export",
+      "title": "USDZ packaging and camera exports",
+      "description": "Choose a scene package, image sequence, movie or spatial photo in macOS 27.",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS 27",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Compress Textures",
+        "Export Frame Sequence",
+        "QuickTime Movie"
+      ],
+      "sources": [
+        {
+          "title": "Export a 3D file · Apple Support",
+          "url": "https://support.apple.com/guide/preview/export-a-3d-file-prvw1gxwpz8/mac"
+        },
+        {
+          "title": "View 3D files · Apple Support",
+          "url": "https://support.apple.com/guide/preview/view-3d-files-prvw11474/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/en/scene-export/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/en/scene-export/SKILL.md",
+      "webPath": "skills/system/macos-preview/en/scene-export/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/en/scene-export/",
+      "assets": [
+        "skills/system/macos-preview/en/scene-export/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "three-d"
+    },
+    {
+      "id": "macos-preview/en/scene-hierarchy",
+      "slug": "scene-hierarchy",
+      "name": "macos-preview-scene-hierarchy",
+      "title": "Object hierarchy, grouping and visibility",
+      "description": "Control parentage, references and annotation positions in macOS 27 USD scenes.",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS 27",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Object Hierarchy",
+        "Deactivate",
+        "File Reference Root"
+      ],
+      "sources": [
+        {
+          "title": "Edit a 3D file · Apple Support",
+          "url": "https://support.apple.com/guide/preview/edit-a-3d-file-prvw9zyuz8m/mac"
+        },
+        {
+          "title": "View 3D files · Apple Support",
+          "url": "https://support.apple.com/guide/preview/view-3d-files-prvw11474/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/en/scene-hierarchy/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/en/scene-hierarchy/SKILL.md",
+      "webPath": "skills/system/macos-preview/en/scene-hierarchy/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/en/scene-hierarchy/",
+      "assets": [
+        "skills/system/macos-preview/en/scene-hierarchy/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "three-d"
+    },
+    {
+      "id": "macos-preview/en/scene-transform",
+      "slug": "scene-transform",
+      "name": "macos-preview-scene-transform",
+      "title": "3D manipulators, snapping and stage size",
+      "description": "Constrain a transform to an axis, duplicate a prim or reorient a scene in macOS 27.",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS 27",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "3D Manipulator",
+        "Adjust Pivot",
+        "Show Object Properties"
+      ],
+      "sources": [
+        {
+          "title": "Edit a 3D file · Apple Support",
+          "url": "https://support.apple.com/guide/preview/edit-a-3d-file-prvw9zyuz8m/mac"
+        },
+        {
+          "title": "Keyboard shortcuts · Apple Support",
+          "url": "https://support.apple.com/guide/preview/keyboard-shortcuts-cpprvw0003/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/en/scene-transform/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/en/scene-transform/SKILL.md",
+      "webPath": "skills/system/macos-preview/en/scene-transform/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/en/scene-transform/",
+      "assets": [
+        "skills/system/macos-preview/en/scene-transform/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "three-d"
+    },
+    {
+      "id": "macos-preview/en/scene-views",
+      "slug": "scene-views",
+      "name": "macos-preview-scene-views",
+      "title": "3D cameras, renderers and playback",
+      "description": "Frame a USD scene, compare lighting and isolate a frame in macOS 27.",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS 27",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Cameras",
+        "3D Rendering",
+        "Raytracer"
+      ],
+      "sources": [
+        {
+          "title": "View 3D files · Apple Support",
+          "url": "https://support.apple.com/guide/preview/view-3d-files-prvw11474/mac"
+        },
+        {
+          "title": "Keyboard shortcuts · Apple Support",
+          "url": "https://support.apple.com/guide/preview/keyboard-shortcuts-cpprvw0003/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/en/scene-views/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/en/scene-views/SKILL.md",
+      "webPath": "skills/system/macos-preview/en/scene-views/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/en/scene-views/",
+      "assets": [
+        "skills/system/macos-preview/en/scene-views/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "three-d"
+    },
+    {
+      "id": "macos-preview/en/screenshot",
+      "slug": "screenshot",
+      "name": "macos-preview-screenshot",
+      "title": "Selection, window and timed screenshots",
+      "description": "Capture directly into Preview or set a delay for a transient interface.",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Take Screenshot",
+        "From Window",
+        "Timer"
+      ],
+      "sources": [
+        {
+          "title": "Take a picture of your screen · Apple Support",
+          "url": "https://support.apple.com/guide/preview/take-a-picture-of-your-screen-prvw1092/11.0/mac/15.0"
+        },
+        {
+          "title": "Take screenshots or screen recordings · Apple Support",
+          "url": "https://support.apple.com/guide/mac-help/mh26782/mac"
+        },
+        {
+          "title": "Annotate an image · Apple Support",
+          "url": "https://support.apple.com/guide/preview/annotate-an-image-prvw1501/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/en/screenshot/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/en/screenshot/SKILL.md",
+      "webPath": "skills/system/macos-preview/en/screenshot/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/en/screenshot/",
+      "assets": [
+        "skills/system/macos-preview/en/screenshot/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "capture"
+    },
+    {
+      "id": "macos-preview/en/shape-handles",
+      "slug": "shape-handles",
+      "name": "macos-preview-shape-handles",
+      "title": "Sketch recognition, shape handles and zoom lenses",
+      "description": "Convert one stroke to geometry and control lens size and magnification independently.",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Sketch",
+        "Draw",
+        "Shapes",
+        "Zoom"
+      ],
+      "sources": [
+        {
+          "title": "Annotate a PDF · Apple Support",
+          "url": "https://support.apple.com/guide/preview/annotate-a-pdf-prvw11580/mac"
+        },
+        {
+          "title": "Annotate an image · Apple Support",
+          "url": "https://support.apple.com/guide/preview/annotate-an-image-prvw1501/mac"
+        },
+        {
+          "title": "View PDFs and images · Apple Support",
+          "url": "https://support.apple.com/guide/preview/view-pdfs-and-images-prvw11470/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/en/shape-handles/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/en/shape-handles/SKILL.md",
+      "webPath": "skills/system/macos-preview/en/shape-handles/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/en/shape-handles/",
+      "assets": [
+        "skills/system/macos-preview/en/shape-handles/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "markup"
+    },
+    {
+      "id": "macos-preview/en/signatures",
+      "slug": "signatures",
+      "name": "macos-preview-signatures",
+      "title": "Capture, place and manage signatures",
+      "description": "Choose a capture device, resize a signature and manage its saved copies.",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Sign",
+        "Trackpad",
+        "Camera",
+        "Continuity"
+      ],
+      "sources": [
+        {
+          "title": "Fill out and sign PDF forms · Apple Support",
+          "url": "https://support.apple.com/guide/preview/fill-out-and-sign-pdf-forms-prvw35725/mac"
+        },
+        {
+          "title": "Annotate a PDF · Apple Support",
+          "url": "https://support.apple.com/guide/preview/annotate-a-pdf-prvw11580/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/en/signatures/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/en/signatures/SKILL.md",
+      "webPath": "skills/system/macos-preview/en/signatures/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/en/signatures/",
+      "assets": [
+        "skills/system/macos-preview/en/signatures/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "markup"
+    },
+    {
+      "id": "macos-preview/en/version-history",
+      "slug": "version-history",
+      "name": "macos-preview-version-history",
+      "title": "Autosave, file locking and restoring a copy",
+      "description": "Recover earlier content while keeping the current revision intact.",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Duplicate",
+        "Locked",
+        "Browse All Versions",
+        "Restore a Copy"
+      ],
+      "sources": [
+        {
+          "title": "Revert changes to PDFs and images · Apple Support",
+          "url": "https://support.apple.com/guide/preview/revert-changes-to-pdfs-and-images-prvwf4697c5a/mac"
+        },
+        {
+          "title": "Save files · Apple Support",
+          "url": "https://support.apple.com/guide/preview/save-files-prvw0b1e8d9e/mac"
+        },
+        {
+          "title": "Lock PDFs and images · Apple Support",
+          "url": "https://support.apple.com/guide/preview/lock-pdfs-and-images-prvw35875/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/en/version-history/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/en/version-history/SKILL.md",
+      "webPath": "skills/system/macos-preview/en/version-history/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/en/version-history/",
+      "assets": [
+        "skills/system/macos-preview/en/version-history/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "files"
+    },
+    {
+      "id": "macos-preview/zh-CN/adjust-color",
+      "slug": "adjust-color",
+      "name": "macos-preview-adjust-color",
+      "title": "直方图色阶与颜色调整",
+      "description": "设定黑场、中间调与白场，再微调色彩和细节。",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "调整颜色",
+        "自动色阶",
+        "曝光",
+        "全部还原"
+      ],
+      "sources": [
+        {
+          "title": "给图像添加注解 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw1501/mac"
+        },
+        {
+          "title": "复原 PDF 和图像的更改 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvwf4697c5a/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/zh-CN/adjust-color/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/zh-CN/adjust-color/SKILL.md",
+      "webPath": "skills/system/macos-preview/zh-CN/adjust-color/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/zh-CN/adjust-color/",
+      "assets": [
+        "skills/system/macos-preview/zh-CN/adjust-color/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "images"
+    },
+    {
+      "id": "macos-preview/zh-CN/annotation-inspector",
+      "slug": "annotation-inspector",
+      "name": "macos-preview-annotation-inspector",
+      "title": "用注解检查器定位与批量删除注解",
+      "description": "跨页查找对象、成组选择，并设置新注解的署名。",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "注解检查器",
+        "高亮标记和备注",
+        "将姓名添加到注解"
+      ],
+      "sources": [
+        {
+          "title": "查看 PDF 和图像的相关信息 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw9c94f0a4/mac"
+        },
+        {
+          "title": "给 PDF 添加备注和对话气泡 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw7450efd7/mac"
+        },
+        {
+          "title": "给 PDF 添加注解 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw11580/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/zh-CN/annotation-inspector/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/zh-CN/annotation-inspector/SKILL.md",
+      "webPath": "skills/system/macos-preview/zh-CN/annotation-inspector/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/zh-CN/annotation-inspector/",
+      "assets": [
+        "skills/system/macos-preview/zh-CN/annotation-inspector/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "markup"
+    },
+    {
+      "id": "macos-preview/zh-CN/background-removal",
+      "slug": "background-removal",
+      "name": "macos-preview-background-removal",
+      "title": "即时 Alpha 与自动移除背景",
+      "description": "拖移控制颜色容差，或让“预览”自动分离主体。",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "即时 Alpha",
+        "移除背景",
+        "PNG"
+      ],
+      "sources": [
+        {
+          "title": "移除背景或提取图像 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw15636/mac"
+        },
+        {
+          "title": "给图像添加注解 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw1501/mac"
+        },
+        {
+          "title": "键盘快捷键 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/cpprvw0003/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/zh-CN/background-removal/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/zh-CN/background-removal/SKILL.md",
+      "webPath": "skills/system/macos-preview/zh-CN/background-removal/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/zh-CN/background-removal/",
+      "assets": [
+        "skills/system/macos-preview/zh-CN/background-removal/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "images"
+    },
+    {
+      "id": "macos-preview/zh-CN/batch-export",
+      "slug": "batch-export",
+      "name": "macos-preview-batch-export",
+      "title": "批量转换格式与多图合成 PDF",
+      "description": "逐张输出转换后的文件，或将所选图像合成一份 PDF。",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "导出所选图像",
+        "质量",
+        "预览中的所选内容"
+      ],
+      "sources": [
+        {
+          "title": "转换图像文件类型 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw1012/mac"
+        },
+        {
+          "title": "打印 PDF 和图像 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw15175/mac"
+        },
+        {
+          "title": "更改预览设置 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw5518ecc0/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/zh-CN/batch-export/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/zh-CN/batch-export/SKILL.md",
+      "webPath": "skills/system/macos-preview/zh-CN/batch-export/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/zh-CN/batch-export/",
+      "assets": [
+        "skills/system/macos-preview/zh-CN/batch-export/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "files"
+    },
+    {
+      "id": "macos-preview/zh-CN/batch-transform",
+      "slug": "batch-transform",
+      "name": "macos-preview-batch-transform",
+      "title": "批量调整大小、旋转与翻转",
+      "description": "在同一缩略图边栏中指定一组要处理的图像文件。",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "在同一个窗口中打开一组文件",
+        "调整大小",
+        "水平翻转"
+      ],
+      "sources": [
+        {
+          "title": "更改预览设置 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw5518ecc0/mac"
+        },
+        {
+          "title": "裁剪、旋转图像或调整图像大小 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw2015/mac"
+        },
+        {
+          "title": "键盘快捷键 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/cpprvw0003/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/zh-CN/batch-transform/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/zh-CN/batch-transform/SKILL.md",
+      "webPath": "skills/system/macos-preview/zh-CN/batch-transform/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/zh-CN/batch-transform/",
+      "assets": [
+        "skills/system/macos-preview/zh-CN/batch-transform/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "files"
+    },
+    {
+      "id": "macos-preview/zh-CN/camera-import",
+      "slug": "camera-import",
+      "name": "macos-preview-camera-import",
+      "title": "连续互通相机与选择性导入照片",
+      "description": "导入新照片、校正后的扫描文稿或选定的相机原片。",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "从 iPhone 或 iPad 导入",
+        "扫描文稿",
+        "全部导入"
+      ],
+      "sources": [
+        {
+          "title": "从相机导入图像 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw28007/mac"
+        },
+        {
+          "title": "插入 iPhone 或 iPad 中的速绘、照片和扫描件 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mchl9aebdc99/mac"
+        },
+        {
+          "title": "扫描文稿或图像 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw28034/11.0/mac/15.0"
+        }
+      ],
+      "path": "skills/system/macos-preview/zh-CN/camera-import/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/zh-CN/camera-import/SKILL.md",
+      "webPath": "skills/system/macos-preview/zh-CN/camera-import/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/zh-CN/camera-import/",
+      "assets": [
+        "skills/system/macos-preview/zh-CN/camera-import/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "capture"
+    },
+    {
+      "id": "macos-preview/zh-CN/clipboard-image",
+      "slug": "clipboard-image",
+      "name": "macos-preview-clipboard-image",
+      "title": "从剪贴板新建与局部拷贝",
+      "description": "将拷贝的区域或剪贴板中的截屏转为独立文稿。",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "从剪贴板新建",
+        "矩形选择",
+        "粘贴"
+      ],
+      "sources": [
+        {
+          "title": "给图像添加注解 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw1501/mac"
+        },
+        {
+          "title": "选择并拷贝 PDF 中的文本 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw1020/mac"
+        },
+        {
+          "title": "转换图像文件类型 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw1012/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/zh-CN/clipboard-image/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/zh-CN/clipboard-image/SKILL.md",
+      "webPath": "skills/system/macos-preview/zh-CN/clipboard-image/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/zh-CN/clipboard-image/",
+      "assets": [
+        "skills/system/macos-preview/zh-CN/clipboard-image/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "capture"
+    },
+    {
+      "id": "macos-preview/zh-CN/color-profiles",
+      "slug": "color-profiles",
+      "name": "macos-preview-color-profiles",
+      "title": "软打样与指派颜色描述文件",
+      "description": "模拟其他设备的显示效果，或更改已存颜色数值的解释方式。",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "利用描述文件进行软打样",
+        "指派描述文件",
+        "色彩同步"
+      ],
+      "sources": [
+        {
+          "title": "查看图像在另一个设备上的外观 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw1098/mac"
+        },
+        {
+          "title": "将颜色描述文件应用到图像 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw41540291/mac"
+        },
+        {
+          "title": "查看 PDF 和图像的相关信息 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw9c94f0a4/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/zh-CN/color-profiles/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/zh-CN/color-profiles/SKILL.md",
+      "webPath": "skills/system/macos-preview/zh-CN/color-profiles/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/zh-CN/color-profiles/",
+      "assets": [
+        "skills/system/macos-preview/zh-CN/color-profiles/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "images"
+    },
+    {
+      "id": "macos-preview/zh-CN/export-formats",
+      "slug": "export-formats",
+      "name": "macos-preview-export-formats",
+      "title": "扩展导出格式与 TIFF 压缩",
+      "description": "显示较早格式，并按需选择质量、透明度或无损压缩。",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "格式",
+        "OpenEXR",
+        "TIFF",
+        "压缩"
+      ],
+      "sources": [
+        {
+          "title": "转换图像文件类型 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw1012/mac"
+        },
+        {
+          "title": "导出 PDF 或图像 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw0e8da223/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/zh-CN/export-formats/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/zh-CN/export-formats/SKILL.md",
+      "webPath": "skills/system/macos-preview/zh-CN/export-formats/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/zh-CN/export-formats/",
+      "assets": [
+        "skills/system/macos-preview/zh-CN/export-formats/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "files"
+    },
+    {
+      "id": "macos-preview/zh-CN/extract-pages",
+      "slug": "extract-pages",
+      "name": "macos-preview-extract-pages",
+      "title": "提取 PDF 页面或将单页转为图像",
+      "description": "按用途提取原页面、生成打印副本或导出位图。",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "预览中的所选内容",
+        "保存为 PDF",
+        "PNG"
+      ],
+      "sources": [
+        {
+          "title": "添加、删除或移动 PDF 页面 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw11793/mac"
+        },
+        {
+          "title": "打印 PDF 和图像 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw15175/mac"
+        },
+        {
+          "title": "移除背景或提取图像 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw15636/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/zh-CN/extract-pages/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/zh-CN/extract-pages/SKILL.md",
+      "webPath": "skills/system/macos-preview/zh-CN/extract-pages/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/zh-CN/extract-pages/",
+      "assets": [
+        "skills/system/macos-preview/zh-CN/extract-pages/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "pages"
+    },
+    {
+      "id": "macos-preview/zh-CN/find-select",
+      "slug": "find-select",
+      "name": "macos-preview-find-select",
+      "title": "短语搜索与分栏选择",
+      "description": "按出现次数排列 PDF 搜索结果，单独拷贝一列文本。",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "任何匹配项",
+        "搜索等级",
+        "文本选择"
+      ],
+      "sources": [
+        {
+          "title": "查找 PDF 中的文本 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw2014/mac"
+        },
+        {
+          "title": "选择并拷贝 PDF 中的文本 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw1020/mac"
+        },
+        {
+          "title": "如果不能选择或拷贝 PDF 中的文本 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw1499/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/zh-CN/find-select/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/zh-CN/find-select/SKILL.md",
+      "webPath": "skills/system/macos-preview/zh-CN/find-select/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/zh-CN/find-select/",
+      "assets": [
+        "skills/system/macos-preview/zh-CN/find-select/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "pages"
+    },
+    {
+      "id": "macos-preview/zh-CN/flatten-pdf",
+      "slug": "flatten-pdf",
+      "name": "macos-preview-flatten-pdf",
+      "title": "可编辑 PDF 导出与打印展平",
+      "description": "按需保留可编辑注解，或将可见标记与栏位值固定在交付副本上。",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "导出为 PDF",
+        "保存为 PDF",
+        "显示备注"
+      ],
+      "sources": [
+        {
+          "title": "给 PDF 添加注解 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw11580/mac"
+        },
+        {
+          "title": "打印 PDF 和图像 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw15175/mac"
+        },
+        {
+          "title": "填写和签署 PDF 表单 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw35725/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/zh-CN/flatten-pdf/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/zh-CN/flatten-pdf/SKILL.md",
+      "webPath": "skills/system/macos-preview/zh-CN/flatten-pdf/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/zh-CN/flatten-pdf/",
+      "assets": [
+        "skills/system/macos-preview/zh-CN/flatten-pdf/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "pdf-output"
+    },
+    {
+      "id": "macos-preview/zh-CN/form-fields",
+      "slug": "form-fields",
+      "name": "macos-preview-form-fields",
+      "title": "交互式栏位、自动填充与文本框",
+      "description": "用“联系人”资料填充匹配的栏位，在静态表单上定位文本。",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "自动填充表单",
+        "选取其他联系人",
+        "文本框工具"
+      ],
+      "sources": [
+        {
+          "title": "填写和签署 PDF 表单 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw35725/mac"
+        },
+        {
+          "title": "给 PDF 添加注解 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw11580/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/zh-CN/form-fields/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/zh-CN/form-fields/SKILL.md",
+      "webPath": "skills/system/macos-preview/zh-CN/form-fields/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/zh-CN/form-fields/",
+      "assets": [
+        "skills/system/macos-preview/zh-CN/form-fields/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "markup"
+    },
+    {
+      "id": "macos-preview/zh-CN/frames-pages",
+      "slug": "frames-pages",
+      "name": "macos-preview-frames-pages",
+      "title": "提取动画 GIF 帧与 TIFF 单页",
+      "description": "展开多图像文件，单独保存静态画面并保留原文件。",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "动画 GIF",
+        "多页 TIFF",
+        "从剪贴板新建"
+      ],
+      "sources": [
+        {
+          "title": "查看动画 GIF 的帧 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw1016/mac"
+        },
+        {
+          "title": "给图像添加注解 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw1501/mac"
+        },
+        {
+          "title": "转换图像文件类型 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw1012/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/zh-CN/frames-pages/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/zh-CN/frames-pages/SKILL.md",
+      "webPath": "skills/system/macos-preview/zh-CN/frames-pages/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/zh-CN/frames-pages/",
+      "assets": [
+        "skills/system/macos-preview/zh-CN/frames-pages/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "files"
+    },
+    {
+      "id": "macos-preview/zh-CN/highlights-notes",
+      "slug": "highlights-notes",
+      "name": "macos-preview-highlights-notes",
+      "title": "高亮标记模式、备注与对话气泡",
+      "description": "连续标出多段文字，选用可折叠的备注或常显的对话气泡。",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "高亮标记",
+        "删除线",
+        "对话气泡"
+      ],
+      "sources": [
+        {
+          "title": "给文本添加高亮标记、下划线和删除线 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw757d4d5b/mac"
+        },
+        {
+          "title": "给 PDF 添加备注和对话气泡 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw7450efd7/mac"
+        },
+        {
+          "title": "打印 PDF 和图像 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw15175/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/zh-CN/highlights-notes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/zh-CN/highlights-notes/SKILL.md",
+      "webPath": "skills/system/macos-preview/zh-CN/highlights-notes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/zh-CN/highlights-notes/",
+      "assets": [
+        "skills/system/macos-preview/zh-CN/highlights-notes/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "markup"
+    },
+    {
+      "id": "macos-preview/zh-CN/image-selections",
+      "slug": "image-selections",
+      "name": "macos-preview-image-selections",
+      "title": "选择工具、智能套索与图像裁剪",
+      "description": "沿复杂边缘描绘、反向选择，或按测量尺寸裁剪矩形。",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "椭圆选择",
+        "智能套索",
+        "反向选择",
+        "裁剪"
+      ],
+      "sources": [
+        {
+          "title": "给图像添加注解 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw1501/mac"
+        },
+        {
+          "title": "移除背景或提取图像 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw15636/mac"
+        },
+        {
+          "title": "裁剪、旋转图像或调整图像大小 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw2015/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/zh-CN/image-selections/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/zh-CN/image-selections/SKILL.md",
+      "webPath": "skills/system/macos-preview/zh-CN/image-selections/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/zh-CN/image-selections/",
+      "assets": [
+        "skills/system/macos-preview/zh-CN/image-selections/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "images"
+    },
+    {
+      "id": "macos-preview/zh-CN/image-size",
+      "slug": "image-size",
+      "name": "macos-preview-image-size",
+      "title": "重新采样、分辨率与打印尺寸",
+      "description": "区分图像的像素尺寸与预期打印尺寸，按需调整。",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "调整大小",
+        "重新采样图像",
+        "比例缩放",
+        "适合"
+      ],
+      "sources": [
+        {
+          "title": "裁剪、旋转图像或调整图像大小 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw2015/mac"
+        },
+        {
+          "title": "查看 PDF 和图像的相关信息 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw9c94f0a4/mac"
+        },
+        {
+          "title": "更改预览设置 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw5518ecc0/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/zh-CN/image-size/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/zh-CN/image-size/SKILL.md",
+      "webPath": "skills/system/macos-preview/zh-CN/image-size/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/zh-CN/image-size/",
+      "assets": [
+        "skills/system/macos-preview/zh-CN/image-size/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "images"
+    },
+    {
+      "id": "macos-preview/zh-CN/live-text",
+      "slug": "live-text",
+      "name": "macos-preview-live-text",
+      "title": "实况文本、翻译与扫描页识别",
+      "description": "选取图像中的字符、打开识别出的链接或翻译节选。",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "实况文本",
+        "文本选择",
+        "翻译"
+      ],
+      "sources": [
+        {
+          "title": "与照片中的文本交互 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw625a5b2c/mac"
+        },
+        {
+          "title": "选择并拷贝 PDF 中的文本 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw1020/mac"
+        },
+        {
+          "title": "移除背景或提取图像 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw15636/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/zh-CN/live-text/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/zh-CN/live-text/SKILL.md",
+      "webPath": "skills/system/macos-preview/zh-CN/live-text/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/zh-CN/live-text/",
+      "assets": [
+        "skills/system/macos-preview/zh-CN/live-text/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "markup"
+    },
+    {
+      "id": "macos-preview/zh-CN/merge-insert",
+      "slug": "merge-insert",
+      "name": "macos-preview-merge-insert",
+      "title": "合并 PDF 与插入页面",
+      "description": "在指定位置插入整个文件、选定页面、扫描件或空白页。",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "页面（来自文件）",
+        "空白页",
+        "缩略图"
+      ],
+      "sources": [
+        {
+          "title": "合并 PDF · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw43696/mac"
+        },
+        {
+          "title": "添加、删除或移动 PDF 页面 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw11793/mac"
+        },
+        {
+          "title": "扫描文稿或图像 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw28034/11.0/mac/15.0"
+        }
+      ],
+      "path": "skills/system/macos-preview/zh-CN/merge-insert/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/zh-CN/merge-insert/SKILL.md",
+      "webPath": "skills/system/macos-preview/zh-CN/merge-insert/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/zh-CN/merge-insert/",
+      "assets": [
+        "skills/system/macos-preview/zh-CN/merge-insert/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "pages"
+    },
+    {
+      "id": "macos-preview/zh-CN/navigation",
+      "slug": "navigation",
+      "name": "macos-preview-navigation",
+      "title": "目录、书签与逻辑页码",
+      "description": "通过文稿目录、自设书签或印刷页码定位 PDF 页面。",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "目录",
+        "添加书签",
+        "前往页面"
+      ],
+      "sources": [
+        {
+          "title": "给 PDF 页面添加书签 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw1087/mac"
+        },
+        {
+          "title": "查看 PDF 和图像 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw11470/mac"
+        },
+        {
+          "title": "如果“前往页面”显示错误的 PDF 页面 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw18524/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/zh-CN/navigation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/zh-CN/navigation/SKILL.md",
+      "webPath": "skills/system/macos-preview/zh-CN/navigation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/zh-CN/navigation/",
+      "assets": [
+        "skills/system/macos-preview/zh-CN/navigation/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "pages"
+    },
+    {
+      "id": "macos-preview/zh-CN/page-order",
+      "slug": "page-order",
+      "name": "macos-preview-page-order",
+      "title": "缩图清单、页面排序与旋转",
+      "description": "成组移动或旋转所选 PDF 页面，保留其余页面的顺序与方向。",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "缩略图",
+        "缩图清单",
+        "向左旋转"
+      ],
+      "sources": [
+        {
+          "title": "添加、删除或移动 PDF 页面 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw11793/mac"
+        },
+        {
+          "title": "裁剪或旋转 PDF · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw11567/mac"
+        },
+        {
+          "title": "查看 PDF 和图像 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw11470/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/zh-CN/page-order/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/zh-CN/page-order/SKILL.md",
+      "webPath": "skills/system/macos-preview/zh-CN/page-order/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/zh-CN/page-order/",
+      "assets": [
+        "skills/system/macos-preview/zh-CN/page-order/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "pages"
+    },
+    {
+      "id": "macos-preview/zh-CN/pdf-crop",
+      "slug": "pdf-crop",
+      "name": "macos-preview-pdf-crop",
+      "title": "PDF 裁剪边界与恢复",
+      "description": "测量页面可见区域，了解边界外仍保留的内容。",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "裁剪检查器",
+        "矩形选择",
+        "撤销裁剪"
+      ],
+      "sources": [
+        {
+          "title": "裁剪或旋转 PDF · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw11567/mac"
+        },
+        {
+          "title": "查看 PDF 和图像的相关信息 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw9c94f0a4/mac"
+        },
+        {
+          "title": "复原 PDF 和图像的更改 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvwf4697c5a/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/zh-CN/pdf-crop/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/zh-CN/pdf-crop/SKILL.md",
+      "webPath": "skills/system/macos-preview/zh-CN/pdf-crop/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/zh-CN/pdf-crop/",
+      "assets": [
+        "skills/system/macos-preview/zh-CN/pdf-crop/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "pages"
+    },
+    {
+      "id": "macos-preview/zh-CN/pdf-permissions",
+      "slug": "pdf-permissions",
+      "name": "macos-preview-pdf-permissions",
+      "title": "打开密码与所有者权限",
+      "description": "控制谁能阅读 PDF，以及哪些操作需要所有者密码。",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "需要密码才能打开文稿",
+        "所有者密码",
+        "编辑权限"
+      ],
+      "sources": [
+        {
+          "title": "给 PDF 添加密码保护 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw587dd90f/mac"
+        },
+        {
+          "title": "查看 PDF 和图像的相关信息 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw9c94f0a4/mac"
+        },
+        {
+          "title": "如果不能选择或拷贝 PDF 中的文本 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw1499/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/zh-CN/pdf-permissions/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/zh-CN/pdf-permissions/SKILL.md",
+      "webPath": "skills/system/macos-preview/zh-CN/pdf-permissions/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/zh-CN/pdf-permissions/",
+      "assets": [
+        "skills/system/macos-preview/zh-CN/pdf-permissions/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "pdf-output"
+    },
+    {
+      "id": "macos-preview/zh-CN/photo-metadata",
+      "slug": "photo-metadata",
+      "name": "macos-preview-photo-metadata",
+      "title": "检查 EXIF 与移除 GPS 坐标",
+      "description": "查看相机元数据，区分移除位置与全面清理元数据。",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "更多信息",
+        "Exif",
+        "TIFF",
+        "GPS",
+        "移除位置信息"
+      ],
+      "sources": [
+        {
+          "title": "查看 PDF 和图像的相关信息 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw9c94f0a4/mac"
+        },
+        {
+          "title": "查看照片的拍摄地点 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw19865/mac"
+        },
+        {
+          "title": "给图像添加注解 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw1501/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/zh-CN/photo-metadata/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/zh-CN/photo-metadata/SKILL.md",
+      "webPath": "skills/system/macos-preview/zh-CN/photo-metadata/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/zh-CN/photo-metadata/",
+      "assets": [
+        "skills/system/macos-preview/zh-CN/photo-metadata/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "files"
+    },
+    {
+      "id": "macos-preview/zh-CN/print-layout",
+      "slug": "print-layout",
+      "name": "macos-preview-print-layout",
+      "title": "打印缩放与每张多页",
+      "description": "完整打印图像、填满纸张，或将多张原稿排到一张纸上。",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "缩放以适合",
+        "每页份数",
+        "每张页数"
+      ],
+      "sources": [
+        {
+          "title": "打印 PDF 和图像 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw15175/mac"
+        },
+        {
+          "title": "更改预览设置 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw5518ecc0/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/zh-CN/print-layout/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/zh-CN/print-layout/SKILL.md",
+      "webPath": "skills/system/macos-preview/zh-CN/print-layout/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/zh-CN/print-layout/",
+      "assets": [
+        "skills/system/macos-preview/zh-CN/print-layout/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "pdf-output"
+    },
+    {
+      "id": "macos-preview/zh-CN/quartz-filters",
+      "slug": "quartz-filters",
+      "name": "macos-preview-quartz-filters",
+      "title": "Quartz 滤镜与 PDF 压缩",
+      "description": "导出时权衡扫描细节、灰度、文件大小和网页加载速度。",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "缩小文件大小",
+        "灰色调",
+        "创建线性化 PDF"
+      ],
+      "sources": [
+        {
+          "title": "给 PDF 添加效果 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw1510/mac"
+        },
+        {
+          "title": "缩小 PDF 大小 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw1509/mac"
+        },
+        {
+          "title": "添加或修改 Quartz 滤镜 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/colorsync-utility/csync006/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/zh-CN/quartz-filters/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/zh-CN/quartz-filters/SKILL.md",
+      "webPath": "skills/system/macos-preview/zh-CN/quartz-filters/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/zh-CN/quartz-filters/",
+      "assets": [
+        "skills/system/macos-preview/zh-CN/quartz-filters/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "pdf-output"
+    },
+    {
+      "id": "macos-preview/zh-CN/reading-modes",
+      "slug": "reading-modes",
+      "name": "macos-preview-reading-modes",
+      "title": "页面布局与精确缩放",
+      "description": "对照跨页、放大局部，或设定屏幕上 100% 的显示比例。",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "双页",
+        "缩放到所选",
+        "显示放大器"
+      ],
+      "sources": [
+        {
+          "title": "查看 PDF 和图像 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw11470/mac"
+        },
+        {
+          "title": "键盘快捷键 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/cpprvw0003/mac"
+        },
+        {
+          "title": "以幻灯片放映形式显示 PDF · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw3b268798/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/zh-CN/reading-modes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/zh-CN/reading-modes/SKILL.md",
+      "webPath": "skills/system/macos-preview/zh-CN/reading-modes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/zh-CN/reading-modes/",
+      "assets": [
+        "skills/system/macos-preview/zh-CN/reading-modes/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "pages"
+    },
+    {
+      "id": "macos-preview/zh-CN/redaction",
+      "slug": "redaction",
+      "name": "macos-preview-redaction",
+      "title": "永久编校与 PDF 隐藏内容",
+      "description": "移除敏感页面内容，并检查文稿其他位置是否仍有副本。",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "编校",
+        "编校选择",
+        "目录"
+      ],
+      "sources": [
+        {
+          "title": "给 PDF 添加注解 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw11580/mac"
+        },
+        {
+          "title": "查找 PDF 中的文本 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw2014/mac"
+        },
+        {
+          "title": "裁剪或旋转 PDF · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw11567/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/zh-CN/redaction/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/zh-CN/redaction/SKILL.md",
+      "webPath": "skills/system/macos-preview/zh-CN/redaction/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/zh-CN/redaction/",
+      "assets": [
+        "skills/system/macos-preview/zh-CN/redaction/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "pdf-output"
+    },
+    {
+      "id": "macos-preview/zh-CN/scanner",
+      "slug": "scanner",
+      "name": "macos-preview-scanner",
+      "title": "平板扫描、双面送纸与插入 PDF",
+      "description": "选择扫描模式，并将扫描页直接插到选定 PDF 页面之后。",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "从扫描仪导入",
+        "文稿送纸器",
+        "双面",
+        "页面（来自扫描仪）"
+      ],
+      "sources": [
+        {
+          "title": "扫描文稿或图像 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw28034/11.0/mac/15.0"
+        },
+        {
+          "title": "添加、删除或移动 PDF 页面 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw11793/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/zh-CN/scanner/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/zh-CN/scanner/SKILL.md",
+      "webPath": "skills/system/macos-preview/zh-CN/scanner/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/zh-CN/scanner/",
+      "assets": [
+        "skills/system/macos-preview/zh-CN/scanner/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "capture"
+    },
+    {
+      "id": "macos-preview/zh-CN/scene-export",
+      "slug": "scene-export",
+      "name": "macos-preview-scene-export",
+      "title": "USDZ 打包与相机视角导出",
+      "description": "在 macOS 27 中导出场景包、图像序列、影片或空间照片。",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS 27",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "压缩纹理",
+        "导出帧序列",
+        "QuickTime 影片"
+      ],
+      "sources": [
+        {
+          "title": "导出 3D 文件 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw1gxwpz8/mac"
+        },
+        {
+          "title": "查看 3D 文件 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw11474/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/zh-CN/scene-export/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/zh-CN/scene-export/SKILL.md",
+      "webPath": "skills/system/macos-preview/zh-CN/scene-export/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/zh-CN/scene-export/",
+      "assets": [
+        "skills/system/macos-preview/zh-CN/scene-export/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "three-d"
+    },
+    {
+      "id": "macos-preview/zh-CN/scene-hierarchy",
+      "slug": "scene-hierarchy",
+      "name": "macos-preview-scene-hierarchy",
+      "title": "对象层级、成组与可见性",
+      "description": "在 macOS 27 的 USD 场景中管理父子关系、引用和注解位置。",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS 27",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "对象层级",
+        "取消激活",
+        "文件引用根目录"
+      ],
+      "sources": [
+        {
+          "title": "编辑 3D 文件 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw9zyuz8m/mac"
+        },
+        {
+          "title": "查看 3D 文件 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw11474/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/zh-CN/scene-hierarchy/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/zh-CN/scene-hierarchy/SKILL.md",
+      "webPath": "skills/system/macos-preview/zh-CN/scene-hierarchy/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/zh-CN/scene-hierarchy/",
+      "assets": [
+        "skills/system/macos-preview/zh-CN/scene-hierarchy/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "three-d"
+    },
+    {
+      "id": "macos-preview/zh-CN/scene-transform",
+      "slug": "scene-transform",
+      "name": "macos-preview-scene-transform",
+      "title": "3D 操纵器、吸附与舞台大小",
+      "description": "在 macOS 27 中沿轴变换、复制图元或调整场景方向。",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS 27",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "3D 操纵器",
+        "调整轴心",
+        "显示对象属性"
+      ],
+      "sources": [
+        {
+          "title": "编辑 3D 文件 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw9zyuz8m/mac"
+        },
+        {
+          "title": "键盘快捷键 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/cpprvw0003/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/zh-CN/scene-transform/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/zh-CN/scene-transform/SKILL.md",
+      "webPath": "skills/system/macos-preview/zh-CN/scene-transform/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/zh-CN/scene-transform/",
+      "assets": [
+        "skills/system/macos-preview/zh-CN/scene-transform/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "three-d"
+    },
+    {
+      "id": "macos-preview/zh-CN/scene-views",
+      "slug": "scene-views",
+      "name": "macos-preview-scene-views",
+      "title": "3D 相机、渲染器与播放",
+      "description": "在 macOS 27 中为 USD 场景取景、对比光照并定位单帧。",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS 27",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "相机",
+        "3D 渲染",
+        "光线追踪器"
+      ],
+      "sources": [
+        {
+          "title": "查看 3D 文件 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw11474/mac"
+        },
+        {
+          "title": "键盘快捷键 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/cpprvw0003/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/zh-CN/scene-views/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/zh-CN/scene-views/SKILL.md",
+      "webPath": "skills/system/macos-preview/zh-CN/scene-views/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/zh-CN/scene-views/",
+      "assets": [
+        "skills/system/macos-preview/zh-CN/scene-views/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "three-d"
+    },
+    {
+      "id": "macos-preview/zh-CN/screenshot",
+      "slug": "screenshot",
+      "name": "macos-preview-screenshot",
+      "title": "区域、窗口与定时截屏",
+      "description": "直接在“预览”中截屏，或设置延迟以捕捉短暂显示的界面。",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "截屏",
+        "从窗口",
+        "计时器"
+      ],
+      "sources": [
+        {
+          "title": "给屏幕拍照 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw1092/11.0/mac/15.0"
+        },
+        {
+          "title": "截屏或录屏 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/mac-help/mh26782/mac"
+        },
+        {
+          "title": "给图像添加注解 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw1501/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/zh-CN/screenshot/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/zh-CN/screenshot/SKILL.md",
+      "webPath": "skills/system/macos-preview/zh-CN/screenshot/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/zh-CN/screenshot/",
+      "assets": [
+        "skills/system/macos-preview/zh-CN/screenshot/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "capture"
+    },
+    {
+      "id": "macos-preview/zh-CN/shape-handles",
+      "slug": "shape-handles",
+      "name": "macos-preview-shape-handles",
+      "title": "速写识别、形状控制柄与缩放镜头",
+      "description": "将单笔速写转为几何形状，分别控制镜头尺寸与放大倍数。",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "速写",
+        "绘制",
+        "形状",
+        "缩放"
+      ],
+      "sources": [
+        {
+          "title": "给 PDF 添加注解 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw11580/mac"
+        },
+        {
+          "title": "给图像添加注解 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw1501/mac"
+        },
+        {
+          "title": "查看 PDF 和图像 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw11470/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/zh-CN/shape-handles/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/zh-CN/shape-handles/SKILL.md",
+      "webPath": "skills/system/macos-preview/zh-CN/shape-handles/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/zh-CN/shape-handles/",
+      "assets": [
+        "skills/system/macos-preview/zh-CN/shape-handles/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "markup"
+    },
+    {
+      "id": "macos-preview/zh-CN/signatures",
+      "slug": "signatures",
+      "name": "macos-preview-signatures",
+      "title": "采集、放置与管理签名",
+      "description": "选择采集设备、调整签名大小并管理保存的签名。",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "签名",
+        "触控板",
+        "摄像头",
+        "连续互通"
+      ],
+      "sources": [
+        {
+          "title": "填写和签署 PDF 表单 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw35725/mac"
+        },
+        {
+          "title": "给 PDF 添加注解 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw11580/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/zh-CN/signatures/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/zh-CN/signatures/SKILL.md",
+      "webPath": "skills/system/macos-preview/zh-CN/signatures/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/zh-CN/signatures/",
+      "assets": [
+        "skills/system/macos-preview/zh-CN/signatures/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "markup"
+    },
+    {
+      "id": "macos-preview/zh-CN/version-history",
+      "slug": "version-history",
+      "name": "macos-preview-version-history",
+      "title": "自动保存、文件锁定与恢复副本",
+      "description": "提取较早版本的内容，同时保留当前修订。",
+      "app": "macos-preview",
+      "appName": "Apple Preview",
+      "appVersion": "macOS Sequoia 15 / Tahoe 26",
+      "category": "system",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "复制",
+        "已锁定",
+        "浏览所有版本",
+        "恢复副本"
+      ],
+      "sources": [
+        {
+          "title": "复原 PDF 和图像的更改 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvwf4697c5a/mac"
+        },
+        {
+          "title": "保存文件 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw0b1e8d9e/mac"
+        },
+        {
+          "title": "锁定 PDF 和图像 · Apple 支持",
+          "url": "https://support.apple.com/zh-cn/guide/preview/prvw35875/mac"
+        }
+      ],
+      "path": "skills/system/macos-preview/zh-CN/version-history/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/system/macos-preview/zh-CN/version-history/SKILL.md",
+      "webPath": "skills/system/macos-preview/zh-CN/version-history/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/system/macos-preview/zh-CN/version-history/",
+      "assets": [
+        "skills/system/macos-preview/zh-CN/version-history/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "files"
     },
     {
       "id": "macos-shortcuts/en/action-connections",

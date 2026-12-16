@@ -2327,6 +2327,46 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 
 ## OS & Utilities (`system`)
 
+### [Apple Preview](./skills/system/macos-preview/en/INDEX.md)
+
+- **[Histogram levels and color adjustments](./skills/system/macos-preview/en/adjust-color/SKILL.md)** — Set black, midtone and white points before fine-tuning color and detail.
+- **[Review and delete annotations in Inspector](./skills/system/macos-preview/en/annotation-inspector/SKILL.md)** — Find objects across pages, select a group and control attribution on new comments.
+- **[Instant Alpha and automatic background removal](./skills/system/macos-preview/en/background-removal/SKILL.md)** — Choose a color tolerance by dragging or let Preview isolate the subject.
+- **[Batch conversion and image sets as PDF](./skills/system/macos-preview/en/batch-export/SKILL.md)** — Write a separate converted file per image or collect the selection in one PDF.
+- **[Batch resize, rotate and flip](./skills/system/macos-preview/en/batch-transform/SKILL.md)** — Target a group of image files from one thumbnail sidebar.
+- **[Continuity Camera and selective photo import](./skills/system/macos-preview/en/camera-import/SKILL.md)** — Bring in a new photo, a corrected document scan or selected camera originals.
+- **[New from Clipboard and region copies](./skills/system/macos-preview/en/clipboard-image/SKILL.md)** — Turn a copied area or clipboard screenshot into an independent document.
+- **[Soft proofing and assigning color profiles](./skills/system/macos-preview/en/color-profiles/SKILL.md)** — Simulate another device or change how saved color values are interpreted.
+- **[Extended export formats and TIFF compression](./skills/system/macos-preview/en/export-formats/SKILL.md)** — Reveal older formats and choose quality, transparency or lossless compression.
+- **[Extract PDF pages or render a page as an image](./skills/system/macos-preview/en/extract-pages/SKILL.md)** — Choose between a page subset, a printed copy and a raster image.
+- **[Phrase search and column selection](./skills/system/macos-preview/en/find-select/SKILL.md)** — Rank PDF matches by frequency and copy one column without adjacent text.
+- **[Editable PDF export and flattened print copies](./skills/system/macos-preview/en/flatten-pdf/SKILL.md)** — Keep annotations adjustable or fix the visible marks and field values in a separate copy.
+- **[Interactive fields, AutoFill and text boxes](./skills/system/macos-preview/en/form-fields/SKILL.md)** — Fill matching fields from Contacts and position text on flat forms.
+- **[Extract animated GIF frames and TIFF pages](./skills/system/macos-preview/en/frames-pages/SKILL.md)** — Expand a multi-image file and save an individual still without replacing the container.
+- **[Highlight mode, notes and speech bubbles](./skills/system/macos-preview/en/highlights-notes/SKILL.md)** — Mark successive passages and choose between collapsible notes and visible callouts.
+- **[Selection tools, Smart Lasso and image crops](./skills/system/macos-preview/en/image-selections/SKILL.md)** — Trace complex edges, invert a selection or crop to a measured rectangle.
+- **[Resampling, resolution and print size](./skills/system/macos-preview/en/image-size/SKILL.md)** — Change pixel dimensions independently from the intended physical print size.
+- **[Live Text, translation and scanned pages](./skills/system/macos-preview/en/live-text/SKILL.md)** — Select characters in an image, follow detected links or translate an excerpt.
+- **[Merge PDFs and insert pages](./skills/system/macos-preview/en/merge-insert/SKILL.md)** — Place a file, selected pages, a scan or a blank sheet at a precise boundary.
+- **[Contents, bookmarks and logical page numbers](./skills/system/macos-preview/en/navigation/SKILL.md)** — Navigate a PDF by its outline, personal bookmarks or printed page labels.
+- **[Contact Sheet, page order and rotation](./skills/system/macos-preview/en/page-order/SKILL.md)** — Move or turn selected PDF pages together without changing the rest.
+- **[PDF crop bounds and recovery](./skills/system/macos-preview/en/pdf-crop/SKILL.md)** — Measure a visible page area and understand what survives outside it.
+- **[Open passwords and owner permissions](./skills/system/macos-preview/en/pdf-permissions/SKILL.md)** — Control who can read a PDF and which actions require the owner password.
+- **[Inspect EXIF and remove GPS coordinates](./skills/system/macos-preview/en/photo-metadata/SKILL.md)** — Read camera metadata and distinguish location removal from a complete metadata cleanup.
+- **[Print scaling and multiple pages per sheet](./skills/system/macos-preview/en/print-layout/SKILL.md)** — Fit complete images, fill the paper or arrange several originals on one sheet.
+- **[Quartz filters and PDF compression](./skills/system/macos-preview/en/quartz-filters/SKILL.md)** — Balance scan detail, grayscale, file size and web loading at export.
+- **[Page layouts and precision zoom](./skills/system/macos-preview/en/reading-modes/SKILL.md)** — Compare spreads, magnify a detail or define what 100% means on screen.
+- **[Permanent redaction and hidden PDF content](./skills/system/macos-preview/en/redaction/SKILL.md)** — Remove sensitive page content and check what remains elsewhere in the document.
+- **[Flatbed scans, duplex feeding and PDF insertion](./skills/system/macos-preview/en/scanner/SKILL.md)** — Control scanner modes and place a scan directly after a selected PDF page.
+- **[USDZ packaging and camera exports](./skills/system/macos-preview/en/scene-export/SKILL.md)** — Choose a scene package, image sequence, movie or spatial photo in macOS 27.
+- **[Object hierarchy, grouping and visibility](./skills/system/macos-preview/en/scene-hierarchy/SKILL.md)** — Control parentage, references and annotation positions in macOS 27 USD scenes.
+- **[3D manipulators, snapping and stage size](./skills/system/macos-preview/en/scene-transform/SKILL.md)** — Constrain a transform to an axis, duplicate a prim or reorient a scene in macOS 27.
+- **[3D cameras, renderers and playback](./skills/system/macos-preview/en/scene-views/SKILL.md)** — Frame a USD scene, compare lighting and isolate a frame in macOS 27.
+- **[Selection, window and timed screenshots](./skills/system/macos-preview/en/screenshot/SKILL.md)** — Capture directly into Preview or set a delay for a transient interface.
+- **[Sketch recognition, shape handles and zoom lenses](./skills/system/macos-preview/en/shape-handles/SKILL.md)** — Convert one stroke to geometry and control lens size and magnification independently.
+- **[Capture, place and manage signatures](./skills/system/macos-preview/en/signatures/SKILL.md)** — Choose a capture device, resize a signature and manage its saved copies.
+- **[Autosave, file locking and restoring a copy](./skills/system/macos-preview/en/version-history/SKILL.md)** — Recover earlier content while keeping the current revision intact.
+
 ### [Apple Shortcuts](./skills/system/macos-shortcuts/en/INDEX.md)
 
 - **[Action connections and intermediate previews](./skills/system/macos-shortcuts/en/action-connections/SKILL.md)** — Trace implicit input and inspect a value before another action converts it.
