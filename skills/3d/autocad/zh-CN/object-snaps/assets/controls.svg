@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="284" viewBox="0 0 960 284" role="img" aria-labelledby="title" xml:lang="zh-CN">
+<title id="title">OSNAP  /  OSMODE · 端点 / END · 中点 / MID · 圆心 / CEN</title>
+<defs>
+<pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M0 20V0H20" fill="none" stroke="#273951" stroke-width="1"/></pattern>
+</defs>
+<rect width="960" height="284" rx="18" fill="#091221"/>
+<g font-family="Arial, Noto Sans CJK SC, sans-serif" font-weight="600" stroke-linecap="round" stroke-linejoin="round">
+<path d="M24 28H50M37 15V41" stroke="#ff7882" stroke-width="2" fill="none"/><path d="M32 23h10v10h-10Z" stroke="#ff7882" stroke-width="3" fill="#0e192b"/><text x="66" y="36" fill="#e7f1ff" font-size="23" text-anchor="start">OSNAP  /  OSMODE</text><text x="930" y="35" fill="#ffb75b" font-size="20" text-anchor="end">精确绘图</text>
+<g transform="translate(24 56)">
+<rect width="296" height="207" rx="11" fill="#0e192b" stroke="#23354d"/>
+<rect width="296" height="153" rx="11" fill="url(#grid)"/>
+<g transform="translate(10.0 8) rotate(0) scale(1.15)"><path d="M45 89L195 31" stroke="#54e0ed" stroke-width="3" fill="none"/><path d="M40 84h10v10h-10Z" stroke="#b1e985" stroke-width="3" fill="#0e192b"/></g>
+<text x="148.0" y="188" fill="#e7f1ff" font-size="20" text-anchor="middle">端点 / END</text>
+</g>
+<g transform="translate(332 56)">
+<rect width="296" height="207" rx="11" fill="#0e192b" stroke="#23354d"/>
+<rect width="296" height="153" rx="11" fill="url(#grid)"/>
+<g transform="translate(10.0 8) rotate(0) scale(1.15)"><path d="M45 89L195 31" stroke="#54e0ed" stroke-width="3" fill="none"/><path d="M110 68L120 50L130 68Z" stroke="#b1e985" stroke-width="3" fill="#0e192b"/></g>
+<text x="148.0" y="188" fill="#e7f1ff" font-size="20" text-anchor="middle">中点 / MID</text>
+</g>
+<g transform="translate(640 56)">
+<rect width="296" height="207" rx="11" fill="#0e192b" stroke="#23354d"/>
+<rect width="296" height="153" rx="11" fill="url(#grid)"/>
+<g transform="translate(10.0 8) rotate(0) scale(1.15)"><circle cx="120" cy="60" r="46" stroke="#54e0ed" fill="none" stroke-width="3"/><circle cx="120" cy="60" r="9" stroke="#b1e985" fill="none" stroke-width="3"/><path d="M104 60h32M120 44v32" stroke="#b1e985" stroke-width="2" fill="none"/></g>
+<text x="148.0" y="188" fill="#e7f1ff" font-size="20" text-anchor="middle">圆心 / CEN</text>
+</g>
+</g>
+</svg>

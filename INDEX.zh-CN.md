@@ -993,6 +993,87 @@
 
 ## 3D 建模与渲染 (`3d`)
 
+### [Autodesk AutoCAD](./skills/3d/autocad/zh-CN/INDEX.md)
+
+- **[ALIGN 点对与可选缩放](./skills/3d/autocad/zh-CN/align-pairs/SKILL.md)** — 用锚点、有向跨度或第三个平面参照对齐几何对象。
+- **[注释性尺寸、比例列表与可见性](./skills/3d/autocad/zh-CN/annotation-scales/SKILL.md)** — 保持打印大小一致，定位视口中注释消失的原因。
+- **[快速测量与净面积](./skills/3d/autocad/zh-CN/area-measure/SKILL.md)** — 动态读取距离，累加封闭面积并扣除开口。
+- **[阵列源编辑与项目替代](./skills/3d/autocad/zh-CN/array-items/SKILL.md)** — 传播源修改，替换指定项目并重置例外。
+- **[矩形、环形与路径阵列](./skills/3d/autocad/zh-CN/associative-arrays/SKILL.md)** — 控制间距、总跨度与朝向，保留可编辑阵列。
+- **[批量发布多页 PDF 与复用图纸列表](./skills/3d/autocad/zh-CN/batch-publish/SKILL.md)** — 安排布局顺序、替代页面设置并合并输出，以便重复发布。
+- **[属性定义、实例值与同步](./skills/3d/autocad/zh-CN/block-attributes/SKILL.md)** — 分别管理标记、提示、默认值与单个参照的属性值。
+- **[块定义、插入与写块](./skills/3d/autocad/zh-CN/block-definitions/SKILL.md)** — 选取可复用的基点，区分图内定义和独立 DWG 文件。
+- **[块编辑器、0 层与参照特性](./skills/3d/autocad/zh-CN/block-inheritance/SKILL.md)** — 判断块内构件如何响应插入层与实例颜色。
+- **[边界检测与二维面域](./skills/3d/autocad/zh-CN/boundary-regions/SKILL.md)** — 从现有围合线提取轮廓，用面域差集扣孔。
+- **[带属性块的 BURST 与 EXPLODE](./skills/3d/autocad/zh-CN/burst-explode/SKILL.md)** — 将显示的属性值保留为文字，或还原为定义对象。
+- **[通过视口转换对象空间](./skills/3d/autocad/zh-CN/change-space/SKILL.md)** — 在两个空间之间迁移对象并保持其图纸位置与大小。
+- **[工作空间、选项板与 PGP 命令别名](./skills/3d/autocad/zh-CN/command-aliases/SKILL.md)** — 区分两平台的命令输入与选项板快捷键，加载自定义别名。
+- **[圆角半径与倒角距离](./skills/3d/autocad/zh-CN/corner-treatments/SKILL.md)** — 用尖角、相切圆弧或斜边连接转角。
+- **[计数区域、实例复核与计数表](./skills/3d/autocad/zh-CN/count-palette/SKILL.md)** — 查看高亮实例并将选定计数插入图形。
+- **[数据提取到表格与 CSV](./skills/3d/autocad/zh-CN/data-extraction/SKILL.md)** — 按属性分组，保留计数并跨图复用提取设置。
+- **[连续标注、基线标注与折断](./skills/3d/autocad/zh-CN/dimension-chains/SKILL.md)** — 共用原点或串联各段，整理尺寸线间距与交叉处。
+- **[标注调整、单位与公差](./skills/3d/autocad/zh-CN/dimension-styles/SKILL.md)** — 区分标注图形比例、测量值换算与公差显示。
+- **[图形核查与文件修复](./skills/3d/autocad/zh-CN/drawing-recovery/SKILL.md)** — 检查已打开的图形数据库，或修复损坏的图形及参照。
+- **[DWG 比较、输入与快照](./skills/3d/autocad/zh-CN/dwg-compare/SKILL.md)** — 查看差异集，将选定改动引入主图并输出比较快照。
+- **[动态输入与坐标前缀](./skills/3d/autocad/zh-CN/dynamic-input/SKILL.md)** — 在光标旁或命令行输入绝对点、位移和极坐标。
+- **[翻转、对齐与极轴拉伸](./skills/3d/autocad/zh-CN/dynamic-orientation/SKILL.md)** — 用块参数控制镜像、自动定向或双自由度夹点。
+- **[动态块的线性拉伸夹点](./skills/3d/autocad/zh-CN/dynamic-stretch/SKILL.md)** — 将距离参数绑定到拉伸框并约束夹点取值。
+- **[动态块可见性状态](./skills/3d/autocad/zh-CN/dynamic-visibility/SKILL.md)** — 在同一定义中保存多组几何显示方案，逐实例切换。
+- **[Excel 数据链接与回写](./skills/3d/autocad/zh-CN/excel-links/SKILL.md)** — 链接工作表区域，选择表格的数据更新方向。
+- **[拉伸轮廓与按住并拖动的目标](./skills/3d/autocad/zh-CN/extrude-presspull/SKILL.md)** — 由选择对象判断生成曲面、实体还是偏移面。
+- **[投影到世界 XY 平面与排查异常 Z 值](./skills/3d/autocad/zh-CN/flatten-elevation/SKILL.md)** — 处理俯视假交点，区分标高修改与视图投影。
+- **[热夹点、编辑模式与复制](./skills/3d/autocad/zh-CN/grip-editing/SKILL.md)** — 围绕夹点切换变换，或通过菜单编辑单个多段线线段。
+- **[图案填充边界、孤岛与间隙](./skills/3d/autocad/zh-CN/hatch-boundaries/SKILL.md)** — 处理嵌套环、微小间隙并重建关联边界。
+- **[图案比例、填充原点与渐变色](./skills/3d/autocad/zh-CN/hatch-origin/SKILL.md)** — 使相邻边界内的重复图案对齐，设定渐变方向与颜色。
+- **[图层可见性、锁定与打印](./skills/3d/autocad/zh-CN/layer-controls/SKILL.md)** — 分别控制显示、重生成、编辑和输出。
+- **[图层过滤器与图层状态](./skills/3d/autocad/zh-CN/layer-filters-states/SKILL.md)** — 动态限制图层列表，或恢复一组命名设置。
+- **[图层漫游、隔离与点选冻结](./skills/3d/autocad/zh-CN/layer-isolation/SKILL.md)** — 临时查看图层内容，或只显示点选对象所在的层。
+- **[置为当前与合并图层](./skills/3d/autocad/zh-CN/layer-merge/SKILL.md)** — 区分切换新对象目标层与合并现有图形。
+- **[模型空间、图纸空间与布局视口](./skills/3d/autocad/zh-CN/layout-spaces/SKILL.md)** — 在图纸上布置原尺寸模型的多个独立实时视图。
+- **[模型与图纸空间的线型比例](./skills/3d/autocad/zh-CN/linetype-scales/SKILL.md)** — 判断虚线显示为实线的原因，统一不同视口的线型节距。
+- **[对象字段与更新事件](./skills/3d/autocad/zh-CN/linked-fields/SKILL.md)** — 在文字中引用实测特性并控制重算时机。
+- **[查寻动作与反向查寻](./skills/3d/autocad/zh-CN/lookup-tables/SKILL.md)** — 将动态特性映射为命名行，或用夹点赋予整行参数。
+- **[多行文字分栏与堆叠分数](./skills/3d/autocad/zh-CN/mtext-columns/SKILL.md)** — 控制同一文字对象的段落流向、栏高与分数分隔符。
+- **[多重引线对齐与合并](./skills/3d/autocad/zh-CN/multileader-layout/SKILL.md)** — 分布独立标签，或将多个块符号集中到一根引线。
+- **[多重引线样式、基线与分支](./skills/3d/autocad/zh-CN/multileader-styles/SKILL.md)** — 控制箭头、基线间隙与共用注释的多个指向。
+- **[执行对象捕捉与单点替代](./skills/3d/autocad/zh-CN/object-snaps/SKILL.md)** — 控制捕捉候选点，循环切换标记，暂停并保留捕捉组合。
+- **[偏移距离、通过点与转角连接](./skills/3d/autocad/zh-CN/offset-options/SKILL.md)** — 生成平行曲线，控制目标图层与转角处理。
+- **[受约束动态观察、ViewCube 与视觉样式](./skills/3d/autocad/zh-CN/orbit-styles/SKILL.md)** — 调整三维观察方向与单个视口中的边线显示。
+- **[平面摄影块与工程投影视图](./skills/3d/autocad/zh-CN/orthographic-views/SKILL.md)** — 生成固定二维投影或由模型派生的一组布局视图。
+- **[命名页面设置与打印参数](./skills/3d/autocad/zh-CN/page-setup/SKILL.md)** — 保存打印设备、图纸、区域与比例设置并跨布局复用。
+- **[PDF 几何输入与 SHX 文字识别](./skills/3d/autocad/zh-CN/pdf-import/SKILL.md)** — 转换页面矢量，将笔画文字识别为可编辑的多行文字。
+- **[PDF 参考底图、捕捉与校准](./skills/3d/autocad/zh-CN/pdf-underlay/SKILL.md)** — 参照页面，捕捉矢量特征并按已知跨度校准。
+- **[CTB、STB、淡显与打印样式转换](./skills/3d/autocad/zh-CN/plot-styles/SKILL.md)** — 按索引色或名称映射打印线宽并转换图形模式。
+- **[多段线线段、宽度与合并](./skills/3d/autocad/zh-CN/polyline-edit/SKILL.md)** — 创建连续路径，控制端点间隙、变宽与平滑方式。
+- **[随层、随块与特性匹配](./skills/3d/autocad/zh-CN/property-inheritance/SKILL.md)** — 去除显式替代，或有选择地复制对象特性。
+- **[快速选择与选择类似对象](./skills/3d/autocad/zh-CN/property-selection/SKILL.md)** — 按特性条件过滤，或按样本的图层、样式与名称匹配。
+- **[清理定义与删除重复对象](./skills/3d/autocad/zh-CN/purge-overkill/SKILL.md)** — 分开处理未使用的记录、重合线与重叠线段。
+- **[光栅图像附着、剪裁与边框输出](./skills/3d/autocad/zh-CN/raster-images/SKILL.md)** — 定位链接图像，在不重采样的情况下裁切显示范围。
+- **[在位编辑参照与工作集](./skills/3d/autocad/zh-CN/reference-edit/SKILL.md)** — 参照主图进行编辑，或单独打开源图并重载。
+- **[参照缩放与参照旋转](./skills/3d/autocad/zh-CN/reference-transforms/SKILL.md)** — 将实测跨度或方向映射到目标长度或方位。
+- **[旋转轴与旋转角度](./skills/3d/autocad/zh-CN/revolve-axis/SKILL.md)** — 围绕有向轴旋转轮廓，生成部分或完整回转体。
+- **[窗口、窗交、多边形与套索选择](./skills/3d/autocad/zh-CN/selection-windows/SKILL.md)** — 按完整包含或相交规则确定选择集。
+- **[图纸集管理器与布局归属](./skills/3d/autocad/zh-CN/sheet-sets/SKILL.md)** — 将多个 DWG 的布局组织为有编号的图纸列表。
+- **[智能 DIM 预览与关联测量](./skills/3d/autocad/zh-CN/smart-dimensions/SKILL.md)** — 按几何对象推断标注类型，重新关联脱离的尺寸界线原点。
+- **[实体布尔运算与剖切](./skills/3d/autocad/zh-CN/solid-booleans/SKILL.md)** — 保留合并体、差集或公共体积，并用平面分割实体。
+- **[样条曲线拟合点与控制点](./skills/3d/autocad/zh-CN/spline-methods/SKILL.md)** — 选择插值或控制多边形，调整相切方向与次数。
+- **[窗交顶点拉伸](./skills/3d/autocad/zh-CN/stretch-selection/SKILL.md)** — 仅移动选中的端点并保持相邻段连接。
+- **[扫掠路径与放样导向](./skills/3d/autocad/zh-CN/sweep-loft/SKILL.md)** — 沿曲线移动轮廓，或在有序横截面之间插值。
+- **[表格样式、公式与单元引用](./skills/3d/autocad/zh-CN/table-formulas/SKILL.md)** — 计算区域汇总，控制复制公式时的地址变化。
+- **[两点的中点、基点偏移与临时追踪](./skills/3d/autocad/zh-CN/temporary-points/SKILL.md)** — 由独立捕捉点、局部偏移或连续正交距离确定一点。
+- **[跟踪标记与图形编辑模式](./skills/3d/autocad/zh-CN/trace-markup/SKILL.md)** — 在反馈覆盖层与主图之间切换编辑目标。
+- **[正交、极轴角与对象捕捉追踪](./skills/3d/autocad/zh-CN/tracking-guides/SKILL.md)** — 约束方向或从现有几何对象获取对齐路径并取交点。
+- **[电子传递依赖文件与路径](./skills/3d/autocad/zh-CN/transmittal/SKILL.md)** — 将链接图形、图像、打印样式表和所需字体一起打包。
+- **[修剪与延伸的快速和标准模式](./skills/3d/autocad/zh-CN/trim-extend/SKILL.md)** — 限定剪切边，扫过多个目标，使用假想交点。
+- **[UCS 轴向、命名坐标系与平面视图](./skills/3d/autocad/zh-CN/ucs-plan/SKILL.md)** — 分别控制绘图平面与观察方向，并按视口保存坐标系。
+- **[图形单位与插入比例](./skills/3d/autocad/zh-CN/units-insertion/SKILL.md)** — 区分数值精度、角度约定与自动单位换算。
+- **[矩形、多边形与剪裁视口](./skills/3d/autocad/zh-CN/viewport-boundaries/SKILL.md)** — 创建异形布局窗口或重定义已有视口边界。
+- **[视口图层替代与视口冻结](./skills/3d/autocad/zh-CN/viewport-layers/SKILL.md)** — 在各布局视口内独立控制同一模型的图层显示与特性。
+- **[视口比例与显示锁定](./skills/3d/autocad/zh-CN/viewport-scale/SKILL.md)** — 指定准确的图纸与模型比例，定位视图并锁定缩放。
+- **[XCLIP 边界与反向剪裁](./skills/3d/autocad/zh-CN/xclip/SKILL.md)** — 控制参照边界内外的显示和边框打印。
+- **[外部参照绑定与插入的命名规则](./skills/3d/autocad/zh-CN/xref-bind/SKILL.md)** — 嵌入 DWG 并选择保留或合并依赖名称。
+- **[外部参照附着、覆盖与路径](./skills/3d/autocad/zh-CN/xref-paths/SKILL.md)** — 控制嵌套 DWG 传递，修复目录迁移后的链接。
+
 ### [Blender](./skills/3d/blender/zh-CN/INDEX.md)
 
 - **[资产浏览器的目录、资源打包与导入方式](./skills/3d/blender/zh-CN/asset-library-packaging/SKILL.md)** — 用目录标识关联分类路径，按源文件更新与本地复用需求选择导入方式。

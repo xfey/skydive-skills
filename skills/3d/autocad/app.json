@@ -1,0 +1,177 @@
+{
+  "id": "autocad",
+  "name": "Autodesk AutoCAD",
+  "shortName": "AutoCAD",
+  "category": "3d",
+  "aliases": [
+    "AutoCAD",
+    "AutoCAD 2026",
+    "AutoCAD for Mac",
+    "ACAD",
+    "DWG",
+    "欧特克 AutoCAD",
+    "计算机辅助设计"
+  ],
+  "description": {
+    "en": "Precision 2D drafting, reusable DWG blocks, 3D solid modeling and scaled drawing sheets.",
+    "zh-CN": "支持精确二维制图、DWG 块复用、三维实体建模与按比例出图。"
+  },
+  "website": "https://www.autodesk.com/products/autocad/overview",
+  "os": [
+    "macos",
+    "windows"
+  ],
+  "brandColor": "#D42B46",
+  "sections": [
+    {
+      "id": "precision",
+      "title": {
+        "en": "Precision",
+        "zh-CN": "精确绘图"
+      },
+      "skills": [
+        "command-aliases",
+        "units-insertion",
+        "dynamic-input",
+        "object-snaps",
+        "temporary-points",
+        "tracking-guides",
+        "selection-windows",
+        "property-selection",
+        "grip-editing",
+        "ucs-plan"
+      ]
+    },
+    {
+      "id": "drafting",
+      "title": {
+        "en": "Drafting",
+        "zh-CN": "绘制修改"
+      },
+      "skills": [
+        "polyline-edit",
+        "spline-methods",
+        "offset-options",
+        "trim-extend",
+        "corner-treatments",
+        "stretch-selection",
+        "reference-transforms",
+        "align-pairs",
+        "associative-arrays",
+        "array-items",
+        "hatch-boundaries",
+        "hatch-origin",
+        "boundary-regions",
+        "area-measure"
+      ]
+    },
+    {
+      "id": "layers",
+      "title": {
+        "en": "Layers",
+        "zh-CN": "图层特性"
+      },
+      "skills": [
+        "layer-controls",
+        "viewport-layers",
+        "layer-filters-states",
+        "layer-isolation",
+        "layer-merge",
+        "property-inheritance",
+        "linetype-scales"
+      ]
+    },
+    {
+      "id": "blocks",
+      "title": {
+        "en": "Blocks",
+        "zh-CN": "块与属性"
+      },
+      "skills": [
+        "block-definitions",
+        "block-inheritance",
+        "dynamic-stretch",
+        "dynamic-orientation",
+        "dynamic-visibility",
+        "lookup-tables",
+        "block-attributes",
+        "burst-explode",
+        "count-palette",
+        "data-extraction"
+      ]
+    },
+    {
+      "id": "references",
+      "title": {
+        "en": "References",
+        "zh-CN": "参照与修复"
+      },
+      "skills": [
+        "xref-paths",
+        "xref-bind",
+        "xclip",
+        "reference-edit",
+        "pdf-underlay",
+        "pdf-import",
+        "raster-images",
+        "purge-overkill",
+        "drawing-recovery",
+        "flatten-elevation",
+        "dwg-compare",
+        "trace-markup"
+      ]
+    },
+    {
+      "id": "annotation",
+      "title": {
+        "en": "Annotation",
+        "zh-CN": "注释标注"
+      },
+      "skills": [
+        "annotation-scales",
+        "dimension-styles",
+        "smart-dimensions",
+        "dimension-chains",
+        "multileader-styles",
+        "multileader-layout",
+        "mtext-columns",
+        "linked-fields",
+        "table-formulas",
+        "excel-links"
+      ]
+    },
+    {
+      "id": "layouts",
+      "title": {
+        "en": "Layouts",
+        "zh-CN": "布局出图"
+      },
+      "skills": [
+        "layout-spaces",
+        "viewport-boundaries",
+        "viewport-scale",
+        "change-space",
+        "page-setup",
+        "plot-styles",
+        "sheet-sets",
+        "batch-publish",
+        "transmittal"
+      ]
+    },
+    {
+      "id": "modeling",
+      "title": {
+        "en": "3D Modeling",
+        "zh-CN": "三维建模"
+      },
+      "skills": [
+        "orbit-styles",
+        "extrude-presspull",
+        "revolve-axis",
+        "sweep-loft",
+        "solid-booleans",
+        "orthographic-views"
+      ]
+    }
+  ]
+}

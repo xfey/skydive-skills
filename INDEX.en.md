@@ -993,6 +993,87 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 
 ## 3D & CAD (`3d`)
 
+### [Autodesk AutoCAD](./skills/3d/autocad/en/INDEX.md)
+
+- **[ALIGN point pairs and optional scaling](./skills/3d/autocad/en/align-pairs/SKILL.md)** — Register geometry with one anchor, a directed span or a third plane reference.
+- **[Annotative sizes, scale lists and visibility](./skills/3d/autocad/en/annotation-scales/SKILL.md)** — Keep printed sizes constant and diagnose missing viewport annotations.
+- **[Quick measurements and net area](./skills/3d/autocad/en/area-measure/SKILL.md)** — Read dynamic distances, sum enclosed areas and deduct openings.
+- **[Array source edits and item overrides](./skills/3d/autocad/en/array-items/SKILL.md)** — Propagate a source change, replace selected items and reset exceptions.
+- **[Rectangular, polar and path arrays](./skills/3d/autocad/en/associative-arrays/SKILL.md)** — Control pitch, total span and orientation while retaining an editable array.
+- **[Publish a multi-sheet PDF and reuse the sheet list](./skills/3d/autocad/en/batch-publish/SKILL.md)** — Choose layout order, page overrides and single-file output for repeat publishing.
+- **[Attribute definitions, instance values and sync](./skills/3d/autocad/en/block-attributes/SKILL.md)** — Keep tags, prompts, default values and per-reference edits separate.
+- **[Block definitions, insertion and Write Block](./skills/3d/autocad/en/block-definitions/SKILL.md)** — Choose a reusable base point and distinguish local definitions from external DWG files.
+- **[Block Editor, layer 0 and reference properties](./skills/3d/autocad/en/block-inheritance/SKILL.md)** — Predict which nested components respond to insertion layers or instance colors.
+- **[Boundary detection and planar regions](./skills/3d/autocad/en/boundary-regions/SKILL.md)** — Trace an enclosure without redrawing it and subtract holes as regions.
+- **[BURST and EXPLODE on attributed blocks](./skills/3d/autocad/en/burst-explode/SKILL.md)** — Retain displayed attribute values as text or recover definition objects.
+- **[CHSPACE transfers through a viewport](./skills/3d/autocad/en/change-space/SKILL.md)** — Move selected geometry between spaces while preserving its plotted position and size.
+- **[Workspaces, palettes and PGP aliases](./skills/3d/autocad/en/command-aliases/SKILL.md)** — Map command entry and palette shortcuts across platforms and reload personal aliases.
+- **[Fillet radii and chamfer setbacks](./skills/3d/autocad/en/corner-treatments/SKILL.md)** — Join corners sharply, with a tangent arc or with a bevel.
+- **[Count areas, instance review and count tables](./skills/3d/autocad/en/count-palette/SKILL.md)** — Inspect highlighted occurrences and insert selected totals into a drawing.
+- **[Data Extraction to a table and CSV](./skills/3d/autocad/en/data-extraction/SKILL.md)** — Group attribute rows, preserve counts and reuse extraction settings across drawings.
+- **[Continued dimensions, baselines and breaks](./skills/3d/autocad/en/dimension-chains/SKILL.md)** — Share an origin or chain segments and regularize line spacing and crossings.
+- **[Dimension fit, units and tolerances](./skills/3d/autocad/en/dimension-styles/SKILL.md)** — Separate graphic scale, measurement conversion and tolerance display.
+- **[Drawing audit and file recovery](./skills/3d/autocad/en/drawing-recovery/SKILL.md)** — Check an open database or recover a damaged drawing and its references.
+- **[DWG Compare, imports and snapshots](./skills/3d/autocad/en/dwg-compare/SKILL.md)** — Read difference sets, bring selected changes into the host and export a comparison.
+- **[Dynamic Input and coordinate prefixes](./skills/3d/autocad/en/dynamic-input/SKILL.md)** — Enter absolute points, displacements and polar steps at the cursor or command line.
+- **[Flip, alignment and polar stretch](./skills/3d/autocad/en/dynamic-orientation/SKILL.md)** — Drive a reflection, automatic orientation or two-axis grip from a block parameter.
+- **[Dynamic blocks with linear stretch grips](./skills/3d/autocad/en/dynamic-stretch/SKILL.md)** — Bind a distance parameter to a stretch frame and constrain its grip values.
+- **[Dynamic block visibility states](./skills/3d/autocad/en/dynamic-visibility/SKILL.md)** — Store alternative geometry sets under one definition and switch them per insertion.
+- **[Excel data links and write-back](./skills/3d/autocad/en/excel-links/SKILL.md)** — Link a worksheet range and choose the direction of a table update.
+- **[Extrusion profiles and Presspull targets](./skills/3d/autocad/en/extrude-presspull/SKILL.md)** — Predict surfaces, solids and face offsets from the selected geometry.
+- **[Flatten to world XY and diagnose stray Z](./skills/3d/autocad/en/flatten-elevation/SKILL.md)** — Resolve false top-view intersections and distinguish elevation from projection.
+- **[Hot grips, edit modes and copies](./skills/3d/autocad/en/grip-editing/SKILL.md)** — Switch transformations around a grip or edit one polyline segment from its menu.
+- **[Hatch boundaries, islands and gap tolerance](./skills/3d/autocad/en/hatch-boundaries/SKILL.md)** — Resolve nested loops, bridge small gaps and rebuild an associative boundary.
+- **[Pattern scale, hatch origins and gradients](./skills/3d/autocad/en/hatch-origin/SKILL.md)** — Register repeating patterns across boundaries and set a gradient’s direction and colors.
+- **[Layer visibility, locking and plotting](./skills/3d/autocad/en/layer-controls/SKILL.md)** — Separate display, regeneration, editing and output controls.
+- **[Layer filters and saved layer states](./skills/3d/autocad/en/layer-filters-states/SKILL.md)** — Limit a layer list dynamically or restore a named combination of settings.
+- **[Layer Walk, isolate and freeze by picking](./skills/3d/autocad/en/layer-isolation/SKILL.md)** — Inspect layer contents temporarily or hide everything except picked layers.
+- **[Make current and merge layers](./skills/3d/autocad/en/layer-merge/SKILL.md)** — Distinguish changing the drawing destination from consolidating existing geometry.
+- **[Model space, paper space and layout viewports](./skills/3d/autocad/en/layout-spaces/SKILL.md)** — Place a paper sheet around independent live views of full-size geometry.
+- **[Linetype scales across model and paper](./skills/3d/autocad/en/linetype-scales/SKILL.md)** — Diagnose continuous-looking dashes and normalize patterns across viewport scales.
+- **[Object fields and update events](./skills/3d/autocad/en/linked-fields/SKILL.md)** — Reference a measured property in text and control when it recalculates.
+- **[Lookup actions and reverse lookup](./skills/3d/autocad/en/lookup-tables/SKILL.md)** — Map dynamic properties to named rows or let a grip assign a complete row.
+- **[MTEXT columns and stacked fractions](./skills/3d/autocad/en/mtext-columns/SKILL.md)** — Control paragraph flow, column height and fraction separators in one text object.
+- **[Align and collect multileaders](./skills/3d/autocad/en/multileader-layout/SKILL.md)** — Distribute separate labels or collect block symbols on one leader.
+- **[Multileader styles, landings and branches](./skills/3d/autocad/en/multileader-styles/SKILL.md)** — Control arrow geometry, landing gaps and multiple pointers sharing one note.
+- **[Running object snaps and one-point overrides](./skills/3d/autocad/en/object-snaps/SKILL.md)** — Control snap candidates, cycle markers and suspend the active set without losing it.
+- **[Offset distance, through points and joins](./skills/3d/autocad/en/offset-options/SKILL.md)** — Place parallel curves and control their destination layer and corner treatment.
+- **[Constrained orbit, ViewCube and visual styles](./skills/3d/autocad/en/orbit-styles/SKILL.md)** — Navigate a 3D model and change edge visibility in one viewport.
+- **[Flatshot blocks and projected drawing views](./skills/3d/autocad/en/orthographic-views/SKILL.md)** — Generate a fixed 2D projection or a family of model-derived layout views.
+- **[Named page setups and Plot settings](./skills/3d/autocad/en/page-setup/SKILL.md)** — Store device, media, area and scale settings and reuse them across layouts.
+- **[PDF geometry and SHX text recognition](./skills/3d/autocad/en/pdf-import/SKILL.md)** — Convert page vectors and recover stroke-based text as editable MTEXT.
+- **[PDF underlays, snapping and calibration](./skills/3d/autocad/en/pdf-underlay/SKILL.md)** — Reference a page, snap to vector features and calibrate from a known span.
+- **[CTB, STB, screening and style conversion](./skills/3d/autocad/en/plot-styles/SKILL.md)** — Map indexed colors or names to printed weights and convert the drawing mode.
+- **[Polyline segments, widths and PEDIT joins](./skills/3d/autocad/en/polyline-edit/SKILL.md)** — Build one connected path and control endpoint gaps, taper and smoothing.
+- **[ByLayer, ByBlock and Match Properties](./skills/3d/autocad/en/property-inheritance/SKILL.md)** — Remove explicit overrides or copy a controlled subset of object properties.
+- **[Quick Select and Select Similar](./skills/3d/autocad/en/property-selection/SKILL.md)** — Filter by an explicit property or match examples by layer, style and name.
+- **[Purge definitions and remove duplicate geometry](./skills/3d/autocad/en/purge-overkill/SKILL.md)** — Separate unused records from coincident lines and overlapping segments.
+- **[Raster attachment, clipping and frame output](./skills/3d/autocad/en/raster-images/SKILL.md)** — Position a linked image and crop its displayed area without resampling.
+- **[In-place editing and the reference working set](./skills/3d/autocad/en/reference-edit/SKILL.md)** — Edit against host geometry or open the source separately and reload it.
+- **[Scale and rotate by reference](./skills/3d/autocad/en/reference-transforms/SKILL.md)** — Map a measured span or direction to a new length or bearing.
+- **[Revolve axes and angular extent](./skills/3d/autocad/en/revolve-axis/SKILL.md)** — Sweep a profile about a directed axis to form a partial or full revolution.
+- **[Window, crossing, polygon and lasso selection](./skills/3d/autocad/en/selection-windows/SKILL.md)** — Control whether a selection must contain an object or only touch it.
+- **[Sheet Set Manager and layout membership](./skills/3d/autocad/en/sheet-sets/SKILL.md)** — Organize layouts from several DWGs into a numbered sheet list.
+- **[Smart DIM previews and associative measurement](./skills/3d/autocad/en/smart-dimensions/SKILL.md)** — Infer dimension type from geometry and reconnect detached extension origins.
+- **[Solid Boolean operations and slicing](./skills/3d/autocad/en/solid-booleans/SKILL.md)** — Retain combined, remaining or shared volume and split a solid by a plane.
+- **[Spline fit points and control vertices](./skills/3d/autocad/en/spline-methods/SKILL.md)** — Choose interpolation or a control polygon and adjust tangency and degree.
+- **[Stretch by crossing vertices](./skills/3d/autocad/en/stretch-selection/SKILL.md)** — Displace only selected ends while keeping adjacent segments connected.
+- **[Sweep paths and loft guides](./skills/3d/autocad/en/sweep-loft/SKILL.md)** — Move a profile along a curve or interpolate between ordered cross sections.
+- **[Table styles, formulas and cell references](./skills/3d/autocad/en/table-formulas/SKILL.md)** — Calculate ranges and control which cell addresses move when copied.
+- **[Mid Between 2 Points, From and temporary tracking](./skills/3d/autocad/en/temporary-points/SKILL.md)** — Construct a point from unrelated snaps, a local offset or orthogonal distances.
+- **[Trace markup and drawing edit modes](./skills/3d/autocad/en/trace-markup/SKILL.md)** — Switch the editable target between a feedback overlay and its host drawing.
+- **[Ortho, polar angles and object snap tracking](./skills/3d/autocad/en/tracking-guides/SKILL.md)** — Constrain a direction or intersect alignment paths acquired from existing geometry.
+- **[eTransmit dependencies and portable paths](./skills/3d/autocad/en/transmittal/SKILL.md)** — Package linked DWGs, images, plot tables and required fonts together.
+- **[Trim and Extend in Quick and Standard modes](./skills/3d/autocad/en/trim-extend/SKILL.md)** — Limit cutting edges, sweep a fence and use implied intersections.
+- **[UCS axes, named planes and plan views](./skills/3d/autocad/en/ucs-plan/SKILL.md)** — Orient the drawing plane independently of the camera and save it per viewport.
+- **[Drawing units and insertion factors](./skills/3d/autocad/en/units-insertion/SKILL.md)** — Separate numeric precision, angle conventions and automatic unit conversion.
+- **[Rectangular, polygonal and clipped viewports](./skills/3d/autocad/en/viewport-boundaries/SKILL.md)** — Create a shaped layout window or replace the boundary of an existing view.
+- **[Viewport layer overrides and VP Freeze](./skills/3d/autocad/en/viewport-layers/SKILL.md)** — Give the same model different layer visibility and properties in each layout viewport.
+- **[Viewport scale and display locking](./skills/3d/autocad/en/viewport-scale/SKILL.md)** — Set an exact paper-to-model ratio, center the view and prevent accidental zoom changes.
+- **[XCLIP boundaries and inverted masks](./skills/3d/autocad/en/xclip/SKILL.md)** — Hide either side of a reference boundary and control the printed frame.
+- **[Bind versus Insert for xref names](./skills/3d/autocad/en/xref-bind/SKILL.md)** — Embed a DWG while preserving or merging dependent names.
+- **[Xref attachments, overlays and saved paths](./skills/3d/autocad/en/xref-paths/SKILL.md)** — Control nested DWG propagation and repair links after moving a drawing tree.
+
 ### [Blender](./skills/3d/blender/en/INDEX.md)
 
 - **[Asset Browser catalogs, packed resources and import methods](./skills/3d/blender/en/asset-library-packaging/SKILL.md)** — Map catalog IDs to paths and choose how linked, appended and reused data respond to source edits.
