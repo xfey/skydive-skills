@@ -1,0 +1,149 @@
+{
+  "id": "pixelmator-pro",
+  "name": "Pixelmator Pro",
+  "shortName": "Pixelmator Pro",
+  "category": "image",
+  "aliases": [
+    "Pixelmator",
+    "Apple Pixelmator Pro",
+    "PXD"
+  ],
+  "description": {
+    "en": "Layered image editing on Mac with RAW adjustments, masks, vector paths, video layers and multi-scale export.",
+    "zh-CN": "Mac 分层图像编辑，涵盖 RAW 调色、蒙版、矢量路径、视频图层和多倍率导出。"
+  },
+  "website": "https://www.apple.com/pixelmator-pro/",
+  "os": [
+    "macos"
+  ],
+  "brandColor": "#EF5383",
+  "sections": [
+    {
+      "id": "layers",
+      "title": {
+        "en": "Layers",
+        "zh-CN": "图层"
+      },
+      "skills": [
+        "arrange-guides",
+        "bitmap-masks",
+        "vector-masks",
+        "clipping-sets",
+        "blend-opacity",
+        "style-presets",
+        "template-placeholders",
+        "video-layers"
+      ]
+    },
+    {
+      "id": "selections",
+      "title": {
+        "en": "Selections",
+        "zh-CN": "选区"
+      },
+      "skills": [
+        "subject-background",
+        "quick-color-range",
+        "free-magnetic",
+        "refine-selection",
+        "load-transform-selection"
+      ]
+    },
+    {
+      "id": "color",
+      "title": {
+        "en": "Color",
+        "zh-CN": "调色"
+      },
+      "skills": [
+        "adjustment-layers",
+        "enhance-match",
+        "white-balance-tone",
+        "levels-curves",
+        "balance-selective",
+        "replace-remove-color",
+        "channel-monochrome",
+        "cube-luts"
+      ]
+    },
+    {
+      "id": "imaging",
+      "title": {
+        "en": "Image & RAW",
+        "zh-CN": "图像处理"
+      },
+      "skills": [
+        "crop-straighten",
+        "raw-layers",
+        "super-resolution",
+        "denoise-deband",
+        "profiles-proofing",
+        "hdr-depth"
+      ]
+    },
+    {
+      "id": "retouch",
+      "title": {
+        "en": "Retouch",
+        "zh-CN": "润饰"
+      },
+      "skills": [
+        "brush-stroke",
+        "repair-layer",
+        "clone-source",
+        "tone-saturation",
+        "detail-smudge",
+        "reshape-brushes",
+        "vignette-grain"
+      ]
+    },
+    {
+      "id": "effects",
+      "title": {
+        "en": "Effects",
+        "zh-CN": "效果"
+      },
+      "skills": [
+        "effects-stack",
+        "blur-focus",
+        "sharpen-frequency",
+        "perspective-transform",
+        "warp-grid",
+        "tile-halftone",
+        "fill-light-leak"
+      ]
+    },
+    {
+      "id": "vectors",
+      "title": {
+        "en": "Shapes & Type",
+        "zh-CN": "形状文字"
+      },
+      "skills": [
+        "pen-handles",
+        "smart-shapes",
+        "boolean-components",
+        "path-type",
+        "type-spacing",
+        "font-features",
+        "text-outlines"
+      ]
+    },
+    {
+      "id": "export",
+      "title": {
+        "en": "Export",
+        "zh-CN": "导出集成"
+      },
+      "skills": [
+        "web-compression",
+        "web-slices",
+        "layered-export",
+        "motion-project",
+        "shortcuts-batch",
+        "applescript-batch",
+        "photos-extension"
+      ]
+    }
+  ]
+}

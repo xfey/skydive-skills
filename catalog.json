@@ -3081,6 +3081,166 @@
       ]
     },
     {
+      "id": "pixelmator-pro",
+      "name": "Pixelmator Pro",
+      "shortName": "Pixelmator Pro",
+      "category": "image",
+      "aliases": [
+        "Pixelmator",
+        "Apple Pixelmator Pro",
+        "PXD"
+      ],
+      "description": {
+        "en": "Layered image editing on Mac with RAW adjustments, masks, vector paths, video layers and multi-scale export.",
+        "zh-CN": "Mac 分层图像编辑，涵盖 RAW 调色、蒙版、矢量路径、视频图层和多倍率导出。"
+      },
+      "website": "https://www.apple.com/pixelmator-pro/",
+      "os": [
+        "macos"
+      ],
+      "brandColor": "#EF5383",
+      "icon": "skills/image/pixelmator-pro/icon.svg",
+      "languages": [
+        "en",
+        "zh-CN"
+      ],
+      "skillCounts": {
+        "en": 55,
+        "zh-CN": 55
+      },
+      "uniqueSkillCount": 55,
+      "indexPath": "skills/image/pixelmator-pro/INDEX.md",
+      "sections": [
+        {
+          "id": "layers",
+          "title": {
+            "en": "Layers",
+            "zh-CN": "图层"
+          },
+          "skills": [
+            "arrange-guides",
+            "bitmap-masks",
+            "vector-masks",
+            "clipping-sets",
+            "blend-opacity",
+            "style-presets",
+            "template-placeholders",
+            "video-layers"
+          ]
+        },
+        {
+          "id": "selections",
+          "title": {
+            "en": "Selections",
+            "zh-CN": "选区"
+          },
+          "skills": [
+            "subject-background",
+            "quick-color-range",
+            "free-magnetic",
+            "refine-selection",
+            "load-transform-selection"
+          ]
+        },
+        {
+          "id": "color",
+          "title": {
+            "en": "Color",
+            "zh-CN": "调色"
+          },
+          "skills": [
+            "adjustment-layers",
+            "enhance-match",
+            "white-balance-tone",
+            "levels-curves",
+            "balance-selective",
+            "replace-remove-color",
+            "channel-monochrome",
+            "cube-luts"
+          ]
+        },
+        {
+          "id": "imaging",
+          "title": {
+            "en": "Image & RAW",
+            "zh-CN": "图像处理"
+          },
+          "skills": [
+            "crop-straighten",
+            "raw-layers",
+            "super-resolution",
+            "denoise-deband",
+            "profiles-proofing",
+            "hdr-depth"
+          ]
+        },
+        {
+          "id": "retouch",
+          "title": {
+            "en": "Retouch",
+            "zh-CN": "润饰"
+          },
+          "skills": [
+            "brush-stroke",
+            "repair-layer",
+            "clone-source",
+            "tone-saturation",
+            "detail-smudge",
+            "reshape-brushes",
+            "vignette-grain"
+          ]
+        },
+        {
+          "id": "effects",
+          "title": {
+            "en": "Effects",
+            "zh-CN": "效果"
+          },
+          "skills": [
+            "effects-stack",
+            "blur-focus",
+            "sharpen-frequency",
+            "perspective-transform",
+            "warp-grid",
+            "tile-halftone",
+            "fill-light-leak"
+          ]
+        },
+        {
+          "id": "vectors",
+          "title": {
+            "en": "Shapes & Type",
+            "zh-CN": "形状文字"
+          },
+          "skills": [
+            "pen-handles",
+            "smart-shapes",
+            "boolean-components",
+            "path-type",
+            "type-spacing",
+            "font-features",
+            "text-outlines"
+          ]
+        },
+        {
+          "id": "export",
+          "title": {
+            "en": "Export",
+            "zh-CN": "导出集成"
+          },
+          "skills": [
+            "web-compression",
+            "web-slices",
+            "layered-export",
+            "motion-project",
+            "shortcuts-batch",
+            "applescript-batch",
+            "photos-extension"
+          ]
+        }
+      ]
+    },
+    {
       "id": "excel",
       "name": "Microsoft Excel",
       "shortName": "Excel",
@@ -104147,6 +104307,4676 @@
       ],
       "imageCount": 2,
       "section": "retouching"
+    },
+    {
+      "id": "pixelmator-pro/en/adjustment-layers",
+      "slug": "adjustment-layers",
+      "name": "pixelmator-pro-adjustment-layers",
+      "title": "Color Adjustments layers, masks and presets",
+      "description": "Isolate a grade to one layer, share it across a stack or save the controls for reuse.",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Color Adjustments",
+        "clipping",
+        "presets"
+      ],
+      "sources": [
+        {
+          "title": "Apply a color adjustment in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-au/guide/pixelmator-pro/hd2gpemy5qre/mac"
+        },
+        {
+          "title": "Apply color adjustment presets in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-ca/guide/pixelmator-pro/pix20726fa4e/mac"
+        },
+        {
+          "title": "Color adjustments and effects layers",
+          "url": "https://support.pixelmator.com/pixelmator-pro-user-guide/work-with-layers/color-adjustments-and-effects-layers"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/en/adjustment-layers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/en/adjustment-layers/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/en/adjustment-layers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/en/adjustment-layers/",
+      "assets": [
+        "skills/image/pixelmator-pro/en/adjustment-layers/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "color"
+    },
+    {
+      "id": "pixelmator-pro/en/applescript-batch",
+      "slug": "applescript-batch",
+      "name": "pixelmator-pro-applescript-batch",
+      "title": "AppleScript batch edits in Script Editor",
+      "description": "Use the app dictionary and a document loop to apply one style change to open documents.",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "AppleScript",
+        "Script Editor",
+        "styles"
+      ],
+      "sources": [
+        {
+          "title": "Automate tasks in Pixelmator Pro",
+          "url": "https://support.pixelmator.com/pixelmator-pro-user-guide/pixelmator-pro-basics/automate-tasks-in-pixelmator-pro"
+        },
+        {
+          "title": "Advanced automation and scripting with AppleScript",
+          "url": "https://support.pixelmator.com/faq-pixelmator-pro/advanced-workflows/advanced-automation-and-scripting-with-applescript"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/en/applescript-batch/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/en/applescript-batch/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/en/applescript-batch/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/en/applescript-batch/",
+      "assets": [
+        "skills/image/pixelmator-pro/en/applescript-batch/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "export"
+    },
+    {
+      "id": "pixelmator-pro/en/arrange-guides",
+      "slug": "arrange-guides",
+      "name": "pixelmator-pro-arrange-guides",
+      "title": "Arrange with Smart Guides and equal spacing",
+      "description": "Align edges, distribute centers or equalize the gaps between layers of different widths.",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Arrange",
+        "Smart Guides",
+        "distribution"
+      ],
+      "sources": [
+        {
+          "title": "Use canvas rulers, guides, and other overlays in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-au/guide/pixelmator-pro/s783je260z13/mac"
+        },
+        {
+          "title": "Move and align layers in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/pixad645b629/mac"
+        },
+        {
+          "title": "Keyboard shortcuts and gestures in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/pix71a3304c4/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/en/arrange-guides/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/en/arrange-guides/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/en/arrange-guides/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/en/arrange-guides/",
+      "assets": [
+        "skills/image/pixelmator-pro/en/arrange-guides/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "layers"
+    },
+    {
+      "id": "pixelmator-pro/en/balance-selective",
+      "slug": "balance-selective",
+      "name": "pixelmator-pro-balance-selective",
+      "title": "Color Balance wheels and Selective Color ranges",
+      "description": "Target a tonal band with a wheel or a family of hues with individual controls.",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Color Balance",
+        "Selective Color",
+        "color wheels"
+      ],
+      "sources": [
+        {
+          "title": "Color grade an image in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/pix341b49983/mac"
+        },
+        {
+          "title": "Keyboard shortcuts and gestures in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/pix71a3304c4/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/en/balance-selective/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/en/balance-selective/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/en/balance-selective/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/en/balance-selective/",
+      "assets": [
+        "skills/image/pixelmator-pro/en/balance-selective/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "color"
+    },
+    {
+      "id": "pixelmator-pro/en/bitmap-masks",
+      "slug": "bitmap-masks",
+      "name": "pixelmator-pro-bitmap-masks",
+      "title": "Paint, invert and replace bitmap masks",
+      "description": "Use grayscale to reveal or hide layer detail and separate brush softness from whole-mask feathering.",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Bitmap Mask",
+        "Paint",
+        "Image Mask"
+      ],
+      "sources": [
+        {
+          "title": "Add and edit bitmap masks in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-gb/guide/pixelmator-pro/pix9feaf6a04/mac"
+        },
+        {
+          "title": "Keyboard shortcuts and gestures in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/pix71a3304c4/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/en/bitmap-masks/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/en/bitmap-masks/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/en/bitmap-masks/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/en/bitmap-masks/",
+      "assets": [
+        "skills/image/pixelmator-pro/en/bitmap-masks/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "layers"
+    },
+    {
+      "id": "pixelmator-pro/en/blend-opacity",
+      "slug": "blend-opacity",
+      "name": "pixelmator-pro-blend-opacity",
+      "title": "Blend modes, layer opacity and fill opacity",
+      "description": "Control how two layers mix and fade a fill independently of its outline.",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Blend Mode",
+        "Opacity",
+        "Fill"
+      ],
+      "sources": [
+        {
+          "title": "Change the blend mode of a layer in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-gb/guide/pixelmator-pro/pix4a1f5998b/mac"
+        },
+        {
+          "title": "Fill a layer with a color or gradient in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-ca/guide/pixelmator-pro/pix38ba7f0c9/mac"
+        },
+        {
+          "title": "Keyboard shortcuts and gestures in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/pix71a3304c4/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/en/blend-opacity/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/en/blend-opacity/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/en/blend-opacity/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/en/blend-opacity/",
+      "assets": [
+        "skills/image/pixelmator-pro/en/blend-opacity/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "layers"
+    },
+    {
+      "id": "pixelmator-pro/en/blur-focus",
+      "slug": "blur-focus",
+      "name": "pixelmator-pro-blur-focus",
+      "title": "Directional blur, Bokeh and Tilt-Shift controls",
+      "description": "Set blur spread, streak direction and the falloff around a focused band or disk.",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Gaussian",
+        "Motion",
+        "Zoom",
+        "Bokeh",
+        "Tilt-Shift"
+      ],
+      "sources": [
+        {
+          "title": "Blur effects in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-gb/guide/pixelmator-pro/pix29c8be33c/mac"
+        },
+        {
+          "title": "Adjust effects in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/pix5v36yym9j/mac"
+        },
+        {
+          "title": "Apply blur effects",
+          "url": "https://support.pixelmator.com/pixelmator-pro-user-guide/add-effects/apply-blur-effects"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/en/blur-focus/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/en/blur-focus/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/en/blur-focus/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/en/blur-focus/",
+      "assets": [
+        "skills/image/pixelmator-pro/en/blur-focus/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "effects"
+    },
+    {
+      "id": "pixelmator-pro/en/boolean-components",
+      "slug": "boolean-components",
+      "name": "pixelmator-pro-boolean-components",
+      "title": "Boolean operations and live shape components",
+      "description": "Combine vectors by overlap and stacking order while keeping their source shapes accessible.",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Unite",
+        "Subtract",
+        "Intersect",
+        "Exclude"
+      ],
+      "sources": [
+        {
+          "title": "Combine shapes in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-ca/guide/pixelmator-pro/pixfd33bcf51/mac"
+        },
+        {
+          "title": "Keyboard shortcuts and gestures in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/pix71a3304c4/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/en/boolean-components/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/en/boolean-components/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/en/boolean-components/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/en/boolean-components/",
+      "assets": [
+        "skills/image/pixelmator-pro/en/boolean-components/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "vectors"
+    },
+    {
+      "id": "pixelmator-pro/en/brush-stroke",
+      "slug": "brush-stroke",
+      "name": "pixelmator-pro-brush-stroke",
+      "title": "Brush edge controls and Stroke with Brush",
+      "description": "Paint with controlled falloff and apply a chosen brush around a layer silhouette.",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Paint",
+        "Erase",
+        "Stroke with Brush"
+      ],
+      "sources": [
+        {
+          "title": "Paint and erase with brushes in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-gb/guide/pixelmator-pro/pixdcaa7cd75/mac"
+        },
+        {
+          "title": "Keyboard shortcuts and gestures in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/pix71a3304c4/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/en/brush-stroke/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/en/brush-stroke/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/en/brush-stroke/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/en/brush-stroke/",
+      "assets": [
+        "skills/image/pixelmator-pro/en/brush-stroke/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "retouch"
+    },
+    {
+      "id": "pixelmator-pro/en/channel-monochrome",
+      "slug": "channel-monochrome",
+      "name": "pixelmator-pro-channel-monochrome",
+      "title": "Channel Mixer, Black & White and Color Monochrome",
+      "description": "Remix RGB inputs, control grayscale separation or tint the tonal scale with one color.",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Channel Mixer",
+        "Black & White",
+        "Color Monochrome"
+      ],
+      "sources": [
+        {
+          "title": "Mix color channels in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-nz/guide/pixelmator-pro/pix5315004bc/mac"
+        },
+        {
+          "title": "Convert an image to monochrome in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-ca/guide/pixelmator-pro/pix96b22cf98/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/en/channel-monochrome/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/en/channel-monochrome/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/en/channel-monochrome/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/en/channel-monochrome/",
+      "assets": [
+        "skills/image/pixelmator-pro/en/channel-monochrome/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "color"
+    },
+    {
+      "id": "pixelmator-pro/en/clipping-sets",
+      "slug": "clipping-sets",
+      "name": "pixelmator-pro-clipping-sets",
+      "title": "Clipping sets and base-layer boundaries",
+      "description": "Confine artwork to live text or shapes while positioning the two layers independently.",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Clipping Mask",
+        "base layer",
+        "Arrange"
+      ],
+      "sources": [
+        {
+          "title": "Make a clipping mask in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/pix8c3811aa7/mac"
+        },
+        {
+          "title": "Keyboard shortcuts and gestures in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/pix71a3304c4/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/en/clipping-sets/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/en/clipping-sets/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/en/clipping-sets/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/en/clipping-sets/",
+      "assets": [
+        "skills/image/pixelmator-pro/en/clipping-sets/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "layers"
+    },
+    {
+      "id": "pixelmator-pro/en/clone-source",
+      "slug": "clone-source",
+      "name": "pixelmator-pro-clone-source",
+      "title": "Clone with a fixed source or aligned offset",
+      "description": "Control where each stroke starts and how copied texture blends into its destination.",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Clone",
+        "Fix source position",
+        "aligned"
+      ],
+      "sources": [
+        {
+          "title": "Repair and clone areas in an image in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-gb/guide/pixelmator-pro/pixc5f9d789e/mac"
+        },
+        {
+          "title": "Keyboard shortcuts and gestures in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/pix71a3304c4/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/en/clone-source/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/en/clone-source/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/en/clone-source/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/en/clone-source/",
+      "assets": [
+        "skills/image/pixelmator-pro/en/clone-source/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "retouch"
+    },
+    {
+      "id": "pixelmator-pro/en/crop-straighten",
+      "slug": "crop-straighten",
+      "name": "pixelmator-pro-crop-straighten",
+      "title": "Auto Crop, horizon and perspective correction",
+      "description": "Reframe every layer with a ratio lock, straighten the horizon and retain hidden pixels.",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Crop",
+        "Auto Straighten",
+        "overlays"
+      ],
+      "sources": [
+        {
+          "title": "Crop and straighten images in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-ca/guide/pixelmator-pro/pixb0ea7e75d/mac"
+        },
+        {
+          "title": "Automatically crop and straighten images in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-gb/guide/pixelmator-pro/pixc21dd3a40/mac"
+        },
+        {
+          "title": "Keyboard shortcuts and gestures in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/pix71a3304c4/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/en/crop-straighten/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/en/crop-straighten/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/en/crop-straighten/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/en/crop-straighten/",
+      "assets": [
+        "skills/image/pixelmator-pro/en/crop-straighten/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "imaging"
+    },
+    {
+      "id": "pixelmator-pro/en/cube-luts",
+      "slug": "cube-luts",
+      "name": "pixelmator-pro-cube-luts",
+      "title": "Import CUBE LUTs and export adjustments as a LUT",
+      "description": "Apply 1D or 3D tables, approximate them with editable controls and transfer a grade between apps.",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "LUT",
+        "CUBE",
+        "Color Adjustments"
+      ],
+      "sources": [
+        {
+          "title": "Apply LUTs in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-sg/guide/pixelmator-pro/pixb0deeff19/mac"
+        },
+        {
+          "title": "Apply color adjustment presets in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-ca/guide/pixelmator-pro/pix20726fa4e/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/en/cube-luts/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/en/cube-luts/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/en/cube-luts/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/en/cube-luts/",
+      "assets": [
+        "skills/image/pixelmator-pro/en/cube-luts/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "color"
+    },
+    {
+      "id": "pixelmator-pro/en/denoise-deband",
+      "slug": "denoise-deband",
+      "name": "pixelmator-pro-denoise-deband",
+      "title": "Denoise and Deband split comparisons",
+      "description": "Treat random speckle and stepped gradients with separate correction tools.",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Denoise",
+        "Deband",
+        "Color Depth"
+      ],
+      "sources": [
+        {
+          "title": "Remove color banding in an image in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-ca/guide/pixelmator-pro/pix8742a8b3c/mac"
+        },
+        {
+          "title": "Automatically reduce image noise in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-au/guide/pixelmator-pro/pixb11dfe403/mac"
+        },
+        {
+          "title": "Change the color depth of an image in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/pixa0ae0513d/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/en/denoise-deband/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/en/denoise-deband/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/en/denoise-deband/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/en/denoise-deband/",
+      "assets": [
+        "skills/image/pixelmator-pro/en/denoise-deband/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "imaging"
+    },
+    {
+      "id": "pixelmator-pro/en/detail-smudge",
+      "slug": "detail-smudge",
+      "name": "pixelmator-pro-detail-smudge",
+      "title": "Local sharpening, softening and Smudge",
+      "description": "Change local edge contrast or drag neighboring pixels along a stroke.",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Sharpen",
+        "Soften",
+        "Smudge"
+      ],
+      "sources": [
+        {
+          "title": "Sharpen and soften areas of an image in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-ca/guide/pixelmator-pro/pix55d4027d6/mac"
+        },
+        {
+          "title": "Smudge an image in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-gb/guide/pixelmator-pro/pix42f1fe0a7/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/en/detail-smudge/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/en/detail-smudge/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/en/detail-smudge/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/en/detail-smudge/",
+      "assets": [
+        "skills/image/pixelmator-pro/en/detail-smudge/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "retouch"
+    },
+    {
+      "id": "pixelmator-pro/en/effects-stack",
+      "slug": "effects-stack",
+      "name": "pixelmator-pro-effects-stack",
+      "title": "Effects order, masks and reusable presets",
+      "description": "Reorder live filters and isolate one effect behind a dedicated layer mask.",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Effects layer",
+        "mask",
+        "preset"
+      ],
+      "sources": [
+        {
+          "title": "Add and manage effects in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-gb/guide/pixelmator-pro/pix6zmny4xl5/mac"
+        },
+        {
+          "title": "Use effects presets in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-ca/guide/pixelmator-pro/pixbd56cea3f/mac"
+        },
+        {
+          "title": "Color adjustments and effects layers",
+          "url": "https://support.pixelmator.com/pixelmator-pro-user-guide/work-with-layers/color-adjustments-and-effects-layers"
+        },
+        {
+          "title": "Add and edit bitmap masks in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-gb/guide/pixelmator-pro/pix9feaf6a04/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/en/effects-stack/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/en/effects-stack/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/en/effects-stack/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/en/effects-stack/",
+      "assets": [
+        "skills/image/pixelmator-pro/en/effects-stack/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "effects"
+    },
+    {
+      "id": "pixelmator-pro/en/enhance-match",
+      "slug": "enhance-match",
+      "name": "pixelmator-pro-enhance-match",
+      "title": "Auto Enhance and Match Colors",
+      "description": "Generate editable corrections from the current image or a separate reference palette.",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Auto Enhance",
+        "ML Enhance",
+        "ML Match Colors"
+      ],
+      "sources": [
+        {
+          "title": "Automatically enhance image color in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-gb/guide/pixelmator-pro/pix72e5d7b09/mac"
+        },
+        {
+          "title": "Automatically match image colors in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-ca/guide/pixelmator-pro/pixe0f950ccd/mac"
+        },
+        {
+          "title": "Keyboard shortcuts and gestures in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/pix71a3304c4/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/en/enhance-match/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/en/enhance-match/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/en/enhance-match/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/en/enhance-match/",
+      "assets": [
+        "skills/image/pixelmator-pro/en/enhance-match/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "color"
+    },
+    {
+      "id": "pixelmator-pro/en/fill-light-leak",
+      "slug": "fill-light-leak",
+      "name": "pixelmator-pro-fill-light-leak",
+      "title": "Fill effects, stroke styles and Light Leak",
+      "description": "Position imported textures and light streaks while keeping outlines separately editable.",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Fill",
+        "Stroke",
+        "Light Leak"
+      ],
+      "sources": [
+        {
+          "title": "Fill effects in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/pix5g3w5gx46/mac"
+        },
+        {
+          "title": "Stylize effects in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-gb/guide/pixelmator-pro/pix3jz9xnzvj/mac"
+        },
+        {
+          "title": "Add an outline around a layer in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-za/guide/pixelmator-pro/pixbc50c6bb2/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/en/fill-light-leak/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/en/fill-light-leak/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/en/fill-light-leak/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/en/fill-light-leak/",
+      "assets": [
+        "skills/image/pixelmator-pro/en/fill-light-leak/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "effects"
+    },
+    {
+      "id": "pixelmator-pro/en/font-features",
+      "slug": "font-features",
+      "name": "pixelmator-pro-font-features",
+      "title": "OpenType features, font variants and replacement",
+      "description": "Inspect available glyph variants, variable faces and color glyphs before replacing a font across a document.",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "OpenType",
+        "variable fonts",
+        "SVG fonts",
+        "ligatures"
+      ],
+      "sources": [
+        {
+          "title": "Modify fonts in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-au/guide/pixelmator-pro/pix53569f10f/mac"
+        },
+        {
+          "title": "Format text characters in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-za/guide/pixelmator-pro/pix2919203b3/mac"
+        },
+        {
+          "title": "Format characters",
+          "url": "https://support.pixelmator.com/pixelmator-pro-user-guide/use-the-type-tool/format-characters"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/en/font-features/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/en/font-features/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/en/font-features/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/en/font-features/",
+      "assets": [
+        "skills/image/pixelmator-pro/en/font-features/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "vectors"
+    },
+    {
+      "id": "pixelmator-pro/en/free-magnetic",
+      "slug": "free-magnetic",
+      "name": "pixelmator-pro-free-magnetic",
+      "title": "Free, Polygonal and Magnetic Selection",
+      "description": "Place anchors, lock detected edge segments and combine outlines with modifiers.",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Free Selection",
+        "Magnetic Selection",
+        "Intersect"
+      ],
+      "sources": [
+        {
+          "title": "Select areas by drawing in the canvas in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/pix5b65e22a7/mac"
+        },
+        {
+          "title": "Modify selections in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/pix6e781ba66/mac"
+        },
+        {
+          "title": "Keyboard shortcuts and gestures in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/pix71a3304c4/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/en/free-magnetic/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/en/free-magnetic/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/en/free-magnetic/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/en/free-magnetic/",
+      "assets": [
+        "skills/image/pixelmator-pro/en/free-magnetic/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "selections"
+    },
+    {
+      "id": "pixelmator-pro/en/hdr-depth",
+      "slug": "hdr-depth",
+      "name": "pixelmator-pro-hdr-depth",
+      "title": "16-bit color, HDR loading and EDR preview",
+      "description": "Separate channel precision from highlight headroom and choose an HDR delivery format.",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "HDR",
+        "EDR",
+        "16-bit",
+        "HEIC"
+      ],
+      "sources": [
+        {
+          "title": "Change the color depth of an image in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/pixa0ae0513d/mac"
+        },
+        {
+          "title": "Export photos, videos, and documents in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/pixa7f02d291/mac"
+        },
+        {
+          "title": "Working with HDR content in Pixelmator Pro",
+          "url": "https://support.pixelmator.com/faq-pixelmator-pro/advanced-workflows/working-with-hdr-content-in-pixelmator-pro"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/en/hdr-depth/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/en/hdr-depth/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/en/hdr-depth/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/en/hdr-depth/",
+      "assets": [
+        "skills/image/pixelmator-pro/en/hdr-depth/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "imaging"
+    },
+    {
+      "id": "pixelmator-pro/en/layered-export",
+      "slug": "layered-export",
+      "name": "pixelmator-pro-layered-export",
+      "title": "PSD, SVG and PDF export fidelity",
+      "description": "Choose between editable layers, vector geometry and a flattened appearance with appropriate profile handling.",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "PSD",
+        "SVG",
+        "PDF",
+        "Color Profile"
+      ],
+      "sources": [
+        {
+          "title": "Export photos, videos, and documents in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/pixa7f02d291/mac"
+        },
+        {
+          "title": "Change the color profile of an image in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-ca/guide/pixelmator-pro/pixb20fc44a5/mac"
+        },
+        {
+          "title": "Export and share images",
+          "url": "https://support.pixelmator.com/pixelmator-pro-user-guide/export-and-share-images"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/en/layered-export/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/en/layered-export/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/en/layered-export/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/en/layered-export/",
+      "assets": [
+        "skills/image/pixelmator-pro/en/layered-export/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "export"
+    },
+    {
+      "id": "pixelmator-pro/en/levels-curves",
+      "slug": "levels-curves",
+      "name": "pixelmator-pro-levels-curves",
+      "title": "Levels endpoints and Curves control points",
+      "description": "Remap shadows, quarter-tones and highlights while controlling channel contrast.",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Levels",
+        "Curves",
+        "Luminance"
+      ],
+      "sources": [
+        {
+          "title": "Adjust tonal levels in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-gb/guide/pixelmator-pro/pixd88337f00/mac"
+        },
+        {
+          "title": "Adjust tonal curves in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-za/guide/pixelmator-pro/pix0accab39b/mac"
+        },
+        {
+          "title": "Keyboard shortcuts and gestures in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/pix71a3304c4/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/en/levels-curves/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/en/levels-curves/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/en/levels-curves/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/en/levels-curves/",
+      "assets": [
+        "skills/image/pixelmator-pro/en/levels-curves/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "color"
+    },
+    {
+      "id": "pixelmator-pro/en/load-transform-selection",
+      "slug": "load-transform-selection",
+      "name": "pixelmator-pro-load-transform-selection",
+      "title": "Load, invert and convert selections to shapes",
+      "description": "Reuse layer transparency or grayscale as a selection and reshape the outline independently.",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Load Selection",
+        "Invert Selection",
+        "Convert to Shape"
+      ],
+      "sources": [
+        {
+          "title": "Make intelligent selections in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-gb/guide/pixelmator-pro/pixefcaa405e/mac"
+        },
+        {
+          "title": "Modify selections in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/pix6e781ba66/mac"
+        },
+        {
+          "title": "Keyboard shortcuts and gestures in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/pix71a3304c4/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/en/load-transform-selection/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/en/load-transform-selection/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/en/load-transform-selection/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/en/load-transform-selection/",
+      "assets": [
+        "skills/image/pixelmator-pro/en/load-transform-selection/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "selections"
+    },
+    {
+      "id": "pixelmator-pro/en/motion-project",
+      "slug": "motion-project",
+      "name": "pixelmator-pro-motion-project",
+      "title": "Motion projects and rendered video export",
+      "description": "Send editable layers to Motion or render a timed composition at the intended frame rate.",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Motion Project",
+        "motn",
+        "frame rate",
+        "MP4"
+      ],
+      "sources": [
+        {
+          "title": "Export photos, videos, and documents in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/pixa7f02d291/mac"
+        },
+        {
+          "title": "Work with video layers in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-gb/guide/pixelmator-pro/pix7fee5c66d/mac"
+        },
+        {
+          "title": "Export and share images",
+          "url": "https://support.pixelmator.com/pixelmator-pro-user-guide/export-and-share-images"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/en/motion-project/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/en/motion-project/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/en/motion-project/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/en/motion-project/",
+      "assets": [
+        "skills/image/pixelmator-pro/en/motion-project/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "export"
+    },
+    {
+      "id": "pixelmator-pro/en/path-type",
+      "slug": "path-type",
+      "name": "pixelmator-pro-path-type",
+      "title": "Path Type, Freeform Type and Circular Type",
+      "description": "Flow live text along a drawn baseline or an existing shape and move the start point.",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Path Type",
+        "Circular Type",
+        "Freeform Type"
+      ],
+      "sources": [
+        {
+          "title": "Add text on a path in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/pixbf412d0c7/mac"
+        },
+        {
+          "title": "Keyboard shortcuts and gestures in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/pix71a3304c4/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/en/path-type/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/en/path-type/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/en/path-type/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/en/path-type/",
+      "assets": [
+        "skills/image/pixelmator-pro/en/path-type/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "vectors"
+    },
+    {
+      "id": "pixelmator-pro/en/pen-handles",
+      "slug": "pen-handles",
+      "name": "pixelmator-pro-pen-handles",
+      "title": "Pen and Freeform Pen Bézier handles",
+      "description": "Place sharp or smooth anchors, split tangents and finish an open or closed path.",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Pen",
+        "Freeform Pen",
+        "Bézier"
+      ],
+      "sources": [
+        {
+          "title": "Draw shapes with the Pen tool in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/pix772c60322/mac"
+        },
+        {
+          "title": "Draw shapes with the Freeform Pen tool in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-ie/guide/pixelmator-pro/pix6d86d460f/mac"
+        },
+        {
+          "title": "Edit vector paths in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-ca/guide/pixelmator-pro/pix96f612bcc/mac"
+        },
+        {
+          "title": "Keyboard shortcuts and gestures in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/pix71a3304c4/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/en/pen-handles/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/en/pen-handles/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/en/pen-handles/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/en/pen-handles/",
+      "assets": [
+        "skills/image/pixelmator-pro/en/pen-handles/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "vectors"
+    },
+    {
+      "id": "pixelmator-pro/en/perspective-transform",
+      "slug": "perspective-transform",
+      "name": "pixelmator-pro-perspective-transform",
+      "title": "Skew, Distort and Perspective Transform",
+      "description": "Move individual corners or adjust converging edges with a live four-point effect.",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Transform",
+        "Skew",
+        "Perspective Transform"
+      ],
+      "sources": [
+        {
+          "title": "Transform a layer in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/pix57476609d/mac"
+        },
+        {
+          "title": "Other effects in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-ca/guide/pixelmator-pro/pix5p2wyz83g/mac"
+        },
+        {
+          "title": "Keyboard shortcuts and gestures in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/pix71a3304c4/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/en/perspective-transform/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/en/perspective-transform/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/en/perspective-transform/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/en/perspective-transform/",
+      "assets": [
+        "skills/image/pixelmator-pro/en/perspective-transform/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "effects"
+    },
+    {
+      "id": "pixelmator-pro/en/photos-extension",
+      "slug": "photos-extension",
+      "name": "pixelmator-pro-photos-extension",
+      "title": "Photos extension and editable round trips",
+      "description": "Send changes back to the Photos library with a sidecar or a flattened result.",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Photos",
+        "extension",
+        "sidecar",
+        "Preserve Edits"
+      ],
+      "sources": [
+        {
+          "title": "Use the Pixelmator Pro Photos extension on Mac",
+          "url": "https://support.apple.com/en-gb/guide/pixelmator-pro/pix548951c80/mac"
+        },
+        {
+          "title": "Edit from the Photos app in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-ca/guide/pixelmator-pro/pixf6ab30a2f/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/en/photos-extension/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/en/photos-extension/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/en/photos-extension/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/en/photos-extension/",
+      "assets": [
+        "skills/image/pixelmator-pro/en/photos-extension/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "export"
+    },
+    {
+      "id": "pixelmator-pro/en/profiles-proofing",
+      "slug": "profiles-proofing",
+      "name": "pixelmator-pro-profiles-proofing",
+      "title": "Assign, match and soft-proof color profiles",
+      "description": "Preview a printer profile, preserve appearance when converting to sRGB and distinguish CMYK output from RGB editing.",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Color Profile",
+        "Soft Proof",
+        "Display P3",
+        "CMYK"
+      ],
+      "sources": [
+        {
+          "title": "About color management in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-hk/guide/pixelmator-pro/pix91010c515/mac"
+        },
+        {
+          "title": "Change the color profile of an image in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-ca/guide/pixelmator-pro/pixb20fc44a5/mac"
+        },
+        {
+          "title": "Export photos, videos, and documents in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/pixa7f02d291/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/en/profiles-proofing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/en/profiles-proofing/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/en/profiles-proofing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/en/profiles-proofing/",
+      "assets": [
+        "skills/image/pixelmator-pro/en/profiles-proofing/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "imaging"
+    },
+    {
+      "id": "pixelmator-pro/en/quick-color-range",
+      "slug": "quick-color-range",
+      "name": "pixelmator-pro-quick-color-range",
+      "title": "Quick Selection, contiguous color and Select Color Range",
+      "description": "Select by object edge, connected color or a sampled hue across separate regions.",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Quick Selection",
+        "Color Selection",
+        "Range"
+      ],
+      "sources": [
+        {
+          "title": "Make intelligent selections in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-gb/guide/pixelmator-pro/pixefcaa405e/mac"
+        },
+        {
+          "title": "Keyboard shortcuts and gestures in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/pix71a3304c4/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/en/quick-color-range/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/en/quick-color-range/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/en/quick-color-range/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/en/quick-color-range/",
+      "assets": [
+        "skills/image/pixelmator-pro/en/quick-color-range/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "selections"
+    },
+    {
+      "id": "pixelmator-pro/en/raw-layers",
+      "slug": "raw-layers",
+      "name": "pixelmator-pro-raw-layers",
+      "title": "RAW layers, reprocessing and original export",
+      "description": "Retain sensor data while correcting tone or recovering from pixel edits.",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "RAW",
+        "Reprocess RAW",
+        "16-bit"
+      ],
+      "sources": [
+        {
+          "title": "Work with RAW files in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-gb/guide/pixelmator-pro/pix260d78823/mac"
+        },
+        {
+          "title": "About color management in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-hk/guide/pixelmator-pro/pix91010c515/mac"
+        },
+        {
+          "title": "Keyboard shortcuts and gestures in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/pix71a3304c4/mac"
+        },
+        {
+          "title": "Export photos, videos, and documents in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/pixa7f02d291/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/en/raw-layers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/en/raw-layers/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/en/raw-layers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/en/raw-layers/",
+      "assets": [
+        "skills/image/pixelmator-pro/en/raw-layers/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "imaging"
+    },
+    {
+      "id": "pixelmator-pro/en/refine-selection",
+      "slug": "refine-selection",
+      "name": "pixelmator-pro-refine-selection",
+      "title": "Select and Mask for soft edges, hair and fur",
+      "description": "Separate contour rounding, feathering and expansion from edge-aware refinement.",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Select and Mask",
+        "Smart Refine",
+        "Softness"
+      ],
+      "sources": [
+        {
+          "title": "Modify selections in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/pix6e781ba66/mac"
+        },
+        {
+          "title": "Convert a selection to a mask in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-au/guide/pixelmator-pro/d75p183x6p5k/mac"
+        },
+        {
+          "title": "Add and edit bitmap masks in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-gb/guide/pixelmator-pro/pix9feaf6a04/mac"
+        },
+        {
+          "title": "Decontaminate image colors in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/pixb5695f282/5.0/mac/27"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/en/refine-selection/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/en/refine-selection/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/en/refine-selection/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/en/refine-selection/",
+      "assets": [
+        "skills/image/pixelmator-pro/en/refine-selection/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "selections"
+    },
+    {
+      "id": "pixelmator-pro/en/repair-layer",
+      "slug": "repair-layer",
+      "name": "pixelmator-pro-repair-layer",
+      "title": "Repair spots and objects on a separate layer",
+      "description": "Sample visible detail into editable repair patches without painting on the source.",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Repair",
+        "Sample all layers",
+        "object removal"
+      ],
+      "sources": [
+        {
+          "title": "Repair and clone areas in an image in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-gb/guide/pixelmator-pro/pixc5f9d789e/mac"
+        },
+        {
+          "title": "Keyboard shortcuts and gestures in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/pix71a3304c4/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/en/repair-layer/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/en/repair-layer/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/en/repair-layer/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/en/repair-layer/",
+      "assets": [
+        "skills/image/pixelmator-pro/en/repair-layer/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "retouch"
+    },
+    {
+      "id": "pixelmator-pro/en/replace-remove-color",
+      "slug": "replace-remove-color",
+      "name": "pixelmator-pro-replace-remove-color",
+      "title": "Replace Color and Remove Color on images or video",
+      "description": "Control hue substitution or transparency with color range, luminance and intensity.",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Replace Color",
+        "Remove Color",
+        "keying"
+      ],
+      "sources": [
+        {
+          "title": "Remove and replace colors from an image or video in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-gb/guide/pixelmator-pro/pixc649f3ead/mac"
+        },
+        {
+          "title": "Apply a color adjustment in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-au/guide/pixelmator-pro/hd2gpemy5qre/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/en/replace-remove-color/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/en/replace-remove-color/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/en/replace-remove-color/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/en/replace-remove-color/",
+      "assets": [
+        "skills/image/pixelmator-pro/en/replace-remove-color/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "color"
+    },
+    {
+      "id": "pixelmator-pro/en/reshape-brushes",
+      "slug": "reshape-brushes",
+      "name": "pixelmator-pro-reshape-brushes",
+      "title": "Reshape brushes for local liquify edits",
+      "description": "Push, inflate, contract or twist pixels with local brush controls.",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Reshape",
+        "Distort",
+        "Bump",
+        "Pinch",
+        "Twirl"
+      ],
+      "sources": [
+        {
+          "title": "Reshape areas of an image in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-gb/guide/pixelmator-pro/pixab55580d5/mac"
+        },
+        {
+          "title": "Warp a layer in Pixelmator Pro for Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/md49514rvgv2/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/en/reshape-brushes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/en/reshape-brushes/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/en/reshape-brushes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/en/reshape-brushes/",
+      "assets": [
+        "skills/image/pixelmator-pro/en/reshape-brushes/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "retouch"
+    },
+    {
+      "id": "pixelmator-pro/en/sharpen-frequency",
+      "slug": "sharpen-frequency",
+      "name": "pixelmator-pro-sharpen-frequency",
+      "title": "Sharpen, luminance and frequency separation",
+      "description": "Set the width and strength of edge contrast or separate fine texture from broad tone.",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Sharpen",
+        "Unsharp Mask",
+        "High Pass",
+        "Frequency Separation"
+      ],
+      "sources": [
+        {
+          "title": "Sharpen effects in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-ca/guide/pixelmator-pro/pix6g0vn51xp/mac"
+        },
+        {
+          "title": "Other effects in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-ca/guide/pixelmator-pro/pix5p2wyz83g/mac"
+        },
+        {
+          "title": "Sharpen an image in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-gb/guide/pixelmator-pro/pix5b2ce3c61/mac"
+        },
+        {
+          "title": "Adjust exposure, brightness, and contrast in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-ca/guide/pixelmator-pro/pix1033797c9/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/en/sharpen-frequency/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/en/sharpen-frequency/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/en/sharpen-frequency/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/en/sharpen-frequency/",
+      "assets": [
+        "skills/image/pixelmator-pro/en/sharpen-frequency/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "effects"
+    },
+    {
+      "id": "pixelmator-pro/en/shortcuts-batch",
+      "slug": "shortcuts-batch",
+      "name": "pixelmator-pro-shortcuts-batch",
+      "title": "Shortcuts batches and HDR conversions",
+      "description": "Chain Pixelmator Pro actions, carry HDR data through a PXD intermediate and save separate outputs.",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Shortcuts",
+        "Convert Image",
+        "HDR",
+        "batch"
+      ],
+      "sources": [
+        {
+          "title": "Automate tasks in Pixelmator Pro",
+          "url": "https://support.pixelmator.com/pixelmator-pro-user-guide/pixelmator-pro-basics/automate-tasks-in-pixelmator-pro"
+        },
+        {
+          "title": "Working with HDR images using Shortcuts",
+          "url": "https://support.pixelmator.com/faq-pixelmator-pro/advanced-workflows/working-with-hdr-images-using-shortcuts"
+        },
+        {
+          "title": "Working with HDR content in Pixelmator Pro",
+          "url": "https://support.pixelmator.com/faq-pixelmator-pro/advanced-workflows/working-with-hdr-content-in-pixelmator-pro"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/en/shortcuts-batch/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/en/shortcuts-batch/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/en/shortcuts-batch/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/en/shortcuts-batch/",
+      "assets": [
+        "skills/image/pixelmator-pro/en/shortcuts-batch/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "export"
+    },
+    {
+      "id": "pixelmator-pro/en/smart-shapes",
+      "slug": "smart-shapes",
+      "name": "pixelmator-pro-smart-shapes",
+      "title": "Smart shape handles and Make Editable",
+      "description": "Change parametric geometry before switching to anchor-level editing and path division.",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Smart shapes",
+        "Make Editable",
+        "Divide Path"
+      ],
+      "sources": [
+        {
+          "title": "Draw vector shapes and graphics in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/pixe136a0db0/mac"
+        },
+        {
+          "title": "Edit vector paths in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-ca/guide/pixelmator-pro/pix96f612bcc/mac"
+        },
+        {
+          "title": "Keyboard shortcuts and gestures in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/pix71a3304c4/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/en/smart-shapes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/en/smart-shapes/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/en/smart-shapes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/en/smart-shapes/",
+      "assets": [
+        "skills/image/pixelmator-pro/en/smart-shapes/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "vectors"
+    },
+    {
+      "id": "pixelmator-pro/en/style-presets",
+      "slug": "style-presets",
+      "name": "pixelmator-pro-style-presets",
+      "title": "Stack fills, strokes and shadows as a style preset",
+      "description": "Build reusable layer styles with independent paint, outline and shadow controls.",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Style",
+        "Stroke",
+        "Inner Shadow",
+        "presets"
+      ],
+      "sources": [
+        {
+          "title": "Apply styles to layers in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-sg/guide/pixelmator-pro/pix1a597f9fb/mac"
+        },
+        {
+          "title": "Add an outline around a layer in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-za/guide/pixelmator-pro/pixbc50c6bb2/mac"
+        },
+        {
+          "title": "Add an inner shadow to a layer in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-ca/guide/pixelmator-pro/pixe33eaab68/mac"
+        },
+        {
+          "title": "Add a drop shadow to a layer in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-ie/guide/pixelmator-pro/pix5a414d7b8/mac"
+        },
+        {
+          "title": "Use layer style presets in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-gb/guide/pixelmator-pro/pix0e9718d51/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/en/style-presets/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/en/style-presets/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/en/style-presets/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/en/style-presets/",
+      "assets": [
+        "skills/image/pixelmator-pro/en/style-presets/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "layers"
+    },
+    {
+      "id": "pixelmator-pro/en/subject-background",
+      "slug": "subject-background",
+      "name": "pixelmator-pro-subject-background",
+      "title": "Select Subject, Remove Background and Hide Background",
+      "description": "Choose between a selection, erased pixels and an editable mask.",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Select Subject",
+        "Remove Background",
+        "mask"
+      ],
+      "sources": [
+        {
+          "title": "Make intelligent selections in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-gb/guide/pixelmator-pro/pixefcaa405e/mac"
+        },
+        {
+          "title": "Remove or hide an image background in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-ca/guide/pixelmator-pro/pix9c48d501c/mac"
+        },
+        {
+          "title": "Add and edit bitmap masks in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-gb/guide/pixelmator-pro/pix9feaf6a04/mac"
+        },
+        {
+          "title": "Keyboard shortcuts and gestures in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/pix71a3304c4/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/en/subject-background/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/en/subject-background/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/en/subject-background/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/en/subject-background/",
+      "assets": [
+        "skills/image/pixelmator-pro/en/subject-background/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "selections"
+    },
+    {
+      "id": "pixelmator-pro/en/super-resolution",
+      "slug": "super-resolution",
+      "name": "pixelmator-pro-super-resolution",
+      "title": "Super Resolution and exact pixel sizing",
+      "description": "Choose automatic enlargement or set target dimensions and a resampling method.",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "ML Super Resolution",
+        "Image Size",
+        "Lanczos"
+      ],
+      "sources": [
+        {
+          "title": "Automatically increase image resolution in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-au/guide/pixelmator-pro/pix1d6f0eac3/mac"
+        },
+        {
+          "title": "Resize an image in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-ca/guide/pixelmator-pro/pix1db05dd71/mac"
+        },
+        {
+          "title": "Keyboard shortcuts and gestures in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/pix71a3304c4/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/en/super-resolution/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/en/super-resolution/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/en/super-resolution/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/en/super-resolution/",
+      "assets": [
+        "skills/image/pixelmator-pro/en/super-resolution/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "imaging"
+    },
+    {
+      "id": "pixelmator-pro/en/template-placeholders",
+      "slug": "template-placeholders",
+      "name": "pixelmator-pro-template-placeholders",
+      "title": "Template placeholders and alternative elements",
+      "description": "Replace source images while retaining their treatments and define swappable layer groups.",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Templates",
+        "placeholder",
+        "mockup"
+      ],
+      "sources": [
+        {
+          "title": "Create from templates and mockups in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-gb/guide/pixelmator-pro/pix2f1795569/mac"
+        },
+        {
+          "title": "Replace an image layer in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-gb/guide/pixelmator-pro/pixbc0a53897/mac"
+        },
+        {
+          "title": "Keyboard shortcuts and gestures in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/pix71a3304c4/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/en/template-placeholders/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/en/template-placeholders/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/en/template-placeholders/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/en/template-placeholders/",
+      "assets": [
+        "skills/image/pixelmator-pro/en/template-placeholders/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "layers"
+    },
+    {
+      "id": "pixelmator-pro/en/text-outlines",
+      "slug": "text-outlines",
+      "name": "pixelmator-pro-text-outlines",
+      "title": "Hollow text, vector outlines and pixel conversion",
+      "description": "Choose the text representation that preserves typing, exposes anchors or allows pixel retouching.",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Outline",
+        "Convert to Shape",
+        "Convert to Pixels"
+      ],
+      "sources": [
+        {
+          "title": "Convert text into a shape or pixel layer in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-au/guide/pixelmator-pro/pix813373f6a/mac"
+        },
+        {
+          "title": "Edit vector paths in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-ca/guide/pixelmator-pro/pix96f612bcc/mac"
+        },
+        {
+          "title": "Convert text into an outline",
+          "url": "https://support.pixelmator.com/pixelmator-pro-user-guide/use-the-type-tool/convert-text-into-an-outline"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/en/text-outlines/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/en/text-outlines/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/en/text-outlines/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/en/text-outlines/",
+      "assets": [
+        "skills/image/pixelmator-pro/en/text-outlines/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "vectors"
+    },
+    {
+      "id": "pixelmator-pro/en/tile-halftone",
+      "slug": "tile-halftone",
+      "name": "pixelmator-pro-tile-halftone",
+      "title": "Tile symmetry and halftone screens",
+      "description": "Control repeat geometry, screen angle and dot definition at the output size.",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Tile",
+        "Kaleidoscope",
+        "Halftone",
+        "CMYK"
+      ],
+      "sources": [
+        {
+          "title": "Tile effects in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-au/guide/pixelmator-pro/pixwz35vkyne/mac"
+        },
+        {
+          "title": "Halftone effects in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/pix694yex43e/5.0/mac/27"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/en/tile-halftone/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/en/tile-halftone/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/en/tile-halftone/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/en/tile-halftone/",
+      "assets": [
+        "skills/image/pixelmator-pro/en/tile-halftone/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "effects"
+    },
+    {
+      "id": "pixelmator-pro/en/tone-saturation",
+      "slug": "tone-saturation",
+      "name": "pixelmator-pro-tone-saturation",
+      "title": "Tonal brushes, saturation and manual red-eye correction",
+      "description": "Restrict lightening, darkening and color strokes by tonal range while preserving highlights.",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Lighten",
+        "Darken",
+        "Desaturate",
+        "red eye"
+      ],
+      "sources": [
+        {
+          "title": "Lighten or darken areas of an image in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-ie/guide/pixelmator-pro/pix0cc72b2fc/mac"
+        },
+        {
+          "title": "Adjust color saturation in areas of an image in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/pix818ea49a1/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/en/tone-saturation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/en/tone-saturation/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/en/tone-saturation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/en/tone-saturation/",
+      "assets": [
+        "skills/image/pixelmator-pro/en/tone-saturation/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "retouch"
+    },
+    {
+      "id": "pixelmator-pro/en/type-spacing",
+      "slug": "type-spacing",
+      "name": "pixelmator-pro-type-spacing",
+      "title": "Tracking, kerning, leading and paragraph spacing",
+      "description": "Manage text overflow, character spacing and vertical rhythm in free and bounded text boxes.",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Character Spacing",
+        "kerning",
+        "Line Height"
+      ],
+      "sources": [
+        {
+          "title": "Add basic text in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-gb/guide/pixelmator-pro/pix41ee61ea3/mac"
+        },
+        {
+          "title": "Format text characters in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-za/guide/pixelmator-pro/pix2919203b3/mac"
+        },
+        {
+          "title": "Align and space text in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-nz/guide/pixelmator-pro/pixdb383380b/mac"
+        },
+        {
+          "title": "Format characters",
+          "url": "https://support.pixelmator.com/pixelmator-pro-user-guide/use-the-type-tool/format-characters"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/en/type-spacing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/en/type-spacing/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/en/type-spacing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/en/type-spacing/",
+      "assets": [
+        "skills/image/pixelmator-pro/en/type-spacing/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "vectors"
+    },
+    {
+      "id": "pixelmator-pro/en/vector-masks",
+      "slug": "vector-masks",
+      "name": "pixelmator-pro-vector-masks",
+      "title": "Vector mask paths and gradient transparency",
+      "description": "Keep the outline scalable while changing the visible area, gradient angle and edge softness.",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Vector Mask",
+        "Gradient Mask",
+        "Feather"
+      ],
+      "sources": [
+        {
+          "title": "Add and edit vector masks in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/pix0dfc363fb/mac"
+        },
+        {
+          "title": "Add and edit bitmap masks in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-gb/guide/pixelmator-pro/pix9feaf6a04/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/en/vector-masks/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/en/vector-masks/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/en/vector-masks/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/en/vector-masks/",
+      "assets": [
+        "skills/image/pixelmator-pro/en/vector-masks/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "layers"
+    },
+    {
+      "id": "pixelmator-pro/en/video-layers",
+      "slug": "video-layers",
+      "name": "pixelmator-pro-video-layers",
+      "title": "Video layer trimming, timing and playback",
+      "description": "Scrub and trim clips, offset multiple layers and preview masks and grades in motion.",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Video layers",
+        "poster frame",
+        "playback"
+      ],
+      "sources": [
+        {
+          "title": "Work with video layers in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-gb/guide/pixelmator-pro/pix7fee5c66d/mac"
+        },
+        {
+          "title": "Keyboard shortcuts and gestures in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/pix71a3304c4/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/en/video-layers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/en/video-layers/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/en/video-layers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/en/video-layers/",
+      "assets": [
+        "skills/image/pixelmator-pro/en/video-layers/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "layers"
+    },
+    {
+      "id": "pixelmator-pro/en/vignette-grain",
+      "slug": "vignette-grain",
+      "name": "pixelmator-pro-vignette-grain",
+      "title": "Vignette, Fade and Grain controls",
+      "description": "Shape edge falloff, compress tonal endpoints and tune grain size independently of visibility.",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Vignette",
+        "Fade",
+        "Grain"
+      ],
+      "sources": [
+        {
+          "title": "Add stylized finishing effects in Pixelmator Pro for Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/pixb8f3ebca/mac"
+        },
+        {
+          "title": "Apply a color adjustment in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-au/guide/pixelmator-pro/hd2gpemy5qre/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/en/vignette-grain/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/en/vignette-grain/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/en/vignette-grain/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/en/vignette-grain/",
+      "assets": [
+        "skills/image/pixelmator-pro/en/vignette-grain/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "retouch"
+    },
+    {
+      "id": "pixelmator-pro/en/warp-grid",
+      "slug": "warp-grid",
+      "name": "pixelmator-pro-warp-grid",
+      "title": "Warp groups, splits and distortion maps",
+      "description": "Bend a layer with a custom grid or displace its pixels from a grayscale source.",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Warp",
+        "Distortion",
+        "Displacement Map"
+      ],
+      "sources": [
+        {
+          "title": "Warp a layer in Pixelmator Pro for Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/md49514rvgv2/mac"
+        },
+        {
+          "title": "Distortion effects in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/pixrw43z36ln/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/en/warp-grid/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/en/warp-grid/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/en/warp-grid/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/en/warp-grid/",
+      "assets": [
+        "skills/image/pixelmator-pro/en/warp-grid/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "effects"
+    },
+    {
+      "id": "pixelmator-pro/en/web-compression",
+      "slug": "web-compression",
+      "name": "pixelmator-pro-web-compression",
+      "title": "Export for Web and compression preview",
+      "description": "Compare WebP, JPEG and PNG compression, manage sRGB conversion and locate AVIF and HEIC.",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Export for Web",
+        "WebP",
+        "PNG",
+        "AVIF",
+        "HEIC"
+      ],
+      "sources": [
+        {
+          "title": "Export a document for the web in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/pixdae75632d/mac"
+        },
+        {
+          "title": "Export photos, videos, and documents in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/pixa7f02d291/mac"
+        },
+        {
+          "title": "Export an image or video for the web",
+          "url": "https://support.pixelmator.com/pixelmator-pro-user-guide/export-and-share-images/export-an-image-or-video-for-the-web"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/en/web-compression/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/en/web-compression/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/en/web-compression/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/en/web-compression/",
+      "assets": [
+        "skills/image/pixelmator-pro/en/web-compression/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "export"
+    },
+    {
+      "id": "pixelmator-pro/en/web-slices",
+      "slug": "web-slices",
+      "name": "pixelmator-pro-web-slices",
+      "title": "Layer slices and 1×, 2× and 3× assets",
+      "description": "Combine canvas regions and layer slices with independent formats, suffixes and scales.",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Slice",
+        "Export for Web",
+        "scale factor"
+      ],
+      "sources": [
+        {
+          "title": "Divide documents into slices for web export in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-gb/guide/pixelmator-pro/pix11e423acc/mac"
+        },
+        {
+          "title": "Export a document for the web in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/pixdae75632d/mac"
+        },
+        {
+          "title": "Keyboard shortcuts and gestures in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/guide/pixelmator-pro/pix71a3304c4/mac"
+        },
+        {
+          "title": "Export an image or video for the web",
+          "url": "https://support.pixelmator.com/pixelmator-pro-user-guide/export-and-share-images/export-an-image-or-video-for-the-web"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/en/web-slices/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/en/web-slices/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/en/web-slices/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/en/web-slices/",
+      "assets": [
+        "skills/image/pixelmator-pro/en/web-slices/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "export"
+    },
+    {
+      "id": "pixelmator-pro/en/white-balance-tone",
+      "slug": "white-balance-tone",
+      "name": "pixelmator-pro-white-balance-tone",
+      "title": "White balance, exposure and selective clarity",
+      "description": "Neutralize casts, recover tonal detail and control texture by brightness range.",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "en",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "White Balance",
+        "Basic",
+        "Selective Clarity"
+      ],
+      "sources": [
+        {
+          "title": "Adjust white balance in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-gb/guide/pixelmator-pro/pixc1256c396/mac"
+        },
+        {
+          "title": "Adjust exposure, brightness, and contrast in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-ca/guide/pixelmator-pro/pix1033797c9/mac"
+        },
+        {
+          "title": "Selectively adjust the clarity and texture of an image in Pixelmator Pro on Mac",
+          "url": "https://support.apple.com/en-ca/guide/pixelmator-pro/pixba90f8dc5/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/en/white-balance-tone/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/en/white-balance-tone/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/en/white-balance-tone/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/en/white-balance-tone/",
+      "assets": [
+        "skills/image/pixelmator-pro/en/white-balance-tone/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "color"
+    },
+    {
+      "id": "pixelmator-pro/zh-CN/adjustment-layers",
+      "slug": "adjustment-layers",
+      "name": "pixelmator-pro-adjustment-layers",
+      "title": "颜色调整图层、蒙版与预置",
+      "description": "把调色限定到单层或应用于下方各层，并保存可复用的控制设置。",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "颜色调整",
+        "剪裁",
+        "预置"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中应用颜色调整",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/hd2gpemy5qre/mac"
+        },
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中应用颜色调整预置",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix20726fa4e/mac"
+        },
+        {
+          "title": "Color adjustments and effects layers",
+          "url": "https://support.pixelmator.com/pixelmator-pro-user-guide/work-with-layers/color-adjustments-and-effects-layers"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/zh-CN/adjustment-layers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/zh-CN/adjustment-layers/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/zh-CN/adjustment-layers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/zh-CN/adjustment-layers/",
+      "assets": [
+        "skills/image/pixelmator-pro/zh-CN/adjustment-layers/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "color"
+    },
+    {
+      "id": "pixelmator-pro/zh-CN/applescript-batch",
+      "slug": "applescript-batch",
+      "name": "pixelmator-pro-applescript-batch",
+      "title": "在脚本编辑器中批量调整图层",
+      "description": "查阅应用词典，通过文稿循环对多个已打开文稿应用同一项样式修改。",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "AppleScript",
+        "脚本编辑器",
+        "样式"
+      ],
+      "sources": [
+        {
+          "title": "Automate tasks in Pixelmator Pro",
+          "url": "https://support.pixelmator.com/pixelmator-pro-user-guide/pixelmator-pro-basics/automate-tasks-in-pixelmator-pro"
+        },
+        {
+          "title": "Advanced automation and scripting with AppleScript",
+          "url": "https://support.pixelmator.com/faq-pixelmator-pro/advanced-workflows/advanced-automation-and-scripting-with-applescript"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/zh-CN/applescript-batch/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/zh-CN/applescript-batch/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/zh-CN/applescript-batch/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/zh-CN/applescript-batch/",
+      "assets": [
+        "skills/image/pixelmator-pro/zh-CN/applescript-batch/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "export"
+    },
+    {
+      "id": "pixelmator-pro/zh-CN/arrange-guides",
+      "slug": "arrange-guides",
+      "name": "pixelmator-pro-arrange-guides",
+      "title": "用智能参考线对齐和等距排列图层",
+      "description": "按边缘对齐、按中心分布，或让宽度不同的图层保持相同间距。",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "排列",
+        "智能参考线",
+        "分布"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中使用画布标尺、参考线和其他叠层",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/s783je260z13/mac"
+        },
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中移动和对齐图层",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pixad645b629/mac"
+        },
+        {
+          "title": "Mac 版 Pixelmator Pro 中的键盘快捷键和手势",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix71a3304c4/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/zh-CN/arrange-guides/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/zh-CN/arrange-guides/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/zh-CN/arrange-guides/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/zh-CN/arrange-guides/",
+      "assets": [
+        "skills/image/pixelmator-pro/zh-CN/arrange-guides/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "layers"
+    },
+    {
+      "id": "pixelmator-pro/zh-CN/balance-selective",
+      "slug": "balance-selective",
+      "name": "pixelmator-pro-balance-selective",
+      "title": "色彩平衡色轮与选择性颜色范围",
+      "description": "用色轮限定明暗区间，或按颜色范围单独调整色调、饱和度与亮度。",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "色彩平衡",
+        "选择性颜色",
+        "色轮"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中为图像调色",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix341b49983/5.0/mac/27"
+        },
+        {
+          "title": "Mac 版 Pixelmator Pro 中的键盘快捷键和手势",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix71a3304c4/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/zh-CN/balance-selective/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/zh-CN/balance-selective/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/zh-CN/balance-selective/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/zh-CN/balance-selective/",
+      "assets": [
+        "skills/image/pixelmator-pro/zh-CN/balance-selective/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "color"
+    },
+    {
+      "id": "pixelmator-pro/zh-CN/bitmap-masks",
+      "slug": "bitmap-masks",
+      "name": "pixelmator-pro-bitmap-masks",
+      "title": "绘制、翻转与替换位图蒙版",
+      "description": "用灰度控制图层显隐，分别调整笔触柔和度和整张蒙版的羽化。",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "位图蒙版",
+        "绘图",
+        "图像蒙版"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中添加和编辑位图蒙版",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix9feaf6a04/5.0/mac/27"
+        },
+        {
+          "title": "Mac 版 Pixelmator Pro 中的键盘快捷键和手势",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix71a3304c4/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/zh-CN/bitmap-masks/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/zh-CN/bitmap-masks/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/zh-CN/bitmap-masks/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/zh-CN/bitmap-masks/",
+      "assets": [
+        "skills/image/pixelmator-pro/zh-CN/bitmap-masks/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "layers"
+    },
+    {
+      "id": "pixelmator-pro/zh-CN/blend-opacity",
+      "slug": "blend-opacity",
+      "name": "pixelmator-pro-blend-opacity",
+      "title": "混合模式、图层与填充不透明度",
+      "description": "控制两层的叠色方式，单独淡化填充并保留轮廓。",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "混合模式",
+        "不透明度",
+        "填充"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中更改图层的混合模式",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix4a1f5998b/mac"
+        },
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中用颜色或渐变填充图层",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix38ba7f0c9/mac"
+        },
+        {
+          "title": "Mac 版 Pixelmator Pro 中的键盘快捷键和手势",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix71a3304c4/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/zh-CN/blend-opacity/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/zh-CN/blend-opacity/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/zh-CN/blend-opacity/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/zh-CN/blend-opacity/",
+      "assets": [
+        "skills/image/pixelmator-pro/zh-CN/blend-opacity/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "layers"
+    },
+    {
+      "id": "pixelmator-pro/zh-CN/blur-focus",
+      "slug": "blur-focus",
+      "name": "pixelmator-pro-blur-focus",
+      "title": "方向模糊、散景与倾斜移位",
+      "description": "设置模糊扩散、拖影方向与带状或圆形焦区的过渡。",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "高斯",
+        "运动",
+        "缩放",
+        "散景",
+        "倾斜移位"
+      ],
+      "sources": [
+        {
+          "title": "Mac 版 Pixelmator Pro 中的模糊效果",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix29c8be33c/mac"
+        },
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中调整效果",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix5v36yym9j/mac"
+        },
+        {
+          "title": "Apply blur effects",
+          "url": "https://support.pixelmator.com/pixelmator-pro-user-guide/add-effects/apply-blur-effects"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/zh-CN/blur-focus/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/zh-CN/blur-focus/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/zh-CN/blur-focus/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/zh-CN/blur-focus/",
+      "assets": [
+        "skills/image/pixelmator-pro/zh-CN/blur-focus/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "effects"
+    },
+    {
+      "id": "pixelmator-pro/zh-CN/boolean-components",
+      "slug": "boolean-components",
+      "name": "pixelmator-pro-boolean-components",
+      "title": "布尔运算与可编辑形状组件",
+      "description": "按重叠区域与图层顺序组合矢量，保留可修改的源形状。",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "联合形状",
+        "减去形状",
+        "相交形状",
+        "排除形状"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中合并形状",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pixfd33bcf51/mac"
+        },
+        {
+          "title": "Mac 版 Pixelmator Pro 中的键盘快捷键和手势",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix71a3304c4/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/zh-CN/boolean-components/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/zh-CN/boolean-components/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/zh-CN/boolean-components/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/zh-CN/boolean-components/",
+      "assets": [
+        "skills/image/pixelmator-pro/zh-CN/boolean-components/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "vectors"
+    },
+    {
+      "id": "pixelmator-pro/zh-CN/brush-stroke",
+      "slug": "brush-stroke",
+      "name": "pixelmator-pro-brush-stroke",
+      "title": "画笔边缘控制与用笔刷描边",
+      "description": "控制笔触的柔和过渡，沿图层轮廓应用选定画笔。",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "绘图",
+        "擦除",
+        "用笔刷描边"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中用画笔绘图和擦除",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pixdcaa7cd75/mac"
+        },
+        {
+          "title": "Mac 版 Pixelmator Pro 中的键盘快捷键和手势",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix71a3304c4/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/zh-CN/brush-stroke/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/zh-CN/brush-stroke/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/zh-CN/brush-stroke/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/zh-CN/brush-stroke/",
+      "assets": [
+        "skills/image/pixelmator-pro/zh-CN/brush-stroke/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "retouch"
+    },
+    {
+      "id": "pixelmator-pro/zh-CN/channel-monochrome",
+      "slug": "channel-monochrome",
+      "name": "pixelmator-pro-channel-monochrome",
+      "title": "通道混合器、黑白与彩色单色化",
+      "description": "重新混合 RGB 输入，控制灰阶分离度，或用单色渲染整段明暗。",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "通道混合器",
+        "黑白",
+        "彩色单色化"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中混合颜色通道",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix5315004bc/mac"
+        },
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中将图像转换为单色",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix96b22cf98/5.0/mac/27"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/zh-CN/channel-monochrome/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/zh-CN/channel-monochrome/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/zh-CN/channel-monochrome/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/zh-CN/channel-monochrome/",
+      "assets": [
+        "skills/image/pixelmator-pro/zh-CN/channel-monochrome/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "color"
+    },
+    {
+      "id": "pixelmator-pro/zh-CN/clipping-sets",
+      "slug": "clipping-sets",
+      "name": "pixelmator-pro-clipping-sets",
+      "title": "剪裁集与基准图层边界",
+      "description": "将内容限定在可编辑的文本或形状内，分别移动上下两层。",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "剪裁蒙版",
+        "基准图层",
+        "排列"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中创建剪裁蒙版",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix8c3811aa7/5.0/mac/27"
+        },
+        {
+          "title": "Mac 版 Pixelmator Pro 中的键盘快捷键和手势",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix71a3304c4/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/zh-CN/clipping-sets/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/zh-CN/clipping-sets/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/zh-CN/clipping-sets/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/zh-CN/clipping-sets/",
+      "assets": [
+        "skills/image/pixelmator-pro/zh-CN/clipping-sets/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "layers"
+    },
+    {
+      "id": "pixelmator-pro/zh-CN/clone-source",
+      "slug": "clone-source",
+      "name": "pixelmator-pro-clone-source",
+      "title": "克隆时固定源位置或保持对齐偏移",
+      "description": "控制每次笔触的采样起点和复制纹理的融合方式。",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "克隆",
+        "固定源位置",
+        "对齐偏移"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中修复和克隆图像区域",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pixc5f9d789e/5.0/mac/27"
+        },
+        {
+          "title": "Mac 版 Pixelmator Pro 中的键盘快捷键和手势",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix71a3304c4/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/zh-CN/clone-source/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/zh-CN/clone-source/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/zh-CN/clone-source/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/zh-CN/clone-source/",
+      "assets": [
+        "skills/image/pixelmator-pro/zh-CN/clone-source/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "retouch"
+    },
+    {
+      "id": "pixelmator-pro/zh-CN/crop-straighten",
+      "slug": "crop-straighten",
+      "name": "pixelmator-pro-crop-straighten",
+      "title": "自动裁剪、水平校正与透视修正",
+      "description": "锁定比例对所有图层重新取景，校正水平线并保留隐藏像素。",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "裁剪",
+        "自动校正",
+        "叠层"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中裁剪和校正图像",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pixb0ea7e75d/5.0/mac/27"
+        },
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中自动裁剪和校正图像",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pixc21dd3a40/5.0/mac/27"
+        },
+        {
+          "title": "Mac 版 Pixelmator Pro 中的键盘快捷键和手势",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix71a3304c4/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/zh-CN/crop-straighten/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/zh-CN/crop-straighten/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/zh-CN/crop-straighten/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/zh-CN/crop-straighten/",
+      "assets": [
+        "skills/image/pixelmator-pro/zh-CN/crop-straighten/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "imaging"
+    },
+    {
+      "id": "pixelmator-pro/zh-CN/cube-luts",
+      "slug": "cube-luts",
+      "name": "pixelmator-pro-cube-luts",
+      "title": "导入 CUBE 并将调整导出为 LUT",
+      "description": "应用一维或三维查找表，转成可编辑调整，跨应用传递调色。",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "LUT",
+        "CUBE",
+        "颜色调整"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中应用 LUT",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pixb0deeff19/mac"
+        },
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中应用颜色调整预置",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix20726fa4e/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/zh-CN/cube-luts/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/zh-CN/cube-luts/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/zh-CN/cube-luts/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/zh-CN/cube-luts/",
+      "assets": [
+        "skills/image/pixelmator-pro/zh-CN/cube-luts/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "color"
+    },
+    {
+      "id": "pixelmator-pro/zh-CN/denoise-deband",
+      "slug": "denoise-deband",
+      "name": "pixelmator-pro-denoise-deband",
+      "title": "降噪与去色带分屏对比",
+      "description": "分别处理随机噪点和渐变中的阶梯色带。",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "降噪",
+        "去色带",
+        "色彩深度"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中移除图像中的色带",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix8742a8b3c/5.0/mac/27"
+        },
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中自动减少图像噪点",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pixb11dfe403/mac"
+        },
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中更改图像的色彩深度",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pixa0ae0513d/5.0/mac/27"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/zh-CN/denoise-deband/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/zh-CN/denoise-deband/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/zh-CN/denoise-deband/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/zh-CN/denoise-deband/",
+      "assets": [
+        "skills/image/pixelmator-pro/zh-CN/denoise-deband/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "imaging"
+    },
+    {
+      "id": "pixelmator-pro/zh-CN/detail-smudge",
+      "slug": "detail-smudge",
+      "name": "pixelmator-pro-detail-smudge",
+      "title": "局部锐化、柔化与涂抹",
+      "description": "改变局部边缘对比，或沿笔触方向拖动相邻像素。",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "锐化",
+        "柔化",
+        "涂抹"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中锐化和柔化图像区域",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix55d4027d6/mac"
+        },
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中涂抹图像",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix42f1fe0a7/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/zh-CN/detail-smudge/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/zh-CN/detail-smudge/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/zh-CN/detail-smudge/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/zh-CN/detail-smudge/",
+      "assets": [
+        "skills/image/pixelmator-pro/zh-CN/detail-smudge/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "retouch"
+    },
+    {
+      "id": "pixelmator-pro/zh-CN/effects-stack",
+      "slug": "effects-stack",
+      "name": "pixelmator-pro-effects-stack",
+      "title": "效果顺序、蒙版与可复用预置",
+      "description": "调整实时效果顺序，用独立图层蒙版限制单项效果。",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "效果图层",
+        "蒙版",
+        "预置"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中添加和管理效果",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix6zmny4xl5/5.0/mac/27"
+        },
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中使用效果预置",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pixbd56cea3f/mac"
+        },
+        {
+          "title": "Color adjustments and effects layers",
+          "url": "https://support.pixelmator.com/pixelmator-pro-user-guide/work-with-layers/color-adjustments-and-effects-layers"
+        },
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中添加和编辑位图蒙版",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix9feaf6a04/5.0/mac/27"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/zh-CN/effects-stack/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/zh-CN/effects-stack/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/zh-CN/effects-stack/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/zh-CN/effects-stack/",
+      "assets": [
+        "skills/image/pixelmator-pro/zh-CN/effects-stack/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "effects"
+    },
+    {
+      "id": "pixelmator-pro/zh-CN/enhance-match",
+      "slug": "enhance-match",
+      "name": "pixelmator-pro-enhance-match",
+      "title": "自动增强与匹配颜色",
+      "description": "根据当前图像或参考图的配色生成可继续修改的调整。",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "自动增强",
+        "匹配颜色",
+        "机器学习"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中自动增强图像颜色",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix72e5d7b09/mac"
+        },
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中自动匹配图像颜色",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pixe0f950ccd/5.0/mac/27"
+        },
+        {
+          "title": "Mac 版 Pixelmator Pro 中的键盘快捷键和手势",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix71a3304c4/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/zh-CN/enhance-match/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/zh-CN/enhance-match/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/zh-CN/enhance-match/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/zh-CN/enhance-match/",
+      "assets": [
+        "skills/image/pixelmator-pro/zh-CN/enhance-match/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "color"
+    },
+    {
+      "id": "pixelmator-pro/zh-CN/fill-light-leak",
+      "slug": "fill-light-leak",
+      "name": "pixelmator-pro-fill-light-leak",
+      "title": "填充效果、描边样式与漏光",
+      "description": "定位导入的纹理和光带，并单独保留可编辑描边。",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "填充",
+        "描边",
+        "漏光"
+      ],
+      "sources": [
+        {
+          "title": "Mac 版 Pixelmator Pro 中的填充效果",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix5g3w5gx46/mac"
+        },
+        {
+          "title": "Mac 版 Pixelmator Pro 中的风格化效果",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix3jz9xnzvj/mac"
+        },
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中为图层四周添加轮廓",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pixbc50c6bb2/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/zh-CN/fill-light-leak/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/zh-CN/fill-light-leak/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/zh-CN/fill-light-leak/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/zh-CN/fill-light-leak/",
+      "assets": [
+        "skills/image/pixelmator-pro/zh-CN/fill-light-leak/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "effects"
+    },
+    {
+      "id": "pixelmator-pro/zh-CN/font-features",
+      "slug": "font-features",
+      "name": "pixelmator-pro-font-features",
+      "title": "OpenType 特性、字体变体与替换",
+      "description": "检查字形变体、可变字体和多色字形，再在文稿中统一替换字体。",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "OpenType",
+        "可变字体",
+        "SVG 字体",
+        "连字"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中修改字体",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix53569f10f/mac"
+        },
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中格式化文本字符",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix2919203b3/mac"
+        },
+        {
+          "title": "Format characters",
+          "url": "https://support.pixelmator.com/pixelmator-pro-user-guide/use-the-type-tool/format-characters"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/zh-CN/font-features/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/zh-CN/font-features/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/zh-CN/font-features/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/zh-CN/font-features/",
+      "assets": [
+        "skills/image/pixelmator-pro/zh-CN/font-features/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "vectors"
+    },
+    {
+      "id": "pixelmator-pro/zh-CN/free-magnetic",
+      "slug": "free-magnetic",
+      "name": "pixelmator-pro-free-magnetic",
+      "title": "自由、多边形与磁性选区",
+      "description": "放置定位点，锁定自动检测的边缘段，用修饰键合并轮廓。",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "自由选区",
+        "磁性选区",
+        "交集"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中通过在画布中绘制来选择区域",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix5b65e22a7/mac"
+        },
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中修改选区",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix6e781ba66/mac"
+        },
+        {
+          "title": "Mac 版 Pixelmator Pro 中的键盘快捷键和手势",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix71a3304c4/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/zh-CN/free-magnetic/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/zh-CN/free-magnetic/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/zh-CN/free-magnetic/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/zh-CN/free-magnetic/",
+      "assets": [
+        "skills/image/pixelmator-pro/zh-CN/free-magnetic/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "selections"
+    },
+    {
+      "id": "pixelmator-pro/zh-CN/hdr-depth",
+      "slug": "hdr-depth",
+      "name": "pixelmator-pro-hdr-depth",
+      "title": "16 位色彩、HDR 载入与 EDR 预览",
+      "description": "区分通道精度和高光显示余量，选择保留 HDR 的输出格式。",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "HDR",
+        "EDR",
+        "16 位",
+        "HEIC"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中更改图像的色彩深度",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pixa0ae0513d/5.0/mac/27"
+        },
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中导出照片、视频和文稿",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pixa7f02d291/mac"
+        },
+        {
+          "title": "Working with HDR content in Pixelmator Pro",
+          "url": "https://support.pixelmator.com/faq-pixelmator-pro/advanced-workflows/working-with-hdr-content-in-pixelmator-pro"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/zh-CN/hdr-depth/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/zh-CN/hdr-depth/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/zh-CN/hdr-depth/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/zh-CN/hdr-depth/",
+      "assets": [
+        "skills/image/pixelmator-pro/zh-CN/hdr-depth/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "imaging"
+    },
+    {
+      "id": "pixelmator-pro/zh-CN/layered-export",
+      "slug": "layered-export",
+      "name": "pixelmator-pro-layered-export",
+      "title": "PSD、SVG 与 PDF 的图层和色彩保留",
+      "description": "按图层可编辑性、矢量几何与拼合外观选择格式，处理输出描述文件。",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "PSD",
+        "SVG",
+        "PDF",
+        "颜色描述文件"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中导出照片、视频和文稿",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pixa7f02d291/mac"
+        },
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中更改图像的颜色描述文件",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pixb20fc44a5/mac"
+        },
+        {
+          "title": "Export and share images",
+          "url": "https://support.pixelmator.com/pixelmator-pro-user-guide/export-and-share-images"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/zh-CN/layered-export/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/zh-CN/layered-export/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/zh-CN/layered-export/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/zh-CN/layered-export/",
+      "assets": [
+        "skills/image/pixelmator-pro/zh-CN/layered-export/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "export"
+    },
+    {
+      "id": "pixelmator-pro/zh-CN/levels-curves",
+      "slug": "levels-curves",
+      "name": "pixelmator-pro-levels-curves",
+      "title": "色阶端点与曲线控制点",
+      "description": "调整阴影、四分色调与高光映射，控制各通道的对比度。",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "色阶",
+        "曲线",
+        "亮度"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中调整色阶",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pixd88337f00/5.0/mac/27"
+        },
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中调整色调曲线",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix0accab39b/5.0/mac/27"
+        },
+        {
+          "title": "Mac 版 Pixelmator Pro 中的键盘快捷键和手势",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix71a3304c4/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/zh-CN/levels-curves/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/zh-CN/levels-curves/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/zh-CN/levels-curves/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/zh-CN/levels-curves/",
+      "assets": [
+        "skills/image/pixelmator-pro/zh-CN/levels-curves/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "color"
+    },
+    {
+      "id": "pixelmator-pro/zh-CN/load-transform-selection",
+      "slug": "load-transform-selection",
+      "name": "pixelmator-pro-load-transform-selection",
+      "title": "加载、反向选择与转换为形状",
+      "description": "将图层透明度或灰度载入为选区，单独变换轮廓并转成形状。",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "加载选择",
+        "反向选择",
+        "转换为形状"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中创建智能选区",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pixefcaa405e/mac"
+        },
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中修改选区",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix6e781ba66/mac"
+        },
+        {
+          "title": "Mac 版 Pixelmator Pro 中的键盘快捷键和手势",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix71a3304c4/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/zh-CN/load-transform-selection/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/zh-CN/load-transform-selection/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/zh-CN/load-transform-selection/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/zh-CN/load-transform-selection/",
+      "assets": [
+        "skills/image/pixelmator-pro/zh-CN/load-transform-selection/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "selections"
+    },
+    {
+      "id": "pixelmator-pro/zh-CN/motion-project",
+      "slug": "motion-project",
+      "name": "pixelmator-pro-motion-project",
+      "title": "Motion 项目与视频渲染导出",
+      "description": "将可编辑图层发送至 Motion，或按目标帧率渲染定时合成。",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "Motion 项目",
+        "motn",
+        "帧率",
+        "MP4"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中导出照片、视频和文稿",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pixa7f02d291/mac"
+        },
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中处理视频图层",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix7fee5c66d/mac"
+        },
+        {
+          "title": "Export and share images",
+          "url": "https://support.pixelmator.com/pixelmator-pro-user-guide/export-and-share-images"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/zh-CN/motion-project/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/zh-CN/motion-project/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/zh-CN/motion-project/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/zh-CN/motion-project/",
+      "assets": [
+        "skills/image/pixelmator-pro/zh-CN/motion-project/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "export"
+    },
+    {
+      "id": "pixelmator-pro/zh-CN/path-type",
+      "slug": "path-type",
+      "name": "pixelmator-pro-path-type",
+      "title": "路径键入、自由形式键入与圆形键入",
+      "description": "让可编辑文字沿绘制的基线或已有形状排布，调整文字起点。",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "路径键入",
+        "圆形键入",
+        "自由形式键入"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中的路径上添加文本",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pixbf412d0c7/5.0/mac/27"
+        },
+        {
+          "title": "Mac 版 Pixelmator Pro 中的键盘快捷键和手势",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix71a3304c4/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/zh-CN/path-type/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/zh-CN/path-type/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/zh-CN/path-type/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/zh-CN/path-type/",
+      "assets": [
+        "skills/image/pixelmator-pro/zh-CN/path-type/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "vectors"
+    },
+    {
+      "id": "pixelmator-pro/zh-CN/pen-handles",
+      "slug": "pen-handles",
+      "name": "pixelmator-pro-pen-handles",
+      "title": "笔工具、自由钢笔与贝塞尔控制柄",
+      "description": "放置锐化点或平滑点，分离切线并完成开放或闭合路径。",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "笔工具",
+        "自由钢笔",
+        "贝塞尔"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中通过笔工具绘制形状",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix772c60322/5.0/mac/27"
+        },
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中通过自由钢笔工具绘制形状",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix6d86d460f/mac"
+        },
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中编辑矢量路径",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix96f612bcc/mac"
+        },
+        {
+          "title": "Mac 版 Pixelmator Pro 中的键盘快捷键和手势",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix71a3304c4/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/zh-CN/pen-handles/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/zh-CN/pen-handles/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/zh-CN/pen-handles/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/zh-CN/pen-handles/",
+      "assets": [
+        "skills/image/pixelmator-pro/zh-CN/pen-handles/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "vectors"
+    },
+    {
+      "id": "pixelmator-pro/zh-CN/perspective-transform",
+      "slug": "perspective-transform",
+      "name": "pixelmator-pro-perspective-transform",
+      "title": "倾斜、扭曲与透视变换",
+      "description": "单独移动顶点，或用可编辑的四角效果调整透视汇聚。",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "变换",
+        "倾斜",
+        "透视变换"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中变换图层",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix57476609d/mac"
+        },
+        {
+          "title": "Mac 版 Pixelmator Pro 中的其他效果",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix5p2wyz83g/mac"
+        },
+        {
+          "title": "Mac 版 Pixelmator Pro 中的键盘快捷键和手势",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix71a3304c4/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/zh-CN/perspective-transform/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/zh-CN/perspective-transform/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/zh-CN/perspective-transform/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/zh-CN/perspective-transform/",
+      "assets": [
+        "skills/image/pixelmator-pro/zh-CN/perspective-transform/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "effects"
+    },
+    {
+      "id": "pixelmator-pro/zh-CN/photos-extension",
+      "slug": "photos-extension",
+      "name": "pixelmator-pro-photos-extension",
+      "title": "照片扩展与可编辑往返",
+      "description": "将更改连同伴生文件或拼合结果存回照片图库。",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "照片",
+        "扩展",
+        "伴生文件",
+        "保留编辑"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 上使用 Pixelmator Pro 照片扩展",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix548951c80/5.0/mac/27"
+        },
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中编辑来自“照片” App 的内容",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pixf6ab30a2f/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/zh-CN/photos-extension/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/zh-CN/photos-extension/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/zh-CN/photos-extension/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/zh-CN/photos-extension/",
+      "assets": [
+        "skills/image/pixelmator-pro/zh-CN/photos-extension/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "export"
+    },
+    {
+      "id": "pixelmator-pro/zh-CN/profiles-proofing",
+      "slug": "profiles-proofing",
+      "name": "pixelmator-pro-profiles-proofing",
+      "title": "指定、匹配颜色描述文件与软打样",
+      "description": "预览打印机色彩，转换到 sRGB 时尽量保持外观，区分 RGB 编辑与 CMYK 输出。",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "颜色描述文件",
+        "软打样",
+        "显示器 P3",
+        "CMYK"
+      ],
+      "sources": [
+        {
+          "title": "关于 Mac 版 Pixelmator Pro 中的颜色管理",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix91010c515/mac"
+        },
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中更改图像的颜色描述文件",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pixb20fc44a5/mac"
+        },
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中导出照片、视频和文稿",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pixa7f02d291/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/zh-CN/profiles-proofing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/zh-CN/profiles-proofing/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/zh-CN/profiles-proofing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/zh-CN/profiles-proofing/",
+      "assets": [
+        "skills/image/pixelmator-pro/zh-CN/profiles-proofing/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "imaging"
+    },
+    {
+      "id": "pixelmator-pro/zh-CN/quick-color-range",
+      "slug": "quick-color-range",
+      "name": "pixelmator-pro-quick-color-range",
+      "title": "快速选区、相邻颜色与选择颜色范围",
+      "description": "按对象边缘、相连色块或分散在画面各处的相近颜色建立选区。",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "快速选区",
+        "颜色选区",
+        "范围"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中创建智能选区",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pixefcaa405e/mac"
+        },
+        {
+          "title": "Mac 版 Pixelmator Pro 中的键盘快捷键和手势",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix71a3304c4/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/zh-CN/quick-color-range/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/zh-CN/quick-color-range/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/zh-CN/quick-color-range/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/zh-CN/quick-color-range/",
+      "assets": [
+        "skills/image/pixelmator-pro/zh-CN/quick-color-range/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "selections"
+    },
+    {
+      "id": "pixelmator-pro/zh-CN/raw-layers",
+      "slug": "raw-layers",
+      "name": "pixelmator-pro-raw-layers",
+      "title": "RAW 图层、重新处理与原片导出",
+      "description": "保留感光元件数据，调整影调或撤回对像素的直接修改。",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "RAW",
+        "重新处理 RAW",
+        "16 位"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中处理 RAW 文件",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix260d78823/mac"
+        },
+        {
+          "title": "关于 Mac 版 Pixelmator Pro 中的颜色管理",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix91010c515/mac"
+        },
+        {
+          "title": "Mac 版 Pixelmator Pro 中的键盘快捷键和手势",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix71a3304c4/mac"
+        },
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中导出照片、视频和文稿",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pixa7f02d291/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/zh-CN/raw-layers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/zh-CN/raw-layers/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/zh-CN/raw-layers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/zh-CN/raw-layers/",
+      "assets": [
+        "skills/image/pixelmator-pro/zh-CN/raw-layers/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "imaging"
+    },
+    {
+      "id": "pixelmator-pro/zh-CN/refine-selection",
+      "slug": "refine-selection",
+      "name": "pixelmator-pro-refine-selection",
+      "title": "用选择和蒙版处理柔边、发丝与毛发",
+      "description": "分别控制轮廓圆度、边缘羽化与扩张，再按图像细节优化边缘。",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "选择和蒙版",
+        "智能优化",
+        "柔和度"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中修改选区",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix6e781ba66/mac"
+        },
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中将选区转换为蒙版",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/d75p183x6p5k/5.0/mac/27"
+        },
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中添加和编辑位图蒙版",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix9feaf6a04/5.0/mac/27"
+        },
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中净化图像颜色",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pixb5695f282/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/zh-CN/refine-selection/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/zh-CN/refine-selection/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/zh-CN/refine-selection/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/zh-CN/refine-selection/",
+      "assets": [
+        "skills/image/pixelmator-pro/zh-CN/refine-selection/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "selections"
+    },
+    {
+      "id": "pixelmator-pro/zh-CN/repair-layer",
+      "slug": "repair-layer",
+      "name": "pixelmator-pro-repair-layer",
+      "title": "在独立图层修复斑点与移除对象",
+      "description": "采样可见细节，在单独图层保存修复补丁，保留原图。",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "修复",
+        "采样所有图层",
+        "移除对象"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中修复和克隆图像区域",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pixc5f9d789e/5.0/mac/27"
+        },
+        {
+          "title": "Mac 版 Pixelmator Pro 中的键盘快捷键和手势",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix71a3304c4/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/zh-CN/repair-layer/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/zh-CN/repair-layer/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/zh-CN/repair-layer/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/zh-CN/repair-layer/",
+      "assets": [
+        "skills/image/pixelmator-pro/zh-CN/repair-layer/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "retouch"
+    },
+    {
+      "id": "pixelmator-pro/zh-CN/replace-remove-color",
+      "slug": "replace-remove-color",
+      "name": "pixelmator-pro-replace-remove-color",
+      "title": "替换或移除图像和视频中的颜色",
+      "description": "用颜色范围、亮度和强度控制换色或透明程度。",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "替换颜色",
+        "移除颜色",
+        "抠像"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中移除和替换图像或视频中的颜色",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pixc649f3ead/5.0/mac/27"
+        },
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中应用颜色调整",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/hd2gpemy5qre/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/zh-CN/replace-remove-color/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/zh-CN/replace-remove-color/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/zh-CN/replace-remove-color/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/zh-CN/replace-remove-color/",
+      "assets": [
+        "skills/image/pixelmator-pro/zh-CN/replace-remove-color/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "color"
+    },
+    {
+      "id": "pixelmator-pro/zh-CN/reshape-brushes",
+      "slug": "reshape-brushes",
+      "name": "pixelmator-pro-reshape-brushes",
+      "title": "用重塑笔刷局部液化",
+      "description": "用局部画笔推拉、膨胀、收缩或旋转像素。",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "重塑",
+        "扭曲",
+        "凹凸",
+        "收缩",
+        "旋转"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中重塑图像区域",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pixab55580d5/mac"
+        },
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中使图层变形",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/md49514rvgv2/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/zh-CN/reshape-brushes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/zh-CN/reshape-brushes/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/zh-CN/reshape-brushes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/zh-CN/reshape-brushes/",
+      "assets": [
+        "skills/image/pixelmator-pro/zh-CN/reshape-brushes/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "retouch"
+    },
+    {
+      "id": "pixelmator-pro/zh-CN/sharpen-frequency",
+      "slug": "sharpen-frequency",
+      "name": "pixelmator-pro-sharpen-frequency",
+      "title": "锐化、亮度锐化与频率分离",
+      "description": "控制边缘对比的宽度和强度，或分开调整细纹与大范围明暗。",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "锐化",
+        "反锐化蒙版",
+        "高通",
+        "频率分离"
+      ],
+      "sources": [
+        {
+          "title": "Mac 版 Pixelmator Pro 中的锐化效果",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix6g0vn51xp/mac"
+        },
+        {
+          "title": "Mac 版 Pixelmator Pro 中的其他效果",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix5p2wyz83g/mac"
+        },
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中锐化图像",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix5b2ce3c61/mac"
+        },
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中调整曝光、亮度和对比度",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix1033797c9/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/zh-CN/sharpen-frequency/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/zh-CN/sharpen-frequency/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/zh-CN/sharpen-frequency/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/zh-CN/sharpen-frequency/",
+      "assets": [
+        "skills/image/pixelmator-pro/zh-CN/sharpen-frequency/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "effects"
+    },
+    {
+      "id": "pixelmator-pro/zh-CN/shortcuts-batch",
+      "slug": "shortcuts-batch",
+      "name": "pixelmator-pro-shortcuts-batch",
+      "title": "快捷指令批处理与 HDR 转换",
+      "description": "串联 Pixelmator Pro 操作，通过 PXD 中间格式传递 HDR 并分别保存。",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "快捷指令",
+        "转换图像",
+        "HDR",
+        "批处理"
+      ],
+      "sources": [
+        {
+          "title": "Automate tasks in Pixelmator Pro",
+          "url": "https://support.pixelmator.com/pixelmator-pro-user-guide/pixelmator-pro-basics/automate-tasks-in-pixelmator-pro"
+        },
+        {
+          "title": "Working with HDR images using Shortcuts",
+          "url": "https://support.pixelmator.com/faq-pixelmator-pro/advanced-workflows/working-with-hdr-images-using-shortcuts"
+        },
+        {
+          "title": "Working with HDR content in Pixelmator Pro",
+          "url": "https://support.pixelmator.com/faq-pixelmator-pro/advanced-workflows/working-with-hdr-content-in-pixelmator-pro"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/zh-CN/shortcuts-batch/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/zh-CN/shortcuts-batch/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/zh-CN/shortcuts-batch/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/zh-CN/shortcuts-batch/",
+      "assets": [
+        "skills/image/pixelmator-pro/zh-CN/shortcuts-batch/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "export"
+    },
+    {
+      "id": "pixelmator-pro/zh-CN/smart-shapes",
+      "slug": "smart-shapes",
+      "name": "pixelmator-pro-smart-shapes",
+      "title": "智能形状控制柄与设为可编辑",
+      "description": "先调整智能形状的几何参数，再逐点编辑与分割路径。",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "智能形状",
+        "设为可编辑",
+        "分割路径"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中绘制矢量形状和图形",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pixe136a0db0/mac"
+        },
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中编辑矢量路径",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix96f612bcc/mac"
+        },
+        {
+          "title": "Mac 版 Pixelmator Pro 中的键盘快捷键和手势",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix71a3304c4/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/zh-CN/smart-shapes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/zh-CN/smart-shapes/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/zh-CN/smart-shapes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/zh-CN/smart-shapes/",
+      "assets": [
+        "skills/image/pixelmator-pro/zh-CN/smart-shapes/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "vectors"
+    },
+    {
+      "id": "pixelmator-pro/zh-CN/style-presets",
+      "slug": "style-presets",
+      "name": "pixelmator-pro-style-presets",
+      "title": "叠加填充、描边与阴影并存为样式预置",
+      "description": "分别设置填色、轮廓和阴影，保存可复用的图层样式。",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "样式",
+        "描边",
+        "内阴影",
+        "预置"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中将样式应用到图层",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix1a597f9fb/mac"
+        },
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中为图层四周添加轮廓",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pixbc50c6bb2/mac"
+        },
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中为图层添加内阴影",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pixe33eaab68/mac"
+        },
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中为图层添加投影",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix5a414d7b8/5.0/mac/27"
+        },
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中使用图层样式预置",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix0e9718d51/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/zh-CN/style-presets/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/zh-CN/style-presets/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/zh-CN/style-presets/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/zh-CN/style-presets/",
+      "assets": [
+        "skills/image/pixelmator-pro/zh-CN/style-presets/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "layers"
+    },
+    {
+      "id": "pixelmator-pro/zh-CN/subject-background",
+      "slug": "subject-background",
+      "name": "pixelmator-pro-subject-background",
+      "title": "选择主体、移除背景与隐藏背景",
+      "description": "按后续编辑需要生成选区、删除背景像素或保留可编辑蒙版。",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "选择主体",
+        "移除背景",
+        "蒙版"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中创建智能选区",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pixefcaa405e/mac"
+        },
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中移除或隐藏图像背景",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix9c48d501c/mac"
+        },
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中添加和编辑位图蒙版",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix9feaf6a04/5.0/mac/27"
+        },
+        {
+          "title": "Mac 版 Pixelmator Pro 中的键盘快捷键和手势",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix71a3304c4/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/zh-CN/subject-background/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/zh-CN/subject-background/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/zh-CN/subject-background/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/zh-CN/subject-background/",
+      "assets": [
+        "skills/image/pixelmator-pro/zh-CN/subject-background/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "selections"
+    },
+    {
+      "id": "pixelmator-pro/zh-CN/super-resolution",
+      "slug": "super-resolution",
+      "name": "pixelmator-pro-super-resolution",
+      "title": "超分辨率与精确像素尺寸",
+      "description": "选择自动放大，或指定目标尺寸和重新采样算法。",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "超分辨率",
+        "图像大小",
+        "Lanczos"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中自动提高图像分辨率",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix1d6f0eac3/mac"
+        },
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中调整图像大小",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix1db05dd71/mac"
+        },
+        {
+          "title": "Mac 版 Pixelmator Pro 中的键盘快捷键和手势",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix71a3304c4/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/zh-CN/super-resolution/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/zh-CN/super-resolution/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/zh-CN/super-resolution/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/zh-CN/super-resolution/",
+      "assets": [
+        "skills/image/pixelmator-pro/zh-CN/super-resolution/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "imaging"
+    },
+    {
+      "id": "pixelmator-pro/zh-CN/template-placeholders",
+      "slug": "template-placeholders",
+      "name": "pixelmator-pro-template-placeholders",
+      "title": "模板占位符与替代元素",
+      "description": "替换图像时保留原有处理，并将图层群组设为可切换的替代元素。",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "模板",
+        "占位符",
+        "设计模型"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中从模板和设计模型创建",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix2f1795569/mac"
+        },
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中替换图像图层",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pixbc0a53897/mac"
+        },
+        {
+          "title": "Mac 版 Pixelmator Pro 中的键盘快捷键和手势",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix71a3304c4/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/zh-CN/template-placeholders/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/zh-CN/template-placeholders/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/zh-CN/template-placeholders/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/zh-CN/template-placeholders/",
+      "assets": [
+        "skills/image/pixelmator-pro/zh-CN/template-placeholders/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "layers"
+    },
+    {
+      "id": "pixelmator-pro/zh-CN/text-outlines",
+      "slug": "text-outlines",
+      "name": "pixelmator-pro-text-outlines",
+      "title": "空心文字、矢量轮廓与像素转换",
+      "description": "按后续需要保留文字编辑、开放定位点或转成像素进行润饰。",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "轮廓",
+        "转换为形状",
+        "转换为像素"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中将文本转换为形状或像素图层",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix813373f6a/mac"
+        },
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中编辑矢量路径",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix96f612bcc/mac"
+        },
+        {
+          "title": "Convert text into an outline",
+          "url": "https://support.pixelmator.com/pixelmator-pro-user-guide/use-the-type-tool/convert-text-into-an-outline"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/zh-CN/text-outlines/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/zh-CN/text-outlines/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/zh-CN/text-outlines/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/zh-CN/text-outlines/",
+      "assets": [
+        "skills/image/pixelmator-pro/zh-CN/text-outlines/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "vectors"
+    },
+    {
+      "id": "pixelmator-pro/zh-CN/tile-halftone",
+      "slug": "tile-halftone",
+      "name": "pixelmator-pro-tile-halftone",
+      "title": "拼贴对称与半色调网屏",
+      "description": "按输出尺寸控制重复几何、网屏角度与网点清晰度。",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "拼贴",
+        "万花筒",
+        "半色调",
+        "CMYK"
+      ],
+      "sources": [
+        {
+          "title": "Mac 版 Pixelmator Pro 中的拼贴效果",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pixwz35vkyne/mac"
+        },
+        {
+          "title": "Mac 版 Pixelmator Pro 中的半色调效果",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix694yex43e/5.0/mac/27"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/zh-CN/tile-halftone/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/zh-CN/tile-halftone/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/zh-CN/tile-halftone/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/zh-CN/tile-halftone/",
+      "assets": [
+        "skills/image/pixelmator-pro/zh-CN/tile-halftone/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "effects"
+    },
+    {
+      "id": "pixelmator-pro/zh-CN/tone-saturation",
+      "slug": "tone-saturation",
+      "name": "pixelmator-pro-tone-saturation",
+      "title": "明暗笔刷、饱和度与手动消除红眼",
+      "description": "按明暗范围限制提亮、压暗与饱和度笔触，保护高光。",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "变亮",
+        "变暗",
+        "去饱和",
+        "红眼"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中调亮或调暗图像区域",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix0cc72b2fc/5.0/mac/27"
+        },
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中调整图像区域的颜色饱和度",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix818ea49a1/5.0/mac/27"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/zh-CN/tone-saturation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/zh-CN/tone-saturation/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/zh-CN/tone-saturation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/zh-CN/tone-saturation/",
+      "assets": [
+        "skills/image/pixelmator-pro/zh-CN/tone-saturation/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "retouch"
+    },
+    {
+      "id": "pixelmator-pro/zh-CN/type-spacing",
+      "slug": "type-spacing",
+      "name": "pixelmator-pro-type-spacing",
+      "title": "字符间距、字偶间距、行高与段距",
+      "description": "在自由与边界文本框中控制溢出、字距与段落节奏。",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "字符间距",
+        "字偶间距",
+        "行高"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中添加基本文本",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix41ee61ea3/mac"
+        },
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中格式化文本字符",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix2919203b3/mac"
+        },
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中对齐文本和调整间距",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pixdb383380b/5.0/mac/27"
+        },
+        {
+          "title": "Format characters",
+          "url": "https://support.pixelmator.com/pixelmator-pro-user-guide/use-the-type-tool/format-characters"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/zh-CN/type-spacing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/zh-CN/type-spacing/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/zh-CN/type-spacing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/zh-CN/type-spacing/",
+      "assets": [
+        "skills/image/pixelmator-pro/zh-CN/type-spacing/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "vectors"
+    },
+    {
+      "id": "pixelmator-pro/zh-CN/vector-masks",
+      "slug": "vector-masks",
+      "name": "pixelmator-pro-vector-masks",
+      "title": "矢量蒙版路径与渐变透明度",
+      "description": "在保留可缩放轮廓的同时调整显示区域、渐变角度和边缘柔和度。",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "矢量蒙版",
+        "渐变蒙版",
+        "羽化"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中添加和编辑矢量蒙版",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix0dfc363fb/mac"
+        },
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中添加和编辑位图蒙版",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix9feaf6a04/5.0/mac/27"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/zh-CN/vector-masks/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/zh-CN/vector-masks/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/zh-CN/vector-masks/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/zh-CN/vector-masks/",
+      "assets": [
+        "skills/image/pixelmator-pro/zh-CN/vector-masks/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "layers"
+    },
+    {
+      "id": "pixelmator-pro/zh-CN/video-layers",
+      "slug": "video-layers",
+      "name": "pixelmator-pro-video-layers",
+      "title": "视频图层修剪、定时与回放",
+      "description": "拖动预览和修剪片段，错开各层开始时间，在回放中观察蒙版和调色。",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "视频图层",
+        "封面帧",
+        "回放"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中处理视频图层",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix7fee5c66d/mac"
+        },
+        {
+          "title": "Mac 版 Pixelmator Pro 中的键盘快捷键和手势",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix71a3304c4/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/zh-CN/video-layers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/zh-CN/video-layers/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/zh-CN/video-layers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/zh-CN/video-layers/",
+      "assets": [
+        "skills/image/pixelmator-pro/zh-CN/video-layers/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "layers"
+    },
+    {
+      "id": "pixelmator-pro/zh-CN/vignette-grain",
+      "slug": "vignette-grain",
+      "name": "pixelmator-pro-vignette-grain",
+      "title": "晕影、褪色与颗粒控制",
+      "description": "控制边缘亮度过渡与明暗端点，分别设定颗粒大小和可见程度。",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "晕影",
+        "褪色",
+        "颗粒"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中添加风格化修饰效果",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pixb8f3ebca/mac"
+        },
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中应用颜色调整",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/hd2gpemy5qre/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/zh-CN/vignette-grain/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/zh-CN/vignette-grain/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/zh-CN/vignette-grain/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/zh-CN/vignette-grain/",
+      "assets": [
+        "skills/image/pixelmator-pro/zh-CN/vignette-grain/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "retouch"
+    },
+    {
+      "id": "pixelmator-pro/zh-CN/warp-grid",
+      "slug": "warp-grid",
+      "name": "pixelmator-pro-warp-grid",
+      "title": "变形群组、网格分割与置换映射",
+      "description": "用自定网格弯曲图层，或根据灰度来源置换像素。",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "变形",
+        "扭曲",
+        "置换映射"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中使图层变形",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/md49514rvgv2/mac"
+        },
+        {
+          "title": "Mac 版 Pixelmator Pro 中的扭曲效果",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pixrw43z36ln/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/zh-CN/warp-grid/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/zh-CN/warp-grid/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/zh-CN/warp-grid/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/zh-CN/warp-grid/",
+      "assets": [
+        "skills/image/pixelmator-pro/zh-CN/warp-grid/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "effects"
+    },
+    {
+      "id": "pixelmator-pro/zh-CN/web-compression",
+      "slug": "web-compression",
+      "name": "pixelmator-pro-web-compression",
+      "title": "为网页导出与压缩预览",
+      "description": "比较 WebP、JPEG 和 PNG 压缩，控制 sRGB 转换，定位 AVIF 与 HEIC 输出。",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "为网页导出",
+        "WebP",
+        "PNG",
+        "AVIF",
+        "HEIC"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中为网页导出文稿",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pixdae75632d/mac"
+        },
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中导出照片、视频和文稿",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pixa7f02d291/mac"
+        },
+        {
+          "title": "Export an image or video for the web",
+          "url": "https://support.pixelmator.com/pixelmator-pro-user-guide/export-and-share-images/export-an-image-or-video-for-the-web"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/zh-CN/web-compression/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/zh-CN/web-compression/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/zh-CN/web-compression/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/zh-CN/web-compression/",
+      "assets": [
+        "skills/image/pixelmator-pro/zh-CN/web-compression/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "export"
+    },
+    {
+      "id": "pixelmator-pro/zh-CN/web-slices",
+      "slug": "web-slices",
+      "name": "pixelmator-pro-web-slices",
+      "title": "图层切片与一至三倍图资源",
+      "description": "混合使用画布和图层切片，分别设置格式、文件名后缀和倍率。",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "切片",
+        "为网页导出",
+        "缩放比例"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中将文稿划分为切片用于网页导出",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix11e423acc/mac"
+        },
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中为网页导出文稿",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pixdae75632d/mac"
+        },
+        {
+          "title": "Mac 版 Pixelmator Pro 中的键盘快捷键和手势",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix71a3304c4/mac"
+        },
+        {
+          "title": "Export an image or video for the web",
+          "url": "https://support.pixelmator.com/pixelmator-pro-user-guide/export-and-share-images/export-an-image-or-video-for-the-web"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/zh-CN/web-slices/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/zh-CN/web-slices/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/zh-CN/web-slices/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/zh-CN/web-slices/",
+      "assets": [
+        "skills/image/pixelmator-pro/zh-CN/web-slices/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "export"
+    },
+    {
+      "id": "pixelmator-pro/zh-CN/white-balance-tone",
+      "slug": "white-balance-tone",
+      "name": "pixelmator-pro-white-balance-tone",
+      "title": "白平衡、曝光与选择性清晰度",
+      "description": "消除偏色，找回亮暗部细节，按明暗范围控制纹理。",
+      "app": "pixelmator-pro",
+      "appName": "Pixelmator Pro",
+      "appVersion": "5.0",
+      "category": "image",
+      "lang": "zh-CN",
+      "os": [
+        "macos"
+      ],
+      "tags": [
+        "白平衡",
+        "基本",
+        "选择性清晰度"
+      ],
+      "sources": [
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中调整白平衡",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pixc1256c396/5.0/mac/27"
+        },
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中调整曝光、亮度和对比度",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pix1033797c9/mac"
+        },
+        {
+          "title": "在 Mac 版 Pixelmator Pro 中选择性地调整图像的清晰度和纹理",
+          "url": "https://support.apple.com/zh-cn/guide/pixelmator-pro/pixba90f8dc5/mac"
+        }
+      ],
+      "path": "skills/image/pixelmator-pro/zh-CN/white-balance-tone/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/image/pixelmator-pro/zh-CN/white-balance-tone/SKILL.md",
+      "webPath": "skills/image/pixelmator-pro/zh-CN/white-balance-tone/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/image/pixelmator-pro/zh-CN/white-balance-tone/",
+      "assets": [
+        "skills/image/pixelmator-pro/zh-CN/white-balance-tone/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "color"
     },
     {
       "id": "excel/en/advanced-filter-extract",

@@ -267,6 +267,64 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 - **[Variables, CSV data sets and per-record PSD export](./skills/image/photoshop/en/variables-data-sets/SKILL.md)** — Bind text, pixel content and visibility to named columns, preview records and export layered files.
 - **[Camera Raw Reflection Removal strength and quality](./skills/image/photoshop/en/window-reflection-removal/SKILL.md)** — Compare both ends of Reflection Removal and protect genuine scene detail with an independent raw rendering.
 
+### [Pixelmator Pro](./skills/image/pixelmator-pro/en/INDEX.md)
+
+- **[Color Adjustments layers, masks and presets](./skills/image/pixelmator-pro/en/adjustment-layers/SKILL.md)** — Isolate a grade to one layer, share it across a stack or save the controls for reuse.
+- **[AppleScript batch edits in Script Editor](./skills/image/pixelmator-pro/en/applescript-batch/SKILL.md)** — Use the app dictionary and a document loop to apply one style change to open documents.
+- **[Arrange with Smart Guides and equal spacing](./skills/image/pixelmator-pro/en/arrange-guides/SKILL.md)** — Align edges, distribute centers or equalize the gaps between layers of different widths.
+- **[Color Balance wheels and Selective Color ranges](./skills/image/pixelmator-pro/en/balance-selective/SKILL.md)** — Target a tonal band with a wheel or a family of hues with individual controls.
+- **[Paint, invert and replace bitmap masks](./skills/image/pixelmator-pro/en/bitmap-masks/SKILL.md)** — Use grayscale to reveal or hide layer detail and separate brush softness from whole-mask feathering.
+- **[Blend modes, layer opacity and fill opacity](./skills/image/pixelmator-pro/en/blend-opacity/SKILL.md)** — Control how two layers mix and fade a fill independently of its outline.
+- **[Directional blur, Bokeh and Tilt-Shift controls](./skills/image/pixelmator-pro/en/blur-focus/SKILL.md)** — Set blur spread, streak direction and the falloff around a focused band or disk.
+- **[Boolean operations and live shape components](./skills/image/pixelmator-pro/en/boolean-components/SKILL.md)** — Combine vectors by overlap and stacking order while keeping their source shapes accessible.
+- **[Brush edge controls and Stroke with Brush](./skills/image/pixelmator-pro/en/brush-stroke/SKILL.md)** — Paint with controlled falloff and apply a chosen brush around a layer silhouette.
+- **[Channel Mixer, Black & White and Color Monochrome](./skills/image/pixelmator-pro/en/channel-monochrome/SKILL.md)** — Remix RGB inputs, control grayscale separation or tint the tonal scale with one color.
+- **[Clipping sets and base-layer boundaries](./skills/image/pixelmator-pro/en/clipping-sets/SKILL.md)** — Confine artwork to live text or shapes while positioning the two layers independently.
+- **[Clone with a fixed source or aligned offset](./skills/image/pixelmator-pro/en/clone-source/SKILL.md)** — Control where each stroke starts and how copied texture blends into its destination.
+- **[Auto Crop, horizon and perspective correction](./skills/image/pixelmator-pro/en/crop-straighten/SKILL.md)** — Reframe every layer with a ratio lock, straighten the horizon and retain hidden pixels.
+- **[Import CUBE LUTs and export adjustments as a LUT](./skills/image/pixelmator-pro/en/cube-luts/SKILL.md)** — Apply 1D or 3D tables, approximate them with editable controls and transfer a grade between apps.
+- **[Denoise and Deband split comparisons](./skills/image/pixelmator-pro/en/denoise-deband/SKILL.md)** — Treat random speckle and stepped gradients with separate correction tools.
+- **[Local sharpening, softening and Smudge](./skills/image/pixelmator-pro/en/detail-smudge/SKILL.md)** — Change local edge contrast or drag neighboring pixels along a stroke.
+- **[Effects order, masks and reusable presets](./skills/image/pixelmator-pro/en/effects-stack/SKILL.md)** — Reorder live filters and isolate one effect behind a dedicated layer mask.
+- **[Auto Enhance and Match Colors](./skills/image/pixelmator-pro/en/enhance-match/SKILL.md)** — Generate editable corrections from the current image or a separate reference palette.
+- **[Fill effects, stroke styles and Light Leak](./skills/image/pixelmator-pro/en/fill-light-leak/SKILL.md)** — Position imported textures and light streaks while keeping outlines separately editable.
+- **[OpenType features, font variants and replacement](./skills/image/pixelmator-pro/en/font-features/SKILL.md)** — Inspect available glyph variants, variable faces and color glyphs before replacing a font across a document.
+- **[Free, Polygonal and Magnetic Selection](./skills/image/pixelmator-pro/en/free-magnetic/SKILL.md)** — Place anchors, lock detected edge segments and combine outlines with modifiers.
+- **[16-bit color, HDR loading and EDR preview](./skills/image/pixelmator-pro/en/hdr-depth/SKILL.md)** — Separate channel precision from highlight headroom and choose an HDR delivery format.
+- **[PSD, SVG and PDF export fidelity](./skills/image/pixelmator-pro/en/layered-export/SKILL.md)** — Choose between editable layers, vector geometry and a flattened appearance with appropriate profile handling.
+- **[Levels endpoints and Curves control points](./skills/image/pixelmator-pro/en/levels-curves/SKILL.md)** — Remap shadows, quarter-tones and highlights while controlling channel contrast.
+- **[Load, invert and convert selections to shapes](./skills/image/pixelmator-pro/en/load-transform-selection/SKILL.md)** — Reuse layer transparency or grayscale as a selection and reshape the outline independently.
+- **[Motion projects and rendered video export](./skills/image/pixelmator-pro/en/motion-project/SKILL.md)** — Send editable layers to Motion or render a timed composition at the intended frame rate.
+- **[Path Type, Freeform Type and Circular Type](./skills/image/pixelmator-pro/en/path-type/SKILL.md)** — Flow live text along a drawn baseline or an existing shape and move the start point.
+- **[Pen and Freeform Pen Bézier handles](./skills/image/pixelmator-pro/en/pen-handles/SKILL.md)** — Place sharp or smooth anchors, split tangents and finish an open or closed path.
+- **[Skew, Distort and Perspective Transform](./skills/image/pixelmator-pro/en/perspective-transform/SKILL.md)** — Move individual corners or adjust converging edges with a live four-point effect.
+- **[Photos extension and editable round trips](./skills/image/pixelmator-pro/en/photos-extension/SKILL.md)** — Send changes back to the Photos library with a sidecar or a flattened result.
+- **[Assign, match and soft-proof color profiles](./skills/image/pixelmator-pro/en/profiles-proofing/SKILL.md)** — Preview a printer profile, preserve appearance when converting to sRGB and distinguish CMYK output from RGB editing.
+- **[Quick Selection, contiguous color and Select Color Range](./skills/image/pixelmator-pro/en/quick-color-range/SKILL.md)** — Select by object edge, connected color or a sampled hue across separate regions.
+- **[RAW layers, reprocessing and original export](./skills/image/pixelmator-pro/en/raw-layers/SKILL.md)** — Retain sensor data while correcting tone or recovering from pixel edits.
+- **[Select and Mask for soft edges, hair and fur](./skills/image/pixelmator-pro/en/refine-selection/SKILL.md)** — Separate contour rounding, feathering and expansion from edge-aware refinement.
+- **[Repair spots and objects on a separate layer](./skills/image/pixelmator-pro/en/repair-layer/SKILL.md)** — Sample visible detail into editable repair patches without painting on the source.
+- **[Replace Color and Remove Color on images or video](./skills/image/pixelmator-pro/en/replace-remove-color/SKILL.md)** — Control hue substitution or transparency with color range, luminance and intensity.
+- **[Reshape brushes for local liquify edits](./skills/image/pixelmator-pro/en/reshape-brushes/SKILL.md)** — Push, inflate, contract or twist pixels with local brush controls.
+- **[Sharpen, luminance and frequency separation](./skills/image/pixelmator-pro/en/sharpen-frequency/SKILL.md)** — Set the width and strength of edge contrast or separate fine texture from broad tone.
+- **[Shortcuts batches and HDR conversions](./skills/image/pixelmator-pro/en/shortcuts-batch/SKILL.md)** — Chain Pixelmator Pro actions, carry HDR data through a PXD intermediate and save separate outputs.
+- **[Smart shape handles and Make Editable](./skills/image/pixelmator-pro/en/smart-shapes/SKILL.md)** — Change parametric geometry before switching to anchor-level editing and path division.
+- **[Stack fills, strokes and shadows as a style preset](./skills/image/pixelmator-pro/en/style-presets/SKILL.md)** — Build reusable layer styles with independent paint, outline and shadow controls.
+- **[Select Subject, Remove Background and Hide Background](./skills/image/pixelmator-pro/en/subject-background/SKILL.md)** — Choose between a selection, erased pixels and an editable mask.
+- **[Super Resolution and exact pixel sizing](./skills/image/pixelmator-pro/en/super-resolution/SKILL.md)** — Choose automatic enlargement or set target dimensions and a resampling method.
+- **[Template placeholders and alternative elements](./skills/image/pixelmator-pro/en/template-placeholders/SKILL.md)** — Replace source images while retaining their treatments and define swappable layer groups.
+- **[Hollow text, vector outlines and pixel conversion](./skills/image/pixelmator-pro/en/text-outlines/SKILL.md)** — Choose the text representation that preserves typing, exposes anchors or allows pixel retouching.
+- **[Tile symmetry and halftone screens](./skills/image/pixelmator-pro/en/tile-halftone/SKILL.md)** — Control repeat geometry, screen angle and dot definition at the output size.
+- **[Tonal brushes, saturation and manual red-eye correction](./skills/image/pixelmator-pro/en/tone-saturation/SKILL.md)** — Restrict lightening, darkening and color strokes by tonal range while preserving highlights.
+- **[Tracking, kerning, leading and paragraph spacing](./skills/image/pixelmator-pro/en/type-spacing/SKILL.md)** — Manage text overflow, character spacing and vertical rhythm in free and bounded text boxes.
+- **[Vector mask paths and gradient transparency](./skills/image/pixelmator-pro/en/vector-masks/SKILL.md)** — Keep the outline scalable while changing the visible area, gradient angle and edge softness.
+- **[Video layer trimming, timing and playback](./skills/image/pixelmator-pro/en/video-layers/SKILL.md)** — Scrub and trim clips, offset multiple layers and preview masks and grades in motion.
+- **[Vignette, Fade and Grain controls](./skills/image/pixelmator-pro/en/vignette-grain/SKILL.md)** — Shape edge falloff, compress tonal endpoints and tune grain size independently of visibility.
+- **[Warp groups, splits and distortion maps](./skills/image/pixelmator-pro/en/warp-grid/SKILL.md)** — Bend a layer with a custom grid or displace its pixels from a grayscale source.
+- **[Export for Web and compression preview](./skills/image/pixelmator-pro/en/web-compression/SKILL.md)** — Compare WebP, JPEG and PNG compression, manage sRGB conversion and locate AVIF and HEIC.
+- **[Layer slices and 1×, 2× and 3× assets](./skills/image/pixelmator-pro/en/web-slices/SKILL.md)** — Combine canvas regions and layer slices with independent formats, suffixes and scales.
+- **[White balance, exposure and selective clarity](./skills/image/pixelmator-pro/en/white-balance-tone/SKILL.md)** — Neutralize casts, recover tonal detail and control texture by brightness range.
+
 ## Design & UI (`design`)
 
 ### [Figma](./skills/design/figma/en/INDEX.md)

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Pixelmator Pro">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#412198"/><stop offset=".34" stop-color="#e84995"/><stop offset=".62" stop-color="#ff9960"/><stop offset="1" stop-color="#ffe485"/>
+    </linearGradient>
+    <linearGradient id="ridge" x2=".8" y2="1">
+      <stop stop-color="#fe495b"/><stop offset=".53" stop-color="#92288d"/><stop offset="1" stop-color="#401867"/>
+    </linearGradient>
+    <linearGradient id="paint" x2=".9" y2=".3">
+      <stop stop-color="#fff9d3"/><stop offset=".6" stop-color="#ffdc84"/><stop offset="1" stop-color="#ff9745"/>
+    </linearGradient>
+    <clipPath id="tile"><rect x="6" y="6" width="244" height="244" rx="57"/></clipPath>
+  </defs>
+  <g clip-path="url(#tile)">
+    <path fill="url(#sky)" d="M0 0H256V256H0z"/>
+    <circle cx="155" cy="133" r="57" fill="#ffecab"/>
+    <path fill="url(#ridge)" d="M0 168Q55 121 86 139T165 154L256 101V256H0z"/>
+    <path fill="#471565" d="M0 130Q78 197 134 177T256 151V256H0z"/>
+    <path fill="#251348" d="M0 183Q63 155 128 192T256 185V256H0z"/>
+    <path fill="url(#paint)" d="M26 222Q48 212 55 180Q61 143 95 141L113 162Q108 201 26 222"/>
+    <path fill="#fff3e3" d="M83 141L117 100L143 124L111 172Q106 153 83 141"/>
+    <path fill="#c7bbec" d="M105 158L136 118L143 124L111 172z"/>
+    <path fill="#281338" d="M113 105C141 74 212 12 226 21S178 92 139 131Q131 115 113 105"/>
+    <path fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" opacity=".55" d="M127 102L205 34"/>
+  </g>
+</svg>
