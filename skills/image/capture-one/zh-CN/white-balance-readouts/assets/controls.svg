@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="324" viewBox="0 0 960 324" role="img" lang="zh-CN" aria-labelledby="title desc" font-family="Arial, PingFang SC, Noto Sans CJK SC, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<title id="title">白平衡与固定颜色读数</title><desc id="desc">中性取样 (R ≈ G ≈ B) · 色温与色调 (蓝 ↔ 琥珀) · 颜色读数 (最多 20 个点)</desc>
+<defs>
+<linearGradient id="temp"><stop offset="0.000" stop-color="#428ae4"/><stop offset="0.500" stop-color="#f3f4ee"/><stop offset="1.000" stop-color="#e9a155"/></linearGradient>
+<linearGradient id="tint"><stop offset="0.000" stop-color="#65ebaf"/><stop offset="0.500" stop-color="#f0f6ff"/><stop offset="1.000" stop-color="#cd40ad"/></linearGradient>
+</defs>
+<rect x="0" y="0" width="960" height="324" rx="20" fill="#0b1726" stroke="none" stroke-width="2"/>
+<rect x="26" y="23" width="6" height="30" rx="3" fill="#58e4fa" stroke="none" stroke-width="2"/>
+<text x="48" y="47" text-anchor="start" font-size="25" font-weight="700" fill="#f0f6ff" data-max="720">白平衡与固定颜色读数</text>
+<text x="933" y="46" text-anchor="end" font-size="20" font-weight="700" fill="#58e4fa" data-max="139">Capture One</text>
+<path d="M27 73H933" stroke="#354f68" stroke-width="1.5" fill="none"/>
+<rect x="27" y="91" width="292" height="210" rx="13" fill="#18293b" stroke="#304960" stroke-width="1.5"/>
+<text x="173.0" y="127" text-anchor="middle" font-size="21" font-weight="600" fill="#f0f6ff" data-max="276">中性取样</text>
+<g transform="translate(173.0 198)">
+<rect x="-75" y="-40" width="150" height="80" rx="5" fill="#858585" stroke="none" stroke-width="2"/>
+<circle cx="38" cy="-15" r="13" fill="#ddd" stroke="none" stroke-width="2"/>
+<path d="M-73 35L-26 -22 4 13 22 -2 73 35Z" stroke="none" stroke-width="0" fill="#b8b8b8"/>
+<circle cx="-48" cy="-22" r="8" fill="none" stroke="#f0f6ff" stroke-width="2"/>
+<circle cx="-48" cy="-22" r="3" fill="#0b1726" stroke="none" stroke-width="2"/>
+</g>
+<text x="173.0" y="279" text-anchor="middle" font-size="18" font-weight="500" fill="#58e4fa" data-max="278">R ≈ G ≈ B</text>
+<rect x="333" y="91" width="292" height="210" rx="13" fill="#18293b" stroke="#304960" stroke-width="1.5"/>
+<text x="479.0" y="127" text-anchor="middle" font-size="21" font-weight="600" fill="#f0f6ff" data-max="276">色温与色调</text>
+<g transform="translate(479.0 198)">
+<rect x="-79" y="-34" width="158" height="68" rx="5" fill="url(#temp)" stroke="none" stroke-width="2"/>
+<rect x="-79" y="2" width="158" height="32" rx="1" fill="url(#tint)" stroke="none" stroke-width="2"/>
+<path d="M-63 -16H63" stroke="#0b1726" stroke-width="3" fill="none"/>
+<circle cx="9" cy="-16" r="7" fill="#f0f6ff" stroke="#0b1726" stroke-width="2"/>
+<path d="M-63 17H63" stroke="#0b1726" stroke-width="3" fill="none"/>
+<circle cx="-17" cy="17" r="7" fill="#f0f6ff" stroke="#0b1726" stroke-width="2"/>
+</g>
+<text x="479.0" y="279" text-anchor="middle" font-size="18" font-weight="500" fill="#58e4fa" data-max="278">蓝 ↔ 琥珀</text>
+<rect x="639" y="91" width="292" height="210" rx="13" fill="#18293b" stroke="#304960" stroke-width="1.5"/>
+<text x="785.0" y="127" text-anchor="middle" font-size="21" font-weight="600" fill="#f0f6ff" data-max="276">颜色读数</text>
+<g transform="translate(785.0 198)">
+<rect x="-75" y="-40" width="150" height="80" rx="5" fill="#66544f" stroke="none" stroke-width="2"/>
+<circle cx="38" cy="-15" r="13" fill="#ffae62" stroke="none" stroke-width="2"/>
+<path d="M-73 35L-26 -22 4 13 22 -2 73 35Z" stroke="none" stroke-width="0" fill="#e5ae8f"/>
+<circle cx="-28" cy="12" r="8" fill="none" stroke="#f0f6ff" stroke-width="2"/>
+<circle cx="-28" cy="12" r="3" fill="#0b1726" stroke="none" stroke-width="2"/>
+<circle cx="26" cy="-29" r="8" fill="none" stroke="#f0f6ff" stroke-width="2"/>
+<circle cx="26" cy="-29" r="3" fill="#0b1726" stroke="none" stroke-width="2"/>
+<circle cx="49" cy="28" r="8" fill="none" stroke="#f0f6ff" stroke-width="2"/>
+<circle cx="49" cy="28" r="3" fill="#0b1726" stroke="none" stroke-width="2"/>
+</g>
+<text x="785.0" y="279" text-anchor="middle" font-size="18" font-weight="500" fill="#58e4fa" data-max="278">最多 20 个点</text>
+</svg>

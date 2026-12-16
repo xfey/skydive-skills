@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Capture One Pro">
+  <defs>
+    <linearGradient id="body" x2=".8" y2="1">
+      <stop stop-color="#16334e"/><stop offset="1" stop-color="#060e20"/>
+    </linearGradient>
+    <linearGradient id="ring" x1=".15" y1="0" x2=".7" y2="1">
+      <stop stop-color="#70fffa"/><stop offset=".51" stop-color="#00d7f5"/><stop offset="1" stop-color="#0884fc"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#body)"/>
+  <circle cx="64" cy="64" r="45" fill="none" stroke="url(#ring)" stroke-width="13"/>
+  <path fill="#f0ffff" d="M47 49 65 36h11v56H62V53L47 64Z"/>
+</svg>

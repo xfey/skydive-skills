@@ -69,6 +69,66 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 - **[Tone Mapping compression and local contrast](./skills/image/affinity-photo/en/tone-mapping/SKILL.md)** — Fit extended values into a display range while controlling midtones, local detail and SDR clipping.
 - **[White Balance sampling and Vibrance](./skills/image/affinity-photo/en/white-balance-vibrance/SKILL.md)** — Neutralize a color cast and distinguish selective saturation gain from a uniform increase.
 
+### [Capture One Pro](./skills/image/capture-one/en/INDEX.md)
+
+- **[AI Crop reference framing and tethered alignment](./skills/image/capture-one/en/ai-crop/SKILL.md)** — AI Crop (16.4+) uses a subject or face as a positioning reference, so the crop can follow movement between frames.
+- **[AI Subject, Background, People and AI Select](./skills/image/capture-one/en/ai-masking/SKILL.md)** — Automatic masks create a local layer. AI Select adds an object to a chosen mask by click or rectangle.
+- **[Camera ICC profiles and base film curves](./skills/image/capture-one/en/base-characteristics/SKILL.md)** — Base Characteristics pairs a camera color interpretation with a tone response before creative adjustments.
+- **[Black & White channel mixing and Split Tones](./skills/image/capture-one/en/black-white/SKILL.md)** — The original hue determines which monochrome slider responds. Split Tones colors the resulting brightness regions.
+- **[Brush flow, Auto Mask and Magic Brush tolerance](./skills/image/capture-one/en/brush-edges/SKILL.md)** — A normal brush deposits mask density along a stroke. Magic Brush expands from sampled colors into similar areas.
+- **[Managed and referenced Catalog originals](./skills/image/capture-one/en/catalog-storage/SKILL.md)** — The Import To choice determines where the original lives. A single Catalog can use all three routes.
+- **[Clarity methods, Structure and Dehaze](./skills/image/capture-one/en/clarity-dehaze/SKILL.md)** — Clarity changes contrast around broad transitions. Structure works on finer texture. Dehaze also compensates for the color of haze.
+- **[Selective Adjustments Clipboard and layer transfer](./skills/image/capture-one/en/clipboard-layers/SKILL.md)** — The global clipboard can copy a mix of tool settings and individual layers. The double arrow on a tool limits the transfer to that tool.
+- **[Groups, Projects and Smart Album scope](./skills/image/capture-one/en/collections/SKILL.md)** — Use Library > User Collections to organize Catalog images independently of their disk folders.
+- **[Color Balance Master and 3-Way wheels](./skills/image/capture-one/en/color-balance/SKILL.md)** — The Master wheel biases the whole image. The three tonal wheels tint overlapping brightness regions.
+- **[Basic and Advanced Color Editor range masks](./skills/image/capture-one/en/color-editor-range/SKILL.md)** — Basic edits preset color families. Advanced isolates a sampled interval that can become a layer mask.
+- **[Add, subtract and intersect editable masks](./skills/image/capture-one/en/combine-masks/SKILL.md)** — In 16.7+, multiple mask components can share one layer, one set of adjustments and one opacity control.
+- **[Contact Sheets and legacy web galleries](./skills/image/capture-one/en/contact-sheets/SKILL.md)** — Contact Sheets replaced Web Contact Sheet in 16.7. The two commands produce different delivery formats.
+- **[Crop ratios, rotation and outside-image framing](./skills/image/capture-one/en/crop-rotation/SKILL.md)** — The crop rectangle defines framing independently of export scale. Rotation and keystone can move corners beyond recorded pixels.
+- **[Cull view, Face Focus and RAW Focus Mask](./skills/image/capture-one/en/cull-focus/SKILL.md)** — Cull uses embedded previews for speed. Evaluate fine focus in the main Viewer with the RAW file.
+- **[RGB, Luma and individual channel curves](./skills/image/capture-one/en/curve-channels/SKILL.md)** — A point on Curve maps an input tone along the bottom to an output value on the vertical axis.
+- **[Automatic dust detection and manual spot repair](./skills/image/capture-one/en/dust-spots/SKILL.md)** — Since 16.2, Dust Removal combines automatic detection with two separate manual cursors. Older builds call the shared tool Spot Removal.
+- **[Pack and unpack Enhanced Image Packages](./skills/image/capture-one/en/eip-packaging/SKILL.md)** — EIP bundles an editable RAW, adjustments and associated profiles for transport between Capture One installations.
+- **[Simultaneous Export Recipes and output sizing](./skills/image/capture-one/en/export-recipes/SKILL.md)** — Highlight a recipe to edit its settings. Check its box to include it in the export. These selections are independent.
+- **[Exposure, HDR recovery and clipping warnings](./skills/image/capture-one/en/exposure-hdr/SKILL.md)** — Exposure shifts the whole tonal scale. The High Dynamic Range tool redistributes tones within one file.
+- **[Linear and radial gradient handles](./skills/image/capture-one/en/gradient-handles/SKILL.md)** — Distance between the boundary lines controls transition width. The middle line marks half strength.
+- **[RAW exposure brackets and Merge to HDR](./skills/image/capture-one/en/hdr-merge/SKILL.md)** — Merge combines separate sensor exposures into a linear DNG. The High Dynamic Range sliders then adjust the result.
+- **[Import naming tokens and counter sources](./skills/image/capture-one/en/import-naming/SKILL.md)** — The tokens available in Format depend on whether Capture One is importing, tethering or exporting.
+- **[Keystone guides, four-point correction and Aspect](./skills/image/capture-one/en/keystone/SKILL.md)** — Rotation fixes a shared tilt. Keystone corrects lines that converge in perspective.
+- **[Keyword hierarchies and XMP synchronization](./skills/image/capture-one/en/keywords-xmp/SKILL.md)** — The Keyword Library holds reusable vocabulary. Keywords on a variant are assignments that can travel in an XMP sidecar.
+- **[Adjustment, Heal and Clone layers](./skills/image/capture-one/en/layer-types/SKILL.md)** — Layers & Masks separates local adjustments from pixel repairs. The global base is called Image Layer in newer builds.
+- **[Presets, layered Styles and adjustable opacity](./skills/image/capture-one/en/layered-styles/SKILL.md)** — A Preset stores one tool’s settings. A Style can combine several tools and preserve a layer structure.
+- **[LCC reference frames, lens cast and dust maps](./skills/image/capture-one/en/lcc-calibration/SKILL.md)** — Lens Cast Calibration measures uneven color and illumination across the frame with a translucent plate over the lens.
+- **[Lens profiles, falloff and color fringes](./skills/image/capture-one/en/lens-corrections/SKILL.md)** — The Lens Correction > Profile choice controls which optical corrections are available for a RAW file.
+- **[Auto Levels, channel mode and output limits](./skills/image/capture-one/en/levels/SKILL.md)** — The lower Levels handles define the input interval. The upper pair sets the destination values.
+- **[Capture One Live access and review feedback](./skills/image/capture-one/en/live-review/SKILL.md)** — A Live link follows a collection. Its contents can change while reviewers keep the same browser link.
+- **[Live View focus metering and bracket sequences](./skills/image/capture-one/en/live-view-focus/SKILL.md)** — Live View measures contrast inside a movable frame. Focus controls and metering depend on the camera and lens.
+- **[Luma Range handles, falloff and edge sensitivity](./skills/image/capture-one/en/luma-range/SKILL.md)** — Intersect a spatial mask with a brightness interval to limit a local adjustment to selected tones.
+- **[Mask visibility, inversion and edge refinement](./skills/image/capture-one/en/mask-refinement/SKILL.md)** — Inspect density in grayscale and edge placement in the colored overlay before changing mask geometry.
+- **[Local Moiré correction and Film Grain size](./skills/image/capture-one/en/moire-grain/SKILL.md)** — Moiré correction suppresses false patterns. Film Grain introduces controlled random texture independently of the original sensor noise.
+- **[Next Capture Adjustments and metadata sources](./skills/image/capture-one/en/next-capture-adjustments/SKILL.md)** — Tether > Next Capture Adjustments has separate sources for the ICC profile, metadata, adjustments and Styles.
+- **[Noise reduction, Single Pixel and Enhanced Denoise](./skills/image/capture-one/en/noise-reduction/SKILL.md)** — Separate random brightness variation, chroma blotches and isolated hot pixels before setting reduction strength.
+- **[Normalize to a sampled or numeric RGB target](./skills/image/capture-one/en/normalize/SKILL.md)** — Normalize adjusts exposure and white balance so a corresponding patch approaches a chosen color and brightness.
+- **[Overlay alignment, guides and grids](./skills/image/capture-one/en/overlay-guides/SKILL.md)** — A transparent overlay registers the image against a layout. Guides mark individual edges and a grid repeats divisions.
+- **[Panorama overlap, projection and stitch size](./skills/image/capture-one/en/panorama/SKILL.md)** — Panorama Stitch projects overlapping RAW frames onto a common surface and outputs a linear DNG.
+- **[Photoshop round trips with Edit With and Open With](./skills/image/capture-one/en/photoshop-roundtrip/SKILL.md)** — Edit With renders the adjusted variant and registers the derivative. Open With passes the existing file to an application.
+- **[Print layouts, margins and cell sizing](./skills/image/capture-one/en/print-layout/SKILL.md)** — Print layouts divide the page into image cells. The resizing rule decides what stays fixed when the grid changes.
+- **[Star ratings, color tags and combined filters](./skills/image/capture-one/en/ratings-filters/SKILL.md)** — Stars encode a rank. A color tag can track a separate state, so filtering can use both.
+- **[Cross Recipe Tokens, subfolders and watermarks](./skills/image/capture-one/en/recipe-destinations/SKILL.md)** — Shared tokens provide reusable values. Each recipe still has its own folder root, naming pattern and watermark.
+- **[Recipe Proofing and screen or print sharpening](./skills/image/capture-one/en/recipe-proofing/SKILL.md)** — Recipe Proofing simulates one output including its profile, scaling, compression, sharpening and watermark.
+- **[Smart Adjustments and Match Look references](./skills/image/capture-one/en/reference-matching/SKILL.md)** — Smart Adjustments adapts exposure and white balance to each frame. Match Look adds editable color and tone adjustments.
+- **[ReTether recovery and incoming preview timing](./skills/image/capture-one/en/retether-preview/SKILL.md)** — ReTether controls file transfer after a break. Auto Select controls which incoming file takes over the Viewer.
+- **[Retouch Faces, skin protection and eye offsets](./skills/image/capture-one/en/retouch-faces/SKILL.md)** — Retouch Faces arrived in 16.6. The 16.7 Retouch tab separates facial skin and eye controls.
+- **[Session folders and Favorites](./skills/image/capture-one/en/session-folders/SKILL.md)** — A Session follows folders on disk. A Catalog can index originals across several volumes.
+- **[Edge sharpening, threshold and halo suppression](./skills/image/capture-one/en/sharpening/SKILL.md)** — Sharpening increases local contrast on each side of an edge. Inspect at 100% to separate edge detail from noise.
+- **[Skin Tone reference and Uniformity controls](./skills/image/capture-one/en/skin-uniformity/SKILL.md)** — Uniformity pulls variations toward a sample. The regular adjustment sliders shift the selected colors together.
+- **[Speed Edit keys and relative batch changes](./skills/image/capture-one/en/speed-edit/SKILL.md)** — Hold a Speed Edit key to call up a temporary slider under the image. Tapping the same key can select a cursor tool.
+- **[Style Brushes and reusable local adjustments](./skills/image/capture-one/en/style-brushes/SKILL.md)** — A Style Brush combines a local correction with a brush. Its first stroke creates the named adjustment layer.
+- **[Tethered camera control, folders and filenames](./skills/image/capture-one/en/tether-routing/SKILL.md)** — Set the capture directory before building filenames from its name. Switching folders can then update both together.
+- **[New Variant, Clone Variant and Edit Selected](./skills/image/capture-one/en/variants-edit-selected/SKILL.md)** — Variants share one source file. The thick white thumbnail border identifies the primary variant within a selection.
+- **[White balance and anchored color readouts](./skills/image/capture-one/en/white-balance-readouts/SKILL.md)** — Balance from a neutral patch, then pin separate skin and neutral readouts to track how a correction propagates.
+- **[Custom tool tabs, workspaces and shortcut sets](./skills/image/capture-one/en/workspace-shortcuts/SKILL.md)** — Window layout and keyboard assignments switch independently. Save each through its own menu.
+
 ### [Adobe Lightroom Classic](./skills/image/lightroom-classic/en/INDEX.md)
 
 - **[Denoise, Raw Details and Super Resolution](./skills/image/lightroom-classic/en/ai-denoise/SKILL.md)** — Detail offers AI noise removal, raw demosaicing refinement and twofold linear enlargement for different source types.
