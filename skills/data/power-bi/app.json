@@ -1,0 +1,135 @@
+{
+  "id": "power-bi",
+  "name": "Microsoft Power BI Desktop",
+  "shortName": "Power BI",
+  "category": "data",
+  "aliases": [
+    "Power BI Desktop",
+    "Microsoft Power BI",
+    "PowerBI",
+    "PBI",
+    "Power Query",
+    "DAX",
+    "TMDL",
+    "PBIX",
+    "PBIP",
+    "商业智能",
+    "数据建模",
+    "交互式报表"
+  ],
+  "description": {
+    "en": "Prepare data in Power Query, model relationships and DAX calculations, and build interactive reports for the Power BI service.",
+    "zh-CN": "用 Power Query 整理数据，建立模型关系、编写 DAX 计算并制作可发布到 Power BI 服务的交互式报表。"
+  },
+  "website": "https://www.microsoft.com/en-us/power-platform/products/power-bi/desktop",
+  "os": [
+    "windows"
+  ],
+  "brandColor": "#F2C811",
+  "sections": [
+    {
+      "id": "power-query",
+      "title": {
+        "en": "Power Query",
+        "zh-CN": "Power Query 清洗"
+      },
+      "skills": [
+        "applied-steps-folding",
+        "types-locale",
+        "split-extract-examples",
+        "pivot-unpivot",
+        "group-by",
+        "merge-append",
+        "folder-combine",
+        "query-dependencies",
+        "source-parameters"
+      ]
+    },
+    {
+      "id": "data-modeling",
+      "title": {
+        "en": "Data Modeling",
+        "zh-CN": "数据建模"
+      },
+      "skills": [
+        "desktop-views",
+        "storage-modes",
+        "relationship-direction",
+        "date-roles",
+        "mark-date-table",
+        "model-layouts",
+        "field-properties",
+        "hierarchy-sort"
+      ]
+    },
+    {
+      "id": "dax-calculations",
+      "title": {
+        "en": "DAX & Calculations",
+        "zh-CN": "DAX 与计算"
+      },
+      "skills": [
+        "model-calculations",
+        "calculate-context",
+        "iterators-variables",
+        "time-intelligence",
+        "calculation-groups",
+        "visual-calculations",
+        "dax-query-view",
+        "tmdl-scripts",
+        "numeric-range"
+      ]
+    },
+    {
+      "id": "visuals-formatting",
+      "title": {
+        "en": "Visuals & Analytics",
+        "zh-CN": "视觉对象与分析"
+      },
+      "skills": [
+        "on-object-building",
+        "conditional-formatting",
+        "small-multiples",
+        "analytics-lines",
+        "forecast-anomalies",
+        "dynamic-text",
+        "report-themes",
+        "mobile-layout"
+      ]
+    },
+    {
+      "id": "interactivity-navigation",
+      "title": {
+        "en": "Filters & Interactivity",
+        "zh-CN": "筛选与交互导航"
+      },
+      "skills": [
+        "filter-scopes",
+        "slicer-styles",
+        "sync-slicers",
+        "edit-interactions",
+        "field-parameters",
+        "bookmark-visibility",
+        "button-navigation",
+        "drillthrough-pages",
+        "report-page-tooltips",
+        "keyboard-focus"
+      ]
+    },
+    {
+      "id": "governance-publish",
+      "title": {
+        "en": "Performance & Publish",
+        "zh-CN": "性能、安全与发布"
+      },
+      "skills": [
+        "performance-analyzer",
+        "row-level-security",
+        "incremental-refresh",
+        "project-formats",
+        "export-pdf-powerpoint",
+        "publish-workspace"
+      ]
+    }
+  ]
+}

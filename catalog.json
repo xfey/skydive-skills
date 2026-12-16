@@ -494,6 +494,152 @@
       "indexPath": "skills/audio/logic-pro/INDEX.md"
     },
     {
+      "id": "power-bi",
+      "name": "Microsoft Power BI Desktop",
+      "shortName": "Power BI",
+      "category": "data",
+      "aliases": [
+        "Power BI Desktop",
+        "Microsoft Power BI",
+        "PowerBI",
+        "PBI",
+        "Power Query",
+        "DAX",
+        "TMDL",
+        "PBIX",
+        "PBIP",
+        "商业智能",
+        "数据建模",
+        "交互式报表"
+      ],
+      "description": {
+        "en": "Prepare data in Power Query, model relationships and DAX calculations, and build interactive reports for the Power BI service.",
+        "zh-CN": "用 Power Query 整理数据，建立模型关系、编写 DAX 计算并制作可发布到 Power BI 服务的交互式报表。"
+      },
+      "website": "https://www.microsoft.com/en-us/power-platform/products/power-bi/desktop",
+      "os": [
+        "windows"
+      ],
+      "brandColor": "#F2C811",
+      "icon": "skills/data/power-bi/icon.svg",
+      "languages": [
+        "en",
+        "zh-CN"
+      ],
+      "skillCounts": {
+        "en": 50,
+        "zh-CN": 50
+      },
+      "uniqueSkillCount": 50,
+      "indexPath": "skills/data/power-bi/INDEX.md",
+      "sections": [
+        {
+          "id": "power-query",
+          "title": {
+            "en": "Power Query",
+            "zh-CN": "Power Query 清洗"
+          },
+          "skills": [
+            "applied-steps-folding",
+            "types-locale",
+            "split-extract-examples",
+            "pivot-unpivot",
+            "group-by",
+            "merge-append",
+            "folder-combine",
+            "query-dependencies",
+            "source-parameters"
+          ]
+        },
+        {
+          "id": "data-modeling",
+          "title": {
+            "en": "Data Modeling",
+            "zh-CN": "数据建模"
+          },
+          "skills": [
+            "desktop-views",
+            "storage-modes",
+            "relationship-direction",
+            "date-roles",
+            "mark-date-table",
+            "model-layouts",
+            "field-properties",
+            "hierarchy-sort"
+          ]
+        },
+        {
+          "id": "dax-calculations",
+          "title": {
+            "en": "DAX & Calculations",
+            "zh-CN": "DAX 与计算"
+          },
+          "skills": [
+            "model-calculations",
+            "calculate-context",
+            "iterators-variables",
+            "time-intelligence",
+            "calculation-groups",
+            "visual-calculations",
+            "dax-query-view",
+            "tmdl-scripts",
+            "numeric-range"
+          ]
+        },
+        {
+          "id": "visuals-formatting",
+          "title": {
+            "en": "Visuals & Analytics",
+            "zh-CN": "视觉对象与分析"
+          },
+          "skills": [
+            "on-object-building",
+            "conditional-formatting",
+            "small-multiples",
+            "analytics-lines",
+            "forecast-anomalies",
+            "dynamic-text",
+            "report-themes",
+            "mobile-layout"
+          ]
+        },
+        {
+          "id": "interactivity-navigation",
+          "title": {
+            "en": "Filters & Interactivity",
+            "zh-CN": "筛选与交互导航"
+          },
+          "skills": [
+            "filter-scopes",
+            "slicer-styles",
+            "sync-slicers",
+            "edit-interactions",
+            "field-parameters",
+            "bookmark-visibility",
+            "button-navigation",
+            "drillthrough-pages",
+            "report-page-tooltips",
+            "keyboard-focus"
+          ]
+        },
+        {
+          "id": "governance-publish",
+          "title": {
+            "en": "Performance & Publish",
+            "zh-CN": "性能、安全与发布"
+          },
+          "skills": [
+            "performance-analyzer",
+            "row-level-security",
+            "incremental-refresh",
+            "project-formats",
+            "export-pdf-powerpoint",
+            "publish-workspace"
+          ]
+        }
+      ]
+    },
+    {
       "id": "qgis",
       "name": "QGIS",
       "shortName": "QGIS",
@@ -40662,6 +40808,4342 @@
         "skills/audio/logic-pro/zh-CN/vca-faders/assets/diagram.svg"
       ],
       "imageCount": 1
+    },
+    {
+      "id": "power-bi/en/analytics-lines",
+      "slug": "analytics-lines",
+      "name": "power-bi-analytics-lines",
+      "title": "Reference lines, trends and error bars",
+      "description": "Compare a series with a fixed target, a dynamic statistic or per-point bounds.",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Analytics",
+        "Constant line",
+        "Trend line",
+        "Error bars"
+      ],
+      "sources": [
+        {
+          "title": "Use the Analytics pane in Power BI | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-analytics-pane"
+        },
+        {
+          "title": "Line charts in Power BI | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-line-chart"
+        }
+      ],
+      "path": "skills/data/power-bi/en/analytics-lines/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/en/analytics-lines/SKILL.md",
+      "webPath": "skills/data/power-bi/en/analytics-lines/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/en/analytics-lines/",
+      "assets": [
+        "skills/data/power-bi/en/analytics-lines/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "visuals-formatting"
+    },
+    {
+      "id": "power-bi/en/applied-steps-folding",
+      "slug": "applied-steps-folding",
+      "name": "power-bi-applied-steps-folding",
+      "title": "Applied Steps and the query folding boundary",
+      "description": "Trace which transformations Power Query delegates to the source.",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Power Query",
+        "Applied Steps",
+        "Query folding",
+        "View Native Query"
+      ],
+      "sources": [
+        {
+          "title": "Query overview in Power BI Desktop | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-query-overview"
+        },
+        {
+          "title": "Using the Applied Steps list | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-query/applied-steps"
+        },
+        {
+          "title": "Query folding examples | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-query/query-folding-examples"
+        },
+        {
+          "title": "Query folding guidance in Power BI Desktop | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/guidance/power-query-folding"
+        }
+      ],
+      "path": "skills/data/power-bi/en/applied-steps-folding/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/en/applied-steps-folding/SKILL.md",
+      "webPath": "skills/data/power-bi/en/applied-steps-folding/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/en/applied-steps-folding/",
+      "assets": [
+        "skills/data/power-bi/en/applied-steps-folding/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "power-query"
+    },
+    {
+      "id": "power-bi/en/bookmark-visibility",
+      "slug": "bookmark-visibility",
+      "name": "power-bi-bookmark-visibility",
+      "title": "Bookmarks and Selection pane visibility toggles",
+      "description": "Toggle layers with buttons while preserving the reader's slicer choices.",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Bookmarks",
+        "Selection pane",
+        "Selected visuals",
+        "Buttons"
+      ],
+      "sources": [
+        {
+          "title": "Create report bookmarks in Power BI to share insights and build stories | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-bookmarks"
+        },
+        {
+          "title": "Create and configure buttons in Power BI reports | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-buttons"
+        },
+        {
+          "title": "Keyboard shortcuts in Power BI Desktop | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-accessibility-keyboard-shortcuts"
+        }
+      ],
+      "path": "skills/data/power-bi/en/bookmark-visibility/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/en/bookmark-visibility/SKILL.md",
+      "webPath": "skills/data/power-bi/en/bookmark-visibility/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/en/bookmark-visibility/",
+      "assets": [
+        "skills/data/power-bi/en/bookmark-visibility/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "interactivity-navigation"
+    },
+    {
+      "id": "power-bi/en/button-navigation",
+      "slug": "button-navigation",
+      "name": "power-bi-button-navigation",
+      "title": "Page navigators and conditional button destinations",
+      "description": "Choose automatic page links, bookmark groups or a destination driven by a measure.",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Page navigation",
+        "Bookmark navigator",
+        "Button action"
+      ],
+      "sources": [
+        {
+          "title": "Create page and bookmark navigators | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/button-navigators"
+        },
+        {
+          "title": "Create and configure buttons in Power BI reports | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-buttons"
+        }
+      ],
+      "path": "skills/data/power-bi/en/button-navigation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/en/button-navigation/SKILL.md",
+      "webPath": "skills/data/power-bi/en/button-navigation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/en/button-navigation/",
+      "assets": [
+        "skills/data/power-bi/en/button-navigation/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "interactivity-navigation"
+    },
+    {
+      "id": "power-bi/en/calculate-context",
+      "slug": "calculate-context",
+      "name": "power-bi-calculate-context",
+      "title": "CALCULATE, context transition and visual totals",
+      "description": "Choose which filters a denominator removes and which selections it retains.",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "CALCULATE",
+        "Filter context",
+        "ALLSELECTED",
+        "ALLEXCEPT",
+        "REMOVEFILTERS"
+      ],
+      "sources": [
+        {
+          "title": "CALCULATE | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/dax/calculate-function-dax"
+        },
+        {
+          "title": "ALLSELECTED | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/dax/allselected-function-dax"
+        },
+        {
+          "title": "Learn DAX basics in Power BI Desktop | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-quickstart-learn-dax-basics"
+        },
+        {
+          "title": "Create and use parameters to visualize variables in Power BI Desktop | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-what-if"
+        }
+      ],
+      "path": "skills/data/power-bi/en/calculate-context/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/en/calculate-context/SKILL.md",
+      "webPath": "skills/data/power-bi/en/calculate-context/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/en/calculate-context/",
+      "assets": [
+        "skills/data/power-bi/en/calculate-context/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "dax-calculations"
+    },
+    {
+      "id": "power-bi/en/calculation-groups",
+      "slug": "calculation-groups",
+      "name": "power-bi-calculation-groups",
+      "title": "Calculation groups and dynamic format strings",
+      "description": "Apply a reusable time transformation to explicit measures and format each item independently.",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Calculation group",
+        "Calculation items",
+        "SELECTEDMEASURE",
+        "Dynamic format string"
+      ],
+      "sources": [
+        {
+          "title": "Create calculation groups | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/calculation-groups"
+        },
+        {
+          "title": "Work with Model explorer | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/model-explorer"
+        },
+        {
+          "title": "Create dynamic format strings for measures | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-dynamic-format-strings"
+        }
+      ],
+      "path": "skills/data/power-bi/en/calculation-groups/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/en/calculation-groups/SKILL.md",
+      "webPath": "skills/data/power-bi/en/calculation-groups/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/en/calculation-groups/",
+      "assets": [
+        "skills/data/power-bi/en/calculation-groups/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "dax-calculations"
+    },
+    {
+      "id": "power-bi/en/conditional-formatting",
+      "slug": "conditional-formatting",
+      "name": "power-bi-conditional-formatting",
+      "title": "Conditional colors, data bars, icons and links",
+      "description": "Drive a table or matrix cell's appearance from an aggregated value or DAX expression.",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Conditional formatting",
+        "Data bars",
+        "Icons",
+        "Field value",
+        "Web URL"
+      ],
+      "sources": [
+        {
+          "title": "Apply conditional formatting in tables and matrices | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-conditional-table-formatting"
+        },
+        {
+          "title": "Add hyperlinks (URLs) to a table or matrix | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/power-bi-hyperlinks-in-tables"
+        }
+      ],
+      "path": "skills/data/power-bi/en/conditional-formatting/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/en/conditional-formatting/SKILL.md",
+      "webPath": "skills/data/power-bi/en/conditional-formatting/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/en/conditional-formatting/",
+      "assets": [
+        "skills/data/power-bi/en/conditional-formatting/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "visuals-formatting"
+    },
+    {
+      "id": "power-bi/en/date-roles",
+      "slug": "date-roles",
+      "name": "power-bi-date-roles",
+      "title": "Active paths, role-playing dates and USERELATIONSHIP",
+      "description": "Use an alternate date key for one measure or expose two independent date slicers.",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Role-playing dimensions",
+        "Inactive relationships",
+        "USERELATIONSHIP"
+      ],
+      "sources": [
+        {
+          "title": "Active vs inactive relationship guidance | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/guidance/relationships-active-inactive"
+        },
+        {
+          "title": "Create and manage relationships in Power BI Desktop | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-create-and-manage-relationships"
+        },
+        {
+          "title": "USERELATIONSHIP | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/dax/userelationship-function-dax"
+        }
+      ],
+      "path": "skills/data/power-bi/en/date-roles/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/en/date-roles/SKILL.md",
+      "webPath": "skills/data/power-bi/en/date-roles/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/en/date-roles/",
+      "assets": [
+        "skills/data/power-bi/en/date-roles/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "data-modeling"
+    },
+    {
+      "id": "power-bi/en/dax-query-view",
+      "slug": "dax-query-view",
+      "name": "power-bi-dax-query-view",
+      "title": "DAX query view and query-scoped measures",
+      "description": "Run table expressions and promote selected measure definitions to an editable model.",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "DAX query view",
+        "EVALUATE",
+        "DEFINE MEASURE",
+        "Quick queries"
+      ],
+      "sources": [
+        {
+          "title": "Work with DAX query view | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/dax-query-view"
+        },
+        {
+          "title": "Use Performance Analyzer to examine report performance | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/performance-analyzer"
+        }
+      ],
+      "path": "skills/data/power-bi/en/dax-query-view/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/en/dax-query-view/SKILL.md",
+      "webPath": "skills/data/power-bi/en/dax-query-view/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/en/dax-query-view/",
+      "assets": [
+        "skills/data/power-bi/en/dax-query-view/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "dax-calculations"
+    },
+    {
+      "id": "power-bi/en/desktop-views",
+      "slug": "desktop-views",
+      "name": "power-bi-desktop-views",
+      "title": "Desktop views and model boundaries",
+      "description": "Choose a workspace for inspecting loaded rows, editing metadata or testing a query.",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Report view",
+        "Table view",
+        "Model view",
+        "DAX",
+        "TMDL"
+      ],
+      "sources": [
+        {
+          "title": "What is Power BI? | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/fundamentals/desktop-what-is-desktop"
+        },
+        {
+          "title": "Work with Table view in Power BI Desktop | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/connect-data/desktop-data-view"
+        },
+        {
+          "title": "Work with Modeling view in Power BI Desktop | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-modeling-view"
+        },
+        {
+          "title": "Work with DAX query view | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/dax-query-view"
+        },
+        {
+          "title": "Work with TMDL view | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-tmdl-view"
+        },
+        {
+          "title": "Query overview in Power BI Desktop | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-query-overview"
+        }
+      ],
+      "path": "skills/data/power-bi/en/desktop-views/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/en/desktop-views/SKILL.md",
+      "webPath": "skills/data/power-bi/en/desktop-views/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/en/desktop-views/",
+      "assets": [
+        "skills/data/power-bi/en/desktop-views/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "data-modeling"
+    },
+    {
+      "id": "power-bi/en/drillthrough-pages",
+      "slug": "drillthrough-pages",
+      "name": "power-bi-drillthrough-pages",
+      "title": "Drillthrough filters, extra context and Back",
+      "description": "Pass a selected key to a detail page and choose which surrounding filters travel with it.",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Drillthrough",
+        "Keep all filters",
+        "Back button"
+      ],
+      "sources": [
+        {
+          "title": "Drillthrough in Power BI reports: Navigate to detailed insights | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-drillthrough"
+        },
+        {
+          "title": "Use report page drillthrough | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/guidance/report-drillthrough"
+        },
+        {
+          "title": "Create and configure buttons in Power BI reports | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-buttons"
+        },
+        {
+          "title": "Add a filter to a report in Power BI | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/power-bi-report-add-filter"
+        }
+      ],
+      "path": "skills/data/power-bi/en/drillthrough-pages/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/en/drillthrough-pages/SKILL.md",
+      "webPath": "skills/data/power-bi/en/drillthrough-pages/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/en/drillthrough-pages/",
+      "assets": [
+        "skills/data/power-bi/en/drillthrough-pages/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "interactivity-navigation"
+    },
+    {
+      "id": "power-bi/en/dynamic-text",
+      "slug": "dynamic-text",
+      "name": "power-bi-dynamic-text",
+      "title": "Dynamic titles and smart narrative values",
+      "description": "Bind a visual title and editable narrative text to filter-aware measures.",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Dynamic titles",
+        "Smart narrative",
+        "SELECTEDVALUE"
+      ],
+      "sources": [
+        {
+          "title": "Create expression-based titles and subtitles | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-conditional-format-visual-titles"
+        },
+        {
+          "title": "Create smart narrative summaries | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-smart-narrative"
+        }
+      ],
+      "path": "skills/data/power-bi/en/dynamic-text/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/en/dynamic-text/SKILL.md",
+      "webPath": "skills/data/power-bi/en/dynamic-text/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/en/dynamic-text/",
+      "assets": [
+        "skills/data/power-bi/en/dynamic-text/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "visuals-formatting"
+    },
+    {
+      "id": "power-bi/en/edit-interactions",
+      "slug": "edit-interactions",
+      "name": "power-bi-edit-interactions",
+      "title": "Edit interactions by source and target",
+      "description": "Assign filter, highlight or no response separately for each directed visual pair.",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Edit interactions",
+        "Cross-filter",
+        "Cross-highlight"
+      ],
+      "sources": [
+        {
+          "title": "Change how visuals interact in a Power BI report | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/service-reports-visual-interactions"
+        },
+        {
+          "title": "Slicers overview in Power BI | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-slicers"
+        }
+      ],
+      "path": "skills/data/power-bi/en/edit-interactions/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/en/edit-interactions/SKILL.md",
+      "webPath": "skills/data/power-bi/en/edit-interactions/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/en/edit-interactions/",
+      "assets": [
+        "skills/data/power-bi/en/edit-interactions/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "interactivity-navigation"
+    },
+    {
+      "id": "power-bi/en/export-pdf-powerpoint",
+      "slug": "export-pdf-powerpoint",
+      "name": "power-bi-export-pdf-powerpoint",
+      "title": "PDF pages and static PowerPoint export",
+      "description": "Choose the Desktop or service export path and control the captured report state.",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Export",
+        "PDF",
+        "PowerPoint",
+        "Current values"
+      ],
+      "sources": [
+        {
+          "title": "Export Power BI reports to PDF | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/collaborate-share/end-user-pdf"
+        },
+        {
+          "title": "Export a report to PowerPoint | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/collaborate-share/end-user-powerpoint"
+        },
+        {
+          "title": "Publish semantic models and reports from Power BI Desktop | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-upload-desktop-files"
+        }
+      ],
+      "path": "skills/data/power-bi/en/export-pdf-powerpoint/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/en/export-pdf-powerpoint/SKILL.md",
+      "webPath": "skills/data/power-bi/en/export-pdf-powerpoint/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/en/export-pdf-powerpoint/",
+      "assets": [
+        "skills/data/power-bi/en/export-pdf-powerpoint/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "governance-publish"
+    },
+    {
+      "id": "power-bi/en/field-parameters",
+      "slug": "field-parameters",
+      "name": "power-bi-field-parameters",
+      "title": "Field parameters for dynamic axes and measures",
+      "description": "Bind two independent slicers to the grouping and value fields of one visual.",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Field parameters",
+        "Dynamic axis",
+        "NAMEOF",
+        "Measure switcher"
+      ],
+      "sources": [
+        {
+          "title": "Use field parameters to let report readers change visuals | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/power-bi-field-parameters"
+        },
+        {
+          "title": "Slicers overview in Power BI | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-slicers"
+        }
+      ],
+      "path": "skills/data/power-bi/en/field-parameters/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/en/field-parameters/SKILL.md",
+      "webPath": "skills/data/power-bi/en/field-parameters/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/en/field-parameters/",
+      "assets": [
+        "skills/data/power-bi/en/field-parameters/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "interactivity-navigation"
+    },
+    {
+      "id": "power-bi/en/field-properties",
+      "slug": "field-properties",
+      "name": "power-bi-field-properties",
+      "title": "Display folders, summarization and data categories",
+      "description": "Organize model fields and define their default aggregation, format and rendering.",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Display folder",
+        "Summarization",
+        "Data category",
+        "Image URL"
+      ],
+      "sources": [
+        {
+          "title": "Create measures for data analysis in Power BI Desktop | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-measures"
+        },
+        {
+          "title": "Specify data categories in Power BI Desktop | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-data-categorization"
+        },
+        {
+          "title": "Display images in a table, matrix, or slicer in a report | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/power-bi-images-tables"
+        },
+        {
+          "title": "Work with aggregates (sum, average, and so on) in Power BI | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/service-aggregates"
+        },
+        {
+          "title": "Add hyperlinks (URLs) to a table or matrix | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/power-bi-hyperlinks-in-tables"
+        }
+      ],
+      "path": "skills/data/power-bi/en/field-properties/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/en/field-properties/SKILL.md",
+      "webPath": "skills/data/power-bi/en/field-properties/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/en/field-properties/",
+      "assets": [
+        "skills/data/power-bi/en/field-properties/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "data-modeling"
+    },
+    {
+      "id": "power-bi/en/filter-scopes",
+      "slug": "filter-scopes",
+      "name": "power-bi-filter-scopes",
+      "title": "Filter scopes, locks and hidden cards",
+      "description": "Apply report, page and visual constraints while controlling which cards readers can change.",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Filters pane",
+        "Visual filters",
+        "Page filters",
+        "Lock filter"
+      ],
+      "sources": [
+        {
+          "title": "Add a filter to a report in Power BI | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/power-bi-report-add-filter"
+        },
+        {
+          "title": "Format filters in Power BI reports | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/power-bi-report-filter"
+        }
+      ],
+      "path": "skills/data/power-bi/en/filter-scopes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/en/filter-scopes/SKILL.md",
+      "webPath": "skills/data/power-bi/en/filter-scopes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/en/filter-scopes/",
+      "assets": [
+        "skills/data/power-bi/en/filter-scopes/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "interactivity-navigation"
+    },
+    {
+      "id": "power-bi/en/folder-combine",
+      "slug": "folder-combine",
+      "name": "power-bi-folder-combine",
+      "title": "Folder Combine and the generated function",
+      "description": "Filter the file list and edit the sample transformation applied to each binary.",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Power Query",
+        "Folder",
+        "Combine Files",
+        "Custom function"
+      ],
+      "sources": [
+        {
+          "title": "Combine files (binaries) in Power BI Desktop | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-combine-binaries"
+        },
+        {
+          "title": "Combine files overview | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-query/combine-files-overview"
+        }
+      ],
+      "path": "skills/data/power-bi/en/folder-combine/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/en/folder-combine/SKILL.md",
+      "webPath": "skills/data/power-bi/en/folder-combine/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/en/folder-combine/",
+      "assets": [
+        "skills/data/power-bi/en/folder-combine/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "power-query"
+    },
+    {
+      "id": "power-bi/en/forecast-anomalies",
+      "slug": "forecast-anomalies",
+      "name": "power-bi-forecast-anomalies",
+      "title": "Line chart forecasts and anomaly detection",
+      "description": "Separate a future confidence band from unusual points in observed history.",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Forecast",
+        "Anomaly detection",
+        "Line chart"
+      ],
+      "sources": [
+        {
+          "title": "Use the Analytics pane in Power BI | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-analytics-pane"
+        },
+        {
+          "title": "Anomaly detection tutorial for Power BI | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-anomaly-detection"
+        }
+      ],
+      "path": "skills/data/power-bi/en/forecast-anomalies/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/en/forecast-anomalies/SKILL.md",
+      "webPath": "skills/data/power-bi/en/forecast-anomalies/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/en/forecast-anomalies/",
+      "assets": [
+        "skills/data/power-bi/en/forecast-anomalies/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "visuals-formatting"
+    },
+    {
+      "id": "power-bi/en/group-by",
+      "slug": "group-by",
+      "name": "power-bi-group-by",
+      "title": "Group By with scalar and nested outputs",
+      "description": "Combine counts, totals and retained rows at a chosen key grain.",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Power Query",
+        "Group By",
+        "All Rows",
+        "Table.Max"
+      ],
+      "sources": [
+        {
+          "title": "Grouping or summarizing rows | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-query/group-by"
+        },
+        {
+          "title": "Use Power Query to transform data | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-query/power-query-ui"
+        }
+      ],
+      "path": "skills/data/power-bi/en/group-by/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/en/group-by/SKILL.md",
+      "webPath": "skills/data/power-bi/en/group-by/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/en/group-by/",
+      "assets": [
+        "skills/data/power-bi/en/group-by/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "power-query"
+    },
+    {
+      "id": "power-bi/en/hierarchy-sort",
+      "slug": "hierarchy-sort",
+      "name": "power-bi-hierarchy-sort",
+      "title": "Hierarchy levels and Sort by column",
+      "description": "Order month labels by number and control whether a drill retains parent groups.",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Hierarchy",
+        "Sort by column",
+        "Drill down",
+        "Month order"
+      ],
+      "sources": [
+        {
+          "title": "Sort one column by another column in Power BI | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-sort-by-column"
+        },
+        {
+          "title": "Line charts in Power BI | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-line-chart"
+        },
+        {
+          "title": "Use drill mode to explore visuals in the Power BI service | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/consumer/end-user-drill"
+        },
+        {
+          "title": "Understand star schema and the importance for Power BI | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/guidance/star-schema"
+        },
+        {
+          "title": "Configure hierarchies | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/training/modules/configure-semantic-model-power-bi/5-hierarchies"
+        }
+      ],
+      "path": "skills/data/power-bi/en/hierarchy-sort/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/en/hierarchy-sort/SKILL.md",
+      "webPath": "skills/data/power-bi/en/hierarchy-sort/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/en/hierarchy-sort/",
+      "assets": [
+        "skills/data/power-bi/en/hierarchy-sort/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "data-modeling"
+    },
+    {
+      "id": "power-bi/en/incremental-refresh",
+      "slug": "incremental-refresh",
+      "name": "power-bi-incremental-refresh",
+      "title": "Incremental refresh windows and partition boundaries",
+      "description": "Bind RangeStart and RangeEnd, then separate retained history from the refresh interval.",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Incremental refresh",
+        "RangeStart",
+        "RangeEnd",
+        "Partitions"
+      ],
+      "sources": [
+        {
+          "title": "Configure incremental refresh and real-time data | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/connect-data/incremental-refresh-configure"
+        },
+        {
+          "title": "Query folding examples | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-query/query-folding-examples"
+        },
+        {
+          "title": "Using parameters | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-query/power-query-query-parameters"
+        }
+      ],
+      "path": "skills/data/power-bi/en/incremental-refresh/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/en/incremental-refresh/SKILL.md",
+      "webPath": "skills/data/power-bi/en/incremental-refresh/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/en/incremental-refresh/",
+      "assets": [
+        "skills/data/power-bi/en/incremental-refresh/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "governance-publish"
+    },
+    {
+      "id": "power-bi/en/iterators-variables",
+      "slug": "iterators-variables",
+      "name": "power-bi-iterators-variables",
+      "title": "SUMX, AVERAGEX, RANKX and VAR debugging",
+      "description": "Set the iteration grain, choose tie behavior and inspect intermediate DAX results.",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "DAX",
+        "SUMX",
+        "AVERAGEX",
+        "RANKX",
+        "VAR"
+      ],
+      "sources": [
+        {
+          "title": "RANKX | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/dax/rankx-function-dax"
+        },
+        {
+          "title": "Use variables to improve your DAX formulas | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/dax/best-practices/dax-variables"
+        },
+        {
+          "title": "Learn DAX basics in Power BI Desktop | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-quickstart-learn-dax-basics"
+        },
+        {
+          "title": "Keyboard shortcuts in Power BI Desktop | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-accessibility-keyboard-shortcuts"
+        }
+      ],
+      "path": "skills/data/power-bi/en/iterators-variables/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/en/iterators-variables/SKILL.md",
+      "webPath": "skills/data/power-bi/en/iterators-variables/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/en/iterators-variables/",
+      "assets": [
+        "skills/data/power-bi/en/iterators-variables/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "dax-calculations"
+    },
+    {
+      "id": "power-bi/en/keyboard-focus",
+      "slug": "keyboard-focus",
+      "name": "power-bi-keyboard-focus",
+      "title": "Keyboard focus, visual layers and stacking order",
+      "description": "Navigate report sections and data points, then adjust placement from the keyboard.",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Windows",
+        "Keyboard shortcuts",
+        "Selection pane"
+      ],
+      "sources": [
+        {
+          "title": "Keyboard shortcuts in Power BI Desktop | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-accessibility-keyboard-shortcuts"
+        }
+      ],
+      "path": "skills/data/power-bi/en/keyboard-focus/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/en/keyboard-focus/SKILL.md",
+      "webPath": "skills/data/power-bi/en/keyboard-focus/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/en/keyboard-focus/",
+      "assets": [
+        "skills/data/power-bi/en/keyboard-focus/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "interactivity-navigation"
+    },
+    {
+      "id": "power-bi/en/mark-date-table",
+      "slug": "mark-date-table",
+      "name": "power-bi-mark-date-table",
+      "title": "Mark as date table and Auto date/time",
+      "description": "Set one calendar for classic time intelligence and replace hidden date hierarchies.",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Mark as date table",
+        "Auto date/time",
+        "Time intelligence"
+      ],
+      "sources": [
+        {
+          "title": "Set and use date tables in Power BI Desktop | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-date-tables"
+        },
+        {
+          "title": "Apply auto date/time in Power BI Desktop | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-auto-date-time"
+        },
+        {
+          "title": "Design guidance for date tables in Power BI Desktop | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/guidance/model-date-tables"
+        },
+        {
+          "title": "Dynamic M query parameters in Power BI Desktop | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/connect-data/desktop-dynamic-m-query-parameters"
+        }
+      ],
+      "path": "skills/data/power-bi/en/mark-date-table/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/en/mark-date-table/SKILL.md",
+      "webPath": "skills/data/power-bi/en/mark-date-table/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/en/mark-date-table/",
+      "assets": [
+        "skills/data/power-bi/en/mark-date-table/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "data-modeling"
+    },
+    {
+      "id": "power-bi/en/merge-append",
+      "slug": "merge-append",
+      "name": "power-bi-merge-append",
+      "title": "Merge join kinds, fuzzy keys and Append",
+      "description": "Match rows by key or stack tables by column name.",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Power Query",
+        "Merge Queries",
+        "Fuzzy matching",
+        "Append Queries"
+      ],
+      "sources": [
+        {
+          "title": "Merge queries overview | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-query/merge-queries-overview"
+        },
+        {
+          "title": "Fuzzy merge | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-query/merge-queries-fuzzy-match"
+        },
+        {
+          "title": "Append queries | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-query/append-queries"
+        },
+        {
+          "title": "Shape and combine data in Power BI Desktop | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-shape-and-combine-data"
+        }
+      ],
+      "path": "skills/data/power-bi/en/merge-append/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/en/merge-append/SKILL.md",
+      "webPath": "skills/data/power-bi/en/merge-append/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/en/merge-append/",
+      "assets": [
+        "skills/data/power-bi/en/merge-append/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "power-query"
+    },
+    {
+      "id": "power-bi/en/mobile-layout",
+      "slug": "mobile-layout",
+      "name": "power-bi-mobile-layout",
+      "title": "Mobile layout and independent format overrides",
+      "description": "Arrange existing visuals on a phone canvas and detach individual style properties.",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Mobile layout",
+        "Page visuals",
+        "Formatting"
+      ],
+      "sources": [
+        {
+          "title": "Mobile layout view in Power BI | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/power-bi-create-mobile-optimized-report-mobile-layout-view"
+        },
+        {
+          "title": "Optimize visual formatting | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/power-bi-create-mobile-optimized-report-format-visuals"
+        }
+      ],
+      "path": "skills/data/power-bi/en/mobile-layout/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/en/mobile-layout/SKILL.md",
+      "webPath": "skills/data/power-bi/en/mobile-layout/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/en/mobile-layout/",
+      "assets": [
+        "skills/data/power-bi/en/mobile-layout/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "visuals-formatting"
+    },
+    {
+      "id": "power-bi/en/model-calculations",
+      "slug": "model-calculations",
+      "name": "power-bi-model-calculations",
+      "title": "Measures, calculated columns and calculated tables",
+      "description": "Choose an evaluation context and decide which results to store in an Import model.",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "DAX",
+        "Measures",
+        "Calculated columns",
+        "Calculated tables",
+        "Row context"
+      ],
+      "sources": [
+        {
+          "title": "Use calculation options in Power BI Desktop | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-calculations-options"
+        },
+        {
+          "title": "Create calculated columns in Power BI Desktop | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-calculated-columns"
+        },
+        {
+          "title": "Create calculated tables in Power BI Desktop | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-calculated-tables"
+        },
+        {
+          "title": "Learn DAX basics in Power BI Desktop | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-quickstart-learn-dax-basics"
+        },
+        {
+          "title": "Create and use parameters to visualize variables in Power BI Desktop | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-what-if"
+        },
+        {
+          "title": "Dynamic M query parameters in Power BI Desktop | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/connect-data/desktop-dynamic-m-query-parameters"
+        }
+      ],
+      "path": "skills/data/power-bi/en/model-calculations/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/en/model-calculations/SKILL.md",
+      "webPath": "skills/data/power-bi/en/model-calculations/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/en/model-calculations/",
+      "assets": [
+        "skills/data/power-bi/en/model-calculations/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "dax-calculations"
+    },
+    {
+      "id": "power-bi/en/model-layouts",
+      "slug": "model-layouts",
+      "name": "power-bi-model-layouts",
+      "title": "Model diagrams, layouts and bulk properties",
+      "description": "Isolate a connected set of tables and edit common properties together.",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Model view",
+        "Layouts",
+        "Model explorer"
+      ],
+      "sources": [
+        {
+          "title": "Work with Modeling view in Power BI Desktop | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-modeling-view"
+        },
+        {
+          "title": "Work with Model explorer | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/model-explorer"
+        },
+        {
+          "title": "Keyboard shortcuts in Power BI Desktop | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-accessibility-keyboard-shortcuts"
+        }
+      ],
+      "path": "skills/data/power-bi/en/model-layouts/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/en/model-layouts/SKILL.md",
+      "webPath": "skills/data/power-bi/en/model-layouts/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/en/model-layouts/",
+      "assets": [
+        "skills/data/power-bi/en/model-layouts/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "data-modeling"
+    },
+    {
+      "id": "power-bi/en/numeric-range",
+      "slug": "numeric-range",
+      "name": "power-bi-numeric-range",
+      "title": "Numeric range parameters and what-if measures",
+      "description": "Generate selectable values and feed the current choice into a measure.",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "What-if",
+        "Numeric range",
+        "SELECTEDVALUE"
+      ],
+      "sources": [
+        {
+          "title": "Create and use parameters to visualize variables in Power BI Desktop | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-what-if"
+        }
+      ],
+      "path": "skills/data/power-bi/en/numeric-range/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/en/numeric-range/SKILL.md",
+      "webPath": "skills/data/power-bi/en/numeric-range/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/en/numeric-range/",
+      "assets": [
+        "skills/data/power-bi/en/numeric-range/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "dax-calculations"
+    },
+    {
+      "id": "power-bi/en/on-object-building",
+      "slug": "on-object-building",
+      "name": "power-bi-on-object-building",
+      "title": "On-object interaction and field wells",
+      "description": "Switch from automatic visual suggestions to explicit axis, legend and value assignments.",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "On-object interaction",
+        "Visualizations",
+        "Field wells"
+      ],
+      "sources": [
+        {
+          "title": "Use on-object interaction with visuals in your report (preview) | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/power-bi-on-object-interaction"
+        },
+        {
+          "title": "Get started with Power BI Desktop | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/fundamentals/desktop-getting-started"
+        },
+        {
+          "title": "Keyboard shortcuts in Power BI Desktop | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-accessibility-keyboard-shortcuts"
+        }
+      ],
+      "path": "skills/data/power-bi/en/on-object-building/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/en/on-object-building/SKILL.md",
+      "webPath": "skills/data/power-bi/en/on-object-building/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/en/on-object-building/",
+      "assets": [
+        "skills/data/power-bi/en/on-object-building/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "visuals-formatting"
+    },
+    {
+      "id": "power-bi/en/performance-analyzer",
+      "slug": "performance-analyzer",
+      "name": "power-bi-performance-analyzer",
+      "title": "Performance Analyzer timings and DAX replay",
+      "description": "Separate model latency, rendering and waiting before editing a visual query.",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Performance Analyzer",
+        "Copy query",
+        "DAX query view"
+      ],
+      "sources": [
+        {
+          "title": "Use Performance Analyzer to examine report performance | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/performance-analyzer"
+        },
+        {
+          "title": "Work with DAX query view | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/dax-query-view"
+        }
+      ],
+      "path": "skills/data/power-bi/en/performance-analyzer/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/en/performance-analyzer/SKILL.md",
+      "webPath": "skills/data/power-bi/en/performance-analyzer/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/en/performance-analyzer/",
+      "assets": [
+        "skills/data/power-bi/en/performance-analyzer/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "governance-publish"
+    },
+    {
+      "id": "power-bi/en/pivot-unpivot",
+      "slug": "pivot-unpivot",
+      "name": "power-bi-pivot-unpivot",
+      "title": "Pivot, unpivot and changing column sets",
+      "description": "Turn headers into attribute rows and resolve duplicate cells on the way back.",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Power Query",
+        "Unpivot Other Columns",
+        "Pivot Column"
+      ],
+      "sources": [
+        {
+          "title": "Unpivot columns | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-query/unpivot-column"
+        },
+        {
+          "title": "Pivot columns | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-query/pivot-columns"
+        },
+        {
+          "title": "Query overview in Power BI Desktop | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-query-overview"
+        }
+      ],
+      "path": "skills/data/power-bi/en/pivot-unpivot/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/en/pivot-unpivot/SKILL.md",
+      "webPath": "skills/data/power-bi/en/pivot-unpivot/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/en/pivot-unpivot/",
+      "assets": [
+        "skills/data/power-bi/en/pivot-unpivot/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "power-query"
+    },
+    {
+      "id": "power-bi/en/project-formats",
+      "slug": "project-formats",
+      "name": "power-bi-project-formats",
+      "title": "PBIX files, PBIT templates and PBIP projects",
+      "description": "Choose a working file, a reusable definition or a Git-friendly folder structure.",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "PBIX",
+        "PBIT",
+        "PBIP",
+        "Git",
+        "TMDL"
+      ],
+      "sources": [
+        {
+          "title": "Power BI Desktop projects | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/developer/projects/projects-overview"
+        },
+        {
+          "title": "Create and use report templates in Power BI Desktop | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-templates"
+        },
+        {
+          "title": "Work with TMDL view | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-tmdl-view"
+        }
+      ],
+      "path": "skills/data/power-bi/en/project-formats/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/en/project-formats/SKILL.md",
+      "webPath": "skills/data/power-bi/en/project-formats/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/en/project-formats/",
+      "assets": [
+        "skills/data/power-bi/en/project-formats/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "governance-publish"
+    },
+    {
+      "id": "power-bi/en/publish-workspace",
+      "slug": "publish-workspace",
+      "name": "power-bi-publish-workspace",
+      "title": "Publish to a workspace and replace a semantic model",
+      "description": "Distinguish local model publication, connected reports and service-side refresh.",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Publish",
+        "Workspace",
+        "Semantic model",
+        "Power BI service"
+      ],
+      "sources": [
+        {
+          "title": "Publish semantic models and reports from Power BI Desktop | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-upload-desktop-files"
+        },
+        {
+          "title": "Row-level security (RLS) with Power BI | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/enterprise/service-admin-rls"
+        },
+        {
+          "title": "Configure incremental refresh and real-time data | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/connect-data/incremental-refresh-configure"
+        }
+      ],
+      "path": "skills/data/power-bi/en/publish-workspace/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/en/publish-workspace/SKILL.md",
+      "webPath": "skills/data/power-bi/en/publish-workspace/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/en/publish-workspace/",
+      "assets": [
+        "skills/data/power-bi/en/publish-workspace/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "governance-publish"
+    },
+    {
+      "id": "power-bi/en/query-dependencies",
+      "slug": "query-dependencies",
+      "name": "power-bi-query-dependencies",
+      "title": "Reference, Duplicate and query load settings",
+      "description": "Branch a query and control which results enter the semantic model.",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Power Query",
+        "Reference",
+        "Duplicate",
+        "Enable load"
+      ],
+      "sources": [
+        {
+          "title": "Using the Queries pane | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-query/queries-pane"
+        },
+        {
+          "title": "Referencing Power Query queries | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/guidance/power-query-referenced-queries"
+        },
+        {
+          "title": "Managing query refresh in Power BI | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/connect-data/refresh-include-in-report-refresh"
+        }
+      ],
+      "path": "skills/data/power-bi/en/query-dependencies/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/en/query-dependencies/SKILL.md",
+      "webPath": "skills/data/power-bi/en/query-dependencies/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/en/query-dependencies/",
+      "assets": [
+        "skills/data/power-bi/en/query-dependencies/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "power-query"
+    },
+    {
+      "id": "power-bi/en/relationship-direction",
+      "slug": "relationship-direction",
+      "name": "power-bi-relationship-direction",
+      "title": "Star schema, cardinality and filter direction",
+      "description": "Choose unique keys and control how filters propagate from dimensions to facts.",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Star schema",
+        "Relationships",
+        "Cardinality",
+        "Cross-filter direction"
+      ],
+      "sources": [
+        {
+          "title": "Create and manage relationships in Power BI Desktop | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-create-and-manage-relationships"
+        },
+        {
+          "title": "Understand star schema and the importance for Power BI | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/guidance/star-schema"
+        },
+        {
+          "title": "Work with Modeling view in Power BI Desktop | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-modeling-view"
+        }
+      ],
+      "path": "skills/data/power-bi/en/relationship-direction/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/en/relationship-direction/SKILL.md",
+      "webPath": "skills/data/power-bi/en/relationship-direction/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/en/relationship-direction/",
+      "assets": [
+        "skills/data/power-bi/en/relationship-direction/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "data-modeling"
+    },
+    {
+      "id": "power-bi/en/report-page-tooltips",
+      "slug": "report-page-tooltips",
+      "name": "power-bi-report-page-tooltips",
+      "title": "Report page tooltips and field matching",
+      "description": "Build a compact hover page and control its automatic or explicit assignment.",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Report page tooltip",
+        "Tooltip fields",
+        "Hover"
+      ],
+      "sources": [
+        {
+          "title": "Create report tooltips in Power BI | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-tooltips"
+        },
+        {
+          "title": "Keyboard shortcuts in Power BI Desktop | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-accessibility-keyboard-shortcuts"
+        }
+      ],
+      "path": "skills/data/power-bi/en/report-page-tooltips/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/en/report-page-tooltips/SKILL.md",
+      "webPath": "skills/data/power-bi/en/report-page-tooltips/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/en/report-page-tooltips/",
+      "assets": [
+        "skills/data/power-bi/en/report-page-tooltips/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "interactivity-navigation"
+    },
+    {
+      "id": "power-bi/en/report-themes",
+      "slug": "report-themes",
+      "name": "power-bi-report-themes",
+      "title": "JSON report themes and visual overrides",
+      "description": "Transfer palette and style defaults and restore inheritance for edited properties.",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Report themes",
+        "JSON",
+        "dataColors",
+        "visualStyles"
+      ],
+      "sources": [
+        {
+          "title": "Use report themes in Power BI | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-report-themes"
+        }
+      ],
+      "path": "skills/data/power-bi/en/report-themes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/en/report-themes/SKILL.md",
+      "webPath": "skills/data/power-bi/en/report-themes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/en/report-themes/",
+      "assets": [
+        "skills/data/power-bi/en/report-themes/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "visuals-formatting"
+    },
+    {
+      "id": "power-bi/en/row-level-security",
+      "slug": "row-level-security",
+      "name": "power-bi-row-level-security",
+      "title": "Static and dynamic row-level security",
+      "description": "Define model roles, test a user principal name and assign service members.",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "RLS",
+        "Manage roles",
+        "View as roles",
+        "USERPRINCIPALNAME"
+      ],
+      "sources": [
+        {
+          "title": "Row-level security (RLS) with Power BI | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/enterprise/service-admin-rls"
+        },
+        {
+          "title": "Active vs inactive relationship guidance | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/guidance/relationships-active-inactive"
+        },
+        {
+          "title": "Row-level security (RLS) guidance in Power BI Desktop | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/guidance/rls-guidance"
+        }
+      ],
+      "path": "skills/data/power-bi/en/row-level-security/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/en/row-level-security/SKILL.md",
+      "webPath": "skills/data/power-bi/en/row-level-security/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/en/row-level-security/",
+      "assets": [
+        "skills/data/power-bi/en/row-level-security/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "governance-publish"
+    },
+    {
+      "id": "power-bi/en/slicer-styles",
+      "slug": "slicer-styles",
+      "name": "power-bi-slicer-styles",
+      "title": "Slicer styles, hierarchies and relative dates",
+      "description": "Match categorical, numeric and rolling date selections to the field type.",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Slicer",
+        "Dropdown",
+        "Between",
+        "Relative date",
+        "Hierarchy"
+      ],
+      "sources": [
+        {
+          "title": "Slicer visual in Power BI | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-slicer-visual"
+        },
+        {
+          "title": "Add multiple fields to a hierarchy slicer | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/power-bi-slicer-hierarchy-multiple-fields"
+        },
+        {
+          "title": "Create a relative date slicer and filter in Power BI | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/visuals/desktop-slicer-filter-date-range"
+        }
+      ],
+      "path": "skills/data/power-bi/en/slicer-styles/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/en/slicer-styles/SKILL.md",
+      "webPath": "skills/data/power-bi/en/slicer-styles/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/en/slicer-styles/",
+      "assets": [
+        "skills/data/power-bi/en/slicer-styles/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "interactivity-navigation"
+    },
+    {
+      "id": "power-bi/en/small-multiples",
+      "slug": "small-multiples",
+      "name": "power-bi-small-multiples",
+      "title": "Small multiples and synchronized axes",
+      "description": "Partition one chart into comparable panels and control grid density.",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Small multiples",
+        "Grid",
+        "Axes"
+      ],
+      "sources": [
+        {
+          "title": "Create small multiples in Power BI | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-small-multiples"
+        },
+        {
+          "title": "Line charts in Power BI | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-line-chart"
+        }
+      ],
+      "path": "skills/data/power-bi/en/small-multiples/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/en/small-multiples/SKILL.md",
+      "webPath": "skills/data/power-bi/en/small-multiples/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/en/small-multiples/",
+      "assets": [
+        "skills/data/power-bi/en/small-multiples/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "visuals-formatting"
+    },
+    {
+      "id": "power-bi/en/source-parameters",
+      "slug": "source-parameters",
+      "name": "power-bi-source-parameters",
+      "title": "Source parameters and connection settings",
+      "description": "Switch server or folder targets without rewriting downstream transformations.",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Power Query",
+        "Manage Parameters",
+        "Data source settings"
+      ],
+      "sources": [
+        {
+          "title": "Using parameters | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-query/power-query-query-parameters"
+        },
+        {
+          "title": "Get data in Power BI Desktop | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/connect-data/desktop-data-sources"
+        },
+        {
+          "title": "Dynamic M query parameters in Power BI Desktop | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/connect-data/desktop-dynamic-m-query-parameters"
+        }
+      ],
+      "path": "skills/data/power-bi/en/source-parameters/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/en/source-parameters/SKILL.md",
+      "webPath": "skills/data/power-bi/en/source-parameters/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/en/source-parameters/",
+      "assets": [
+        "skills/data/power-bi/en/source-parameters/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "power-query"
+    },
+    {
+      "id": "power-bi/en/split-extract-examples",
+      "slug": "split-extract-examples",
+      "name": "power-bi-split-extract-examples",
+      "title": "Split, extract and infer text transformations",
+      "description": "Choose whether a delimiter creates columns, rows or one derived value.",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Power Query",
+        "Split Column",
+        "Extract",
+        "Column From Examples"
+      ],
+      "sources": [
+        {
+          "title": "Split columns by delimiter | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-query/split-columns-delimiter"
+        },
+        {
+          "title": "Add a column from examples in Power BI Desktop | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/create-reports/desktop-add-column-from-example"
+        },
+        {
+          "title": "Query overview in Power BI Desktop | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-query-overview"
+        }
+      ],
+      "path": "skills/data/power-bi/en/split-extract-examples/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/en/split-extract-examples/SKILL.md",
+      "webPath": "skills/data/power-bi/en/split-extract-examples/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/en/split-extract-examples/",
+      "assets": [
+        "skills/data/power-bi/en/split-extract-examples/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "power-query"
+    },
+    {
+      "id": "power-bi/en/storage-modes",
+      "slug": "storage-modes",
+      "name": "power-bi-storage-modes",
+      "title": "Import, DirectQuery and Dual in composite models",
+      "description": "Route a table through memory or its source according to the query and relationships.",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Get data",
+        "Import",
+        "DirectQuery",
+        "Dual",
+        "Composite models"
+      ],
+      "sources": [
+        {
+          "title": "Table storage mode in Power BI semantic models | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-storage-mode"
+        },
+        {
+          "title": "Use composite models in Power BI | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-composite-models"
+        },
+        {
+          "title": "Get data in Power BI Desktop | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/connect-data/desktop-data-sources"
+        }
+      ],
+      "path": "skills/data/power-bi/en/storage-modes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/en/storage-modes/SKILL.md",
+      "webPath": "skills/data/power-bi/en/storage-modes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/en/storage-modes/",
+      "assets": [
+        "skills/data/power-bi/en/storage-modes/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "data-modeling"
+    },
+    {
+      "id": "power-bi/en/sync-slicers",
+      "slug": "sync-slicers",
+      "name": "power-bi-sync-slicers",
+      "title": "Sync slicers and page visibility",
+      "description": "Share a selection across pages independently of where the control is shown.",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Sync slicers",
+        "Visibility",
+        "Page filters"
+      ],
+      "sources": [
+        {
+          "title": "Slicers overview in Power BI | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/visuals/power-bi-visualization-slicers"
+        }
+      ],
+      "path": "skills/data/power-bi/en/sync-slicers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/en/sync-slicers/SKILL.md",
+      "webPath": "skills/data/power-bi/en/sync-slicers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/en/sync-slicers/",
+      "assets": [
+        "skills/data/power-bi/en/sync-slicers/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "interactivity-navigation"
+    },
+    {
+      "id": "power-bi/en/time-intelligence",
+      "slug": "time-intelligence",
+      "name": "power-bi-time-intelligence",
+      "title": "Year-to-date, prior periods and rolling windows",
+      "description": "Build classic date-column measures with cumulative, shifted and trailing periods.",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Time intelligence",
+        "TOTALYTD",
+        "SAMEPERIODLASTYEAR",
+        "DATEADD",
+        "DATESINPERIOD"
+      ],
+      "sources": [
+        {
+          "title": "Set and use date tables in Power BI Desktop | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-date-tables"
+        },
+        {
+          "title": "Time intelligence functions | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/dax/time-intelligence-functions-dax"
+        },
+        {
+          "title": "DATESINPERIOD | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/dax/datesinperiod-function-dax"
+        },
+        {
+          "title": "Create and use parameters to visualize variables in Power BI Desktop | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-what-if"
+        }
+      ],
+      "path": "skills/data/power-bi/en/time-intelligence/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/en/time-intelligence/SKILL.md",
+      "webPath": "skills/data/power-bi/en/time-intelligence/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/en/time-intelligence/",
+      "assets": [
+        "skills/data/power-bi/en/time-intelligence/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "dax-calculations"
+    },
+    {
+      "id": "power-bi/en/tmdl-scripts",
+      "slug": "tmdl-scripts",
+      "name": "power-bi-tmdl-scripts",
+      "title": "TMDL view for bulk metadata edits",
+      "description": "Script selected objects, compare the model diff and apply formatting changes.",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "TMDL view",
+        "createOrReplace",
+        "Metadata",
+        "formatString"
+      ],
+      "sources": [
+        {
+          "title": "Work with TMDL view | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-tmdl-view"
+        },
+        {
+          "title": "Power BI Desktop projects | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/developer/projects/projects-overview"
+        }
+      ],
+      "path": "skills/data/power-bi/en/tmdl-scripts/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/en/tmdl-scripts/SKILL.md",
+      "webPath": "skills/data/power-bi/en/tmdl-scripts/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/en/tmdl-scripts/",
+      "assets": [
+        "skills/data/power-bi/en/tmdl-scripts/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "dax-calculations"
+    },
+    {
+      "id": "power-bi/en/types-locale",
+      "slug": "types-locale",
+      "name": "power-bi-types-locale",
+      "title": "Column types and locale-aware conversion",
+      "description": "Parse dates and decimals using the source convention while preserving text identifiers.",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Power Query",
+        "Data types",
+        "Using Locale"
+      ],
+      "sources": [
+        {
+          "title": "Data types in Power Query | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-query/data-types"
+        },
+        {
+          "title": "Query overview in Power BI Desktop | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-query-overview"
+        }
+      ],
+      "path": "skills/data/power-bi/en/types-locale/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/en/types-locale/SKILL.md",
+      "webPath": "skills/data/power-bi/en/types-locale/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/en/types-locale/",
+      "assets": [
+        "skills/data/power-bi/en/types-locale/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "power-query"
+    },
+    {
+      "id": "power-bi/en/visual-calculations",
+      "slug": "visual-calculations",
+      "name": "power-bi-visual-calculations",
+      "title": "Visual calculations over the displayed matrix",
+      "description": "Compute running totals, moving averages and parent shares along a visual axis.",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Visual calculations",
+        "RUNNINGSUM",
+        "MOVINGAVERAGE",
+        "PREVIOUS",
+        "COLLAPSE"
+      ],
+      "sources": [
+        {
+          "title": "Create visual calculations | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-visual-calculations-create"
+        },
+        {
+          "title": "Visual calculations | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-bi/transform-model/desktop-visual-calculations-overview"
+        },
+        {
+          "title": "PREVIOUS | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/dax/previous-function-dax"
+        },
+        {
+          "title": "MOVINGAVERAGE | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/dax/movingaverage-function-dax"
+        },
+        {
+          "title": "RUNNINGSUM | Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/dax/runningsum-function-dax"
+        }
+      ],
+      "path": "skills/data/power-bi/en/visual-calculations/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/en/visual-calculations/SKILL.md",
+      "webPath": "skills/data/power-bi/en/visual-calculations/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/en/visual-calculations/",
+      "assets": [
+        "skills/data/power-bi/en/visual-calculations/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "dax-calculations"
+    },
+    {
+      "id": "power-bi/zh-CN/analytics-lines",
+      "slug": "analytics-lines",
+      "name": "power-bi-analytics-lines",
+      "title": "参考线、趋势线与误差线",
+      "description": "用固定目标、动态统计量或逐点上下界比较序列。",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "分析",
+        "常量线",
+        "趋势线",
+        "误差线"
+      ],
+      "sources": [
+        {
+          "title": "使用 Power BI 中的“分析”窗格 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/transform-model/desktop-analytics-pane"
+        },
+        {
+          "title": "Power BI 中的折线图 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/visuals/power-bi-line-chart"
+        }
+      ],
+      "path": "skills/data/power-bi/zh-CN/analytics-lines/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/zh-CN/analytics-lines/SKILL.md",
+      "webPath": "skills/data/power-bi/zh-CN/analytics-lines/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/zh-CN/analytics-lines/",
+      "assets": [
+        "skills/data/power-bi/zh-CN/analytics-lines/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "visuals-formatting"
+    },
+    {
+      "id": "power-bi/zh-CN/applied-steps-folding",
+      "slug": "applied-steps-folding",
+      "name": "power-bi-applied-steps-folding",
+      "title": "应用的步骤与查询折叠边界",
+      "description": "逐步定位 Power Query 能交给数据源执行的转换。",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Power Query",
+        "应用的步骤",
+        "查询折叠",
+        "查看本机查询"
+      ],
+      "sources": [
+        {
+          "title": "Power BI Desktop 中的查询概述 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/transform-model/desktop-query-overview"
+        },
+        {
+          "title": "使用“应用的步骤”列表 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-query/applied-steps"
+        },
+        {
+          "title": "查询折叠示例 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-query/query-folding-examples"
+        },
+        {
+          "title": "Power BI Desktop 中的查询折叠指南 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/guidance/power-query-folding"
+        }
+      ],
+      "path": "skills/data/power-bi/zh-CN/applied-steps-folding/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/zh-CN/applied-steps-folding/SKILL.md",
+      "webPath": "skills/data/power-bi/zh-CN/applied-steps-folding/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/zh-CN/applied-steps-folding/",
+      "assets": [
+        "skills/data/power-bi/zh-CN/applied-steps-folding/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "power-query"
+    },
+    {
+      "id": "power-bi/zh-CN/bookmark-visibility",
+      "slug": "bookmark-visibility",
+      "name": "power-bi-bookmark-visibility",
+      "title": "书签与选择窗格的显隐切换",
+      "description": "用按钮切换图层，同时保留读者的切片器选择。",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "书签",
+        "选择窗格",
+        "所选视觉对象",
+        "按钮"
+      ],
+      "sources": [
+        {
+          "title": "在 Power BI 中创建报表书签以共享见解和创建情景 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/create-reports/desktop-bookmarks"
+        },
+        {
+          "title": "在 Power BI 报表中创建和配置按钮 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/create-reports/desktop-buttons"
+        },
+        {
+          "title": "Power BI Desktop 中的键盘快捷方式 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/create-reports/desktop-accessibility-keyboard-shortcuts"
+        }
+      ],
+      "path": "skills/data/power-bi/zh-CN/bookmark-visibility/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/zh-CN/bookmark-visibility/SKILL.md",
+      "webPath": "skills/data/power-bi/zh-CN/bookmark-visibility/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/zh-CN/bookmark-visibility/",
+      "assets": [
+        "skills/data/power-bi/zh-CN/bookmark-visibility/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "interactivity-navigation"
+    },
+    {
+      "id": "power-bi/zh-CN/button-navigation",
+      "slug": "button-navigation",
+      "name": "power-bi-button-navigation",
+      "title": "页面导航器与动态按钮目标",
+      "description": "选择自动页面链接、书签组或由度量值决定的跳转目标。",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "页面导航",
+        "书签导航器",
+        "按钮操作"
+      ],
+      "sources": [
+        {
+          "title": "创建页面和书签导航器 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/create-reports/button-navigators"
+        },
+        {
+          "title": "在 Power BI 报表中创建和配置按钮 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/create-reports/desktop-buttons"
+        }
+      ],
+      "path": "skills/data/power-bi/zh-CN/button-navigation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/zh-CN/button-navigation/SKILL.md",
+      "webPath": "skills/data/power-bi/zh-CN/button-navigation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/zh-CN/button-navigation/",
+      "assets": [
+        "skills/data/power-bi/zh-CN/button-navigation/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "interactivity-navigation"
+    },
+    {
+      "id": "power-bi/zh-CN/calculate-context",
+      "slug": "calculate-context",
+      "name": "power-bi-calculate-context",
+      "title": "CALCULATE、上下文转换与视觉对象总计",
+      "description": "指定分母移除哪些筛选，以及保留哪些外部选择。",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "CALCULATE",
+        "筛选上下文",
+        "ALLSELECTED",
+        "ALLEXCEPT",
+        "REMOVEFILTERS"
+      ],
+      "sources": [
+        {
+          "title": "CALCULATE | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/dax/calculate-function-dax"
+        },
+        {
+          "title": "ALLSELECTED | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/dax/allselected-function-dax"
+        },
+        {
+          "title": "了解 Power BI Desktop 中的 DAX 基础知识 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/transform-model/desktop-quickstart-learn-dax-basics"
+        },
+        {
+          "title": "创建和使用参数以可视化 Power BI Desktop 中的变量 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/transform-model/desktop-what-if"
+        }
+      ],
+      "path": "skills/data/power-bi/zh-CN/calculate-context/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/zh-CN/calculate-context/SKILL.md",
+      "webPath": "skills/data/power-bi/zh-CN/calculate-context/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/zh-CN/calculate-context/",
+      "assets": [
+        "skills/data/power-bi/zh-CN/calculate-context/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "dax-calculations"
+    },
+    {
+      "id": "power-bi/zh-CN/calculation-groups",
+      "slug": "calculation-groups",
+      "name": "power-bi-calculation-groups",
+      "title": "计算组与动态格式字符串",
+      "description": "对多个显式度量值复用时间计算，并单独指定各计算项的格式。",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "计算组",
+        "计算项",
+        "SELECTEDMEASURE",
+        "动态格式字符串"
+      ],
+      "sources": [
+        {
+          "title": "创建计算组 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/transform-model/calculation-groups"
+        },
+        {
+          "title": "使用模型资源管理器 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/transform-model/model-explorer"
+        },
+        {
+          "title": "为度量值创建动态格式字符串 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/create-reports/desktop-dynamic-format-strings"
+        }
+      ],
+      "path": "skills/data/power-bi/zh-CN/calculation-groups/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/zh-CN/calculation-groups/SKILL.md",
+      "webPath": "skills/data/power-bi/zh-CN/calculation-groups/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/zh-CN/calculation-groups/",
+      "assets": [
+        "skills/data/power-bi/zh-CN/calculation-groups/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "dax-calculations"
+    },
+    {
+      "id": "power-bi/zh-CN/conditional-formatting",
+      "slug": "conditional-formatting",
+      "name": "power-bi-conditional-formatting",
+      "title": "条件格式中的颜色、数据条、图标与链接",
+      "description": "用聚合值或 DAX 表达式控制表格及矩阵单元格的外观。",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "条件格式",
+        "数据条",
+        "图标",
+        "字段值",
+        "Web URL"
+      ],
+      "sources": [
+        {
+          "title": "在表格和矩阵中应用条件格式 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/create-reports/desktop-conditional-table-formatting"
+        },
+        {
+          "title": "向表或矩形图添加超链接 (URL) | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/create-reports/power-bi-hyperlinks-in-tables"
+        }
+      ],
+      "path": "skills/data/power-bi/zh-CN/conditional-formatting/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/zh-CN/conditional-formatting/SKILL.md",
+      "webPath": "skills/data/power-bi/zh-CN/conditional-formatting/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/zh-CN/conditional-formatting/",
+      "assets": [
+        "skills/data/power-bi/zh-CN/conditional-formatting/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "visuals-formatting"
+    },
+    {
+      "id": "power-bi/zh-CN/date-roles",
+      "slug": "date-roles",
+      "name": "power-bi-date-roles",
+      "title": "活动路径、角色扮演日期维度与 USERELATIONSHIP",
+      "description": "为一个度量值切换日期键，或提供两个独立的日期切片器。",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "角色扮演维度",
+        "非活动关系",
+        "USERELATIONSHIP"
+      ],
+      "sources": [
+        {
+          "title": "活动与非活动关系指南 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/guidance/relationships-active-inactive"
+        },
+        {
+          "title": "在 Power BI Desktop 中创建和管理关系 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/transform-model/desktop-create-and-manage-relationships"
+        },
+        {
+          "title": "USERELATIONSHIP | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/dax/userelationship-function-dax"
+        }
+      ],
+      "path": "skills/data/power-bi/zh-CN/date-roles/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/zh-CN/date-roles/SKILL.md",
+      "webPath": "skills/data/power-bi/zh-CN/date-roles/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/zh-CN/date-roles/",
+      "assets": [
+        "skills/data/power-bi/zh-CN/date-roles/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "data-modeling"
+    },
+    {
+      "id": "power-bi/zh-CN/dax-query-view",
+      "slug": "dax-query-view",
+      "name": "power-bi-dax-query-view",
+      "title": "DAX 查询视图与查询范围度量值",
+      "description": "运行表表达式，将选定的度量值定义写入可编辑模型。",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "DAX 查询视图",
+        "EVALUATE",
+        "DEFINE MEASURE",
+        "快速查询"
+      ],
+      "sources": [
+        {
+          "title": "使用 DAX 查询视图 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/transform-model/dax-query-view"
+        },
+        {
+          "title": "使用性能分析器检查报表性能 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/create-reports/performance-analyzer"
+        }
+      ],
+      "path": "skills/data/power-bi/zh-CN/dax-query-view/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/zh-CN/dax-query-view/SKILL.md",
+      "webPath": "skills/data/power-bi/zh-CN/dax-query-view/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/zh-CN/dax-query-view/",
+      "assets": [
+        "skills/data/power-bi/zh-CN/dax-query-view/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "dax-calculations"
+    },
+    {
+      "id": "power-bi/zh-CN/desktop-views",
+      "slug": "desktop-views",
+      "name": "power-bi-desktop-views",
+      "title": "Desktop 各视图的操作范围",
+      "description": "按任务选择视图，区分已加载的行、模型定义与查询结果。",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "报表视图",
+        "表视图",
+        "模型视图",
+        "DAX",
+        "TMDL"
+      ],
+      "sources": [
+        {
+          "title": "什么是 Power BI？ | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/fundamentals/desktop-what-is-desktop"
+        },
+        {
+          "title": "在 Power BI Desktop 中使用表视图 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/connect-data/desktop-data-view"
+        },
+        {
+          "title": "在 Power BI Desktop 中使用建模视图 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/transform-model/desktop-modeling-view"
+        },
+        {
+          "title": "使用 DAX 查询视图 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/transform-model/dax-query-view"
+        },
+        {
+          "title": "使用 TMDL 视图 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/transform-model/desktop-tmdl-view"
+        },
+        {
+          "title": "Power BI Desktop 中的查询概述 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/transform-model/desktop-query-overview"
+        }
+      ],
+      "path": "skills/data/power-bi/zh-CN/desktop-views/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/zh-CN/desktop-views/SKILL.md",
+      "webPath": "skills/data/power-bi/zh-CN/desktop-views/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/zh-CN/desktop-views/",
+      "assets": [
+        "skills/data/power-bi/zh-CN/desktop-views/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "data-modeling"
+    },
+    {
+      "id": "power-bi/zh-CN/drillthrough-pages",
+      "slug": "drillthrough-pages",
+      "name": "power-bi-drillthrough-pages",
+      "title": "钻取筛选器、附加上下文与返回按钮",
+      "description": "将所选键传给明细页，控制一并传递的其他筛选条件。",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "钻取",
+        "钻取筛选器",
+        "返回按钮"
+      ],
+      "sources": [
+        {
+          "title": "Power BI报表中的钻取：导航到详细见解 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/create-reports/desktop-drillthrough"
+        },
+        {
+          "title": "使用报表页钻取 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/guidance/report-drillthrough"
+        },
+        {
+          "title": "在 Power BI 报表中创建和配置按钮 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/create-reports/desktop-buttons"
+        },
+        {
+          "title": "在 Power BI 中向报表添加筛选器 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/create-reports/power-bi-report-add-filter"
+        }
+      ],
+      "path": "skills/data/power-bi/zh-CN/drillthrough-pages/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/zh-CN/drillthrough-pages/SKILL.md",
+      "webPath": "skills/data/power-bi/zh-CN/drillthrough-pages/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/zh-CN/drillthrough-pages/",
+      "assets": [
+        "skills/data/power-bi/zh-CN/drillthrough-pages/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "interactivity-navigation"
+    },
+    {
+      "id": "power-bi/zh-CN/dynamic-text",
+      "slug": "dynamic-text",
+      "name": "power-bi-dynamic-text",
+      "title": "动态标题与智能叙述中的值",
+      "description": "将视觉对象标题与可编辑叙述绑定到响应筛选的度量值。",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "动态标题",
+        "智能叙述",
+        "SELECTEDVALUE"
+      ],
+      "sources": [
+        {
+          "title": "创建基于表达式的标题和副标题 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/create-reports/desktop-conditional-format-visual-titles"
+        },
+        {
+          "title": "创建智能叙述摘要 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/visuals/power-bi-visualization-smart-narrative"
+        }
+      ],
+      "path": "skills/data/power-bi/zh-CN/dynamic-text/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/zh-CN/dynamic-text/SKILL.md",
+      "webPath": "skills/data/power-bi/zh-CN/dynamic-text/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/zh-CN/dynamic-text/",
+      "assets": [
+        "skills/data/power-bi/zh-CN/dynamic-text/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "visuals-formatting"
+    },
+    {
+      "id": "power-bi/zh-CN/edit-interactions",
+      "slug": "edit-interactions",
+      "name": "power-bi-edit-interactions",
+      "title": "按来源和目标编辑交互",
+      "description": "逐对指定视觉对象之间的筛选、突出显示或无交互行为。",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "编辑交互",
+        "交叉筛选",
+        "交叉突出显示"
+      ],
+      "sources": [
+        {
+          "title": "更改视觉对象在 Power BI 报表中的交互方式 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/create-reports/service-reports-visual-interactions"
+        },
+        {
+          "title": "Power BI中的切片器概述 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/visuals/power-bi-visualization-slicers"
+        }
+      ],
+      "path": "skills/data/power-bi/zh-CN/edit-interactions/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/zh-CN/edit-interactions/SKILL.md",
+      "webPath": "skills/data/power-bi/zh-CN/edit-interactions/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/zh-CN/edit-interactions/",
+      "assets": [
+        "skills/data/power-bi/zh-CN/edit-interactions/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "interactivity-navigation"
+    },
+    {
+      "id": "power-bi/zh-CN/export-pdf-powerpoint",
+      "slug": "export-pdf-powerpoint",
+      "name": "power-bi-export-pdf-powerpoint",
+      "title": "导出 PDF 页面与静态 PowerPoint",
+      "description": "选择 Desktop 或服务端导出路径，控制要保留的报表状态。",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "导出",
+        "PDF",
+        "PowerPoint",
+        "当前值"
+      ],
+      "sources": [
+        {
+          "title": "将Power BI报表导出到 PDF | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/collaborate-share/end-user-pdf"
+        },
+        {
+          "title": "将报表导出到PowerPoint | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/collaborate-share/end-user-powerpoint"
+        },
+        {
+          "title": "从 Power BI Desktop 发布语义模型和报表 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/create-reports/desktop-upload-desktop-files"
+        }
+      ],
+      "path": "skills/data/power-bi/zh-CN/export-pdf-powerpoint/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/zh-CN/export-pdf-powerpoint/SKILL.md",
+      "webPath": "skills/data/power-bi/zh-CN/export-pdf-powerpoint/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/zh-CN/export-pdf-powerpoint/",
+      "assets": [
+        "skills/data/power-bi/zh-CN/export-pdf-powerpoint/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "governance-publish"
+    },
+    {
+      "id": "power-bi/zh-CN/field-parameters",
+      "slug": "field-parameters",
+      "name": "power-bi-field-parameters",
+      "title": "字段参数切换动态轴与度量值",
+      "description": "用两个独立切片器切换同一视觉对象的分组与值字段。",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "字段参数",
+        "动态轴",
+        "NAMEOF",
+        "度量值切换"
+      ],
+      "sources": [
+        {
+          "title": "使用字段参数让报表读取者更改视觉对象 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/create-reports/power-bi-field-parameters"
+        },
+        {
+          "title": "Power BI中的切片器概述 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/visuals/power-bi-visualization-slicers"
+        }
+      ],
+      "path": "skills/data/power-bi/zh-CN/field-parameters/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/zh-CN/field-parameters/SKILL.md",
+      "webPath": "skills/data/power-bi/zh-CN/field-parameters/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/zh-CN/field-parameters/",
+      "assets": [
+        "skills/data/power-bi/zh-CN/field-parameters/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "interactivity-navigation"
+    },
+    {
+      "id": "power-bi/zh-CN/field-properties",
+      "slug": "field-properties",
+      "name": "power-bi-field-properties",
+      "title": "显示文件夹、汇总与数据类别",
+      "description": "组织模型字段，设置默认汇总方式、显示格式与呈现方式。",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "显示文件夹",
+        "汇总",
+        "数据类别",
+        "图像 URL"
+      ],
+      "sources": [
+        {
+          "title": "在 Power BI Desktop 中创建用于数据分析的度量值 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/transform-model/desktop-measures"
+        },
+        {
+          "title": "在 Power BI Desktop 中指定数据类别 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/transform-model/desktop-data-categorization"
+        },
+        {
+          "title": "在报表中的表、矩阵或切片器中显示图像 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/create-reports/power-bi-images-tables"
+        },
+        {
+          "title": "使用 Power BI 中的聚合函数（求和、平均值等） | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/create-reports/service-aggregates"
+        },
+        {
+          "title": "向表或矩形图添加超链接 (URL) | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/create-reports/power-bi-hyperlinks-in-tables"
+        }
+      ],
+      "path": "skills/data/power-bi/zh-CN/field-properties/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/zh-CN/field-properties/SKILL.md",
+      "webPath": "skills/data/power-bi/zh-CN/field-properties/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/zh-CN/field-properties/",
+      "assets": [
+        "skills/data/power-bi/zh-CN/field-properties/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "data-modeling"
+    },
+    {
+      "id": "power-bi/zh-CN/filter-scopes",
+      "slug": "filter-scopes",
+      "name": "power-bi-filter-scopes",
+      "title": "筛选范围、锁定与隐藏筛选卡",
+      "description": "按报表、页和视觉对象施加限制，控制读者可修改的筛选卡。",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "筛选器窗格",
+        "视觉对象筛选器",
+        "页面筛选器",
+        "锁定筛选器"
+      ],
+      "sources": [
+        {
+          "title": "在 Power BI 中向报表添加筛选器 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/create-reports/power-bi-report-add-filter"
+        },
+        {
+          "title": "Power BI 报表中筛选器的格式设置 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/create-reports/power-bi-report-filter"
+        }
+      ],
+      "path": "skills/data/power-bi/zh-CN/filter-scopes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/zh-CN/filter-scopes/SKILL.md",
+      "webPath": "skills/data/power-bi/zh-CN/filter-scopes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/zh-CN/filter-scopes/",
+      "assets": [
+        "skills/data/power-bi/zh-CN/filter-scopes/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "interactivity-navigation"
+    },
+    {
+      "id": "power-bi/zh-CN/folder-combine",
+      "slug": "folder-combine",
+      "name": "power-bi-folder-combine",
+      "title": "文件夹合并与自动生成的函数",
+      "description": "先筛选文件列表，再编辑逐个处理二进制文件的示例转换。",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Power Query",
+        "文件夹",
+        "合并文件",
+        "自定义函数"
+      ],
+      "sources": [
+        {
+          "title": "在 Power BI Desktop 中合并文件（二进制文件） | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/transform-model/desktop-combine-binaries"
+        },
+        {
+          "title": "合并文件概述 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-query/combine-files-overview"
+        }
+      ],
+      "path": "skills/data/power-bi/zh-CN/folder-combine/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/zh-CN/folder-combine/SKILL.md",
+      "webPath": "skills/data/power-bi/zh-CN/folder-combine/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/zh-CN/folder-combine/",
+      "assets": [
+        "skills/data/power-bi/zh-CN/folder-combine/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "power-query"
+    },
+    {
+      "id": "power-bi/zh-CN/forecast-anomalies",
+      "slug": "forecast-anomalies",
+      "name": "power-bi-forecast-anomalies",
+      "title": "折线图预测与异常检测",
+      "description": "区分未来预测的置信区间与历史观测中的异常点。",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "预测",
+        "异常检测",
+        "折线图"
+      ],
+      "sources": [
+        {
+          "title": "使用 Power BI 中的“分析”窗格 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/transform-model/desktop-analytics-pane"
+        },
+        {
+          "title": "Power BI 异常情况检测教程 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/visuals/power-bi-visualization-anomaly-detection"
+        }
+      ],
+      "path": "skills/data/power-bi/zh-CN/forecast-anomalies/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/zh-CN/forecast-anomalies/SKILL.md",
+      "webPath": "skills/data/power-bi/zh-CN/forecast-anomalies/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/zh-CN/forecast-anomalies/",
+      "assets": [
+        "skills/data/power-bi/zh-CN/forecast-anomalies/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "visuals-formatting"
+    },
+    {
+      "id": "power-bi/zh-CN/group-by",
+      "slug": "group-by",
+      "name": "power-bi-group-by",
+      "title": "分组依据与嵌套表输出",
+      "description": "按指定键组合计数、总和与明细子表。",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Power Query",
+        "分组依据",
+        "所有行",
+        "Table.Max"
+      ],
+      "sources": [
+        {
+          "title": "分组或汇总行 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-query/group-by"
+        },
+        {
+          "title": "使用 Power Query 转换数据 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-query/power-query-ui"
+        }
+      ],
+      "path": "skills/data/power-bi/zh-CN/group-by/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/zh-CN/group-by/SKILL.md",
+      "webPath": "skills/data/power-bi/zh-CN/group-by/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/zh-CN/group-by/",
+      "assets": [
+        "skills/data/power-bi/zh-CN/group-by/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "power-query"
+    },
+    {
+      "id": "power-bi/zh-CN/hierarchy-sort",
+      "slug": "hierarchy-sort",
+      "name": "power-bi-hierarchy-sort",
+      "title": "层次结构与按列排序",
+      "description": "按月份编号排列月份名称，控制下钻时是否保留父级分组。",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "层次结构",
+        "按列排序",
+        "向下钻取",
+        "月份排序"
+      ],
+      "sources": [
+        {
+          "title": "在 Power BI 中将一列按另一列排序 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/create-reports/desktop-sort-by-column"
+        },
+        {
+          "title": "Power BI 中的折线图 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/visuals/power-bi-line-chart"
+        },
+        {
+          "title": "使用钻取模式查看 Power BI 服务中的视觉对象 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/consumer/end-user-drill"
+        },
+        {
+          "title": "了解星型架构及其对 Power BI 的重要性 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/guidance/star-schema"
+        },
+        {
+          "title": "配置层次结构 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/training/modules/configure-semantic-model-power-bi/5-hierarchies"
+        }
+      ],
+      "path": "skills/data/power-bi/zh-CN/hierarchy-sort/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/zh-CN/hierarchy-sort/SKILL.md",
+      "webPath": "skills/data/power-bi/zh-CN/hierarchy-sort/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/zh-CN/hierarchy-sort/",
+      "assets": [
+        "skills/data/power-bi/zh-CN/hierarchy-sort/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "data-modeling"
+    },
+    {
+      "id": "power-bi/zh-CN/incremental-refresh",
+      "slug": "incremental-refresh",
+      "name": "power-bi-incremental-refresh",
+      "title": "增量刷新窗口与分区边界",
+      "description": "绑定 RangeStart 和 RangeEnd，区分历史保留期与刷新期。",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "增量刷新",
+        "RangeStart",
+        "RangeEnd",
+        "分区"
+      ],
+      "sources": [
+        {
+          "title": "配置增量刷新和实时数据 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/connect-data/incremental-refresh-configure"
+        },
+        {
+          "title": "查询折叠示例 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-query/query-folding-examples"
+        },
+        {
+          "title": "使用参数 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-query/power-query-query-parameters"
+        }
+      ],
+      "path": "skills/data/power-bi/zh-CN/incremental-refresh/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/zh-CN/incremental-refresh/SKILL.md",
+      "webPath": "skills/data/power-bi/zh-CN/incremental-refresh/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/zh-CN/incremental-refresh/",
+      "assets": [
+        "skills/data/power-bi/zh-CN/incremental-refresh/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "governance-publish"
+    },
+    {
+      "id": "power-bi/zh-CN/iterators-variables",
+      "slug": "iterators-variables",
+      "name": "power-bi-iterators-variables",
+      "title": "SUMX、AVERAGEX、RANKX 与 VAR 调试",
+      "description": "选择迭代粒度和并列排名规则，检查 DAX 中间结果。",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "DAX",
+        "SUMX",
+        "AVERAGEX",
+        "RANKX",
+        "VAR"
+      ],
+      "sources": [
+        {
+          "title": "RANKX | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/dax/rankx-function-dax"
+        },
+        {
+          "title": "使用变量来改进你的 DAX 公式 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/dax/best-practices/dax-variables"
+        },
+        {
+          "title": "了解 Power BI Desktop 中的 DAX 基础知识 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/transform-model/desktop-quickstart-learn-dax-basics"
+        },
+        {
+          "title": "Power BI Desktop 中的键盘快捷方式 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/create-reports/desktop-accessibility-keyboard-shortcuts"
+        }
+      ],
+      "path": "skills/data/power-bi/zh-CN/iterators-variables/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/zh-CN/iterators-variables/SKILL.md",
+      "webPath": "skills/data/power-bi/zh-CN/iterators-variables/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/zh-CN/iterators-variables/",
+      "assets": [
+        "skills/data/power-bi/zh-CN/iterators-variables/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "dax-calculations"
+    },
+    {
+      "id": "power-bi/zh-CN/keyboard-focus",
+      "slug": "keyboard-focus",
+      "name": "power-bi-keyboard-focus",
+      "title": "键盘焦点、视觉对象层级与叠放顺序",
+      "description": "用键盘在报表区域和数据点之间移动，并调整画布对象的位置。",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Windows",
+        "键盘快捷方式",
+        "选择窗格"
+      ],
+      "sources": [
+        {
+          "title": "Power BI Desktop 中的键盘快捷方式 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/create-reports/desktop-accessibility-keyboard-shortcuts"
+        }
+      ],
+      "path": "skills/data/power-bi/zh-CN/keyboard-focus/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/zh-CN/keyboard-focus/SKILL.md",
+      "webPath": "skills/data/power-bi/zh-CN/keyboard-focus/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/zh-CN/keyboard-focus/",
+      "assets": [
+        "skills/data/power-bi/zh-CN/keyboard-focus/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "interactivity-navigation"
+    },
+    {
+      "id": "power-bi/zh-CN/mark-date-table",
+      "slug": "mark-date-table",
+      "name": "power-bi-mark-date-table",
+      "title": "标记为日期表与自动日期/时间",
+      "description": "为经典时间智能指定统一日历，替换隐藏的日期层次结构。",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "标记为日期表",
+        "自动日期/时间",
+        "时间智能"
+      ],
+      "sources": [
+        {
+          "title": "在 Power BI Desktop 中设置和使用日期表 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/transform-model/desktop-date-tables"
+        },
+        {
+          "title": "在 Power BI Desktop 中应用自动日期/时间 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/transform-model/desktop-auto-date-time"
+        },
+        {
+          "title": "Power BI Desktop 中日期表的设计指南 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/guidance/model-date-tables"
+        },
+        {
+          "title": "Power BI Desktop 中的动态 M 查询参数 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/connect-data/desktop-dynamic-m-query-parameters"
+        }
+      ],
+      "path": "skills/data/power-bi/zh-CN/mark-date-table/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/zh-CN/mark-date-table/SKILL.md",
+      "webPath": "skills/data/power-bi/zh-CN/mark-date-table/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/zh-CN/mark-date-table/",
+      "assets": [
+        "skills/data/power-bi/zh-CN/mark-date-table/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "data-modeling"
+    },
+    {
+      "id": "power-bi/zh-CN/merge-append",
+      "slug": "merge-append",
+      "name": "power-bi-merge-append",
+      "title": "合并查询的联接类型、模糊键与追加查询",
+      "description": "按键匹配行，或按列名纵向堆叠表。",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Power Query",
+        "合并查询",
+        "模糊匹配",
+        "追加查询"
+      ],
+      "sources": [
+        {
+          "title": "合并查询概述 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-query/merge-queries-overview"
+        },
+        {
+          "title": "模糊合并 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-query/merge-queries-fuzzy-match"
+        },
+        {
+          "title": "追加查询 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-query/append-queries"
+        },
+        {
+          "title": "在 Power BI Desktop 中调整和合并数据 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/transform-model/desktop-shape-and-combine-data"
+        }
+      ],
+      "path": "skills/data/power-bi/zh-CN/merge-append/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/zh-CN/merge-append/SKILL.md",
+      "webPath": "skills/data/power-bi/zh-CN/merge-append/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/zh-CN/merge-append/",
+      "assets": [
+        "skills/data/power-bi/zh-CN/merge-append/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "power-query"
+    },
+    {
+      "id": "power-bi/zh-CN/mobile-layout",
+      "slug": "mobile-layout",
+      "name": "power-bi-mobile-layout",
+      "title": "移动布局与独立格式设置",
+      "description": "在手机画布重新排布已有视觉对象，单独调整格式属性。",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "移动布局",
+        "页面视觉对象",
+        "格式"
+      ],
+      "sources": [
+        {
+          "title": "Power BI 中的移动布局视图 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/create-reports/power-bi-create-mobile-optimized-report-mobile-layout-view"
+        },
+        {
+          "title": "优化视觉对象格式设置 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/create-reports/power-bi-create-mobile-optimized-report-format-visuals"
+        }
+      ],
+      "path": "skills/data/power-bi/zh-CN/mobile-layout/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/zh-CN/mobile-layout/SKILL.md",
+      "webPath": "skills/data/power-bi/zh-CN/mobile-layout/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/zh-CN/mobile-layout/",
+      "assets": [
+        "skills/data/power-bi/zh-CN/mobile-layout/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "visuals-formatting"
+    },
+    {
+      "id": "power-bi/zh-CN/model-calculations",
+      "slug": "model-calculations",
+      "name": "power-bi-model-calculations",
+      "title": "度量值、计算列与计算表",
+      "description": "按求值上下文和存储需求选择导入模型的计算方式。",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "DAX",
+        "度量值",
+        "计算列",
+        "计算表",
+        "行上下文"
+      ],
+      "sources": [
+        {
+          "title": "在 Power BI Desktop 中使用计算选项 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/transform-model/desktop-calculations-options"
+        },
+        {
+          "title": "在 Power BI Desktop 中创建计算列 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/transform-model/desktop-calculated-columns"
+        },
+        {
+          "title": "在 Power BI Desktop 中创建计算表 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/transform-model/desktop-calculated-tables"
+        },
+        {
+          "title": "了解 Power BI Desktop 中的 DAX 基础知识 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/transform-model/desktop-quickstart-learn-dax-basics"
+        },
+        {
+          "title": "创建和使用参数以可视化 Power BI Desktop 中的变量 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/transform-model/desktop-what-if"
+        },
+        {
+          "title": "Power BI Desktop 中的动态 M 查询参数 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/connect-data/desktop-dynamic-m-query-parameters"
+        }
+      ],
+      "path": "skills/data/power-bi/zh-CN/model-calculations/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/zh-CN/model-calculations/SKILL.md",
+      "webPath": "skills/data/power-bi/zh-CN/model-calculations/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/zh-CN/model-calculations/",
+      "assets": [
+        "skills/data/power-bi/zh-CN/model-calculations/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "dax-calculations"
+    },
+    {
+      "id": "power-bi/zh-CN/model-layouts",
+      "slug": "model-layouts",
+      "name": "power-bi-model-layouts",
+      "title": "模型关系图、布局与批量属性",
+      "description": "单独查看一组相关表，并批量修改共同属性。",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "模型视图",
+        "布局",
+        "模型资源管理器"
+      ],
+      "sources": [
+        {
+          "title": "在 Power BI Desktop 中使用建模视图 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/transform-model/desktop-modeling-view"
+        },
+        {
+          "title": "使用模型资源管理器 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/transform-model/model-explorer"
+        },
+        {
+          "title": "Power BI Desktop 中的键盘快捷方式 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/create-reports/desktop-accessibility-keyboard-shortcuts"
+        }
+      ],
+      "path": "skills/data/power-bi/zh-CN/model-layouts/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/zh-CN/model-layouts/SKILL.md",
+      "webPath": "skills/data/power-bi/zh-CN/model-layouts/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/zh-CN/model-layouts/",
+      "assets": [
+        "skills/data/power-bi/zh-CN/model-layouts/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "data-modeling"
+    },
+    {
+      "id": "power-bi/zh-CN/numeric-range",
+      "slug": "numeric-range",
+      "name": "power-bi-numeric-range",
+      "title": "数值范围参数与假设分析度量值",
+      "description": "生成可选数列，将当前选值传给度量值。",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "假设分析",
+        "数值范围",
+        "SELECTEDVALUE"
+      ],
+      "sources": [
+        {
+          "title": "创建和使用参数以可视化 Power BI Desktop 中的变量 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/transform-model/desktop-what-if"
+        }
+      ],
+      "path": "skills/data/power-bi/zh-CN/numeric-range/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/zh-CN/numeric-range/SKILL.md",
+      "webPath": "skills/data/power-bi/zh-CN/numeric-range/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/zh-CN/numeric-range/",
+      "assets": [
+        "skills/data/power-bi/zh-CN/numeric-range/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "dax-calculations"
+    },
+    {
+      "id": "power-bi/zh-CN/on-object-building",
+      "slug": "on-object-building",
+      "name": "power-bi-on-object-building",
+      "title": "对象内交互与字段分配",
+      "description": "在自动建议图表与手动指定轴、图例和值之间切换。",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "对象内交互",
+        "可视化效果",
+        "字段区域"
+      ],
+      "sources": [
+        {
+          "title": "在报表中对可视化对象使用对象内交互（预览） | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/create-reports/power-bi-on-object-interaction"
+        },
+        {
+          "title": "Power BI Desktop 入门 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/fundamentals/desktop-getting-started"
+        },
+        {
+          "title": "Power BI Desktop 中的键盘快捷方式 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/create-reports/desktop-accessibility-keyboard-shortcuts"
+        }
+      ],
+      "path": "skills/data/power-bi/zh-CN/on-object-building/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/zh-CN/on-object-building/SKILL.md",
+      "webPath": "skills/data/power-bi/zh-CN/on-object-building/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/zh-CN/on-object-building/",
+      "assets": [
+        "skills/data/power-bi/zh-CN/on-object-building/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "visuals-formatting"
+    },
+    {
+      "id": "power-bi/zh-CN/performance-analyzer",
+      "slug": "performance-analyzer",
+      "name": "power-bi-performance-analyzer",
+      "title": "性能分析器计时与 DAX 查询重放",
+      "description": "区分模型耗时、渲染与等待，重放视觉对象生成的查询。",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "性能分析器",
+        "复制查询",
+        "DAX 查询视图"
+      ],
+      "sources": [
+        {
+          "title": "使用性能分析器检查报表性能 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/create-reports/performance-analyzer"
+        },
+        {
+          "title": "使用 DAX 查询视图 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/transform-model/dax-query-view"
+        }
+      ],
+      "path": "skills/data/power-bi/zh-CN/performance-analyzer/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/zh-CN/performance-analyzer/SKILL.md",
+      "webPath": "skills/data/power-bi/zh-CN/performance-analyzer/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/zh-CN/performance-analyzer/",
+      "assets": [
+        "skills/data/power-bi/zh-CN/performance-analyzer/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "governance-publish"
+    },
+    {
+      "id": "power-bi/zh-CN/pivot-unpivot",
+      "slug": "pivot-unpivot",
+      "name": "power-bi-pivot-unpivot",
+      "title": "透视、逆透视与动态列集",
+      "description": "把列标题转成属性行，转回宽表时处理重复单元格。",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Power Query",
+        "逆透视列",
+        "取消透视其他列",
+        "透视列"
+      ],
+      "sources": [
+        {
+          "title": "取消透视列 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-query/unpivot-column"
+        },
+        {
+          "title": "列透视 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-query/pivot-columns"
+        },
+        {
+          "title": "Power BI Desktop 中的查询概述 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/transform-model/desktop-query-overview"
+        }
+      ],
+      "path": "skills/data/power-bi/zh-CN/pivot-unpivot/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/zh-CN/pivot-unpivot/SKILL.md",
+      "webPath": "skills/data/power-bi/zh-CN/pivot-unpivot/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/zh-CN/pivot-unpivot/",
+      "assets": [
+        "skills/data/power-bi/zh-CN/pivot-unpivot/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "power-query"
+    },
+    {
+      "id": "power-bi/zh-CN/project-formats",
+      "slug": "project-formats",
+      "name": "power-bi-project-formats",
+      "title": "PBIX 文件、PBIT 模板与 PBIP 项目",
+      "description": "选择工作文件、可复用定义或便于 Git 比较的项目目录。",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "PBIX",
+        "PBIT",
+        "PBIP",
+        "Git",
+        "TMDL"
+      ],
+      "sources": [
+        {
+          "title": "Power BI桌面项目 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/developer/projects/projects-overview"
+        },
+        {
+          "title": "在 Power BI Desktop 中创建和使用报表模板 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/create-reports/desktop-templates"
+        },
+        {
+          "title": "使用 TMDL 视图 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/transform-model/desktop-tmdl-view"
+        }
+      ],
+      "path": "skills/data/power-bi/zh-CN/project-formats/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/zh-CN/project-formats/SKILL.md",
+      "webPath": "skills/data/power-bi/zh-CN/project-formats/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/zh-CN/project-formats/",
+      "assets": [
+        "skills/data/power-bi/zh-CN/project-formats/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "governance-publish"
+    },
+    {
+      "id": "power-bi/zh-CN/publish-workspace",
+      "slug": "publish-workspace",
+      "name": "power-bi-publish-workspace",
+      "title": "发布到工作区与替换语义模型",
+      "description": "区分本地模型发布、连接已有模型的报表和服务端刷新。",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "发布",
+        "工作区",
+        "语义模型",
+        "Power BI 服务"
+      ],
+      "sources": [
+        {
+          "title": "从 Power BI Desktop 发布语义模型和报表 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/create-reports/desktop-upload-desktop-files"
+        },
+        {
+          "title": "Power BI 行级安全性 (RLS) | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/enterprise/service-admin-rls"
+        },
+        {
+          "title": "配置增量刷新和实时数据 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/connect-data/incremental-refresh-configure"
+        }
+      ],
+      "path": "skills/data/power-bi/zh-CN/publish-workspace/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/zh-CN/publish-workspace/SKILL.md",
+      "webPath": "skills/data/power-bi/zh-CN/publish-workspace/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/zh-CN/publish-workspace/",
+      "assets": [
+        "skills/data/power-bi/zh-CN/publish-workspace/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "governance-publish"
+    },
+    {
+      "id": "power-bi/zh-CN/query-dependencies",
+      "slug": "query-dependencies",
+      "name": "power-bi-query-dependencies",
+      "title": "引用、复制与查询加载设置",
+      "description": "建立查询分支，控制哪些结果进入语义模型。",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Power Query",
+        "引用",
+        "复制",
+        "启用加载"
+      ],
+      "sources": [
+        {
+          "title": "使用“查询”窗格 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-query/queries-pane"
+        },
+        {
+          "title": "Power Query 查询参考 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/guidance/power-query-referenced-queries"
+        },
+        {
+          "title": "在 Power BI 中管理查询刷新 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/connect-data/refresh-include-in-report-refresh"
+        }
+      ],
+      "path": "skills/data/power-bi/zh-CN/query-dependencies/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/zh-CN/query-dependencies/SKILL.md",
+      "webPath": "skills/data/power-bi/zh-CN/query-dependencies/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/zh-CN/query-dependencies/",
+      "assets": [
+        "skills/data/power-bi/zh-CN/query-dependencies/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "power-query"
+    },
+    {
+      "id": "power-bi/zh-CN/relationship-direction",
+      "slug": "relationship-direction",
+      "name": "power-bi-relationship-direction",
+      "title": "星型架构、基数与交叉筛选方向",
+      "description": "确定唯一键并控制维度筛选向事实表的传播。",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "星型架构",
+        "关系",
+        "基数",
+        "交叉筛选方向"
+      ],
+      "sources": [
+        {
+          "title": "在 Power BI Desktop 中创建和管理关系 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/transform-model/desktop-create-and-manage-relationships"
+        },
+        {
+          "title": "了解星型架构及其对 Power BI 的重要性 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/guidance/star-schema"
+        },
+        {
+          "title": "在 Power BI Desktop 中使用建模视图 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/transform-model/desktop-modeling-view"
+        }
+      ],
+      "path": "skills/data/power-bi/zh-CN/relationship-direction/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/zh-CN/relationship-direction/SKILL.md",
+      "webPath": "skills/data/power-bi/zh-CN/relationship-direction/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/zh-CN/relationship-direction/",
+      "assets": [
+        "skills/data/power-bi/zh-CN/relationship-direction/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "data-modeling"
+    },
+    {
+      "id": "power-bi/zh-CN/report-page-tooltips",
+      "slug": "report-page-tooltips",
+      "name": "power-bi-report-page-tooltips",
+      "title": "报表工具提示页与字段匹配",
+      "description": "设计紧凑的悬停页面，设置自动匹配或手动指定。",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "报表工具提示",
+        "工具提示字段",
+        "悬停"
+      ],
+      "sources": [
+        {
+          "title": "在 Power BI 中创建报表工具提示 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/create-reports/desktop-tooltips"
+        },
+        {
+          "title": "Power BI Desktop 中的键盘快捷方式 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/create-reports/desktop-accessibility-keyboard-shortcuts"
+        }
+      ],
+      "path": "skills/data/power-bi/zh-CN/report-page-tooltips/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/zh-CN/report-page-tooltips/SKILL.md",
+      "webPath": "skills/data/power-bi/zh-CN/report-page-tooltips/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/zh-CN/report-page-tooltips/",
+      "assets": [
+        "skills/data/power-bi/zh-CN/report-page-tooltips/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "interactivity-navigation"
+    },
+    {
+      "id": "power-bi/zh-CN/report-themes",
+      "slug": "report-themes",
+      "name": "power-bi-report-themes",
+      "title": "JSON 报表主题与视觉对象局部格式",
+      "description": "迁移调色板和样式默认值，让单独修改的属性重新继承主题。",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "报表主题",
+        "JSON",
+        "dataColors",
+        "visualStyles"
+      ],
+      "sources": [
+        {
+          "title": "在 Power BI 中使用报表主题 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/create-reports/desktop-report-themes"
+        }
+      ],
+      "path": "skills/data/power-bi/zh-CN/report-themes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/zh-CN/report-themes/SKILL.md",
+      "webPath": "skills/data/power-bi/zh-CN/report-themes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/zh-CN/report-themes/",
+      "assets": [
+        "skills/data/power-bi/zh-CN/report-themes/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "visuals-formatting"
+    },
+    {
+      "id": "power-bi/zh-CN/row-level-security",
+      "slug": "row-level-security",
+      "name": "power-bi-row-level-security",
+      "title": "静态与动态行级安全性",
+      "description": "定义模型角色，模拟用户主体名称并在服务中分配成员。",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "行级安全性",
+        "RLS",
+        "管理角色",
+        "以角色身份查看",
+        "USERPRINCIPALNAME"
+      ],
+      "sources": [
+        {
+          "title": "Power BI 行级安全性 (RLS) | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/enterprise/service-admin-rls"
+        },
+        {
+          "title": "活动与非活动关系指南 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/guidance/relationships-active-inactive"
+        },
+        {
+          "title": "Power BI Desktop 中的行级别安全性 (RLS) 指南 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/guidance/rls-guidance"
+        }
+      ],
+      "path": "skills/data/power-bi/zh-CN/row-level-security/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/zh-CN/row-level-security/SKILL.md",
+      "webPath": "skills/data/power-bi/zh-CN/row-level-security/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/zh-CN/row-level-security/",
+      "assets": [
+        "skills/data/power-bi/zh-CN/row-level-security/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "governance-publish"
+    },
+    {
+      "id": "power-bi/zh-CN/slicer-styles",
+      "slug": "slicer-styles",
+      "name": "power-bi-slicer-styles",
+      "title": "切片器样式、层次结构与相对日期",
+      "description": "按字段类型配置分类、数值区间或滚动日期选择。",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "切片器",
+        "下拉列表",
+        "介于",
+        "相对日期",
+        "层次结构"
+      ],
+      "sources": [
+        {
+          "title": "Power BI中的切片器视觉对象 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/visuals/power-bi-visualization-slicer-visual"
+        },
+        {
+          "title": "向层次结构切片器添加多个字段 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/create-reports/power-bi-slicer-hierarchy-multiple-fields"
+        },
+        {
+          "title": "在 Power BI 中创建相对日期切片器和筛选器 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/visuals/desktop-slicer-filter-date-range"
+        }
+      ],
+      "path": "skills/data/power-bi/zh-CN/slicer-styles/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/zh-CN/slicer-styles/SKILL.md",
+      "webPath": "skills/data/power-bi/zh-CN/slicer-styles/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/zh-CN/slicer-styles/",
+      "assets": [
+        "skills/data/power-bi/zh-CN/slicer-styles/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "interactivity-navigation"
+    },
+    {
+      "id": "power-bi/zh-CN/small-multiples",
+      "slug": "small-multiples",
+      "name": "power-bi-small-multiples",
+      "title": "多重小图与同步坐标轴",
+      "description": "按类别拆分图表，用统一坐标轴比较各面板并调整网格密度。",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "多重小图",
+        "网格",
+        "坐标轴"
+      ],
+      "sources": [
+        {
+          "title": "在 Power BI 中创建小型序列图 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/visuals/power-bi-visualization-small-multiples"
+        },
+        {
+          "title": "Power BI 中的折线图 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/visuals/power-bi-line-chart"
+        }
+      ],
+      "path": "skills/data/power-bi/zh-CN/small-multiples/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/zh-CN/small-multiples/SKILL.md",
+      "webPath": "skills/data/power-bi/zh-CN/small-multiples/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/zh-CN/small-multiples/",
+      "assets": [
+        "skills/data/power-bi/zh-CN/small-multiples/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "visuals-formatting"
+    },
+    {
+      "id": "power-bi/zh-CN/source-parameters",
+      "slug": "source-parameters",
+      "name": "power-bi-source-parameters",
+      "title": "数据源参数与连接设置",
+      "description": "切换服务器或文件夹，复用后续转换步骤。",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Power Query",
+        "管理参数",
+        "数据源设置"
+      ],
+      "sources": [
+        {
+          "title": "使用参数 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-query/power-query-query-parameters"
+        },
+        {
+          "title": "在 Power BI Desktop 中获取数据 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/connect-data/desktop-data-sources"
+        },
+        {
+          "title": "Power BI Desktop 中的动态 M 查询参数 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/connect-data/desktop-dynamic-m-query-parameters"
+        }
+      ],
+      "path": "skills/data/power-bi/zh-CN/source-parameters/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/zh-CN/source-parameters/SKILL.md",
+      "webPath": "skills/data/power-bi/zh-CN/source-parameters/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/zh-CN/source-parameters/",
+      "assets": [
+        "skills/data/power-bi/zh-CN/source-parameters/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "power-query"
+    },
+    {
+      "id": "power-bi/zh-CN/split-extract-examples",
+      "slug": "split-extract-examples",
+      "name": "power-bi-split-extract-examples",
+      "title": "拆分列、提取文本与从示例添加列",
+      "description": "按分隔符生成多列、多行或一个派生值。",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Power Query",
+        "拆分列",
+        "提取",
+        "从示例添加列"
+      ],
+      "sources": [
+        {
+          "title": "通过分隔符拆分列 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-query/split-columns-delimiter"
+        },
+        {
+          "title": "在 Power BI Desktop 中添加示例中的列 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/create-reports/desktop-add-column-from-example"
+        },
+        {
+          "title": "Power BI Desktop 中的查询概述 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/transform-model/desktop-query-overview"
+        }
+      ],
+      "path": "skills/data/power-bi/zh-CN/split-extract-examples/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/zh-CN/split-extract-examples/SKILL.md",
+      "webPath": "skills/data/power-bi/zh-CN/split-extract-examples/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/zh-CN/split-extract-examples/",
+      "assets": [
+        "skills/data/power-bi/zh-CN/split-extract-examples/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "power-query"
+    },
+    {
+      "id": "power-bi/zh-CN/storage-modes",
+      "slug": "storage-modes",
+      "name": "power-bi-storage-modes",
+      "title": "复合模型中的导入、DirectQuery 与双重存储",
+      "description": "根据查询涉及的表和关系，判断数据来自缓存还是源端。",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "获取数据",
+        "导入",
+        "DirectQuery",
+        "双模式",
+        "复合模型"
+      ],
+      "sources": [
+        {
+          "title": "Power BI 语义模型中的表存储模式 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/transform-model/desktop-storage-mode"
+        },
+        {
+          "title": "在 Power BI 中使用复合模型 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/transform-model/desktop-composite-models"
+        },
+        {
+          "title": "在 Power BI Desktop 中获取数据 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/connect-data/desktop-data-sources"
+        }
+      ],
+      "path": "skills/data/power-bi/zh-CN/storage-modes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/zh-CN/storage-modes/SKILL.md",
+      "webPath": "skills/data/power-bi/zh-CN/storage-modes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/zh-CN/storage-modes/",
+      "assets": [
+        "skills/data/power-bi/zh-CN/storage-modes/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "data-modeling"
+    },
+    {
+      "id": "power-bi/zh-CN/sync-slicers",
+      "slug": "sync-slicers",
+      "name": "power-bi-sync-slicers",
+      "title": "同步切片器与页面可见性",
+      "description": "独立设置哪些页共享选择、哪些页显示控件。",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "同步切片器",
+        "可见性",
+        "页面筛选器"
+      ],
+      "sources": [
+        {
+          "title": "Power BI中的切片器概述 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/visuals/power-bi-visualization-slicers"
+        }
+      ],
+      "path": "skills/data/power-bi/zh-CN/sync-slicers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/zh-CN/sync-slicers/SKILL.md",
+      "webPath": "skills/data/power-bi/zh-CN/sync-slicers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/zh-CN/sync-slicers/",
+      "assets": [
+        "skills/data/power-bi/zh-CN/sync-slicers/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "interactivity-navigation"
+    },
+    {
+      "id": "power-bi/zh-CN/time-intelligence",
+      "slug": "time-intelligence",
+      "name": "power-bi-time-intelligence",
+      "title": "年初至今、同期与滚动窗口",
+      "description": "使用经典日期列写法构建累计、平移与滚动期间度量值。",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "时间智能",
+        "TOTALYTD",
+        "SAMEPERIODLASTYEAR",
+        "DATEADD",
+        "DATESINPERIOD"
+      ],
+      "sources": [
+        {
+          "title": "在 Power BI Desktop 中设置和使用日期表 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/transform-model/desktop-date-tables"
+        },
+        {
+          "title": "时间智能函数 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/dax/time-intelligence-functions-dax"
+        },
+        {
+          "title": "DATESINPERIOD | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/dax/datesinperiod-function-dax"
+        },
+        {
+          "title": "创建和使用参数以可视化 Power BI Desktop 中的变量 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/transform-model/desktop-what-if"
+        }
+      ],
+      "path": "skills/data/power-bi/zh-CN/time-intelligence/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/zh-CN/time-intelligence/SKILL.md",
+      "webPath": "skills/data/power-bi/zh-CN/time-intelligence/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/zh-CN/time-intelligence/",
+      "assets": [
+        "skills/data/power-bi/zh-CN/time-intelligence/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "dax-calculations"
+    },
+    {
+      "id": "power-bi/zh-CN/tmdl-scripts",
+      "slug": "tmdl-scripts",
+      "name": "power-bi-tmdl-scripts",
+      "title": "用 TMDL 视图批量编辑元数据",
+      "description": "生成所选对象的脚本，对比模型差异后应用格式更改。",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "TMDL 视图",
+        "createOrReplace",
+        "元数据",
+        "formatString"
+      ],
+      "sources": [
+        {
+          "title": "使用 TMDL 视图 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/transform-model/desktop-tmdl-view"
+        },
+        {
+          "title": "Power BI桌面项目 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/developer/projects/projects-overview"
+        }
+      ],
+      "path": "skills/data/power-bi/zh-CN/tmdl-scripts/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/zh-CN/tmdl-scripts/SKILL.md",
+      "webPath": "skills/data/power-bi/zh-CN/tmdl-scripts/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/zh-CN/tmdl-scripts/",
+      "assets": [
+        "skills/data/power-bi/zh-CN/tmdl-scripts/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "dax-calculations"
+    },
+    {
+      "id": "power-bi/zh-CN/types-locale",
+      "slug": "types-locale",
+      "name": "power-bi-types-locale",
+      "title": "列类型与区域设置转换",
+      "description": "按源数据的日期和小数写法解析文本，保留标识符的前导零。",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "Power Query",
+        "数据类型",
+        "使用区域设置"
+      ],
+      "sources": [
+        {
+          "title": "Power Query中的数据类型 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-query/data-types"
+        },
+        {
+          "title": "Power BI Desktop 中的查询概述 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/transform-model/desktop-query-overview"
+        }
+      ],
+      "path": "skills/data/power-bi/zh-CN/types-locale/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/zh-CN/types-locale/SKILL.md",
+      "webPath": "skills/data/power-bi/zh-CN/types-locale/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/zh-CN/types-locale/",
+      "assets": [
+        "skills/data/power-bi/zh-CN/types-locale/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "power-query"
+    },
+    {
+      "id": "power-bi/zh-CN/visual-calculations",
+      "slug": "visual-calculations",
+      "name": "power-bi-visual-calculations",
+      "title": "基于视觉对象矩阵的视觉计算",
+      "description": "沿视觉对象的轴计算累计、移动平均和父级占比。",
+      "app": "power-bi",
+      "appName": "Microsoft Power BI Desktop",
+      "appVersion": "2026",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "windows"
+      ],
+      "tags": [
+        "视觉计算",
+        "RUNNINGSUM",
+        "MOVINGAVERAGE",
+        "PREVIOUS",
+        "COLLAPSE"
+      ],
+      "sources": [
+        {
+          "title": "创建视觉计算 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/transform-model/desktop-visual-calculations-create"
+        },
+        {
+          "title": "视觉计算 | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/power-bi/transform-model/desktop-visual-calculations-overview"
+        },
+        {
+          "title": "PREVIOUS | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/dax/previous-function-dax"
+        },
+        {
+          "title": "MOVINGAVERAGE | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/dax/movingaverage-function-dax"
+        },
+        {
+          "title": "RUNNINGSUM | Microsoft Learn",
+          "url": "https://learn.microsoft.com/zh-cn/dax/runningsum-function-dax"
+        }
+      ],
+      "path": "skills/data/power-bi/zh-CN/visual-calculations/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/power-bi/zh-CN/visual-calculations/SKILL.md",
+      "webPath": "skills/data/power-bi/zh-CN/visual-calculations/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/power-bi/zh-CN/visual-calculations/",
+      "assets": [
+        "skills/data/power-bi/zh-CN/visual-calculations/assets/controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "dax-calculations"
     },
     {
       "id": "qgis/en/advanced-digitizing",

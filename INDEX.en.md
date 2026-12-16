@@ -1661,6 +1661,59 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 
 ## Data & Analytics (`data`)
 
+### [Microsoft Power BI Desktop](./skills/data/power-bi/en/INDEX.md)
+
+- **[Reference lines, trends and error bars](./skills/data/power-bi/en/analytics-lines/SKILL.md)** — Compare a series with a fixed target, a dynamic statistic or per-point bounds.
+- **[Applied Steps and the query folding boundary](./skills/data/power-bi/en/applied-steps-folding/SKILL.md)** — Trace which transformations Power Query delegates to the source.
+- **[Bookmarks and Selection pane visibility toggles](./skills/data/power-bi/en/bookmark-visibility/SKILL.md)** — Toggle layers with buttons while preserving the reader's slicer choices.
+- **[Page navigators and conditional button destinations](./skills/data/power-bi/en/button-navigation/SKILL.md)** — Choose automatic page links, bookmark groups or a destination driven by a measure.
+- **[CALCULATE, context transition and visual totals](./skills/data/power-bi/en/calculate-context/SKILL.md)** — Choose which filters a denominator removes and which selections it retains.
+- **[Calculation groups and dynamic format strings](./skills/data/power-bi/en/calculation-groups/SKILL.md)** — Apply a reusable time transformation to explicit measures and format each item independently.
+- **[Conditional colors, data bars, icons and links](./skills/data/power-bi/en/conditional-formatting/SKILL.md)** — Drive a table or matrix cell's appearance from an aggregated value or DAX expression.
+- **[Active paths, role-playing dates and USERELATIONSHIP](./skills/data/power-bi/en/date-roles/SKILL.md)** — Use an alternate date key for one measure or expose two independent date slicers.
+- **[DAX query view and query-scoped measures](./skills/data/power-bi/en/dax-query-view/SKILL.md)** — Run table expressions and promote selected measure definitions to an editable model.
+- **[Desktop views and model boundaries](./skills/data/power-bi/en/desktop-views/SKILL.md)** — Choose a workspace for inspecting loaded rows, editing metadata or testing a query.
+- **[Drillthrough filters, extra context and Back](./skills/data/power-bi/en/drillthrough-pages/SKILL.md)** — Pass a selected key to a detail page and choose which surrounding filters travel with it.
+- **[Dynamic titles and smart narrative values](./skills/data/power-bi/en/dynamic-text/SKILL.md)** — Bind a visual title and editable narrative text to filter-aware measures.
+- **[Edit interactions by source and target](./skills/data/power-bi/en/edit-interactions/SKILL.md)** — Assign filter, highlight or no response separately for each directed visual pair.
+- **[PDF pages and static PowerPoint export](./skills/data/power-bi/en/export-pdf-powerpoint/SKILL.md)** — Choose the Desktop or service export path and control the captured report state.
+- **[Field parameters for dynamic axes and measures](./skills/data/power-bi/en/field-parameters/SKILL.md)** — Bind two independent slicers to the grouping and value fields of one visual.
+- **[Display folders, summarization and data categories](./skills/data/power-bi/en/field-properties/SKILL.md)** — Organize model fields and define their default aggregation, format and rendering.
+- **[Filter scopes, locks and hidden cards](./skills/data/power-bi/en/filter-scopes/SKILL.md)** — Apply report, page and visual constraints while controlling which cards readers can change.
+- **[Folder Combine and the generated function](./skills/data/power-bi/en/folder-combine/SKILL.md)** — Filter the file list and edit the sample transformation applied to each binary.
+- **[Line chart forecasts and anomaly detection](./skills/data/power-bi/en/forecast-anomalies/SKILL.md)** — Separate a future confidence band from unusual points in observed history.
+- **[Group By with scalar and nested outputs](./skills/data/power-bi/en/group-by/SKILL.md)** — Combine counts, totals and retained rows at a chosen key grain.
+- **[Hierarchy levels and Sort by column](./skills/data/power-bi/en/hierarchy-sort/SKILL.md)** — Order month labels by number and control whether a drill retains parent groups.
+- **[Incremental refresh windows and partition boundaries](./skills/data/power-bi/en/incremental-refresh/SKILL.md)** — Bind RangeStart and RangeEnd, then separate retained history from the refresh interval.
+- **[SUMX, AVERAGEX, RANKX and VAR debugging](./skills/data/power-bi/en/iterators-variables/SKILL.md)** — Set the iteration grain, choose tie behavior and inspect intermediate DAX results.
+- **[Keyboard focus, visual layers and stacking order](./skills/data/power-bi/en/keyboard-focus/SKILL.md)** — Navigate report sections and data points, then adjust placement from the keyboard.
+- **[Mark as date table and Auto date/time](./skills/data/power-bi/en/mark-date-table/SKILL.md)** — Set one calendar for classic time intelligence and replace hidden date hierarchies.
+- **[Merge join kinds, fuzzy keys and Append](./skills/data/power-bi/en/merge-append/SKILL.md)** — Match rows by key or stack tables by column name.
+- **[Mobile layout and independent format overrides](./skills/data/power-bi/en/mobile-layout/SKILL.md)** — Arrange existing visuals on a phone canvas and detach individual style properties.
+- **[Measures, calculated columns and calculated tables](./skills/data/power-bi/en/model-calculations/SKILL.md)** — Choose an evaluation context and decide which results to store in an Import model.
+- **[Model diagrams, layouts and bulk properties](./skills/data/power-bi/en/model-layouts/SKILL.md)** — Isolate a connected set of tables and edit common properties together.
+- **[Numeric range parameters and what-if measures](./skills/data/power-bi/en/numeric-range/SKILL.md)** — Generate selectable values and feed the current choice into a measure.
+- **[On-object interaction and field wells](./skills/data/power-bi/en/on-object-building/SKILL.md)** — Switch from automatic visual suggestions to explicit axis, legend and value assignments.
+- **[Performance Analyzer timings and DAX replay](./skills/data/power-bi/en/performance-analyzer/SKILL.md)** — Separate model latency, rendering and waiting before editing a visual query.
+- **[Pivot, unpivot and changing column sets](./skills/data/power-bi/en/pivot-unpivot/SKILL.md)** — Turn headers into attribute rows and resolve duplicate cells on the way back.
+- **[PBIX files, PBIT templates and PBIP projects](./skills/data/power-bi/en/project-formats/SKILL.md)** — Choose a working file, a reusable definition or a Git-friendly folder structure.
+- **[Publish to a workspace and replace a semantic model](./skills/data/power-bi/en/publish-workspace/SKILL.md)** — Distinguish local model publication, connected reports and service-side refresh.
+- **[Reference, Duplicate and query load settings](./skills/data/power-bi/en/query-dependencies/SKILL.md)** — Branch a query and control which results enter the semantic model.
+- **[Star schema, cardinality and filter direction](./skills/data/power-bi/en/relationship-direction/SKILL.md)** — Choose unique keys and control how filters propagate from dimensions to facts.
+- **[Report page tooltips and field matching](./skills/data/power-bi/en/report-page-tooltips/SKILL.md)** — Build a compact hover page and control its automatic or explicit assignment.
+- **[JSON report themes and visual overrides](./skills/data/power-bi/en/report-themes/SKILL.md)** — Transfer palette and style defaults and restore inheritance for edited properties.
+- **[Static and dynamic row-level security](./skills/data/power-bi/en/row-level-security/SKILL.md)** — Define model roles, test a user principal name and assign service members.
+- **[Slicer styles, hierarchies and relative dates](./skills/data/power-bi/en/slicer-styles/SKILL.md)** — Match categorical, numeric and rolling date selections to the field type.
+- **[Small multiples and synchronized axes](./skills/data/power-bi/en/small-multiples/SKILL.md)** — Partition one chart into comparable panels and control grid density.
+- **[Source parameters and connection settings](./skills/data/power-bi/en/source-parameters/SKILL.md)** — Switch server or folder targets without rewriting downstream transformations.
+- **[Split, extract and infer text transformations](./skills/data/power-bi/en/split-extract-examples/SKILL.md)** — Choose whether a delimiter creates columns, rows or one derived value.
+- **[Import, DirectQuery and Dual in composite models](./skills/data/power-bi/en/storage-modes/SKILL.md)** — Route a table through memory or its source according to the query and relationships.
+- **[Sync slicers and page visibility](./skills/data/power-bi/en/sync-slicers/SKILL.md)** — Share a selection across pages independently of where the control is shown.
+- **[Year-to-date, prior periods and rolling windows](./skills/data/power-bi/en/time-intelligence/SKILL.md)** — Build classic date-column measures with cumulative, shifted and trailing periods.
+- **[TMDL view for bulk metadata edits](./skills/data/power-bi/en/tmdl-scripts/SKILL.md)** — Script selected objects, compare the model diff and apply formatting changes.
+- **[Column types and locale-aware conversion](./skills/data/power-bi/en/types-locale/SKILL.md)** — Parse dates and decimals using the source convention while preserving text identifiers.
+- **[Visual calculations over the displayed matrix](./skills/data/power-bi/en/visual-calculations/SKILL.md)** — Compute running totals, moving averages and parent shares along a visual axis.
+
 ### [QGIS](./skills/data/qgis/en/INDEX.md)
 
 - **[Advanced Digitizing distance and angle locks](./skills/data/qgis/en/advanced-digitizing/SKILL.md)** — Constrain a new segment with distance, direction, parallel or perpendicular construction.
