@@ -1,39 +1,34 @@
 {% extends "base.html" %}
 {% block main %}
-<section class="hero">
-  <img class="diver" src="{{ root }}static/diver.svg" alt="">
-  <h1>Skydive Skills</h1>
-  {{ search('Search apps, skills, or tags…', '搜索应用、技能或标签…') }}
-</section>
 <div class="container home">
-  <div class="section-heading">
-    <h2 id="browse">{{ tr('Browse apps', '浏览应用') }}</h2>
-    <h2 id="results" hidden>{{ tr('Search results', '搜索结果') }}</h2>
-    <div class="filters">
-      <button data-filter="" aria-pressed="true">{{ tr('All', '全部') }}</button>
-      {% for key, labels in categories.items() %}
-      <button data-filter="{{ key }}" aria-pressed="false">{{ tr(labels.en, labels['zh-CN']) }}</button>
-      {% endfor %}
-    </div>
+  <section class="hero">
+    <h1>Skydive Skills</h1>
+    <p>{{ apps|length }} {{ tr('apps', '款专业软件') }} · {{ reference_count }} {{ tr('bilingual GUI references', '项双语原子功能参考') }}</p>
+    {{ search('Search apps, skills, or tags…', '搜索软件名、功能或标签…') }}
+  </section>
+  <div class="filters">
+    <button data-filter="" aria-pressed="true">{{ tr('All', '全部') }}</button>
+    {% for key, labels in categories.items() %}
+    <button data-filter="{{ key }}" aria-pressed="false">{{ tr(labels.en, labels['zh-CN']) }}</button>
+    {% endfor %}
   </div>
   <div class="apps">
-    {% for key, app in apps.items() %}
-    {% set cat = categories[app.category] %}
-    <a class="app" href="{{ root }}apps/{{ key }}/" data-app="{{ key }}" data-category="{{ app.category }}"
-       data-names="{{ ([key, app.name, app.shortName] + app.aliases)|join('|') }}">
-      <img src="{{ root }}{{ app.icon }}" width="54" height="54" alt="">
-      <div class="app-name"><h3>{{ app.name }}</h3>{{ tr(cat.en, cat['zh-CN']) }}</div>
-      <div class="app-meta">
-        <span class="count">{{ icon('layers') }}{{ app.uniqueSkillCount }} {{ tr('skill' if app.uniqueSkillCount == 1 else 'skills', '项技能') }}</span>
-        <div class="langs">{% for code in app.languages %}<span class="badge">{{ languages[code] }}</span>{% endfor %}</div>
+    {% for app in gallery %}
+    <a class="app" href="{{ root }}apps/{{ app.id }}/" data-app="{{ app.id }}" data-category="{{ app.category }}"
+       data-names="{{ ([app.id, app.name, app.shortName] + app.aliases)|join('|') }}">
+      <img src="{{ root }}{{ app.icon }}" width="40" height="40" alt="">
+      <div class="app-name">
+        <h2>{{ app.name }}</h2>
+        {{ metadata(app) }}
       </div>
-      {{ icon('arrow') }}
     </a>
     {% endfor %}
   </div>
   <section id="matches" hidden>
     <h2>{{ tr('Skills', '技能') }} <span class="total" aria-live="polite"></span></h2>
-    {{ skill_list(topics, compact=true) }}
+    <div class="skills"></div>
+    <p class="empty" role="status" hidden>{{ tr('No matches', '未找到匹配结果') }}</p>
+    <p class="error" role="status" hidden>{{ tr('Couldn’t load skills. Try searching again.', '无法加载技能，请重新搜索。') }}</p>
   </section>
 </div>
 {% endblock %}

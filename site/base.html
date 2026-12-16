@@ -17,35 +17,15 @@
 </label>
 {% endmacro %}
 
-{% macro skill_list(topics, compact=false) %}
-<div class="skills">
-{% for group in topics %}
-  {% set first = group.values()|first %}
-  <div class="topic" data-app="{{ first.app }}" data-category="{{ first.category }}">
-  {% for code, item in group.items() %}
-    <a class="row" href="{{ root }}{{ item.webPath }}" data-lang="{{ code }}" lang="{{ code }}"
-       data-tags="{{ item.tags|join(' ') }} {{ item.slug }}">
-      {% if compact %}<img width="36" height="36" src="{{ root }}{{ apps[item.app].icon }}" alt="{{ item.appName }}">{% endif %}
-      <div class="row-content">
-        <h3>{{ item.title }}</h3>
-        <p>{{ item.description }}</p>
-        {% if not compact %}
-        <div class="tags">{% for tag in item.tags %}<span>{{ tag }}</span>{% endfor %}</div>
-        {% endif %}
-      </div>
-      {% if compact %}
-      <span class="badge">{{ languages[code] }}</span>
-      {% else %}
-      <span class="images">{{ icon('image') }}{{ item.imageCount }}</span>
-      {% endif %}
-      {{ icon('arrow') }}
-    </a>
-  {% endfor %}
-  </div>
-{% endfor %}
-</div>
-<p class="empty" hidden>{{ tr('No matches', '未找到匹配结果') }}</p>
-{% endmacro %}
+{% macro metadata(app, overview=false) -%}
+  {% set cat = categories[app.category] %}
+  <p class="metadata">
+    {% if overview %}<span class="total" aria-live="polite">{{ app.uniqueSkillCount }}</span>{% else %}{{ app.uniqueSkillCount }}{% endif %}
+    {{ tr('skill' if app.uniqueSkillCount == 1 else 'skills', '项技能') }} · {{ tr(cat.en, cat['zh-CN']) }}
+    {%- if overview %} · {% for os in app.os %}{{ platforms.get(os, os) }}{{ ' / ' if not loop.last }}{% endfor %}{% endif %}
+    {%- for code in languages if code not in app.languages %}<span data-lang="{{ code }}"> · {{ languages[app.languages[0]] }}</span>{% endfor %}
+  </p>
+{%- endmacro %}
 
 {% macro copy_button(en, zh, target) %}
 <button class="button" data-copy="{{ target }}">{{ icon('copy') }}{{ tr(en, zh) }}</button>
@@ -79,11 +59,9 @@
 <body>
 <header>
   <div class="nav">
-    <a href="{{ root }}" class="brand"><img src="{{ root }}static/mark.svg" width="32" height="32" alt="">Skydive Skills</a>
+    <a href="{{ root }}" class="brand"><img src="{{ root }}static/mark.svg" width="26" height="26" alt="">Skydive Skills</a>
     <nav>
-      <a class="file" href="{{ root }}llms.txt">llms.txt</a>
-      <a class="file" href="{{ root }}catalog.json">catalog.json</a>
-      <a class="github" href="https://github.com/{{ catalog.repo }}" aria-label="GitHub">{{ icon('github') }}<span>GitHub</span>{{ icon('external') }}</a>
+      <a class="github" href="https://github.com/{{ catalog.repo }}" aria-label="GitHub">{{ icon('github') }}<span>GitHub</span></a>
       {% if skill is defined %}
         {% for code, sibling in siblings.items() if code != lang %}
         <a class="language" hreflang="{{ code }}" lang="{{ code }}" href="{{ root }}{{ sibling.webPath }}">{{ icon('globe') }}{{ languages[code] }}</a>
@@ -96,15 +74,18 @@
 </header>
 <main>{% block main %}{% endblock %}</main>
 <footer>
-  <details>
-    <summary>{{ icon('terminal') }}{{ tr('Use with Skydive', '在 Skydive 中使用') }}{{ icon('down') }}</summary>
-    <p>{{ tr('Skydive → Custom Instructions', 'Skydive → 自定义指令') }}</p>
-    <blockquote id="instructions">{{ tr('For complex desktop tasks, check ' ~ catalog.siteBaseUrl ~ '/llms.txt for a relevant tutorial and follow its SKILL.md for menu paths, shortcuts and settings.', '执行复杂的桌面操作时，请查阅 ' ~ catalog.siteBaseUrl ~ '/llms.txt，找到对应教程，参考 SKILL.md 中的菜单路径、快捷键和参数设置。') }}</blockquote>
-    {{ copy_button('Copy instructions', '复制指令', 'instructions') }}
-  </details>
-  <div class="files">
-    <a href="{{ root }}llms.txt">llms.txt {{ icon('external') }}</a>
-    <a href="{{ root }}catalog.json">catalog.json {{ icon('external') }}</a>
+  <div class="container footer-inner">
+    <details>
+      <summary>{{ icon('terminal') }}{{ tr('Use with Skydive', '在 Skydive 中使用') }}{{ icon('down') }}</summary>
+      <p>{{ tr('Skydive → Custom Instructions', 'Skydive → 自定义指令') }}</p>
+      <blockquote id="instructions">{{ tr('For complex desktop tasks, check ' ~ catalog.siteBaseUrl ~ '/llms.txt for a relevant tutorial and follow its SKILL.md for menu paths, shortcuts and settings.', '执行复杂的桌面操作时，请查阅 ' ~ catalog.siteBaseUrl ~ '/llms.txt，找到对应教程，参考 SKILL.md 中的菜单路径、快捷键和参数设置。') }}</blockquote>
+      {{ copy_button('Copy instructions', '复制指令', 'instructions') }}
+    </details>
+    <div class="files">
+      <a href="{{ root }}llms.txt">llms.txt</a>
+      <a href="{{ root }}api/apps.json">api/apps.json</a>
+      <a href="{{ root }}catalog.json">catalog.json</a>
+    </div>
   </div>
 </footer>
 <div class="toast" role="status"></div>

@@ -65,6 +65,18 @@ def publish_machine_endpoints(catalog, apps):
     for skill in catalog["skills"]:
         skills_by_app_lang[(skill["app"], skill["lang"])].append(skill)
 
+    # Keep the home page small. Only download the fields needed to search and link.
+    search_fields = ("app", "appName", "category", "title", "description", "webPath", "tags")
+    for language in catalog["languages"]:
+        code = language["id"]
+        records = [
+            {key: skill[key] for key in search_fields}
+            for skill in catalog["skills"] if skill["lang"] == code
+        ]
+        (api_dir / f"search-{code}.json").write_text(
+            json.dumps(records, ensure_ascii=False, separators=(",", ":")), encoding="utf-8"
+        )
+
     registry_apps = []
     for app in sorted(apps.values(), key=lambda a: (a["category"], a["id"])):
         app_id = app["id"]
@@ -138,9 +150,18 @@ def main():
     for skill in catalog["skills"]:
         topics[skill["app"], skill["slug"]][skill["lang"]] = skill
 
+    # The gallery uses short labels so the filter bar fits on one line.
+    categories = {c["id"]: c["labels"].copy() for c in catalog["categories"]}
+    for key, label in {
+        "design": "矢量与 UI", "video": "视频剪辑", "3d": "3D 建模",
+        "audio": "音频制作", "office": "办公演示", "productivity": "效率笔记", "data": "数据分析",
+    }.items():
+        if key in categories:
+            categories[key]["zh-CN"] = label
+
     TEMPLATES.globals.update(
         catalog=catalog, apps=apps,
-        categories={c["id"]: c["labels"] for c in catalog["categories"]},
+        categories=categories,
         languages={lang["id"]: lang["label"] for lang in catalog["languages"]},
         platforms={"macos": "macOS", "windows": "Windows", "linux": "Linux"},
     )
@@ -152,7 +173,17 @@ def main():
     for filename in ["llms.txt", "catalog.json", *indices]:
         shutil.copyfile(ROOT / filename, DIST / filename)
 
-    publish("", "home.html", topics=topics.values())
+    # Keep the curated gallery order independent of API ordering. New apps follow.
+    gallery = [
+        "photoshop", "premiere-pro", "after-effects", "lightroom-classic",
+        "illustrator", "qgis", "davinci-resolve", "final-cut-pro",
+        "capcut", "obs-studio", "blender", "figma",
+        "excel", "word", "powerpoint", "keynote",
+        "logic-pro", "audacity", "obsidian", "notion",
+    ]
+    ordered = [apps[key] for key in gallery if key in apps]
+    ordered.extend(app for key, app in apps.items() if key not in gallery)
+    publish("", "home.html", gallery=ordered, reference_count=f"{len(topics):,}")
     for app_id, app in apps.items():
         directory = Path(app["indexPath"]).parent
         (DIST / directory).mkdir(parents=True)

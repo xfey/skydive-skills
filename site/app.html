@@ -4,20 +4,41 @@
 {% block main %}
 <div class="container overview">
   <div class="tools">
-    <a href="{{ root }}">← {{ tr('Home', '首页') }}</a>
-    <a href="{{ root }}{{ app.indexPath }}">{{ tr('Raw INDEX.md', '查看 INDEX.md') }} {{ icon('external') }}</a>
-  </div>
-  <div class="app-hero">
-    <img src="{{ root }}{{ app.icon }}" alt="" width="68" height="68">
-    <div>
-      <h1>{{ app.name }}</h1>
-      <div class="langs">{% for os in app.os %}<span class="badge">{{ platforms.get(os, os) }}</span>{% endfor %}</div>
+    <a href="{{ root }}">← {{ tr('Home', '返回首页') }}</a>
+    <div class="actions">
+      <a href="{{ root }}{{ app.indexPath }}">INDEX.md {{ icon('external') }}</a>
+      {% for code in app.languages %}
+      <a href="{{ root }}downloads/agent-skills/{{ app.id }}-{{ code }}.zip" download
+         {% if app.languages|length > 1 %}data-lang="{{ code }}"{% endif %}>{{ tr('Download Skills ZIP', '下载 Skills ZIP') }}</a>
+      {% endfor %}
     </div>
   </div>
-  <div class="section-heading">
-    <h2>{{ tr('Skills', '技能') }} <span class="total" aria-live="polite">{{ topics|length }}</span></h2>
-    {{ search('Filter skills…', '筛选技能…') }}
+  <div class="app-hero">
+    <div class="identity">
+      <img src="{{ root }}{{ app.icon }}" alt="" width="52" height="52">
+      <div>
+        <h1>{{ app.name }}</h1>
+        {{ metadata(app, overview=true) }}
+      </div>
+    </div>
+    {{ search('Filter ' ~ app.shortName ~ ' skills…', '筛选 ' ~ app.shortName ~ ' 技能…') }}
   </div>
-  {{ skill_list(topics) }}
+  <div class="skills">
+    {% for group in topics %}
+    <div class="topic">
+      {% for code, item in group.items() %}
+      <a class="row" href="{{ root }}{{ item.webPath }}" lang="{{ code }}"
+         {% if group|length > 1 %}data-lang="{{ code }}"{% endif %}
+         data-tags="{{ item.tags|join(' ') }} {{ item.slug }}">
+        <div class="row-content">
+          <h2>{{ item.title }}</h2>
+          <p>{{ item.description }}</p>
+        </div>
+      </a>
+      {% endfor %}
+    </div>
+    {% endfor %}
+  </div>
+  <p class="empty" role="status" hidden>{{ tr('No matches', '未找到匹配结果') }}</p>
 </div>
 {% endblock %}

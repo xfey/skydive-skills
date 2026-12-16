@@ -11,53 +11,139 @@ const all = selector => [...document.querySelectorAll(selector)];
 const localized = (en, zh) => html.lang === "zh-CN" ? zh : en;
 const normalize = value => value.normalize("NFKC").trim().toLowerCase().replace(/\s+/g, " ");
 
-function setupSearch(input) {
-  const grid = find(".apps");
-  const apps = all(".app");
-  const filters = all("[data-filter]");
-  // Index translations together, then show only the active language.
+function setupFilter(input) {
+  // Search both translations together while displaying the active language.
   const topics = all(".topic").map(element => ({
     element,
     text: normalize([...element.children].map(row =>
       row.textContent + " " + row.dataset.tags
     ).join(" "))
   }));
-  let category = "";
-  const inCategory = element => !category || element.dataset.category === category;
-
-  function update() {
+  return () => {
     const query = normalize(input.value);
-    const matchingApps = new Set();
-    apps.forEach(app => {
-      const matches = inCategory(app) && normalize(app.dataset.names).includes(query);
-      app.hidden = !matches;
-      if (matches) matchingApps.add(app.dataset.app);
-    });
     let count = 0;
     for (const { element, text } of topics) {
-      element.hidden = !inCategory(element) ||
-        !(matchingApps.has(element.dataset.app) || text.includes(query));
+      element.hidden = !text.includes(query);
       if (!element.hidden) count++;
     }
     find(".total").textContent = count;
+    find('.metadata [data-lang="en"]').textContent = count === 1 ? "skill" : "skills";
     find(".empty").hidden = count > 0;
-    if (grid) {
-      grid.hidden = !matchingApps.size;
-      find("#browse").hidden = !!query;
-      find("#results").hidden = !query;
-      find("#matches").hidden = !query;
+  };
+}
+
+const indexes = new Map();
+function loadIndex(lang) {
+  if (!indexes.has(lang)) {
+    const request = fetch(`./api/search-${lang}.json`)
+      .then(response => {
+        if (!response.ok) throw new Error(response.status);
+        return response.json();
+      })
+      .then(records => records.map(skill => {
+        const slug = skill.webPath.split("/").at(-2);
+        return {
+          skill,
+          key: skill.app + "/" + slug,
+          text: normalize([skill.title, skill.description, slug, ...skill.tags].join(" "))
+        };
+      }))
+      .catch(() => {
+        indexes.delete(lang); // Retry on the next search.
+        return null;
+      });
+    indexes.set(lang, request);
+  }
+  return indexes.get(lang);
+}
+
+function resultCard(skill, icon) {
+  const link = document.createElement("a");
+  link.className = "row";
+  link.href = "./" + skill.webPath;
+  const image = icon.cloneNode();
+  image.width = image.height = 28;
+  const content = document.createElement("div");
+  content.className = "row-content";
+  const title = document.createElement("h3");
+  title.textContent = skill.title;
+  const description = document.createElement("p");
+  description.textContent = skill.appName + " · " + skill.description;
+  content.append(title, description);
+  link.append(image, content);
+  return link;
+}
+
+function setupHome(input) {
+  const grid = find(".apps");
+  const apps = all(".app");
+  const icons = new Map(apps.map(app => [app.dataset.app, app.querySelector("img")]));
+  const filters = all("[data-filter]");
+  const matches = find("#matches");
+  const results = find(".skills");
+  let category = "";
+  let revision = 0;
+
+  async function update() {
+    const current = ++revision;
+    const query = normalize(input.value);
+    const matchingApps = new Set();
+    for (const app of apps) {
+      const matchesCategory = !category || category === app.dataset.category;
+      app.hidden = !matchesCategory || !normalize(app.dataset.names).includes(query);
+      if (!app.hidden) matchingApps.add(app.dataset.app);
     }
+    grid.hidden = !matchingApps.size;
+    matches.hidden = !query;
+    results.replaceChildren();
+    if (!query) return;
+
+    find(".empty").hidden = find(".error").hidden = true;
+    find(".total").textContent = "…";
+    // A query in the other script can still find the active translation.
+    const crossLanguage = localized(/\p{Script=Han}/u, /[a-z]/).test(query);
+    const [index, translations] = await Promise.all([
+      loadIndex(html.lang),
+      crossLanguage ? loadIndex(localized("zh-CN", "en")) : null
+    ]);
+    if (current !== revision) return; // Query, category or language changed during fetch.
+    if (!index) {
+      find(".error").hidden = false;
+      find(".total").textContent = "";
+      return;
+    }
+    const translated = new Set();
+    for (const { key, text } of translations || []) {
+      if (text.includes(query)) translated.add(key);
+    }
+    const cards = document.createDocumentFragment();
+    for (const { skill, key, text } of index) {
+      if (category && skill.category !== category) continue;
+      if (matchingApps.has(skill.app) || text.includes(query) || translated.has(key)) {
+        cards.append(resultCard(skill, icons.get(skill.app)));
+      }
+    }
+    find(".total").textContent = cards.childElementCount;
+    find(".empty").hidden = !!cards.childElementCount;
+    results.append(cards);
   }
 
-  find("button.language").onclick = () => {
-    html.lang = localized("zh-CN", "en");
-    saveLanguage(html.lang);
-  };
+  input.addEventListener("focus", () => loadIndex(html.lang));
   filters.forEach(button => button.onclick = () => {
     category = button.dataset.filter;
     filters.forEach(item => item.setAttribute("aria-pressed", item === button));
     update();
   });
+  return update;
+}
+
+function setupSearch(input) {
+  const update = find(".apps") ? setupHome(input) : setupFilter(input);
+  find("button.language").onclick = () => {
+    html.lang = localized("zh-CN", "en");
+    saveLanguage(html.lang);
+    update();
+  };
   document.addEventListener("keydown", event => {
     if (event.key === "/" && !event.metaKey && !event.ctrlKey && !event.altKey &&
         !event.target.matches("input, textarea, [contenteditable]")) {

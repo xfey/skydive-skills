@@ -13,23 +13,25 @@
       {{ copy_button('Copy Markdown', '复制 Markdown', 'markdown') }}
     </div>
   </div>
-  <article lang="{{ lang }}">{{ article|safe }}</article>
-  {% if skill.sources %}
-  <section class="sources">
-    <h2>{{ tr('Sources', '参考资料') }}</h2>
-    <ul>
-    {% for source in skill.sources %}
-      <li><a href="{{ source.url }}">{{ source.title }} {{ icon('external') }}</a></li>
-    {% endfor %}
-    </ul>
-  </section>
-  {% endif %}
-  {% if more %}
-  <section class="more">
-    <h2>{{ tr('More in ' ~ app.name, '更多 ' ~ app.name ~ ' 技能') }}</h2>
-    {% for item in more %}<a href="{{ root }}{{ item.webPath }}">{{ item.title }} {{ icon('arrow') }}</a>{% endfor %}
-  </section>
-  {% endif %}
+  <div class="paper">
+    <article lang="{{ lang }}">{{ article|safe }}</article>
+    {% if skill.sources %}
+    <section class="sources">
+      <h2>{{ tr('Sources', '参考资料') }}</h2>
+      <ul>
+      {% for source in skill.sources %}
+        <li><a href="{{ source.url }}">{{ source.title }} {{ icon('external') }}</a></li>
+      {% endfor %}
+      </ul>
+    </section>
+    {% endif %}
+    {% if more %}
+    <section class="more">
+      <h2>{{ tr('More in ' ~ app.name, '更多 ' ~ app.name ~ ' 技能') }}</h2>
+      {% for item in more %}<a href="{{ root }}{{ item.webPath }}">{{ item.title }} {{ icon('arrow') }}</a>{% endfor %}
+    </section>
+    {% endif %}
+  </div>
 </div>
 <dialog aria-label="{{ tr('Image preview', '图片预览') }}">
   <button aria-label="{{ tr('Close', '关闭') }}">{{ icon('close') }}</button>
