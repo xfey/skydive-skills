@@ -1,14 +1,14 @@
 ---
 name: after-effects-mocha-screen-replacement
-title: "用 Mocha AE 做透视换屏"
-description: "跟踪屏幕边框，把平面四角对准显示区域，再将边角定位数据导出到替换画面预合成。"
+title: "Mocha AE：平面跟踪与边角定位导出"
+description: "分开设置跟踪样条与输出平面，将四角跟踪数据应用到目标层。"
 app: after-effects
 app_name: "Adobe After Effects"
 app_version: "2025+"
 category: video
 lang: zh-CN
 os: [macos, windows]
-tags: [Mocha AE, 平面跟踪, 手机换屏, 边角定位, 透视]
+tags: [Mocha AE, 平面跟踪, 平面四角, 边角定位, 透视]
 sources:
   - title: "After Effects 中的跟踪和稳定运动工作流程"
     url: "https://helpx.adobe.com/cn/after-effects/desktop/animate-in-after-effects/track-motion/tracking-stabilizing-motion-cs5.html"
@@ -18,17 +18,20 @@ sources:
     url: "https://schoolofmotion.com/blog/mocha-tracking-clean-up-after-effects"
 ---
 
-# 用 Mocha AE 做透视换屏
+# Mocha AE：平面跟踪与边角定位导出
 
-让原片以 100% 缩放铺满合成。上方放一个名为 **新屏幕** 的预合成，尺寸、起始时间、时长与原片一致。让替换画面在预合成内部铺满整帧。
+X-Spline 样条限定 Mocha 跟踪的像素区域，平面四角决定导出坐标。两者可以使用不同边界。
 
-1. 选原片，执行 `效果 > Boris FX Mocha > Mocha AE`。在 **效果控件** 中点 **Mocha** 徽标，定位到屏幕四角都清楚的一帧。
-2. 用 **Create X-Spline Layer** 沿有纹理的硬质边框勾选跟踪区，右击闭合。避开不断变化的屏内画面。斜拍镜头除位移、缩放、旋转外，再启用 **Shear** 和 **Perspective**。
-3. 向前跟踪，回起始帧再向后跟踪。打开 **Show Planar Surface**，将蓝框四角拖到显示区内沿的四角。打开 **Show Planar Grid** 检查网格有无滑动，保存并关闭 Mocha。
+1. 选素材，执行 `效果 > Boris FX Mocha > Mocha AE`。在 **效果控件** 点 **Mocha** 徽标，从平面纹理清楚的参考帧开始。
 
-![样条圈住边框纹理，蓝色平面四角对准屏幕内沿](./assets/surface.svg)
+2. 用 **Create X-Spline Layer** 圈住共面纹理，按住 **Control** 单击（Windows **右击**）闭合。排除遮挡和变化的内容。根据实际运动，在位移、缩放、旋转之外按需启用 **Shear** 与 **Perspective**。
 
-4. 在 **跟踪数据（Tracking Data）** 下点 **创建跟踪数据（Create Track Data）**。若弹出列表，选边框层。将 **Export Option** 设为 **Corner Pin（边角定位）**，**Layer Export To** 选 **新屏幕**，点 **Apply Export**。
-5. 保留新屏幕外层的默认变换，在预合成内部调整画面大小。若手指划过玻璃，在新屏幕上方放一份原片副本，用蒙版只保留遮挡屏幕的手指。
+3. 从参考帧分别向前、向后跟踪。开启 **Show Planar Surface**，将蓝色四角拖至目标输出边界。用 **Show Planar Grid** 检查滑动，保存并关闭 Mocha。
 
-![四角数据驱动新屏幕，手指在上，原片在下](./assets/export.svg)
+![同一平面上的跟踪区域和四个输出角点](./assets/surface.svg)
+
+4. 在 **跟踪数据（Tracking Data）** 点 **创建跟踪数据（Create Track Data）**，选择已跟踪的样条层。将 **Export Option** 设为 **Corner Pin（边角定位）**，**Layer Export To** 指定全画幅预合成，点 **Apply Export**。
+
+5. 让目标预合成与源素材尺寸、起始时间和时长一致。外层保留默认变换，内部调整内容。需要前景遮挡时，在上方叠加用蒙版分离的前景副本。
+
+![边角定位目标位于前景遮罩和源素材之间](./assets/export.svg)

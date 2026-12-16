@@ -1,7 +1,7 @@
 ---
 name: after-effects-camera-tracked-title
-title: "Anchor a 3D title to a tracked wall"
-description: "Solve a moving camera, fit a plane to stationary detail, and snap 3D text to a tracking null."
+title: "3D Camera Tracker — solving, plane selection and parenting"
+description: "Filter tracking points, fit a target plane and align 3D layers to a tracked null."
 app: after-effects
 app_name: "Adobe After Effects"
 app_version: "2025+"
@@ -16,17 +16,20 @@ sources:
     url: "https://helpx.adobe.com/after-effects/desktop/work-with-layers/layer-properties/layer-properties.html"
 ---
 
-# Anchor a 3D title to a tracked wall
+# 3D Camera Tracker — solving, plane selection and parenting
 
-Use a continuous shot with visible parallax. A sideways camera move gives the solver more depth information than a pan from a tripod.
+A camera solve estimates the scene from stationary detail. Translation with parallax provides depth cues that a fixed-position pan cannot supply.
 
-1. Select an untransformed shot matching the composition size. Choose `Animation > Track Camera`. After analysis and solving, select **3D Camera Tracker** in **Effect Controls** to show the points.
-2. Delete points that ride on people or cars. After the solve updates, hover between three widely spaced points on the same wall. Check the red target’s tilt and drag its center to the desired anchor.
+1. Select an untransformed footage layer matching the composition size. Choose `Animation > Track Camera` or `Window > Tracker > Track Camera`. Select **3D Camera Tracker** in **Effect Controls** to display solved points.
 
-![Three coplanar points define a target while a moving detail is excluded](./assets/plane.svg)
+2. Select points on independently moving objects and press **Delete**. After the solve updates, hover among three well-separated coplanar points. The red target shows plane orientation. Drag its center to set the attachment point.
 
-3. **Control-click** the target (Windows **right-click**) and choose **Create Null and Camera**. If this solve already has a camera, choose **Create Null**. Rename the null **Wall**.
-4. Turn on the text layer’s **3D Layer** cube. Hold **Shift** while dragging its **Parent & Link** pick whip to Wall to snap the child to the parent. Keep the camera independent.
-5. In **Active Camera**, adjust the text’s **Scale (S)** and local **Position (P)**. Keep local Z at **0** for a flush sign. If the title slides at the end of the move, check that all three points lie on the wall, clear of foreground trim.
+![Three coplanar points determine the target plane](./assets/plane.svg)
 
-![The solved camera views a null with a 3D text child](./assets/parent.svg)
+3. **Control-click** the target (Windows **right-click**) and choose **Create Null and Camera**. Choose **Create Null** if this solve already has a camera. The null inherits the target plane’s position and orientation.
+
+4. Enable **3D Layer** on the layer to attach. **Shift-drag** its **Parent & Link** pick whip to the solved null to snap to it. Drag without Shift to retain the existing offset. Keep the solved camera independent.
+
+5. In **Active Camera**, use **P** and **S** to adjust local position and scale. Local **Z = 0** keeps the anchor on the plane. If the layer drifts, check coplanarity and remove moving points before solving again.
+
+![Solved camera and null with a 3D child at local Z = 0](./assets/parent.svg)

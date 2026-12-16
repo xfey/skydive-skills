@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" font-family="Inter, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="title">
+<title id="title">人偶网格 / 位置控点 / 网格变形 / 重叠优先级</title>
+<rect x="0" y="0" width="960" height="320" rx="18" fill="#101b2b" stroke="none" stroke-width="2"/>
+<rect x="30" y="25" width="6" height="29" rx="3" fill="#55e6c3" stroke="none" stroke-width="2"/>
+<text x="56" y="50" fill="#f2f7ff" text-anchor="start" font-size="28" font-weight="700">人偶网格</text>
+<path d="M30.00,75.00 930.00,75.00" stroke="#415a76" stroke-width="2" fill="none" stroke-dasharray="none"/>
+<rect x="30" y="94" width="280" height="202" rx="12" fill="#1b2c41" stroke="none" stroke-width="2"/>
+<g transform="translate(170.00 174.00) rotate(0.00)">
+<path d="M-91.00,29.00 -31.00,-10.00" stroke="#101b2b" stroke-width="29" fill="none" stroke-dasharray="none"/>
+<path d="M-91.00,29.00 -31.00,-10.00" stroke="#a7baff" stroke-width="25" fill="none" stroke-dasharray="none"/>
+<path d="M-91.00,20.00 -76.00,28.25" stroke="#415a76" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<path d="M-76.00,10.25 -61.00,18.50" stroke="#415a76" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<path d="M-61.00,0.50 -46.00,8.75" stroke="#415a76" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<path d="M-46.00,-9.25 -31.00,-1.00" stroke="#415a76" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<path d="M-31.00,-10.00 31.00,11.00" stroke="#101b2b" stroke-width="29" fill="none" stroke-dasharray="none"/>
+<path d="M-31.00,-10.00 31.00,11.00" stroke="#a7baff" stroke-width="25" fill="none" stroke-dasharray="none"/>
+<path d="M-31.00,-19.00 -15.50,4.25" stroke="#415a76" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<path d="M-15.50,-13.75 0.00,9.50" stroke="#415a76" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<path d="M0.00,-8.50 15.50,14.75" stroke="#415a76" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<path d="M15.50,-3.25 31.00,20.00" stroke="#415a76" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<path d="M31.00,11.00 95.00,-35.00" stroke="#101b2b" stroke-width="29" fill="none" stroke-dasharray="none"/>
+<path d="M31.00,11.00 95.00,-35.00" stroke="#55e6c3" stroke-width="25" fill="none" stroke-dasharray="none"/>
+<path d="M31.00,2.00 47.00,8.50" stroke="#415a76" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<path d="M47.00,-9.50 63.00,-3.00" stroke="#415a76" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<path d="M63.00,-21.00 79.00,-14.50" stroke="#415a76" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<path d="M79.00,-32.50 95.00,-26.00" stroke="#415a76" stroke-width="1" fill="none" stroke-dasharray="none"/>
+<circle cx="-91.00" cy="29.00" r="7" fill="#ffb574" stroke="#101b2b" stroke-width="3"/>
+<circle cx="-31.00" cy="-10.00" r="7" fill="#ffb574" stroke="#101b2b" stroke-width="3"/>
+<circle cx="31.00" cy="11.00" r="7" fill="#ffb574" stroke="#101b2b" stroke-width="3"/>
+<circle cx="95.00" cy="-35.00" r="7" fill="#ffb574" stroke="#101b2b" stroke-width="3"/>
+</g>
+<text x="170" y="274" fill="#a7baff" text-anchor="middle" font-size="22" font-weight="700">位置控点</text>
+<rect x="340" y="94" width="280" height="202" rx="12" fill="#1b2c41" stroke="none" stroke-width="2"/>
+<g transform="translate(480.00 174.00) rotate(0.00)">
+<path d="M-91.00,29.00 -31.00,-10.00" stroke="#101b2b" stroke-width="29" fill="none" stroke-dasharray="none"/>
+<path d="M-91.00,29.00 -31.00,-10.00" stroke="#a7baff" stroke-width="25" fill="none" stroke-dasharray="none"/>
+<path d="M-31.00,-10.00 31.00,11.00" stroke="#101b2b" stroke-width="29" fill="none" stroke-dasharray="none"/>
+<path d="M-31.00,-10.00 31.00,11.00" stroke="#a7baff" stroke-width="25" fill="none" stroke-dasharray="none"/>
+<path d="M31.00,11.00 56.00,-51.00" stroke="#101b2b" stroke-width="29" fill="none" stroke-dasharray="none"/>
+<path d="M31.00,11.00 56.00,-51.00" stroke="#55e6c3" stroke-width="25" fill="none" stroke-dasharray="none"/>
+<circle cx="-91.00" cy="29.00" r="7" fill="#ffb574" stroke="#101b2b" stroke-width="3"/>
+<circle cx="-31.00" cy="-10.00" r="7" fill="#ffb574" stroke="#101b2b" stroke-width="3"/>
+<circle cx="31.00" cy="11.00" r="7" fill="#ffb574" stroke="#101b2b" stroke-width="3"/>
+<circle cx="56.00" cy="-51.00" r="7" fill="#ffb574" stroke="#101b2b" stroke-width="3"/>
+<path d="M97.00,-14.00 71.00,-44.00" stroke="#ffb574" stroke-width="3" fill="none" stroke-dasharray="none"/>
+<path d="M71.00,-44.00 80.53,-40.98" stroke="#ffb574" stroke-width="3" fill="none" stroke-dasharray="none"/>
+<path d="M71.00,-44.00 72.63,-34.13" stroke="#ffb574" stroke-width="3" fill="none" stroke-dasharray="none"/>
+</g>
+<text x="480" y="274" fill="#ffb574" text-anchor="middle" font-size="22" font-weight="700">网格变形</text>
+<rect x="650" y="94" width="280" height="202" rx="12" fill="#1b2c41" stroke="none" stroke-width="2"/>
+<g transform="translate(790.00 174.00) rotate(0.00)">
+<path d="M-91.00,29.00 -31.00,-10.00" stroke="#101b2b" stroke-width="29" fill="none" stroke-dasharray="none"/>
+<path d="M-91.00,29.00 -31.00,-10.00" stroke="#a7baff" stroke-width="25" fill="none" stroke-dasharray="none"/>
+<path d="M-31.00,-10.00 31.00,11.00" stroke="#101b2b" stroke-width="29" fill="none" stroke-dasharray="none"/>
+<path d="M-31.00,-10.00 31.00,11.00" stroke="#a7baff" stroke-width="25" fill="none" stroke-dasharray="none"/>
+<path d="M31.00,11.00 -66.00,-2.00" stroke="#101b2b" stroke-width="29" fill="none" stroke-dasharray="none"/>
+<path d="M31.00,11.00 -66.00,-2.00" stroke="#55e6c3" stroke-width="25" fill="none" stroke-dasharray="none"/>
+<circle cx="-91.00" cy="29.00" r="7" fill="#ffb574" stroke="#101b2b" stroke-width="3"/>
+<circle cx="31.00" cy="11.00" r="7" fill="#ffb574" stroke="#101b2b" stroke-width="3"/>
+<circle cx="-66.00" cy="-2.00" r="7" fill="#f2f7ff" stroke="#101b2b" stroke-width="3"/>
+<circle cx="-37.00" cy="3.00" r="23" fill="none" stroke="#ffb574" stroke-width="2"/>
+</g>
+<text x="790" y="274" fill="#55e6c3" text-anchor="middle" font-size="22" font-weight="700">重叠优先级</text>
+</svg>

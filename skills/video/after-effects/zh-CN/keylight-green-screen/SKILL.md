@@ -1,7 +1,7 @@
 ---
 name: after-effects-keylight-green-screen
-title: "用 Keylight 抠绿幕并保留发丝"
-description: "通过屏幕遮罩分离前景，用抠像清除器修复压缩边缘，再单独去除绿色反光。"
+title: "Keylight 抠像：遮罩细化与溢色抑制"
+description: "通过屏幕遮罩保留半透明边缘，分步清理细节和抑制溢色。"
 app: after-effects
 app_name: "Adobe After Effects"
 app_version: "2025+"
@@ -18,17 +18,20 @@ sources:
     url: "https://www.videocopilot.net/tutorials/advanced_soft_keying/"
 ---
 
-# 用 Keylight 抠绿幕并保留发丝
+# Keylight 抠像：遮罩细化与溢色抑制
 
-把新背景放在绿幕素材下方。在绿幕层上画宽松的蒙版，排除灯架和亮度不均的幕布边缘，为人物动作留出空间。
+用宽松蒙版排除无法取样的幕布区域，为运动边缘留足空间。在抠像层下方放置对比背景。
 
 1. 打开 `窗口 > 效果和预设`，搜索 **Keylight**，应用 **Keylight + 抠像清除器 + 高级溢出抑制器** 动画预设。取色时保持最后一个效果关闭。
-2. 在 **Keylight (1.2)** 中点 **Screen Colour** 吸管，在靠近人物的均匀绿色处取样，避开发丝和阴影。把 **View** 切到 **Screen Matte** 查看遮罩。
-3. 展开 **Screen Matte**。从 **0** 逐渐调高 **Clip Black**，让背景杂点消失。从 **100** 逐渐调低 **Clip White**，让实体区域变白。保留发丝和运动模糊处的灰阶。
+
+2. 在 **Keylight (1.2)** 中用 **Screen Colour** 吸管取主体附近光照均匀的绿幕或蓝幕颜色，避开边缘与阴影。将 **View** 切到 **Screen Matte**。
+
+3. 展开 **Screen Matte**。从 **0** 开始调高 **Clip Black** 至背景变黑，从 **100** 开始调低 **Clip White** 至不透明区域变白。保留细节和运动模糊处的灰阶。
 
 ![屏幕遮罩对照，背景噪点、保留细边和发丝被裁掉](./assets/matte.png)
 
-4. 把 **View** 切回 **Intermediate Result**，让后续效果处理边缘和溢色。开关 **抠像清除器** 对比发丝。若硬朗的衣领变软，减小附加边缘半径。
-5. 边缘仍有绿色反光时再开启 **高级溢出抑制器**。分别垫上浅色和深色背景检查。若两种背景下发丝都消失，适当调低 **Clip Black**。
+4. 将 **View** 切回 **Intermediate Result** 交给后续效果处理。开关 **抠像清除器** 对比边缘恢复效果，硬轮廓变软时减小附加边缘半径。
+
+5. 若边缘残留幕布颜色，启用 **高级溢出抑制器**。分别垫浅色和深色背景，若两边都丢失细节，先降低 **Clip Black** 再调整溢色。
 
 ![Keylight 生成遮罩，抠像清除器还原细节，高级溢出抑制器校正偏色](./assets/pipeline.svg)

@@ -129,16 +129,70 @@
 
 ### [Adobe After Effects](./skills/video/after-effects/zh-CN/INDEX.md)
 
-- **[用 3D 摄像机跟踪器把文字贴到实拍墙面](./skills/video/after-effects/zh-CN/camera-tracked-title/SKILL.md)** — 解算摄像机运动，用墙面跟踪点确定平面，再把三维文字吸附到跟踪空对象。
-- **[用表达式给徽标加循环摆动、可控抖动和惯性回弹](./skills/video/after-effects/zh-CN/expression-motion-rig/SKILL.md)** — 分别用 loopOut、滑块控制和入帧速度驱动旋转、位置与缩放。
-- **[用图表编辑器做快速起转、缓慢停稳的指针](./skills/video/after-effects/zh-CN/graph-editor-easing/SKILL.md)** — 在速度图表中调整关键帧影响范围，再用值图表排查指针越过终点后回摆的问题。
-- **[用 Keylight 抠绿幕并保留发丝](./skills/video/after-effects/zh-CN/keylight-green-screen/SKILL.md)** — 通过屏幕遮罩分离前景，用抠像清除器修复压缩边缘，再单独去除绿色反光。
-- **[用 Mocha AE 做透视换屏](./skills/video/after-effects/zh-CN/mocha-screen-replacement/SKILL.md)** — 跟踪屏幕边框，把平面四角对准显示区域，再将边角定位数据导出到替换画面预合成。
-- **[用预合成和空对象搭建可复用的人名条](./skills/video/after-effects/zh-CN/precomp-null-rig/SKILL.md)** — 用预合成保留错开的入场动画，围绕空对象整体变换，再复制出能单独改字的版本。
-- **[用修剪路径和中继器制作放射线动效](./skills/video/after-effects/zh-CN/radial-trim-paths/SKILL.md)** — 错开开放路径两端的修剪动画，再绕同一中心旋转复制出十二道向外迸发的短线。
-- **[用 Roto 笔刷 3 分离发丝和手部前景](./skills/video/after-effects/zh-CN/roto-brush-foreground/SKILL.md)** — 在传播首次出错的帧修补选区，优化细边并冻结前景，让字幕从人物身后穿过。
-- **[用一张 Alpha 或亮度轨道遮罩衔接两段视频](./skills/video/after-effects/zh-CN/shared-track-mattes/SKILL.md)** — 让两层素材共用一个动态遮罩，反转其中一层，在文字或灰度纹理内外切换画面。
-- **[用时间重映射做连续的快慢速转场](./skills/video/after-effects/zh-CN/time-remap-speed-ramp/SKILL.md)** — 将素材帧对齐新的节拍，用值图表平滑变速点，再用像素运动补帧。
+- **[音频振幅：关键帧转换与表达式映射](./skills/video/after-effects/zh-CN/audio-pulse-rig/SKILL.md)** — 读取声道滑块，平滑振幅峰值，把信号区间映射到图层属性。
+- **[双节点摄像机：环绕支点与推拉距离](./skills/video/after-effects/zh-CN/camera-orbit-rig/SKILL.md)** — 让三维空对象与目标点重合，分别控制环绕角度和摄像机距离。
+- **[摄像机景深：焦点距离、光圈与自动跟焦](./skills/video/after-effects/zh-CN/camera-rack-focus/SKILL.md)** — 在经典 3D 中设置焦平面，手动改变焦点距离或链接到运动图层。
+- **[3D 摄像机跟踪器：解算、平面选取与父级吸附](./skills/video/after-effects/zh-CN/camera-tracked-title/SKILL.md)** — 筛选跟踪点，确定目标平面，将三维图层对齐跟踪空对象。
+- **[表达式选择器：字符索引与相位差](./skills/video/after-effects/zh-CN/character-wave-selector/SKILL.md)** — 用 textIndex 与 textTotal 在可编辑文本上分配各字符的动画相位。
+- **[仿制图章：取样时间、对齐与描边持续时间](./skills/video/after-effects/zh-CN/clone-clean-frame/SKILL.md)** — 固定取样帧或让源时间随素材推进，限制绘画描边的生效区间。
+- **[连续栅格化与折叠变换：渲染顺序和嵌套空间](./skills/video/after-effects/zh-CN/collapse-vector-pipeline/SKILL.md)** — 区分矢量层与预合成上小太阳开关的作用，控制清晰度与嵌套三维交互。
+- **[收集文件：合成依赖、代理与工程精简](./skills/video/after-effects/zh-CN/collect-project-handoff/SKILL.md)** — 指定工程副本要包含的嵌套素材、表达式数据源和代理文件。
+- **[JSON 素材：sourceData 读取与属性联动](./skills/video/after-effects/zh-CN/data-driven-score/SKILL.md)** — 读取数值字段，将滑块归一化，让源文本和缩放共用同一数据。
+- **[下拉菜单控件：索引取值与表达式联动](./skills/video/after-effects/zh-CN/dropdown-theme-control/SKILL.md)** — 将菜单索引映射为文本与 RGBA 颜色，在基本图形中发布同一选择控件。
+- **[残影：时间间隔、衰减与合成顺序](./skills/video/after-effects/zh-CN/echo-motion-trail/SKILL.md)** — 采样过去或未来帧，设置各次残影的强度衰减和叠加顺序。
+- **[运动表达式：随机抖动、关键帧循环与惯性衰减](./skills/video/after-effects/zh-CN/expression-motion-rig/SKILL.md)** — 控制随机振幅，重复关键帧动画，根据传入速度计算衰减回弹。
+- **[高级 3D 与 Cinema 4D：文本和形状的凸出与斜面](./skills/video/after-effects/zh-CN/extruded-type-bevel/SKILL.md)** — 在可编辑三维图层上设置凸出深度、斜面样式与孔斜面深度。
+- **[脸部跟踪：特征点与图层空间转换](./skills/video/after-effects/zh-CN/face-landmark-attach/SKILL.md)** — 选择详细特征跟踪，用 toComp() 将动态控点转换为合成坐标。
+- **[图表编辑器：速度图表与值图表缓动控制](./skills/video/after-effects/zh-CN/graph-editor-easing/SKILL.md)** — 设置传入和传出速度，调整影响手柄，在值图表中识别越界回摆。
+- **[Keylight 抠像：遮罩细化与溢色抑制](./skills/video/after-effects/zh-CN/keylight-green-screen/SKILL.md)** — 通过屏幕遮罩保留半透明边缘，分步清理细节和抑制溢色。
+- **[液化：冻结区域、网格工具与扭曲强度](./skills/video/after-effects/zh-CN/liquify-melt/SKILL.md)** — 用蒙版保护局部像素，修改扭曲网格，用扭曲百分比控制变形动画。
+- **[湍流置换：形变尺度与循环演化](./skills/video/after-effects/zh-CN/loop-turbulent-displace/SKILL.md)** — 控制扭曲场的幅度与细节，让循环圈数与演化匹配，并独立设置采样帧率。
+- **[Bodymovin：Lottie JSON 导出与资源设置](./skills/video/after-effects/zh-CN/lottie-bodymovin/SKILL.md)** — 整理矢量路径，选择字形导出方式，为目标播放器打包关联资源。
+- **[调整图层：Lumetri 颜色曲线与作用范围](./skills/video/after-effects/zh-CN/lumetri-adjustment-grade/SKILL.md)** — 区分单层校色与整体调色，用曲线控制点限定色相范围。
+- **[Adobe 色彩管理：sRGB 输入与 Rec. 709 输出](./skills/video/after-effects/zh-CN/managed-rec709/SKILL.md)** — 分别指定素材解释、工作空间、监视器预览与交付配置。
+- **[描边效果：蒙版顺序与原图显现](./skills/video/after-effects/zh-CN/mask-write-on/SKILL.md)** — 按蒙版顺序控制描边，切换笔刷直接绘制与按原图 Alpha 显现。
+- **[匹配颗粒：噪点取样与输出模式](./skills/video/after-effects/zh-CN/match-plate-grain/SKILL.md)** — 从参考层采样噪点，补偿目标层已有颗粒，将匹配结果应用到整帧。
+- **[合并路径：布尔模式与运算顺序](./skills/video/after-effects/zh-CN/merge-paths-cutout/SKILL.md)** — 用相加、相减、相交或排除交集组合路径，再为运算结果添加填充和描边。
+- **[Mocha AE：平面跟踪与边角定位导出](./skills/video/after-effects/zh-CN/mocha-screen-replacement/SKILL.md)** — 分开设置跟踪样条与输出平面，将四角跟踪数据应用到目标层。
+- **[高级 3D：环境光与阴影捕手](./skills/video/after-effects/zh-CN/model-shadow-catcher/SKILL.md)** — 为导入模型设置 HDR 环境光，让接影平面只在二维背景上显示阴影。
+- **[基本图形：动态图形模板导出与响应式时间](./skills/video/after-effects/zh-CN/mogrt-protected-time/SKILL.md)** — 开放可编辑属性，用受保护区域固定模板在 Premiere 中变速时的动画时长。
+- **[发光与 Optical Glow：高光筛选和光晕合成](./skills/video/after-effects/zh-CN/neon-glow-pass/SKILL.md)** — 分离光晕层，协调半径和强度，并用可选插件调节高光衰减。
+- **[OpenColorIO：ACEScg EXR 输入、监看与输出](./skills/video/after-effects/zh-CN/ocio-aces-exr/SKILL.md)** — 应用 OCIO 配置，解释线性素材，分别设置显示变换和 EXR 输出。
+- **[CC Particle World：粒子发射、运动与寿命](./skills/video/after-effects/zh-CN/particle-spark-burst/SKILL.md)** — 分别控制粒子出生率、寿命、发射体范围与初速度。
+- **[路径跟踪：空对象进度与切线定向](./skills/video/after-effects/zh-CN/path-follow-controller/SKILL.md)** — 让图层跟随路径位置与切线方向，用同一进度控制修剪路径。
+- **[分层 PSD 导入与 2.5D 视差补偿](./skills/video/after-effects/zh-CN/photo-depth-parallax/SKILL.md)** — 根据图层纵深与摄像机变焦计算缩放和位置，保持投影构图。
+- **[点跟踪：特征区域、附加点与运动目标](./skills/video/after-effects/zh-CN/point-track-attach/SKILL.md)** — 设置单点或双点跟踪，将位移、旋转或缩放数据应用到目标图层。
+- **[色调分离时间：抽帧与嵌套帧速率](./skills/video/after-effects/zh-CN/posterize-motion-cadence/SKILL.md)** — 独立控制图层内容的更新频率，保留主合成及外层变换的原始帧率。
+- **[预合成与空对象：父级联动与可复用模板结构](./skills/video/after-effects/zh-CN/precomp-null-rig/SKILL.md)** — 分开控制内层动画与父级变换，选择共用或独立的预合成来源。
+- **[Premiere 动态链接：合成替换、返修与渲染替换](./skills/video/after-effects/zh-CN/premiere-dynamic-link/SKILL.md)** — 把 Premiere 剪辑链接到合成，在实时更新与渲染文件回放之间切换。
+- **[合成分析器与磁盘缓存设置](./skills/video/after-effects/zh-CN/profile-disk-cache/SKILL.md)** — 读取各层渲染时间，定位高耗时效果，为可复用的帧配置缓存空间。
+- **[创建代理与渲染时的源文件选择](./skills/video/after-effects/zh-CN/proxy-render-switch/SKILL.md)** — 渲染并关联低分辨率代理，按渲染队列项选择原始素材或代理。
+- **[人偶工具：网格、变形与重叠控点](./skills/video/after-effects/zh-CN/puppet-arm-overlap/SKILL.md)** — 调节网格密度，约束局部变形，用重叠控点指定相交区域的前后关系。
+- **[形状图层：修剪路径与中继器动画](./skills/video/after-effects/zh-CN/radial-trim-paths/SKILL.md)** — 控制路径可见区间，通过逐次平移、旋转和缩放排列副本。
+- **[内容识别填充：填充方法与参考帧](./skills/video/after-effects/zh-CN/remove-object-fill/SKILL.md)** — 建立透明填充区域，限定处理范围，利用参考帧引导视频去物。
+- **[图像序列：帧编号、断点续渲与帧速率解释](./skills/video/after-effects/zh-CN/resume-image-sequence/SKILL.md)** — 跳过已完成的文件，补齐缺帧，导入后匹配序列帧速率。
+- **[Roto 笔刷 3：前景分割、传播与边缘优化](./skills/video/after-effects/zh-CN/roto-brush-foreground/SKILL.md)** — 设置基帧，修正传播，减少遮罩震颤并冻结分割结果。
+- **[形状描边：虚线周期、偏移循环与椎体化](./skills/video/after-effects/zh-CN/route-stroke-styling/SKILL.md)** — 计算虚线无缝循环的偏移量，在同一路径上独立调节描边宽度变化。
+- **[设置遮罩与轨道遮罩：坐标空间与效果顺序](./skills/video/after-effects/zh-CN/set-matte-order/SKILL.md)** — 对齐遮罩层与目标层，决定后续效果是否处理新生成的 Alpha。
+- **[形状路径：贝塞尔顶点对应与变形插值](./skills/video/after-effects/zh-CN/shape-path-morph/SKILL.md)** — 用顶点顺序、路径方向和闭合路径的第一个顶点控制形状变形。
+- **[轨道遮罩：来源复用、Alpha 与亮度模式](./skills/video/after-effects/zh-CN/shared-track-mattes/SKILL.md)** — 将同一来源分配给多个图层，逐层设置反转并控制软边叠加的不透明度。
+- **[运动模糊：快门角度、相位与采样](./skills/video/after-effects/zh-CN/shutter-angle-blur/SKILL.md)** — 为变换动画设置曝光窗口，或根据素材像素估算运动模糊。
+- **[时间置换：亮度映射与时间采样](./skills/video/after-effects/zh-CN/slit-scan-time-map/SKILL.md)** — 将灰度值映射到过去帧和未来帧，控制时间采样分辨率。
+- **[音频频谱：路径、频段与时间采样](./skills/video/after-effects/zh-CN/spectrum-ring/SKILL.md)** — 将音频频谱沿直线或蒙版路径显示，调节频率范围、频段密度和时间偏移。
+- **[经典 3D：光照、投影与阴影接收](./skills/video/after-effects/zh-CN/spotlight-cast-shadow/SKILL.md)** — 调节聚光照射范围、投影偏移、阴影深度与扩散，设置三维图层的投影和接收开关。
+- **[稳定运动：单点位移与双点旋转补偿](./skills/video/after-effects/zh-CN/stabilize-motion-lock/SKILL.md)** — 在素材层反向补偿跟踪运动，用其余变换属性重新构图。
+- **[基本属性：实例覆盖与媒体替换](./skills/video/after-effects/zh-CN/template-media-overrides/SKILL.md)** — 发布媒体和文本控件，在嵌套图层改写实例值，用拉取和推送管理源链接。
+- **[文本边界：用 sourceRectAtTime() 控制形状尺寸和内边距](./skills/video/after-effects/zh-CN/text-auto-background/SKILL.md)** — 用文本局部边界计算矩形大小与中心，让形状随内容和对齐方式更新。
+- **[时间重映射：速度曲线与帧混合插值](./skills/video/after-effects/zh-CN/time-remap-speed-ramp/SKILL.md)** — 建立源时间与合成时间的映射，用曲线控制变速，选择帧混合方式。
+- **[蒙版跟踪：运动模型与局部效果](./skills/video/after-effects/zh-CN/tracked-mosaic/SKILL.md)** — 选择跟踪方法，修正蒙版路径关键帧，将马赛克限制在跟踪区域内。
+- **[透明视频导出：ProRes 4444 与 VP9 WebM](./skills/video/after-effects/zh-CN/transparent-video-export/SKILL.md)** — 同时渲染 RGB 与 Alpha，修正预乘解释错误，在 Shutter Encoder 转码时保留透明度。
+- **[逐字符 3D 变换与选择器偏移](./skills/video/after-effects/zh-CN/type-3d-flip/SKILL.md)** — 设置字符支点、旋转和纵深，用范围偏移控制三维变换的作用位置。
+- **[路径文字：对齐、边距与方向](./skills/video/after-effects/zh-CN/type-path-loop/SKILL.md)** — 用蒙版路径排列文字，调整字符朝向并用首字边距控制行进距离。
+- **[范围选择器：逐字显隐与平滑度](./skills/video/after-effects/zh-CN/type-range-reveal/SKILL.md)** — 用选区边界控制文字显隐，通过平滑度切换逐字硬切与渐变。
+- **[摆动选择器：作用范围、频率与关联](./skills/video/after-effects/zh-CN/type-wiggly-accent/SKILL.md)** — 用相交模式限定随机变化的字符范围，调节各字符运动的独立程度。
+- **[蒙版路径：关键帧变换与可变宽度羽化](./skills/video/after-effects/zh-CN/variable-mask-feather/SKILL.md)** — 变换闭合蒙版并微调顶点，用羽化手柄分别控制各段边缘的过渡宽度。
+- **[变形稳定器 VFX：稳定方法与取景裁切](./skills/video/after-effects/zh-CN/warp-stabilizer-framing/SKILL.md)** — 比较平滑运动与无运动，控制局部变形、边缘裁切和自动缩放。
+- **[置换图：通道取样与水平垂直位移](./skills/video/after-effects/zh-CN/water-displacement-map/SKILL.md)** — 预合成控制图层，把通道数值映射为各轴上的正负位移。
 
 ### [CapCut Desktop / 剪映专业版](./skills/video/capcut/zh-CN/INDEX.md)
 

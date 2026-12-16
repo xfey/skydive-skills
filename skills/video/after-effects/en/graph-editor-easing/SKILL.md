@@ -1,7 +1,7 @@
 ---
 name: after-effects-graph-editor-easing
-title: "Shape a fast launch and soft landing in the Graph Editor"
-description: "Tune keyframe influence in the Speed Graph and use the Value Graph to catch unwanted overshoot."
+title: "Graph Editor easing with Speed and Value Graphs"
+description: "Set incoming and outgoing velocity, adjust influence handles and diagnose overshoot in the Value Graph."
 app: after-effects
 app_name: "Adobe After Effects"
 app_version: "2025+"
@@ -18,17 +18,20 @@ sources:
     url: "https://schoolofmotion.com/blog/intro-to-the-graph-editor-in-after-effects"
 ---
 
-# Shape a fast launch and soft landing in the Graph Editor
+# Graph Editor easing with Speed and Value Graphs
 
-For a dial rotating **0° → 90° in one second**, place the fastest motion near the start and leave time for the needle to settle.
+The Speed Graph plots rate of change. The Value Graph plots property values against time. Select a scalar property such as **Rotation (R)** to compare both views.
 
-1. Press **R** and select the two **Rotation** keys. Apply `Animation > Keyframe Assistant > Easy Ease` with **F9**. Both endpoints now have zero speed and **33.33%** influence.
-2. Press **Shift+F3**. In **Choose Graph Type and Options** choose **Edit Speed Graph**. Select only the first key and press **Shift+Cmd+K** (Windows **Shift+Ctrl+K**) for **Keyframe Velocity**.
-3. Set **Outgoing Velocity** to **Speed 0°/sec**, **Influence 20%**. On the last key set **Incoming Velocity** to **0°/sec**, **65%**. The long left handle on the last key extends the deceleration.
+1. Select two or more keys. Apply `Animation > Keyframe Assistant > Easy Ease` with **F9** to set speed to **0** and influence to **33.33%** on both sides. **Shift+F9** eases only the incoming side.
+
+2. Press **Shift+F3** to toggle the **Graph Editor**. Open **Choose Graph Type and Options > Edit Speed Graph**. Drag a handle vertically for speed and horizontally for influence.
+
+3. For precise values select one key and press **Shift+Cmd+K** (Windows **Shift+Ctrl+K**) for **Keyframe Velocity**. With zero endpoint speeds, try **20%** outgoing influence and **65%** incoming influence on the next key to move peak speed earlier.
 
 ![Speed peaks earlier when the last key has more influence](./assets/speed.svg)
 
-4. Switch to **Edit Value Graph** and turn on **Show Reference Graph**. The steepest part of the angle curve coincides with peak speed. A flat tangent at 90° brings the dial to rest.
-5. If the needle backs up, look for a crest above **90°**. Pull the last incoming handle level with its key or reset its incoming speed to **0**. Move the keys apart to lengthen the whole move.
+4. Switch to **Edit Value Graph** and enable **Show Reference Graph**. Steeper tangents mean faster change. A horizontal tangent indicates zero instantaneous speed.
 
-![A rising angle curve compared with a crest that reverses direction](./assets/value.svg)
+5. If a value overshoots its target, pull the incoming handle level with the key or set the incoming speed to **0**. Move the key horizontally to change duration without changing the endpoint value.
+
+![Value Graph with a level tangent and an overshooting curve](./assets/value.svg)

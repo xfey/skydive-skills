@@ -1,7 +1,7 @@
 ---
 name: after-effects-expression-motion-rig
-title: "用表达式给徽标加循环摆动、可控抖动和惯性回弹"
-description: "分别用 loopOut、滑块控制和入帧速度驱动旋转、位置与缩放。"
+title: "运动表达式：随机抖动、关键帧循环与惯性衰减"
+description: "控制随机振幅，重复关键帧动画，根据传入速度计算衰减回弹。"
 app: after-effects
 app_name: "Adobe After Effects"
 app_version: "2025+"
@@ -20,17 +20,17 @@ sources:
     url: "https://schoolofmotion.com/blog/wiggle-expression"
 ---
 
-# 用表达式给徽标加循环摆动、可控抖动和惯性回弹
+# 运动表达式：随机抖动、关键帧循环与惯性衰减
 
-使用 JavaScript 表达式引擎，保持二维徽标的“位置”属性未分离尺寸。按住 **Option 单击** 属性秒表（Windows **Alt 单击**）输入对应表达式。
+按住 **Option**（Windows **Alt**）单击属性秒表输入表达式。JavaScript 引擎中的 `value` 返回应用表达式前的属性值。
 
-1. 选 `图层 > 新建 > 空对象`，命名为 `CTRL`。在 **效果和预设** 中搜索并添加 **滑块控制**。选中效果，按 **Return**（Windows **Enter**）改名为 `Shake`，将 **滑块** 设为 **12**。
-2. 在徽标的 **位置（P）** 输入 `wiggle(3,thisComp.layer("CTRL").effect("Shake")(1))`。用序号读取第一个控件，中英文界面都能用。把 Shake 动画到 **0** 即可停止抖动。
-3. 在 **旋转（R）** 上间隔半秒设置 **−8°** 和 **+8°** 两个关键帧，按 **F9** 缓动。为旋转输入 `loopOut("pingpong")`，到达末帧后沿原路往返。
+1. 选 `图层 > 新建 > 空对象`，命名为 `CTRL`。添加 `效果 > 表达式控制 > 滑块控制`。选中效果按 **Return**（Windows **Enter**）改名为 `Shake`。
+2. 在 **位置（P）** 输入 `wiggle(3,thisComp.layer("CTRL").effect("Shake")(1))`。首个参数是每秒变化次数，按索引读取的滑块值控制像素振幅，切换界面语言不影响引用。可试 **0–20 像素**。
+3. 在 **旋转（R）** 上至少设置两个关键帧。`loopOut("pingpong")` 在末帧后往返播放，`loopOut("cycle")` 从首帧重新开始。循环首尾值相同可避免跳变。
 
 ![滑块控制位置抖动，旋转独立往返循环](./assets/controls.svg)
 
-4. 让 **缩放（S）** 在 **6 帧** 内从 **70%** 增到 **100%**，保留末帧前的线性插值。为缩放输入以下表达式，让徽标越过目标后逐渐回稳。
+4. 在 **缩放（S）** 上用至少两个关键帧做衰减回弹，末段保持线性插值。采样末个关键帧前一瞬的速度，决定回弹方向和幅度。
 
 ```js
 const k = key(numKeys).time;
@@ -39,6 +39,6 @@ const v = velocityAtTime(k - 0.001);
 t < 0 ? value : value + v * 0.04 * Math.sin(18*t) * Math.exp(-6*t);
 ```
 
-5. 调大 **0.04** 增加回弹幅度，调大 **6** 加快衰减。若末帧缓入到速度接近零，回弹也会很弱。
+5. **0.04** 控制速度对振幅的影响，**18** 是角频率（弧度/秒），**6** 控制衰减速度。若传入速度缓动到零，回弹幅度也会减小。
 
 ![缩放越过目标值后振幅逐次减小](./assets/spring.svg)

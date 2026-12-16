@@ -1,7 +1,7 @@
 ---
 name: after-effects-shared-track-mattes
-title: "Reveal two clips with one Alpha or Luma track matte"
-description: "Route one animated matte to two footage layers and invert one side for a complementary reveal."
+title: "Track Matte sources, Alpha and Luma modes"
+description: "Route one source to multiple layers, invert individual results and manage soft-edge opacity."
 app: after-effects
 app_name: "Adobe After Effects"
 app_version: "2025+"
@@ -16,18 +16,20 @@ sources:
     url: "https://schoolofmotion.com/blog/how-to-use-track-mattes-in-after-effects"
 ---
 
-# Reveal two clips with one Alpha or Luma track matte
+# Track Matte sources, Alpha and Luma modes
 
-Use opaque type over transparency to cut clip A into the letters. Use a black-to-white texture for a wipe driven by brightness.
+A track matte reads another layer’s transparency or brightness. Each receiving layer chooses its own source channel and inversion state.
 
-1. Stack **Title**, **A**, **B** in the Timeline. Press **F4** to show **Modes**, or right-click a column header and choose `Columns > Modes`.
-2. In **A’s Track Matte** column, drag the pick whip to **Title** or select it from the list. Choose **Alpha Matte**. Leave Title’s video switch off. Its alpha still controls A.
-3. On **B**, choose the same source and toggle **Invert** for **Alpha Inverted Matte**. The source can sit anywhere in the stack. Animate Title’s **Scale (S)** to move both boundaries together.
+1. Press **F4** in the Timeline to show **Modes**, or **Control-click** a column header (Windows **right-click**) and choose `Columns > Modes`. The matte source may sit anywhere in the same composition.
 
-![One hidden title drives normal and inverted mattes on two layers](./assets/routing.svg)
+2. In the receiving layer’s **Track Matte** column, select a source or drag the matte pick whip to it. Leave the source’s video switch off to use it only as a matte.
 
-4. For a texture wipe, assign the same full-frame grayscale layer to both clips. Switch both **Alpha/Luma** controls to **Luma** and keep B inverted. White reveals A, black reveals B. An opaque black layer passes all of A in Alpha mode.
+3. Choose **Alpha Matte** for opacity or **Luma Matte** for brightness. Opaque black passes fully in Alpha mode and blocks in Luma mode. Opaque white passes in both.
 
-![Alpha ignores black ink while Luma reads brightness](./assets/channels.svg)
+![One hidden source drives standard and inverted alpha mattes](./assets/routing.svg)
 
-5. For soft edges over an opaque background clip, clear B’s matte and leave B fully visible below A. Two opposite 50% mattes stacked in Normal mode yield only **75%** combined opacity.
+4. Assign the source to another layer and toggle **Invert** there for the complementary result. Animate **Position (P)** or **Scale (S)** on the matte source to move all linked boundaries together.
+
+![Alpha and Luma responses to opaque black, gray and white](./assets/channels.svg)
+
+5. With **Normal** blending, two complementary 50% layers produce **75%** combined opacity. For an opaque composite with soft edges, leave the bottom layer fully visible and apply the matte only to the upper layer.

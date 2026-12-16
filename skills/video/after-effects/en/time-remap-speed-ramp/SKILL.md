@@ -1,7 +1,7 @@
 ---
 name: after-effects-time-remap-speed-ramp
-title: "Ramp into slow motion without stopping the shot"
-description: "Map source frames to new beats with Time Remap, smooth the speed changes and interpolate missing frames."
+title: "Time Remapping curves and frame interpolation"
+description: "Map source time to composition time, shape speed changes and choose a frame blending method."
 app: after-effects
 app_name: "Adobe After Effects"
 app_version: "2025+"
@@ -20,18 +20,20 @@ sources:
     url: "https://www.videocopilot.net/basic/06"
 ---
 
-# Ramp into slow motion without stopping the shot
+# Time Remapping curves and frame interpolation
 
-Use a four-second **24 fps** clip in a matching composition, starting at zero. Stretch twelve source frames across two seconds while keeping the cut at four seconds.
+A Time Remap key pairs a composition time with a source time. Moving a key changes when a source frame appears. Editing its value selects a different source frame.
 
 1. Select the footage and press **Option+Cmd+T** (Windows **Alt+Ctrl+T**) for `Layer > Time > Enable Time Remapping`. Leave the automatic start and end keys in place.
-2. With the original timing intact, add **Time Remap** keys at frames **24** and **36** using the diamond beside the property. Drag the second interior key to **60**, then the first to **12**. Drag horizontally in the Timeline to preserve source times.
+
+2. Click the diamond beside **Time Remap** at each speed boundary. Drag those keys horizontally in the Timeline to redistribute duration while preserving the sampled source times.
 
 ![Source frames 24 and 36 move to composition frames 12 and 60](./assets/mapping.svg)
 
-3. Press **Shift+F3** and choose **Edit Value Graph**. The slope is playback speed. The three linear sections average **2×**, **0.25×** and **1.67×**.
-4. Select the two interior keys, choose `Animation > Keyframe Interpolation` and set **Temporal Interpolation** to **Continuous Bezier**. Adjust each pair of handles to follow the shallow middle slope at both joins. Keep the curve rising. A horizontal stretch freezes the image and a falling segment reverses it.
+3. Press **Shift+F3** and choose **Edit Value Graph**. Speed equals change in source time divided by elapsed comp time. At equal frame rates, stretching **12** source frames over **48** comp frames gives **0.25×** playback.
+
+4. Select transition keys and choose `Animation > Keyframe Interpolation > Temporal Interpolation > Continuous Bezier`. Adjust paired handles for a smooth slope. Rising sections advance, horizontal sections freeze and falling sections reverse playback.
 
 ![Continuous tangents round the two joins without reversing source time](./assets/ramp.svg)
 
-5. On the footage choose `Layer > Frame Blending > Pixel Motion` and turn on **Enable Frame Blending** in the Timeline. If crossing limbs warp, try **Frame Mix** instead. For a precomp, apply the retime and blending to the footage inside.
+5. Choose `Layer > Frame Blending > Pixel Motion` and turn on **Enable Frame Blending** in the Timeline. **Pixel Motion** estimates new frames from motion vectors. **Frame Mix** blends adjacent frames and avoids vector distortion near occlusions.

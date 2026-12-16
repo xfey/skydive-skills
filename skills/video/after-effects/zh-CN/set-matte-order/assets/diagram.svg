@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" font-family="Inter, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="title">
+<title id="title">效果顺序 / 先模糊后遮罩 / 先遮罩后模糊 / 对齐源画幅</title>
+<rect x="0" y="0" width="960" height="320" rx="18" fill="#101b2b" stroke="none" stroke-width="2"/>
+<rect x="30" y="25" width="6" height="29" rx="3" fill="#55e6c3" stroke="none" stroke-width="2"/>
+<text x="56" y="50" fill="#f2f7ff" text-anchor="start" font-size="28" font-weight="700">效果顺序</text>
+<path d="M30.00,75.00 930.00,75.00" stroke="#415a76" stroke-width="2" fill="none" stroke-dasharray="none"/>
+<rect x="30" y="94" width="280" height="202" rx="12" fill="#1b2c41" stroke="none" stroke-width="2"/>
+<g transform="translate(170.00 174.00) rotate(0.00)">
+<circle cx="0.00" cy="0.00" r="44" fill="#a7baff" stroke="none" stroke-width="2"/>
+<circle cx="0.00" cy="0.00" r="28" fill="#acbff9" stroke="none" stroke-width="2"/>
+<circle cx="0.00" cy="0.00" r="25" fill="#9cc6ee" stroke="none" stroke-width="2"/>
+<circle cx="0.00" cy="0.00" r="22" fill="#8ecfe3" stroke="none" stroke-width="2"/>
+<circle cx="0.00" cy="0.00" r="19" fill="#7ad7d7" stroke="none" stroke-width="2"/>
+<circle cx="0.00" cy="0.00" r="16" fill="#71ddcf" stroke="none" stroke-width="2"/>
+<circle cx="0.00" cy="0.00" r="13" fill="#62e3c7" stroke="none" stroke-width="2"/>
+<circle cx="0.00" cy="0.00" r="10" fill="#55e6c3" stroke="none" stroke-width="2"/>
+<circle cx="0.00" cy="0.00" r="7" fill="#55e6c3" stroke="none" stroke-width="2"/>
+</g>
+<text x="170" y="274" fill="#a7baff" text-anchor="middle" font-size="22" font-weight="700">先模糊后遮罩</text>
+<rect x="340" y="94" width="280" height="202" rx="12" fill="#1b2c41" stroke="none" stroke-width="2"/>
+<g transform="translate(480.00 174.00) rotate(0.00)">
+<circle cx="0.00" cy="0.00" r="58" fill="#1b3448" stroke="none" stroke-width="2"/>
+<circle cx="0.00" cy="0.00" r="55" fill="#1e4256" stroke="none" stroke-width="2"/>
+<circle cx="0.00" cy="0.00" r="52" fill="#224f5b" stroke="none" stroke-width="2"/>
+<circle cx="0.00" cy="0.00" r="49" fill="#29615f" stroke="none" stroke-width="2"/>
+<circle cx="0.00" cy="0.00" r="46" fill="#337970" stroke="none" stroke-width="2"/>
+<circle cx="0.00" cy="0.00" r="43" fill="#399682" stroke="none" stroke-width="2"/>
+<circle cx="0.00" cy="0.00" r="40" fill="#41a892" stroke="none" stroke-width="2"/>
+<circle cx="0.00" cy="0.00" r="37" fill="#4bc5a4" stroke="none" stroke-width="2"/>
+<circle cx="0.00" cy="0.00" r="34" fill="#4dd9b1" stroke="none" stroke-width="2"/>
+<circle cx="0.00" cy="0.00" r="31" fill="#55e6c3" stroke="none" stroke-width="2"/>
+</g>
+<text x="480" y="274" fill="#ffb574" text-anchor="middle" font-size="22" font-weight="700">先遮罩后模糊</text>
+<rect x="650" y="94" width="280" height="202" rx="12" fill="#1b2c41" stroke="none" stroke-width="2"/>
+<g transform="translate(790.00 174.00) rotate(0.00)">
+<rect x="-100" y="-55" width="200" height="110" rx="8" fill="#101b2b" stroke="#415a76" stroke-width="2"/>
+<circle cx="0.00" cy="0.00" r="40" fill="#55e6c3" stroke="none" stroke-width="2"/>
+<circle cx="0.00" cy="0.00" r="10.799999999999999" fill="#1b2c41" stroke="#101b2b" stroke-width="2"/>
+<path d="M-18 0h36 M0 -18v36" stroke="#101b2b" stroke-width="2" fill="none" stroke-dasharray="none"/>
+</g>
+<text x="790" y="274" fill="#55e6c3" text-anchor="middle" font-size="22" font-weight="700">对齐源画幅</text>
+</svg>

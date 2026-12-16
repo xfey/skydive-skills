@@ -1,14 +1,14 @@
 ---
 name: after-effects-mocha-screen-replacement
-title: "Replace a moving screen with Mocha AE"
-description: "Track the bezel, align the planar surface to the active display, and export a Corner Pin to a replacement precomp."
+title: "Mocha AE planar tracking and Corner Pin export"
+description: "Define the tracking spline and output surface independently and transfer four corner tracks to a layer."
 app: after-effects
 app_name: "Adobe After Effects"
 app_version: "2025+"
 category: video
 lang: en
 os: [macos, windows]
-tags: [Mocha AE, planar tracking, screen replacement, Corner Pin, X-Spline]
+tags: [Mocha AE, planar tracking, planar surface, Corner Pin, X-Spline]
 sources:
   - title: "Tracking and stabilization motion workflows in After Effects"
     url: "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/track-motion/tracking-stabilizing-motion-cs5.html"
@@ -18,17 +18,20 @@ sources:
     url: "https://schoolofmotion.com/blog/mocha-tracking-clean-up-after-effects"
 ---
 
-# Replace a moving screen with Mocha AE
+# Mocha AE planar tracking and Corner Pin export
 
-Use a shot that fills the composition at 100% scale. Place an **Insert** precomp above it with the same frame size, start time and duration. Fill the precomp edge to edge with the new screen image.
+An X-Spline defines the pixels Mocha tracks. The four Planar Surface corners define the output coordinates. Those boundaries can differ.
 
-1. On the original shot choose `Effect > Boris FX Mocha > Mocha AE`. Click the **Mocha** logo in **Effect Controls**. Start where all four corners are clear.
-2. Use **Create X-Spline Layer** to trace textured areas of the rigid bezel. Right-click to close. Keep changing screen content outside the spline. For an oblique move include **Shear** and **Perspective** with translation, scale and rotation.
-3. Track forward, return to the starting frame and track backward. Enable **Show Planar Surface**. Drag the blue corners to the four inner display corners. Check **Show Planar Grid** for slipping, then save and close Mocha.
+1. On the footage choose `Effect > Boris FX Mocha > Mocha AE`. Click the **Mocha** logo in **Effect Controls**. Start on a frame with clearly visible planar texture.
 
-![A tracking spline on the bezel and four surface corners on the display](./assets/surface.svg)
+2. Use **Create X-Spline Layer** to surround coplanar detail. **Control-click** (Windows **right-click**) to close. Exclude occlusions and changing content. Add **Shear** and **Perspective** to translation, scale and rotation only when the motion requires them.
 
-4. Under **Tracking Data**, click **Create Track Data**. If prompted, pick the bezel layer. Set **Export Option** to **Corner Pin**, **Layer Export To** to **Insert**, then click **Apply Export**.
-5. Keep Insert’s outer transforms at their defaults. Resize the artwork inside it. For a finger crossing the glass, put a masked copy of the finger above Insert so it occludes the replacement.
+3. Track forward and backward from the reference. Enable **Show Planar Surface** and drag the four blue corners to the intended output bounds. Use **Show Planar Grid** to check for drift. Save and close Mocha.
 
-![Four surface tracks drive the insert between the finger and the plate](./assets/export.svg)
+![Tracking region and four output corners on the same plane](./assets/surface.svg)
+
+4. In **Tracking Data** click **Create Track Data** and choose the tracked spline layer. Set **Export Option > Corner Pin**. Assign a full-frame precomp under **Layer Export To** and click **Apply Export**.
+
+5. Match the target’s dimensions, start time and duration to the source. Keep its outer transforms at defaults and adjust content inside. Use a masked foreground copy above it for occlusion.
+
+![Corner Pin target between the foreground matte and source](./assets/export.svg)

@@ -1,30 +1,33 @@
 ---
 name: after-effects-radial-trim-paths
-title: "Animate a radial burst with Trim Paths and Repeater"
-description: "Trim one open stroke from both ends and rotate twelve copies around a common center."
+title: "Shape layers — Trim Paths and Repeater animation"
+description: "Control visible path intervals and distribute copies with incremental translation, rotation and scale."
 app: after-effects
 app_name: "Adobe After Effects"
 app_version: "2025+"
 category: video
 lang: en
 os: [macos, windows]
-tags: [shape layers, Trim Paths, Repeater, radial burst, stroke]
+tags: [shape layers, Trim Paths, Repeater, copy transforms, stroke]
 sources:
   - title: "Paint and path operations, Shape attributes for shape layers"
     url: "https://helpx.adobe.com/after-effects/desktop/drawing-painting-and-paths/shapes-and-shape-attributes/shape-attributes-paint-operations-path.html"
 ---
 
-# Animate a radial burst with Trim Paths and Repeater
+# Shape layers — Trim Paths and Repeater animation
 
-A four-frame delay between the two trim controls turns a growing spoke into a traveling dash.
+Trim Paths controls which part of a path is visible. Repeater applies a cumulative transform to successive copies of the elements above it.
 
-1. Choose `Layer > New > Shape Layer`. With the empty layer selected, use the **Pen Tool (G)** with **Fill** set to **None** and an **8 px Stroke**. Click just above the layer anchor, then **Shift-click** farther up to draw an open vertical line.
-2. Expand **Contents**. Select the shape group and use **Add > Trim Paths**. With **Offset 0°**, key **End** from **0% at frame 0** to **100% at 8**. Key **Start** from **0% at 4** to **100% at 12**. Keep the keys linear.
+1. Select a path group in **Contents** on a shape layer and choose **Add > Trim Paths**. For an open path use **Fill > None** and a visible **Stroke**. The operator acts on paths above it in that group.
 
-![The two trim keys leave a half-length dash traveling outwards](./assets/trim.svg)
+2. Animate **End** from **0% to 100%** to reveal the path and **Start** in the same direction to retract it. With linear eight-frame ramps and a four-frame delay on Start, half the path stays visible during overlap. **Offset** shifts both boundaries by one path length per **360°**.
 
-3. Select **Contents** and choose **Add > Repeater**. Drag **Repeater 1** below the entire shape group at the same indentation. The trimmed stroke now feeds the repeater.
-4. Set **Copies 12**. Under **Transform: Repeater 1** set **Anchor Point** and **Position** to **0, 0**, **Rotation** to **30°** (360° ÷ 12). A nonzero Position adds translation to every copy.
-5. For a wider empty center, move both path vertices farther from the layer anchor. Move the whole burst with the layer’s **Position (P)**.
+![Staggered Start and End values control visible path length](./assets/trim.svg)
 
-![Shape group above the repeater and twelve spokes spaced by thirty degrees](./assets/repeater.svg)
+3. Under **Trim Multiple Shapes**, choose **Simultaneously** to trim each path in parallel or **Individually** to treat them as a sequence. Add **Repeater** below the group to duplicate the trimmed result.
+
+4. Set **Copies** and open **Transform: Repeater 1**. For linear spacing set **Position** to the per-copy displacement and **Rotation** to **0°**. Set **Scale** below or above **100%** for progressive shrinkage or growth.
+
+5. For circular spacing offset the source path from the repeater anchor, set **Position 0, 0** and use **Rotation = 360° ÷ Copies**. Twelve copies require **30°**. Adjust the anchor to move the rotation center.
+
+![Operator order and a 30° rotation increment across twelve copies](./assets/repeater.svg)

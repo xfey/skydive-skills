@@ -301,10 +301,10 @@
         "zh-CN"
       ],
       "skillCounts": {
-        "en": 10,
-        "zh-CN": 10
+        "en": 64,
+        "zh-CN": 64
       },
-      "uniqueSkillCount": 10,
+      "uniqueSkillCount": 64,
       "indexPath": "skills/video/after-effects/INDEX.md"
     },
     {
@@ -19136,11 +19136,136 @@
       "imageCount": 1
     },
     {
+      "id": "after-effects/en/audio-pulse-rig",
+      "slug": "audio-pulse-rig",
+      "name": "after-effects-audio-pulse-rig",
+      "title": "Audio amplitude keyframes and expression mapping",
+      "description": "Sample channel sliders, smooth amplitude peaks and map their range to a layer property.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Convert Audio to Keyframes",
+        "Both Channels",
+        "smooth",
+        "linear"
+      ],
+      "sources": [
+        {
+          "title": "Assorted animation tools in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/assorted-animation-tools/assorted-animation-tools.html"
+        },
+        {
+          "title": "Expression language in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/work-with-expressions/expression-language-reference/expression-language-reference.html"
+        }
+      ],
+      "path": "skills/video/after-effects/en/audio-pulse-rig/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/audio-pulse-rig/SKILL.md",
+      "webPath": "skills/video/after-effects/en/audio-pulse-rig/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/audio-pulse-rig/",
+      "assets": [
+        "skills/video/after-effects/en/audio-pulse-rig/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/en/camera-orbit-rig",
+      "slug": "camera-orbit-rig",
+      "name": "after-effects-camera-orbit-rig",
+      "title": "Two-node cameras — orbit pivot and dolly distance",
+      "description": "Align a 3D null with the point of interest to separate orbit angle from camera distance.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Two-Node Camera",
+        "orbit",
+        "null object",
+        "parallax"
+      ],
+      "sources": [
+        {
+          "title": "Cameras, lights, and points of interest in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/work-with-layers/camera-layer/cameras-lights-points-interest.html"
+        },
+        {
+          "title": "Use 3D layers in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/work-with-layers/3d-layers/3d-layers.html"
+        },
+        {
+          "title": "School of Motion • Working with Cameras in After Effects",
+          "url": "https://schoolofmotion.com/blog/cameras-after-effects"
+        }
+      ],
+      "path": "skills/video/after-effects/en/camera-orbit-rig/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/camera-orbit-rig/SKILL.md",
+      "webPath": "skills/video/after-effects/en/camera-orbit-rig/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/camera-orbit-rig/",
+      "assets": [
+        "skills/video/after-effects/en/camera-orbit-rig/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/en/camera-rack-focus",
+      "slug": "camera-rack-focus",
+      "name": "after-effects-camera-rack-focus",
+      "title": "Camera depth of field and focus tracking",
+      "description": "Set the focus plane, animate focus distance and link it to a moving layer in Classic 3D.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Depth of Field",
+        "Focus Distance",
+        "Aperture",
+        "rack focus"
+      ],
+      "sources": [
+        {
+          "title": "Cameras, lights, and points of interest in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/work-with-layers/camera-layer/cameras-lights-points-interest.html"
+        },
+        {
+          "title": "School of Motion • Working with Cameras in After Effects",
+          "url": "https://schoolofmotion.com/blog/cameras-after-effects"
+        }
+      ],
+      "path": "skills/video/after-effects/en/camera-rack-focus/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/camera-rack-focus/SKILL.md",
+      "webPath": "skills/video/after-effects/en/camera-rack-focus/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/camera-rack-focus/",
+      "assets": [
+        "skills/video/after-effects/en/camera-rack-focus/assets/diagram.svg",
+        "skills/video/after-effects/en/camera-rack-focus/assets/preview.png"
+      ],
+      "imageCount": 2
+    },
+    {
       "id": "after-effects/en/camera-tracked-title",
       "slug": "camera-tracked-title",
       "name": "after-effects-camera-tracked-title",
-      "title": "Anchor a 3D title to a tracked wall",
-      "description": "Solve a moving camera, fit a plane to stationary detail, and snap 3D text to a tracking null.",
+      "title": "3D Camera Tracker — solving, plane selection and parenting",
+      "description": "Filter tracking points, fit a target plane and align 3D layers to a tracked null.",
       "app": "after-effects",
       "appName": "Adobe After Effects",
       "appVersion": "2025+",
@@ -19178,11 +19303,287 @@
       "imageCount": 2
     },
     {
+      "id": "after-effects/en/character-wave-selector",
+      "slug": "character-wave-selector",
+      "name": "after-effects-character-wave-selector",
+      "title": "Expression Selector phase and character indexing",
+      "description": "Use textIndex and textTotal to distribute animation phases over editable text.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Expression Selector",
+        "textIndex",
+        "sine wave",
+        "kinetic typography"
+      ],
+      "sources": [
+        {
+          "title": "Animating text in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/animating-text/text-animation/animating-text.html"
+        },
+        {
+          "title": "Expression language in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/work-with-expressions/expression-language-reference/expression-language-reference.html"
+        }
+      ],
+      "path": "skills/video/after-effects/en/character-wave-selector/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/character-wave-selector/SKILL.md",
+      "webPath": "skills/video/after-effects/en/character-wave-selector/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/character-wave-selector/",
+      "assets": [
+        "skills/video/after-effects/en/character-wave-selector/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/en/clone-clean-frame",
+      "slug": "clone-clean-frame",
+      "name": "after-effects-clone-clean-frame",
+      "title": "Clone Stamp source time, alignment and stroke duration",
+      "description": "Choose a fixed or advancing source frame and limit paint strokes to a time range.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Clone Stamp",
+        "Lock Source Time",
+        "Paint",
+        "clean plate"
+      ],
+      "sources": [
+        {
+          "title": "Use After Effects Brush, Clone Stamp, and Eraser Paint tools",
+          "url": "https://helpx.adobe.com/after-effects/desktop/drawing-painting-and-paths/paint-tools-and-paint-strokes/paint-tools-brush-clone-stamp.html"
+        }
+      ],
+      "path": "skills/video/after-effects/en/clone-clean-frame/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/clone-clean-frame/SKILL.md",
+      "webPath": "skills/video/after-effects/en/clone-clean-frame/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/clone-clean-frame/",
+      "assets": [
+        "skills/video/after-effects/en/clone-clean-frame/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/en/collapse-vector-pipeline",
+      "slug": "collapse-vector-pipeline",
+      "name": "after-effects-collapse-vector-pipeline",
+      "title": "Continuous rasterization and collapsed transformations",
+      "description": "Distinguish the vector and precomp switches, preserve resolution and control nested 3D interactions.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Continuously Rasterize",
+        "Collapse Transformations",
+        "Illustrator",
+        "render order"
+      ],
+      "sources": [
+        {
+          "title": "Precomposing, nesting, and pre-rendering After Effects compositions",
+          "url": "https://helpx.adobe.com/after-effects/desktop/work-with-compositions/precomposing-and-nesting/precomposing-nesting-pre-rendering.html"
+        },
+        {
+          "title": "Adjust layer properties in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/work-with-layers/layer-properties/layer-properties.html"
+        }
+      ],
+      "path": "skills/video/after-effects/en/collapse-vector-pipeline/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/collapse-vector-pipeline/SKILL.md",
+      "webPath": "skills/video/after-effects/en/collapse-vector-pipeline/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/collapse-vector-pipeline/",
+      "assets": [
+        "skills/video/after-effects/en/collapse-vector-pipeline/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/en/collect-project-handoff",
+      "slug": "collect-project-handoff",
+      "name": "after-effects-collect-project-handoff",
+      "title": "Collect Files and project dependencies",
+      "description": "Choose which nested assets, expression sources and proxies to include in a project copy.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Collect Files",
+        "dependencies",
+        "proxies",
+        "handoff"
+      ],
+      "sources": [
+        {
+          "title": "Basics of rendering and exporting in After Effects CC",
+          "url": "https://helpx.adobe.com/after-effects/desktop/render-and-export/basics-of-rendering-and-exporting/basics-rendering-exporting.html"
+        },
+        {
+          "title": "Work with Data-driven animation",
+          "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/data-driven-animation/data-driven-animations.html"
+        }
+      ],
+      "path": "skills/video/after-effects/en/collect-project-handoff/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/collect-project-handoff/SKILL.md",
+      "webPath": "skills/video/after-effects/en/collect-project-handoff/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/collect-project-handoff/",
+      "assets": [
+        "skills/video/after-effects/en/collect-project-handoff/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/en/data-driven-score",
+      "slug": "data-driven-score",
+      "name": "after-effects-data-driven-score",
+      "title": "JSON footage and sourceData expressions",
+      "description": "Read one numeric field, normalize a slider and drive Source Text and Scale from the same value.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "JSON",
+        "sourceData",
+        "counter",
+        "data-driven animation"
+      ],
+      "sources": [
+        {
+          "title": "Work with Data-driven animation",
+          "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/data-driven-animation/data-driven-animations.html"
+        },
+        {
+          "title": "Expression language in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/work-with-expressions/expression-language-reference/expression-language-reference.html"
+        }
+      ],
+      "path": "skills/video/after-effects/en/data-driven-score/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/data-driven-score/SKILL.md",
+      "webPath": "skills/video/after-effects/en/data-driven-score/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/data-driven-score/",
+      "assets": [
+        "skills/video/after-effects/en/data-driven-score/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/en/dropdown-theme-control",
+      "slug": "dropdown-theme-control",
+      "name": "after-effects-dropdown-theme-control",
+      "title": "Dropdown Menu Control and expression indexing",
+      "description": "Convert menu indices into text and RGBA values and expose one selector in Essential Graphics.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Dropdown Menu Control",
+        "expressions",
+        "themes",
+        "Essential Graphics"
+      ],
+      "sources": [
+        {
+          "title": "Use expressions to create drop-down lists in Motion Graphics templates",
+          "url": "https://helpx.adobe.com/after-effects/desktop/motion-graphics/expressions-to-create-dropdown-lists/create_dropdowns_using_expressions.html"
+        },
+        {
+          "title": "Create Motion Graphics templates with Essential Graphics panel",
+          "url": "https://helpx.adobe.com/after-effects/desktop/motion-graphics/work-with-motion-graphics-templates/creating-motion-graphics-templates.html"
+        }
+      ],
+      "path": "skills/video/after-effects/en/dropdown-theme-control/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/dropdown-theme-control/SKILL.md",
+      "webPath": "skills/video/after-effects/en/dropdown-theme-control/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/dropdown-theme-control/",
+      "assets": [
+        "skills/video/after-effects/en/dropdown-theme-control/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/en/echo-motion-trail",
+      "slug": "echo-motion-trail",
+      "name": "after-effects-echo-motion-trail",
+      "title": "Echo timing, decay and compositing order",
+      "description": "Sample earlier or later frames and choose how their intensity and stacking order change.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Echo",
+        "trails",
+        "Decay",
+        "precompose"
+      ],
+      "sources": [
+        {
+          "title": "Using time effects in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/time-effects.html"
+        },
+        {
+          "title": "Precomposing, nesting, and pre-rendering After Effects compositions",
+          "url": "https://helpx.adobe.com/after-effects/desktop/work-with-compositions/precomposing-and-nesting/precomposing-nesting-pre-rendering.html"
+        }
+      ],
+      "path": "skills/video/after-effects/en/echo-motion-trail/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/echo-motion-trail/SKILL.md",
+      "webPath": "skills/video/after-effects/en/echo-motion-trail/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/echo-motion-trail/",
+      "assets": [
+        "skills/video/after-effects/en/echo-motion-trail/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "after-effects/en/expression-motion-rig",
       "slug": "expression-motion-rig",
       "name": "after-effects-expression-motion-rig",
-      "title": "Rig a looping badge with adjustable shake and spring-back",
-      "description": "Combine loopOut, a shared Slider Control and velocity-driven overshoot on separate transform properties.",
+      "title": "Motion expressions with wiggle(), loopOut() and velocityAtTime()",
+      "description": "Control random amplitude, repeat keyed motion and derive damped overshoot from incoming velocity.",
       "app": "after-effects",
       "appName": "Adobe After Effects",
       "appVersion": "2025+",
@@ -19229,11 +19630,91 @@
       "imageCount": 2
     },
     {
+      "id": "after-effects/en/extruded-type-bevel",
+      "slug": "extruded-type-bevel",
+      "name": "after-effects-extruded-type-bevel",
+      "title": "Text and shape extrusion in Advanced 3D and Cinema 4D",
+      "description": "Set extrusion depth, bevel profile and hole bevel depth on editable 3D layers.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Advanced 3D",
+        "Cinema 4D",
+        "Geometry Options",
+        "extrusion"
+      ],
+      "sources": [
+        {
+          "title": "Extrude text and shape layers in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/work-with-3d-composition/extruding-text-and-shape-layers/extruding-text-shapes.html"
+        },
+        {
+          "title": "Create 3D text and logos with CINEMA 4D Composition Renderer",
+          "url": "https://helpx.adobe.com/after-effects/desktop/work-with-compositions/cinema-4d-compositions/cinema-4d-composition-renderer.html"
+        }
+      ],
+      "path": "skills/video/after-effects/en/extruded-type-bevel/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/extruded-type-bevel/SKILL.md",
+      "webPath": "skills/video/after-effects/en/extruded-type-bevel/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/extruded-type-bevel/",
+      "assets": [
+        "skills/video/after-effects/en/extruded-type-bevel/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/en/face-landmark-attach",
+      "slug": "face-landmark-attach",
+      "name": "after-effects-face-landmark-attach",
+      "title": "Face Tracking landmarks and layer-space conversion",
+      "description": "Select detailed feature tracking and convert animated points to composition coordinates with toComp().",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Face Tracking",
+        "Face Track Points",
+        "toComp",
+        "expressions"
+      ],
+      "sources": [
+        {
+          "title": "Face Tracking in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/track-faces/facetracking.html"
+        },
+        {
+          "title": "Expression language in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/work-with-expressions/expression-language-reference/expression-language-reference.html"
+        }
+      ],
+      "path": "skills/video/after-effects/en/face-landmark-attach/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/face-landmark-attach/SKILL.md",
+      "webPath": "skills/video/after-effects/en/face-landmark-attach/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/face-landmark-attach/",
+      "assets": [
+        "skills/video/after-effects/en/face-landmark-attach/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "after-effects/en/graph-editor-easing",
       "slug": "graph-editor-easing",
       "name": "after-effects-graph-editor-easing",
-      "title": "Shape a fast launch and soft landing in the Graph Editor",
-      "description": "Tune keyframe influence in the Speed Graph and use the Value Graph to catch unwanted overshoot.",
+      "title": "Graph Editor easing with Speed and Value Graphs",
+      "description": "Set incoming and outgoing velocity, adjust influence handles and diagnose overshoot in the Value Graph.",
       "app": "after-effects",
       "appName": "Adobe After Effects",
       "appVersion": "2025+",
@@ -19279,8 +19760,8 @@
       "id": "after-effects/en/keylight-green-screen",
       "slug": "keylight-green-screen",
       "name": "after-effects-keylight-green-screen",
-      "title": "Key green screen while preserving fine hair",
-      "description": "Read Keylight’s Screen Matte, refine compressed edges with Key Cleaner and suppress reflected green separately.",
+      "title": "Keylight matte refinement and spill suppression",
+      "description": "Read Screen Matte, preserve semitransparent edges and separate edge cleanup from color correction.",
       "app": "after-effects",
       "appName": "Adobe After Effects",
       "appVersion": "2025+",
@@ -19322,11 +19803,321 @@
       "imageCount": 2
     },
     {
+      "id": "after-effects/en/liquify-melt",
+      "slug": "liquify-melt",
+      "name": "after-effects-liquify-melt",
+      "title": "Liquify masks, mesh tools and distortion strength",
+      "description": "Protect masked pixels, edit the distortion mesh and animate its influence with Distortion Percentage.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Liquify",
+        "Freeze Area Mask",
+        "Warp",
+        "Distortion Percentage"
+      ],
+      "sources": [
+        {
+          "title": "Apply Distort effects in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/distort-effects.html"
+        }
+      ],
+      "path": "skills/video/after-effects/en/liquify-melt/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/liquify-melt/SKILL.md",
+      "webPath": "skills/video/after-effects/en/liquify-melt/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/liquify-melt/",
+      "assets": [
+        "skills/video/after-effects/en/liquify-melt/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/en/loop-turbulent-displace",
+      "slug": "loop-turbulent-displace",
+      "name": "after-effects-loop-turbulent-displace",
+      "title": "Turbulent Displace and seamless evolution cycles",
+      "description": "Tune the distortion field, match Cycle to Evolution and sample it at a separate frame rate.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Turbulent Displace",
+        "Cycle Evolution",
+        "boiling lines",
+        "posterizeTime"
+      ],
+      "sources": [
+        {
+          "title": "Apply Distort effects in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/distort-effects.html"
+        }
+      ],
+      "path": "skills/video/after-effects/en/loop-turbulent-displace/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/loop-turbulent-displace/SKILL.md",
+      "webPath": "skills/video/after-effects/en/loop-turbulent-displace/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/loop-turbulent-displace/",
+      "assets": [
+        "skills/video/after-effects/en/loop-turbulent-displace/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/en/lottie-bodymovin",
+      "slug": "lottie-bodymovin",
+      "name": "after-effects-lottie-bodymovin",
+      "title": "Bodymovin export settings for Lottie JSON",
+      "description": "Prepare vector paths, choose how to export fonts and package linked assets for the target player.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Bodymovin",
+        "Lottie",
+        "JSON",
+        "SVG",
+        "web animation"
+      ],
+      "sources": [
+        {
+          "title": "Extrude text and shape layers in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/work-with-3d-composition/extruding-text-and-shape-layers/extruding-text-shapes.html"
+        },
+        {
+          "title": "Lottie • After Effects and Bodymovin settings",
+          "url": "https://lottie.airbnb.tech/#/after-effects"
+        },
+        {
+          "title": "School of Motion • Everything You Need To Know To Make Web/UI Animations With LottieFiles",
+          "url": "https://schoolofmotion.com/blog/everything-make-web-ui-animations-lottiefiles"
+        }
+      ],
+      "path": "skills/video/after-effects/en/lottie-bodymovin/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/lottie-bodymovin/SKILL.md",
+      "webPath": "skills/video/after-effects/en/lottie-bodymovin/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/lottie-bodymovin/",
+      "assets": [
+        "skills/video/after-effects/en/lottie-bodymovin/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/en/lumetri-adjustment-grade",
+      "slug": "lumetri-adjustment-grade",
+      "name": "after-effects-lumetri-adjustment-grade",
+      "title": "Adjustment layers and Lumetri color curves",
+      "description": "Separate per-layer corrections from shared grading and isolate hue ranges with curve controls.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Lumetri Color",
+        "Adjustment Layer",
+        "Hue vs Sat",
+        "grading"
+      ],
+      "sources": [
+        {
+          "title": "Using Color Correction effects in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/adjust-colors/work-with-color-correction-effects/color-correction-effects.html"
+        },
+        {
+          "title": "Creating layers in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/work-with-layers/create-layers/creating-layers.html"
+        }
+      ],
+      "path": "skills/video/after-effects/en/lumetri-adjustment-grade/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/lumetri-adjustment-grade/SKILL.md",
+      "webPath": "skills/video/after-effects/en/lumetri-adjustment-grade/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/lumetri-adjustment-grade/",
+      "assets": [
+        "skills/video/after-effects/en/lumetri-adjustment-grade/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/en/managed-rec709",
+      "slug": "managed-rec709",
+      "name": "after-effects-managed-rec709",
+      "title": "Adobe color management for sRGB and Rec. 709",
+      "description": "Set input interpretation, working space, monitor preview and delivery profiles independently.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "color management",
+        "Rec. 709",
+        "sRGB",
+        "Output Color Space"
+      ],
+      "sources": [
+        {
+          "title": "Managing color in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/adjust-colors/color-management/color-management.html"
+        },
+        {
+          "title": "Basics of rendering and exporting in After Effects CC",
+          "url": "https://helpx.adobe.com/after-effects/desktop/render-and-export/basics-of-rendering-and-exporting/basics-rendering-exporting.html"
+        }
+      ],
+      "path": "skills/video/after-effects/en/managed-rec709/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/managed-rec709/SKILL.md",
+      "webPath": "skills/video/after-effects/en/managed-rec709/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/managed-rec709/",
+      "assets": [
+        "skills/video/after-effects/en/managed-rec709/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/en/mask-write-on",
+      "slug": "mask-write-on",
+      "name": "after-effects-mask-write-on",
+      "title": "Stroke effect — mask order and source reveals",
+      "description": "Sequence mask strokes and choose whether the brush paints pixels or reveals source alpha.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Stroke",
+        "paint style",
+        "Reveal Original Image",
+        "mask path"
+      ],
+      "sources": [
+        {
+          "title": "Generate effects in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/generate-effects.html"
+        },
+        {
+          "title": "Managing and animating shape paths and masks",
+          "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/animate-shape-paths-and-masks/animating-shape-paths-masks.html"
+        }
+      ],
+      "path": "skills/video/after-effects/en/mask-write-on/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/mask-write-on/SKILL.md",
+      "webPath": "skills/video/after-effects/en/mask-write-on/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/mask-write-on/",
+      "assets": [
+        "skills/video/after-effects/en/mask-write-on/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/en/match-plate-grain",
+      "slug": "match-plate-grain",
+      "name": "after-effects-match-plate-grain",
+      "title": "Match Grain sampling and output modes",
+      "description": "Sample noise from a reference layer, account for existing grain and apply the result across the frame.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Match Grain",
+        "noise",
+        "compositing",
+        "sampling"
+      ],
+      "sources": [
+        {
+          "title": "Apply Noise and Grain effects in After Effect",
+          "url": "https://helpx.adobe.com/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/noise-grain-effects.html"
+        }
+      ],
+      "path": "skills/video/after-effects/en/match-plate-grain/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/match-plate-grain/SKILL.md",
+      "webPath": "skills/video/after-effects/en/match-plate-grain/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/match-plate-grain/",
+      "assets": [
+        "skills/video/after-effects/en/match-plate-grain/assets/diagram.svg",
+        "skills/video/after-effects/en/match-plate-grain/assets/preview.png"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "after-effects/en/merge-paths-cutout",
+      "slug": "merge-paths-cutout",
+      "name": "after-effects-merge-paths-cutout",
+      "title": "Merge Paths modes and shape operator order",
+      "description": "Combine live paths with Add, Subtract, Intersect or Exclude Intersections before applying fills and strokes.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Merge Paths",
+        "Subtract",
+        "boolean",
+        "shape group"
+      ],
+      "sources": [
+        {
+          "title": "Paint and path operations, Shape attributes for shape layers",
+          "url": "https://helpx.adobe.com/after-effects/desktop/drawing-painting-and-paths/shapes-and-shape-attributes/shape-attributes-paint-operations-path.html"
+        }
+      ],
+      "path": "skills/video/after-effects/en/merge-paths-cutout/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/merge-paths-cutout/SKILL.md",
+      "webPath": "skills/video/after-effects/en/merge-paths-cutout/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/merge-paths-cutout/",
+      "assets": [
+        "skills/video/after-effects/en/merge-paths-cutout/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "after-effects/en/mocha-screen-replacement",
       "slug": "mocha-screen-replacement",
       "name": "after-effects-mocha-screen-replacement",
-      "title": "Replace a moving screen with Mocha AE",
-      "description": "Track the bezel, align the planar surface to the active display, and export a Corner Pin to a replacement precomp.",
+      "title": "Mocha AE planar tracking and Corner Pin export",
+      "description": "Define the tracking spline and output surface independently and transfer four corner tracks to a layer.",
       "app": "after-effects",
       "appName": "Adobe After Effects",
       "appVersion": "2025+",
@@ -19339,7 +20130,7 @@
       "tags": [
         "Mocha AE",
         "planar tracking",
-        "screen replacement",
+        "planar surface",
         "Corner Pin",
         "X-Spline"
       ],
@@ -19368,11 +20159,389 @@
       "imageCount": 2
     },
     {
+      "id": "after-effects/en/model-shadow-catcher",
+      "slug": "model-shadow-catcher",
+      "name": "after-effects-model-shadow-catcher",
+      "title": "Advanced 3D environment lighting and shadow catchers",
+      "description": "Use HDR illumination for imported models and composite only their shadows over a 2D layer.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "GLB",
+        "HDRI",
+        "Environment Light",
+        "shadow catcher",
+        "Advanced 3D"
+      ],
+      "sources": [
+        {
+          "title": "Import and add 3D models to your composition",
+          "url": "https://helpx.adobe.com/after-effects/desktop/import-files/import-and-add-3d-models/import-3d-model.html"
+        },
+        {
+          "title": "Create realistic reflections and ambient lighting in a 3D scene",
+          "url": "https://helpx.adobe.com/after-effects/desktop/work-with-3d-composition/create-realistic-reflections-and-ambient-lighting/image-based-lighting.html"
+        },
+        {
+          "title": "Shadow catchers",
+          "url": "https://helpx.adobe.com/after-effects/desktop/work-with-3d-composition/cast-and-accept-shadows/shadow-catchers.html"
+        }
+      ],
+      "path": "skills/video/after-effects/en/model-shadow-catcher/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/model-shadow-catcher/SKILL.md",
+      "webPath": "skills/video/after-effects/en/model-shadow-catcher/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/model-shadow-catcher/",
+      "assets": [
+        "skills/video/after-effects/en/model-shadow-catcher/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/en/mogrt-protected-time",
+      "slug": "mogrt-protected-time",
+      "name": "after-effects-mogrt-protected-time",
+      "title": "Essential Graphics and responsive timing in MOGRTs",
+      "description": "Expose editable properties and protect animation intervals when a template changes duration in Premiere.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "MOGRT",
+        "Responsive Design - Time",
+        "Essential Graphics",
+        "Premiere"
+      ],
+      "sources": [
+        {
+          "title": "Create Motion Graphics templates with Essential Graphics panel",
+          "url": "https://helpx.adobe.com/after-effects/desktop/motion-graphics/work-with-motion-graphics-templates/creating-motion-graphics-templates.html"
+        },
+        {
+          "title": "Create and work with responsive design - time in After Effects.",
+          "url": "https://helpx.adobe.com/after-effects/desktop/motion-graphics/add-responsive-design/responsive-design.html"
+        },
+        {
+          "title": "School of Motion • How to Use the Essential Graphics Panel",
+          "url": "https://schoolofmotion.com/blog/essential-graphics-panel"
+        }
+      ],
+      "path": "skills/video/after-effects/en/mogrt-protected-time/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/mogrt-protected-time/SKILL.md",
+      "webPath": "skills/video/after-effects/en/mogrt-protected-time/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/mogrt-protected-time/",
+      "assets": [
+        "skills/video/after-effects/en/mogrt-protected-time/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/en/neon-glow-pass",
+      "slug": "neon-glow-pass",
+      "name": "after-effects-neon-glow-pass",
+      "title": "Glow and Optical Glow — thresholds and compositing",
+      "description": "Isolate a glow pass, balance radius and intensity and control highlight rolloff in the optional plug-in.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Glow",
+        "Optical Glow",
+        "highlight rolloff",
+        "additive compositing"
+      ],
+      "sources": [
+        {
+          "title": "Stylize effects in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/stylize-effects.html"
+        },
+        {
+          "title": "School of Motion • Tutorial: Make a Better Glow in After Effects",
+          "url": "https://schoolofmotion.com/blog/glows-after-effects"
+        },
+        {
+          "title": "Maxon • Optical Glow",
+          "url": "https://help.maxon.net/rg/en-us/Content/html/02-optical-glow.html"
+        }
+      ],
+      "path": "skills/video/after-effects/en/neon-glow-pass/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/neon-glow-pass/SKILL.md",
+      "webPath": "skills/video/after-effects/en/neon-glow-pass/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/neon-glow-pass/",
+      "assets": [
+        "skills/video/after-effects/en/neon-glow-pass/assets/diagram.svg",
+        "skills/video/after-effects/en/neon-glow-pass/assets/preview.png"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "after-effects/en/ocio-aces-exr",
+      "slug": "ocio-aces-exr",
+      "name": "after-effects-ocio-aces-exr",
+      "title": "OpenColorIO and ACEScg EXR input and output",
+      "description": "Apply an OCIO configuration, interpret linear media and keep the display transform separate from EXR output.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "OpenColorIO",
+        "ACEScg",
+        "EXR",
+        "display transform"
+      ],
+      "sources": [
+        {
+          "title": "OpenColorIO and ACES color management",
+          "url": "https://helpx.adobe.com/after-effects/desktop/adjust-colors/opencolorio-and-aces-color-management/opencolorio-aces-color-management.html"
+        },
+        {
+          "title": "Basics of rendering and exporting in After Effects CC",
+          "url": "https://helpx.adobe.com/after-effects/desktop/render-and-export/basics-of-rendering-and-exporting/basics-rendering-exporting.html"
+        }
+      ],
+      "path": "skills/video/after-effects/en/ocio-aces-exr/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/ocio-aces-exr/SKILL.md",
+      "webPath": "skills/video/after-effects/en/ocio-aces-exr/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/ocio-aces-exr/",
+      "assets": [
+        "skills/video/after-effects/en/ocio-aces-exr/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/en/particle-spark-burst",
+      "slug": "particle-spark-burst",
+      "name": "after-effects-particle-spark-burst",
+      "title": "CC Particle World emission, physics and lifetime",
+      "description": "Control birth rate independently of particle lifetime, producer volume and velocity.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "CC Particle World",
+        "Birth Rate",
+        "Producer",
+        "particles"
+      ],
+      "sources": [
+        {
+          "title": "Using simulation effects in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/simulation-effects.html"
+        },
+        {
+          "title": "After Effects effect list",
+          "url": "https://helpx.adobe.com/after-effects/desktop/apply-effects-and-animation-presets/effects-and-animation-presets/effect-list.html"
+        },
+        {
+          "title": "我要自学网 • AE2020 影视特效进阶教程，CC 粒子世界案例",
+          "url": "https://www.51zxw.net/List.aspx?cid=989"
+        }
+      ],
+      "path": "skills/video/after-effects/en/particle-spark-burst/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/particle-spark-burst/SKILL.md",
+      "webPath": "skills/video/after-effects/en/particle-spark-burst/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/particle-spark-burst/",
+      "assets": [
+        "skills/video/after-effects/en/particle-spark-burst/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/en/path-follow-controller",
+      "slug": "path-follow-controller",
+      "name": "after-effects-path-follow-controller",
+      "title": "Path tracing with nulls and tangent orientation",
+      "description": "Link layer position and rotation to a live path and drive Trim Paths from the same progress control.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Create Nulls From Paths",
+        "Trace Path",
+        "orientation",
+        "progress"
+      ],
+      "sources": [
+        {
+          "title": "Create Nulls for Positional Properties and Paths",
+          "url": "https://helpx.adobe.com/after-effects/desktop/drawing-painting-and-paths/null-controllers/create-nulls-for-positional-properties-and-paths.html"
+        },
+        {
+          "title": "Managing and animating shape paths and masks",
+          "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/animate-shape-paths-and-masks/animating-shape-paths-masks.html"
+        }
+      ],
+      "path": "skills/video/after-effects/en/path-follow-controller/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/path-follow-controller/SKILL.md",
+      "webPath": "skills/video/after-effects/en/path-follow-controller/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/path-follow-controller/",
+      "assets": [
+        "skills/video/after-effects/en/path-follow-controller/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/en/photo-depth-parallax",
+      "slug": "photo-depth-parallax",
+      "name": "after-effects-photo-depth-parallax",
+      "title": "Layered PSD import and 2.5D parallax compensation",
+      "description": "Calculate scale and position from layer depth and camera zoom to preserve the projected framing.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "parallax",
+        "layered PSD",
+        "2.5D",
+        "camera"
+      ],
+      "sources": [
+        {
+          "title": "Preparing and importing still images in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/import-files/import-still-images/preparing-importing-still-images.html"
+        },
+        {
+          "title": "Cameras, lights, and points of interest in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/work-with-layers/camera-layer/cameras-lights-points-interest.html"
+        },
+        {
+          "title": "School of Motion • Tutorial: Create a 3D Scene from a Photo in After Effects",
+          "url": "https://schoolofmotion.com/blog/3d-photo-after-effects"
+        }
+      ],
+      "path": "skills/video/after-effects/en/photo-depth-parallax/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/photo-depth-parallax/SKILL.md",
+      "webPath": "skills/video/after-effects/en/photo-depth-parallax/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/photo-depth-parallax/",
+      "assets": [
+        "skills/video/after-effects/en/photo-depth-parallax/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/en/point-track-attach",
+      "slug": "point-track-attach",
+      "name": "after-effects-point-track-attach",
+      "title": "Point tracking — regions, attach points and motion targets",
+      "description": "Configure one or two trackers and transfer translation, rotation or scale to a target layer.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Track Motion",
+        "point tracker",
+        "Attach Point",
+        "null"
+      ],
+      "sources": [
+        {
+          "title": "Tracking and stabilization motion workflows in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/track-motion/tracking-stabilizing-motion-cs5.html"
+        }
+      ],
+      "path": "skills/video/after-effects/en/point-track-attach/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/point-track-attach/SKILL.md",
+      "webPath": "skills/video/after-effects/en/point-track-attach/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/point-track-attach/",
+      "assets": [
+        "skills/video/after-effects/en/point-track-attach/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/en/posterize-motion-cadence",
+      "slug": "posterize-motion-cadence",
+      "name": "after-effects-posterize-motion-cadence",
+      "title": "Posterize Time and nested frame rates",
+      "description": "Set a layer’s update cadence independently of the composition and its outer transforms.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Posterize Time",
+        "on twos",
+        "frame rate",
+        "stop motion"
+      ],
+      "sources": [
+        {
+          "title": "Using time effects in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/time-effects.html"
+        },
+        {
+          "title": "After Effects composition basics",
+          "url": "https://helpx.adobe.com/after-effects/desktop/work-with-compositions/composition-settings/composition-basics.html"
+        }
+      ],
+      "path": "skills/video/after-effects/en/posterize-motion-cadence/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/posterize-motion-cadence/SKILL.md",
+      "webPath": "skills/video/after-effects/en/posterize-motion-cadence/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/posterize-motion-cadence/",
+      "assets": [
+        "skills/video/after-effects/en/posterize-motion-cadence/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "after-effects/en/precomp-null-rig",
       "slug": "precomp-null-rig",
       "name": "after-effects-precomp-null-rig",
-      "title": "Build a reusable lower third with a precomp and null",
-      "description": "Keep staggered title animation inside a precomp, position the group around a null pivot and branch an independent version.",
+      "title": "Precomps and nulls — parenting and reusable sources",
+      "description": "Separate nested animation from parent transforms and choose shared or independent precomp sources.",
       "app": "after-effects",
       "appName": "Adobe After Effects",
       "appVersion": "2025+",
@@ -19386,7 +20555,7 @@
         "Pre-compose",
         "Null Object",
         "Parent & Link",
-        "lower third",
+        "source replacement",
         "nesting",
         "pivot"
       ],
@@ -19415,11 +20584,167 @@
       "imageCount": 2
     },
     {
+      "id": "after-effects/en/premiere-dynamic-link",
+      "slug": "premiere-dynamic-link",
+      "name": "after-effects-premiere-dynamic-link",
+      "title": "Premiere Dynamic Link and Render and Replace",
+      "description": "Link Premiere clips to a composition and switch between live updates and rendered playback.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Dynamic Link",
+        "Premiere",
+        "Edit Original",
+        "Render and Replace"
+      ],
+      "sources": [
+        {
+          "title": "Use Dynamic Link with After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/work-with-other-applications/work-with-dynamic-link/dynamic-link-effects.html"
+        }
+      ],
+      "path": "skills/video/after-effects/en/premiere-dynamic-link/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/premiere-dynamic-link/SKILL.md",
+      "webPath": "skills/video/after-effects/en/premiere-dynamic-link/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/premiere-dynamic-link/",
+      "assets": [
+        "skills/video/after-effects/en/premiere-dynamic-link/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/en/profile-disk-cache",
+      "slug": "profile-disk-cache",
+      "name": "after-effects-profile-disk-cache",
+      "title": "Composition Profiler and disk cache settings",
+      "description": "Read per-layer render times, isolate costly effects and configure storage for reusable frames.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Composition Profiler",
+        "Render Time",
+        "disk cache",
+        "performance"
+      ],
+      "sources": [
+        {
+          "title": "View detailed performance information for composition",
+          "url": "https://helpx.adobe.com/after-effects/desktop/work-with-compositions/composition-profiler/composition-profiler.html"
+        },
+        {
+          "title": "Setting preferences in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/get-started/preferences-and-settings/preferences.html"
+        },
+        {
+          "title": "School of Motion • What is the After Effects Disk Cache",
+          "url": "https://schoolofmotion.com/blog/after-effects-disk-cache"
+        }
+      ],
+      "path": "skills/video/after-effects/en/profile-disk-cache/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/profile-disk-cache/SKILL.md",
+      "webPath": "skills/video/after-effects/en/profile-disk-cache/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/profile-disk-cache/",
+      "assets": [
+        "skills/video/after-effects/en/profile-disk-cache/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/en/proxy-render-switch",
+      "slug": "proxy-render-switch",
+      "name": "after-effects-proxy-render-switch",
+      "title": "Proxy creation and render-time source selection",
+      "description": "Render and attach reduced-resolution proxies, then choose original or proxy media per queue item.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Create Proxy",
+        "Render Queue",
+        "Post-Render Action",
+        "full resolution"
+      ],
+      "sources": [
+        {
+          "title": "Working with footage items in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/work-with-footage-items/manage-footage-items/footage-items.html"
+        },
+        {
+          "title": "Basics of rendering and exporting in After Effects CC",
+          "url": "https://helpx.adobe.com/after-effects/desktop/render-and-export/basics-of-rendering-and-exporting/basics-rendering-exporting.html"
+        }
+      ],
+      "path": "skills/video/after-effects/en/proxy-render-switch/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/proxy-render-switch/SKILL.md",
+      "webPath": "skills/video/after-effects/en/proxy-render-switch/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/proxy-render-switch/",
+      "assets": [
+        "skills/video/after-effects/en/proxy-render-switch/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/en/puppet-arm-overlap",
+      "slug": "puppet-arm-overlap",
+      "name": "after-effects-puppet-arm-overlap",
+      "title": "Puppet mesh, deformation and overlap pins",
+      "description": "Control mesh density, constrain deformation and set which overlapping regions appear in front.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Puppet Position Pin",
+        "Puppet Overlap Pin",
+        "mesh",
+        "character animation"
+      ],
+      "sources": [
+        {
+          "title": "Animating with Puppet tools in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/animate-with-puppet-tools/animating-puppet-tools.html"
+        }
+      ],
+      "path": "skills/video/after-effects/en/puppet-arm-overlap/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/puppet-arm-overlap/SKILL.md",
+      "webPath": "skills/video/after-effects/en/puppet-arm-overlap/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/puppet-arm-overlap/",
+      "assets": [
+        "skills/video/after-effects/en/puppet-arm-overlap/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "after-effects/en/radial-trim-paths",
       "slug": "radial-trim-paths",
       "name": "after-effects-radial-trim-paths",
-      "title": "Animate a radial burst with Trim Paths and Repeater",
-      "description": "Trim one open stroke from both ends and rotate twelve copies around a common center.",
+      "title": "Shape layers — Trim Paths and Repeater animation",
+      "description": "Control visible path intervals and distribute copies with incremental translation, rotation and scale.",
       "app": "after-effects",
       "appName": "Adobe After Effects",
       "appVersion": "2025+",
@@ -19433,7 +20758,7 @@
         "shape layers",
         "Trim Paths",
         "Repeater",
-        "radial burst",
+        "copy transforms",
         "stroke"
       ],
       "sources": [
@@ -19453,11 +20778,92 @@
       "imageCount": 2
     },
     {
+      "id": "after-effects/en/remove-object-fill",
+      "slug": "remove-object-fill",
+      "name": "after-effects-remove-object-fill",
+      "title": "Content-Aware Fill methods and reference frames",
+      "description": "Define a transparent target, limit the fill range and guide object removal with reference frames.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Content-Aware Fill",
+        "object removal",
+        "reference frame",
+        "clean plate"
+      ],
+      "sources": [
+        {
+          "title": "Use content-aware fill to remove unwanted objects from your video",
+          "url": "https://helpx.adobe.com/after-effects/desktop/remove-objects-from-your-videos/content-aware-fill.html"
+        },
+        {
+          "title": "Using the After Effects Mask Tracker",
+          "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/track-mask/rigid-mask-tracking.html"
+        }
+      ],
+      "path": "skills/video/after-effects/en/remove-object-fill/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/remove-object-fill/SKILL.md",
+      "webPath": "skills/video/after-effects/en/remove-object-fill/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/remove-object-fill/",
+      "assets": [
+        "skills/video/after-effects/en/remove-object-fill/assets/diagram.svg",
+        "skills/video/after-effects/en/remove-object-fill/assets/preview.png"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "after-effects/en/resume-image-sequence",
+      "slug": "resume-image-sequence",
+      "name": "after-effects-resume-image-sequence",
+      "title": "Image sequences — frame numbering and interrupted renders",
+      "description": "Skip completed frames, fill gaps in a sequence and conform the imported frame rate.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Skip Existing Files",
+        "PNG sequence",
+        "Render Queue",
+        "frame rate"
+      ],
+      "sources": [
+        {
+          "title": "Basics of rendering and exporting in After Effects CC",
+          "url": "https://helpx.adobe.com/after-effects/desktop/render-and-export/basics-of-rendering-and-exporting/basics-rendering-exporting.html"
+        },
+        {
+          "title": "Importing and interpreting footage items in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/work-with-footage-items/import-and-interpret-footage-items/importing-interpreting-footage-items.html"
+        }
+      ],
+      "path": "skills/video/after-effects/en/resume-image-sequence/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/resume-image-sequence/SKILL.md",
+      "webPath": "skills/video/after-effects/en/resume-image-sequence/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/resume-image-sequence/",
+      "assets": [
+        "skills/video/after-effects/en/resume-image-sequence/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "after-effects/en/roto-brush-foreground",
       "slug": "roto-brush-foreground",
       "name": "after-effects-roto-brush-foreground",
-      "title": "Isolate moving hair and hands with Roto Brush 3",
-      "description": "Correct propagation at the first drifting frame, refine fine edges and freeze the foreground for a title composite.",
+      "title": "Roto Brush 3 segmentation, propagation and edge refinement",
+      "description": "Set the base frame, correct propagation, reduce matte chatter and freeze the segmentation.",
       "app": "after-effects",
       "appName": "Adobe After Effects",
       "appVersion": "2025+",
@@ -19491,11 +20897,136 @@
       "imageCount": 2
     },
     {
+      "id": "after-effects/en/route-stroke-styling",
+      "slug": "route-stroke-styling",
+      "name": "after-effects-route-stroke-styling",
+      "title": "Shape strokes — dashes, offset loops and taper",
+      "description": "Calculate a seamless dash cycle and adjust stroke width along a shared path.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Dashes",
+        "Taper",
+        "Offset",
+        "stroke width"
+      ],
+      "sources": [
+        {
+          "title": "Paint and path operations, Shape attributes for shape layers",
+          "url": "https://helpx.adobe.com/after-effects/desktop/drawing-painting-and-paths/shapes-and-shape-attributes/shape-attributes-paint-operations-path.html"
+        },
+        {
+          "title": "How to taper shape strokes",
+          "url": "https://helpx.adobe.com/after-effects/desktop/drawing-painting-and-paths/taper-shape-strokes/taper-shape-strokes.html"
+        }
+      ],
+      "path": "skills/video/after-effects/en/route-stroke-styling/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/route-stroke-styling/SKILL.md",
+      "webPath": "skills/video/after-effects/en/route-stroke-styling/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/route-stroke-styling/",
+      "assets": [
+        "skills/video/after-effects/en/route-stroke-styling/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/en/set-matte-order",
+      "slug": "set-matte-order",
+      "name": "after-effects-set-matte-order",
+      "title": "Set Matte, Track Matte and effect order",
+      "description": "Align matte and target layers and choose whether an effect processes the resulting alpha.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Set Matte",
+        "Track Matte",
+        "layer space",
+        "effect order"
+      ],
+      "sources": [
+        {
+          "title": "Apply Channel effects in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/channel-effects.html"
+        },
+        {
+          "title": "Track Mattes and Traveling Mattes",
+          "url": "https://helpx.adobe.com/after-effects/desktop/work-with-transparency-and-compositing/work-with-track-mattes-and-traveling-mattes/track-mattes-and-traveling-mattes.html"
+        },
+        {
+          "title": "Precomposing, nesting, and pre-rendering After Effects compositions",
+          "url": "https://helpx.adobe.com/after-effects/desktop/work-with-compositions/precomposing-and-nesting/precomposing-nesting-pre-rendering.html"
+        }
+      ],
+      "path": "skills/video/after-effects/en/set-matte-order/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/set-matte-order/SKILL.md",
+      "webPath": "skills/video/after-effects/en/set-matte-order/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/set-matte-order/",
+      "assets": [
+        "skills/video/after-effects/en/set-matte-order/assets/diagram.svg",
+        "skills/video/after-effects/en/set-matte-order/assets/preview.png"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "after-effects/en/shape-path-morph",
+      "slug": "shape-path-morph",
+      "name": "after-effects-shape-path-morph",
+      "title": "Shape path interpolation and Bézier vertex matching",
+      "description": "Control morphs by matching vertex order, path direction and the first vertex of closed paths.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "shape morph",
+        "Bézier path",
+        "first vertex",
+        "interpolation"
+      ],
+      "sources": [
+        {
+          "title": "Managing and animating shape paths and masks",
+          "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/animate-shape-paths-and-masks/animating-shape-paths-masks.html"
+        },
+        {
+          "title": "Paint and path operations, Shape attributes for shape layers",
+          "url": "https://helpx.adobe.com/after-effects/desktop/drawing-painting-and-paths/shapes-and-shape-attributes/shape-attributes-paint-operations-path.html"
+        }
+      ],
+      "path": "skills/video/after-effects/en/shape-path-morph/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/shape-path-morph/SKILL.md",
+      "webPath": "skills/video/after-effects/en/shape-path-morph/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/shape-path-morph/",
+      "assets": [
+        "skills/video/after-effects/en/shape-path-morph/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "after-effects/en/shared-track-mattes",
       "slug": "shared-track-mattes",
       "name": "after-effects-shared-track-mattes",
-      "title": "Reveal two clips with one Alpha or Luma track matte",
-      "description": "Route one animated matte to two footage layers and invert one side for a complementary reveal.",
+      "title": "Track Matte sources, Alpha and Luma modes",
+      "description": "Route one source to multiple layers, invert individual results and manage soft-edge opacity.",
       "app": "after-effects",
       "appName": "Adobe After Effects",
       "appVersion": "2025+",
@@ -19533,11 +21064,293 @@
       "imageCount": 2
     },
     {
+      "id": "after-effects/en/shutter-angle-blur",
+      "slug": "shutter-angle-blur",
+      "name": "after-effects-shutter-angle-blur",
+      "title": "Motion blur — shutter angle, phase and sampling",
+      "description": "Set the exposure window for transform animation or estimate motion blur from footage pixels.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Motion Blur",
+        "Shutter Angle",
+        "Shutter Phase",
+        "Pixel Motion Blur"
+      ],
+      "sources": [
+        {
+          "title": "Assorted animation tools in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/assorted-animation-tools/assorted-animation-tools.html"
+        },
+        {
+          "title": "Using time effects in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/time-effects.html"
+        },
+        {
+          "title": "School of Motion • Should You Use Motion Blur in After Effects?",
+          "url": "https://schoolofmotion.com/blog/motion-blur-after-effects"
+        }
+      ],
+      "path": "skills/video/after-effects/en/shutter-angle-blur/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/shutter-angle-blur/SKILL.md",
+      "webPath": "skills/video/after-effects/en/shutter-angle-blur/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/shutter-angle-blur/",
+      "assets": [
+        "skills/video/after-effects/en/shutter-angle-blur/assets/diagram.svg",
+        "skills/video/after-effects/en/shutter-angle-blur/assets/preview.png"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "after-effects/en/slit-scan-time-map",
+      "slug": "slit-scan-time-map",
+      "name": "after-effects-slit-scan-time-map",
+      "title": "Time Displacement with luminance maps",
+      "description": "Map grayscale values to past and future frames and control temporal sampling resolution.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Time Displacement",
+        "slit scan",
+        "gradient",
+        "time map"
+      ],
+      "sources": [
+        {
+          "title": "Using time effects in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/time-effects.html"
+        },
+        {
+          "title": "Generate effects in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/generate-effects.html"
+        }
+      ],
+      "path": "skills/video/after-effects/en/slit-scan-time-map/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/slit-scan-time-map/SKILL.md",
+      "webPath": "skills/video/after-effects/en/slit-scan-time-map/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/slit-scan-time-map/",
+      "assets": [
+        "skills/video/after-effects/en/slit-scan-time-map/assets/diagram.svg",
+        "skills/video/after-effects/en/slit-scan-time-map/assets/preview.png"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "after-effects/en/spectrum-ring",
+      "slug": "spectrum-ring",
+      "name": "after-effects-spectrum-ring",
+      "title": "Audio Spectrum paths and frequency sampling",
+      "description": "Route source audio to a line or mask path and tune frequency range, band density and timing.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Audio Spectrum",
+        "music visualizer",
+        "mask",
+        "frequency bands"
+      ],
+      "sources": [
+        {
+          "title": "Generate effects in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/generate-effects.html"
+        }
+      ],
+      "path": "skills/video/after-effects/en/spectrum-ring/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/spectrum-ring/SKILL.md",
+      "webPath": "skills/video/after-effects/en/spectrum-ring/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/spectrum-ring/",
+      "assets": [
+        "skills/video/after-effects/en/spectrum-ring/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/en/spotlight-cast-shadow",
+      "slug": "spotlight-cast-shadow",
+      "name": "after-effects-spotlight-cast-shadow",
+      "title": "Classic 3D lights, shadow casting and reception",
+      "description": "Control spot coverage, projection offset, shadow darkness and diffusion across 3D layers.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Spot",
+        "Casts Shadows",
+        "Accepts Shadows",
+        "Classic 3D"
+      ],
+      "sources": [
+        {
+          "title": "Cameras, lights, and points of interest in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/work-with-layers/camera-layer/cameras-lights-points-interest.html"
+        },
+        {
+          "title": "Use 3D layers in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/work-with-layers/3d-layers/3d-layers.html"
+        }
+      ],
+      "path": "skills/video/after-effects/en/spotlight-cast-shadow/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/spotlight-cast-shadow/SKILL.md",
+      "webPath": "skills/video/after-effects/en/spotlight-cast-shadow/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/spotlight-cast-shadow/",
+      "assets": [
+        "skills/video/after-effects/en/spotlight-cast-shadow/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/en/stabilize-motion-lock",
+      "slug": "stabilize-motion-lock",
+      "name": "after-effects-stabilize-motion-lock",
+      "title": "Stabilize Motion with one or two tracking points",
+      "description": "Apply inverse tracking to the source layer and reframe with the remaining transform controls.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Stabilize Motion",
+        "anchor point",
+        "two-point tracking",
+        "lock-on"
+      ],
+      "sources": [
+        {
+          "title": "Tracking and stabilization motion workflows in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/track-motion/tracking-stabilizing-motion-cs5.html"
+        },
+        {
+          "title": "School of Motion • How to Stabilize Footage in After Effects",
+          "url": "https://schoolofmotion.com/blog/stabilize-footage-in-after-effects"
+        }
+      ],
+      "path": "skills/video/after-effects/en/stabilize-motion-lock/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/stabilize-motion-lock/SKILL.md",
+      "webPath": "skills/video/after-effects/en/stabilize-motion-lock/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/stabilize-motion-lock/",
+      "assets": [
+        "skills/video/after-effects/en/stabilize-motion-lock/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/en/template-media-overrides",
+      "slug": "template-media-overrides",
+      "name": "after-effects-template-media-overrides",
+      "title": "Essential Properties and per-instance media replacement",
+      "description": "Publish media and text controls, override them on nested layers and manage source links with Pull and Push.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Essential Properties",
+        "Media Replacement",
+        "precomp",
+        "MOGRT"
+      ],
+      "sources": [
+        {
+          "title": "Create a Motion Graphics template with replaceable media.",
+          "url": "https://helpx.adobe.com/after-effects/desktop/motion-graphics/work-with-motion-graphics-templates/replace-media-motion-graphics-templates.html"
+        },
+        {
+          "title": "Work with Essential Properties",
+          "url": "https://helpx.adobe.com/after-effects/desktop/motion-graphics/essential-properties/essential-properties.html"
+        }
+      ],
+      "path": "skills/video/after-effects/en/template-media-overrides/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/template-media-overrides/SKILL.md",
+      "webPath": "skills/video/after-effects/en/template-media-overrides/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/template-media-overrides/",
+      "assets": [
+        "skills/video/after-effects/en/template-media-overrides/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/en/text-auto-background",
+      "slug": "text-auto-background",
+      "name": "after-effects-text-auto-background",
+      "title": "Text bounds and shape padding with sourceRectAtTime()",
+      "description": "Use local text bounds to calculate rectangle size and center as the content or alignment changes.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "sourceRectAtTime",
+        "responsive text",
+        "expressions",
+        "padding"
+      ],
+      "sources": [
+        {
+          "title": "Expression language in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/work-with-expressions/expression-language-reference/expression-language-reference.html"
+        },
+        {
+          "title": "School of Motion • Anchor Point Expressions in After Effects",
+          "url": "https://schoolofmotion.com/blog/anchor-point-expressions-in-after-effects"
+        }
+      ],
+      "path": "skills/video/after-effects/en/text-auto-background/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/text-auto-background/SKILL.md",
+      "webPath": "skills/video/after-effects/en/text-auto-background/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/text-auto-background/",
+      "assets": [
+        "skills/video/after-effects/en/text-auto-background/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "after-effects/en/time-remap-speed-ramp",
       "slug": "time-remap-speed-ramp",
       "name": "after-effects-time-remap-speed-ramp",
-      "title": "Ramp into slow motion without stopping the shot",
-      "description": "Map source frames to new beats with Time Remap, smooth the speed changes and interpolate missing frames.",
+      "title": "Time Remapping curves and frame interpolation",
+      "description": "Map source time to composition time, shape speed changes and choose a frame blending method.",
       "app": "after-effects",
       "appName": "Adobe After Effects",
       "appVersion": "2025+",
@@ -19583,11 +21396,512 @@
       "imageCount": 2
     },
     {
+      "id": "after-effects/en/tracked-mosaic",
+      "slug": "tracked-mosaic",
+      "name": "after-effects-tracked-mosaic",
+      "title": "Mask tracking for localized effects",
+      "description": "Choose a tracking method, correct Mask Path keys and confine Mosaic to the tracked area.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Track Mask",
+        "Mosaic",
+        "Mask Path",
+        "pixelation"
+      ],
+      "sources": [
+        {
+          "title": "Using the After Effects Mask Tracker",
+          "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/track-mask/rigid-mask-tracking.html"
+        },
+        {
+          "title": "Stylize effects in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/stylize-effects.html"
+        }
+      ],
+      "path": "skills/video/after-effects/en/tracked-mosaic/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/tracked-mosaic/SKILL.md",
+      "webPath": "skills/video/after-effects/en/tracked-mosaic/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/tracked-mosaic/",
+      "assets": [
+        "skills/video/after-effects/en/tracked-mosaic/assets/diagram.svg",
+        "skills/video/after-effects/en/tracked-mosaic/assets/preview.png"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "after-effects/en/transparent-video-export",
+      "slug": "transparent-video-export",
+      "name": "after-effects-transparent-video-export",
+      "title": "Transparent video export with ProRes 4444 and VP9 WebM",
+      "description": "Render RGB and alpha, correct premultiplication errors and retain transparency through Shutter Encoder.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "ProRes 4444",
+        "RGB + Alpha",
+        "Straight",
+        "WebM",
+        "VP9"
+      ],
+      "sources": [
+        {
+          "title": "Basics of rendering and exporting in After Effects CC",
+          "url": "https://helpx.adobe.com/after-effects/desktop/render-and-export/basics-of-rendering-and-exporting/basics-rendering-exporting.html"
+        },
+        {
+          "title": "Importing and interpreting footage items in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/work-with-footage-items/import-and-interpret-footage-items/importing-interpreting-footage-items.html"
+        },
+        {
+          "title": "Shutter Encoder • VP9 and Enable alpha",
+          "url": "https://www.shutterencoder.com/documentation/"
+        }
+      ],
+      "path": "skills/video/after-effects/en/transparent-video-export/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/transparent-video-export/SKILL.md",
+      "webPath": "skills/video/after-effects/en/transparent-video-export/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/transparent-video-export/",
+      "assets": [
+        "skills/video/after-effects/en/transparent-video-export/assets/diagram.svg",
+        "skills/video/after-effects/en/transparent-video-export/assets/preview.png"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "after-effects/en/type-3d-flip",
+      "slug": "type-3d-flip",
+      "name": "after-effects-type-3d-flip",
+      "title": "Per-character 3D transforms and selector offset",
+      "description": "Set character pivots, rotation and depth, then move the affected range through the text.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Per-character 3D",
+        "Range Selector",
+        "Offset",
+        "rotation"
+      ],
+      "sources": [
+        {
+          "title": "Animate text in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/animating-text/text-animation-examples/examples-resources-text-animation.html"
+        },
+        {
+          "title": "Animating text in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/animating-text/text-animation/animating-text.html"
+        }
+      ],
+      "path": "skills/video/after-effects/en/type-3d-flip/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/type-3d-flip/SKILL.md",
+      "webPath": "skills/video/after-effects/en/type-3d-flip/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/type-3d-flip/",
+      "assets": [
+        "skills/video/after-effects/en/type-3d-flip/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/en/type-path-loop",
+      "slug": "type-path-loop",
+      "name": "after-effects-type-path-loop",
+      "title": "Text on a path — alignment, margins and direction",
+      "description": "Bind text to a mask path, set character orientation and animate travel with First Margin.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "text on path",
+        "First Margin",
+        "circular type",
+        "loop"
+      ],
+      "sources": [
+        {
+          "title": "Animating text in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/animating-text/text-animation/animating-text.html"
+        },
+        {
+          "title": "Animate text in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/animating-text/text-animation-examples/examples-resources-text-animation.html"
+        }
+      ],
+      "path": "skills/video/after-effects/en/type-path-loop/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/type-path-loop/SKILL.md",
+      "webPath": "skills/video/after-effects/en/type-path-loop/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/type-path-loop/",
+      "assets": [
+        "skills/video/after-effects/en/type-path-loop/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/en/type-range-reveal",
+      "slug": "type-range-reveal",
+      "name": "after-effects-type-range-reveal",
+      "title": "Range Selector opacity and per-character transitions",
+      "description": "Animate selection boundaries and switch between stepped and gradual opacity changes.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Range Selector",
+        "typewriter",
+        "text animator",
+        "opacity"
+      ],
+      "sources": [
+        {
+          "title": "Animating text in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/animating-text/text-animation/animating-text.html"
+        },
+        {
+          "title": "School of Motion • Tutorial: Animating Type with Text Animators in After Effects",
+          "url": "https://schoolofmotion.com/blog/text-animators-after-effects"
+        }
+      ],
+      "path": "skills/video/after-effects/en/type-range-reveal/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/type-range-reveal/SKILL.md",
+      "webPath": "skills/video/after-effects/en/type-range-reveal/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/type-range-reveal/",
+      "assets": [
+        "skills/video/after-effects/en/type-range-reveal/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/en/type-wiggly-accent",
+      "slug": "type-wiggly-accent",
+      "name": "after-effects-type-wiggly-accent",
+      "title": "Wiggly Selector range, frequency and correlation",
+      "description": "Intersect selectors to limit random variation and control how independently characters move.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Wiggly Selector",
+        "Intersect",
+        "kinetic type",
+        "correlation"
+      ],
+      "sources": [
+        {
+          "title": "Animating text in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/animating-text/text-animation/animating-text.html"
+        },
+        {
+          "title": "School of Motion • Tutorial: Animating Type with Text Animators in After Effects",
+          "url": "https://schoolofmotion.com/blog/text-animators-after-effects"
+        }
+      ],
+      "path": "skills/video/after-effects/en/type-wiggly-accent/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/type-wiggly-accent/SKILL.md",
+      "webPath": "skills/video/after-effects/en/type-wiggly-accent/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/type-wiggly-accent/",
+      "assets": [
+        "skills/video/after-effects/en/type-wiggly-accent/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/en/variable-mask-feather",
+      "slug": "variable-mask-feather",
+      "name": "after-effects-variable-mask-feather",
+      "title": "Mask Path animation and variable feather controls",
+      "description": "Transform a closed mask, refine individual vertices and vary edge softness with feather handles.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Mask Feather Tool",
+        "rotoscoping",
+        "Mask Path",
+        "variable feather"
+      ],
+      "sources": [
+        {
+          "title": "Use alpha channels, masks, and mattes in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/work-with-transparency-and-compositing/work-with-alpha-channels-and-masks/alpha-channels-masks-mattes.html"
+        },
+        {
+          "title": "Managing and animating shape paths and masks",
+          "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/animate-shape-paths-and-masks/animating-shape-paths-masks.html"
+        },
+        {
+          "title": "School of Motion • How to Use Masks in After Effects",
+          "url": "https://schoolofmotion.com/blog/how-to-use-masks-in-after-effects"
+        }
+      ],
+      "path": "skills/video/after-effects/en/variable-mask-feather/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/variable-mask-feather/SKILL.md",
+      "webPath": "skills/video/after-effects/en/variable-mask-feather/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/variable-mask-feather/",
+      "assets": [
+        "skills/video/after-effects/en/variable-mask-feather/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/en/warp-stabilizer-framing",
+      "slug": "warp-stabilizer-framing",
+      "name": "after-effects-warp-stabilizer-framing",
+      "title": "Warp Stabilizer VFX methods and framing",
+      "description": "Compare Smooth Motion with No Motion and balance local warping, crop and automatic scaling.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Warp Stabilizer VFX",
+        "Smooth Motion",
+        "framing",
+        "Auto-scale"
+      ],
+      "sources": [
+        {
+          "title": "Tracking and stabilization motion workflows in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/animate-in-after-effects/track-motion/tracking-stabilizing-motion-cs5.html"
+        },
+        {
+          "title": "School of Motion • How to Stabilize Footage in After Effects",
+          "url": "https://schoolofmotion.com/blog/stabilize-footage-in-after-effects"
+        }
+      ],
+      "path": "skills/video/after-effects/en/warp-stabilizer-framing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/warp-stabilizer-framing/SKILL.md",
+      "webPath": "skills/video/after-effects/en/warp-stabilizer-framing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/warp-stabilizer-framing/",
+      "assets": [
+        "skills/video/after-effects/en/warp-stabilizer-framing/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/en/water-displacement-map",
+      "slug": "water-displacement-map",
+      "name": "after-effects-water-displacement-map",
+      "title": "Displacement Map channels and source sampling",
+      "description": "Precompose a control layer and map channel values to signed displacement on each axis.",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Displacement Map",
+        "Fractal Noise",
+        "channel mapping",
+        "luminance"
+      ],
+      "sources": [
+        {
+          "title": "Apply Distort effects in After Effects",
+          "url": "https://helpx.adobe.com/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/distort-effects.html"
+        },
+        {
+          "title": "Apply Noise and Grain effects in After Effect",
+          "url": "https://helpx.adobe.com/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/noise-grain-effects.html"
+        }
+      ],
+      "path": "skills/video/after-effects/en/water-displacement-map/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/en/water-displacement-map/SKILL.md",
+      "webPath": "skills/video/after-effects/en/water-displacement-map/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/en/water-displacement-map/",
+      "assets": [
+        "skills/video/after-effects/en/water-displacement-map/assets/diagram.svg",
+        "skills/video/after-effects/en/water-displacement-map/assets/preview.png"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "after-effects/zh-CN/audio-pulse-rig",
+      "slug": "audio-pulse-rig",
+      "name": "after-effects-audio-pulse-rig",
+      "title": "音频振幅：关键帧转换与表达式映射",
+      "description": "读取声道滑块，平滑振幅峰值，把信号区间映射到图层属性。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "将音频转换为关键帧",
+        "双声道",
+        "音频振幅",
+        "卡点"
+      ],
+      "sources": [
+        {
+          "title": "After Effects 中分类的动画工具",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/animate-in-after-effects/assorted-animation-tools/assorted-animation-tools.html"
+        },
+        {
+          "title": "After Effects 中的表达式语言",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/work-with-expressions/expression-language-reference/expression-language-reference.html"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/audio-pulse-rig/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/audio-pulse-rig/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/audio-pulse-rig/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/audio-pulse-rig/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/audio-pulse-rig/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/zh-CN/camera-orbit-rig",
+      "slug": "camera-orbit-rig",
+      "name": "after-effects-camera-orbit-rig",
+      "title": "双节点摄像机：环绕支点与推拉距离",
+      "description": "让三维空对象与目标点重合，分别控制环绕角度和摄像机距离。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "双节点摄像机",
+        "环绕",
+        "空对象",
+        "视差"
+      ],
+      "sources": [
+        {
+          "title": "After Effects 中的摄像机、光和目标点",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/work-with-layers/camera-layer/cameras-lights-points-interest.html"
+        },
+        {
+          "title": "在 After Effects 中使用 3D 图层",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/work-with-layers/3d-layers/3d-layers.html"
+        },
+        {
+          "title": "School of Motion • Working with Cameras in After Effects",
+          "url": "https://schoolofmotion.com/blog/cameras-after-effects"
+        },
+        {
+          "title": "星美男 AE 公开课 • 34–36 摄像机",
+          "url": "https://www.lookae.com/xmn-ae/"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/camera-orbit-rig/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/camera-orbit-rig/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/camera-orbit-rig/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/camera-orbit-rig/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/camera-orbit-rig/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/zh-CN/camera-rack-focus",
+      "slug": "camera-rack-focus",
+      "name": "after-effects-camera-rack-focus",
+      "title": "摄像机景深：焦点距离、光圈与自动跟焦",
+      "description": "在经典 3D 中设置焦平面，手动改变焦点距离或链接到运动图层。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "景深",
+        "焦点距离",
+        "光圈",
+        "转焦"
+      ],
+      "sources": [
+        {
+          "title": "After Effects 中的摄像机、光和目标点",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/work-with-layers/camera-layer/cameras-lights-points-interest.html"
+        },
+        {
+          "title": "School of Motion • Working with Cameras in After Effects",
+          "url": "https://schoolofmotion.com/blog/cameras-after-effects"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/camera-rack-focus/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/camera-rack-focus/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/camera-rack-focus/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/camera-rack-focus/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/camera-rack-focus/assets/diagram.svg",
+        "skills/video/after-effects/zh-CN/camera-rack-focus/assets/preview.png"
+      ],
+      "imageCount": 2
+    },
+    {
       "id": "after-effects/zh-CN/camera-tracked-title",
       "slug": "camera-tracked-title",
       "name": "after-effects-camera-tracked-title",
-      "title": "用 3D 摄像机跟踪器把文字贴到实拍墙面",
-      "description": "解算摄像机运动，用墙面跟踪点确定平面，再把三维文字吸附到跟踪空对象。",
+      "title": "3D 摄像机跟踪器：解算、平面选取与父级吸附",
+      "description": "筛选跟踪点，确定目标平面，将三维图层对齐跟踪空对象。",
       "app": "after-effects",
       "appName": "Adobe After Effects",
       "appVersion": "2025+",
@@ -19602,7 +21916,7 @@
         "摄像机反求",
         "空对象",
         "父级和链接",
-        "文字合成"
+        "三维合成"
       ],
       "sources": [
         {
@@ -19625,11 +21939,299 @@
       "imageCount": 2
     },
     {
+      "id": "after-effects/zh-CN/character-wave-selector",
+      "slug": "character-wave-selector",
+      "name": "after-effects-character-wave-selector",
+      "title": "表达式选择器：字符索引与相位差",
+      "description": "用 textIndex 与 textTotal 在可编辑文本上分配各字符的动画相位。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "表达式选择器",
+        "textIndex",
+        "波浪文字",
+        "逐字动画"
+      ],
+      "sources": [
+        {
+          "title": "在 After Effects 中制作文本动画",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/animating-text/text-animation/animating-text.html"
+        },
+        {
+          "title": "After Effects 中的表达式语言",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/work-with-expressions/expression-language-reference/expression-language-reference.html"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/character-wave-selector/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/character-wave-selector/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/character-wave-selector/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/character-wave-selector/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/character-wave-selector/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/zh-CN/clone-clean-frame",
+      "slug": "clone-clean-frame",
+      "name": "after-effects-clone-clean-frame",
+      "title": "仿制图章：取样时间、对齐与描边持续时间",
+      "description": "固定取样帧或让源时间随素材推进，限制绘画描边的生效区间。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "仿制图章",
+        "锁定源时间",
+        "绘画",
+        "修补"
+      ],
+      "sources": [
+        {
+          "title": "使用 After Effects 的画笔、仿制图章和橡皮擦绘画工具",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/drawing-painting-and-paths/paint-tools-and-paint-strokes/paint-tools-brush-clone-stamp.html"
+        },
+        {
+          "title": "星美男 AE 公开课 • 146 仿制图章、画笔、橡皮擦",
+          "url": "https://www.lookae.com/xmn-ae/"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/clone-clean-frame/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/clone-clean-frame/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/clone-clean-frame/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/clone-clean-frame/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/clone-clean-frame/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/zh-CN/collapse-vector-pipeline",
+      "slug": "collapse-vector-pipeline",
+      "name": "after-effects-collapse-vector-pipeline",
+      "title": "连续栅格化与折叠变换：渲染顺序和嵌套空间",
+      "description": "区分矢量层与预合成上小太阳开关的作用，控制清晰度与嵌套三维交互。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "连续栅格化",
+        "折叠变换",
+        "小太阳",
+        "渲染顺序"
+      ],
+      "sources": [
+        {
+          "title": "After Effects 合成的预合成、嵌套和预渲染",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/work-with-compositions/precomposing-and-nesting/precomposing-nesting-pre-rendering.html"
+        },
+        {
+          "title": "在 After Effects 中调整图层属性",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/work-with-layers/layer-properties/layer-properties.html"
+        },
+        {
+          "title": "星美男 AE 公开课 • 39 塌陷开关",
+          "url": "https://www.lookae.com/xmn-ae/"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/collapse-vector-pipeline/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/collapse-vector-pipeline/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/collapse-vector-pipeline/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/collapse-vector-pipeline/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/collapse-vector-pipeline/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/zh-CN/collect-project-handoff",
+      "slug": "collect-project-handoff",
+      "name": "after-effects-collect-project-handoff",
+      "title": "收集文件：合成依赖、代理与工程精简",
+      "description": "指定工程副本要包含的嵌套素材、表达式数据源和代理文件。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "收集文件",
+        "依赖项",
+        "代理",
+        "工程打包"
+      ],
+      "sources": [
+        {
+          "title": "在 After Effects CC 中进行渲染和导出的基础知识",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/render-and-export/basics-of-rendering-and-exporting/basics-rendering-exporting.html"
+        },
+        {
+          "title": "使用数据驱动的动画",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/animate-in-after-effects/data-driven-animation/data-driven-animations.html"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/collect-project-handoff/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/collect-project-handoff/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/collect-project-handoff/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/collect-project-handoff/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/collect-project-handoff/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/zh-CN/data-driven-score",
+      "slug": "data-driven-score",
+      "name": "after-effects-data-driven-score",
+      "title": "JSON 素材：sourceData 读取与属性联动",
+      "description": "读取数值字段，将滑块归一化，让源文本和缩放共用同一数据。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "JSON",
+        "数据驱动",
+        "数字增长",
+        "进度条"
+      ],
+      "sources": [
+        {
+          "title": "使用数据驱动的动画",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/animate-in-after-effects/data-driven-animation/data-driven-animations.html"
+        },
+        {
+          "title": "After Effects 中的表达式语言",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/work-with-expressions/expression-language-reference/expression-language-reference.html"
+        },
+        {
+          "title": "星美男 AE 公开课 • 162–166 数字展示 MG 动画",
+          "url": "https://www.lookae.com/xmn-ae/"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/data-driven-score/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/data-driven-score/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/data-driven-score/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/data-driven-score/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/data-driven-score/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/zh-CN/dropdown-theme-control",
+      "slug": "dropdown-theme-control",
+      "name": "after-effects-dropdown-theme-control",
+      "title": "下拉菜单控件：索引取值与表达式联动",
+      "description": "将菜单索引映射为文本与 RGBA 颜色，在基本图形中发布同一选择控件。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "下拉菜单控件",
+        "表达式",
+        "主题切换",
+        "基本图形"
+      ],
+      "sources": [
+        {
+          "title": "使用表达式在动态图形模板中创建下拉列表",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/motion-graphics/expressions-to-create-dropdown-lists/create_dropdowns_using_expressions.html"
+        },
+        {
+          "title": "用基本图形面板创建动态图形模板",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/motion-graphics/work-with-motion-graphics-templates/creating-motion-graphics-templates.html"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/dropdown-theme-control/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/dropdown-theme-control/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/dropdown-theme-control/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/dropdown-theme-control/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/dropdown-theme-control/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/zh-CN/echo-motion-trail",
+      "slug": "echo-motion-trail",
+      "name": "after-effects-echo-motion-trail",
+      "title": "残影：时间间隔、衰减与合成顺序",
+      "description": "采样过去或未来帧，设置各次残影的强度衰减和叠加顺序。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "残影",
+        "拖尾",
+        "衰减",
+        "预合成"
+      ],
+      "sources": [
+        {
+          "title": "在 After Effects 中使用时间效果",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/time-effects.html"
+        },
+        {
+          "title": "After Effects 合成的预合成、嵌套和预渲染",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/work-with-compositions/precomposing-and-nesting/precomposing-nesting-pre-rendering.html"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/echo-motion-trail/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/echo-motion-trail/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/echo-motion-trail/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/echo-motion-trail/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/echo-motion-trail/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "after-effects/zh-CN/expression-motion-rig",
       "slug": "expression-motion-rig",
       "name": "after-effects-expression-motion-rig",
-      "title": "用表达式给徽标加循环摆动、可控抖动和惯性回弹",
-      "description": "分别用 loopOut、滑块控制和入帧速度驱动旋转、位置与缩放。",
+      "title": "运动表达式：随机抖动、关键帧循环与惯性衰减",
+      "description": "控制随机振幅，重复关键帧动画，根据传入速度计算衰减回弹。",
       "app": "after-effects",
       "appName": "Adobe After Effects",
       "appVersion": "2025+",
@@ -19676,11 +22278,95 @@
       "imageCount": 2
     },
     {
+      "id": "after-effects/zh-CN/extruded-type-bevel",
+      "slug": "extruded-type-bevel",
+      "name": "after-effects-extruded-type-bevel",
+      "title": "高级 3D 与 Cinema 4D：文本和形状的凸出与斜面",
+      "description": "在可编辑三维图层上设置凸出深度、斜面样式与孔斜面深度。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "高级 3D",
+        "Cinema 4D",
+        "几何选项",
+        "凸出深度"
+      ],
+      "sources": [
+        {
+          "title": "在 After Effects 中挤出文本和形状图层",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/work-with-3d-composition/extruding-text-and-shape-layers/extruding-text-shapes.html"
+        },
+        {
+          "title": "使用 CINEMA 4D 合成渲染器创建 3D 文本和徽标",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/work-with-compositions/cinema-4d-compositions/cinema-4d-composition-renderer.html"
+        },
+        {
+          "title": "星美男 AE 公开课 • 140 C4D 渲染器",
+          "url": "https://www.lookae.com/xmn-ae/"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/extruded-type-bevel/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/extruded-type-bevel/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/extruded-type-bevel/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/extruded-type-bevel/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/extruded-type-bevel/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/zh-CN/face-landmark-attach",
+      "slug": "face-landmark-attach",
+      "name": "after-effects-face-landmark-attach",
+      "title": "脸部跟踪：特征点与图层空间转换",
+      "description": "选择详细特征跟踪，用 toComp() 将动态控点转换为合成坐标。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "脸部跟踪",
+        "人脸跟踪点",
+        "toComp",
+        "图层空间"
+      ],
+      "sources": [
+        {
+          "title": "After Effects 中的人脸跟踪",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/animate-in-after-effects/track-faces/facetracking.html"
+        },
+        {
+          "title": "After Effects 中的表达式语言",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/work-with-expressions/expression-language-reference/expression-language-reference.html"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/face-landmark-attach/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/face-landmark-attach/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/face-landmark-attach/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/face-landmark-attach/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/face-landmark-attach/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "after-effects/zh-CN/graph-editor-easing",
       "slug": "graph-editor-easing",
       "name": "after-effects-graph-editor-easing",
-      "title": "用图表编辑器做快速起转、缓慢停稳的指针",
-      "description": "在速度图表中调整关键帧影响范围，再用值图表排查指针越过终点后回摆的问题。",
+      "title": "图表编辑器：速度图表与值图表缓动控制",
+      "description": "设置传入和传出速度，调整影响手柄，在值图表中识别越界回摆。",
       "app": "after-effects",
       "appName": "Adobe After Effects",
       "appVersion": "2025+",
@@ -19726,8 +22412,8 @@
       "id": "after-effects/zh-CN/keylight-green-screen",
       "slug": "keylight-green-screen",
       "name": "after-effects-keylight-green-screen",
-      "title": "用 Keylight 抠绿幕并保留发丝",
-      "description": "通过屏幕遮罩分离前景，用抠像清除器修复压缩边缘，再单独去除绿色反光。",
+      "title": "Keylight 抠像：遮罩细化与溢色抑制",
+      "description": "通过屏幕遮罩保留半透明边缘，分步清理细节和抑制溢色。",
       "app": "after-effects",
       "appName": "Adobe After Effects",
       "appVersion": "2025+",
@@ -19769,11 +22455,333 @@
       "imageCount": 2
     },
     {
+      "id": "after-effects/zh-CN/liquify-melt",
+      "slug": "liquify-melt",
+      "name": "after-effects-liquify-melt",
+      "title": "液化：冻结区域、网格工具与扭曲强度",
+      "description": "用蒙版保护局部像素，修改扭曲网格，用扭曲百分比控制变形动画。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "液化",
+        "冻结区域蒙版",
+        "变形",
+        "扭曲百分比"
+      ],
+      "sources": [
+        {
+          "title": "在 After Effects 中应用扭曲效果",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/distort-effects.html"
+        },
+        {
+          "title": "星美男 AE 公开课 • 87 液体文字滴落",
+          "url": "https://www.lookae.com/xmn-ae/"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/liquify-melt/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/liquify-melt/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/liquify-melt/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/liquify-melt/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/liquify-melt/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/zh-CN/loop-turbulent-displace",
+      "slug": "loop-turbulent-displace",
+      "name": "after-effects-loop-turbulent-displace",
+      "title": "湍流置换：形变尺度与循环演化",
+      "description": "控制扭曲场的幅度与细节，让循环圈数与演化匹配，并独立设置采样帧率。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "湍流置换",
+        "循环演化",
+        "沸腾线条",
+        "手绘抖动"
+      ],
+      "sources": [
+        {
+          "title": "在 After Effects 中应用扭曲效果",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/distort-effects.html"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/loop-turbulent-displace/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/loop-turbulent-displace/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/loop-turbulent-displace/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/loop-turbulent-displace/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/loop-turbulent-displace/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/zh-CN/lottie-bodymovin",
+      "slug": "lottie-bodymovin",
+      "name": "after-effects-lottie-bodymovin",
+      "title": "Bodymovin：Lottie JSON 导出与资源设置",
+      "description": "整理矢量路径，选择字形导出方式，为目标播放器打包关联资源。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Bodymovin",
+        "Lottie",
+        "JSON",
+        "矢量动效",
+        "网页动画"
+      ],
+      "sources": [
+        {
+          "title": "在 After Effects 中挤出文本和形状图层",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/work-with-3d-composition/extruding-text-and-shape-layers/extruding-text-shapes.html"
+        },
+        {
+          "title": "Lottie • After Effects and Bodymovin settings",
+          "url": "https://lottie.airbnb.tech/#/after-effects"
+        },
+        {
+          "title": "School of Motion • Everything You Need To Know To Make Web/UI Animations With LottieFiles",
+          "url": "https://schoolofmotion.com/blog/everything-make-web-ui-animations-lottiefiles"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/lottie-bodymovin/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/lottie-bodymovin/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/lottie-bodymovin/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/lottie-bodymovin/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/lottie-bodymovin/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/zh-CN/lumetri-adjustment-grade",
+      "slug": "lumetri-adjustment-grade",
+      "name": "after-effects-lumetri-adjustment-grade",
+      "title": "调整图层：Lumetri 颜色曲线与作用范围",
+      "description": "区分单层校色与整体调色，用曲线控制点限定色相范围。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Lumetri 颜色",
+        "调整图层",
+        "色相与饱和度",
+        "调色"
+      ],
+      "sources": [
+        {
+          "title": "在 After Effects 中使用颜色校正效果",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/adjust-colors/work-with-color-correction-effects/color-correction-effects.html"
+        },
+        {
+          "title": "在 After Effects 中创建图层",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/work-with-layers/create-layers/creating-layers.html"
+        },
+        {
+          "title": "星美男 AE 公开课 • 101 Lumetri 颜色",
+          "url": "https://www.lookae.com/xmn-ae/"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/lumetri-adjustment-grade/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/lumetri-adjustment-grade/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/lumetri-adjustment-grade/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/lumetri-adjustment-grade/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/lumetri-adjustment-grade/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/zh-CN/managed-rec709",
+      "slug": "managed-rec709",
+      "name": "after-effects-managed-rec709",
+      "title": "Adobe 色彩管理：sRGB 输入与 Rec. 709 输出",
+      "description": "分别指定素材解释、工作空间、监视器预览与交付配置。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "色彩管理",
+        "Rec. 709",
+        "sRGB",
+        "输出色彩空间"
+      ],
+      "sources": [
+        {
+          "title": "在 After Effects 中管理颜色",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/adjust-colors/color-management/color-management.html"
+        },
+        {
+          "title": "在 After Effects CC 中进行渲染和导出的基础知识",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/render-and-export/basics-of-rendering-and-exporting/basics-rendering-exporting.html"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/managed-rec709/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/managed-rec709/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/managed-rec709/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/managed-rec709/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/managed-rec709/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/zh-CN/mask-write-on",
+      "slug": "mask-write-on",
+      "name": "after-effects-mask-write-on",
+      "title": "描边效果：蒙版顺序与原图显现",
+      "description": "按蒙版顺序控制描边，切换笔刷直接绘制与按原图 Alpha 显现。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "描边",
+        "蒙版顺序",
+        "显示原始图像",
+        "蒙版路径"
+      ],
+      "sources": [
+        {
+          "title": "在 After Effects 中生成效果",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/generate-effects.html"
+        },
+        {
+          "title": "管理形状路径和蒙版并对其进行动画制作",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/animate-in-after-effects/animate-shape-paths-and-masks/animating-shape-paths-masks.html"
+        },
+        {
+          "title": "星美男 AE 公开课 • 96 手写文字",
+          "url": "https://www.lookae.com/xmn-ae/"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/mask-write-on/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/mask-write-on/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/mask-write-on/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/mask-write-on/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/mask-write-on/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/zh-CN/match-plate-grain",
+      "slug": "match-plate-grain",
+      "name": "after-effects-match-plate-grain",
+      "title": "匹配颗粒：噪点取样与输出模式",
+      "description": "从参考层采样噪点，补偿目标层已有颗粒，将匹配结果应用到整帧。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "匹配颗粒",
+        "噪点",
+        "影视合成",
+        "取样"
+      ],
+      "sources": [
+        {
+          "title": "在 After Effect 中应用杂色和颗粒效果",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/noise-grain-effects.html"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/match-plate-grain/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/match-plate-grain/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/match-plate-grain/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/match-plate-grain/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/match-plate-grain/assets/diagram.svg",
+        "skills/video/after-effects/zh-CN/match-plate-grain/assets/preview.png"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "after-effects/zh-CN/merge-paths-cutout",
+      "slug": "merge-paths-cutout",
+      "name": "after-effects-merge-paths-cutout",
+      "title": "合并路径：布尔模式与运算顺序",
+      "description": "用相加、相减、相交或排除交集组合路径，再为运算结果添加填充和描边。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "合并路径",
+        "相减",
+        "布尔运算",
+        "形状组"
+      ],
+      "sources": [
+        {
+          "title": "形状图层的绘画和路径操作、形状属性",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/drawing-painting-and-paths/shapes-and-shape-attributes/shape-attributes-paint-operations-path.html"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/merge-paths-cutout/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/merge-paths-cutout/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/merge-paths-cutout/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/merge-paths-cutout/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/merge-paths-cutout/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "after-effects/zh-CN/mocha-screen-replacement",
       "slug": "mocha-screen-replacement",
       "name": "after-effects-mocha-screen-replacement",
-      "title": "用 Mocha AE 做透视换屏",
-      "description": "跟踪屏幕边框，把平面四角对准显示区域，再将边角定位数据导出到替换画面预合成。",
+      "title": "Mocha AE：平面跟踪与边角定位导出",
+      "description": "分开设置跟踪样条与输出平面，将四角跟踪数据应用到目标层。",
       "app": "after-effects",
       "appName": "Adobe After Effects",
       "appVersion": "2025+",
@@ -19786,7 +22794,7 @@
       "tags": [
         "Mocha AE",
         "平面跟踪",
-        "手机换屏",
+        "平面四角",
         "边角定位",
         "透视"
       ],
@@ -19815,11 +22823,401 @@
       "imageCount": 2
     },
     {
+      "id": "after-effects/zh-CN/model-shadow-catcher",
+      "slug": "model-shadow-catcher",
+      "name": "after-effects-model-shadow-catcher",
+      "title": "高级 3D：环境光与阴影捕手",
+      "description": "为导入模型设置 HDR 环境光，让接影平面只在二维背景上显示阴影。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "GLB",
+        "环境光",
+        "HDRI",
+        "阴影捕手",
+        "高级 3D"
+      ],
+      "sources": [
+        {
+          "title": "将 3D 模型导入并添加到合成中",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/import-files/import-and-add-3d-models/import-3d-model.html"
+        },
+        {
+          "title": "在 3D 场景中创建逼真的反射和环境光照",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/work-with-3d-composition/create-realistic-reflections-and-ambient-lighting/image-based-lighting.html"
+        },
+        {
+          "title": "阴影捕手",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/work-with-3d-composition/cast-and-accept-shadows/shadow-catchers.html"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/model-shadow-catcher/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/model-shadow-catcher/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/model-shadow-catcher/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/model-shadow-catcher/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/model-shadow-catcher/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/zh-CN/mogrt-protected-time",
+      "slug": "mogrt-protected-time",
+      "name": "after-effects-mogrt-protected-time",
+      "title": "基本图形：动态图形模板导出与响应式时间",
+      "description": "开放可编辑属性，用受保护区域固定模板在 Premiere 中变速时的动画时长。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "动态图形模板",
+        "响应式设计",
+        "基本图形",
+        "Premiere"
+      ],
+      "sources": [
+        {
+          "title": "用基本图形面板创建动态图形模板",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/motion-graphics/work-with-motion-graphics-templates/creating-motion-graphics-templates.html"
+        },
+        {
+          "title": "在 After Effects 中创建和使用“响应式设计 - 时间”。",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/motion-graphics/add-responsive-design/responsive-design.html"
+        },
+        {
+          "title": "School of Motion • How to Use the Essential Graphics Panel",
+          "url": "https://schoolofmotion.com/blog/essential-graphics-panel"
+        },
+        {
+          "title": "星美男 AE 公开课 • 144 基本图形面板",
+          "url": "https://www.lookae.com/xmn-ae/"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/mogrt-protected-time/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/mogrt-protected-time/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/mogrt-protected-time/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/mogrt-protected-time/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/mogrt-protected-time/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/zh-CN/neon-glow-pass",
+      "slug": "neon-glow-pass",
+      "name": "after-effects-neon-glow-pass",
+      "title": "发光与 Optical Glow：高光筛选和光晕合成",
+      "description": "分离光晕层，协调半径和强度，并用可选插件调节高光衰减。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "发光",
+        "Optical Glow",
+        "高光衰减",
+        "叠加合成"
+      ],
+      "sources": [
+        {
+          "title": "After Effects 中的风格化效果",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/stylize-effects.html"
+        },
+        {
+          "title": "School of Motion • Tutorial: Make a Better Glow in After Effects",
+          "url": "https://schoolofmotion.com/blog/glows-after-effects"
+        },
+        {
+          "title": "Maxon • Optical Glow",
+          "url": "https://help.maxon.net/rg/en-us/Content/html/02-optical-glow.html"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/neon-glow-pass/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/neon-glow-pass/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/neon-glow-pass/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/neon-glow-pass/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/neon-glow-pass/assets/diagram.svg",
+        "skills/video/after-effects/zh-CN/neon-glow-pass/assets/preview.png"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "after-effects/zh-CN/ocio-aces-exr",
+      "slug": "ocio-aces-exr",
+      "name": "after-effects-ocio-aces-exr",
+      "title": "OpenColorIO：ACEScg EXR 输入、监看与输出",
+      "description": "应用 OCIO 配置，解释线性素材，分别设置显示变换和 EXR 输出。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "OpenColorIO",
+        "ACEScg",
+        "EXR",
+        "显示变换"
+      ],
+      "sources": [
+        {
+          "title": "OpenColorIO 和 ACES 色彩管理",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/adjust-colors/opencolorio-and-aces-color-management/opencolorio-aces-color-management.html"
+        },
+        {
+          "title": "在 After Effects CC 中进行渲染和导出的基础知识",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/render-and-export/basics-of-rendering-and-exporting/basics-rendering-exporting.html"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/ocio-aces-exr/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/ocio-aces-exr/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/ocio-aces-exr/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/ocio-aces-exr/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/ocio-aces-exr/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/zh-CN/particle-spark-burst",
+      "slug": "particle-spark-burst",
+      "name": "after-effects-particle-spark-burst",
+      "title": "CC Particle World：粒子发射、运动与寿命",
+      "description": "分别控制粒子出生率、寿命、发射体范围与初速度。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "CC Particle World",
+        "粒子世界",
+        "出生率",
+        "发射器"
+      ],
+      "sources": [
+        {
+          "title": "在 After Effects 中使用模拟效果",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/simulation-effects.html"
+        },
+        {
+          "title": "After Effects 效果列表",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/apply-effects-and-animation-presets/effects-and-animation-presets/effect-list.html"
+        },
+        {
+          "title": "我要自学网 • AE2020 影视特效进阶教程，CC 粒子世界案例",
+          "url": "https://www.51zxw.net/List.aspx?cid=989"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/particle-spark-burst/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/particle-spark-burst/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/particle-spark-burst/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/particle-spark-burst/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/particle-spark-burst/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/zh-CN/path-follow-controller",
+      "slug": "path-follow-controller",
+      "name": "after-effects-path-follow-controller",
+      "title": "路径跟踪：空对象进度与切线定向",
+      "description": "让图层跟随路径位置与切线方向，用同一进度控制修剪路径。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "从路径创建空值",
+        "跟踪路径",
+        "自动定向",
+        "进度"
+      ],
+      "sources": [
+        {
+          "title": "为位置属性和路径创建空对象",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/drawing-painting-and-paths/null-controllers/create-nulls-for-positional-properties-and-paths.html"
+        },
+        {
+          "title": "管理形状路径和蒙版并对其进行动画制作",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/animate-in-after-effects/animate-shape-paths-and-masks/animating-shape-paths-masks.html"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/path-follow-controller/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/path-follow-controller/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/path-follow-controller/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/path-follow-controller/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/path-follow-controller/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/zh-CN/photo-depth-parallax",
+      "slug": "photo-depth-parallax",
+      "name": "after-effects-photo-depth-parallax",
+      "title": "分层 PSD 导入与 2.5D 视差补偿",
+      "description": "根据图层纵深与摄像机变焦计算缩放和位置，保持投影构图。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "视差",
+        "分层 PSD",
+        "2.5D",
+        "运镜"
+      ],
+      "sources": [
+        {
+          "title": "在 After Effects 中准备和导入静止图像",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/import-files/import-still-images/preparing-importing-still-images.html"
+        },
+        {
+          "title": "After Effects 中的摄像机、光和目标点",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/work-with-layers/camera-layer/cameras-lights-points-interest.html"
+        },
+        {
+          "title": "School of Motion • Tutorial: Create a 3D Scene from a Photo in After Effects",
+          "url": "https://schoolofmotion.com/blog/3d-photo-after-effects"
+        },
+        {
+          "title": "星美男 AE 公开课 • 38 空间视差动画、147 PSD 分层导入",
+          "url": "https://www.lookae.com/xmn-ae/"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/photo-depth-parallax/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/photo-depth-parallax/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/photo-depth-parallax/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/photo-depth-parallax/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/photo-depth-parallax/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/zh-CN/point-track-attach",
+      "slug": "point-track-attach",
+      "name": "after-effects-point-track-attach",
+      "title": "点跟踪：特征区域、附加点与运动目标",
+      "description": "设置单点或双点跟踪，将位移、旋转或缩放数据应用到目标图层。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "跟踪运动",
+        "点跟踪",
+        "附加点",
+        "空对象"
+      ],
+      "sources": [
+        {
+          "title": "After Effects 中的跟踪和稳定运动工作流程",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/animate-in-after-effects/track-motion/tracking-stabilizing-motion-cs5.html"
+        },
+        {
+          "title": "星美男 AE 公开课 • 45 单点跟踪",
+          "url": "https://www.lookae.com/xmn-ae/"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/point-track-attach/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/point-track-attach/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/point-track-attach/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/point-track-attach/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/point-track-attach/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/zh-CN/posterize-motion-cadence",
+      "slug": "posterize-motion-cadence",
+      "name": "after-effects-posterize-motion-cadence",
+      "title": "色调分离时间：抽帧与嵌套帧速率",
+      "description": "独立控制图层内容的更新频率，保留主合成及外层变换的原始帧率。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "色调分离时间",
+        "抽帧",
+        "一拍二",
+        "定格动画"
+      ],
+      "sources": [
+        {
+          "title": "在 After Effects 中使用时间效果",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/time-effects.html"
+        },
+        {
+          "title": "After Effects 合成基础知识",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/work-with-compositions/composition-settings/composition-basics.html"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/posterize-motion-cadence/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/posterize-motion-cadence/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/posterize-motion-cadence/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/posterize-motion-cadence/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/posterize-motion-cadence/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "after-effects/zh-CN/precomp-null-rig",
       "slug": "precomp-null-rig",
       "name": "after-effects-precomp-null-rig",
-      "title": "用预合成和空对象搭建可复用的人名条",
-      "description": "用预合成保留错开的入场动画，围绕空对象整体变换，再复制出能单独改字的版本。",
+      "title": "预合成与空对象：父级联动与可复用模板结构",
+      "description": "分开控制内层动画与父级变换，选择共用或独立的预合成来源。",
       "app": "after-effects",
       "appName": "Adobe After Effects",
       "appVersion": "2025+",
@@ -19833,7 +23231,7 @@
         "预合成",
         "空对象",
         "父级和链接",
-        "人名条",
+        "替换源",
         "嵌套",
         "锚点"
       ],
@@ -19862,11 +23260,171 @@
       "imageCount": 2
     },
     {
+      "id": "after-effects/zh-CN/premiere-dynamic-link",
+      "slug": "premiere-dynamic-link",
+      "name": "after-effects-premiere-dynamic-link",
+      "title": "Premiere 动态链接：合成替换、返修与渲染替换",
+      "description": "把 Premiere 剪辑链接到合成，在实时更新与渲染文件回放之间切换。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "动态链接",
+        "Premiere",
+        "编辑原片",
+        "渲染并替换"
+      ],
+      "sources": [
+        {
+          "title": "结合使用 Dynamic Link 与 After Effects",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/work-with-other-applications/work-with-dynamic-link/dynamic-link-effects.html"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/premiere-dynamic-link/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/premiere-dynamic-link/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/premiere-dynamic-link/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/premiere-dynamic-link/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/premiere-dynamic-link/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/zh-CN/profile-disk-cache",
+      "slug": "profile-disk-cache",
+      "name": "after-effects-profile-disk-cache",
+      "title": "合成分析器与磁盘缓存设置",
+      "description": "读取各层渲染时间，定位高耗时效果，为可复用的帧配置缓存空间。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "合成分析器",
+        "渲染时间",
+        "磁盘缓存",
+        "性能优化"
+      ],
+      "sources": [
+        {
+          "title": "查看合成的详细性能信息",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/work-with-compositions/composition-profiler/composition-profiler.html"
+        },
+        {
+          "title": "在 After Effects 中设置首选项",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/get-started/preferences-and-settings/preferences.html"
+        },
+        {
+          "title": "School of Motion • What is the After Effects Disk Cache",
+          "url": "https://schoolofmotion.com/blog/after-effects-disk-cache"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/profile-disk-cache/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/profile-disk-cache/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/profile-disk-cache/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/profile-disk-cache/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/profile-disk-cache/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/zh-CN/proxy-render-switch",
+      "slug": "proxy-render-switch",
+      "name": "after-effects-proxy-render-switch",
+      "title": "创建代理与渲染时的源文件选择",
+      "description": "渲染并关联低分辨率代理，按渲染队列项选择原始素材或代理。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "创建代理",
+        "渲染队列",
+        "渲染后动作",
+        "全分辨率"
+      ],
+      "sources": [
+        {
+          "title": "在 After Effects 中使用素材项目",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/work-with-footage-items/manage-footage-items/footage-items.html"
+        },
+        {
+          "title": "在 After Effects CC 中进行渲染和导出的基础知识",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/render-and-export/basics-of-rendering-and-exporting/basics-rendering-exporting.html"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/proxy-render-switch/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/proxy-render-switch/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/proxy-render-switch/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/proxy-render-switch/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/proxy-render-switch/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/zh-CN/puppet-arm-overlap",
+      "slug": "puppet-arm-overlap",
+      "name": "after-effects-puppet-arm-overlap",
+      "title": "人偶工具：网格、变形与重叠控点",
+      "description": "调节网格密度，约束局部变形，用重叠控点指定相交区域的前后关系。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "人偶位置控点",
+        "重叠控点",
+        "网格",
+        "角色动画"
+      ],
+      "sources": [
+        {
+          "title": "在 After Effects 中使用人偶工具制作动画",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/animate-in-after-effects/animate-with-puppet-tools/animating-puppet-tools.html"
+        },
+        {
+          "title": "星美男 AE 公开课 • 66 木偶工具",
+          "url": "https://www.lookae.com/xmn-ae/"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/puppet-arm-overlap/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/puppet-arm-overlap/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/puppet-arm-overlap/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/puppet-arm-overlap/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/puppet-arm-overlap/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "after-effects/zh-CN/radial-trim-paths",
       "slug": "radial-trim-paths",
       "name": "after-effects-radial-trim-paths",
-      "title": "用修剪路径和中继器制作放射线动效",
-      "description": "错开开放路径两端的修剪动画，再绕同一中心旋转复制出十二道向外迸发的短线。",
+      "title": "形状图层：修剪路径与中继器动画",
+      "description": "控制路径可见区间，通过逐次平移、旋转和缩放排列副本。",
       "app": "after-effects",
       "appName": "Adobe After Effects",
       "appVersion": "2025+",
@@ -19880,7 +23438,7 @@
         "形状图层",
         "修剪路径",
         "中继器",
-        "放射线",
+        "副本变换",
         "描边",
         "MG动画"
       ],
@@ -19901,11 +23459,96 @@
       "imageCount": 2
     },
     {
+      "id": "after-effects/zh-CN/remove-object-fill",
+      "slug": "remove-object-fill",
+      "name": "after-effects-remove-object-fill",
+      "title": "内容识别填充：填充方法与参考帧",
+      "description": "建立透明填充区域，限定处理范围，利用参考帧引导视频去物。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "内容识别填充",
+        "视频去物",
+        "参考帧",
+        "空镜"
+      ],
+      "sources": [
+        {
+          "title": "使用内容识别填充，移除视频中不需要的对象",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/remove-objects-from-your-videos/content-aware-fill.html"
+        },
+        {
+          "title": "使用 After Effects 蒙版跟踪器",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/animate-in-after-effects/track-mask/rigid-mask-tracking.html"
+        },
+        {
+          "title": "星美男 AE 公开课 • 145 内容识别填充",
+          "url": "https://www.lookae.com/xmn-ae/"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/remove-object-fill/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/remove-object-fill/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/remove-object-fill/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/remove-object-fill/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/remove-object-fill/assets/diagram.svg",
+        "skills/video/after-effects/zh-CN/remove-object-fill/assets/preview.png"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "after-effects/zh-CN/resume-image-sequence",
+      "slug": "resume-image-sequence",
+      "name": "after-effects-resume-image-sequence",
+      "title": "图像序列：帧编号、断点续渲与帧速率解释",
+      "description": "跳过已完成的文件，补齐缺帧，导入后匹配序列帧速率。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "跳过现有文件",
+        "PNG 序列",
+        "渲染队列",
+        "帧速率"
+      ],
+      "sources": [
+        {
+          "title": "在 After Effects CC 中进行渲染和导出的基础知识",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/render-and-export/basics-of-rendering-and-exporting/basics-rendering-exporting.html"
+        },
+        {
+          "title": "在 After Effects 中导入和解释素材项目",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/work-with-footage-items/import-and-interpret-footage-items/importing-interpreting-footage-items.html"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/resume-image-sequence/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/resume-image-sequence/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/resume-image-sequence/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/resume-image-sequence/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/resume-image-sequence/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "after-effects/zh-CN/roto-brush-foreground",
       "slug": "roto-brush-foreground",
       "name": "after-effects-roto-brush-foreground",
-      "title": "用 Roto 笔刷 3 分离发丝和手部前景",
-      "description": "在传播首次出错的帧修补选区，优化细边并冻结前景，让字幕从人物身后穿过。",
+      "title": "Roto 笔刷 3：前景分割、传播与边缘优化",
+      "description": "设置基帧，修正传播，减少遮罩震颤并冻结分割结果。",
       "app": "after-effects",
       "appName": "Adobe After Effects",
       "appVersion": "2025+",
@@ -19939,11 +23582,136 @@
       "imageCount": 2
     },
     {
+      "id": "after-effects/zh-CN/route-stroke-styling",
+      "slug": "route-stroke-styling",
+      "name": "after-effects-route-stroke-styling",
+      "title": "形状描边：虚线周期、偏移循环与椎体化",
+      "description": "计算虚线无缝循环的偏移量，在同一路径上独立调节描边宽度变化。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "虚线",
+        "椎体化",
+        "偏移",
+        "描边宽度"
+      ],
+      "sources": [
+        {
+          "title": "形状图层的绘画和路径操作、形状属性",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/drawing-painting-and-paths/shapes-and-shape-attributes/shape-attributes-paint-operations-path.html"
+        },
+        {
+          "title": "将形状描边椎体化的方法",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/drawing-painting-and-paths/taper-shape-strokes/taper-shape-strokes.html"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/route-stroke-styling/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/route-stroke-styling/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/route-stroke-styling/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/route-stroke-styling/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/route-stroke-styling/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/zh-CN/set-matte-order",
+      "slug": "set-matte-order",
+      "name": "after-effects-set-matte-order",
+      "title": "设置遮罩与轨道遮罩：坐标空间与效果顺序",
+      "description": "对齐遮罩层与目标层，决定后续效果是否处理新生成的 Alpha。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "设置遮罩",
+        "轨道遮罩",
+        "图层空间",
+        "效果顺序"
+      ],
+      "sources": [
+        {
+          "title": "在 After Effects 中应用通道效果",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/channel-effects.html"
+        },
+        {
+          "title": "轨道遮罩和移动遮罩",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/work-with-transparency-and-compositing/work-with-track-mattes-and-traveling-mattes/track-mattes-and-traveling-mattes.html"
+        },
+        {
+          "title": "After Effects 合成的预合成、嵌套和预渲染",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/work-with-compositions/precomposing-and-nesting/precomposing-nesting-pre-rendering.html"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/set-matte-order/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/set-matte-order/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/set-matte-order/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/set-matte-order/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/set-matte-order/assets/diagram.svg",
+        "skills/video/after-effects/zh-CN/set-matte-order/assets/preview.png"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "after-effects/zh-CN/shape-path-morph",
+      "slug": "shape-path-morph",
+      "name": "after-effects-shape-path-morph",
+      "title": "形状路径：贝塞尔顶点对应与变形插值",
+      "description": "用顶点顺序、路径方向和闭合路径的第一个顶点控制形状变形。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "形状变形",
+        "贝塞尔路径",
+        "第一个顶点",
+        "插值"
+      ],
+      "sources": [
+        {
+          "title": "管理形状路径和蒙版并对其进行动画制作",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/animate-in-after-effects/animate-shape-paths-and-masks/animating-shape-paths-masks.html"
+        },
+        {
+          "title": "形状图层的绘画和路径操作、形状属性",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/drawing-painting-and-paths/shapes-and-shape-attributes/shape-attributes-paint-operations-path.html"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/shape-path-morph/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/shape-path-morph/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/shape-path-morph/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/shape-path-morph/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/shape-path-morph/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "after-effects/zh-CN/shared-track-mattes",
       "slug": "shared-track-mattes",
       "name": "after-effects-shared-track-mattes",
-      "title": "用一张 Alpha 或亮度轨道遮罩衔接两段视频",
-      "description": "让两层素材共用一个动态遮罩，反转其中一层，在文字或灰度纹理内外切换画面。",
+      "title": "轨道遮罩：来源复用、Alpha 与亮度模式",
+      "description": "将同一来源分配给多个图层，逐层设置反转并控制软边叠加的不透明度。",
       "app": "after-effects",
       "appName": "Adobe After Effects",
       "appVersion": "2025+",
@@ -19981,11 +23749,301 @@
       "imageCount": 2
     },
     {
+      "id": "after-effects/zh-CN/shutter-angle-blur",
+      "slug": "shutter-angle-blur",
+      "name": "after-effects-shutter-angle-blur",
+      "title": "运动模糊：快门角度、相位与采样",
+      "description": "为变换动画设置曝光窗口，或根据素材像素估算运动模糊。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "运动模糊",
+        "快门角度",
+        "快门相位",
+        "像素运动模糊"
+      ],
+      "sources": [
+        {
+          "title": "After Effects 中分类的动画工具",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/animate-in-after-effects/assorted-animation-tools/assorted-animation-tools.html"
+        },
+        {
+          "title": "在 After Effects 中使用时间效果",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/time-effects.html"
+        },
+        {
+          "title": "School of Motion • Should You Use Motion Blur in After Effects?",
+          "url": "https://schoolofmotion.com/blog/motion-blur-after-effects"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/shutter-angle-blur/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/shutter-angle-blur/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/shutter-angle-blur/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/shutter-angle-blur/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/shutter-angle-blur/assets/diagram.svg",
+        "skills/video/after-effects/zh-CN/shutter-angle-blur/assets/preview.png"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "after-effects/zh-CN/slit-scan-time-map",
+      "slug": "slit-scan-time-map",
+      "name": "after-effects-slit-scan-time-map",
+      "title": "时间置换：亮度映射与时间采样",
+      "description": "将灰度值映射到过去帧和未来帧，控制时间采样分辨率。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "时间置换",
+        "狭缝扫描",
+        "渐变",
+        "时间映射"
+      ],
+      "sources": [
+        {
+          "title": "在 After Effects 中使用时间效果",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/time-effects.html"
+        },
+        {
+          "title": "在 After Effects 中生成效果",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/generate-effects.html"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/slit-scan-time-map/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/slit-scan-time-map/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/slit-scan-time-map/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/slit-scan-time-map/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/slit-scan-time-map/assets/diagram.svg",
+        "skills/video/after-effects/zh-CN/slit-scan-time-map/assets/preview.png"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "after-effects/zh-CN/spectrum-ring",
+      "slug": "spectrum-ring",
+      "name": "after-effects-spectrum-ring",
+      "title": "音频频谱：路径、频段与时间采样",
+      "description": "将音频频谱沿直线或蒙版路径显示，调节频率范围、频段密度和时间偏移。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "音频频谱",
+        "音乐可视化",
+        "蒙版",
+        "频段"
+      ],
+      "sources": [
+        {
+          "title": "在 After Effects 中生成效果",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/generate-effects.html"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/spectrum-ring/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/spectrum-ring/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/spectrum-ring/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/spectrum-ring/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/spectrum-ring/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/zh-CN/spotlight-cast-shadow",
+      "slug": "spotlight-cast-shadow",
+      "name": "after-effects-spotlight-cast-shadow",
+      "title": "经典 3D：光照、投影与阴影接收",
+      "description": "调节聚光照射范围、投影偏移、阴影深度与扩散，设置三维图层的投影和接收开关。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "聚光",
+        "投影",
+        "接受阴影",
+        "经典 3D"
+      ],
+      "sources": [
+        {
+          "title": "After Effects 中的摄像机、光和目标点",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/work-with-layers/camera-layer/cameras-lights-points-interest.html"
+        },
+        {
+          "title": "在 After Effects 中使用 3D 图层",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/work-with-layers/3d-layers/3d-layers.html"
+        },
+        {
+          "title": "星美男 AE 公开课 • 41 灯光",
+          "url": "https://www.lookae.com/xmn-ae/"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/spotlight-cast-shadow/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/spotlight-cast-shadow/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/spotlight-cast-shadow/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/spotlight-cast-shadow/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/spotlight-cast-shadow/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/zh-CN/stabilize-motion-lock",
+      "slug": "stabilize-motion-lock",
+      "name": "after-effects-stabilize-motion-lock",
+      "title": "稳定运动：单点位移与双点旋转补偿",
+      "description": "在素材层反向补偿跟踪运动，用其余变换属性重新构图。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "稳定运动",
+        "锚点",
+        "双点跟踪",
+        "锁定主体"
+      ],
+      "sources": [
+        {
+          "title": "After Effects 中的跟踪和稳定运动工作流程",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/animate-in-after-effects/track-motion/tracking-stabilizing-motion-cs5.html"
+        },
+        {
+          "title": "School of Motion • How to Stabilize Footage in After Effects",
+          "url": "https://schoolofmotion.com/blog/stabilize-footage-in-after-effects"
+        },
+        {
+          "title": "星美男 AE 公开课 • 47 稳定运动",
+          "url": "https://www.lookae.com/xmn-ae/"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/stabilize-motion-lock/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/stabilize-motion-lock/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/stabilize-motion-lock/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/stabilize-motion-lock/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/stabilize-motion-lock/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/zh-CN/template-media-overrides",
+      "slug": "template-media-overrides",
+      "name": "after-effects-template-media-overrides",
+      "title": "基本属性：实例覆盖与媒体替换",
+      "description": "发布媒体和文本控件，在嵌套图层改写实例值，用拉取和推送管理源链接。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "基本属性",
+        "媒体替换",
+        "预合成",
+        "实例覆盖"
+      ],
+      "sources": [
+        {
+          "title": "创建具有可替换媒体的动态图形模板。",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/motion-graphics/work-with-motion-graphics-templates/replace-media-motion-graphics-templates.html"
+        },
+        {
+          "title": "使用基本属性",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/motion-graphics/essential-properties/essential-properties.html"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/template-media-overrides/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/template-media-overrides/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/template-media-overrides/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/template-media-overrides/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/template-media-overrides/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/zh-CN/text-auto-background",
+      "slug": "text-auto-background",
+      "name": "after-effects-text-auto-background",
+      "title": "文本边界：用 sourceRectAtTime() 控制形状尺寸和内边距",
+      "description": "用文本局部边界计算矩形大小与中心，让形状随内容和对齐方式更新。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "自适应底板",
+        "sourceRectAtTime",
+        "表达式",
+        "文本边距"
+      ],
+      "sources": [
+        {
+          "title": "After Effects 中的表达式语言",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/work-with-expressions/expression-language-reference/expression-language-reference.html"
+        },
+        {
+          "title": "School of Motion • Anchor Point Expressions in After Effects",
+          "url": "https://schoolofmotion.com/blog/anchor-point-expressions-in-after-effects"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/text-auto-background/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/text-auto-background/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/text-auto-background/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/text-auto-background/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/text-auto-background/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "after-effects/zh-CN/time-remap-speed-ramp",
       "slug": "time-remap-speed-ramp",
       "name": "after-effects-time-remap-speed-ramp",
-      "title": "用时间重映射做连续的快慢速转场",
-      "description": "将素材帧对齐新的节拍，用值图表平滑变速点，再用像素运动补帧。",
+      "title": "时间重映射：速度曲线与帧混合插值",
+      "description": "建立源时间与合成时间的映射，用曲线控制变速，选择帧混合方式。",
       "app": "after-effects",
       "appName": "Adobe After Effects",
       "appVersion": "2025+",
@@ -20028,6 +24086,390 @@
       "assets": [
         "skills/video/after-effects/zh-CN/time-remap-speed-ramp/assets/mapping.svg",
         "skills/video/after-effects/zh-CN/time-remap-speed-ramp/assets/ramp.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "after-effects/zh-CN/tracked-mosaic",
+      "slug": "tracked-mosaic",
+      "name": "after-effects-tracked-mosaic",
+      "title": "蒙版跟踪：运动模型与局部效果",
+      "description": "选择跟踪方法，修正蒙版路径关键帧，将马赛克限制在跟踪区域内。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "跟踪蒙版",
+        "马赛克",
+        "蒙版路径",
+        "局部像素化"
+      ],
+      "sources": [
+        {
+          "title": "使用 After Effects 蒙版跟踪器",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/animate-in-after-effects/track-mask/rigid-mask-tracking.html"
+        },
+        {
+          "title": "After Effects 中的风格化效果",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/stylize-effects.html"
+        },
+        {
+          "title": "星美男 AE 公开课 • 46 马赛克跟踪",
+          "url": "https://www.lookae.com/xmn-ae/"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/tracked-mosaic/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/tracked-mosaic/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/tracked-mosaic/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/tracked-mosaic/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/tracked-mosaic/assets/diagram.svg",
+        "skills/video/after-effects/zh-CN/tracked-mosaic/assets/preview.png"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "after-effects/zh-CN/transparent-video-export",
+      "slug": "transparent-video-export",
+      "name": "after-effects-transparent-video-export",
+      "title": "透明视频导出：ProRes 4444 与 VP9 WebM",
+      "description": "同时渲染 RGB 与 Alpha，修正预乘解释错误，在 Shutter Encoder 转码时保留透明度。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "ProRes 4444",
+        "透明通道",
+        "直接 Alpha",
+        "WebM",
+        "VP9"
+      ],
+      "sources": [
+        {
+          "title": "在 After Effects CC 中进行渲染和导出的基础知识",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/render-and-export/basics-of-rendering-and-exporting/basics-rendering-exporting.html"
+        },
+        {
+          "title": "在 After Effects 中导入和解释素材项目",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/work-with-footage-items/import-and-interpret-footage-items/importing-interpreting-footage-items.html"
+        },
+        {
+          "title": "Shutter Encoder • VP9 and Enable alpha",
+          "url": "https://www.shutterencoder.com/documentation/"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/transparent-video-export/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/transparent-video-export/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/transparent-video-export/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/transparent-video-export/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/transparent-video-export/assets/diagram.svg",
+        "skills/video/after-effects/zh-CN/transparent-video-export/assets/preview.png"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "after-effects/zh-CN/type-3d-flip",
+      "slug": "type-3d-flip",
+      "name": "after-effects-type-3d-flip",
+      "title": "逐字符 3D 变换与选择器偏移",
+      "description": "设置字符支点、旋转和纵深，用范围偏移控制三维变换的作用位置。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "逐字 3D 化",
+        "范围选择器",
+        "偏移",
+        "翻转"
+      ],
+      "sources": [
+        {
+          "title": "在 After Effects 中制作文本动画",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/animating-text/text-animation-examples/examples-resources-text-animation.html"
+        },
+        {
+          "title": "在 After Effects 中制作文本动画",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/animating-text/text-animation/animating-text.html"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/type-3d-flip/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/type-3d-flip/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/type-3d-flip/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/type-3d-flip/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/type-3d-flip/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/zh-CN/type-path-loop",
+      "slug": "type-path-loop",
+      "name": "after-effects-type-path-loop",
+      "title": "路径文字：对齐、边距与方向",
+      "description": "用蒙版路径排列文字，调整字符朝向并用首字边距控制行进距离。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "路径文字",
+        "首字边距",
+        "环形排版",
+        "循环"
+      ],
+      "sources": [
+        {
+          "title": "在 After Effects 中制作文本动画",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/animating-text/text-animation/animating-text.html"
+        },
+        {
+          "title": "在 After Effects 中制作文本动画",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/animating-text/text-animation-examples/examples-resources-text-animation.html"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/type-path-loop/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/type-path-loop/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/type-path-loop/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/type-path-loop/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/type-path-loop/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/zh-CN/type-range-reveal",
+      "slug": "type-range-reveal",
+      "name": "after-effects-type-range-reveal",
+      "title": "范围选择器：逐字显隐与平滑度",
+      "description": "用选区边界控制文字显隐，通过平滑度切换逐字硬切与渐变。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "范围选择器",
+        "打字机",
+        "文字动画",
+        "逐字出现"
+      ],
+      "sources": [
+        {
+          "title": "在 After Effects 中制作文本动画",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/animating-text/text-animation/animating-text.html"
+        },
+        {
+          "title": "School of Motion • Tutorial: Animating Type with Text Animators in After Effects",
+          "url": "https://schoolofmotion.com/blog/text-animators-after-effects"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/type-range-reveal/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/type-range-reveal/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/type-range-reveal/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/type-range-reveal/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/type-range-reveal/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/zh-CN/type-wiggly-accent",
+      "slug": "type-wiggly-accent",
+      "name": "after-effects-type-wiggly-accent",
+      "title": "摆动选择器：作用范围、频率与关联",
+      "description": "用相交模式限定随机变化的字符范围，调节各字符运动的独立程度。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "摆动选择器",
+        "相交",
+        "文字抖动",
+        "关联"
+      ],
+      "sources": [
+        {
+          "title": "在 After Effects 中制作文本动画",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/animating-text/text-animation/animating-text.html"
+        },
+        {
+          "title": "School of Motion • Tutorial: Animating Type with Text Animators in After Effects",
+          "url": "https://schoolofmotion.com/blog/text-animators-after-effects"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/type-wiggly-accent/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/type-wiggly-accent/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/type-wiggly-accent/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/type-wiggly-accent/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/type-wiggly-accent/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/zh-CN/variable-mask-feather",
+      "slug": "variable-mask-feather",
+      "name": "after-effects-variable-mask-feather",
+      "title": "蒙版路径：关键帧变换与可变宽度羽化",
+      "description": "变换闭合蒙版并微调顶点，用羽化手柄分别控制各段边缘的过渡宽度。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "蒙版羽化工具",
+        "动态遮罩",
+        "蒙版路径",
+        "可变羽化"
+      ],
+      "sources": [
+        {
+          "title": "在 After Effects 中使用 Alpha 通道、蒙版和遮罩",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/work-with-transparency-and-compositing/work-with-alpha-channels-and-masks/alpha-channels-masks-mattes.html"
+        },
+        {
+          "title": "管理形状路径和蒙版并对其进行动画制作",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/animate-in-after-effects/animate-shape-paths-and-masks/animating-shape-paths-masks.html"
+        },
+        {
+          "title": "School of Motion • How to Use Masks in After Effects",
+          "url": "https://schoolofmotion.com/blog/how-to-use-masks-in-after-effects"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/variable-mask-feather/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/variable-mask-feather/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/variable-mask-feather/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/variable-mask-feather/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/variable-mask-feather/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/zh-CN/warp-stabilizer-framing",
+      "slug": "warp-stabilizer-framing",
+      "name": "after-effects-warp-stabilizer-framing",
+      "title": "变形稳定器 VFX：稳定方法与取景裁切",
+      "description": "比较平滑运动与无运动，控制局部变形、边缘裁切和自动缩放。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "变形稳定器 VFX",
+        "平滑运动",
+        "取景",
+        "防抖"
+      ],
+      "sources": [
+        {
+          "title": "After Effects 中的跟踪和稳定运动工作流程",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/animate-in-after-effects/track-motion/tracking-stabilizing-motion-cs5.html"
+        },
+        {
+          "title": "School of Motion • How to Stabilize Footage in After Effects",
+          "url": "https://schoolofmotion.com/blog/stabilize-footage-in-after-effects"
+        },
+        {
+          "title": "星美男 AE 公开课 • 51 变形稳定器",
+          "url": "https://www.lookae.com/xmn-ae/"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/warp-stabilizer-framing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/warp-stabilizer-framing/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/warp-stabilizer-framing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/warp-stabilizer-framing/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/warp-stabilizer-framing/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "after-effects/zh-CN/water-displacement-map",
+      "slug": "water-displacement-map",
+      "name": "after-effects-water-displacement-map",
+      "title": "置换图：通道取样与水平垂直位移",
+      "description": "预合成控制图层，把通道数值映射为各轴上的正负位移。",
+      "app": "after-effects",
+      "appName": "Adobe After Effects",
+      "appVersion": "2025+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "置换图",
+        "分形杂色",
+        "通道映射",
+        "明亮度"
+      ],
+      "sources": [
+        {
+          "title": "在 After Effects 中应用扭曲效果",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/distort-effects.html"
+        },
+        {
+          "title": "在 After Effect 中应用杂色和颗粒效果",
+          "url": "https://helpx.adobe.com/cn/after-effects/desktop/apply-effects-and-animation-presets/list-of-effects/noise-grain-effects.html"
+        },
+        {
+          "title": "星美男 AE 公开课 • 89 水面反射模拟",
+          "url": "https://www.lookae.com/xmn-ae/"
+        }
+      ],
+      "path": "skills/video/after-effects/zh-CN/water-displacement-map/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/after-effects/zh-CN/water-displacement-map/SKILL.md",
+      "webPath": "skills/video/after-effects/zh-CN/water-displacement-map/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/after-effects/zh-CN/water-displacement-map/",
+      "assets": [
+        "skills/video/after-effects/zh-CN/water-displacement-map/assets/diagram.svg",
+        "skills/video/after-effects/zh-CN/water-displacement-map/assets/preview.png"
       ],
       "imageCount": 2
     },
