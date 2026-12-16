@@ -1734,6 +1734,75 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 
 ## Office & Docs (`office`)
 
+### [Adobe Acrobat Pro](./skills/office/acrobat/en/INDEX.md)
+
+- **[Accessibility checks and manual review](./skills/office/acrobat/en/accessibility-check/SKILL.md)** — Run checks on chosen pages, interpret rule states and repair title and tagging failures.
+- **[Action Wizard steps, prompts and folder output](./skills/office/acrobat/en/action-wizard/SKILL.md)** — Chain OCR, watermarking, optimization, Preflight and Save across a set of files.
+- **[Full search across folders and PDF indexes](./skills/office/acrobat/en/advanced-search/SKILL.md)** — Scope advanced queries, export matches and distinguish embedded indexes from a catalog.
+- **[Figure alternate text and reading languages](./skills/office/acrobat/en/alt-text-language/SKILL.md)** — Supply meaningful figure descriptions and override document language for selected passages.
+- **[Continuous Bates numbering across files](./skills/office/acrobat/en/bates-numbering/SKILL.md)** — Assign fixed-width identifiers with a shared prefix, start number and suffix in file order.
+- **[Booklet imposition and poster tiling](./skills/office/acrobat/en/booklet-poster/SKILL.md)** — Pair pages for folding or divide oversized artwork across sheets with controlled overlap.
+- **[Bookmark hierarchy, destinations and inherited zoom](./skills/office/acrobat/en/bookmarks/SKILL.md)** — Generate bookmarks from tags and control the view and actions attached to each entry.
+- **[Certificate encryption and reusable security policies](./skills/office/acrobat/en/certificate-security/SKILL.md)** — Assign permissions per recipient and choose when a policy asks for recipients or passwords.
+- **[Dropdown labels, export values and list selection](./skills/office/acrobat/en/choice-fields/SKILL.md)** — Map visible items to stable codes and decide when a selection updates dependent fields.
+- **[Combine files, page ranges and PDF Portfolios](./skills/office/acrobat/en/combine-files/SKILL.md)** — Control page order, automatic bookmarks and whether each source remains a separate component.
+- **[Exchange comment data in FDF and XFDF](./skills/office/acrobat/en/comment-data/SKILL.md)** — Transfer all annotations or an explicit subset onto the same PDF revision.
+- **[Filter, sort and summarize comments](./skills/office/acrobat/en/comment-summary/SKILL.md)** — Separate thread visibility, review order and the printed comment summary.
+- **[Compare files and filter revision reports](./skills/office/acrobat/en/compare-files/SKILL.md)** — Match reflowing text, moved pages or scanned images and inspect linked differences side by side.
+- **[Convert Colors, rendering intents and black preservation](./skills/office/acrobat/en/convert-colors/SKILL.md)** — Target RGB objects for CMYK conversion while controlling black type, gray and output intent.
+- **[Custom commands and reusable tool settings](./skills/office/acrobat/en/custom-commands/SKILL.md)** — Package one configured command for the active PDF and manage variants independently.
+- **[Create or register a signing digital ID](./skills/office/acrobat/en/digital-ids/SKILL.md)** — Distinguish a PKCS#12 identity with a private key from a public certificate.
+- **[Distiller watched folders and conversion presets](./skills/office/acrobat/en/distiller-folders/SKILL.md)** — Associate PostScript input folders with independent PDF settings, queues and output locations.
+- **[Document properties and XMP templates](./skills/office/acrobat/en/document-metadata/SKILL.md)** — Choose between a custom name-value pair, appending a metadata template and replacing metadata.
+- **[Custom stamps and calculated date stamps](./skills/office/acrobat/en/dynamic-stamps/SKILL.md)** — Add a calculated text field to the generated stamp PDF so each placement records its own date.
+- **[Camera correction and scanned page filters](./skills/office/acrobat/en/enhance-scans/SKILL.md)** — Correct perspective, skew and paper tone without erasing light strokes before OCR.
+- **[Export every raster image or render full pages](./skills/office/acrobat/en/export-images/SKILL.md)** — Separate embedded pictures from full-page output and filter small image fragments.
+- **[Extract selected pages and split PDFs](./skills/office/acrobat/en/extract-split/SKILL.md)** — Choose between a selection, a file per page and automatic boundaries across a document.
+- **[Calculation modes, validation and field order](./skills/office/acrobat/en/field-calculations/SKILL.md)** — Choose built-in arithmetic, simplified notation or a calculation script and resolve dependencies.
+- **[Shared text fields, checkboxes and radio groups](./skills/office/acrobat/en/field-names/SKILL.md)** — Use field names and option values to define mirrored, independent or exclusive inputs.
+- **[Flattener Preview and rasterization boundaries](./skills/office/acrobat/en/flattener-preview/SKILL.md)** — Find objects affected by transparency and balance vector detail against raster complexity.
+- **[Barcode fields and encoded form values](./skills/office/acrobat/en/form-barcodes/SKILL.md)** — Specify the field set, payload format and error correction for a printed form barcode.
+- **[Reset, export and import form values](./skills/office/acrobat/en/form-data/SKILL.md)** — Exchange data without the page artwork and configure a selective reset button.
+- **[Flatten fields, annotations or printed appearances](./skills/office/acrobat/en/form-flattening/SKILL.md)** — Compare Optimizer, a Preflight fixup and print output before making a static copy.
+- **[Distribute forms, track replies and merge CSV data](./skills/office/acrobat/en/form-responses/SKILL.md)** — Follow distributed forms in Tracker and consolidate individual responses into a spreadsheet.
+- **[Headers, footers and printed page numbers](./skills/office/acrobat/en/headers-footers/SKILL.md)** — Position six running text fields, insert dates and number only the intended range.
+- **[Image geometry and external editing](./skills/office/acrobat/en/image-editing/SKILL.md)** — Distinguish page placement, source replacement and an external editor round trip.
+- **[Ink Manager aliases and process separations](./skills/office/acrobat/en/ink-manager/SKILL.md)** — Consolidate duplicate spot plates or simulate process conversion without confusing mappings with saved edits.
+- **[Insert pages or replace page content](./skills/office/acrobat/en/insert-replace/SKILL.md)** — Add new pages or keep existing bookmark and link targets while swapping text and images.
+- **[JavaScript console, document scripts and event actions](./skills/office/acrobat/en/javascript-actions/SKILL.md)** — Inspect an open PDF, define shared functions and bind scripts to document or field events.
+- **[PDF layer visibility, print states and flattening](./skills/office/acrobat/en/layer-states/SKILL.md)** — Separate temporary eye toggles from saved display rules and permanent layer consolidation.
+- **[Mark redactions by region, word or pattern](./skills/office/acrobat/en/mark-redactions/SKILL.md)** — Separate editable marks from permanent removal and recognize the limits of pattern searches.
+- **[Measurement scale, distance, perimeter and area](./skills/office/acrobat/en/measure-scale/SKILL.md)** — Calibrate a drawing from a known span and snap measurement vertices to page geometry.
+- **[Link rectangles and named destinations](./skills/office/acrobat/en/named-destinations/SKILL.md)** — Bind a clickable area or an external URL to a stable named view in another PDF.
+- **[OCR output modes and batch recognition](./skills/office/acrobat/en/ocr-output/SKILL.md)** — Choose a searchable scan, preserve original pixels or rebuild editable text and images.
+- **[Correct recognized text and OCR suspects](./skills/office/acrobat/en/ocr-suspects/SKILL.md)** — Repair a hidden OCR word by matching the recognition result to its scanned image.
+- **[Word layout, Excel worksheets and PowerPoint export](./skills/office/acrobat/en/office-export/SKILL.md)** — Control paragraph reconstruction, worksheet boundaries, numeric separators and slide conversion.
+- **[Font unembedding, discarded data and cleanup](./skills/office/acrobat/en/optimizer-cleanup/SKILL.md)** — Reduce structural overhead while retaining necessary fonts, tags and external link targets.
+- **[Audit space usage and downsample images](./skills/office/acrobat/en/optimizer-images/SKILL.md)** — Locate dominant PDF objects and choose resolution thresholds and compression by image type.
+- **[Output Preview, separations and ink limits](./skills/office/acrobat/en/output-preview/SKILL.md)** — Simulate stock and overprint, isolate plates and identify objects over the total ink limit.
+- **[Crop pages and set production page boxes](./skills/office/acrobat/en/page-boxes/SKILL.md)** — Separate visible bounds from sheet size, finished trim, bleed and meaningful artwork.
+- **[Logical page labels and section restarts](./skills/office/acrobat/en/page-labels/SKILL.md)** — Map thumbnail positions to Roman numerals, Arabic numbers and chapter prefixes.
+- **[Thumbnail moves, copies and permanent rotation](./skills/office/acrobat/en/page-thumbnails/SKILL.md)** — Choose the insertion point across documents and rotate only the intended page subset.
+- **[Open passwords, permissions and AES compatibility](./skills/office/acrobat/en/password-security/SKILL.md)** — Control who can read a PDF and which changes, copying and printing readers can perform.
+- **[Preflight droplets and success or error folders](./skills/office/acrobat/en/preflight-droplets/SKILL.md)** — Bind a profile to a droplet and route files and reports according to inspection results.
+- **[Single fixups for fonts, page scale and annotations](./skills/office/acrobat/en/preflight-fixups/SKILL.md)** — Scope a one-off Preflight change and distinguish font embedding, outlining, scaling and flattening.
+- **[Custom Preflight profiles and reports](./skills/office/acrobat/en/preflight-profiles/SKILL.md)** — Group production checks, associate fixups and distribute the rules separately from inspection results.
+- **[Preflight verification for PDF/X and PDF/A](./skills/office/acrobat/en/preflight-standards/SKILL.md)** — Select an exact conformance profile, inspect failures and distinguish analysis from conversion.
+- **[Detect, align and preview form fields](./skills/office/acrobat/en/prepare-form/SKILL.md)** — Turn static artwork into an interactive form and correct field detection and placement.
+- **[Reading Order regions and artifacts](./skills/office/acrobat/en/reading-order/SKILL.md)** — Separate columns, reorder page regions and keep decorative elements out of the reading sequence.
+- **[Redaction properties, overlay text and code sets](./skills/office/acrobat/en/redaction-codes/SKILL.md)** — Configure final fill separately from pending marks and assign consistent removal reasons.
+- **[Request e-signatures and route assigned fields](./skills/office/acrobat/en/request-signatures/SKILL.md)** — Order recipients, assign required fields and track a cloud agreement through completion.
+- **[Sanitize documents and remove hidden information](./skills/office/acrobat/en/sanitize/SKILL.md)** — Remove hidden layers, metadata, attachments and remnants of cropped or deleted content.
+- **[Save As Other for optimization, PDF/A and PDF/X](./skills/office/acrobat/en/save-as-other/SKILL.md)** — Choose a delivery format by compatibility, file-size controls or required conformance.
+- **[Shared review links, activity and access](./skills/office/acrobat/en/shared-reviews/SKILL.md)** — Keep reviewers on one cloud copy and distinguish a participant leaving from an owner ending access.
+- **[Fill & Sign, digital approval and certification](./skills/office/acrobat/en/sign-certify/SKILL.md)** — Choose an electronic mark, a certificate signature or first-signature controls on later changes.
+- **[Trusted timestamps and signature validation](./skills/office/acrobat/en/signature-validation/SKILL.md)** — Check signing time, certificate trust, document integrity and changes since signing separately.
+- **[Field tab order and page structure](./skills/office/acrobat/en/tab-order/SKILL.md)** — Switch between row, column, tag order and explicit keyboard navigation.
+- **[Table tags, header scope and spanning cells](./skills/office/acrobat/en/table-tags/SKILL.md)** — Repair row and cell structure so data values remain associated with their headers.
+- **[Repair the accessibility tags tree](./skills/office/acrobat/en/tags-tree/SKILL.md)** — Find the tag for selected text and adjust heading levels, parentage and content references.
+- **[Text block reflow and font fallback](./skills/office/acrobat/en/text-reflow/SKILL.md)** — Rewrap existing text, distinguish embedded fonts from installed faces and set editing defaults.
+- **[Watermark and background placement](./skills/office/acrobat/en/watermarks-backgrounds/SKILL.md)** — Set page-relative scale, stacking, opacity and separate screen and print visibility.
+
 ### [Microsoft Excel](./skills/office/excel/en/INDEX.md)
 
 - **[Advanced Filter criteria ranges and unique record extraction](./skills/office/excel/en/advanced-filter-extract/SKILL.md)** — Repeat a field header for range tests, combine criteria by row and copy distinct results.

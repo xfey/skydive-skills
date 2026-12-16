@@ -1734,6 +1734,75 @@
 
 ## 办公与演示 (`office`)
 
+### [Adobe Acrobat Pro](./skills/office/acrobat/zh-CN/INDEX.md)
+
+- **[辅助工具检查与手动复核](./skills/office/acrobat/zh-CN/accessibility-check/SKILL.md)** — 按页运行检查，区分规则状态并修复标题与标签问题。
+- **[动作向导的步骤、提示与文件夹输出](./skills/office/acrobat/zh-CN/action-wizard/SKILL.md)** — 为一组文件串联 OCR、水印、优化、印前检查与保存操作。
+- **[跨文件夹全文搜索与 PDF 索引](./skills/office/acrobat/zh-CN/advanced-search/SKILL.md)** — 限定高级搜索范围、导出命中项，区分内嵌索引和跨文档编录。
+- **[插图替代文本与阅读语言](./skills/office/acrobat/zh-CN/alt-text-language/SKILL.md)** — 为插图提供有意义的说明，为个别段落覆盖文档阅读语言。
+- **[跨文件连续编排贝茨编号](./skills/office/acrobat/zh-CN/bates-numbering/SKILL.md)** — 按文件顺序，用统一位数、起始编号和前后缀生成页面标识。
+- **[小册子拼版与海报拼贴](./skills/office/acrobat/zh-CN/booklet-poster/SKILL.md)** — 将页面配对折页装订，或按指定重叠量把大页面分印到多张纸上。
+- **[书签层次、目标与承前缩放](./skills/office/acrobat/zh-CN/bookmarks/SKILL.md)** — 从标签生成书签，控制每个条目跳转的视图及附加操作。
+- **[证书加密与可复用安全策略](./skills/office/acrobat/zh-CN/certificate-security/SKILL.md)** — 按收件人分配权限，控制应用策略时是否询问收件人或密码。
+- **[下拉列表标签、导出值与列表框多选](./skills/office/acrobat/zh-CN/choice-fields/SKILL.md)** — 将可见项目关联到固定代码，并设置选项变更何时触发关联字段更新。
+- **[合并文件、页面范围与 PDF Portfolio](./skills/office/acrobat/zh-CN/combine-files/SKILL.md)** — 调整文件和页面顺序，自动生成书签，按需保留独立组件。
+- **[用 FDF 和 XFDF 交换注释](./skills/office/acrobat/zh-CN/comment-data/SKILL.md)** — 将全部批注或所选子集迁移到同一版本的 PDF。
+- **[筛选、排序与汇总注释](./skills/office/acrobat/zh-CN/comment-summary/SKILL.md)** — 分别控制讨论串显隐、审阅顺序和打印小结。
+- **[比较文件与筛选修订报告](./skills/office/acrobat/zh-CN/compare-files/SKILL.md)** — 按连续文本、移动页面或扫描图像匹配，在并排视图中定位差异。
+- **[转换颜色、渲染方法与保留黑色](./skills/office/acrobat/zh-CN/convert-colors/SKILL.md)** — 定向转换 RGB 对象到 CMYK，控制黑字、灰度及输出方法。
+- **[自定义命令与可复用工具设置](./skills/office/acrobat/zh-CN/custom-commands/SKILL.md)** — 为当前 PDF 保存单项命令设置，分别维护不同参数版本。
+- **[创建或注册签名用数字身份证](./skills/office/acrobat/zh-CN/digital-ids/SKILL.md)** — 区分含私钥的 PKCS#12 身份文件与公开证书，配置签名身份。
+- **[Distiller 监视文件夹与转换预设](./skills/office/acrobat/zh-CN/distiller-folders/SKILL.md)** — 为 PostScript 输入目录关联独立的 PDF 设置，控制转换队列和输出位置。
+- **[文档属性与 XMP 模板](./skills/office/acrobat/zh-CN/document-metadata/SKILL.md)** — 区分自定义名称和值、追加元数据模板以及替换现有元数据。
+- **[自定义图章与动态日期图章](./skills/office/acrobat/zh-CN/dynamic-stamps/SKILL.md)** — 在生成的图章 PDF 中加入计算字段，让每次盖章记录当天日期。
+- **[相机图像校正与扫描页筛选](./skills/office/acrobat/zh-CN/enhance-scans/SKILL.md)** — 识别前校正透视、歪斜和纸色，保留浅色细笔画。
+- **[导出所有位图与整页渲染](./skills/office/acrobat/zh-CN/export-images/SKILL.md)** — 分别提取内嵌图像或渲染整页，并筛掉过小的图像碎片。
+- **[提取指定页面与拆分 PDF](./skills/office/acrobat/zh-CN/extract-split/SKILL.md)** — 按选区生成单份或逐页文件，也可按规则拆分整份文档。
+- **[计算模式、验证与字段计算顺序](./skills/office/acrobat/zh-CN/field-calculations/SKILL.md)** — 选用内置运算、简化表示法或计算脚本，按依赖关系排列字段。
+- **[文本字段共享、复选框与单选按钮组](./skills/office/acrobat/zh-CN/field-names/SKILL.md)** — 用字段名称和选项值控制联动、独立选择或互斥输入。
+- **[拼合器预览与光栅化范围](./skills/office/acrobat/zh-CN/flattener-preview/SKILL.md)** — 定位受透明度影响的对象，在矢量细节和光栅复杂度之间取舍。
+- **[条形码字段与表单值编码](./skills/office/acrobat/zh-CN/form-barcodes/SKILL.md)** — 指定印刷表单条形码包含的字段、数据格式和纠错级别。
+- **[重置、导出与导入表单数据](./skills/office/acrobat/zh-CN/form-data/SKILL.md)** — 独立交换表单值，并配置只重置指定字段的按钮。
+- **[拼合表单域、批注与打印外观](./skills/office/acrobat/zh-CN/form-flattening/SKILL.md)** — 按保留范围选 PDF 优化器、印前检查修正或打印输出，生成静态副本。
+- **[分发表单、跟踪响应与合并 CSV 数据](./skills/office/acrobat/zh-CN/form-responses/SKILL.md)** — 跟踪已分发的表单，把分散的响应汇总为电子表格。
+- **[页眉、页脚与印刷页码](./skills/office/acrobat/zh-CN/headers-footers/SKILL.md)** — 在六个位置排放重复文字和日期，按指定范围印上页码。
+- **[图像边界与外部编辑](./skills/office/acrobat/zh-CN/image-editing/SKILL.md)** — 区分页面摆放、替换图像与外部编辑后回写。
+- **[油墨管理器中的别名与印刷色分色](./skills/office/acrobat/zh-CN/ink-manager/SKILL.md)** — 合并重复专色版或模拟转印刷色，分清输出映射和已保存的颜色修改。
+- **[插入页面与替换页面内容](./skills/office/acrobat/zh-CN/insert-replace/SKILL.md)** — 在增加页面和保留原书签、链接的内容替换之间选择。
+- **[JavaScript 控制台、文档级脚本与事件动作](./skills/office/acrobat/zh-CN/javascript-actions/SKILL.md)** — 检查打开的 PDF，定义共享函数，将脚本绑定到文档或字段事件。
+- **[PDF 图层的可见性、打印状态与拼合](./skills/office/acrobat/zh-CN/layer-states/SKILL.md)** — 区分临时显隐、保存的显示规则以及永久合并图层。
+- **[按区域、词语或模式标记密文](./skills/office/acrobat/zh-CN/mark-redactions/SKILL.md)** — 区分可撤销标记与永久移除，明确模式搜索的适用范围。
+- **[测量比例、距离、周长与面积](./skills/office/acrobat/zh-CN/measure-scale/SKILL.md)** — 用已知长度校准图纸比例，把测量顶点对齐页面路径。
+- **[链接矩形与命名目标](./skills/office/acrobat/zh-CN/named-destinations/SKILL.md)** — 把可点击区域或外部网址指向另一份 PDF 中的命名视图。
+- **[OCR 输出模式与批量识别](./skills/office/acrobat/zh-CN/ocr-output/SKILL.md)** — 按检索、保留扫描原貌或重建可编辑内容选择 OCR 输出。
+- **[更正识别的文本与疑似错误](./skills/office/acrobat/zh-CN/ocr-suspects/SKILL.md)** — 逐一对照扫描字样与识别结果，修复隐藏文本中的错词。
+- **[导出 Word 版式、Excel 工作表与 PowerPoint 幻灯片](./skills/office/acrobat/zh-CN/office-export/SKILL.md)** — 控制段落重建、工作表划分、数值分隔符和幻灯片转换。
+- **[字体取消嵌入、丢弃数据与清理](./skills/office/acrobat/zh-CN/optimizer-cleanup/SKILL.md)** — 缩减结构开销，同时保留必要的字体、标签与外部链接目标。
+- **[统计空间使用情况与图像缩减采样](./skills/office/acrobat/zh-CN/optimizer-images/SKILL.md)** — 定位占空间最多的对象，按图像类型选择分辨率阈值及压缩方式。
+- **[输出预览、分色与油墨上限](./skills/office/acrobat/zh-CN/output-preview/SKILL.md)** — 模拟纸张与叠印，单独查看印版，定位超过总墨量上限的对象。
+- **[裁切页面与设置印刷页面框](./skills/office/acrobat/zh-CN/page-boxes/SKILL.md)** — 区分可见范围、纸张尺寸、成品线、出血和作品边界。
+- **[页面标签与分节重新编号](./skills/office/acrobat/zh-CN/page-labels/SKILL.md)** — 将缩略图位置映射为罗马数字、阿拉伯数字及章节前缀。
+- **[移动、复制缩略图与永久旋转页面](./skills/office/acrobat/zh-CN/page-thumbnails/SKILL.md)** — 跨文档指定插入位置，并只旋转指定的页面子集。
+- **[文档打开密码、权限与 AES 兼容性](./skills/office/acrobat/zh-CN/password-security/SKILL.md)** — 限制文档打开权限，并细分更改、复制和打印操作。
+- **[印前检查快捷批处理与结果分流](./skills/office/acrobat/zh-CN/preflight-droplets/SKILL.md)** — 把配置文件绑定到快捷批处理，按检查结果分流文件和报告。
+- **[字体、页面缩放与批注的单个修正](./skills/office/acrobat/zh-CN/preflight-fixups/SKILL.md)** — 限定单项修正范围，分清嵌入字体、转轮廓、缩放与拼合的后果。
+- **[自定义印前检查配置文件与报告](./skills/office/acrobat/zh-CN/preflight-profiles/SKILL.md)** — 组合生产检查规则与修正，分别传递规则和检查结果。
+- **[使用印前检查验证 PDF/X 与 PDF/A](./skills/office/acrobat/zh-CN/preflight-standards/SKILL.md)** — 指定符合性级别，定位失败对象，区分分析与转换。
+- **[自动检测、对齐和预览表单字段](./skills/office/acrobat/zh-CN/prepare-form/SKILL.md)** — 把静态页面转为交互表单，修正误识别的字段类型和位置。
+- **[阅读顺序区域与伪像](./skills/office/acrobat/zh-CN/reading-order/SKILL.md)** — 拆分混合栏，重排页面区域，将装饰元素排除在朗读次序之外。
+- **[密文属性、叠加文本与代码集](./skills/office/acrobat/zh-CN/redaction-codes/SKILL.md)** — 分别设置最终填充和待应用标记外观，用代码统一标注移除理由。
+- **[请求电子签名与分配签署字段](./skills/office/acrobat/zh-CN/request-signatures/SKILL.md)** — 安排收件人次序，分配必填字段并跟踪云端协议的完成情况。
+- **[清理文档与移除隐藏信息](./skills/office/acrobat/zh-CN/sanitize/SKILL.md)** — 移除隐藏图层、元数据、附件和裁剪或删除后残留的内容。
+- **[另存为优化、归档或印刷就绪 PDF](./skills/office/acrobat/zh-CN/save-as-other/SKILL.md)** — 根据兼容性、体积控制或符合性要求选择交付格式。
+- **[共享审阅链接、活动与访问权限](./skills/office/acrobat/zh-CN/shared-reviews/SKILL.md)** — 让审阅人使用同一云端副本，区分参与者退出与发起人停止共享。
+- **[填写并签名、数字签名与认证](./skills/office/acrobat/zh-CN/sign-certify/SKILL.md)** — 区分电子签名外观、证书签名和限制后续改动的首次认证。
+- **[可信时间戳与签名验证](./skills/office/acrobat/zh-CN/signature-validation/SKILL.md)** — 分别检查签名时间、证书信任、文档完整性与签名后的更改。
+- **[字段跳位顺序与页面结构](./skills/office/acrobat/zh-CN/tab-order/SKILL.md)** — 在按行、按列、按标签和手动指定的键盘导览之间切换。
+- **[表格标签、表头范围与跨行跨列](./skills/office/acrobat/zh-CN/table-tags/SKILL.md)** — 修复行和单元格结构，让数据与相应表头保持关联。
+- **[修复辅助工具标签树](./skills/office/acrobat/zh-CN/tags-tree/SKILL.md)** — 定位所选文字的标签，修改标题级别、父子关系与内容引用。
+- **[文本框重排与替补字体](./skills/office/acrobat/zh-CN/text-reflow/SKILL.md)** — 调整框内换行，分辨嵌入字体与已安装字体，设置编辑默认值。
+- **[水印与背景的位置和显示条件](./skills/office/acrobat/zh-CN/watermarks-backgrounds/SKILL.md)** — 设置相对页面的缩放、叠放、不透明度及屏幕与打印可见性。
+
 ### [Microsoft Excel](./skills/office/excel/zh-CN/INDEX.md)
 
 - **[高级筛选：与或条件区域及不重复记录提取](./skills/office/excel/zh-CN/advanced-filter-extract/SKILL.md)** — 用重复表头限定区间，按行组合与或条件，将不重复结果复制到其他区域。

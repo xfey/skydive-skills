@@ -1,0 +1,168 @@
+{
+  "id": "acrobat",
+  "name": "Adobe Acrobat Pro",
+  "shortName": "Acrobat",
+  "category": "office",
+  "aliases": [
+    "Adobe Acrobat",
+    "Acrobat Pro DC",
+    "Acrobat DC",
+    "PDF",
+    "Acrobat Pro",
+    "Adobe PDF",
+    "PDF 编辑器",
+    "AcroForms",
+    "PDF/X",
+    "PDF/A"
+  ],
+  "description": {
+    "en": "Assemble and edit PDFs, review revisions, prepare forms, protect content and check accessible and press-ready output.",
+    "zh-CN": "组装和编辑 PDF，审阅修订、制作表单、保护内容，并检查无障碍结构及印刷输出。"
+  },
+  "website": "https://www.adobe.com/acrobat/acrobat-pro.html",
+  "os": [
+    "macos",
+    "windows"
+  ],
+  "brandColor": "#EC1C24",
+  "sections": [
+    {
+      "id": "pages",
+      "title": {
+        "en": "Assembly",
+        "zh-CN": "组页"
+      },
+      "skills": [
+        "combine-files",
+        "insert-replace",
+        "page-thumbnails",
+        "extract-split",
+        "page-labels",
+        "page-boxes",
+        "headers-footers",
+        "bates-numbering",
+        "watermarks-backgrounds"
+      ]
+    },
+    {
+      "id": "edit",
+      "title": {
+        "en": "Editing",
+        "zh-CN": "编辑"
+      },
+      "skills": [
+        "text-reflow",
+        "image-editing",
+        "enhance-scans",
+        "ocr-output",
+        "ocr-suspects",
+        "compare-files",
+        "office-export",
+        "export-images",
+        "layer-states",
+        "document-metadata"
+      ]
+    },
+    {
+      "id": "review",
+      "title": {
+        "en": "Review",
+        "zh-CN": "审阅"
+      },
+      "skills": [
+        "bookmarks",
+        "named-destinations",
+        "comment-summary",
+        "shared-reviews",
+        "comment-data",
+        "dynamic-stamps",
+        "measure-scale",
+        "advanced-search"
+      ]
+    },
+    {
+      "id": "forms",
+      "title": {
+        "en": "Forms",
+        "zh-CN": "表单"
+      },
+      "skills": [
+        "prepare-form",
+        "field-names",
+        "choice-fields",
+        "tab-order",
+        "field-calculations",
+        "form-data",
+        "form-barcodes",
+        "form-responses",
+        "form-flattening"
+      ]
+    },
+    {
+      "id": "protect",
+      "title": {
+        "en": "Protection",
+        "zh-CN": "保护"
+      },
+      "skills": [
+        "mark-redactions",
+        "redaction-codes",
+        "sanitize",
+        "password-security",
+        "certificate-security",
+        "digital-ids",
+        "sign-certify",
+        "request-signatures",
+        "signature-validation"
+      ]
+    },
+    {
+      "id": "print",
+      "title": {
+        "en": "Prepress",
+        "zh-CN": "印前"
+      },
+      "skills": [
+        "output-preview",
+        "convert-colors",
+        "ink-manager",
+        "flattener-preview",
+        "preflight-standards",
+        "preflight-fixups",
+        "preflight-profiles",
+        "booklet-poster"
+      ]
+    },
+    {
+      "id": "accessibility",
+      "title": {
+        "en": "Accessibility",
+        "zh-CN": "无障碍"
+      },
+      "skills": [
+        "accessibility-check",
+        "tags-tree",
+        "reading-order",
+        "alt-text-language",
+        "table-tags"
+      ]
+    },
+    {
+      "id": "automation",
+      "title": {
+        "en": "Automation",
+        "zh-CN": "自动化"
+      },
+      "skills": [
+        "save-as-other",
+        "optimizer-images",
+        "optimizer-cleanup",
+        "action-wizard",
+        "custom-commands",
+        "preflight-droplets",
+        "javascript-actions",
+        "distiller-folders"
+      ]
+    }
+  ]
+}
