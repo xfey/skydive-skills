@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 380" width="960" height="380" lang="zh-CN" role="img" aria-labelledby="t d">
+<title id="t">音量包络与切断组</title><desc id="d">音量 → 保持 → 释放 · 自切断 → 重新触发 · 切断 1 → 被切断 1 → 单向截断</desc>
+<rect x="0" y="0" width="960" height="380" rx="23" fill="#151e29" />
+<g font-family="Inter, DejaVu Sans, Noto Sans CJK SC, sans-serif">
+<rect x="32" y="35" width="6" height="16" rx="3" fill="#ffae56" /><rect x="42" y="26" width="6" height="34" rx="3" fill="#61dfcb" /><rect x="52" y="31" width="6" height="24" rx="3" fill="#9abaff" /><rect x="62" y="36.5" width="6" height="13" rx="3" fill="#ffae56" /><text x="88" y="53" font-size="28" font-weight="700" fill="#f5f8fc">音量包络与切断组</text>
+<g transform="translate(0 84)">
+<rect x="18" y="0" width="924" height="86" rx="12" fill="#213041" /><rect x="25" y="18" width="4" height="50" rx="2" fill="#ffae56" /><text x="48" y="51" font-size="22" font-weight="600" fill="#ffae56">音量</text><rect x="285" y="7" width="356" height="72" rx="9" fill="#121d2a" />
+<g transform="translate(303 11)"><path d="M0 1V63 M40 1V63 M80 1V63 M120 1V63 M160 1V63 M200 1V63 M240 1V63 M280 1V63 M320 1V63 M0 32H320" stroke="#304051" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" /><path d="M0 60 L28 6 H95 L160 32 H230 Q255 60 320 60" stroke="#ffae56" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" /><circle cx="0" cy="60" r="4" fill="#ffae56"/><circle cx="320" cy="60" r="4" fill="#ffae56"/></g>
+<text x="664" y="51" font-size="21" font-weight="500" fill="#e5edf4">保持 → 释放</text>
+</g>
+<g transform="translate(0 180)">
+<rect x="18" y="0" width="924" height="86" rx="12" fill="#213041" /><rect x="25" y="18" width="4" height="50" rx="2" fill="#61dfcb" /><text x="48" y="51" font-size="22" font-weight="600" fill="#61dfcb">自切断</text><rect x="285" y="7" width="356" height="72" rx="9" fill="#121d2a" />
+<g transform="translate(303 11)"><path d="M0 1V63 M40 1V63 M80 1V63 M120 1V63 M160 1V63 M200 1V63 M240 1V63 M280 1V63 M320 1V63 M0 32H320" stroke="#304051" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" /><path d="M0 6 L104 42 V6 L214 42 V6 L320 42" stroke="#61dfcb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" /><circle cx="0" cy="6" r="4" fill="#61dfcb"/><circle cx="320" cy="42" r="4" fill="#61dfcb"/></g>
+<text x="664" y="51" font-size="21" font-weight="500" fill="#e5edf4">重新触发</text>
+</g>
+<g transform="translate(0 276)">
+<rect x="18" y="0" width="924" height="86" rx="12" fill="#213041" /><rect x="25" y="18" width="4" height="50" rx="2" fill="#9abaff" /><text x="48" y="51" font-size="22" font-weight="600" fill="#9abaff">切断 1 → 被切断 1</text><rect x="285" y="7" width="356" height="72" rx="9" fill="#121d2a" />
+<g transform="translate(303 11)"><path d="M0 1V63 M40 1V63 M80 1V63 M120 1V63 M160 1V63 M200 1V63 M240 1V63 M280 1V63 M320 1V63 M0 32H320" stroke="#304051" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" /><path d="M0 6 Q80 18 146 32 L158 60 H320" stroke="#9abaff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" /><circle cx="0" cy="6" r="4" fill="#9abaff"/><circle cx="320" cy="60" r="4" fill="#9abaff"/></g>
+<text x="664" y="51" font-size="21" font-weight="500" fill="#e5edf4">单向截断</text>
+</g>
+</g>
+</svg>

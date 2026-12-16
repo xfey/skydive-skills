@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 380" width="960" height="380" lang="en" role="img" aria-labelledby="t d">
+<title id="t">NewTone pitch, timing and MIDI transfer</title><desc id="d">Detection → Pitch drift · Center → Corrected pitch · MIDI → Discrete notes</desc>
+<rect x="0" y="0" width="960" height="380" rx="23" fill="#151e29" />
+<g font-family="Inter, DejaVu Sans, Noto Sans CJK SC, sans-serif">
+<rect x="32" y="35" width="6" height="16" rx="3" fill="#ffae56" /><rect x="42" y="26" width="6" height="34" rx="3" fill="#61dfcb" /><rect x="52" y="31" width="6" height="24" rx="3" fill="#9abaff" /><rect x="62" y="36.5" width="6" height="13" rx="3" fill="#ffae56" /><text x="88" y="53" font-size="28" font-weight="700" fill="#f5f8fc">NewTone pitch, timing and MIDI transfer</text>
+<g transform="translate(0 84)">
+<rect x="18" y="0" width="924" height="86" rx="12" fill="#213041" /><rect x="25" y="18" width="4" height="50" rx="2" fill="#ffae56" /><text x="48" y="51" font-size="22" font-weight="600" fill="#ffae56">Detection</text><rect x="285" y="7" width="356" height="72" rx="9" fill="#121d2a" />
+<g transform="translate(303 11)"><path d="M0 1V63 M40 1V63 M80 1V63 M120 1V63 M160 1V63 M200 1V63 M240 1V63 M280 1V63 M320 1V63 M0 32H320" stroke="#304051" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" /><path d="M0 50 Q35 28 80 44 T145 39 Q152 3 198 12 T263 16 T320 9" stroke="#ffae56" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" /><circle cx="0" cy="50" r="4" fill="#ffae56"/><circle cx="320" cy="9" r="4" fill="#ffae56"/></g>
+<text x="664" y="51" font-size="21" font-weight="500" fill="#e5edf4">Pitch drift</text>
+</g>
+<g transform="translate(0 180)">
+<rect x="18" y="0" width="924" height="86" rx="12" fill="#213041" /><rect x="25" y="18" width="4" height="50" rx="2" fill="#61dfcb" /><text x="48" y="51" font-size="22" font-weight="600" fill="#61dfcb">Center</text><rect x="285" y="7" width="356" height="72" rx="9" fill="#121d2a" />
+<g transform="translate(303 11)"><path d="M0 1V63 M40 1V63 M80 1V63 M120 1V63 M160 1V63 M200 1V63 M240 1V63 M280 1V63 M320 1V63 M0 32H320" stroke="#304051" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" /><path d="M0 48 Q35 40 80 48 T145 48 Q152 14 198 14 T263 14 T320 14" stroke="#61dfcb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none" /><circle cx="0" cy="48" r="4" fill="#61dfcb"/><circle cx="320" cy="14" r="4" fill="#61dfcb"/></g>
+<text x="664" y="51" font-size="21" font-weight="500" fill="#e5edf4">Corrected pitch</text>
+</g>
+<g transform="translate(0 276)">
+<rect x="18" y="0" width="924" height="86" rx="12" fill="#213041" /><rect x="25" y="18" width="4" height="50" rx="2" fill="#9abaff" /><text x="48" y="51" font-size="22" font-weight="600" fill="#9abaff">MIDI</text><rect x="285" y="7" width="356" height="72" rx="9" fill="#121d2a" />
+<g transform="translate(303 11)"><path d="M0 1V63 M40 1V63 M80 1V63 M120 1V63 M160 1V63 M200 1V63 M240 1V63 M280 1V63 M320 1V63 M0 32H320" stroke="#304051" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" /><rect x="1" y="42" width="137" height="9" rx="3" fill="#9abaff" /><rect x="161" y="6" width="157" height="9" rx="3" fill="#9abaff" /></g>
+<text x="664" y="51" font-size="21" font-weight="500" fill="#e5edf4">Discrete notes</text>
+</g>
+</g>
+</svg>

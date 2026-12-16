@@ -1755,6 +1755,72 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 - **[Video reference tracks and frame-accurate spotting](./skills/audio/audition/en/video-sync/SKILL.md)** — Align audio to picture using a matching SMPTE ruler, frame snapping and video timecode overlays.
 - **[Zero crossings and snap targets](./skills/audio/audition/en/zero-crossings/SKILL.md)** — Place sample edits near zero amplitude and switch between marker, ruler and frame grids.
 
+### [FL Studio](./skills/audio/fl-studio/en/INDEX.md)
+
+- **[Channel Arpeggiator and Echo Delay](./skills/audio/fl-studio/en/arpeggio-echo/SKILL.md)** — Transform held notes into timed arpeggios or pitch-shifted note repeats before synthesis.
+- **[Arrangement clones and time markers](./skills/audio/fl-studio/en/arrangement-markers/SKILL.md)** — Compare alternate layouts, jump over regions and limit a meter change to a selection.
+- **[Articulate, Quick legato and Glue](./skills/audio/fl-studio/en/articulation/SKILL.md)** — Close gaps, vary note gates and join repeated pitches without retriggering.
+- **[Audio buffers and Smart Disable](./skills/audio/fl-studio/en/audio-performance/SKILL.md)** — Trade monitoring delay for processing time and exempt plugins that need uninterrupted playback.
+- **[Create Automation Clips and set bounds](./skills/audio/fl-studio/en/automation-clips/SKILL.md)** — Expose native or VST parameters and scale the clip’s output with Min and Max.
+- **[Automation points, tension and LFO mode](./skills/audio/fl-studio/en/automation-shapes/SKILL.md)** — Shape transitions, draw stepped modulation and multiply a curve by an oscillator.
+- **[Mixer sends, sidechains and submixes](./skills/audio/fl-studio/en/bus-routing/SKILL.md)** — Retain a parallel send, replace a direct Master path or feed a detector only.
+- **[Channel selection and Mixer assignment](./skills/audio/fl-studio/en/channel-routing/SKILL.md)** — Send selected generators to free inserts, one destination or consecutive Mixer tracks.
+- **[Quick Chop and Chopper scores](./skills/audio/fl-studio/en/chopper/SKILL.md)** — Subdivide held notes evenly or transfer a saved rhythm and its accents.
+- **[Stamp and Generate chord progression](./skills/audio/fl-studio/en/chords/SKILL.md)** — Place fixed intervals or generate and lock voiced chords around existing notes.
+- **[Clip gain, fades and crossfades](./skills/audio/fl-studio/en/clip-fades/SKILL.md)** — Set instance gain in dB, curve a fade and link overlapping fade handles.
+- **[Consolidate selections or freeze tracks](./skills/audio/fl-studio/en/consolidate/SKILL.md)** — Render Playlist material in place, preserve alignment and avoid printing effects twice.
+- **[Controller links and inverse mappings](./skills/audio/fl-studio/en/controller-links/SKILL.md)** — Learn a MIDI CC, share one internal controller and invert a second destination.
+- **[Fruity Convolver impulse shaping](./skills/audio/fl-studio/en/convolver/SKILL.md)** — Edit an impulse’s decay, equalization and wet balance on an insert or return.
+- **[Automatic and manual delay compensation](./skills/audio/fl-studio/en/delay-compensation/SKILL.md)** — Align delayed inserts, correct plugin latency reports and distinguish input placement offsets.
+- **[Edison noise profiles, trims and normalization](./skills/audio/fl-studio/en/edison-clean/SKILL.md)** — Learn a noise floor, monitor the removed signal and trim quiet edges before peak normalization.
+- **[Edison Blur and convolution reverb](./skills/audio/fl-studio/en/edison-convolution/SKILL.md)** — Spread transients in time or imprint an impulse response on a waveform selection.
+- **[Edison recording, markers and transfers](./skills/audio/fl-studio/en/edison-record/SKILL.md)** — Trigger recording by level or transport, mark ranges and drag selections to clips or samplers.
+- **[Pattern events and conversion to clips](./skills/audio/fl-studio/en/event-editor/SKILL.md)** — Draw controller events within a pattern and simplify them into a Playlist envelope.
+- **[Render range and remainder modes](./skills/audio/fl-studio/en/export-tail/SKILL.md)** — Control the export endpoint and decide whether delay and reverb tails extend, stop or wrap.
+- **[Fruity Slicer beat dumps and timing](./skills/audio/fl-studio/en/fruity-slicer/SKILL.md)** — Map loop slices into a score and separate trigger timing from slice playback length.
+- **[Ghost channels and scale snapping](./skills/audio/fl-studio/en/ghost-scale/SKILL.md)** — Compare parts in one pattern and distinguish highlighted lanes from pitch constraints.
+- **[Gross Beat time slots and volume gates](./skills/audio/fl-studio/en/gross-beat/SKILL.md)** — Read the time buffer, smooth stepped gates and automate synchronized slot selection.
+- **[Initialized controls and playback resets](./skills/audio/fl-studio/en/initialized-controls/SKILL.md)** — Find stored song-start values and remove resets that survive clip deletion.
+- **[Insert order, Track EQ and stereo width](./skills/audio/fl-studio/en/insert-chain/SKILL.md)** — Trace the ten serial effect slots, adjust parallel mix per slot and collapse stereo width.
+- **[Formula and Envelope Controllers](./skills/audio/fl-studio/en/internal-controllers/SKILL.md)** — Combine normalized sources mathematically or retrigger modulation from Piano Roll notes.
+- **[Layer children and Split by channel](./skills/audio/fl-studio/en/layer-split/SKILL.md)** — Distribute one score across instruments or separate existing parts into independent patterns.
+- **[Fruity Limiter sidechain compression](./skills/audio/fl-studio/en/limiter-sidechain/SKILL.md)** — Select a detector input by name and set compression depth, knee and recovery time.
+- **[Loop recording and take lanes](./skills/audio/fl-studio/en/loop-takes/SKILL.md)** — Record aligned passes, control blend playback and avoid re-recording earlier takes.
+- **[Make unique and sample copies](./skills/audio/fl-studio/en/make-unique/SKILL.md)** — Choose independent clip settings, pattern notes or an independent audio file.
+- **[Mixer layouts, separators and docks](./skills/audio/fl-studio/en/mixer-layout/SKILL.md)** — Change insert density, expose effects and keep reference tracks visible while scrolling.
+- **[NewTime warp markers and grooves](./skills/audio/fl-studio/en/newtime/SKILL.md)** — Anchor surrounding transients and move only chosen events toward a groove grid.
+- **[NewTone pitch, timing and MIDI transfer](./skills/audio/fl-studio/en/newtone/SKILL.md)** — Correct pitch centers and drift, edit transitions and send detected notes to an instrument.
+- **[Note lanes and Randomizer humanization](./skills/audio/fl-studio/en/note-levels/SKILL.md)** — Edit velocity, pan and fine pitch by note and vary levels without replacing the melody.
+- **[Frequency Splitter bands in Patcher](./skills/audio/fl-studio/en/patcher-bands/SKILL.md)** — Expose separate band outputs, set crossovers and recombine without doubling the main mix.
+- **[Patcher parallel effects and dry paths](./skills/audio/fl-studio/en/patcher-parallel/SKILL.md)** — Branch audio through separate effects and sum it once with a controllable dry path.
+- **[Control Surface macro knobs in Patcher](./skills/audio/fl-studio/en/patcher-surface/SKILL.md)** — Expose parameter ports, fan out a macro and invert one branch with a formula.
+- **[Pattern and Song playback](./skills/audio/fl-studio/en/pattern-song/SKILL.md)** — Switch transport scope, find empty patterns and distinguish shared notes from channel settings.
+- **[Fruity Peak Controller modulation](./skills/audio/fl-studio/en/peak-controller/SKILL.md)** — Map audio peaks to control movement with bipolar depth, decay and optional LFO.
+- **[Draw, Paint, Slice, Mute and Slip](./skills/audio/fl-studio/en/playlist-tools/SKILL.md)** — Place repeats, divide clips across tracks and slide the source inside fixed boundaries.
+- **[Plugin Manager scans and favorites](./skills/audio/fl-studio/en/plugin-scan/SKILL.md)** — Find VST3, AU and CLAP plugins, verify instrument types and populate the Plugin Picker.
+- **[Pre-fader sends with Fruity Send](./skills/audio/fl-studio/en/pre-fader/SKILL.md)** — Tap a specific effects slot and control dry pass-through independently of the send.
+- **[Project data folders and unused clips](./skills/audio/fl-studio/en/project-files/SKILL.md)** — Collect samples, redirect project recordings and remove unused Audio Clip channels.
+- **[Quick Quantize and groove templates](./skills/audio/fl-studio/en/quantize/SKILL.md)** — Snap starts or ends independently and mix template timing and velocity into notes.
+- **[Recording inputs and pickup points](./skills/audio/fl-studio/en/recording-pickup/SKILL.md)** — Capture interface audio alone or include routed signals, effects, EQ and fader moves.
+- **[Render quality, bit depth and dithering](./skills/audio/fl-studio/en/render-quality/SKILL.md)** — Set the project sample rate, offline interpolation and final 16-bit noise shaping.
+- **[Riff Machine transformations](./skills/audio/fl-studio/en/riff-machine/SKILL.md)** — Control note generation, arpeggiation, mirroring, groove and final pitch limits by stage.
+- **[Volume envelopes and cut groups](./skills/audio/fl-studio/en/sampler-envelope/SKILL.md)** — Shape note releases, limit overlapping bass notes and set one-way hi-hat choking.
+- **[Sampler pitch and time modes](./skills/audio/fl-studio/en/sampler-time/SKILL.md)** — Fit samples to beats, decouple pitch from duration and shift formants in real time.
+- **[Recover notes from the Score Logger](./skills/audio/fl-studio/en/score-log/SKILL.md)** — Retrieve recent keyboard or MIDI input into a pattern while preserving channel assignments.
+- **[Slicex decks, region filters and outputs](./skills/audio/fl-studio/en/slicex/SKILL.md)** — Map drum slices to notes, share articulators and offset each region’s Mixer destination.
+- **[Slide notes and portamento](./skills/audio/fl-studio/en/slides/SKILL.md)** — Set glide duration, isolate voices by note color and bend third-party instruments.
+- **[Split Mixer Tracks and trim PDC silence](./skills/audio/fl-studio/en/split-mixer/SKILL.md)** — Export aligned insert WAVs while accounting for buses, Master processing and latency padding.
+- **[Extract stems from sample](./skills/audio/fl-studio/en/stem-separation/SKILL.md)** — Separate a mixed file into drums, bass, vocals and instruments with independent routing.
+- **[Step Sequencer and Graph Editor](./skills/audio/fl-studio/en/step-graph/SKILL.md)** — Program step hits, change their note properties and offset timing within a step.
+- **[Channel loops and swing mix](./skills/audio/fl-studio/en/step-loops/SKILL.md)** — Repeat unequal sequences inside one pattern, commit looped steps and control swing by channel.
+- **[Strumizer timing and velocity](./skills/audio/fl-studio/en/strum/SKILL.md)** — Spread chord attacks in either direction and shape releases independently.
+- **[Detect tempo, Fit to tempo and Stretch](./skills/audio/fl-studio/en/tempo-fit/SKILL.md)** — Choose which tempo changes and switch clip edges between trimming and stretching.
+- **[Group tracks and Lock to content](./skills/audio/fl-studio/en/track-groups/SKILL.md)** — Nest Playlist rows, operate group mute states and pin a draw source to a track.
+- **[Instrument Tracks and Audio Tracks](./skills/audio/fl-studio/en/track-mode/SKILL.md)** — Link Playlist headers to instruments and Mixer inserts or restore free arrangement.
+- **[Wave Candy metering and stereo analysis](./skills/audio/fl-studio/en/wave-candy/SKILL.md)** — Follow the selected insert and read waveform, spectrum, peak and stereo displays.
+- **[Workspace focus, scaling and UI language](./skills/audio/fl-studio/en/workspace/SKILL.md)** — Cycle editor windows, detach plugins and switch FL Studio’s display language.
+- **[Zipped loop packages and project versions](./skills/audio/fl-studio/en/zipped-package/SKILL.md)** — Archive the FLP with referenced samples and distinguish plugin dependencies from collected media.
+
 ### [Logic Pro](./skills/audio/logic-pro/en/INDEX.md)
 
 - **[Track and region automation editing](./skills/audio/logic-pro/en/automation-lanes/SKILL.md)** — Choose where automation is stored, isolate a level change with boundary points and convert between scopes.

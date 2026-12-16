@@ -1,0 +1,161 @@
+{
+  "id": "fl-studio",
+  "name": "FL Studio",
+  "shortName": "FL Studio",
+  "category": "audio",
+  "aliases": [
+    "FruityLoops",
+    "Fruity Loops",
+    "FL Studio 2024",
+    "FL Studio 2025",
+    "水果音乐制作软件",
+    "水果编曲"
+  ],
+  "description": {
+    "en": "Sequence patterns, edit audio and notes, automate instruments and mix through flexible routing in FL Studio.",
+    "zh-CN": "在 FL Studio 编写样式，编辑音符与音频，通过自动控制和灵活路由完成编曲与混音。"
+  },
+  "website": "https://www.image-line.com/fl-studio/",
+  "os": [
+    "macos",
+    "windows"
+  ],
+  "brandColor": "#FF9427",
+  "sections": [
+    {
+      "id": "rack",
+      "title": {
+        "en": "Channel Rack",
+        "zh-CN": "通道机架"
+      },
+      "skills": [
+        "workspace",
+        "pattern-song",
+        "step-graph",
+        "step-loops",
+        "channel-routing",
+        "track-mode",
+        "sampler-time",
+        "sampler-envelope",
+        "arpeggio-echo",
+        "layer-split"
+      ]
+    },
+    {
+      "id": "piano-roll",
+      "title": {
+        "en": "Piano Roll",
+        "zh-CN": "钢琴卷帘"
+      },
+      "skills": [
+        "slides",
+        "ghost-scale",
+        "quantize",
+        "articulation",
+        "chopper",
+        "strum",
+        "note-levels",
+        "chords",
+        "riff-machine",
+        "score-log"
+      ]
+    },
+    {
+      "id": "playlist",
+      "title": {
+        "en": "Playlist",
+        "zh-CN": "播放列表"
+      },
+      "skills": [
+        "playlist-tools",
+        "make-unique",
+        "clip-fades",
+        "tempo-fit",
+        "consolidate",
+        "stem-separation",
+        "arrangement-markers",
+        "track-groups"
+      ]
+    },
+    {
+      "id": "mixer",
+      "title": {
+        "en": "Mixer",
+        "zh-CN": "混音器"
+      },
+      "skills": [
+        "mixer-layout",
+        "bus-routing",
+        "insert-chain",
+        "pre-fader",
+        "limiter-sidechain",
+        "delay-compensation",
+        "recording-pickup",
+        "loop-takes"
+      ]
+    },
+    {
+      "id": "automation",
+      "title": {
+        "en": "Automation",
+        "zh-CN": "自动控制"
+      },
+      "skills": [
+        "automation-clips",
+        "automation-shapes",
+        "controller-links",
+        "event-editor",
+        "initialized-controls",
+        "peak-controller",
+        "internal-controllers"
+      ]
+    },
+    {
+      "id": "editors",
+      "title": {
+        "en": "Audio Editors",
+        "zh-CN": "音频编辑"
+      },
+      "skills": [
+        "edison-record",
+        "edison-clean",
+        "edison-convolution",
+        "slicex",
+        "fruity-slicer",
+        "newtone",
+        "newtime"
+      ]
+    },
+    {
+      "id": "effects",
+      "title": {
+        "en": "Effects",
+        "zh-CN": "原生效果"
+      },
+      "skills": [
+        "patcher-parallel",
+        "patcher-bands",
+        "patcher-surface",
+        "gross-beat",
+        "convolver",
+        "wave-candy"
+      ]
+    },
+    {
+      "id": "project",
+      "title": {
+        "en": "Project & Export",
+        "zh-CN": "工程与导出"
+      },
+      "skills": [
+        "plugin-scan",
+        "audio-performance",
+        "project-files",
+        "zipped-package",
+        "export-tail",
+        "split-mixer",
+        "render-quality"
+      ]
+    }
+  ]
+}

@@ -1993,6 +1993,178 @@
       ]
     },
     {
+      "id": "fl-studio",
+      "name": "FL Studio",
+      "shortName": "FL Studio",
+      "category": "audio",
+      "aliases": [
+        "FruityLoops",
+        "Fruity Loops",
+        "FL Studio 2024",
+        "FL Studio 2025",
+        "水果音乐制作软件",
+        "水果编曲"
+      ],
+      "description": {
+        "en": "Sequence patterns, edit audio and notes, automate instruments and mix through flexible routing in FL Studio.",
+        "zh-CN": "在 FL Studio 编写样式，编辑音符与音频，通过自动控制和灵活路由完成编曲与混音。"
+      },
+      "website": "https://www.image-line.com/fl-studio/",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "brandColor": "#FF9427",
+      "icon": "skills/audio/fl-studio/icon.svg",
+      "languages": [
+        "en",
+        "zh-CN"
+      ],
+      "skillCounts": {
+        "en": 63,
+        "zh-CN": 63
+      },
+      "uniqueSkillCount": 63,
+      "indexPath": "skills/audio/fl-studio/INDEX.md",
+      "sections": [
+        {
+          "id": "rack",
+          "title": {
+            "en": "Channel Rack",
+            "zh-CN": "通道机架"
+          },
+          "skills": [
+            "workspace",
+            "pattern-song",
+            "step-graph",
+            "step-loops",
+            "channel-routing",
+            "track-mode",
+            "sampler-time",
+            "sampler-envelope",
+            "arpeggio-echo",
+            "layer-split"
+          ]
+        },
+        {
+          "id": "piano-roll",
+          "title": {
+            "en": "Piano Roll",
+            "zh-CN": "钢琴卷帘"
+          },
+          "skills": [
+            "slides",
+            "ghost-scale",
+            "quantize",
+            "articulation",
+            "chopper",
+            "strum",
+            "note-levels",
+            "chords",
+            "riff-machine",
+            "score-log"
+          ]
+        },
+        {
+          "id": "playlist",
+          "title": {
+            "en": "Playlist",
+            "zh-CN": "播放列表"
+          },
+          "skills": [
+            "playlist-tools",
+            "make-unique",
+            "clip-fades",
+            "tempo-fit",
+            "consolidate",
+            "stem-separation",
+            "arrangement-markers",
+            "track-groups"
+          ]
+        },
+        {
+          "id": "mixer",
+          "title": {
+            "en": "Mixer",
+            "zh-CN": "混音器"
+          },
+          "skills": [
+            "mixer-layout",
+            "bus-routing",
+            "insert-chain",
+            "pre-fader",
+            "limiter-sidechain",
+            "delay-compensation",
+            "recording-pickup",
+            "loop-takes"
+          ]
+        },
+        {
+          "id": "automation",
+          "title": {
+            "en": "Automation",
+            "zh-CN": "自动控制"
+          },
+          "skills": [
+            "automation-clips",
+            "automation-shapes",
+            "controller-links",
+            "event-editor",
+            "initialized-controls",
+            "peak-controller",
+            "internal-controllers"
+          ]
+        },
+        {
+          "id": "editors",
+          "title": {
+            "en": "Audio Editors",
+            "zh-CN": "音频编辑"
+          },
+          "skills": [
+            "edison-record",
+            "edison-clean",
+            "edison-convolution",
+            "slicex",
+            "fruity-slicer",
+            "newtone",
+            "newtime"
+          ]
+        },
+        {
+          "id": "effects",
+          "title": {
+            "en": "Effects",
+            "zh-CN": "原生效果"
+          },
+          "skills": [
+            "patcher-parallel",
+            "patcher-bands",
+            "patcher-surface",
+            "gross-beat",
+            "convolver",
+            "wave-candy"
+          ]
+        },
+        {
+          "id": "project",
+          "title": {
+            "en": "Project & Export",
+            "zh-CN": "工程与导出"
+          },
+          "skills": [
+            "plugin-scan",
+            "audio-performance",
+            "project-files",
+            "zipped-package",
+            "export-tail",
+            "split-mixer",
+            "render-quality"
+          ]
+        }
+      ]
+    },
+    {
       "id": "logic-pro",
       "name": "Logic Pro",
       "shortName": "Logic Pro",
@@ -74125,6 +74297,5178 @@
       ],
       "imageCount": 1,
       "section": "waveform-recording"
+    },
+    {
+      "id": "fl-studio/en/arpeggio-echo",
+      "slug": "arpeggio-echo",
+      "name": "fl-studio-arpeggio-echo",
+      "title": "Channel Arpeggiator and Echo Delay",
+      "description": "Transform held notes into timed arpeggios or pitch-shifted note repeats before synthesis.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Arpeggiator",
+        "Echo Delay",
+        "Gate"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Miscellaneous channel settings",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/chansettings_misc.htm"
+        },
+        {
+          "title": "Image-Line · Channel Rack & Step Sequencer",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/channelrack.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/arpeggio-echo/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/arpeggio-echo/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/arpeggio-echo/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/arpeggio-echo/",
+      "assets": [
+        "skills/audio/fl-studio/en/arpeggio-echo/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "rack"
+    },
+    {
+      "id": "fl-studio/en/arrangement-markers",
+      "slug": "arrangement-markers",
+      "name": "fl-studio-arrangement-markers",
+      "title": "Arrangement clones and time markers",
+      "description": "Compare alternate layouts, jump over regions and limit a meter change to a selection.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Arrangement",
+        "Time markers",
+        "Time signature"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · The Playlist",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist.htm"
+        },
+        {
+          "title": "Image-Line · Keyboard & Mouse Shortcuts",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/basics_shortcuts.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/arrangement-markers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/arrangement-markers/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/arrangement-markers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/arrangement-markers/",
+      "assets": [
+        "skills/audio/fl-studio/en/arrangement-markers/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "playlist"
+    },
+    {
+      "id": "fl-studio/en/articulation",
+      "slug": "articulation",
+      "name": "fl-studio-articulation",
+      "title": "Articulate, Quick legato and Glue",
+      "description": "Close gaps, vary note gates and join repeated pitches without retriggering.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Articulator",
+        "Quick legato",
+        "Glue"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Piano roll Menu",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/pianoroll_menu.htm"
+        },
+        {
+          "title": "Image-Line · Piano roll",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/pianoroll.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/articulation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/articulation/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/articulation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/articulation/",
+      "assets": [
+        "skills/audio/fl-studio/en/articulation/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "piano-roll"
+    },
+    {
+      "id": "fl-studio/en/audio-performance",
+      "slug": "audio-performance",
+      "name": "fl-studio-audio-performance",
+      "title": "Audio buffers and Smart Disable",
+      "description": "Trade monitoring delay for processing time and exempt plugins that need uninterrupted playback.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Buffer length",
+        "Smart Disable",
+        "ASIO"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Audio settings",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/envsettings_audio.htm"
+        },
+        {
+          "title": "Image-Line · Optimizing FL Studio Performance",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/app_opt.htm"
+        },
+        {
+          "title": "Image-Line · Tools menu",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/menu_tools.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/audio-performance/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/audio-performance/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/audio-performance/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/audio-performance/",
+      "assets": [
+        "skills/audio/fl-studio/en/audio-performance/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "project"
+    },
+    {
+      "id": "fl-studio/en/automation-clips",
+      "slug": "automation-clips",
+      "name": "fl-studio-automation-clips",
+      "title": "Create Automation Clips and set bounds",
+      "description": "Expose native or VST parameters and scale the clip’s output with Min and Max.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Automation Clip",
+        "Last tweaked",
+        "Min and Max"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Automation Clips - Playlist",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist_automationclip.htm"
+        },
+        {
+          "title": "Image-Line · Linking External Controllers",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/automation_linking.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/automation-clips/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/automation-clips/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/automation-clips/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/automation-clips/",
+      "assets": [
+        "skills/audio/fl-studio/en/automation-clips/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "automation"
+    },
+    {
+      "id": "fl-studio/en/automation-shapes",
+      "slug": "automation-shapes",
+      "name": "fl-studio-automation-shapes",
+      "title": "Automation points, tension and LFO mode",
+      "description": "Shape transitions, draw stepped modulation and multiply a curve by an oscillator.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Tension",
+        "Hold",
+        "Pulse",
+        "LFO"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Automation Clips - Playlist",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist_automationclip.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/automation-shapes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/automation-shapes/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/automation-shapes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/automation-shapes/",
+      "assets": [
+        "skills/audio/fl-studio/en/automation-shapes/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "automation"
+    },
+    {
+      "id": "fl-studio/en/bus-routing",
+      "slug": "bus-routing",
+      "name": "fl-studio-bus-routing",
+      "title": "Mixer sends, sidechains and submixes",
+      "description": "Retain a parallel send, replace a direct Master path or feed a detector only.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Submix",
+        "Sidechain",
+        "Send",
+        "Bus"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Mixer Explained",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/mixer.htm"
+        },
+        {
+          "title": "Image-Line · Mixer Menu",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/mixer_mixermenu.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/bus-routing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/bus-routing/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/bus-routing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/bus-routing/",
+      "assets": [
+        "skills/audio/fl-studio/en/bus-routing/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "mixer"
+    },
+    {
+      "id": "fl-studio/en/channel-routing",
+      "slug": "channel-routing",
+      "name": "fl-studio-channel-routing",
+      "title": "Channel selection and Mixer assignment",
+      "description": "Send selected generators to free inserts, one destination or consecutive Mixer tracks.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Channel routing",
+        "Mixer assignments",
+        "Insert"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Mixer Explained",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/mixer.htm"
+        },
+        {
+          "title": "Image-Line · Channel Rack & Step Sequencer",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/channelrack.htm"
+        },
+        {
+          "title": "Image-Line · Mixer Menu",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/mixer_mixermenu.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/channel-routing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/channel-routing/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/channel-routing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/channel-routing/",
+      "assets": [
+        "skills/audio/fl-studio/en/channel-routing/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "rack"
+    },
+    {
+      "id": "fl-studio/en/chopper",
+      "slug": "chopper",
+      "name": "fl-studio-chopper",
+      "title": "Quick Chop and Chopper scores",
+      "description": "Subdivide held notes evenly or transfer a saved rhythm and its accents.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Quick chop",
+        "Chopper",
+        "Absolute pattern"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Piano roll Chopper Tool",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/pianoroll_chp.htm"
+        },
+        {
+          "title": "Image-Line · Piano roll Menu",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/pianoroll_menu.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/chopper/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/chopper/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/chopper/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/chopper/",
+      "assets": [
+        "skills/audio/fl-studio/en/chopper/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "piano-roll"
+    },
+    {
+      "id": "fl-studio/en/chords",
+      "slug": "chords",
+      "name": "fl-studio-chords",
+      "title": "Stamp and Generate chord progression",
+      "description": "Place fixed intervals or generate and lock voiced chords around existing notes.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Stamp",
+        "Chord progression tool",
+        "Analyze"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Piano roll Chord Progression Tool",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/pianoroll_chordprogression.htm"
+        },
+        {
+          "title": "Image-Line · Piano roll Menu",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/pianoroll_menu.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/chords/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/chords/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/chords/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/chords/",
+      "assets": [
+        "skills/audio/fl-studio/en/chords/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "piano-roll"
+    },
+    {
+      "id": "fl-studio/en/clip-fades",
+      "slug": "clip-fades",
+      "name": "fl-studio-clip-fades",
+      "title": "Clip gain, fades and crossfades",
+      "description": "Set instance gain in dB, curve a fade and link overlapping fade handles.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Clip gain",
+        "Fade handles",
+        "Automatic crossfades"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Audio Clips - Playlist",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist_audioclip.htm"
+        },
+        {
+          "title": "Image-Line · The Playlist",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/clip-fades/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/clip-fades/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/clip-fades/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/clip-fades/",
+      "assets": [
+        "skills/audio/fl-studio/en/clip-fades/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "playlist"
+    },
+    {
+      "id": "fl-studio/en/consolidate",
+      "slug": "consolidate",
+      "name": "fl-studio-consolidate",
+      "title": "Consolidate selections or freeze tracks",
+      "description": "Render Playlist material in place, preserve alignment and avoid printing effects twice.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Consolidate playlist selection",
+        "Freeze",
+        "Render"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · The Playlist",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist.htm"
+        },
+        {
+          "title": "Image-Line · Exporting Audio & MIDI",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/fformats_save_export.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/consolidate/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/consolidate/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/consolidate/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/consolidate/",
+      "assets": [
+        "skills/audio/fl-studio/en/consolidate/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "playlist"
+    },
+    {
+      "id": "fl-studio/en/controller-links",
+      "slug": "controller-links",
+      "name": "fl-studio-controller-links",
+      "title": "Controller links and inverse mappings",
+      "description": "Learn a MIDI CC, share one internal controller and invert a second destination.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Link to controller",
+        "MIDI CC",
+        "Mapping formula",
+        "Remove conflicts"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Linking External Controllers",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/automation_linking.htm"
+        },
+        {
+          "title": "Image-Line · Automation Clips - Playlist",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist_automationclip.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/controller-links/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/controller-links/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/controller-links/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/controller-links/",
+      "assets": [
+        "skills/audio/fl-studio/en/controller-links/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "automation"
+    },
+    {
+      "id": "fl-studio/en/convolver",
+      "slug": "convolver",
+      "name": "fl-studio-convolver",
+      "title": "Fruity Convolver impulse shaping",
+      "description": "Edit an impulse’s decay, equalization and wet balance on an insert or return.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Fruity Convolver",
+        "Impulse response",
+        "Reverb"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Fruity Convolver Effect Plugin",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Fruity%20Convolver.htm"
+        },
+        {
+          "title": "Image-Line · Mixer Explained",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/mixer.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/convolver/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/convolver/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/convolver/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/convolver/",
+      "assets": [
+        "skills/audio/fl-studio/en/convolver/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "effects"
+    },
+    {
+      "id": "fl-studio/en/delay-compensation",
+      "slug": "delay-compensation",
+      "name": "fl-studio-delay-compensation",
+      "title": "Automatic and manual delay compensation",
+      "description": "Align delayed inserts, correct plugin latency reports and distinguish input placement offsets.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "APDC",
+        "Track latency",
+        "Input delay"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Mixer Track Effects",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/mixer_trackprops.htm"
+        },
+        {
+          "title": "Image-Line · Mixer Menu",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/mixer_mixermenu.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/delay-compensation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/delay-compensation/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/delay-compensation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/delay-compensation/",
+      "assets": [
+        "skills/audio/fl-studio/en/delay-compensation/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "mixer"
+    },
+    {
+      "id": "fl-studio/en/edison-clean",
+      "slug": "edison-clean",
+      "name": "fl-studio-edison-clean",
+      "title": "Edison noise profiles, trims and normalization",
+      "description": "Learn a noise floor, monitor the removed signal and trim quiet edges before peak normalization.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Edison",
+        "Denoise",
+        "Trim side noise",
+        "Normalize"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Edison - Menu buttons",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Edison_3.htm"
+        },
+        {
+          "title": "Image-Line · Audio Editor - Noise Removal Tool",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/editortool_clean.htm"
+        },
+        {
+          "title": "Image-Line · Edison - Special controls",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Edison_5.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/edison-clean/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/edison-clean/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/edison-clean/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/edison-clean/",
+      "assets": [
+        "skills/audio/fl-studio/en/edison-clean/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "editors"
+    },
+    {
+      "id": "fl-studio/en/edison-convolution",
+      "slug": "edison-convolution",
+      "name": "fl-studio-edison-convolution",
+      "title": "Edison Blur and convolution reverb",
+      "description": "Spread transients in time or imprint an impulse response on a waveform selection.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Edison",
+        "Blur",
+        "Convolution reverb"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Edison - Menu buttons",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Edison_3.htm"
+        },
+        {
+          "title": "Image-Line · Audio Editor - Blur Tool",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/editortool_blur.htm"
+        },
+        {
+          "title": "Image-Line · Audio Editor - Convolution Reverb",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/editortool_reverb.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/edison-convolution/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/edison-convolution/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/edison-convolution/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/edison-convolution/",
+      "assets": [
+        "skills/audio/fl-studio/en/edison-convolution/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "editors"
+    },
+    {
+      "id": "fl-studio/en/edison-record",
+      "slug": "edison-record",
+      "name": "fl-studio-edison-record",
+      "title": "Edison recording, markers and transfers",
+      "description": "Trigger recording by level or transport, mark ranges and drag selections to clips or samplers.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Edison",
+        "On input",
+        "On play",
+        "Regions"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Edison - Recording options",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Edison_2.htm"
+        },
+        {
+          "title": "Image-Line · Edison - Menu buttons",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Edison_3.htm"
+        },
+        {
+          "title": "Image-Line · Edison",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Edison.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/edison-record/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/edison-record/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/edison-record/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/edison-record/",
+      "assets": [
+        "skills/audio/fl-studio/en/edison-record/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "editors"
+    },
+    {
+      "id": "fl-studio/en/event-editor",
+      "slug": "event-editor",
+      "name": "fl-studio-event-editor",
+      "title": "Pattern events and conversion to clips",
+      "description": "Draw controller events within a pattern and simplify them into a Playlist envelope.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Edit events",
+        "Event Editor",
+        "Turn into automation clip"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Event Editor",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/automation_eventeditor.htm"
+        },
+        {
+          "title": "Image-Line · Automation Clips - Playlist",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist_automationclip.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/event-editor/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/event-editor/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/event-editor/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/event-editor/",
+      "assets": [
+        "skills/audio/fl-studio/en/event-editor/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "automation"
+    },
+    {
+      "id": "fl-studio/en/export-tail",
+      "slug": "export-tail",
+      "name": "fl-studio-export-tail",
+      "title": "Render range and remainder modes",
+      "description": "Control the export endpoint and decide whether delay and reverb tails extend, stop or wrap.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Leave remainder",
+        "Cut remainder",
+        "Wrap remainder"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Exporting Audio & MIDI",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/fformats_save_export.htm"
+        },
+        {
+          "title": "Image-Line · File menu",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/menu_file.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/export-tail/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/export-tail/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/export-tail/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/export-tail/",
+      "assets": [
+        "skills/audio/fl-studio/en/export-tail/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "project"
+    },
+    {
+      "id": "fl-studio/en/fruity-slicer",
+      "slug": "fruity-slicer",
+      "name": "fl-studio-fruity-slicer",
+      "title": "Fruity Slicer beat dumps and timing",
+      "description": "Map loop slices into a score and separate trigger timing from slice playback length.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Fruity Slicer",
+        "Auto Dump",
+        "Slice timing"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Fruity Slicer - Instrument",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Fruity%20Slicer.htm"
+        },
+        {
+          "title": "Image-Line · Piano roll",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/pianoroll.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/fruity-slicer/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/fruity-slicer/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/fruity-slicer/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/fruity-slicer/",
+      "assets": [
+        "skills/audio/fl-studio/en/fruity-slicer/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "editors"
+    },
+    {
+      "id": "fl-studio/en/ghost-scale",
+      "slug": "ghost-scale",
+      "name": "fl-studio-ghost-scale",
+      "title": "Ghost channels and scale snapping",
+      "description": "Compare parts in one pattern and distinguish highlighted lanes from pitch constraints.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Ghost channels",
+        "Scale highlighting",
+        "Snap to scale"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Piano roll Menu",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/pianoroll_menu.htm"
+        },
+        {
+          "title": "Image-Line · Piano roll",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/pianoroll.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/ghost-scale/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/ghost-scale/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/ghost-scale/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/ghost-scale/",
+      "assets": [
+        "skills/audio/fl-studio/en/ghost-scale/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "piano-roll"
+    },
+    {
+      "id": "fl-studio/en/gross-beat",
+      "slug": "gross-beat",
+      "name": "fl-studio-gross-beat",
+      "title": "Gross Beat time slots and volume gates",
+      "description": "Read the time buffer, smooth stepped gates and automate synchronized slot selection.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Gross Beat",
+        "Time slots",
+        "Volume gating"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Gross Beat",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Gross%20Beat.htm"
+        },
+        {
+          "title": "Image-Line · Automation Clips - Playlist",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist_automationclip.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/gross-beat/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/gross-beat/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/gross-beat/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/gross-beat/",
+      "assets": [
+        "skills/audio/fl-studio/en/gross-beat/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "effects"
+    },
+    {
+      "id": "fl-studio/en/initialized-controls",
+      "slug": "initialized-controls",
+      "name": "fl-studio-initialized-controls",
+      "title": "Initialized controls and playback resets",
+      "description": "Find stored song-start values and remove resets that survive clip deletion.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Initialized controls",
+        "Init song",
+        "Delete event"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Automation Clips - Playlist",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist_automationclip.htm"
+        },
+        {
+          "title": "Image-Line · The Browser",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/browser.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/initialized-controls/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/initialized-controls/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/initialized-controls/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/initialized-controls/",
+      "assets": [
+        "skills/audio/fl-studio/en/initialized-controls/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "automation"
+    },
+    {
+      "id": "fl-studio/en/insert-chain",
+      "slug": "insert-chain",
+      "name": "fl-studio-insert-chain",
+      "title": "Insert order, Track EQ and stereo width",
+      "description": "Trace the ten serial effect slots, adjust parallel mix per slot and collapse stereo width.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Effect slots",
+        "Track EQ",
+        "Stereo separation"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Mixer Explained",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/mixer.htm"
+        },
+        {
+          "title": "Image-Line · Effects Slots",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/mixer_plugin.htm"
+        },
+        {
+          "title": "Image-Line · Mixer Track Effects",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/mixer_trackprops.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/insert-chain/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/insert-chain/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/insert-chain/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/insert-chain/",
+      "assets": [
+        "skills/audio/fl-studio/en/insert-chain/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "mixer"
+    },
+    {
+      "id": "fl-studio/en/internal-controllers",
+      "slug": "internal-controllers",
+      "name": "fl-studio-internal-controllers",
+      "title": "Formula and Envelope Controllers",
+      "description": "Combine normalized sources mathematically or retrigger modulation from Piano Roll notes.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Fruity Formula Controller",
+        "Fruity Envelope Controller",
+        "Articulator"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Fruity Formula Controller - Generator",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Fruity%20Formula%20Controller.htm"
+        },
+        {
+          "title": "Image-Line · Fruity Envelope Controller - Generator",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Fruity%20Envelope%20Controller.htm"
+        },
+        {
+          "title": "Image-Line · Internal Controllers",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/automation_internal.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/internal-controllers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/internal-controllers/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/internal-controllers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/internal-controllers/",
+      "assets": [
+        "skills/audio/fl-studio/en/internal-controllers/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "automation"
+    },
+    {
+      "id": "fl-studio/en/layer-split",
+      "slug": "layer-split",
+      "name": "fl-studio-layer-split",
+      "title": "Layer children and Split by channel",
+      "description": "Distribute one score across instruments or separate existing parts into independent patterns.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Layer",
+        "Set children",
+        "Split by channel"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Channel Settings - Layer",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/chansettings_layer.htm"
+        },
+        {
+          "title": "Image-Line · Patterns menu",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/menu_patterns.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/layer-split/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/layer-split/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/layer-split/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/layer-split/",
+      "assets": [
+        "skills/audio/fl-studio/en/layer-split/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "rack"
+    },
+    {
+      "id": "fl-studio/en/limiter-sidechain",
+      "slug": "limiter-sidechain",
+      "name": "fl-studio-limiter-sidechain",
+      "title": "Fruity Limiter sidechain compression",
+      "description": "Select a detector input by name and set compression depth, knee and recovery time.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Fruity Limiter",
+        "Sidechain compression",
+        "Ducking"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Fruity Limiter - Effect Plugin",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Fruity%20Limiter.htm"
+        },
+        {
+          "title": "Image-Line · Mixer Explained",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/mixer.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/limiter-sidechain/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/limiter-sidechain/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/limiter-sidechain/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/limiter-sidechain/",
+      "assets": [
+        "skills/audio/fl-studio/en/limiter-sidechain/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "mixer"
+    },
+    {
+      "id": "fl-studio/en/loop-takes",
+      "slug": "loop-takes",
+      "name": "fl-studio-loop-takes",
+      "title": "Loop recording and take lanes",
+      "description": "Record aligned passes, control blend playback and avoid re-recording earlier takes.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Loop recording",
+        "Blend recording",
+        "Takes"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Audio Recording",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/recording_audio.htm"
+        },
+        {
+          "title": "Image-Line · The Playlist",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/loop-takes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/loop-takes/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/loop-takes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/loop-takes/",
+      "assets": [
+        "skills/audio/fl-studio/en/loop-takes/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "mixer"
+    },
+    {
+      "id": "fl-studio/en/make-unique",
+      "slug": "make-unique",
+      "name": "fl-studio-make-unique",
+      "title": "Make unique and sample copies",
+      "description": "Choose independent clip settings, pattern notes or an independent audio file.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Make unique",
+        "Make unique as sample",
+        "Audio Clip"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · The Playlist",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist.htm"
+        },
+        {
+          "title": "Image-Line · Audio Clips - Playlist",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist_audioclip.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/make-unique/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/make-unique/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/make-unique/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/make-unique/",
+      "assets": [
+        "skills/audio/fl-studio/en/make-unique/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "playlist"
+    },
+    {
+      "id": "fl-studio/en/mixer-layout",
+      "slug": "mixer-layout",
+      "name": "fl-studio-mixer-layout",
+      "title": "Mixer layouts, separators and docks",
+      "description": "Change insert density, expose effects and keep reference tracks visible while scrolling.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Layout",
+        "Docking",
+        "Separator"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Mixer Explained",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/mixer.htm"
+        },
+        {
+          "title": "Image-Line · Mixer Menu",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/mixer_mixermenu.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/mixer-layout/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/mixer-layout/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/mixer-layout/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/mixer-layout/",
+      "assets": [
+        "skills/audio/fl-studio/en/mixer-layout/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "mixer"
+    },
+    {
+      "id": "fl-studio/en/newtime",
+      "slug": "newtime",
+      "name": "fl-studio-newtime",
+      "title": "NewTime warp markers and grooves",
+      "description": "Anchor surrounding transients and move only chosen events toward a groove grid.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "NewTime",
+        "Warp Marker",
+        "Groove"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · NewTime",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Newtime.htm"
+        },
+        {
+          "title": "Image-Line · The Playlist",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/newtime/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/newtime/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/newtime/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/newtime/",
+      "assets": [
+        "skills/audio/fl-studio/en/newtime/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "editors"
+    },
+    {
+      "id": "fl-studio/en/newtone",
+      "slug": "newtone",
+      "name": "fl-studio-newtone",
+      "title": "NewTone pitch, timing and MIDI transfer",
+      "description": "Correct pitch centers and drift, edit transitions and send detected notes to an instrument.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "NewTone",
+        "Pitch correction",
+        "Audio to MIDI"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · NewTone",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Newtone.htm"
+        },
+        {
+          "title": "Image-Line · The Playlist",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/newtone/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/newtone/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/newtone/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/newtone/",
+      "assets": [
+        "skills/audio/fl-studio/en/newtone/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "editors"
+    },
+    {
+      "id": "fl-studio/en/note-levels",
+      "slug": "note-levels",
+      "name": "fl-studio-note-levels",
+      "title": "Note lanes and Randomizer humanization",
+      "description": "Edit velocity, pan and fine pitch by note and vary levels without replacing the melody.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Randomizer",
+        "Humanize",
+        "Velocity",
+        "Fine pitch"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Piano roll",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/pianoroll.htm"
+        },
+        {
+          "title": "Image-Line · Piano Roll Randomize Tool",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/pianoroll_random.htm"
+        },
+        {
+          "title": "Image-Line · Piano roll Scale Tool",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/pianoroll_scale.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/note-levels/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/note-levels/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/note-levels/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/note-levels/",
+      "assets": [
+        "skills/audio/fl-studio/en/note-levels/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "piano-roll"
+    },
+    {
+      "id": "fl-studio/en/patcher-bands",
+      "slug": "patcher-bands",
+      "name": "fl-studio-patcher-bands",
+      "title": "Frequency Splitter bands in Patcher",
+      "description": "Expose separate band outputs, set crossovers and recombine without doubling the main mix.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Patcher",
+        "Frequency Splitter",
+        "Crossover"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Patcher",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Patcher.htm"
+        },
+        {
+          "title": "Image-Line · Frequency Splitter",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Frequency%20Splitter.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/patcher-bands/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/patcher-bands/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/patcher-bands/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/patcher-bands/",
+      "assets": [
+        "skills/audio/fl-studio/en/patcher-bands/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "effects"
+    },
+    {
+      "id": "fl-studio/en/patcher-parallel",
+      "slug": "patcher-parallel",
+      "name": "fl-studio-patcher-parallel",
+      "title": "Patcher parallel effects and dry paths",
+      "description": "Branch audio through separate effects and sum it once with a controllable dry path.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Patcher",
+        "Parallel effects",
+        "Dry and wet"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Patcher",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Patcher.htm"
+        },
+        {
+          "title": "Image-Line · Effects Slots",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/mixer_plugin.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/patcher-parallel/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/patcher-parallel/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/patcher-parallel/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/patcher-parallel/",
+      "assets": [
+        "skills/audio/fl-studio/en/patcher-parallel/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "effects"
+    },
+    {
+      "id": "fl-studio/en/patcher-surface",
+      "slug": "patcher-surface",
+      "name": "fl-studio-patcher-surface",
+      "title": "Control Surface macro knobs in Patcher",
+      "description": "Expose parameter ports, fan out a macro and invert one branch with a formula.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Patcher",
+        "Control Surface",
+        "Macro"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Patcher",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Patcher.htm"
+        },
+        {
+          "title": "Image-Line · Fruity Formula Controller - Generator",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Fruity%20Formula%20Controller.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/patcher-surface/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/patcher-surface/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/patcher-surface/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/patcher-surface/",
+      "assets": [
+        "skills/audio/fl-studio/en/patcher-surface/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "effects"
+    },
+    {
+      "id": "fl-studio/en/pattern-song",
+      "slug": "pattern-song",
+      "name": "fl-studio-pattern-song",
+      "title": "Pattern and Song playback",
+      "description": "Switch transport scope, find empty patterns and distinguish shared notes from channel settings.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Pattern Mode",
+        "Song Mode",
+        "Clone"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Channel Rack & Step Sequencer",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/channelrack.htm"
+        },
+        {
+          "title": "Image-Line · Patterns menu",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/menu_patterns.htm"
+        },
+        {
+          "title": "Image-Line · The Playlist",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/pattern-song/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/pattern-song/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/pattern-song/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/pattern-song/",
+      "assets": [
+        "skills/audio/fl-studio/en/pattern-song/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "rack"
+    },
+    {
+      "id": "fl-studio/en/peak-controller",
+      "slug": "peak-controller",
+      "name": "fl-studio-peak-controller",
+      "title": "Fruity Peak Controller modulation",
+      "description": "Map audio peaks to control movement with bipolar depth, decay and optional LFO.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Fruity Peak Controller",
+        "Peak follower",
+        "Decay"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Fruity Peak Controller - Effect Generator",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Fruity%20Peak%20Controller.htm"
+        },
+        {
+          "title": "Image-Line · Linking External Controllers",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/automation_linking.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/peak-controller/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/peak-controller/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/peak-controller/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/peak-controller/",
+      "assets": [
+        "skills/audio/fl-studio/en/peak-controller/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "automation"
+    },
+    {
+      "id": "fl-studio/en/playlist-tools",
+      "slug": "playlist-tools",
+      "name": "fl-studio-playlist-tools",
+      "title": "Draw, Paint, Slice, Mute and Slip",
+      "description": "Place repeats, divide clips across tracks and slide the source inside fixed boundaries.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Paint",
+        "Slip edit",
+        "Slice",
+        "Mute"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · The Playlist",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist.htm"
+        },
+        {
+          "title": "Image-Line · Keyboard & Mouse Shortcuts",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/basics_shortcuts.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/playlist-tools/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/playlist-tools/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/playlist-tools/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/playlist-tools/",
+      "assets": [
+        "skills/audio/fl-studio/en/playlist-tools/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "playlist"
+    },
+    {
+      "id": "fl-studio/en/plugin-scan",
+      "slug": "plugin-scan",
+      "name": "fl-studio-plugin-scan",
+      "title": "Plugin Manager scans and favorites",
+      "description": "Find VST3, AU and CLAP plugins, verify instrument types and populate the Plugin Picker.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Plugin Manager",
+        "Verify plugins",
+        "VST3",
+        "AU",
+        "CLAP"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Installing Plugins",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/basics_externalplugins.htm"
+        },
+        {
+          "title": "Image-Line · Plugin Standards",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins_supported.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/plugin-scan/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/plugin-scan/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/plugin-scan/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/plugin-scan/",
+      "assets": [
+        "skills/audio/fl-studio/en/plugin-scan/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "project"
+    },
+    {
+      "id": "fl-studio/en/pre-fader",
+      "slug": "pre-fader",
+      "name": "fl-studio-pre-fader",
+      "title": "Pre-fader sends with Fruity Send",
+      "description": "Tap a specific effects slot and control dry pass-through independently of the send.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Fruity Send",
+        "Pre-fader",
+        "Post-fader"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Mixer Explained",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/mixer.htm"
+        },
+        {
+          "title": "Image-Line · Fruity Send - Effect Plugin",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Fruity%20Send.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/pre-fader/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/pre-fader/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/pre-fader/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/pre-fader/",
+      "assets": [
+        "skills/audio/fl-studio/en/pre-fader/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "mixer"
+    },
+    {
+      "id": "fl-studio/en/project-files",
+      "slug": "project-files",
+      "name": "fl-studio-project-files",
+      "title": "Project data folders and unused clips",
+      "description": "Collect samples, redirect project recordings and remove unused Audio Clip channels.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Project data folder",
+        "Purge unused audio clips",
+        "FLP"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Project general settings",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/songsettings_settings.htm"
+        },
+        {
+          "title": "Image-Line · Tools menu",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/menu_tools.htm"
+        },
+        {
+          "title": "Image-Line · File menu",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/menu_file.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/project-files/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/project-files/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/project-files/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/project-files/",
+      "assets": [
+        "skills/audio/fl-studio/en/project-files/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "project"
+    },
+    {
+      "id": "fl-studio/en/quantize",
+      "slug": "quantize",
+      "name": "fl-studio-quantize",
+      "title": "Quick Quantize and groove templates",
+      "description": "Snap starts or ends independently and mix template timing and velocity into notes.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Quick quantize",
+        "Groove template",
+        "Start times"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Piano roll Quantizer",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/pianoroll_qnt.htm"
+        },
+        {
+          "title": "Image-Line · Piano roll Menu",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/pianoroll_menu.htm"
+        },
+        {
+          "title": "Image-Line · Keyboard & Mouse Shortcuts",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/basics_shortcuts.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/quantize/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/quantize/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/quantize/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/quantize/",
+      "assets": [
+        "skills/audio/fl-studio/en/quantize/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "piano-roll"
+    },
+    {
+      "id": "fl-studio/en/recording-pickup",
+      "slug": "recording-pickup",
+      "name": "fl-studio-recording-pickup",
+      "title": "Recording inputs and pickup points",
+      "description": "Capture interface audio alone or include routed signals, effects, EQ and fader moves.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Audio recording",
+        "External input",
+        "Post FX",
+        "Monitoring"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Audio Recording",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/recording_audio.htm"
+        },
+        {
+          "title": "Image-Line · Mixer Track Effects",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/mixer_trackprops.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/recording-pickup/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/recording-pickup/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/recording-pickup/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/recording-pickup/",
+      "assets": [
+        "skills/audio/fl-studio/en/recording-pickup/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "mixer"
+    },
+    {
+      "id": "fl-studio/en/render-quality",
+      "slug": "render-quality",
+      "name": "fl-studio-render-quality",
+      "title": "Render quality, bit depth and dithering",
+      "description": "Set the project sample rate, offline interpolation and final 16-bit noise shaping.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Resampling",
+        "Dithering",
+        "Bit depth",
+        "HQ for all plugins"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Exporting Audio & MIDI",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/fformats_save_export.htm"
+        },
+        {
+          "title": "Image-Line · Audio settings",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/envsettings_audio.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/render-quality/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/render-quality/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/render-quality/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/render-quality/",
+      "assets": [
+        "skills/audio/fl-studio/en/render-quality/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "project"
+    },
+    {
+      "id": "fl-studio/en/riff-machine",
+      "slug": "riff-machine",
+      "name": "fl-studio-riff-machine",
+      "title": "Riff Machine transformations",
+      "description": "Control note generation, arpeggiation, mirroring, groove and final pitch limits by stage.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Riff Machine",
+        "Arpeggiation",
+        "Fit"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Piano Roll Riff Machine",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/pianoroll_riff.htm"
+        },
+        {
+          "title": "Image-Line · Piano roll Menu",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/pianoroll_menu.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/riff-machine/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/riff-machine/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/riff-machine/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/riff-machine/",
+      "assets": [
+        "skills/audio/fl-studio/en/riff-machine/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "piano-roll"
+    },
+    {
+      "id": "fl-studio/en/sampler-envelope",
+      "slug": "sampler-envelope",
+      "name": "fl-studio-sampler-envelope",
+      "title": "Volume envelopes and cut groups",
+      "description": "Shape note releases, limit overlapping bass notes and set one-way hi-hat choking.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Volume envelope",
+        "Cut itself",
+        "Cut groups",
+        "808"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Sampler envelopes and LFOs",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/chansettings_ins.htm"
+        },
+        {
+          "title": "Image-Line · Miscellaneous channel settings",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/chansettings_misc.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/sampler-envelope/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/sampler-envelope/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/sampler-envelope/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/sampler-envelope/",
+      "assets": [
+        "skills/audio/fl-studio/en/sampler-envelope/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "rack"
+    },
+    {
+      "id": "fl-studio/en/sampler-time",
+      "slug": "sampler-time",
+      "name": "fl-studio-sampler-time",
+      "title": "Sampler pitch and time modes",
+      "description": "Fit samples to beats, decouple pitch from duration and shift formants in real time.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Sampler",
+        "Resample",
+        "Stretch Pro",
+        "e3 Generic"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Sampler Channel",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/chansettings_sampler.htm"
+        },
+        {
+          "title": "Image-Line · Audio Clips - Playlist",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist_audioclip.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/sampler-time/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/sampler-time/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/sampler-time/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/sampler-time/",
+      "assets": [
+        "skills/audio/fl-studio/en/sampler-time/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "rack"
+    },
+    {
+      "id": "fl-studio/en/score-log",
+      "slug": "score-log",
+      "name": "fl-studio-score-log",
+      "title": "Recover notes from the Score Logger",
+      "description": "Retrieve recent keyboard or MIDI input into a pattern while preserving channel assignments.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Score Logger",
+        "Dump score log",
+        "MIDI"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Tools menu",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/menu_tools.htm"
+        },
+        {
+          "title": "Image-Line · Patterns menu",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/menu_patterns.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/score-log/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/score-log/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/score-log/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/score-log/",
+      "assets": [
+        "skills/audio/fl-studio/en/score-log/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "piano-roll"
+    },
+    {
+      "id": "fl-studio/en/slicex",
+      "slug": "slicex",
+      "name": "fl-studio-slicex",
+      "title": "Slicex decks, region filters and outputs",
+      "description": "Map drum slices to notes, share articulators and offset each region’s Mixer destination.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Slicex",
+        "Region settings",
+        "Output offset"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Slicex",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Slicex.htm"
+        },
+        {
+          "title": "Image-Line · Slicex - Articulation Panel",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Slicex%20Articulator.htm"
+        },
+        {
+          "title": "Image-Line · Slicex - Wave Editor",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Slicex%20Editor.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/slicex/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/slicex/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/slicex/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/slicex/",
+      "assets": [
+        "skills/audio/fl-studio/en/slicex/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "editors"
+    },
+    {
+      "id": "fl-studio/en/slides",
+      "slug": "slides",
+      "name": "fl-studio-slides",
+      "title": "Slide notes and portamento",
+      "description": "Set glide duration, isolate voices by note color and bend third-party instruments.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Slide notes",
+        "Portamento",
+        "Pitch bend"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Piano roll",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/pianoroll.htm"
+        },
+        {
+          "title": "Image-Line · Keyboard & Mouse Shortcuts",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/basics_shortcuts.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/slides/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/slides/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/slides/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/slides/",
+      "assets": [
+        "skills/audio/fl-studio/en/slides/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "piano-roll"
+    },
+    {
+      "id": "fl-studio/en/split-mixer",
+      "slug": "split-mixer",
+      "name": "fl-studio-split-mixer",
+      "title": "Split Mixer Tracks and trim PDC silence",
+      "description": "Export aligned insert WAVs while accounting for buses, Master processing and latency padding.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Split mixer tracks",
+        "Stems",
+        "Trim PDC silence"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Exporting Audio & MIDI",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/fformats_save_export.htm"
+        },
+        {
+          "title": "Image-Line · The Playlist",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/split-mixer/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/split-mixer/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/split-mixer/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/split-mixer/",
+      "assets": [
+        "skills/audio/fl-studio/en/split-mixer/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "project"
+    },
+    {
+      "id": "fl-studio/en/stem-separation",
+      "slug": "stem-separation",
+      "name": "fl-studio-stem-separation",
+      "title": "Extract stems from sample",
+      "description": "Separate a mixed file into drums, bass, vocals and instruments with independent routing.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Extract stems from sample",
+        "Stem separation",
+        "Vocals"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Stem Separation",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist_stemseparation.htm"
+        },
+        {
+          "title": "Image-Line · The Playlist",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/stem-separation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/stem-separation/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/stem-separation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/stem-separation/",
+      "assets": [
+        "skills/audio/fl-studio/en/stem-separation/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "playlist"
+    },
+    {
+      "id": "fl-studio/en/step-graph",
+      "slug": "step-graph",
+      "name": "fl-studio-step-graph",
+      "title": "Step Sequencer and Graph Editor",
+      "description": "Program step hits, change their note properties and offset timing within a step.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Step Sequencer",
+        "Graph Editor",
+        "Shift"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Channel Rack & Step Sequencer",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/channelrack.htm"
+        },
+        {
+          "title": "Image-Line · Keyboard & Mouse Shortcuts",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/basics_shortcuts.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/step-graph/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/step-graph/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/step-graph/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/step-graph/",
+      "assets": [
+        "skills/audio/fl-studio/en/step-graph/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "rack"
+    },
+    {
+      "id": "fl-studio/en/step-loops",
+      "slug": "step-loops",
+      "name": "fl-studio-step-loops",
+      "title": "Channel loops and swing mix",
+      "description": "Repeat unequal sequences inside one pattern, commit looped steps and control swing by channel.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Advanced looping",
+        "Swing mix",
+        "Burn to pattern"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Channel Rack & Step Sequencer",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/channelrack.htm"
+        },
+        {
+          "title": "Image-Line · Miscellaneous channel settings",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/chansettings_misc.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/step-loops/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/step-loops/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/step-loops/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/step-loops/",
+      "assets": [
+        "skills/audio/fl-studio/en/step-loops/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "rack"
+    },
+    {
+      "id": "fl-studio/en/strum",
+      "slug": "strum",
+      "name": "fl-studio-strum",
+      "title": "Strumizer timing and velocity",
+      "description": "Spread chord attacks in either direction and shape releases independently.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Strumizer",
+        "Velocity",
+        "Preserve end"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Piano roll Strum Tool",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/pianoroll_strum.htm"
+        },
+        {
+          "title": "Image-Line · Piano roll Menu",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/pianoroll_menu.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/strum/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/strum/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/strum/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/strum/",
+      "assets": [
+        "skills/audio/fl-studio/en/strum/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "piano-roll"
+    },
+    {
+      "id": "fl-studio/en/tempo-fit",
+      "slug": "tempo-fit",
+      "name": "fl-studio-tempo-fit",
+      "title": "Detect tempo, Fit to tempo and Stretch",
+      "description": "Choose which tempo changes and switch clip edges between trimming and stretching.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Fit to tempo",
+        "Detect tempo",
+        "Stretch",
+        "BPM"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · The Playlist",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist.htm"
+        },
+        {
+          "title": "Image-Line · Sampler Channel",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/chansettings_sampler.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/tempo-fit/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/tempo-fit/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/tempo-fit/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/tempo-fit/",
+      "assets": [
+        "skills/audio/fl-studio/en/tempo-fit/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "playlist"
+    },
+    {
+      "id": "fl-studio/en/track-groups",
+      "slug": "track-groups",
+      "name": "fl-studio-track-groups",
+      "title": "Group tracks and Lock to content",
+      "description": "Nest Playlist rows, operate group mute states and pin a draw source to a track.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Track group",
+        "Lock to content",
+        "Group solo"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · The Playlist",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/track-groups/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/track-groups/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/track-groups/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/track-groups/",
+      "assets": [
+        "skills/audio/fl-studio/en/track-groups/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "playlist"
+    },
+    {
+      "id": "fl-studio/en/track-mode",
+      "slug": "track-mode",
+      "name": "fl-studio-track-mode",
+      "title": "Instrument Tracks and Audio Tracks",
+      "description": "Link Playlist headers to instruments and Mixer inserts or restore free arrangement.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Track mode",
+        "Instrument track",
+        "Audio track"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · The Playlist",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist.htm"
+        },
+        {
+          "title": "Image-Line · Channel Rack & Step Sequencer",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/channelrack.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/track-mode/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/track-mode/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/track-mode/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/track-mode/",
+      "assets": [
+        "skills/audio/fl-studio/en/track-mode/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "rack"
+    },
+    {
+      "id": "fl-studio/en/wave-candy",
+      "slug": "wave-candy",
+      "name": "fl-studio-wave-candy",
+      "title": "Wave Candy metering and stereo analysis",
+      "description": "Follow the selected insert and read waveform, spectrum, peak and stereo displays.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Wave Candy",
+        "Spectrum",
+        "Vectorscope"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Wave Candy - Visual Effect",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Wave%20Candy.htm"
+        },
+        {
+          "title": "Image-Line · Mixer Explained",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/mixer.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/wave-candy/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/wave-candy/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/wave-candy/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/wave-candy/",
+      "assets": [
+        "skills/audio/fl-studio/en/wave-candy/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "effects"
+    },
+    {
+      "id": "fl-studio/en/workspace",
+      "slug": "workspace",
+      "name": "fl-studio-workspace",
+      "title": "Workspace focus, scaling and UI language",
+      "description": "Cycle editor windows, detach plugins and switch FL Studio’s display language.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "General settings",
+        "Detached",
+        "GUI scaling"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · General settings",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/envsettings_general.htm"
+        },
+        {
+          "title": "Image-Line · Keyboard & Mouse Shortcuts",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/basics_shortcuts.htm"
+        },
+        {
+          "title": "Image-Line · Plugin Wrapper",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/wrapper.htm"
+        },
+        {
+          "title": "FL Studio 中文官网 · 简体中文界面设置",
+          "url": "https://www.flstudiochina.com/news/fl-208zh.html"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/workspace/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/workspace/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/workspace/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/workspace/",
+      "assets": [
+        "skills/audio/fl-studio/en/workspace/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "rack"
+    },
+    {
+      "id": "fl-studio/en/zipped-package",
+      "slug": "zipped-package",
+      "name": "fl-studio-zipped-package",
+      "title": "Zipped loop packages and project versions",
+      "description": "Archive the FLP with referenced samples and distinguish plugin dependencies from collected media.",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Zipped loop package",
+        "Archive",
+        "Save new version"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Project file formats",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/fformats_project.htm"
+        },
+        {
+          "title": "Image-Line · File menu",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/menu_file.htm"
+        },
+        {
+          "title": "Image-Line · Project general settings",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/songsettings_settings.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/en/zipped-package/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/en/zipped-package/SKILL.md",
+      "webPath": "skills/audio/fl-studio/en/zipped-package/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/en/zipped-package/",
+      "assets": [
+        "skills/audio/fl-studio/en/zipped-package/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "project"
+    },
+    {
+      "id": "fl-studio/zh-CN/arpeggio-echo",
+      "slug": "arpeggio-echo",
+      "name": "fl-studio-arpeggio-echo",
+      "title": "通道琶音器与回声延迟",
+      "description": "在合成前把长音转成定时琶音或逐次移调的重复音符。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "琶音器",
+        "回声延迟",
+        "门限"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Miscellaneous channel settings",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/chansettings_misc.htm"
+        },
+        {
+          "title": "Image-Line · Channel Rack & Step Sequencer",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/channelrack.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/arpeggio-echo/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/arpeggio-echo/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/arpeggio-echo/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/arpeggio-echo/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/arpeggio-echo/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "rack"
+    },
+    {
+      "id": "fl-studio/zh-CN/arrangement-markers",
+      "slug": "arrangement-markers",
+      "name": "fl-studio-arrangement-markers",
+      "title": "编排克隆与时间标记",
+      "description": "比较不同编排，跳过指定区域，将拍号变化限定到选区。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "编排",
+        "时间标记",
+        "拍号"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · The Playlist",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist.htm"
+        },
+        {
+          "title": "Image-Line · Keyboard & Mouse Shortcuts",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/basics_shortcuts.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/arrangement-markers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/arrangement-markers/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/arrangement-markers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/arrangement-markers/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/arrangement-markers/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "playlist"
+    },
+    {
+      "id": "fl-studio/zh-CN/articulation",
+      "slug": "articulation",
+      "name": "fl-studio-articulation",
+      "title": "发音控制、快速连奏与粘合",
+      "description": "消除间隙，改变发音长度，粘合同音高音符以减少重复起音。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "发音控制",
+        "快速连奏",
+        "粘合"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Piano roll Menu",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/pianoroll_menu.htm"
+        },
+        {
+          "title": "Image-Line · Piano roll",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/pianoroll.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/articulation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/articulation/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/articulation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/articulation/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/articulation/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "piano-roll"
+    },
+    {
+      "id": "fl-studio/zh-CN/audio-performance",
+      "slug": "audio-performance",
+      "name": "fl-studio-audio-performance",
+      "title": "音频缓冲与智能禁用",
+      "description": "平衡监听延迟与处理时间，让需连续运行的插件保持启用。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "缓冲长度",
+        "智能禁用",
+        "ASIO"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Audio settings",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/envsettings_audio.htm"
+        },
+        {
+          "title": "Image-Line · Optimizing FL Studio Performance",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/app_opt.htm"
+        },
+        {
+          "title": "Image-Line · Tools menu",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/menu_tools.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/audio-performance/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/audio-performance/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/audio-performance/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/audio-performance/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/audio-performance/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "project"
+    },
+    {
+      "id": "fl-studio/zh-CN/automation-clips",
+      "slug": "automation-clips",
+      "name": "fl-studio-automation-clips",
+      "title": "创建自动控制剪辑与限定范围",
+      "description": "访问原生或 VST 参数，用最小值和最大值缩放剪辑输出。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "自动控制剪辑",
+        "上次调节",
+        "最小值与最大值"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Automation Clips - Playlist",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist_automationclip.htm"
+        },
+        {
+          "title": "Image-Line · Linking External Controllers",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/automation_linking.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/automation-clips/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/automation-clips/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/automation-clips/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/automation-clips/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/automation-clips/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "automation"
+    },
+    {
+      "id": "fl-studio/zh-CN/automation-shapes",
+      "slug": "automation-shapes",
+      "name": "fl-studio-automation-shapes",
+      "title": "自动控制节点、张力与 LFO 模式",
+      "description": "塑造过渡曲线，绘制阶梯调制，用振荡器乘以原包络。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "张力",
+        "保持",
+        "脉冲",
+        "LFO"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Automation Clips - Playlist",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist_automationclip.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/automation-shapes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/automation-shapes/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/automation-shapes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/automation-shapes/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/automation-shapes/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "automation"
+    },
+    {
+      "id": "fl-studio/zh-CN/bus-routing",
+      "slug": "bus-routing",
+      "name": "fl-studio-bus-routing",
+      "title": "混音器发送、侧链与子混音",
+      "description": "保留并行发送，替换直达主轨的路径，或仅馈送检测信号。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "子混音",
+        "侧链",
+        "发送",
+        "总线"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Mixer Explained",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/mixer.htm"
+        },
+        {
+          "title": "Image-Line · Mixer Menu",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/mixer_mixermenu.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/bus-routing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/bus-routing/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/bus-routing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/bus-routing/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/bus-routing/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "mixer"
+    },
+    {
+      "id": "fl-studio/zh-CN/channel-routing",
+      "slug": "channel-routing",
+      "name": "fl-studio-channel-routing",
+      "title": "选择通道与分配混音器轨道",
+      "description": "将所选音源分配到空闲插入轨、同一目标或连续的混音器轨道。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "通道路由",
+        "混音器分配",
+        "插入轨"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Mixer Explained",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/mixer.htm"
+        },
+        {
+          "title": "Image-Line · Channel Rack & Step Sequencer",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/channelrack.htm"
+        },
+        {
+          "title": "Image-Line · Mixer Menu",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/mixer_mixermenu.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/channel-routing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/channel-routing/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/channel-routing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/channel-routing/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/channel-routing/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "rack"
+    },
+    {
+      "id": "fl-studio/zh-CN/chopper",
+      "slug": "chopper",
+      "name": "fl-studio-chopper",
+      "title": "快速切碎与切碎器乐谱",
+      "description": "均匀细分长音，或套用已保存的节奏及重音。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "快速切碎",
+        "切碎器",
+        "绝对样式"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Piano roll Chopper Tool",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/pianoroll_chp.htm"
+        },
+        {
+          "title": "Image-Line · Piano roll Menu",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/pianoroll_menu.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/chopper/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/chopper/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/chopper/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/chopper/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/chopper/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "piano-roll"
+    },
+    {
+      "id": "fl-studio/zh-CN/chords",
+      "slug": "chords",
+      "name": "fl-studio-chords",
+      "title": "和弦印章与生成和弦进行",
+      "description": "放置固定音程，或围绕现有音符生成和弦并锁定声部配置。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "印章",
+        "和弦进行工具",
+        "分析"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Piano roll Chord Progression Tool",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/pianoroll_chordprogression.htm"
+        },
+        {
+          "title": "Image-Line · Piano roll Menu",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/pianoroll_menu.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/chords/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/chords/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/chords/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/chords/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/chords/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "piano-roll"
+    },
+    {
+      "id": "fl-studio/zh-CN/clip-fades",
+      "slug": "clip-fades",
+      "name": "fl-studio-clip-fades",
+      "title": "剪辑增益、淡化与交叉淡化",
+      "description": "按分贝调整单个实例的增益，弯曲淡化线并联动重叠手柄。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "剪辑增益",
+        "淡化手柄",
+        "自动交叉淡化"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Audio Clips - Playlist",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist_audioclip.htm"
+        },
+        {
+          "title": "Image-Line · The Playlist",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/clip-fades/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/clip-fades/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/clip-fades/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/clip-fades/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/clip-fades/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "playlist"
+    },
+    {
+      "id": "fl-studio/zh-CN/consolidate",
+      "slug": "consolidate",
+      "name": "fl-studio-consolidate",
+      "title": "合并选区或冻结轨道",
+      "description": "原位渲染播放列表素材，保持起点对齐并避免重复处理效果。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "合并播放列表选区",
+        "冻结",
+        "渲染"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · The Playlist",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist.htm"
+        },
+        {
+          "title": "Image-Line · Exporting Audio & MIDI",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/fformats_save_export.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/consolidate/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/consolidate/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/consolidate/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/consolidate/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/consolidate/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "playlist"
+    },
+    {
+      "id": "fl-studio/zh-CN/controller-links",
+      "slug": "controller-links",
+      "name": "fl-studio-controller-links",
+      "title": "控制器链接与反向映射",
+      "description": "学习 MIDI CC，共用内部控制器并反向驱动第二个目标。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "链接到控制器",
+        "MIDI CC",
+        "映射公式",
+        "移除冲突"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Linking External Controllers",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/automation_linking.htm"
+        },
+        {
+          "title": "Image-Line · Automation Clips - Playlist",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist_automationclip.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/controller-links/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/controller-links/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/controller-links/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/controller-links/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/controller-links/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "automation"
+    },
+    {
+      "id": "fl-studio/zh-CN/convolver",
+      "slug": "convolver",
+      "name": "fl-studio-convolver",
+      "title": "Fruity Convolver 脉冲响应塑形",
+      "description": "在插入轨或返回轨编辑脉冲衰减、均衡与湿声比例。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Fruity Convolver",
+        "脉冲响应",
+        "混响"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Fruity Convolver Effect Plugin",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Fruity%20Convolver.htm"
+        },
+        {
+          "title": "Image-Line · Mixer Explained",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/mixer.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/convolver/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/convolver/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/convolver/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/convolver/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/convolver/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "effects"
+    },
+    {
+      "id": "fl-studio/zh-CN/delay-compensation",
+      "slug": "delay-compensation",
+      "name": "fl-studio-delay-compensation",
+      "title": "自动与手动延迟补偿",
+      "description": "对齐延迟轨道，校正插件报告的延迟，区分录音放置偏移。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "自动延迟补偿",
+        "轨道延迟",
+        "输入延迟"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Mixer Track Effects",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/mixer_trackprops.htm"
+        },
+        {
+          "title": "Image-Line · Mixer Menu",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/mixer_mixermenu.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/delay-compensation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/delay-compensation/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/delay-compensation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/delay-compensation/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/delay-compensation/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "mixer"
+    },
+    {
+      "id": "fl-studio/zh-CN/edison-clean",
+      "slug": "edison-clean",
+      "name": "fl-studio-edison-clean",
+      "title": "Edison 噪声采样、修剪与归一化",
+      "description": "学习底噪，监听被消除的声音，在峰值归一化前修剪安静边缘。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Edison",
+        "降噪",
+        "修剪边缘噪声",
+        "归一化"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Edison - Menu buttons",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Edison_3.htm"
+        },
+        {
+          "title": "Image-Line · Audio Editor - Noise Removal Tool",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/editortool_clean.htm"
+        },
+        {
+          "title": "Image-Line · Edison - Special controls",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Edison_5.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/edison-clean/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/edison-clean/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/edison-clean/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/edison-clean/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/edison-clean/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "editors"
+    },
+    {
+      "id": "fl-studio/zh-CN/edison-convolution",
+      "slug": "edison-convolution",
+      "name": "fl-studio-edison-convolution",
+      "title": "Edison 模糊与卷积混响",
+      "description": "沿时间扩散瞬态，或把脉冲响应应用到选中的波形。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Edison",
+        "模糊",
+        "卷积混响"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Edison - Menu buttons",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Edison_3.htm"
+        },
+        {
+          "title": "Image-Line · Audio Editor - Blur Tool",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/editortool_blur.htm"
+        },
+        {
+          "title": "Image-Line · Audio Editor - Convolution Reverb",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/editortool_reverb.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/edison-convolution/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/edison-convolution/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/edison-convolution/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/edison-convolution/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/edison-convolution/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "editors"
+    },
+    {
+      "id": "fl-studio/zh-CN/edison-record",
+      "slug": "edison-record",
+      "name": "fl-studio-edison-record",
+      "title": "Edison 录音、标记与传送",
+      "description": "按电平或播放状态触发录音，标记范围，将选区拖入剪辑或采样器。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Edison",
+        "输入触发",
+        "播放触发",
+        "区域"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Edison - Recording options",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Edison_2.htm"
+        },
+        {
+          "title": "Image-Line · Edison - Menu buttons",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Edison_3.htm"
+        },
+        {
+          "title": "Image-Line · Edison",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Edison.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/edison-record/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/edison-record/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/edison-record/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/edison-record/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/edison-record/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "editors"
+    },
+    {
+      "id": "fl-studio/zh-CN/event-editor",
+      "slug": "event-editor",
+      "name": "fl-studio-event-editor",
+      "title": "样式事件与转换自动控制剪辑",
+      "description": "在样式内绘制控制器事件，简化为播放列表中的独立包络。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "编辑事件",
+        "事件编辑器",
+        "转换为自动控制剪辑"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Event Editor",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/automation_eventeditor.htm"
+        },
+        {
+          "title": "Image-Line · Automation Clips - Playlist",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist_automationclip.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/event-editor/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/event-editor/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/event-editor/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/event-editor/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/event-editor/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "automation"
+    },
+    {
+      "id": "fl-studio/zh-CN/export-tail",
+      "slug": "export-tail",
+      "name": "fl-studio-export-tail",
+      "title": "渲染范围与余音模式",
+      "description": "控制导出终点，选择让延迟和混响尾音延伸、截止或回绕。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "保留余音",
+        "切除余音",
+        "回绕余音"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Exporting Audio & MIDI",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/fformats_save_export.htm"
+        },
+        {
+          "title": "Image-Line · File menu",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/menu_file.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/export-tail/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/export-tail/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/export-tail/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/export-tail/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/export-tail/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "project"
+    },
+    {
+      "id": "fl-studio/zh-CN/fruity-slicer",
+      "slug": "fruity-slicer",
+      "name": "fl-studio-fruity-slicer",
+      "title": "Fruity Slicer 节拍转写与时序",
+      "description": "把循环切片写入乐谱，分别控制触发时序与切片播放时长。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Fruity Slicer",
+        "自动转储",
+        "切片时序"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Fruity Slicer - Instrument",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Fruity%20Slicer.htm"
+        },
+        {
+          "title": "Image-Line · Piano roll",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/pianoroll.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/fruity-slicer/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/fruity-slicer/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/fruity-slicer/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/fruity-slicer/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/fruity-slicer/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "editors"
+    },
+    {
+      "id": "fl-studio/zh-CN/ghost-scale",
+      "slug": "ghost-scale",
+      "name": "fl-studio-ghost-scale",
+      "title": "幽灵通道与音阶吸附",
+      "description": "参照同一样式中的其他声部，区分音阶高亮与音高吸附。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "幽灵通道",
+        "音阶高亮",
+        "吸附到音阶"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Piano roll Menu",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/pianoroll_menu.htm"
+        },
+        {
+          "title": "Image-Line · Piano roll",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/pianoroll.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/ghost-scale/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/ghost-scale/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/ghost-scale/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/ghost-scale/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/ghost-scale/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "piano-roll"
+    },
+    {
+      "id": "fl-studio/zh-CN/gross-beat",
+      "slug": "gross-beat",
+      "name": "fl-studio-gross-beat",
+      "title": "Gross Beat 时间槽与音量门控",
+      "description": "读取时间缓冲，平滑阶梯门控，并自动切换同步槽位。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Gross Beat",
+        "时间槽",
+        "音量门控"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Gross Beat",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Gross%20Beat.htm"
+        },
+        {
+          "title": "Image-Line · Automation Clips - Playlist",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist_automationclip.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/gross-beat/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/gross-beat/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/gross-beat/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/gross-beat/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/gross-beat/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "effects"
+    },
+    {
+      "id": "fl-studio/zh-CN/initialized-controls",
+      "slug": "initialized-controls",
+      "name": "fl-studio-initialized-controls",
+      "title": "初始化控件与播放时复位",
+      "description": "查找保存的乐曲起始值，清除删除剪辑后仍然存在的复位事件。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "初始化控件",
+        "初始化乐曲",
+        "删除事件"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Automation Clips - Playlist",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist_automationclip.htm"
+        },
+        {
+          "title": "Image-Line · The Browser",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/browser.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/initialized-controls/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/initialized-controls/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/initialized-controls/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/initialized-controls/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/initialized-controls/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "automation"
+    },
+    {
+      "id": "fl-studio/zh-CN/insert-chain",
+      "slug": "insert-chain",
+      "name": "fl-studio-insert-chain",
+      "title": "插入顺序、轨道均衡与立体声宽度",
+      "description": "追踪十个串联效果槽，调整各槽混合量并收窄立体声。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "效果槽",
+        "轨道均衡",
+        "立体声分离"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Mixer Explained",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/mixer.htm"
+        },
+        {
+          "title": "Image-Line · Effects Slots",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/mixer_plugin.htm"
+        },
+        {
+          "title": "Image-Line · Mixer Track Effects",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/mixer_trackprops.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/insert-chain/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/insert-chain/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/insert-chain/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/insert-chain/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/insert-chain/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "mixer"
+    },
+    {
+      "id": "fl-studio/zh-CN/internal-controllers",
+      "slug": "internal-controllers",
+      "name": "fl-studio-internal-controllers",
+      "title": "公式与包络控制器",
+      "description": "用公式组合归一化信号，或用钢琴卷帘音符重复触发调制。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Fruity Formula Controller",
+        "Fruity Envelope Controller",
+        "发音控制器"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Fruity Formula Controller - Generator",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Fruity%20Formula%20Controller.htm"
+        },
+        {
+          "title": "Image-Line · Fruity Envelope Controller - Generator",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Fruity%20Envelope%20Controller.htm"
+        },
+        {
+          "title": "Image-Line · Internal Controllers",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/automation_internal.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/internal-controllers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/internal-controllers/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/internal-controllers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/internal-controllers/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/internal-controllers/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "automation"
+    },
+    {
+      "id": "fl-studio/zh-CN/layer-split",
+      "slug": "layer-split",
+      "name": "fl-studio-layer-split",
+      "title": "Layer 子通道与按通道拆分样式",
+      "description": "将一份乐谱分发给多个乐器，或把已有声部分拆成独立样式。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Layer",
+        "设置子通道",
+        "按通道拆分"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Channel Settings - Layer",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/chansettings_layer.htm"
+        },
+        {
+          "title": "Image-Line · Patterns menu",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/menu_patterns.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/layer-split/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/layer-split/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/layer-split/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/layer-split/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/layer-split/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "rack"
+    },
+    {
+      "id": "fl-studio/zh-CN/limiter-sidechain",
+      "slug": "limiter-sidechain",
+      "name": "fl-studio-limiter-sidechain",
+      "title": "Fruity Limiter 侧链压缩",
+      "description": "按名称选择检测输入，设置压缩深度、拐点和恢复时间。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Fruity Limiter",
+        "侧链压缩",
+        "闪避"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Fruity Limiter - Effect Plugin",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Fruity%20Limiter.htm"
+        },
+        {
+          "title": "Image-Line · Mixer Explained",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/mixer.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/limiter-sidechain/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/limiter-sidechain/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/limiter-sidechain/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/limiter-sidechain/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/limiter-sidechain/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "mixer"
+    },
+    {
+      "id": "fl-studio/zh-CN/loop-takes",
+      "slug": "loop-takes",
+      "name": "fl-studio-loop-takes",
+      "title": "循环录音与分遍轨道",
+      "description": "分遍录制对齐的片段，控制叠加回放，避免把前几遍重复录入。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "循环录音",
+        "混合录音",
+        "分遍录音"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Audio Recording",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/recording_audio.htm"
+        },
+        {
+          "title": "Image-Line · The Playlist",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/loop-takes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/loop-takes/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/loop-takes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/loop-takes/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/loop-takes/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "mixer"
+    },
+    {
+      "id": "fl-studio/zh-CN/make-unique",
+      "slug": "make-unique",
+      "name": "fl-studio-make-unique",
+      "title": "设为唯一与独立采样副本",
+      "description": "选择独立编辑剪辑设置、样式音符或磁盘音频文件。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "设为唯一",
+        "设为唯一采样",
+        "音频剪辑"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · The Playlist",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist.htm"
+        },
+        {
+          "title": "Image-Line · Audio Clips - Playlist",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist_audioclip.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/make-unique/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/make-unique/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/make-unique/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/make-unique/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/make-unique/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "playlist"
+    },
+    {
+      "id": "fl-studio/zh-CN/mixer-layout",
+      "slug": "mixer-layout",
+      "name": "fl-studio-mixer-layout",
+      "title": "混音器布局、分隔线与停靠",
+      "description": "调整插入轨密度，显示效果槽，滚动时保留常用轨道。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "布局",
+        "停靠",
+        "分隔线"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Mixer Explained",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/mixer.htm"
+        },
+        {
+          "title": "Image-Line · Mixer Menu",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/mixer_mixermenu.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/mixer-layout/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/mixer-layout/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/mixer-layout/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/mixer-layout/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/mixer-layout/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "mixer"
+    },
+    {
+      "id": "fl-studio/zh-CN/newtime",
+      "slug": "newtime",
+      "name": "fl-studio-newtime",
+      "title": "NewTime 变形标记与律动",
+      "description": "固定周围瞬态，仅让指定事件靠近律动网格。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "NewTime",
+        "变形标记",
+        "律动"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · NewTime",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Newtime.htm"
+        },
+        {
+          "title": "Image-Line · The Playlist",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/newtime/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/newtime/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/newtime/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/newtime/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/newtime/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "editors"
+    },
+    {
+      "id": "fl-studio/zh-CN/newtone",
+      "slug": "newtone",
+      "name": "fl-studio-newtone",
+      "title": "NewTone 音高校正、时序与 MIDI 传送",
+      "description": "校正音高中心与漂移，调整过渡并把检测到的音符发送到乐器。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "NewTone",
+        "音高校正",
+        "音频转 MIDI"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · NewTone",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Newtone.htm"
+        },
+        {
+          "title": "Image-Line · The Playlist",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/newtone/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/newtone/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/newtone/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/newtone/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/newtone/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "editors"
+    },
+    {
+      "id": "fl-studio/zh-CN/note-levels",
+      "slug": "note-levels",
+      "name": "fl-studio-note-levels",
+      "title": "音符控制栏与随机力度人性化",
+      "description": "逐音编辑力度、声像和微调音高，在保留旋律的同时加入细微变化。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "随机化",
+        "人性化",
+        "力度",
+        "微调音高"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Piano roll",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/pianoroll.htm"
+        },
+        {
+          "title": "Image-Line · Piano Roll Randomize Tool",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/pianoroll_random.htm"
+        },
+        {
+          "title": "Image-Line · Piano roll Scale Tool",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/pianoroll_scale.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/note-levels/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/note-levels/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/note-levels/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/note-levels/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/note-levels/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "piano-roll"
+    },
+    {
+      "id": "fl-studio/zh-CN/patcher-bands",
+      "slug": "patcher-bands",
+      "name": "fl-studio-patcher-bands",
+      "title": "Patcher 内的 Frequency Splitter 分频",
+      "description": "开放独立频段输出，设置分频点，合并频段并避免重复主输出。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Patcher",
+        "Frequency Splitter",
+        "分频"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Patcher",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Patcher.htm"
+        },
+        {
+          "title": "Image-Line · Frequency Splitter",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Frequency%20Splitter.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/patcher-bands/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/patcher-bands/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/patcher-bands/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/patcher-bands/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/patcher-bands/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "effects"
+    },
+    {
+      "id": "fl-studio/zh-CN/patcher-parallel",
+      "slug": "patcher-parallel",
+      "name": "fl-studio-patcher-parallel",
+      "title": "Patcher 并行效果与干声路径",
+      "description": "把音频分送到独立效果链，与可调干声合并输出。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Patcher",
+        "并行效果",
+        "干湿混合"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Patcher",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Patcher.htm"
+        },
+        {
+          "title": "Image-Line · Effects Slots",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/mixer_plugin.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/patcher-parallel/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/patcher-parallel/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/patcher-parallel/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/patcher-parallel/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/patcher-parallel/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "effects"
+    },
+    {
+      "id": "fl-studio/zh-CN/patcher-surface",
+      "slug": "patcher-surface",
+      "name": "fl-studio-patcher-surface",
+      "title": "Patcher 控制面板宏旋钮",
+      "description": "开放参数端口，让一个宏旋钮驱动多个目标，并用公式反转其中一路。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Patcher",
+        "Control Surface",
+        "宏旋钮"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Patcher",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Patcher.htm"
+        },
+        {
+          "title": "Image-Line · Fruity Formula Controller - Generator",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Fruity%20Formula%20Controller.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/patcher-surface/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/patcher-surface/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/patcher-surface/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/patcher-surface/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/patcher-surface/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "effects"
+    },
+    {
+      "id": "fl-studio/zh-CN/pattern-song",
+      "slug": "pattern-song",
+      "name": "fl-studio-pattern-song",
+      "title": "样式与乐曲播放模式",
+      "description": "切换播放范围，查找空样式，区分样式音符和通道的共用设置。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "样式模式",
+        "乐曲模式",
+        "克隆"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Channel Rack & Step Sequencer",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/channelrack.htm"
+        },
+        {
+          "title": "Image-Line · Patterns menu",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/menu_patterns.htm"
+        },
+        {
+          "title": "Image-Line · The Playlist",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/pattern-song/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/pattern-song/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/pattern-song/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/pattern-song/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/pattern-song/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "rack"
+    },
+    {
+      "id": "fl-studio/zh-CN/peak-controller",
+      "slug": "peak-controller",
+      "name": "fl-studio-peak-controller",
+      "title": "Fruity Peak Controller 峰值调制",
+      "description": "用双极性深度、衰减与可选 LFO 将音频峰值转换为参数变化。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Fruity Peak Controller",
+        "峰值跟随",
+        "衰减"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Fruity Peak Controller - Effect Generator",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Fruity%20Peak%20Controller.htm"
+        },
+        {
+          "title": "Image-Line · Linking External Controllers",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/automation_linking.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/peak-controller/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/peak-controller/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/peak-controller/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/peak-controller/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/peak-controller/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "automation"
+    },
+    {
+      "id": "fl-studio/zh-CN/playlist-tools",
+      "slug": "playlist-tools",
+      "name": "fl-studio-playlist-tools",
+      "title": "绘制、刷入、切片、静音与滑移",
+      "description": "重复放置剪辑，跨轨切片，在固定边界内滑动源内容。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "刷入",
+        "滑移编辑",
+        "切片",
+        "静音"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · The Playlist",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist.htm"
+        },
+        {
+          "title": "Image-Line · Keyboard & Mouse Shortcuts",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/basics_shortcuts.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/playlist-tools/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/playlist-tools/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/playlist-tools/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/playlist-tools/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/playlist-tools/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "playlist"
+    },
+    {
+      "id": "fl-studio/zh-CN/plugin-scan",
+      "slug": "plugin-scan",
+      "name": "fl-studio-plugin-scan",
+      "title": "插件管理器扫描与收藏",
+      "description": "查找 VST3、AU 与 CLAP 插件，验证乐器类型并加入插件选取器。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "插件管理器",
+        "验证插件",
+        "VST3",
+        "AU",
+        "CLAP"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Installing Plugins",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/basics_externalplugins.htm"
+        },
+        {
+          "title": "Image-Line · Plugin Standards",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins_supported.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/plugin-scan/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/plugin-scan/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/plugin-scan/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/plugin-scan/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/plugin-scan/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "project"
+    },
+    {
+      "id": "fl-studio/zh-CN/pre-fader",
+      "slug": "pre-fader",
+      "name": "fl-studio-pre-fader",
+      "title": "用 Fruity Send 设置推子前发送",
+      "description": "从指定效果槽取出信号，独立控制干声直通与发送量。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Fruity Send",
+        "推子前",
+        "推子后"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Mixer Explained",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/mixer.htm"
+        },
+        {
+          "title": "Image-Line · Fruity Send - Effect Plugin",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Fruity%20Send.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/pre-fader/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/pre-fader/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/pre-fader/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/pre-fader/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/pre-fader/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "mixer"
+    },
+    {
+      "id": "fl-studio/zh-CN/project-files",
+      "slug": "project-files",
+      "name": "fl-studio-project-files",
+      "title": "工程数据文件夹与未使用的剪辑",
+      "description": "收集采样，指定工程录音目录，清理未使用的音频剪辑通道。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "工程数据文件夹",
+        "清除未使用的音频剪辑",
+        "FLP"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Project general settings",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/songsettings_settings.htm"
+        },
+        {
+          "title": "Image-Line · Tools menu",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/menu_tools.htm"
+        },
+        {
+          "title": "Image-Line · File menu",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/menu_file.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/project-files/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/project-files/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/project-files/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/project-files/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/project-files/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "project"
+    },
+    {
+      "id": "fl-studio/zh-CN/quantize",
+      "slug": "quantize",
+      "name": "fl-studio-quantize",
+      "title": "快速量化与律动模板",
+      "description": "独立吸附起点或终点，按比例混入模板时序与力度。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "快速量化",
+        "律动模板",
+        "起始时间"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Piano roll Quantizer",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/pianoroll_qnt.htm"
+        },
+        {
+          "title": "Image-Line · Piano roll Menu",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/pianoroll_menu.htm"
+        },
+        {
+          "title": "Image-Line · Keyboard & Mouse Shortcuts",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/basics_shortcuts.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/quantize/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/quantize/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/quantize/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/quantize/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/quantize/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "piano-roll"
+    },
+    {
+      "id": "fl-studio/zh-CN/recording-pickup",
+      "slug": "recording-pickup",
+      "name": "fl-studio-recording-pickup",
+      "title": "录音输入与取音位置",
+      "description": "只录声卡输入，或逐级包含内部路由、效果、均衡及推子动作。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "音频录制",
+        "外部输入",
+        "效果后",
+        "监听"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Audio Recording",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/recording_audio.htm"
+        },
+        {
+          "title": "Image-Line · Mixer Track Effects",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/mixer_trackprops.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/recording-pickup/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/recording-pickup/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/recording-pickup/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/recording-pickup/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/recording-pickup/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "mixer"
+    },
+    {
+      "id": "fl-studio/zh-CN/render-quality",
+      "slug": "render-quality",
+      "name": "fl-studio-render-quality",
+      "title": "渲染质量、位深与抖动",
+      "description": "设置工程采样率、离线插值和最终 16 位噪声整形。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "重采样",
+        "抖动",
+        "位深",
+        "插件高质量模式"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Exporting Audio & MIDI",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/fformats_save_export.htm"
+        },
+        {
+          "title": "Image-Line · Audio settings",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/envsettings_audio.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/render-quality/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/render-quality/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/render-quality/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/render-quality/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/render-quality/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "project"
+    },
+    {
+      "id": "fl-studio/zh-CN/riff-machine",
+      "slug": "riff-machine",
+      "name": "fl-studio-riff-machine",
+      "title": "Riff Machine 乐句变换",
+      "description": "分阶段控制音符生成、琶音、镜像、律动与最终音域。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Riff Machine",
+        "琶音",
+        "音域限制"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Piano Roll Riff Machine",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/pianoroll_riff.htm"
+        },
+        {
+          "title": "Image-Line · Piano roll Menu",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/pianoroll_menu.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/riff-machine/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/riff-machine/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/riff-machine/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/riff-machine/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/riff-machine/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "piano-roll"
+    },
+    {
+      "id": "fl-studio/zh-CN/sampler-envelope",
+      "slug": "sampler-envelope",
+      "name": "fl-studio-sampler-envelope",
+      "title": "音量包络与切断组",
+      "description": "塑造音符释放段，限制低音重叠，并设置踩镲的单向切断关系。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "音量包络",
+        "自切断",
+        "切断组",
+        "808"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Sampler envelopes and LFOs",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/chansettings_ins.htm"
+        },
+        {
+          "title": "Image-Line · Miscellaneous channel settings",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/chansettings_misc.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/sampler-envelope/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/sampler-envelope/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/sampler-envelope/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/sampler-envelope/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/sampler-envelope/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "rack"
+    },
+    {
+      "id": "fl-studio/zh-CN/sampler-time",
+      "slug": "sampler-time",
+      "name": "fl-studio-sampler-time",
+      "title": "采样器音高与时间模式",
+      "description": "按拍设置采样时长，独立调整音高、长度与实时共振峰。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "采样器",
+        "重采样",
+        "Stretch Pro",
+        "e3 Generic"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Sampler Channel",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/chansettings_sampler.htm"
+        },
+        {
+          "title": "Image-Line · Audio Clips - Playlist",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist_audioclip.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/sampler-time/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/sampler-time/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/sampler-time/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/sampler-time/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/sampler-time/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "rack"
+    },
+    {
+      "id": "fl-studio/zh-CN/score-log",
+      "slug": "score-log",
+      "name": "fl-studio-score-log",
+      "title": "从乐谱日志恢复演奏音符",
+      "description": "把最近的键盘或 MIDI 演奏恢复到样式，保留各音符的通道归属。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "乐谱日志",
+        "转储乐谱日志",
+        "MIDI"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Tools menu",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/menu_tools.htm"
+        },
+        {
+          "title": "Image-Line · Patterns menu",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/menu_patterns.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/score-log/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/score-log/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/score-log/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/score-log/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/score-log/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "piano-roll"
+    },
+    {
+      "id": "fl-studio/zh-CN/slicex",
+      "slug": "slicex",
+      "name": "fl-studio-slicex",
+      "title": "Slicex 双采样盘、区域滤波与输出",
+      "description": "把鼓切片映射到音符，共用发音控制器并逐区设置混音器输出偏移。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Slicex",
+        "区域设置",
+        "输出偏移"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Slicex",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Slicex.htm"
+        },
+        {
+          "title": "Image-Line · Slicex - Articulation Panel",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Slicex%20Articulator.htm"
+        },
+        {
+          "title": "Image-Line · Slicex - Wave Editor",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Slicex%20Editor.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/slicex/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/slicex/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/slicex/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/slicex/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/slicex/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "editors"
+    },
+    {
+      "id": "fl-studio/zh-CN/slides",
+      "slug": "slides",
+      "name": "fl-studio-slides",
+      "title": "滑音音符与连滑音",
+      "description": "设置滑音时长，用音符颜色隔离声部，并控制第三方乐器弯音。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "滑音音符",
+        "连滑音",
+        "弯音"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Piano roll",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/pianoroll.htm"
+        },
+        {
+          "title": "Image-Line · Keyboard & Mouse Shortcuts",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/basics_shortcuts.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/slides/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/slides/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/slides/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/slides/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/slides/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "piano-roll"
+    },
+    {
+      "id": "fl-studio/zh-CN/split-mixer",
+      "slug": "split-mixer",
+      "name": "fl-studio-split-mixer",
+      "title": "拆分混音器轨道与裁除补偿静音",
+      "description": "分轨导出对齐的 WAV，区分总线、主轨处理与延迟补偿填充。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "拆分混音器轨道",
+        "分轨",
+        "裁除 PDC 静音"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Exporting Audio & MIDI",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/fformats_save_export.htm"
+        },
+        {
+          "title": "Image-Line · The Playlist",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/split-mixer/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/split-mixer/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/split-mixer/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/split-mixer/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/split-mixer/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "project"
+    },
+    {
+      "id": "fl-studio/zh-CN/stem-separation",
+      "slug": "stem-separation",
+      "name": "fl-studio-stem-separation",
+      "title": "从采样提取分轨",
+      "description": "从混合音频分离鼓、贝斯、人声和其他乐器，并独立分配路由。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "从采样提取分轨",
+        "分轨分离",
+        "人声"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Stem Separation",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist_stemseparation.htm"
+        },
+        {
+          "title": "Image-Line · The Playlist",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/stem-separation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/stem-separation/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/stem-separation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/stem-separation/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/stem-separation/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "playlist"
+    },
+    {
+      "id": "fl-studio/zh-CN/step-graph",
+      "slug": "step-graph",
+      "name": "fl-studio-step-graph",
+      "title": "步进音序器与图形编辑器",
+      "description": "设置步进触发位置，逐步编辑音符属性和起音偏移。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "步进音序器",
+        "图形编辑器",
+        "偏移"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Channel Rack & Step Sequencer",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/channelrack.htm"
+        },
+        {
+          "title": "Image-Line · Keyboard & Mouse Shortcuts",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/basics_shortcuts.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/step-graph/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/step-graph/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/step-graph/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/step-graph/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/step-graph/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "rack"
+    },
+    {
+      "id": "fl-studio/zh-CN/step-loops",
+      "slug": "step-loops",
+      "name": "fl-studio-step-loops",
+      "title": "通道循环与摇摆混合",
+      "description": "在同一样式内循环不同长度的序列，固化重复步进并逐通道调整摇摆。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "高级循环",
+        "摇摆混合",
+        "写入样式"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Channel Rack & Step Sequencer",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/channelrack.htm"
+        },
+        {
+          "title": "Image-Line · Miscellaneous channel settings",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/chansettings_misc.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/step-loops/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/step-loops/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/step-loops/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/step-loops/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/step-loops/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "rack"
+    },
+    {
+      "id": "fl-studio/zh-CN/strum",
+      "slug": "strum",
+      "name": "fl-studio-strum",
+      "title": "扫弦器时序与力度",
+      "description": "向上或向下错开和弦起音，单独调整音尾。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "扫弦器",
+        "力度",
+        "保留终点"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Piano roll Strum Tool",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/pianoroll_strum.htm"
+        },
+        {
+          "title": "Image-Line · Piano roll Menu",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/pianoroll_menu.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/strum/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/strum/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/strum/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/strum/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/strum/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "piano-roll"
+    },
+    {
+      "id": "fl-studio/zh-CN/tempo-fit",
+      "slug": "tempo-fit",
+      "name": "fl-studio-tempo-fit",
+      "title": "检测速度、匹配速度与拉伸",
+      "description": "选择要改变的速度，在裁剪和拉伸之间切换剪辑边缘行为。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "匹配速度",
+        "检测速度",
+        "拉伸",
+        "BPM"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · The Playlist",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist.htm"
+        },
+        {
+          "title": "Image-Line · Sampler Channel",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/chansettings_sampler.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/tempo-fit/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/tempo-fit/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/tempo-fit/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/tempo-fit/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/tempo-fit/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "playlist"
+    },
+    {
+      "id": "fl-studio/zh-CN/track-groups",
+      "slug": "track-groups",
+      "name": "fl-studio-track-groups",
+      "title": "轨道编组与锁定到内容",
+      "description": "嵌套播放列表行，联动组静音，固定轨道的绘制来源。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "轨道编组",
+        "锁定到内容",
+        "整组独奏"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · The Playlist",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/track-groups/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/track-groups/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/track-groups/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/track-groups/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/track-groups/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "playlist"
+    },
+    {
+      "id": "fl-studio/zh-CN/track-mode",
+      "slug": "track-mode",
+      "name": "fl-studio-track-mode",
+      "title": "乐器轨道与音频轨道",
+      "description": "将播放列表轨道头与乐器、混音器插入轨链接，或恢复自由编排。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "轨道模式",
+        "乐器轨道",
+        "音频轨道"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · The Playlist",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/playlist.htm"
+        },
+        {
+          "title": "Image-Line · Channel Rack & Step Sequencer",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/channelrack.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/track-mode/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/track-mode/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/track-mode/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/track-mode/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/track-mode/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "rack"
+    },
+    {
+      "id": "fl-studio/zh-CN/wave-candy",
+      "slug": "wave-candy",
+      "name": "fl-studio-wave-candy",
+      "title": "Wave Candy 电平与立体声分析",
+      "description": "跟随所选插入轨，读取波形、频谱、峰值与立体声图形。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Wave Candy",
+        "频谱",
+        "矢量示波器"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Wave Candy - Visual Effect",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/Wave%20Candy.htm"
+        },
+        {
+          "title": "Image-Line · Mixer Explained",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/mixer.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/wave-candy/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/wave-candy/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/wave-candy/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/wave-candy/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/wave-candy/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "effects"
+    },
+    {
+      "id": "fl-studio/zh-CN/workspace",
+      "slug": "workspace",
+      "name": "fl-studio-workspace",
+      "title": "工作区焦点、缩放与界面语言",
+      "description": "轮换编辑窗口，将插件移出主窗口，并切换 FL Studio 显示语言。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "常规设置",
+        "分离窗口",
+        "界面缩放"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · General settings",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/envsettings_general.htm"
+        },
+        {
+          "title": "Image-Line · Keyboard & Mouse Shortcuts",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/basics_shortcuts.htm"
+        },
+        {
+          "title": "Image-Line · Plugin Wrapper",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/plugins/wrapper.htm"
+        },
+        {
+          "title": "FL Studio 中文官网 · 简体中文界面设置",
+          "url": "https://www.flstudiochina.com/news/fl-208zh.html"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/workspace/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/workspace/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/workspace/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/workspace/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/workspace/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "rack"
+    },
+    {
+      "id": "fl-studio/zh-CN/zipped-package",
+      "slug": "zipped-package",
+      "name": "fl-studio-zipped-package",
+      "title": "压缩循环包与工程版本",
+      "description": "将 FLP 与引用的采样一起归档，区分插件依赖与已收集的媒体。",
+      "app": "fl-studio",
+      "appName": "FL Studio",
+      "appVersion": "2024–2025",
+      "category": "audio",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "压缩循环包",
+        "归档",
+        "保存新版本"
+      ],
+      "sources": [
+        {
+          "title": "Image-Line · Project file formats",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/fformats_project.htm"
+        },
+        {
+          "title": "Image-Line · File menu",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/menu_file.htm"
+        },
+        {
+          "title": "Image-Line · Project general settings",
+          "url": "https://www.image-line.com/fl-studio-learning/fl-studio-online-manual/html/songsettings_settings.htm"
+        }
+      ],
+      "path": "skills/audio/fl-studio/zh-CN/zipped-package/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/audio/fl-studio/zh-CN/zipped-package/SKILL.md",
+      "webPath": "skills/audio/fl-studio/zh-CN/zipped-package/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/fl-studio/zh-CN/zipped-package/",
+      "assets": [
+        "skills/audio/fl-studio/zh-CN/zipped-package/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "project"
     },
     {
       "id": "logic-pro/en/automation-lanes",
