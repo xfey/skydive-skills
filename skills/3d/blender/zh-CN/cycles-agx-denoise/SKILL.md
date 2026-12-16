@@ -1,0 +1,37 @@
+---
+name: blender-cycles-agx-denoise
+title: "平衡 Cycles 采样、降噪和 AgX 色彩管理"
+description: "在同一区域对比两档噪波阈值，保留细节并输出显示图或线性 EXR。"
+app: blender
+app_name: "Blender"
+app_version: "4.5 LTS / 5.0"
+category: 3d
+lang: zh-CN
+os: [macos, windows, linux]
+tags: ["Cycles", "AgX", "OpenImageDenoise", "采样", "色彩管理"]
+sources:
+  - title: "Blender 4.5 · 采样"
+    url: "https://docs.blender.org/manual/zh-hans/4.5/render/cycles/render_settings/sampling.html"
+  - title: "Blender 4.5 · 色彩管理"
+    url: "https://docs.blender.org/manual/zh-hans/4.5/render/color_management.html"
+  - title: "Blender 5.0 · 采样"
+    url: "https://docs.blender.org/manual/zh-hans/5.0/render/cycles/render_settings/sampling.html"
+  - title: "Blender Guru · 10 Easy Ways to Render Faster in Blender"
+    url: "https://www.blenderguru.com/posts/10-easy-ways-to-render-faster-in-blender"
+---
+
+# 平衡 Cycles 采样、降噪和 AgX 色彩管理
+
+测试区域同时框入阴影、高光边缘和细小文字，便于区分噪点和降噪造成的细节损失。
+
+1. 在`渲染属性 → 渲染引擎`选 **Cycles**。摄像机视图按 **Ctrl+B** 框选区域，保持分辨率和布光不变。
+2. 在 **采样 → 渲染** 启用 **噪波阈值 0.03**，设 **最大采样 256、最小采样 0**，让系统决定最小值。首次按 **F12** 前关闭渲染降噪。
+3. 再试 **0.01**。自适应采样会让干净的像素提前结束计算。噪点区若已用完 256 次采样，试把上限提到 **512**。
+
+![自适应采样 · 干净区域提前停止 · 阴影用尽采样上限](./assets/setup-sample.svg)
+
+4. 在采样的 **渲染 → 降噪** 选 **OpenImageDenoise**，通道用反照率与法向，**预过滤 → 精确**。按原尺寸查看细字，笔画发糊就增加原始采样。
+5. 在`色彩管理 → 查看变换`选 **AgX**，**曝光度** 从 **0** 起调。**+1** 会在显示映射前将线性值翻倍。确定曝光后再选 **风格效果**。
+6. 在摄像机视图按 **Ctrl+Option+B**（Windows **Ctrl+Alt+B**）清除区域，重新渲染。PNG 勾选按渲染结果保存以保留 AgX 外观，线性合成则输出 OpenEXR。
+
+![输出路径 · 线性图像 · PNG · OpenEXR](./assets/result-net.svg)

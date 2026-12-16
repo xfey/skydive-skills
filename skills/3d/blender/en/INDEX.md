@@ -1,0 +1,94 @@
+# Blender Skills Index (English)
+
+Open-source 3D suite for modeling, sculpting, shading, rigging, animation, simulation, rendering and compositing.
+
+- **[Package a portable Asset Browser library](./asset-library-packaging/SKILL.md)**
+  - Bundle textures, assign asset catalogs and choose how linked or appended instances reuse data.
+  - `Asset Browser` · `catalogs` · `Pack Resources` · `Link` · `Append`
+- **[Flat panels with Bevel and Weighted Normal](./bevel-weighted-normals/SKILL.md)**
+  - Build a small three-segment bevel and bias the shading toward broad faces on a hard-surface enclosure.
+  - `Bevel` · `Weighted Normal` · `face strength` · `hard surface`
+- **[Editable Boolean recesses without sliver faces](./boolean-panel-cutouts/SKILL.md)**
+  - Keep a live cutter, repair the operands and bevel the cut rim without collapsing the modifier stack.
+  - `Boolean` · `Difference` · `Exact` · `cutter` · `cleanup`
+- **[Solve a moving camera and align the floor](./camera-motion-solve/SKILL.md)**
+  - Track parallax across depths, refine the camera solution and define a measured ground plane for CG inserts.
+  - `motion tracking` · `Movie Clip Editor` · `camera solve` · `parallax`
+- **[Separate camera aim and depth of field](./camera-track-focus/SKILL.md)**
+  - Use two empties to track a subject and pull focus between foreground and background without reframing.
+  - `camera` · `Track To` · `depth of field` · `focus pull` · `Empty`
+- **[Drape pinned cloth over a collider and bake the folds](./cloth-pinned-drape/SKILL.md)**
+  - Use a graded pin group and collision distances appropriate to the grid, then cache a stable drape.
+  - `cloth` · `Pin Group` · `collision` · `cache` · `bake`
+- **[Isolate a product for grading with Cryptomatte](./cryptomatte-selective-grade/SKILL.md)**
+  - Pick multiple object IDs in the Compositor and use their matte to localize a saturation change.
+  - `Cryptomatte` · `Compositor` · `render passes` · `mask` · `grading`
+- **[Balance Cycles sampling, OpenImageDenoise and AgX](./cycles-agx-denoise/SKILL.md)**
+  - Compare a fixed render region at two noise thresholds, preserve fine detail and deliver a display-ready image or linear EXR.
+  - `Cycles` · `AgX` · `OpenImageDenoise` · `sampling` · `EXR`
+- **[Generate a moving wake with Dynamic Paint](./dynamic-paint-waves/SKILL.md)**
+  - Use a moving brush to excite vertex waves, open the boundary and cache a reusable water surface.
+  - `Dynamic Paint` · `Waves` · `Canvas` · `Brush` · `wake`
+- **[Stabilize EEVEE reflections and soft shadows](./eevee-reflections-shadows/SKILL.md)**
+  - Separate screen-trace misses from shadow noise and tune probes, thickness and shadow rays for a moving camera.
+  - `EEVEE Next` · `raytracing` · `screen trace` · `shadows` · `light probe`
+- **[Scatter instances with a painted mask and path clearance](./geometry-nodes-scatter/SKILL.md)**
+  - Multiply vertex weights by a proximity falloff to keep Poisson-distributed rocks clear of a path.
+  - `Geometry Nodes` · `scatter` · `Poisson Disk` · `Geometry Proximity` · `vertex group`
+- **[Sweep a tapered cable with Geometry Nodes](./geometry-nodes-tapered-cable/SKILL.md)**
+  - Drive a circular profile with spline position to taper a cable while keeping its path editable.
+  - `Geometry Nodes` · `Curve to Mesh` · `Spline Parameter` · `cable`
+- **[Loop a mechanical lift in the Graph Editor](./graph-editor-cycles/SKILL.md)**
+  - Control overshoot with Bézier handles and repeat an F-curve without duplicating the turnaround frame.
+  - `Graph Editor` · `F-curve` · `Cycles` · `Auto Clamped` · `animation`
+- **[Ink a 3D object with Grease Pencil Line Art](./grease-pencil-line-art/SKILL.md)**
+  - Extract camera-visible contours and creases, control occlusion levels and bake editable strokes.
+  - `Grease Pencil` · `Line Art` · `contours` · `occlusion` · `NPR`
+- **[Rotate HDRI reflections in the World shader](./hdri-world-rotation/SKILL.md)**
+  - Aim a panoramic light source with a Mapping node and tune illumination independently of its angle.
+  - `HDRI` · `World` · `Environment Texture` · `Mapping` · `reflections`
+- **[Bake tangent normals and AO from high to low poly](./high-low-normal-ao-bake/SKILL.md)**
+  - Choose active image targets, fit a projection cage and save separate normal and occlusion textures in Cycles.
+  - `baking` · `Selected to Active` · `cage` · `normal map` · `ambient occlusion`
+- **[Bend a mirrored tread array along a curve](./mirror-array-curve/SKILL.md)**
+  - Align origins and deformation axes so a single half-tread drives a complete curved walkway.
+  - `Mirror` · `Array` · `Curve` · `Fit Curve` · `modifiers`
+- **[Sculpt panel seams with Multiresolution and Face Sets](./multires-face-sets/SKILL.md)**
+  - Split armor by material, isolate a panel and separate broad silhouette edits from fine seam detail.
+  - `sculpting` · `Multiresolution` · `Face Sets` · `armor`
+- **[Blend a gesture over a repeating NLA walk](./nla-action-blending/SKILL.md)**
+  - Repeat an in-place action and fade a second action in and out without freezing the base pose.
+  - `NLA` · `Action` · `Push Down` · `strip blending` · `animation`
+- **[Wire a metal–roughness PBR material](./principled-pbr-maps/SKILL.md)**
+  - Route color, packed ORM channels and tangent normals through the correct color spaces into Principled BSDF.
+  - `Principled BSDF` · `PBR` · `ORM` · `Normal Map` · `sRGB`
+- **[Break up painted edges with Cycles Pointiness](./procedural-edge-wear/SKILL.md)**
+  - Combine a convex-edge mask and noise to reveal bare metal through paint on a beveled part.
+  - `Cycles` · `Pointiness` · `edge wear` · `Color Ramp` · `Noise Texture`
+- **[Settle and bake a rigid-body stack](./rigid-body-stack/SKILL.md)**
+  - Choose collision shapes, separate time resolution from solver iterations and cache a falling stack.
+  - `rigid body` · `collision` · `solver` · `cache` · `simulation`
+- **[Bind a Rigify character and clean elbow weights](./rigify-weight-cleanup/SKILL.md)**
+  - Fit a metarig, bind to the generated rig and normalize painted deform groups at a bent joint.
+  - `Rigify` · `armature` · `automatic weights` · `Weight Paint` · `skinning`
+- **[Edit with proxies and retime a silent insert](./sequencer-proxy-retime/SKILL.md)**
+  - Generate smaller previews and stretch a video insert to twice its duration with a Speed Control strip.
+  - `Video Sequencer` · `proxy` · `Speed Control` · `slow motion` · `VSE`
+- **[Retopologize a sculpt with snapping and Shrinkwrap](./shrinkwrap-retopology/SKILL.md)**
+  - Lay quad rings over a sculpt and limit projection around lips, eyelids and thin surfaces.
+  - `retopology` · `Shrinkwrap` · `Face Project` · `Mirror`
+- **[Three-point studio lighting with a linked rim](./studio-light-linking/SKILL.md)**
+  - Balance three area lights around a product and restrict the rim to the subject without lighting the backdrop.
+  - `three-point lighting` · `Area` · `Light Linking` · `rim light`
+- **[Hold a machined corner with subdivision support loops](./subdivision-holding-loops/SKILL.md)**
+  - Space quad loops around a rim to control the highlight radius without sharpening the whole shell.
+  - `Subdivision Surface` · `hard surface` · `edge flow` · `Catmull-Clark`
+- **[Paint across UV seams without back-face bleed](./texture-paint-seam-repair/SKILL.md)**
+  - Target one canvas and UV layer, extend paint past island borders and protect hidden surfaces.
+  - `Texture Paint` · `UV` · `bleed` · `occlusion` · `paint slots`
+- **[Triplanar stone with Box projection](./triplanar-box-mapping/SKILL.md)**
+  - Share object-space mapping across color and height maps and blend the three projection axes.
+  - `triplanar` · `Box projection` · `Image Texture` · `Mapping` · `Bump`
+- **[Unwrap a canister at consistent texel density](./uv-seams-texel-density/SKILL.md)**
+  - Cut a cylinder into a side strip and caps, average island scale and pack with a resolution-based margin.
+  - `UV unwrapping` · `seams` · `texel density` · `Pack Islands`

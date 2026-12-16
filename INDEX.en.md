@@ -163,6 +163,41 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 - **[Clean a green-screen matte and suppress edge spill](./skills/video/premiere-pro/en/ultra-key-spill/SKILL.md)** — Read the alpha channel, recover foreground detail and neutralize green edges without eating into the subject.
 - **[Stabilize a walking shot without bending architecture](./skills/video/premiere-pro/en/warp-stabilizer-tuning/SKILL.md)** — Choose a motion model, reveal the moving borders and trade smoothing against crop and perspective distortion.
 
+## 3D & CAD (`3d`)
+
+### [Blender](./skills/3d/blender/en/INDEX.md)
+
+- **[Package a portable Asset Browser library](./skills/3d/blender/en/asset-library-packaging/SKILL.md)** — Bundle textures, assign asset catalogs and choose how linked or appended instances reuse data.
+- **[Flat panels with Bevel and Weighted Normal](./skills/3d/blender/en/bevel-weighted-normals/SKILL.md)** — Build a small three-segment bevel and bias the shading toward broad faces on a hard-surface enclosure.
+- **[Editable Boolean recesses without sliver faces](./skills/3d/blender/en/boolean-panel-cutouts/SKILL.md)** — Keep a live cutter, repair the operands and bevel the cut rim without collapsing the modifier stack.
+- **[Solve a moving camera and align the floor](./skills/3d/blender/en/camera-motion-solve/SKILL.md)** — Track parallax across depths, refine the camera solution and define a measured ground plane for CG inserts.
+- **[Separate camera aim and depth of field](./skills/3d/blender/en/camera-track-focus/SKILL.md)** — Use two empties to track a subject and pull focus between foreground and background without reframing.
+- **[Drape pinned cloth over a collider and bake the folds](./skills/3d/blender/en/cloth-pinned-drape/SKILL.md)** — Use a graded pin group and collision distances appropriate to the grid, then cache a stable drape.
+- **[Isolate a product for grading with Cryptomatte](./skills/3d/blender/en/cryptomatte-selective-grade/SKILL.md)** — Pick multiple object IDs in the Compositor and use their matte to localize a saturation change.
+- **[Balance Cycles sampling, OpenImageDenoise and AgX](./skills/3d/blender/en/cycles-agx-denoise/SKILL.md)** — Compare a fixed render region at two noise thresholds, preserve fine detail and deliver a display-ready image or linear EXR.
+- **[Generate a moving wake with Dynamic Paint](./skills/3d/blender/en/dynamic-paint-waves/SKILL.md)** — Use a moving brush to excite vertex waves, open the boundary and cache a reusable water surface.
+- **[Stabilize EEVEE reflections and soft shadows](./skills/3d/blender/en/eevee-reflections-shadows/SKILL.md)** — Separate screen-trace misses from shadow noise and tune probes, thickness and shadow rays for a moving camera.
+- **[Scatter instances with a painted mask and path clearance](./skills/3d/blender/en/geometry-nodes-scatter/SKILL.md)** — Multiply vertex weights by a proximity falloff to keep Poisson-distributed rocks clear of a path.
+- **[Sweep a tapered cable with Geometry Nodes](./skills/3d/blender/en/geometry-nodes-tapered-cable/SKILL.md)** — Drive a circular profile with spline position to taper a cable while keeping its path editable.
+- **[Loop a mechanical lift in the Graph Editor](./skills/3d/blender/en/graph-editor-cycles/SKILL.md)** — Control overshoot with Bézier handles and repeat an F-curve without duplicating the turnaround frame.
+- **[Ink a 3D object with Grease Pencil Line Art](./skills/3d/blender/en/grease-pencil-line-art/SKILL.md)** — Extract camera-visible contours and creases, control occlusion levels and bake editable strokes.
+- **[Rotate HDRI reflections in the World shader](./skills/3d/blender/en/hdri-world-rotation/SKILL.md)** — Aim a panoramic light source with a Mapping node and tune illumination independently of its angle.
+- **[Bake tangent normals and AO from high to low poly](./skills/3d/blender/en/high-low-normal-ao-bake/SKILL.md)** — Choose active image targets, fit a projection cage and save separate normal and occlusion textures in Cycles.
+- **[Bend a mirrored tread array along a curve](./skills/3d/blender/en/mirror-array-curve/SKILL.md)** — Align origins and deformation axes so a single half-tread drives a complete curved walkway.
+- **[Sculpt panel seams with Multiresolution and Face Sets](./skills/3d/blender/en/multires-face-sets/SKILL.md)** — Split armor by material, isolate a panel and separate broad silhouette edits from fine seam detail.
+- **[Blend a gesture over a repeating NLA walk](./skills/3d/blender/en/nla-action-blending/SKILL.md)** — Repeat an in-place action and fade a second action in and out without freezing the base pose.
+- **[Wire a metal–roughness PBR material](./skills/3d/blender/en/principled-pbr-maps/SKILL.md)** — Route color, packed ORM channels and tangent normals through the correct color spaces into Principled BSDF.
+- **[Break up painted edges with Cycles Pointiness](./skills/3d/blender/en/procedural-edge-wear/SKILL.md)** — Combine a convex-edge mask and noise to reveal bare metal through paint on a beveled part.
+- **[Settle and bake a rigid-body stack](./skills/3d/blender/en/rigid-body-stack/SKILL.md)** — Choose collision shapes, separate time resolution from solver iterations and cache a falling stack.
+- **[Bind a Rigify character and clean elbow weights](./skills/3d/blender/en/rigify-weight-cleanup/SKILL.md)** — Fit a metarig, bind to the generated rig and normalize painted deform groups at a bent joint.
+- **[Edit with proxies and retime a silent insert](./skills/3d/blender/en/sequencer-proxy-retime/SKILL.md)** — Generate smaller previews and stretch a video insert to twice its duration with a Speed Control strip.
+- **[Retopologize a sculpt with snapping and Shrinkwrap](./skills/3d/blender/en/shrinkwrap-retopology/SKILL.md)** — Lay quad rings over a sculpt and limit projection around lips, eyelids and thin surfaces.
+- **[Three-point studio lighting with a linked rim](./skills/3d/blender/en/studio-light-linking/SKILL.md)** — Balance three area lights around a product and restrict the rim to the subject without lighting the backdrop.
+- **[Hold a machined corner with subdivision support loops](./skills/3d/blender/en/subdivision-holding-loops/SKILL.md)** — Space quad loops around a rim to control the highlight radius without sharpening the whole shell.
+- **[Paint across UV seams without back-face bleed](./skills/3d/blender/en/texture-paint-seam-repair/SKILL.md)** — Target one canvas and UV layer, extend paint past island borders and protect hidden surfaces.
+- **[Triplanar stone with Box projection](./skills/3d/blender/en/triplanar-box-mapping/SKILL.md)** — Share object-space mapping across color and height maps and blend the three projection axes.
+- **[Unwrap a canister at consistent texel density](./skills/3d/blender/en/uv-seams-texel-density/SKILL.md)** — Cut a cylinder into a side strip and caps, average island scale and pack with a resolution-based margin.
+
 ## Office & Docs (`office`)
 
 ### [Microsoft Excel](./skills/office/excel/en/INDEX.md)

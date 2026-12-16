@@ -163,6 +163,41 @@
 - **[用超级键清理绿幕遮罩并压制边缘溢色](./skills/video/premiere-pro/zh-CN/ultra-key-spill/SKILL.md)** — 查看 Alpha 通道，找回主体细节，再单独处理边缘反绿，避免过度收边。
 - **[用变形稳定器稳住跟拍并保留建筑直线](./skills/video/premiere-pro/zh-CN/warp-stabilizer-tuning/SKILL.md)** — 对比稳定方法，观察边界位移，平衡平滑度、裁切量和透视变形。
 
+## 3D 建模与渲染 (`3d`)
+
+### [Blender](./skills/3d/blender/zh-CN/INDEX.md)
+
+- **[打包可迁移的资产浏览器资源库](./skills/3d/blender/zh-CN/asset-library-packaging/SKILL.md)** — 打包纹理，整理资产目录，按更新与复用需求选择关联或追加方式。
+- **[倒角配合加权法向，消除面板鼓包](./skills/3d/blender/zh-CN/bevel-weighted-normals/SKILL.md)** — 用三段倒角做出窄高光，再提高大面的法向权重，保持机壳平整。
+- **[用非破坏性布尔开槽并清理碎面](./skills/3d/blender/zh-CN/boolean-panel-cutouts/SKILL.md)** — 保留可移动的切割体，从源网格消除重面与窄边，再对切口倒角。
+- **[摄像机运动解算与地面对齐](./skills/3d/blender/zh-CN/camera-motion-solve/SKILL.md)** — 跨景深追踪视差，优化摄像机解算，用实测尺寸确定地面与比例。
+- **[分离摄像机标准追踪与景深焦点](./skills/3d/blender/zh-CN/camera-track-focus/SKILL.md)** — 用两个空物体分别控制取景和焦点，保持构图完成前后景移焦。
+- **[钉固布料、碰撞垂坠与褶皱烘焙](./skills/3d/blender/zh-CN/cloth-pinned-drape/SKILL.md)** — 用渐变钉固权重与合适的碰撞距离控制网格，烘焙稳定垂坠形态。
+- **[用 Cryptomatte 单独调整产品颜色](./skills/3d/blender/zh-CN/cryptomatte-selective-grade/SKILL.md)** — 在合成器拾取多个物体 ID，用合并的蒙版只调整产品饱和度。
+- **[平衡 Cycles 采样、降噪和 AgX 色彩管理](./skills/3d/blender/zh-CN/cycles-agx-denoise/SKILL.md)** — 在同一区域对比两档噪波阈值，保留细节并输出显示图或线性 EXR。
+- **[动态绘画制作移动尾波](./skills/3d/blender/zh-CN/dynamic-paint-waves/SKILL.md)** — 用移动笔刷激发顶点波浪，开放边界，缓存可重复播放的水面。
+- **[稳定 EEVEE 的屏幕反射与软阴影](./skills/3d/blender/zh-CN/eevee-reflections-shadows/SKILL.md)** — 区分屏幕追踪缺失和阴影噪波，调整光照探头、厚度与阴影射线数。
+- **[几何节点散布与道路避让](./skills/3d/blender/zh-CN/geometry-nodes-scatter/SKILL.md)** — 顶点权重乘距离衰减，让泊松盘散布的石块避开道路。
+- **[几何节点生成变径线缆](./skills/3d/blender/zh-CN/geometry-nodes-tapered-cable/SKILL.md)** — 用样条线位置控制圆形截面，让线缆逐渐变细并保留可编辑路径。
+- **[曲线编辑器制作循环升降动画](./skills/3d/blender/zh-CN/graph-editor-cycles/SKILL.md)** — 用贝塞尔控制柄消除过冲，通过函数曲线循环避免重复播放首尾帧。
+- **[用蜡笔线条画为三维物体描边](./skills/3d/blender/zh-CN/grease-pencil-line-art/SKILL.md)** — 按摄像机提取轮廓与折痕，控制遮挡层级，烘焙为可编辑笔画。
+- **[在世界着色器中旋转 HDRI 反射](./skills/3d/blender/zh-CN/hdri-world-rotation/SKILL.md)** — 用映射节点旋转全景环境光，分别控制反射方位与光照强度。
+- **[高模向低模烘焙切线法线与 AO](./skills/3d/blender/zh-CN/high-low-normal-ao-bake/SKILL.md)** — 指定活动图像，调整投射罩体，在 Cycles 中分别输出法线和环境光遮蔽贴图。
+- **[用镜像、阵列和曲线铺设弯道踏板](./skills/3d/blender/zh-CN/mirror-array-curve/SKILL.md)** — 统一原点与形变轴，用半块踏板驱动整条弯曲栈道。
+- **[多级精度雕刻与面组隔离](./skills/3d/blender/zh-CN/multires-face-sets/SKILL.md)** — 按材质划分护甲面组，隔离单块面板，分级处理轮廓与接缝细节。
+- **[在 NLA 循环行走上叠加挥手动作](./skills/3d/blender/zh-CN/nla-action-blending/SKILL.md)** — 让原地行走循环播放，在上层淡入淡出挥手动作，避免基础姿势被锁住。
+- **[用原理化 BSDF 连接金属度与糙度贴图](./skills/3d/blender/zh-CN/principled-pbr-maps/SKILL.md)** — 分离 ORM 通道，为颜色、数据和切线法线选择正确色彩空间，再接入原理化 BSDF。
+- **[用 Cycles 尖锐度制作程序化掉漆](./skills/3d/blender/zh-CN/procedural-edge-wear/SKILL.md)** — 用凸边遮罩乘噪波，在倒角部件的漆面下露出不规则金属。
+- **[刚体堆叠稳定性与缓存烘焙](./skills/3d/blender/zh-CN/rigid-body-stack/SKILL.md)** — 选择碰撞形状，分别调整时间子步与解算迭代，烘焙堆叠落体。
+- **[Rigify 角色绑定与肘部权重修整](./skills/3d/blender/zh-CN/rigify-weight-cleanup/SKILL.md)** — 对齐元骨骼，绑定生成的控制骨架，在屈肘姿势下修整并规格化形变组权重。
+- **[用代理剪辑并制作半速空镜](./skills/3d/blender/zh-CN/sequencer-proxy-retime/SKILL.md)** — 用低分辨率代理预览，再通过速度控制片段把空镜时长延长一倍。
+- **[面吸附配合缩裹重拓扑](./skills/3d/blender/zh-CN/shrinkwrap-retopology/SKILL.md)** — 在雕刻模型表面铺四边面环线，限制嘴唇、眼睑等薄层区域的投射范围。
+- **[三点布光与轮廓光的灯光链接](./skills/3d/blender/zh-CN/studio-light-linking/SKILL.md)** — 用三盏面光塑造产品体积，通过灯光链接让轮廓光只照主体。
+- **[用支撑线控制表面细分后的硬边](./skills/3d/blender/zh-CN/subdivision-holding-loops/SKILL.md)** — 围绕外壳边缘布置四边面循环边，用间距控制圆角与高光宽度。
+- **[跨 UV 缝绘制并避免背面穿色](./skills/3d/blender/zh-CN/texture-paint-seam-repair/SKILL.md)** — 锁定画布和 UV 层，让笔触越过孤岛边界，同时保护被遮挡的表面。
+- **[用方框投影做三平面石材贴图](./skills/3d/blender/zh-CN/triplanar-box-mapping/SKILL.md)** — 颜色与高度贴图共用物体空间坐标，混合三个投影方向，弱化转角接缝。
+- **[罐体 UV 展开与纹素密度统一](./skills/3d/blender/zh-CN/uv-seams-texel-density/SKILL.md)** — 把圆柱切成侧壁和端盖，统一孤岛比例，按贴图分辨率设置间隔。
+
 ## 办公与演示 (`office`)
 
 ### [Microsoft Excel](./skills/office/excel/zh-CN/INDEX.md)
