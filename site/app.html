@@ -23,6 +23,40 @@
     </div>
     {{ search('Filter ' ~ app.shortName ~ ' skills…', '筛选 ' ~ app.shortName ~ ' 技能…') }}
   </div>
+  {% if sections %}
+  <div class="filters section-filters" role="group" aria-label="Sections">
+    <button data-section-filter="" aria-pressed="true">{{ tr('All', '全部') }} <span class="count">{{ topics|length }}</span></button>
+    {% for sec in sections %}
+    <button data-section-filter="{{ sec.id }}" aria-pressed="false">{{ tr(sec.title.get('en', sec.id), sec.title.get('zh-CN', sec.title.get('en', sec.id))) }} <span class="count">{{ sec.topics|length }}</span></button>
+    {% endfor %}
+  </div>
+  <div class="sections">
+    {% for sec in sections %}
+    <section class="skill-section" data-section="{{ sec.id }}">
+      <div class="section-head">
+        <h2>{{ tr(sec.title.get('en', sec.id), sec.title.get('zh-CN', sec.title.get('en', sec.id))) }}</h2>
+        <span class="section-count">{{ sec.topics|length }}</span>
+      </div>
+      <div class="skills">
+        {% for group in sec.topics %}
+        <div class="topic">
+          {% for code, item in group.items() %}
+          <a class="row" href="{{ root }}{{ item.webPath }}" lang="{{ code }}"
+             {% if group|length > 1 %}data-lang="{{ code }}"{% endif %}
+             data-tags="{{ item.tags|join(' ') }} {{ item.slug }} {{ sec.title.get('en', '') }} {{ sec.title.get('zh-CN', '') }}">
+            <div class="row-content">
+              <h3>{{ item.title }}</h3>
+              <p>{{ item.description }}</p>
+            </div>
+          </a>
+          {% endfor %}
+        </div>
+        {% endfor %}
+      </div>
+    </section>
+    {% endfor %}
+  </div>
+  {% else %}
   <div class="skills">
     {% for group in topics %}
     <div class="topic">
@@ -39,6 +73,7 @@
     </div>
     {% endfor %}
   </div>
+  {% endif %}
   <p class="empty" role="status" hidden>{{ tr('No matches', '未找到匹配结果') }}</p>
 </div>
 {% endblock %}

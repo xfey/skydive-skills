@@ -133,6 +133,24 @@ kbd, code { font-family: ui-monospace, "SFMono-Regular", Consolas, monospace; }
 .crumbs { color: var(--muted); }
 .crumbs a { color: var(--ink); }
 .app-hero { justify-content: space-between; gap: 20px; padding-bottom: 21px; margin-bottom: 26px; border-bottom: 1px solid var(--line); }
+.overview:has(.section-filters) .app-hero { margin-bottom: 18px; }
+.section-filters { justify-content: flex-start; margin: 0 0 24px; gap: 8px; }
+.section-filters button { display: inline-flex; align-items: center; gap: 6px; padding: 5px 11px; }
+.section-filters .count { color: var(--muted); font-size: 12px; font-weight: 500; font-variant-numeric: tabular-nums; }
+.section-filters button[aria-pressed=true] .count { color: #cbd5e1; }
+.section-filters button:hover:not([aria-pressed=true]) .count { color: var(--blue); }
+.sections { display: flex; flex-direction: column; gap: 28px; }
+.section-head {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 12px;
+  padding-bottom: 7px;
+  border-bottom: 1px solid #e6ecf3;
+}
+.section-head h2 { font-size: 16px; line-height: 22px; font-weight: 650; letter-spacing: -.015em; color: var(--ink); }
+html[lang="zh-CN"] .section-head h2 { letter-spacing: 0; }
+.section-count { font-size: 13px; font-weight: 500; color: var(--muted); font-variant-numeric: tabular-nums; }
 .identity { gap: 14px; }
 .identity img, .row img, .app img { flex: none; }
 .identity .metadata { font-size: 14px; margin-top: 5px; line-height: 20px; }
@@ -231,6 +249,9 @@ blockquote { padding: 14px 18px; background: var(--soft); border-radius: 9px; ma
   .filters { margin-block: 24px 20px; }
   .tools { margin: 20px 0; }
   .app-hero { flex-direction: column; align-items: start; padding-bottom: 20px; margin-bottom: 20px; }
+  .overview:has(.section-filters) .app-hero { margin-bottom: 14px; }
+  .section-filters { margin: 0 0 18px; gap: 6px; }
+  .sections { gap: 22px; }
   .overview .searchbox { width: 100%; max-width: none; font-size: 16px; }
   .identity h1 { font-size: 23px; }
   .identity .metadata { font-size: 13px; margin-top: 3px; }

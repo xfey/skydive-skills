@@ -10,5 +10,15 @@
   },
   "website": "https://example.com",
   "os": ["macos", "windows"],
-  "brandColor": "#31A8FF"
+  "brandColor": "#31A8FF",
+  "sections": [
+    {
+      "id": "core-module",
+      "title": {
+        "en": "Core Module",
+        "zh-CN": "核心模块"
+      },
+      "skills": ["skill-slug-one", "skill-slug-two"]
+    }
+  ]
 }

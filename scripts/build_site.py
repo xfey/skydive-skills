@@ -193,15 +193,46 @@ def main():
             dest.parent.mkdir(exist_ok=True)
             shutil.copyfile(ROOT / directory / filename, dest)
 
-        groups = [group for (owner, _), group in topics.items() if owner == app_id]
-        publish(f"apps/{app_id}/", "app.html", app=app, topics=groups)
-        for group in groups:
+        groups_by_slug = {
+            slug: group for (owner, slug), group in topics.items() if owner == app_id
+        }
+        app_sections = []
+        for sec in app.get("sections", []):
+            sec_topics = [groups_by_slug[slug] for slug in sec["skills"] if slug in groups_by_slug]
+            if sec_topics:
+                app_sections.append(
+                    {
+                        "id": sec["id"],
+                        "title": sec["title"],
+                        "topics": sec_topics,
+                    }
+                )
+        if app_sections:
+            groups = [g for sec in app_sections for g in sec["topics"]]
+        else:
+            groups = list(groups_by_slug.values())
+
+        publish(f"apps/{app_id}/", "app.html", app=app, topics=groups, sections=app_sections)
+        for idx, group in enumerate(groups):
+            rotated = groups[idx + 1:] + groups[:idx]
             for lang, skill in group.items():
                 source = ROOT / skill["path"]
                 _, body = parse_frontmatter(source.read_text(encoding="utf-8"), source)
-                more = [g[lang] for g in groups if g != group and lang in g]
+                section_id = skill.get("section")
+                if section_id:
+                    same_section = [
+                        g[lang] for g in rotated
+                        if lang in g and g[lang].get("section") == section_id
+                    ]
+                    other_sections = [
+                        g[lang] for g in rotated
+                        if lang in g and g[lang].get("section") != section_id
+                    ]
+                    more = (same_section + other_sections)[:3]
+                else:
+                    more = [g[lang] for g in rotated if lang in g][:3]
                 publish(skill["webPath"], "reader.html", app=app, skill=skill,
-                        siblings=group, lang=lang, article=render_article(body), more=more[:3])
+                        siblings=group, lang=lang, article=render_article(body), more=more)
                 shutil.copyfile(source, DIST / skill["path"])
                 assets = source.parent / "assets"
                 if assets.is_dir():

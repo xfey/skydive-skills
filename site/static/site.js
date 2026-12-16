@@ -12,24 +12,64 @@ const localized = (en, zh) => html.lang === "zh-CN" ? zh : en;
 const normalize = value => value.normalize("NFKC").trim().toLowerCase().replace(/\s+/g, " ");
 
 function setupFilter(input) {
+  const sectionButtons = all("[data-section-filter]");
+  const sections = all(".skill-section").map(element => ({
+    element,
+    id: element.dataset.section,
+    countNode: element.querySelector(".section-count")
+  }));
   // Search both translations together while displaying the active language.
   const topics = all(".topic").map(element => ({
     element,
+    section: element.closest(".skill-section")?.dataset.section || "",
     text: normalize([...element.children].map(row =>
       row.textContent + " " + row.dataset.tags
     ).join(" "))
   }));
-  return () => {
+  let activeSection = "";
+
+  function update() {
     const query = normalize(input.value);
-    let count = 0;
-    for (const { element, text } of topics) {
-      element.hidden = !text.includes(query);
-      if (!element.hidden) count++;
+    const countsBySection = new Map();
+    let totalMatchingAll = 0;
+    let visibleCount = 0;
+
+    for (const { element, section, text } of topics) {
+      const matchesQuery = !query || text.includes(query);
+      if (matchesQuery) {
+        totalMatchingAll++;
+        if (section) countsBySection.set(section, (countsBySection.get(section) || 0) + 1);
+      }
+      const matchesSection = !activeSection || section === activeSection;
+      element.hidden = !(matchesQuery && matchesSection);
+      if (!element.hidden) visibleCount++;
     }
-    find(".total").textContent = count;
-    find('.metadata [data-lang="en"]').textContent = count === 1 ? "skill" : "skills";
-    find(".empty").hidden = count > 0;
-  };
+
+    for (const { element, id, countNode } of sections) {
+      const sectionMatches = countsBySection.get(id) || 0;
+      element.hidden = Boolean(activeSection && activeSection !== id) || sectionMatches === 0;
+      if (countNode) countNode.textContent = sectionMatches;
+    }
+
+    for (const button of sectionButtons) {
+      const target = button.dataset.sectionFilter;
+      const countNode = button.querySelector(".count");
+      if (countNode) {
+        countNode.textContent = target ? (countsBySection.get(target) || 0) : totalMatchingAll;
+      }
+    }
+
+    find(".total").textContent = visibleCount;
+    find('.metadata [data-lang="en"]').textContent = visibleCount === 1 ? "skill" : "skills";
+    find(".empty").hidden = visibleCount > 0;
+  }
+
+  sectionButtons.forEach(button => button.onclick = () => {
+    activeSection = button.dataset.sectionFilter;
+    sectionButtons.forEach(item => item.setAttribute("aria-pressed", item === button));
+    update();
+  });
+  return update;
 }
 
 const indexes = new Map();

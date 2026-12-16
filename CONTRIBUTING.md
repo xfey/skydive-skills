@@ -17,6 +17,7 @@
 5. **Shortcuts + Exact Menu Paths**: Prioritize macOS shortcuts (with Windows equivalents in parentheses) and built-in command search alongside exact UI menu paths.
 6. **Multilingual Union Sync**: For apps supporting multiple languages (e.g., `en` and `zh-CN`), research documentation and tutorials in all target languages, take the **union** of worthwhile topics, map authentic official UI terminology, and publish the full union in every language using matching `<skill-slug>` directories.
 7. **Rich, Crisp Visuals**: Include intuitive visual diagrams, control/handle schematics, parameter/curve charts, node/layer stacks, or effect comparisons inside each skill's `./assets/` directory (prefer clean localized SVGs and lightweight compressed PNG/WebP images; avoid broken hotlinks and copyrighted third-party screenshots). Diagrams should illustrate tool mechanics and parameter structure rather than arbitrary story scenes.
+8. **Per-App Feature Sections (`app.json` `sections`)**: Organize each application's skills into 5–8 domain-authentic feature modules inside `app.json`'s `sections` array (each entry has a lowercase hyphenated `id`, localized `title` covering all app languages, and ordered `skills` slug list covering 100% of the app's skills with no duplicates). Both the static website's app overview page and the generated `INDEX.md` files group skills by these sections.
 
 ## Directory Layout
 

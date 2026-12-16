@@ -144,6 +144,7 @@ def collect_data(strict_parity: bool = True) -> tuple[list[dict[str, Any]], list
             )
             slugs_by_lang: dict[str, set[str]] = {}
             app_languages: list[str] = []
+            app_skills: list[dict[str, Any]] = []
 
             for lang_dir in lang_dirs:
                 lang = lang_dir.name
@@ -202,7 +203,7 @@ def collect_data(strict_parity: bool = True) -> tuple[list[dict[str, Any]], list
                     rel_path = skill_file.relative_to(ROOT).as_posix()
                     web_path = f"{skill_file.parent.relative_to(ROOT).as_posix()}/"
                     slugs_by_lang[lang].add(skill_slug)
-                    skills.append(
+                    app_skills.append(
                         {
                             "id": f"{app_id}/{lang}/{skill_slug}",
                             "slug": skill_slug,
@@ -226,8 +227,8 @@ def collect_data(strict_parity: bool = True) -> tuple[list[dict[str, Any]], list
                         }
                     )
 
+            union_slugs = set().union(*slugs_by_lang.values()) if slugs_by_lang else set()
             if strict_parity and len(slugs_by_lang) > 1:
-                union_slugs = set().union(*slugs_by_lang.values())
                 for lang, lang_slugs in slugs_by_lang.items():
                     missing = sorted(union_slugs - lang_slugs)
                     if missing:
@@ -235,25 +236,109 @@ def collect_data(strict_parity: bool = True) -> tuple[list[dict[str, Any]], list
                             f"Multilingual parity mismatch in {category_id}/{app_id}/{lang}: missing {missing}"
                         )
 
+            raw_sections = app_meta.get("sections")
+            normalized_sections: list[dict[str, Any]] = []
+            slug_to_section: dict[str, str] = {}
+            if raw_sections is not None:
+                if not isinstance(raw_sections, list) or not raw_sections:
+                    errors.append(f"{app_json_path.relative_to(ROOT)}: `sections` must be a non-empty list")
+                else:
+                    seen_section_ids: set[str] = set()
+                    seen_section_slugs: set[str] = set()
+                    required_langs = sorted({"en", *app_languages})
+                    for idx, sec in enumerate(raw_sections):
+                        if not isinstance(sec, dict):
+                            errors.append(f"{app_json_path.relative_to(ROOT)}: sections[{idx}] must be an object")
+                            continue
+                        sec_id = str(sec.get("id", "")).strip()
+                        if not sec_id or not VALID_SKILL_NAME_RE.fullmatch(sec_id):
+                            errors.append(
+                                f"{app_json_path.relative_to(ROOT)}: sections[{idx}].id `{sec_id}` "
+                                "must be a lowercase hyphenated slug"
+                            )
+                        elif sec_id in seen_section_ids:
+                            errors.append(f"{app_json_path.relative_to(ROOT)}: duplicate section id `{sec_id}`")
+                        else:
+                            seen_section_ids.add(sec_id)
+
+                        sec_title = sec.get("title")
+                        if not isinstance(sec_title, dict):
+                            errors.append(
+                                f"{app_json_path.relative_to(ROOT)}: section `{sec_id or idx}` missing `title` object"
+                            )
+                            sec_title = {}
+                        else:
+                            for req_lang in required_langs:
+                                if not str(sec_title.get(req_lang, "")).strip():
+                                    errors.append(
+                                        f"{app_json_path.relative_to(ROOT)}: section `{sec_id or idx}` "
+                                        f"missing title for `{req_lang}`"
+                                    )
+
+                        sec_skills = sec.get("skills")
+                        if not isinstance(sec_skills, list) or not sec_skills:
+                            errors.append(
+                                f"{app_json_path.relative_to(ROOT)}: section `{sec_id or idx}` "
+                                "must have a non-empty `skills` list"
+                            )
+                            sec_skills = []
+
+                        clean_slugs: list[str] = []
+                        for slug in sec_skills:
+                            slug_str = str(slug).strip()
+                            if slug_str not in union_slugs:
+                                errors.append(
+                                    f"{app_json_path.relative_to(ROOT)}: section `{sec_id or idx}` "
+                                    f"references unknown skill `{slug_str}`"
+                                )
+                            elif slug_str in seen_section_slugs:
+                                errors.append(
+                                    f"{app_json_path.relative_to(ROOT)}: skill `{slug_str}` listed in multiple sections"
+                                )
+                            else:
+                                seen_section_slugs.add(slug_str)
+                                slug_to_section[slug_str] = sec_id
+                                clean_slugs.append(slug_str)
+
+                        normalized_sections.append(
+                            {
+                                "id": sec_id,
+                                "title": {k: str(v).strip() for k, v in sec_title.items()},
+                                "skills": clean_slugs,
+                            }
+                        )
+
+                    missing_from_sections = sorted(union_slugs - seen_section_slugs)
+                    if missing_from_sections:
+                        errors.append(
+                            f"{app_json_path.relative_to(ROOT)}: skills missing from `sections`: {missing_from_sections}"
+                        )
+
+            for skill_record in app_skills:
+                if slug_to_section:
+                    skill_record["section"] = slug_to_section.get(skill_record["slug"], "")
+                skills.append(skill_record)
+
             app_skill_counts = {lang: len(slugs_by_lang.get(lang, set())) for lang in app_languages}
-            apps.append(
-                {
-                    "id": app_id,
-                    "name": app_meta.get("name", app_id),
-                    "shortName": app_meta.get("shortName", app_meta.get("name", app_id)),
-                    "category": category_id,
-                    "aliases": app_meta.get("aliases", []),
-                    "description": app_meta.get("description", {}),
-                    "website": app_meta.get("website", ""),
-                    "os": app_meta.get("os", ["macos"]),
-                    "brandColor": app_meta.get("brandColor", "#111827"),
-                    "icon": icon_path.relative_to(ROOT).as_posix() if icon_path.exists() else "",
-                    "languages": app_languages,
-                    "skillCounts": app_skill_counts,
-                    "uniqueSkillCount": len(set().union(*slugs_by_lang.values())) if slugs_by_lang else 0,
-                    "indexPath": f"skills/{category_id}/{app_id}/INDEX.md",
-                }
-            )
+            app_entry: dict[str, Any] = {
+                "id": app_id,
+                "name": app_meta.get("name", app_id),
+                "shortName": app_meta.get("shortName", app_meta.get("name", app_id)),
+                "category": category_id,
+                "aliases": app_meta.get("aliases", []),
+                "description": app_meta.get("description", {}),
+                "website": app_meta.get("website", ""),
+                "os": app_meta.get("os", ["macos"]),
+                "brandColor": app_meta.get("brandColor", "#111827"),
+                "icon": icon_path.relative_to(ROOT).as_posix() if icon_path.exists() else "",
+                "languages": app_languages,
+                "skillCounts": app_skill_counts,
+                "uniqueSkillCount": len(union_slugs),
+                "indexPath": f"skills/{category_id}/{app_id}/INDEX.md",
+            }
+            if normalized_sections:
+                app_entry["sections"] = normalized_sections
+            apps.append(app_entry)
 
     return apps, skills, errors
 
@@ -299,17 +384,32 @@ def generate_per_app_indices(
             ]
         )
 
+        app_sections = app.get("sections", [])
         for lang in app["languages"]:
             lang_label = LANG_LABELS.get(lang, lang)
             lang_skills = sorted(skills_by_app_lang[(app["id"], lang)], key=lambda s: s["slug"])
+            by_slug = {s["slug"]: s for s in lang_skills}
             lines.append(f"## {lang_label} (`{lang}`)")
             lines.append("")
             lines.append(f"Direct index: [`./{lang}/INDEX.md`](./{lang}/INDEX.md)")
             lines.append("")
-            for s in lang_skills:
-                tags_str = ", ".join(f"`{t}`" for t in s["tags"][:5])
-                lines.append(f"- **[{s['title']}](./{lang}/{s['slug']}/SKILL.md)** — {s['description']} {tags_str}")
-            lines.append("")
+            if app_sections:
+                for sec in app_sections:
+                    sec_skills = [by_slug[slug] for slug in sec["skills"] if slug in by_slug]
+                    if not sec_skills:
+                        continue
+                    sec_title = sec["title"].get(lang) or sec["title"].get("en", sec["id"])
+                    lines.append(f"### {sec_title}")
+                    lines.append("")
+                    for s in sec_skills:
+                        tags_str = ", ".join(f"`{t}`" for t in s["tags"][:5])
+                        lines.append(f"- **[{s['title']}](./{lang}/{s['slug']}/SKILL.md)** — {s['description']} {tags_str}")
+                    lines.append("")
+            else:
+                for s in lang_skills:
+                    tags_str = ", ".join(f"`{t}`" for t in s["tags"][:5])
+                    lines.append(f"- **[{s['title']}](./{lang}/{s['slug']}/SKILL.md)** — {s['description']} {tags_str}")
+                lines.append("")
 
             # Per-app, per-language INDEX.md
             lang_title = (
@@ -321,13 +421,29 @@ def generate_per_app_indices(
             lang_lines = [lang_title, ""]
             if lang_desc:
                 lang_lines.extend([lang_desc, ""])
-            for s in lang_skills:
-                tags_str = " · ".join(f"`{t}`" for t in s["tags"][:6])
-                lang_lines.append(f"- **[{s['title']}](./{s['slug']}/SKILL.md)**")
-                lang_lines.append(f"  - {s['description']}")
-                if tags_str:
-                    lang_lines.append(f"  - {tags_str}")
-            lang_lines.append("")
+            if app_sections:
+                for sec in app_sections:
+                    sec_skills = [by_slug[slug] for slug in sec["skills"] if slug in by_slug]
+                    if not sec_skills:
+                        continue
+                    sec_title = sec["title"].get(lang) or sec["title"].get("en", sec["id"])
+                    lang_lines.append(f"## {sec_title}")
+                    lang_lines.append("")
+                    for s in sec_skills:
+                        tags_str = " · ".join(f"`{t}`" for t in s["tags"][:6])
+                        lang_lines.append(f"- **[{s['title']}](./{s['slug']}/SKILL.md)**")
+                        lang_lines.append(f"  - {s['description']}")
+                        if tags_str:
+                            lang_lines.append(f"  - {tags_str}")
+                    lang_lines.append("")
+            else:
+                for s in lang_skills:
+                    tags_str = " · ".join(f"`{t}`" for t in s["tags"][:6])
+                    lang_lines.append(f"- **[{s['title']}](./{s['slug']}/SKILL.md)**")
+                    lang_lines.append(f"  - {s['description']}")
+                    if tags_str:
+                        lang_lines.append(f"  - {tags_str}")
+                lang_lines.append("")
 
             lang_index_path = app_dir / lang / "INDEX.md"
             if write_if_changed(lang_index_path, "\n".join(lang_lines), check_only):
