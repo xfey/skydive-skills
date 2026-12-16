@@ -1,0 +1,161 @@
+{
+  "id": "sketchup",
+  "name": "SketchUp",
+  "shortName": "SketchUp",
+  "category": "3d",
+  "aliases": [
+    "SketchUp Pro",
+    "Trimble SketchUp",
+    "SketchUp Desktop",
+    "LayOut",
+    "草图大师",
+    "SKP"
+  ],
+  "description": {
+    "en": "Inference-based 3D modeling, components, terrain, materials and scaled drawing sets in LayOut.",
+    "zh-CN": "利用推导绘制三维模型，管理组件、地形和材质，并在 LayOut 中按比例出图。"
+  },
+  "website": "https://www.sketchup.com/",
+  "os": [
+    "macos",
+    "windows"
+  ],
+  "brandColor": "#005F9E",
+  "sections": [
+    {
+      "id": "precision",
+      "title": {
+        "en": "Precision",
+        "zh-CN": "精确绘图"
+      },
+      "skills": [
+        "units-snapping",
+        "inference-locks",
+        "measurements",
+        "guides-resize",
+        "selection",
+        "drawing-axes",
+        "camera-views",
+        "camera-walk"
+      ]
+    },
+    {
+      "id": "modeling",
+      "title": {
+        "en": "Modeling",
+        "zh-CN": "建模"
+      },
+      "skills": [
+        "arcs-curves",
+        "offset-divide",
+        "push-pull",
+        "follow-me",
+        "move-autofold",
+        "linear-array",
+        "rotate-array",
+        "scale-flip"
+      ]
+    },
+    {
+      "id": "surfaces",
+      "title": {
+        "en": "Solids & Terrain",
+        "zh-CN": "实体地形"
+      },
+      "skills": [
+        "surface-edges",
+        "face-orientation",
+        "intersect-faces",
+        "solid-tools",
+        "sandbox-mesh",
+        "stamp-drape"
+      ]
+    },
+    {
+      "id": "organization",
+      "title": {
+        "en": "Objects",
+        "zh-CN": "对象管理"
+      },
+      "skills": [
+        "model-annotations",
+        "groups-components",
+        "component-axes",
+        "snaps",
+        "component-files",
+        "dynamic-components",
+        "live-components",
+        "outliner",
+        "tags"
+      ]
+    },
+    {
+      "id": "materials",
+      "title": {
+        "en": "Materials",
+        "zh-CN": "材质贴图"
+      },
+      "skills": [
+        "paint-bucket",
+        "material-editor",
+        "texture-pins",
+        "projected-textures",
+        "match-photo",
+        "photoreal-materials",
+        "environments"
+      ]
+    },
+    {
+      "id": "presentation",
+      "title": {
+        "en": "Presentation",
+        "zh-CN": "场景表现"
+      },
+      "skills": [
+        "section-planes",
+        "section-slice",
+        "scene-properties",
+        "scene-animation",
+        "edge-styles",
+        "face-styles",
+        "style-watermarks",
+        "geolocation",
+        "shadows-fog"
+      ]
+    },
+    {
+      "id": "exchange",
+      "title": {
+        "en": "Files & Tools",
+        "zh-CN": "文件与工具"
+      },
+      "skills": [
+        "command-search",
+        "entity-statistics",
+        "extensions",
+        "cad-import",
+        "cad-export",
+        "ifc-exchange",
+        "component-report",
+        "mesh-export"
+      ]
+    },
+    {
+      "id": "layout",
+      "title": {
+        "en": "LayOut",
+        "zh-CN": "图纸编排"
+      },
+      "skills": [
+        "layout-references",
+        "layout-scale",
+        "layout-rendering",
+        "layout-tags",
+        "layout-dimensions",
+        "layout-scrapbooks",
+        "layout-scaled-drawing",
+        "layout-export"
+      ]
+    }
+  ]
+}

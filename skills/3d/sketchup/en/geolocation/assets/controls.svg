@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 206" width="720" height="206" font-family="Arial, Noto Sans CJK SC, sans-serif" font-weight="600" text-anchor="middle">
+  <title>Green axis and true north · Flat map and elevated mesh</title>
+  <rect width="720" height="206" rx="18" fill="#0c1524"/>
+  <g transform="translate(12 12)">
+    <rect width="342" height="182" rx="11" fill="#17263b"/>
+    <g transform="translate(39 6) scale(1.2)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M24 18H196V90H24zM67 18V90M110 18V90M153 18V90M24 42H196M24 66H196" stroke="#8198b5" fill="none"/>
+      <path d="M88 90V6L83 13M88 6L93 13" stroke="#64e8b5" fill="none"/>
+      <path d="M88 90L154 22L143 25M154 22L151 33" stroke="#ffc277" fill="none"/>
+      <text x="208" y="19" font-size="16" fill="#ffc277">N</text>
+    </g>
+    <path d="M16 139H326" stroke="#354760"/>
+    <text x="171" y="166" font-size="18" fill="#edf6ff">Green axis and true north</text>
+  </g>
+  <g transform="translate(366 12)">
+    <rect width="342" height="182" rx="11" fill="#17263b"/>
+    <g transform="translate(39 6) scale(1.2)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20 85L65 52L110 20L155 52L200 85H20L110 20V85L65 52H155L110 85M65 52V85M155 52V85" stroke="#8198b5" fill="none"/>
+      <path d="M20 96H200" stroke="#51d8ee" fill="none" stroke-dasharray="5 5"/>
+      <path d="M110 85V20" stroke="#ffc277" fill="none"/>
+    </g>
+    <path d="M16 139H326" stroke="#354760"/>
+    <text x="171" y="166" font-size="18" fill="#edf6ff">Flat map and elevated mesh</text>
+  </g>
+</svg>

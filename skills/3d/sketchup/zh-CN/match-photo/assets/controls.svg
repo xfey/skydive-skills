@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 206" width="720" height="206" font-family="Arial, Noto Sans CJK SC, sans-serif" font-weight="600" text-anchor="middle">
+  <title>两个消失点 · 原点与竖向比例</title>
+  <rect width="720" height="206" rx="18" fill="#0c1524"/>
+  <g transform="translate(12 12)">
+    <rect width="342" height="182" rx="11" fill="#17263b"/>
+    <g transform="translate(39 6) scale(1.2)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M7 47H213" stroke="#8198b5" fill="none" stroke-dasharray="5 5"/>
+      <path d="M10 47L110 12M10 47L110 93" stroke="#ff7979" fill="none" stroke-dasharray="5 5"/>
+      <path d="M210 47L110 12M210 47L110 93" stroke="#64e8b5" fill="none" stroke-dasharray="5 5"/>
+      <path d="M38 37L100 16M38 60L100 88" stroke="#ff7979" fill="none"/>
+      <path d="M182 37L120 16M182 60L120 88" stroke="#64e8b5" fill="none"/>
+      <circle cx="10" cy="47" r="4" fill="#ff7979"/>
+      <circle cx="38" cy="37" r="4" fill="#ff7979"/>
+      <circle cx="100" cy="16" r="4" fill="#ff7979"/>
+      <circle cx="38" cy="60" r="4" fill="#ff7979"/>
+      <circle cx="100" cy="88" r="4" fill="#ff7979"/>
+      <circle cx="210" cy="47" r="4" fill="#64e8b5"/>
+      <circle cx="182" cy="37" r="4" fill="#64e8b5"/>
+      <circle cx="120" cy="16" r="4" fill="#64e8b5"/>
+      <circle cx="182" cy="60" r="4" fill="#64e8b5"/>
+      <circle cx="120" cy="88" r="4" fill="#64e8b5"/>
+    </g>
+    <path d="M16 139H326" stroke="#354760"/>
+    <text x="171" y="166" font-size="18" fill="#edf6ff">两个消失点</text>
+  </g>
+  <g transform="translate(366 12)">
+    <rect width="342" height="182" rx="11" fill="#17263b"/>
+    <g transform="translate(39 6) scale(1.2)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M31 39L110 12L189 39V60L110 94L31 60z" stroke="#d4e4f7" fill="#d4e4f7" fill-opacity=".24"/>
+      <path d="M110 94V6M104 22H116M104 40H116M104 58H116M104 76H116" stroke="#669fff" fill="none"/>
+      <path d="M110 94L31 60" stroke="#ff7979" fill="none"/>
+      <path d="M110 94L189 60" stroke="#64e8b5" fill="none"/>
+      <circle cx="110" cy="94" r="5" fill="#ffc277"/>
+    </g>
+    <path d="M16 139H326" stroke="#354760"/>
+    <text x="171" y="166" font-size="18" fill="#edf6ff">原点与竖向比例</text>
+  </g>
+</svg>

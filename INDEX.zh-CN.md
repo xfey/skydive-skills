@@ -1356,6 +1356,72 @@
 - **[DWG 与 DXF 导出配置、AI 比例和 SVG 输出](./skills/3d/rhino/zh-CN/vector-export/SKILL.md)** — 传递平面 CAD 曲线或定比矢量图，避免重复套用出图比例。
 - **[工作视窗目标点、旋转与已命名视图](./skills/3d/rhino/zh-CN/viewport-navigation/SKILL.md)** — 调整视图旋转中心，用已命名视图恢复摄影机位置。
 
+### [SketchUp](./skills/3d/sketchup/zh-CN/INDEX.md)
+
+- **[圆弧、圆与可编辑曲线](./skills/3d/sketchup/zh-CN/arcs-curves/SKILL.md)** — 按控制点选择画弧方式，保留半径与分段的编辑能力。
+- **[二维图形与三维模型导出](./skills/3d/sketchup/zh-CN/cad-export/SKILL.md)** — 按图纸比例导出视图，按实体类型输出网格，或生成透明位图。
+- **[DWG 与 DXF 导入单位、原点与清理](./skills/3d/sketchup/zh-CN/cad-import/SKILL.md)** — 按需保留坐标关系，控制图层分组、高程与三角分割线。
+- **[投影方式、标准视图与视野](./skills/3d/sketchup/zh-CN/camera-views/SKILL.md)** — 选择可按比例出图的正投影视图，或用焦距和角度设置透视。
+- **[相机视点高度、转动与漫游](./skills/3d/sketchup/zh-CN/camera-walk/SKILL.md)** — 相对表面放置相机，分别控制观察方向和行走速度。
+- **[命令搜索与快捷键设置](./skills/3d/sketchup/zh-CN/command-search/SKILL.md)** — 通过用途查找命令，分配快捷键并保留数字输入功能。
+- **[组件坐标轴、粘附与开孔](./skills/3d/sketchup/zh-CN/component-axes/SKILL.md)** — 指定插入点，让开孔轮廓与组件粘附平面重合。
+- **[组件另存、重新加载与替换](./skills/3d/sketchup/zh-CN/component-files/SKILL.md)** — 从 SKP 文件更新共享定义，同时保留实例位置。
+- **[生成报告、分组与数量汇总](./skills/3d/sketchup/zh-CN/component-report/SKILL.md)** — 按嵌套层级汇总组件数据，分别保存 CSV 与可复用模板。
+- **[重设绘图坐标轴与复位](./skills/3d/sketchup/zh-CN/drawing-axes/SKILL.md)** — 让矩形与推导方向对齐斜面，同时保持模型几何位置。
+- **[动态组件选项与属性公式](./skills/3d/sketchup/zh-CN/dynamic-components/SKILL.md)** — 开放可配置参数，用公式排列重复子组件并测试单击动作。
+- **[轮廓线、后边线与景深线宽](./skills/3d/sketchup/zh-CN/edge-styles/SKILL.md)** — 单独控制遮挡线、外轮廓与端点显示，保留实际边线位置。
+- **[实体信息、模型统计与清理](./skills/3d/sketchup/zh-CN/entity-statistics/SKILL.md)** — 查看几何属性，区分未使用的定义和需要修复的几何体。
+- **[环境旋转、反射与太阳位置](./skills/3d/sketchup/zh-CN/environments/SKILL.md)** — 分别调整背景显示、反射亮度和阴影方向。
+- **[扩展程序仓库与扩展程序管理器](./skills/3d/sketchup/zh-CN/extensions/SKILL.md)** — 安装 RBZ 文件，查看已加载扩展，区分停用与卸载。
+- **[单色检查与面法线](./skills/3d/sketchup/zh-CN/face-orientation/SKILL.md)** — 透过材质检查反面，并从正确的面向外统一朝向。
+- **[面样式与环境光遮蔽](./skills/3d/sketchup/zh-CN/face-styles/SKILL.md)** — 选择检查或表现模式，控制接触阴影的扩散范围。
+- **[路径跟随、扫掠与旋转成形](./skills/3d/sketchup/zh-CN/follow-me/SKILL.md)** — 沿连续边扫掠平面或旋转截面，减少小半径处缺面。
+- **[添加位置、正北与场地环境](./skills/3d/sketchup/zh-CN/geolocation/SKILL.md)** — 在地图上定位模型，选择平面影像或带高程的地形网格。
+- **[几何粘连、群组与共享定义](./skills/3d/sketchup/zh-CN/groups-components/SKILL.md)** — 建立编辑边界，控制几何修改是否同步至副本。
+- **[卷尺辅助线与整体缩放](./skills/3d/sketchup/zh-CN/guides-resize/SKILL.md)** — 区分辅助定位与尺寸校准，控制已知距离影响的编辑范围。
+- **[IFC 分类与空间层次](./skills/3d/sketchup/zh-CN/ifc-exchange/SKILL.md)** — 分配 IFC 类型，选择标记映射，并控制导出时的空间结构。
+- **[推导锁定与绘图平面](./skills/3d/sketchup/zh-CN/inference-locks/SKILL.md)** — 锁定方向后借用其他端点定位，或将绘图平面对齐斜面。
+- **[面相交与编辑范围](./skills/3d/sketchup/zh-CN/intersect-faces/SKILL.md)** — 选择参与相交的面，并控制交线落在哪个群组内。
+- **[LayOut 尺寸捕捉与模型标签](./skills/3d/sketchup/zh-CN/layout-dimensions/SKILL.md)** — 区分模型尺寸与纸面距离，模型修改后重新关联标注。
+- **[LayOut 导出 PDF 与 DWG 图纸](./skills/3d/sketchup/zh-CN/layout-export/SKILL.md)** — 控制页码范围、图像质量、CAD 图层映射与模型空间输出。
+- **[发送到 LayOut 与 SKP 引用](./skills/3d/sketchup/zh-CN/layout-references/SKILL.md)** — 创建关联视口，刷新模型修改并修复已移动的文件引用。
+- **[LayOut 光栅、矢量与混合渲染](./skills/3d/sketchup/zh-CN/layout-rendering/SKILL.md)** — 选择视口线条质量与贴图显示方式，区分屏幕和输出分辨率。
+- **[LayOut 视口场景、比例与裁切](./skills/3d/sketchup/zh-CN/layout-scale/SKILL.md)** — 将视口关联到指定场景，设置正投影比例并保持比例裁图。
+- **[LayOut 按比例绘图群组](./skills/3d/sketchup/zh-CN/layout-scaled-drawing/SKILL.md)** — 用实际尺寸绘制原生二维图形，控制其在图纸上的占用范围。
+- **[LayOut 剪贴簿与共享自动文本](./skills/3d/sketchup/zh-CN/layout-scrapbooks/SKILL.md)** — 复用详图符号，通过共享图层让各页图签自动更新。
+- **[LayOut 视口标记与线型替代](./skills/3d/sketchup/zh-CN/layout-tags/SKILL.md)** — 让同一模型的多个视口分别使用不同显隐组合与出图线型。
+- **[直线复制阵列的间距与总长](./skills/3d/sketchup/zh-CN/linear-array/SKILL.md)** — 用移动工具按步距连续复制，或在两端之间等分布置。
+- **[实时组件与配置范围](./skills/3d/sketchup/zh-CN/live-components/SKILL.md)** — 预览 3D Warehouse 可配置几何体，在调整定义前分离变体。
+- **[照片匹配消失点与比例](./skills/3d/sketchup/zh-CN/match-photo/SKILL.md)** — 用两组正交方向还原相机朝向，让照片与模型对位。
+- **[纹理尺寸、着色与不透明度](./skills/3d/sketchup/zh-CN/material-editor/SKILL.md)** — 统一编辑材质，或先复制再修改图像与平铺尺寸。
+- **[测量框、尺寸与分段输入](./skills/3d/sketchup/zh-CN/measurements/SKILL.md)** — 在当前工具中直接指定长度、成对尺寸、角度和段数。
+- **[GLB、USDZ、OBJ 与 STL 导出](./skills/3d/sketchup/zh-CN/mesh-export/SKILL.md)** — 按材质支持、打包方式、网格朝向与单位处理选择交付格式。
+- **[SketchUp 文字、引线与关联尺寸](./skills/3d/sketchup/zh-CN/model-annotations/SKILL.md)** — 区分屏幕说明、关联模型的尺寸与立体文字几何体。
+- **[移动基点、拉伸与自动折叠](./skills/3d/sketchup/zh-CN/move-autofold/SKILL.md)** — 通过两点精确平移，并控制顶点离开平面时产生的折线。
+- **[偏移轮廓与等分边线](./skills/3d/sketchup/zh-CN/offset-divide/SKILL.md)** — 控制等距轮廓、窄角重叠与边线上的实际分割点。
+- **[大纲层级与编辑可见性](./skills/3d/sketchup/zh-CN/outliner/SKILL.md)** — 调整嵌套对象归属，临时隔离正在编辑的组件而不改动显隐状态。
+- **[颜料桶取样与替换范围](./skills/3d/sketchup/zh-CN/paint-bucket/SKILL.md)** — 按相连面、单个对象或整个模型替换相同材质。
+- **[PBR 贴图与写实材质](./skills/3d/sketchup/zh-CN/photoreal-materials/SKILL.md)** — 在 SketchUp 2025 及以后版本中设置环境光下的金属度、粗糙度和表面细节。
+- **[曲面与地形的投影纹理](./skills/3d/sketchup/zh-CN/projected-textures/SKILL.md)** — 将同一平面贴图投向多个面片，保持图案跨面连续。
+- **[推/拉深度、起始面与贯通开孔](./skills/3d/sketchup/zh-CN/push-pull/SKILL.md)** — 重复推拉距离，保留分界面，或准确推至平行背面形成通孔。
+- **[旋转轴与环形复制阵列](./skills/3d/sketchup/zh-CN/rotate-array/SKILL.md)** — 指定任意转轴，按角度重复或等分扇区，避免首尾重叠。
+- **[沙箱地形、曲面起伏与网格密度](./skills/3d/sketchup/zh-CN/sandbox-mesh/SKILL.md)** — 从等高线生成三角网，塑造网格起伏并局部加密。
+- **[缩放控点、精确尺寸与翻转平面](./skills/3d/sketchup/zh-CN/scale-flip/SKILL.md)** — 绕角点或中心调整尺寸，沿局部、父级或自定义平面镜像。
+- **[场景过渡、停留与动画导出](./skills/3d/sketchup/zh-CN/scene-animation/SKILL.md)** — 编排视图顺序，分开控制移动与停留时间，设置导出画幅和线宽。
+- **[场景属性与选择性更新](./skills/3d/sketchup/zh-CN/scene-properties/SKILL.md)** — 恢复准确机位，或只切换可见性而不打乱当前视角。
+- **[剖面位置与嵌套活动剖切](./skills/3d/sketchup/zh-CN/section-planes/SKILL.md)** — 控制剖切方向、可见性和多个剖面同时生效的范围。
+- **[剖面填充、切片边线与 CAD 投影](./skills/3d/sketchup/zh-CN/section-slice/SKILL.md)** — 排查剖切轮廓缺口，区分实时显示、生成边线和剖面文件。
+- **[框选方向、连击与关联选择](./skills/3d/sketchup/zh-CN/selection/SKILL.md)** — 按连接关系、材质或标记扩选，并剔除多余的实体类型。
+- **[地理阴影、实体投影与雾效](./skills/3d/sketchup/zh-CN/shadows-fog/SKILL.md)** — 设置日照时间，分别指定投射与接收阴影的实体，并设定雾效距离。
+- **[捕捉点的位置与方向](./skills/3d/sketchup/zh-CN/snaps/SKILL.md)** — 创建可重复使用的装配捕捉点，让群组移动到位时自动转向。
+- **[实体工具、流形检查与切割顺序](./skills/3d/sketchup/zh-CN/solid-tools/SKILL.md)** — 按保留区域和切割体去留选择布尔运算。
+- **[印章平台与曲面投影边界](./skills/3d/sketchup/zh-CN/stamp-drape/SKILL.md)** — 生成带过渡坡的平台，或沿投影边线切分地形表面。
+- **[水印位置与样式更新](./skills/3d/sketchup/zh-CN/style-watermarks/SKILL.md)** — 把图像放在模型前后，并决定哪些场景共享修改后的样式。
+- **[隐藏、柔化与平滑边线](./skills/3d/sketchup/zh-CN/surface-edges/SKILL.md)** — 分别控制折线显示、曲面整体选择和法线插值。
+- **[无标记几何体、标记文件夹与虚线](./skills/3d/sketchup/zh-CN/tags/SKILL.md)** — 分离显隐管理与几何编辑，用按标记着色检查归属。
+- **[固定图钉与自由图钉](./skills/3d/sketchup/zh-CN/texture-pins/SKILL.md)** — 围绕基点旋转贴图、单向错切或校正照片中的四边形。
+- **[模型单位、显示精度与捕捉步长](./skills/3d/sketchup/zh-CN/units-snapping/SKILL.md)** — 控制显示数值与光标步长，区分单位切换和几何缩放。
+
 ### [Unity Editor](./skills/3d/unity/zh-CN/INDEX.md)
 
 - **[自适应探针体积、间距与烘焙集](./skills/3d/unity/zh-CN/adaptive-probe-volumes/SKILL.md)** — 布置自适应辐照度采样，调整疏密区域并联合烘焙多场景。

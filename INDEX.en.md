@@ -1356,6 +1356,72 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 - **[DWG and DXF schemes, AI scale and SVG output](./skills/3d/rhino/en/vector-export/SKILL.md)** — Transfer planar CAD curves or scaled graphics without applying sheet scale twice.
 - **[Viewport targets, orbit and named views](./skills/3d/rhino/en/viewport-navigation/SKILL.md)** — Control the orbit center and recall a camera without moving geometry.
 
+### [SketchUp](./skills/3d/sketchup/en/INDEX.md)
+
+- **[Arcs, circles and editable curves](./skills/3d/sketchup/en/arcs-curves/SKILL.md)** — Choose a curve by its defining points and preserve radius and segment controls for later edits.
+- **[2D Graphic or 3D Model export](./skills/3d/sketchup/en/cad-export/SKILL.md)** — Send a view at drawing scale, a mesh with selected entity classes or a transparent raster.
+- **[DWG and DXF import units, origin and cleanup](./skills/3d/sketchup/en/cad-import/SKILL.md)** — Preserve registration when needed and control imported layers, elevation and triangulation.
+- **[Projection, standard views and field of view](./skills/3d/sketchup/en/camera-views/SKILL.md)** — Choose measurable orthographic views or set perspective with a lens length or angle.
+- **[Eye height, Look Around and Walk](./skills/3d/sketchup/en/camera-walk/SKILL.md)** — Place a camera relative to a surface and control travel speed independently of viewing direction.
+- **[Command search and shortcut assignments](./skills/3d/sketchup/en/command-search/SKILL.md)** — Find commands by intent and assign shortcuts without interfering with numeric input.
+- **[Component axes, gluing and cut openings](./skills/3d/sketchup/en/component-axes/SKILL.md)** — Place the insertion point and align a cutting loop with the component’s gluing plane.
+- **[Save As, Reload and component replacements](./skills/3d/sketchup/en/component-files/SKILL.md)** — Update a shared definition from an SKP file without losing instance placement.
+- **[Generate Report grouping and quantities](./skills/3d/sketchup/en/component-report/SKILL.md)** — Choose a nesting level, aggregate component data and separate a CSV from its reusable template.
+- **[Local drawing axes and reset](./skills/3d/sketchup/en/drawing-axes/SKILL.md)** — Align rectangle and inference directions to a face while preserving model geometry.
+- **[Dynamic Components, options and formulas](./skills/3d/sketchup/en/dynamic-components/SKILL.md)** — Expose a controlled value, position repeated subcomponents and test click actions.
+- **[Profiles, Back Edges and depth cues](./skills/3d/sketchup/en/edge-styles/SKILL.md)** — Separate hidden edges, silhouette weight and endpoint emphasis from actual linework.
+- **[Entity Info, model statistics and cleanup](./skills/3d/sketchup/en/entity-statistics/SKILL.md)** — Read geometry properties and distinguish unused definitions from geometry that needs repair.
+- **[Environment rotation, reflections and sun](./skills/3d/sketchup/en/environments/SKILL.md)** — Control background visibility, reflection brightness and shadow direction separately.
+- **[Extension Warehouse and Extension Manager](./skills/3d/sketchup/en/extensions/SKILL.md)** — Install an RBZ, identify the loaded extension and distinguish disabling from uninstalling.
+- **[Monochrome inspection and face normals](./skills/3d/sketchup/en/face-orientation/SKILL.md)** — Locate reversed faces under textures and propagate a known outward orientation.
+- **[Face styles and Ambient Occlusion](./skills/3d/sketchup/en/face-styles/SKILL.md)** — Choose inspection and presentation modes and control the reach of contact shading.
+- **[Follow Me paths and revolutions](./skills/3d/sketchup/en/follow-me/SKILL.md)** — Sweep a face around a chain, revolve a profile and avoid missing facets at small radii.
+- **[Add Location, true north and terrain context](./skills/3d/sketchup/en/geolocation/SKILL.md)** — Register a model on a map and choose flat imagery or an elevated terrain mesh.
+- **[Sticky geometry, groups and shared definitions](./skills/3d/sketchup/en/groups-components/SKILL.md)** — Choose an editing boundary and control whether copies inherit geometry changes.
+- **[Tape Measure guides and model resizing](./skills/3d/sketchup/en/guides-resize/SKILL.md)** — Separate construction guides from calibration by a known distance in the current editing context.
+- **[IFC classification and spatial hierarchy](./skills/3d/sketchup/en/ifc-exchange/SKILL.md)** — Assign an IFC type, choose the tag mapping and control spatial structure on export.
+- **[Inference locks and drawing planes](./skills/3d/sketchup/en/inference-locks/SKILL.md)** — Hold a direction while borrowing an endpoint or align a drawing plane to an inclined face.
+- **[Intersect Faces and edit scope](./skills/3d/sketchup/en/intersect-faces/SKILL.md)** — Choose the cutting set and control which group receives intersection edges.
+- **[LayOut dimension snaps and model labels](./skills/3d/sketchup/en/layout-dimensions/SKILL.md)** — Distinguish model dimensions from paper distances and reconnect annotations after edits.
+- **[LayOut PDF and DWG sheet export](./skills/3d/sketchup/en/layout-export/SKILL.md)** — Control page ranges, image quality, CAD layer mapping and model-space output.
+- **[Send to LayOut and linked SKP references](./skills/3d/sketchup/en/layout-references/SKILL.md)** — Create linked viewports, refresh changed models and repair moved file references.
+- **[LayOut Raster, Vector and Hybrid rendering](./skills/3d/sketchup/en/layout-rendering/SKILL.md)** — Choose viewport line quality, texture support and display versus output resolution.
+- **[LayOut viewport scene, scale and cropping](./skills/3d/sketchup/en/layout-scale/SKILL.md)** — Bind a view to a named scene, set an orthographic scale and crop without resizing the drawing.
+- **[LayOut scaled drawing groups](./skills/3d/sketchup/en/layout-scaled-drawing/SKILL.md)** — Draw native 2D geometry at real dimensions and control its footprint on the sheet.
+- **[LayOut scrapbooks and shared Auto-Text](./skills/3d/sketchup/en/layout-scrapbooks/SKILL.md)** — Reuse detail symbols and keep sheet identifiers current on shared layers.
+- **[LayOut viewport tag and line overrides](./skills/3d/sketchup/en/layout-tags/SKILL.md)** — Change visibility and printed line styles independently across views of the same model.
+- **[Linear copies by pitch or overall span](./skills/3d/sketchup/en/linear-array/SKILL.md)** — Multiply one displacement or subdivide a fixed end-to-end distance with Move.
+- **[Live Components and configuration scope](./skills/3d/sketchup/en/live-components/SKILL.md)** — Preview configurable Warehouse geometry and separate variants before changing a definition.
+- **[Match Photo vanishing bars and scale](./skills/3d/sketchup/en/match-photo/SKILL.md)** — Recover camera orientation from perpendicular directions and register a photograph to geometry.
+- **[Texture size, tint and opacity](./skills/3d/sketchup/en/material-editor/SKILL.md)** — Edit a material across its uses or copy it before changing its image and tile size.
+- **[Measurements box and segment input](./skills/3d/sketchup/en/measurements/SKILL.md)** — Enter lengths, paired dimensions, angles and segment counts without leaving the active tool.
+- **[GLB, USDZ, OBJ and STL export](./skills/3d/sketchup/en/mesh-export/SKILL.md)** — Choose a delivery format by material support, packaging, mesh orientation and unit handling.
+- **[SketchUp text, leaders and linked dimensions](./skills/3d/sketchup/en/model-annotations/SKILL.md)** — Choose screen notes, model-linked measurements or extruded text geometry.
+- **[Move anchors, stretching and Auto-Fold](./skills/3d/sketchup/en/move-autofold/SKILL.md)** — Use two reference points for translation and control creases when vertices leave a plane.
+- **[Offset loops and divide edges](./skills/3d/sketchup/en/offset-divide/SKILL.md)** — Control constant setbacks, tight corners and true subdivision points on an edge.
+- **[Outliner hierarchy and editing visibility](./skills/3d/sketchup/en/outliner/SKILL.md)** — Reparent nested objects and isolate the open component without changing stored visibility.
+- **[Paint Bucket sampling and replacement scope](./skills/3d/sketchup/en/paint-bucket/SKILL.md)** — Replace matching finishes on a connected patch, one object or across a model.
+- **[PBR maps and photoreal materials](./skills/3d/sketchup/en/photoreal-materials/SKILL.md)** — Set metallic response, roughness and surface detail under environment lighting in SketchUp 2025 and later.
+- **[Projected textures on curves and terrain](./skills/3d/sketchup/en/projected-textures/SKILL.md)** — Transfer a single planar map across many facets without restarting the tile on each face.
+- **[Push/Pull depth, starting faces and through cuts](./skills/3d/sketchup/en/push-pull/SKILL.md)** — Repeat a signed extrusion, keep a dividing face or terminate exactly on a parallel back face.
+- **[Rotate axes and radial copy arrays](./skills/3d/sketchup/en/rotate-array/SKILL.md)** — Set an arbitrary hinge, repeat an angle or divide a sector without overlapping the start.
+- **[Sandbox terrain, Smoove and mesh density](./skills/3d/sketchup/en/sandbox-mesh/SKILL.md)** — Triangulate contours, shape a grid and refine only the facets that need more control.
+- **[Scale grips, exact sizes and Flip planes](./skills/3d/sketchup/en/scale-flip/SKILL.md)** — Resize about a corner or center and mirror across local, parent or custom planes.
+- **[Scene timing and animation export](./skills/3d/sketchup/en/scene-animation/SKILL.md)** — Sequence views, separate travel from holds and set export framing and line weight.
+- **[Scene properties and selective updates](./skills/3d/sketchup/en/scene-properties/SKILL.md)** — Recall a precise camera or change only visibility without disturbing the current view.
+- **[Section planes and nested active cuts](./skills/3d/sketchup/en/section-planes/SKILL.md)** — Control cut direction, visibility and the scope of simultaneous sections.
+- **[Section Fill, slice edges and CAD projection](./skills/3d/sketchup/en/section-slice/SKILL.md)** — Resolve open cut loops and choose between a live display, generated edges and a section file.
+- **[Selection windows, clicks and connected sets](./skills/3d/sketchup/en/selection/SKILL.md)** — Expand a selection by topology, material or tag and remove unwanted entity types.
+- **[Geographic shadows, entity flags and fog](./skills/3d/sketchup/en/shadows-fog/SKILL.md)** — Set solar time, separate casters from receivers and bracket visibility by distance.
+- **[Snaps for position and orientation](./skills/3d/sketchup/en/snaps/SKILL.md)** — Create reusable attachment points that bring a group into alignment as it moves.
+- **[Solid Tools, manifold tests and cut order](./skills/3d/sketchup/en/solid-tools/SKILL.md)** — Choose a Boolean operation by the pieces to retain and the fate of the cutter.
+- **[Stamp pads and Drape boundaries](./skills/3d/sketchup/en/stamp-drape/SKILL.md)** — Change terrain elevation with a transition band or split its surface along projected edges.
+- **[Watermark placement and style updates](./skills/3d/sketchup/en/style-watermarks/SKILL.md)** — Layer a graphic behind or over the model and decide which scenes share the edited style.
+- **[Hidden, softened and smoothed edges](./skills/3d/sketchup/en/surface-edges/SKILL.md)** — Control crease visibility, surface selection and normal interpolation independently.
+- **[Untagged geometry, tag folders and dashes](./skills/3d/sketchup/en/tags/SKILL.md)** — Keep visibility separate from geometry and inspect assignments with Color by Tag.
+- **[Fixed and free texture pins](./skills/3d/sketchup/en/texture-pins/SKILL.md)** — Rotate a tile about a datum, shear one axis or rectify a photographed quadrilateral.
+- **[Model units, display precision and snapping](./skills/3d/sketchup/en/units-snapping/SKILL.md)** — Control displayed values and cursor increments without unintentionally changing geometry.
+
 ### [Unity Editor](./skills/3d/unity/en/INDEX.md)
 
 - **[Adaptive Probe Volumes, spacing and Baking Sets](./skills/3d/unity/en/adaptive-probe-volumes/SKILL.md)** — Place adaptive irradiance samples, tune dense and sparse regions and bake multiple scenes together.

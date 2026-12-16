@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 206" width="720" height="206" font-family="Arial, Noto Sans CJK SC, sans-serif" font-weight="600" text-anchor="middle">
+  <title>Copies = 3  ·  COPY starts at 0 · Pitch = LenX + Gap</title>
+  <rect width="720" height="206" rx="18" fill="#0c1524"/>
+  <g transform="translate(12 12)">
+    <rect width="342" height="182" rx="11" fill="#17263b"/>
+    <g transform="translate(39 6) scale(1.2)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M22 25H66V70H22z" stroke="#d4e4f7" fill="#d4e4f7" fill-opacity=".24"/>
+      <path d="M66 25H110V70H66zM110 25H154V70H110zM154 25H198V70H154z" stroke="#51d8ee" fill="#51d8ee" fill-opacity=".24"/>
+      <text x="44" y="91" font-size="16" fill="#d4e4f7">0</text>
+      <text x="88" y="91" font-size="16" fill="#51d8ee">1</text>
+      <text x="132" y="91" font-size="16" fill="#51d8ee">2</text>
+      <text x="176" y="91" font-size="16" fill="#51d8ee">3</text>
+    </g>
+    <path d="M16 139H326" stroke="#354760"/>
+    <text x="171" y="166" font-size="18" fill="#edf6ff">Copies = 3  ·  COPY starts at 0</text>
+  </g>
+  <g transform="translate(366 12)">
+    <rect width="342" height="182" rx="11" fill="#17263b"/>
+    <g transform="translate(39 6) scale(1.2)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M10 36H48V90H10zM64 36H102V90H64zM118 36H156V90H118zM172 36H210V90H172z" stroke="#51d8ee" fill="#51d8ee" fill-opacity=".24"/>
+      <path d="M10 27V15H64V27M48 36V90" stroke="#ffc277" fill="none"/>
+    </g>
+    <path d="M16 139H326" stroke="#354760"/>
+    <text x="171" y="166" font-size="18" fill="#edf6ff">Pitch = LenX + Gap</text>
+  </g>
+</svg>
