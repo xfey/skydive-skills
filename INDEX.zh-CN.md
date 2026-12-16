@@ -16,3 +16,18 @@
 - **[奥顿效果与风光柔光](./skills/image/photoshop/zh-CN/orton-effect-glow/SKILL.md)** — 用高斯模糊和剪贴色阶制作柔焦副本，以低不透明度叠回清晰原片并局部保留细节。
 - **[选择并遮住与通道抠发丝](./skills/image/photoshop/zh-CN/select-and-mask-hair/SKILL.md)** — 先细化主体轮廓，再用单色通道的灰度局部补回发丝和半透明边缘。
 - **[Camera Raw 青橙电影调色](./skills/image/photoshop/zh-CN/teal-orange-grading/SKILL.md)** — 用三个色轮分开青色暗部与暖色肤色，再用平衡控制冷暖交界。
+
+## 矢量与 UI 设计 (`design`)
+
+### [Figma](./skills/design/figma/zh-CN/INDEX.md)
+
+- **[批量重命名与多重编辑组件变体](./skills/design/figma/zh-CN/batch-edit-variants/SKILL.md)** — 统一嵌套图层名称，用多重编辑同步各状态的图标尺寸，再单独给导出画框编号。
+- **[用布尔运算制作像素对齐的搜索图标](./skills/design/figma/zh-CN/boolean-search-icon/SKILL.md)** — 用同心圆减去顶层，轮廓化圆头手柄，再把副本拼合为可导出的矢量路径。
+- **[按钮变体与文本、布尔、实例交换属性](./skills/design/figma/zh-CN/button-properties/SKILL.md)** — 用四个变体管理按钮尺寸和状态，在实例上直接改文案、显隐图标和切换首选图标。
+- **[用原型变量和条件判断制作购物车步进器](./skills/design/figma/zh-CN/cart-conditionals/SKILL.md)** — 用同一数值驱动数量与角标，限制最小值为零，并按实时件数分流结算页面。
+- **[可交互开关组件与跨屏状态保留](./skills/design/figma/zh-CN/interactive-switch/SKILL.md)** — 用 Change to 串联开关变体，在页面跳转时选择沿用当前状态或恢复画布初始值。
+- **[发布文字样式更新并用开发模式交付](./skills/design/figma/zh-CN/library-handoff/SKILL.md)** — 在团队库发布排版调整，在业务文件中单独接受该样式更新，再标记页面可供开发。
+- **[嵌套自动布局制作自适应卡片](./skills/design/figma/zh-CN/responsive-card/SKILL.md)** — 用固定头像、填充容器的文案列和脱离排版的状态角标，让卡片随文字换行增高。
+- **[用布局网格和约束适配桌面与手机断点](./skills/design/figma/zh-CN/responsive-columns/SKILL.md)** — 让内容区随十二栏栅格伸缩，再把桌面双栏改排为手机四栏通栏布局。
+- **[用智能动画实现列表左滑露出操作按钮](./skills/design/figma/zh-CN/swipe-reveal/SKILL.md)** — 利用同名图层、裁剪内容和拖拽触发器，让消息行滑开并露出固定的归档按钮。
+- **[用变量别名切换浅色与深色主题](./skills/design/figma/zh-CN/variable-themes/SKILL.md)** — 把语义化设计令牌映射到基础色板，让卡片内的文字和链接继承画框的明暗模式。

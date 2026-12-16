@@ -16,3 +16,18 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 - **[Orton glow with Gaussian Blur and clipped Levels](./skills/image/photoshop/en/orton-effect-glow/SKILL.md)** — Blend a softly focused, high-contrast copy into a sharp landscape and mask the glow away from fine detail.
 - **[Mask fine hair with Select and Mask and a channel patch](./skills/image/photoshop/en/select-and-mask-hair/SKILL.md)** — Refine the main silhouette, then replace a difficult fringe with grayscale detail from a single channel.
 - **[Teal and orange cinema grade in Camera Raw](./skills/image/photoshop/en/teal-orange-grading/SKILL.md)** — Separate cool shadows from warm skin with three color wheels, then balance the grade around the face.
+
+## Design & UI (`design`)
+
+### [Figma](./skills/design/figma/en/INDEX.md)
+
+- **[Batch rename and multi-edit matching variant layers](./skills/design/figma/en/batch-edit-variants/SKILL.md)** — Normalize inconsistent child names, synchronize icon sizing with multi-edit, and number exported frames without breaking matches.
+- **[A pixel-aligned search icon from boolean shapes](./skills/design/figma/en/boolean-search-icon/SKILL.md)** — Cut a concentric ring, outline a round handle, and flatten a copy to a single SVG-ready path.
+- **[Button variants with text, visibility and icon swaps](./skills/design/figma/en/button-properties/SKILL.md)** — Build a four-variant button and expose its label, optional icon and preferred replacements on the instance.
+- **[A cart stepper with variables and conditional checkout](./skills/design/figma/en/cart-conditionals/SKILL.md)** — Bind a number to two text layers, prevent negative quantities, and branch checkout on the live count.
+- **[Interactive switch components that retain state](./skills/design/figma/en/interactive-switch/SKILL.md)** — Connect two switch variants with Change to and control whether the selection persists between prototype screens.
+- **[Publish a text style update and hand off in Dev Mode](./skills/design/figma/en/library-handoff/SKILL.md)** — Release a typography change, accept just that asset in a product file, and mark the updated screen ready for development.
+- **[Responsive cards with nested Auto Layout](./skills/design/figma/en/responsive-card/SKILL.md)** — Keep an avatar fixed, let copy wrap, and pin a status badge outside the Auto Layout flow.
+- **[Responsive columns with layout guides and constraints](./skills/design/figma/en/responsive-columns/SKILL.md)** — Anchor a panel to eight stretch columns, then adapt it to a four-column mobile frame.
+- **[Swipe to reveal a row action with Smart animate](./skills/design/figma/en/swipe-reveal/SKILL.md)** — Slide a message row over a stationary archive action using matched layers, clipping and On drag.
+- **[Light and dark themes with variable aliases](./skills/design/figma/en/variable-themes/SKILL.md)** — Map semantic design tokens to palette colors and switch a frame between Light and Dark while its children inherit the mode.

@@ -10,6 +10,13 @@
         "en": "Image Editing",
         "zh-CN": "图像处理"
       }
+    },
+    {
+      "id": "design",
+      "labels": {
+        "en": "Design & UI",
+        "zh-CN": "矢量与 UI 设计"
+      }
     }
   ],
   "languages": [
@@ -23,6 +30,50 @@
     }
   ],
   "apps": [
+    {
+      "id": "figma",
+      "name": "Figma",
+      "shortName": "Figma",
+      "category": "design",
+      "aliases": [
+        "figma",
+        "Figma",
+        "Figma Design",
+        "Figma Desktop",
+        "UI design",
+        "UX design",
+        "prototyping",
+        "design systems",
+        "Dev Mode",
+        "UI设计",
+        "界面设计",
+        "交互设计",
+        "原型设计",
+        "设计系统",
+        "组件库"
+      ],
+      "description": {
+        "en": "Design responsive interfaces, build shared component libraries, and prototype interactions for developer handoff in Figma.",
+        "zh-CN": "用 Figma 设计响应式界面、搭建共享组件库、制作交互原型并交付开发。"
+      },
+      "website": "https://www.figma.com/",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "brandColor": "#A259FF",
+      "icon": "skills/design/figma/icon.svg",
+      "languages": [
+        "en",
+        "zh-CN"
+      ],
+      "skillCounts": {
+        "en": 10,
+        "zh-CN": 10
+      },
+      "uniqueSkillCount": 10,
+      "indexPath": "skills/design/figma/INDEX.md"
+    },
     {
       "id": "photoshop",
       "name": "Adobe Photoshop",
@@ -62,6 +113,1036 @@
     }
   ],
   "skills": [
+    {
+      "id": "figma/en/batch-edit-variants",
+      "slug": "batch-edit-variants",
+      "name": "figma-batch-edit-variants",
+      "title": "Batch rename and multi-edit matching variant layers",
+      "description": "Normalize inconsistent child names, synchronize icon sizing with multi-edit, and number exported frames without breaking matches.",
+      "app": "figma",
+      "appName": "Figma",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Rename layers",
+        "multi-edit variants",
+        "matching layers",
+        "batch rename",
+        "component maintenance"
+      ],
+      "sources": [
+        {
+          "title": "Rename Layers",
+          "url": "https://help.figma.com/hc/en-us/articles/360039958934-Rename-Layers"
+        },
+        {
+          "title": "Edit objects on the canvas in bulk",
+          "url": "https://help.figma.com/hc/en-us/articles/21635177948567-Edit-objects-on-the-canvas-in-bulk"
+        },
+        {
+          "title": "Select layers and objects",
+          "url": "https://help.figma.com/hc/en-us/articles/360040449873-Select-layers-and-objects"
+        },
+        {
+          "title": "Use the actions menu in Figma Design",
+          "url": "https://help.figma.com/hc/en-us/articles/23570416033943-Use-the-actions-menu-in-Figma-Design"
+        },
+        {
+          "title": "Figma.Cool 中文社区译文｜使用快捷键与快捷操作",
+          "url": "https://www.figma.cool/official-docs/Use-shortcuts-and-quick-actions"
+        }
+      ],
+      "path": "skills/design/figma/en/batch-edit-variants/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/figma/en/batch-edit-variants/SKILL.md",
+      "webPath": "skills/design/figma/en/batch-edit-variants/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/figma/en/batch-edit-variants/",
+      "assets": [
+        "skills/design/figma/en/batch-edit-variants/assets/paths.svg",
+        "skills/design/figma/en/batch-edit-variants/assets/scope.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "figma/en/boolean-search-icon",
+      "slug": "boolean-search-icon",
+      "name": "figma-boolean-search-icon",
+      "title": "A pixel-aligned search icon from boolean shapes",
+      "description": "Cut a concentric ring, outline a round handle, and flatten a copy to a single SVG-ready path.",
+      "app": "figma",
+      "appName": "Figma",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Boolean operations",
+        "Subtract selection",
+        "Outline stroke",
+        "Flatten",
+        "SVG",
+        "icon design"
+      ],
+      "sources": [
+        {
+          "title": "Boolean operations",
+          "url": "https://help.figma.com/hc/en-us/articles/360039957534-Boolean-operations"
+        },
+        {
+          "title": "Convert strokes to vector paths",
+          "url": "https://help.figma.com/hc/en-us/articles/33052305733015-Convert-strokes-to-vector-paths"
+        },
+        {
+          "title": "Flatten layers",
+          "url": "https://help.figma.com/hc/en-us/articles/30101373312279-Flatten-layers"
+        },
+        {
+          "title": "Use the actions menu in Figma Design",
+          "url": "https://help.figma.com/hc/en-us/articles/23570416033943-Use-the-actions-menu-in-Figma-Design"
+        }
+      ],
+      "path": "skills/design/figma/en/boolean-search-icon/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/figma/en/boolean-search-icon/SKILL.md",
+      "webPath": "skills/design/figma/en/boolean-search-icon/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/figma/en/boolean-search-icon/",
+      "assets": [
+        "skills/design/figma/en/boolean-search-icon/assets/subtract.svg",
+        "skills/design/figma/en/boolean-search-icon/assets/union.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "figma/en/button-properties",
+      "slug": "button-properties",
+      "name": "figma-button-properties",
+      "title": "Button variants with text, visibility and icon swaps",
+      "description": "Build a four-variant button and expose its label, optional icon and preferred replacements on the instance.",
+      "app": "figma",
+      "appName": "Figma",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "component properties",
+        "variants",
+        "Boolean",
+        "Instance swap",
+        "Text",
+        "design systems"
+      ],
+      "sources": [
+        {
+          "title": "Explore component properties",
+          "url": "https://help.figma.com/hc/en-us/articles/5579474826519-Explore-component-properties"
+        },
+        {
+          "title": "Create and use variants",
+          "url": "https://help.figma.com/hc/en-us/articles/360056440594-Create-and-use-variants"
+        },
+        {
+          "title": "Edit objects on the canvas in bulk",
+          "url": "https://help.figma.com/hc/en-us/articles/21635177948567-Edit-objects-on-the-canvas-in-bulk"
+        },
+        {
+          "title": "Figma高阶技能卡①丨90%设计师都忽略的组件四大属性！ | 人人都是产品经理",
+          "url": "https://www.woshipm.com/share/6158720.html"
+        }
+      ],
+      "path": "skills/design/figma/en/button-properties/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/figma/en/button-properties/SKILL.md",
+      "webPath": "skills/design/figma/en/button-properties/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/figma/en/button-properties/",
+      "assets": [
+        "skills/design/figma/en/button-properties/assets/matrix.svg",
+        "skills/design/figma/en/button-properties/assets/bindings.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "figma/en/cart-conditionals",
+      "slug": "cart-conditionals",
+      "name": "figma-cart-conditionals",
+      "title": "A cart stepper with variables and conditional checkout",
+      "description": "Bind a number to two text layers, prevent negative quantities, and branch checkout on the live count.",
+      "app": "figma",
+      "appName": "Figma",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "prototype variables",
+        "Set variable",
+        "Conditional",
+        "expressions",
+        "cart"
+      ],
+      "sources": [
+        {
+          "title": "Use variables in prototypes",
+          "url": "https://help.figma.com/hc/en-us/articles/14506587589399-Use-variables-in-prototypes"
+        },
+        {
+          "title": "Apply variables to designs",
+          "url": "https://help.figma.com/hc/en-us/articles/15343107263511-Apply-variables-to-designs"
+        },
+        {
+          "title": "Use expressions in prototypes",
+          "url": "https://help.figma.com/hc/en-us/articles/15253194385943-Use-expressions-in-prototypes"
+        },
+        {
+          "title": "Multiple actions and conditionals",
+          "url": "https://help.figma.com/hc/en-us/articles/15253220891799-Multiple-actions-and-conditionals"
+        }
+      ],
+      "path": "skills/design/figma/en/cart-conditionals/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/figma/en/cart-conditionals/SKILL.md",
+      "webPath": "skills/design/figma/en/cart-conditionals/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/figma/en/cart-conditionals/",
+      "assets": [
+        "skills/design/figma/en/cart-conditionals/assets/binding.svg",
+        "skills/design/figma/en/cart-conditionals/assets/branches.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "figma/en/interactive-switch",
+      "slug": "interactive-switch",
+      "name": "figma-interactive-switch",
+      "title": "Interactive switch components that retain state",
+      "description": "Connect two switch variants with Change to and control whether the selection persists between prototype screens.",
+      "app": "figma",
+      "appName": "Figma",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "interactive components",
+        "Change to",
+        "Smart animate",
+        "prototype",
+        "state management"
+      ],
+      "sources": [
+        {
+          "title": "Create interactive components with variants",
+          "url": "https://help.figma.com/hc/en-us/articles/360061175334-Create-interactive-components-with-variants"
+        },
+        {
+          "title": "Design an interactive button component",
+          "url": "https://help.figma.com/hc/en-us/articles/20953528101783-Design-an-interactive-button-component"
+        },
+        {
+          "title": "Smart animate layers between frames",
+          "url": "https://help.figma.com/hc/en-us/articles/360039818874-Smart-animate-layers-between-frames"
+        },
+        {
+          "title": "State management for prototypes",
+          "url": "https://help.figma.com/hc/en-us/articles/14397859494295-State-management-for-prototypes"
+        }
+      ],
+      "path": "skills/design/figma/en/interactive-switch/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/figma/en/interactive-switch/SKILL.md",
+      "webPath": "skills/design/figma/en/interactive-switch/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/figma/en/interactive-switch/",
+      "assets": [
+        "skills/design/figma/en/interactive-switch/assets/geometry.svg",
+        "skills/design/figma/en/interactive-switch/assets/connections.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "figma/en/library-handoff",
+      "slug": "library-handoff",
+      "name": "figma-library-handoff",
+      "title": "Publish a text style update and hand off in Dev Mode",
+      "description": "Release a typography change, accept just that asset in a product file, and mark the updated screen ready for development.",
+      "app": "figma",
+      "appName": "Figma",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "library",
+        "text styles",
+        "publish",
+        "Dev Mode",
+        "Ready for dev",
+        "handoff"
+      ],
+      "sources": [
+        {
+          "title": "Create and apply text styles",
+          "url": "https://help.figma.com/hc/en-us/articles/360039957034-Create-and-apply-text-styles"
+        },
+        {
+          "title": "Publish a library",
+          "url": "https://help.figma.com/hc/en-us/articles/360025508373-Publish-a-library"
+        },
+        {
+          "title": "Add or remove a library from a design file",
+          "url": "https://help.figma.com/hc/en-us/articles/1500008731201-Add-or-remove-a-library-from-a-design-file"
+        },
+        {
+          "title": "Review and accept library updates",
+          "url": "https://help.figma.com/hc/en-us/articles/360039234193-Review-and-accept-library-updates"
+        },
+        {
+          "title": "Dev Mode statuses and notifications",
+          "url": "https://help.figma.com/hc/en-us/articles/26781702258583-Dev-Mode-statuses-and-notifications"
+        },
+        {
+          "title": "Guide to Dev Mode in Figma",
+          "url": "https://help.figma.com/hc/en-us/articles/15023124644247-Guide-to-Dev-Mode-in-Figma"
+        },
+        {
+          "title": "产品设计提效，10 分钟学会 Figma 组件库的搭建和使用 | 人人都是产品经理",
+          "url": "https://www.woshipm.com/ucd/5564773.html"
+        }
+      ],
+      "path": "skills/design/figma/en/library-handoff/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/figma/en/library-handoff/SKILL.md",
+      "webPath": "skills/design/figma/en/library-handoff/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/figma/en/library-handoff/",
+      "assets": [
+        "skills/design/figma/en/library-handoff/assets/release.svg",
+        "skills/design/figma/en/library-handoff/assets/inspect.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "figma/en/responsive-card",
+      "slug": "responsive-card",
+      "name": "figma-responsive-card",
+      "title": "Responsive cards with nested Auto Layout",
+      "description": "Keep an avatar fixed, let copy wrap, and pin a status badge outside the Auto Layout flow.",
+      "app": "figma",
+      "appName": "Figma",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Auto Layout",
+        "Fill container",
+        "Hug contents",
+        "Ignore auto layout",
+        "responsive card",
+        "absolute position"
+      ],
+      "sources": [
+        {
+          "title": "Guide to auto layout in Figma",
+          "url": "https://help.figma.com/hc/en-us/articles/360040451373-Guide-to-auto-layout-in-Figma"
+        },
+        {
+          "title": "Create a responsive card with auto layout and constraints",
+          "url": "https://help.figma.com/hc/en-us/articles/18894664907287-Create-a-responsive-card-with-auto-layout-and-constraints"
+        },
+        {
+          "title": "Figma高阶技能卡②丨掌握自动布局，你的设计生产效率才能指数级提升！ | 人人都是产品经理",
+          "url": "https://www.woshipm.com/share/6160518.html"
+        },
+        {
+          "title": "Use the actions menu in Figma Design",
+          "url": "https://help.figma.com/hc/en-us/articles/23570416033943-Use-the-actions-menu-in-Figma-Design"
+        }
+      ],
+      "path": "skills/design/figma/en/responsive-card/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/figma/en/responsive-card/SKILL.md",
+      "webPath": "skills/design/figma/en/responsive-card/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/figma/en/responsive-card/",
+      "assets": [
+        "skills/design/figma/en/responsive-card/assets/nesting.svg",
+        "skills/design/figma/en/responsive-card/assets/reflow.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "figma/en/responsive-columns",
+      "slug": "responsive-columns",
+      "name": "figma-responsive-columns",
+      "title": "Responsive columns with layout guides and constraints",
+      "description": "Anchor a panel to eight stretch columns, then adapt it to a four-column mobile frame.",
+      "app": "figma",
+      "appName": "Figma",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "layout guide",
+        "layout grid",
+        "constraints",
+        "breakpoints",
+        "Stretch"
+      ],
+      "sources": [
+        {
+          "title": "Create layout guides",
+          "url": "https://help.figma.com/hc/en-us/articles/360040450513-Create-layout-guides"
+        },
+        {
+          "title": "Apply constraints to define how layers resize",
+          "url": "https://help.figma.com/hc/en-us/articles/360039957734-Apply-constraints-to-define-how-layers-resize"
+        },
+        {
+          "title": "Combine layout guides and constraints",
+          "url": "https://help.figma.com/hc/en-us/articles/360039957934-Combine-layout-guides-and-constraints"
+        },
+        {
+          "title": "Grid Systems for Screen Design | Figma Blog",
+          "url": "https://www.figma.com/blog/grid-systems-for-screen-design/"
+        }
+      ],
+      "path": "skills/design/figma/en/responsive-columns/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/figma/en/responsive-columns/SKILL.md",
+      "webPath": "skills/design/figma/en/responsive-columns/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/figma/en/responsive-columns/",
+      "assets": [
+        "skills/design/figma/en/responsive-columns/assets/desktop.svg",
+        "skills/design/figma/en/responsive-columns/assets/mobile.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "figma/en/swipe-reveal",
+      "slug": "swipe-reveal",
+      "name": "figma-swipe-reveal",
+      "title": "Swipe to reveal a row action with Smart animate",
+      "description": "Slide a message row over a stationary archive action using matched layers, clipping and On drag.",
+      "app": "figma",
+      "appName": "Figma",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Smart animate",
+        "On drag",
+        "swipe",
+        "Clip content",
+        "micro-interactions"
+      ],
+      "sources": [
+        {
+          "title": "Smart animate layers between frames",
+          "url": "https://help.figma.com/hc/en-us/articles/360039818874-Smart-animate-layers-between-frames"
+        },
+        {
+          "title": "Prototype triggers",
+          "url": "https://help.figma.com/hc/en-us/articles/360040035834-Prototype-triggers"
+        },
+        {
+          "title": "Play your prototypes",
+          "url": "https://help.figma.com/hc/en-us/articles/360040318013-Play-your-prototypes"
+        }
+      ],
+      "path": "skills/design/figma/en/swipe-reveal/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/figma/en/swipe-reveal/SKILL.md",
+      "webPath": "skills/design/figma/en/swipe-reveal/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/figma/en/swipe-reveal/",
+      "assets": [
+        "skills/design/figma/en/swipe-reveal/assets/offset.svg",
+        "skills/design/figma/en/swipe-reveal/assets/matching.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "figma/en/variable-themes",
+      "slug": "variable-themes",
+      "name": "figma-variable-themes",
+      "title": "Light and dark themes with variable aliases",
+      "description": "Map semantic design tokens to palette colors and switch a frame between Light and Dark while its children inherit the mode.",
+      "app": "figma",
+      "appName": "Figma",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "variables",
+        "design tokens",
+        "aliases",
+        "dark mode",
+        "color system"
+      ],
+      "sources": [
+        {
+          "title": "Create and manage variables and collections",
+          "url": "https://help.figma.com/hc/en-us/articles/15145852043927-Create-and-manage-variables-and-collections"
+        },
+        {
+          "title": "Modes for variables",
+          "url": "https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables"
+        },
+        {
+          "title": "Apply variables to designs",
+          "url": "https://help.figma.com/hc/en-us/articles/15343107263511-Apply-variables-to-designs"
+        }
+      ],
+      "path": "skills/design/figma/en/variable-themes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/figma/en/variable-themes/SKILL.md",
+      "webPath": "skills/design/figma/en/variable-themes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/figma/en/variable-themes/",
+      "assets": [
+        "skills/design/figma/en/variable-themes/assets/aliases.svg",
+        "skills/design/figma/en/variable-themes/assets/inheritance.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "figma/zh-CN/batch-edit-variants",
+      "slug": "batch-edit-variants",
+      "name": "figma-batch-edit-variants",
+      "title": "批量重命名与多重编辑组件变体",
+      "description": "统一嵌套图层名称，用多重编辑同步各状态的图标尺寸，再单独给导出画框编号。",
+      "app": "figma",
+      "appName": "Figma",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "批量重命名",
+        "多重编辑",
+        "匹配图层",
+        "变体",
+        "组件维护",
+        "Multi-edit"
+      ],
+      "sources": [
+        {
+          "title": "Rename Layers",
+          "url": "https://help.figma.com/hc/en-us/articles/360039958934-Rename-Layers"
+        },
+        {
+          "title": "Edit objects on the canvas in bulk",
+          "url": "https://help.figma.com/hc/en-us/articles/21635177948567-Edit-objects-on-the-canvas-in-bulk"
+        },
+        {
+          "title": "Select layers and objects",
+          "url": "https://help.figma.com/hc/en-us/articles/360040449873-Select-layers-and-objects"
+        },
+        {
+          "title": "Use the actions menu in Figma Design",
+          "url": "https://help.figma.com/hc/en-us/articles/23570416033943-Use-the-actions-menu-in-Figma-Design"
+        },
+        {
+          "title": "Figma.Cool 中文社区译文｜使用快捷键与快捷操作",
+          "url": "https://www.figma.cool/official-docs/Use-shortcuts-and-quick-actions"
+        }
+      ],
+      "path": "skills/design/figma/zh-CN/batch-edit-variants/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/figma/zh-CN/batch-edit-variants/SKILL.md",
+      "webPath": "skills/design/figma/zh-CN/batch-edit-variants/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/figma/zh-CN/batch-edit-variants/",
+      "assets": [
+        "skills/design/figma/zh-CN/batch-edit-variants/assets/paths.svg",
+        "skills/design/figma/zh-CN/batch-edit-variants/assets/scope.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "figma/zh-CN/boolean-search-icon",
+      "slug": "boolean-search-icon",
+      "name": "figma-boolean-search-icon",
+      "title": "用布尔运算制作像素对齐的搜索图标",
+      "description": "用同心圆减去顶层，轮廓化圆头手柄，再把副本拼合为可导出的矢量路径。",
+      "app": "figma",
+      "appName": "Figma",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "布尔运算",
+        "减去顶层",
+        "描边轮廓化",
+        "拼合",
+        "SVG",
+        "图标设计"
+      ],
+      "sources": [
+        {
+          "title": "Boolean operations",
+          "url": "https://help.figma.com/hc/en-us/articles/360039957534-Boolean-operations"
+        },
+        {
+          "title": "Convert strokes to vector paths",
+          "url": "https://help.figma.com/hc/en-us/articles/33052305733015-Convert-strokes-to-vector-paths"
+        },
+        {
+          "title": "Flatten layers",
+          "url": "https://help.figma.com/hc/en-us/articles/30101373312279-Flatten-layers"
+        },
+        {
+          "title": "Use the actions menu in Figma Design",
+          "url": "https://help.figma.com/hc/en-us/articles/23570416033943-Use-the-actions-menu-in-Figma-Design"
+        }
+      ],
+      "path": "skills/design/figma/zh-CN/boolean-search-icon/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/figma/zh-CN/boolean-search-icon/SKILL.md",
+      "webPath": "skills/design/figma/zh-CN/boolean-search-icon/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/figma/zh-CN/boolean-search-icon/",
+      "assets": [
+        "skills/design/figma/zh-CN/boolean-search-icon/assets/subtract.svg",
+        "skills/design/figma/zh-CN/boolean-search-icon/assets/union.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "figma/zh-CN/button-properties",
+      "slug": "button-properties",
+      "name": "figma-button-properties",
+      "title": "按钮变体与文本、布尔、实例交换属性",
+      "description": "用四个变体管理按钮尺寸和状态，在实例上直接改文案、显隐图标和切换首选图标。",
+      "app": "figma",
+      "appName": "Figma",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "组件属性",
+        "变体",
+        "布尔属性",
+        "实例交换",
+        "文本属性",
+        "设计系统"
+      ],
+      "sources": [
+        {
+          "title": "Explore component properties",
+          "url": "https://help.figma.com/hc/en-us/articles/5579474826519-Explore-component-properties"
+        },
+        {
+          "title": "Create and use variants",
+          "url": "https://help.figma.com/hc/en-us/articles/360056440594-Create-and-use-variants"
+        },
+        {
+          "title": "Edit objects on the canvas in bulk",
+          "url": "https://help.figma.com/hc/en-us/articles/21635177948567-Edit-objects-on-the-canvas-in-bulk"
+        },
+        {
+          "title": "Figma高阶技能卡①丨90%设计师都忽略的组件四大属性！ | 人人都是产品经理",
+          "url": "https://www.woshipm.com/share/6158720.html"
+        }
+      ],
+      "path": "skills/design/figma/zh-CN/button-properties/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/figma/zh-CN/button-properties/SKILL.md",
+      "webPath": "skills/design/figma/zh-CN/button-properties/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/figma/zh-CN/button-properties/",
+      "assets": [
+        "skills/design/figma/zh-CN/button-properties/assets/matrix.svg",
+        "skills/design/figma/zh-CN/button-properties/assets/bindings.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "figma/zh-CN/cart-conditionals",
+      "slug": "cart-conditionals",
+      "name": "figma-cart-conditionals",
+      "title": "用原型变量和条件判断制作购物车步进器",
+      "description": "用同一数值驱动数量与角标，限制最小值为零，并按实时件数分流结算页面。",
+      "app": "figma",
+      "appName": "Figma",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "原型变量",
+        "条件判断",
+        "表达式",
+        "购物车",
+        "步进器",
+        "Set variable"
+      ],
+      "sources": [
+        {
+          "title": "Use variables in prototypes",
+          "url": "https://help.figma.com/hc/en-us/articles/14506587589399-Use-variables-in-prototypes"
+        },
+        {
+          "title": "Apply variables to designs",
+          "url": "https://help.figma.com/hc/en-us/articles/15343107263511-Apply-variables-to-designs"
+        },
+        {
+          "title": "Use expressions in prototypes",
+          "url": "https://help.figma.com/hc/en-us/articles/15253194385943-Use-expressions-in-prototypes"
+        },
+        {
+          "title": "Multiple actions and conditionals",
+          "url": "https://help.figma.com/hc/en-us/articles/15253220891799-Multiple-actions-and-conditionals"
+        }
+      ],
+      "path": "skills/design/figma/zh-CN/cart-conditionals/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/figma/zh-CN/cart-conditionals/SKILL.md",
+      "webPath": "skills/design/figma/zh-CN/cart-conditionals/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/figma/zh-CN/cart-conditionals/",
+      "assets": [
+        "skills/design/figma/zh-CN/cart-conditionals/assets/binding.svg",
+        "skills/design/figma/zh-CN/cart-conditionals/assets/branches.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "figma/zh-CN/interactive-switch",
+      "slug": "interactive-switch",
+      "name": "figma-interactive-switch",
+      "title": "可交互开关组件与跨屏状态保留",
+      "description": "用 Change to 串联开关变体，在页面跳转时选择沿用当前状态或恢复画布初始值。",
+      "app": "figma",
+      "appName": "Figma",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "交互组件",
+        "开关",
+        "变体切换",
+        "智能动画",
+        "原型状态",
+        "Change to"
+      ],
+      "sources": [
+        {
+          "title": "Create interactive components with variants",
+          "url": "https://help.figma.com/hc/en-us/articles/360061175334-Create-interactive-components-with-variants"
+        },
+        {
+          "title": "Design an interactive button component",
+          "url": "https://help.figma.com/hc/en-us/articles/20953528101783-Design-an-interactive-button-component"
+        },
+        {
+          "title": "Smart animate layers between frames",
+          "url": "https://help.figma.com/hc/en-us/articles/360039818874-Smart-animate-layers-between-frames"
+        },
+        {
+          "title": "State management for prototypes",
+          "url": "https://help.figma.com/hc/en-us/articles/14397859494295-State-management-for-prototypes"
+        }
+      ],
+      "path": "skills/design/figma/zh-CN/interactive-switch/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/figma/zh-CN/interactive-switch/SKILL.md",
+      "webPath": "skills/design/figma/zh-CN/interactive-switch/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/figma/zh-CN/interactive-switch/",
+      "assets": [
+        "skills/design/figma/zh-CN/interactive-switch/assets/geometry.svg",
+        "skills/design/figma/zh-CN/interactive-switch/assets/connections.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "figma/zh-CN/library-handoff",
+      "slug": "library-handoff",
+      "name": "figma-library-handoff",
+      "title": "发布文字样式更新并用开发模式交付",
+      "description": "在团队库发布排版调整，在业务文件中单独接受该样式更新，再标记页面可供开发。",
+      "app": "figma",
+      "appName": "Figma",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "团队库",
+        "文字样式",
+        "发布更新",
+        "开发模式",
+        "设计交付",
+        "Dev Mode"
+      ],
+      "sources": [
+        {
+          "title": "Create and apply text styles",
+          "url": "https://help.figma.com/hc/en-us/articles/360039957034-Create-and-apply-text-styles"
+        },
+        {
+          "title": "Publish a library",
+          "url": "https://help.figma.com/hc/en-us/articles/360025508373-Publish-a-library"
+        },
+        {
+          "title": "Add or remove a library from a design file",
+          "url": "https://help.figma.com/hc/en-us/articles/1500008731201-Add-or-remove-a-library-from-a-design-file"
+        },
+        {
+          "title": "Review and accept library updates",
+          "url": "https://help.figma.com/hc/en-us/articles/360039234193-Review-and-accept-library-updates"
+        },
+        {
+          "title": "Dev Mode statuses and notifications",
+          "url": "https://help.figma.com/hc/en-us/articles/26781702258583-Dev-Mode-statuses-and-notifications"
+        },
+        {
+          "title": "Guide to Dev Mode in Figma",
+          "url": "https://help.figma.com/hc/en-us/articles/15023124644247-Guide-to-Dev-Mode-in-Figma"
+        },
+        {
+          "title": "产品设计提效，10 分钟学会 Figma 组件库的搭建和使用 | 人人都是产品经理",
+          "url": "https://www.woshipm.com/ucd/5564773.html"
+        }
+      ],
+      "path": "skills/design/figma/zh-CN/library-handoff/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/figma/zh-CN/library-handoff/SKILL.md",
+      "webPath": "skills/design/figma/zh-CN/library-handoff/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/figma/zh-CN/library-handoff/",
+      "assets": [
+        "skills/design/figma/zh-CN/library-handoff/assets/release.svg",
+        "skills/design/figma/zh-CN/library-handoff/assets/inspect.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "figma/zh-CN/responsive-card",
+      "slug": "responsive-card",
+      "name": "figma-responsive-card",
+      "title": "嵌套自动布局制作自适应卡片",
+      "description": "用固定头像、填充容器的文案列和脱离排版的状态角标，让卡片随文字换行增高。",
+      "app": "figma",
+      "appName": "Figma",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "自动布局",
+        "填充容器",
+        "适应内容",
+        "绝对定位",
+        "响应式卡片",
+        "Auto Layout"
+      ],
+      "sources": [
+        {
+          "title": "Guide to auto layout in Figma",
+          "url": "https://help.figma.com/hc/en-us/articles/360040451373-Guide-to-auto-layout-in-Figma"
+        },
+        {
+          "title": "Create a responsive card with auto layout and constraints",
+          "url": "https://help.figma.com/hc/en-us/articles/18894664907287-Create-a-responsive-card-with-auto-layout-and-constraints"
+        },
+        {
+          "title": "Figma高阶技能卡②丨掌握自动布局，你的设计生产效率才能指数级提升！ | 人人都是产品经理",
+          "url": "https://www.woshipm.com/share/6160518.html"
+        },
+        {
+          "title": "Use the actions menu in Figma Design",
+          "url": "https://help.figma.com/hc/en-us/articles/23570416033943-Use-the-actions-menu-in-Figma-Design"
+        }
+      ],
+      "path": "skills/design/figma/zh-CN/responsive-card/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/figma/zh-CN/responsive-card/SKILL.md",
+      "webPath": "skills/design/figma/zh-CN/responsive-card/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/figma/zh-CN/responsive-card/",
+      "assets": [
+        "skills/design/figma/zh-CN/responsive-card/assets/nesting.svg",
+        "skills/design/figma/zh-CN/responsive-card/assets/reflow.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "figma/zh-CN/responsive-columns",
+      "slug": "responsive-columns",
+      "name": "figma-responsive-columns",
+      "title": "用布局网格和约束适配桌面与手机断点",
+      "description": "让内容区随十二栏栅格伸缩，再把桌面双栏改排为手机四栏通栏布局。",
+      "app": "figma",
+      "appName": "Figma",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "布局网格",
+        "栅格系统",
+        "约束",
+        "响应式断点",
+        "Layout guide",
+        "Stretch"
+      ],
+      "sources": [
+        {
+          "title": "Create layout guides",
+          "url": "https://help.figma.com/hc/en-us/articles/360040450513-Create-layout-guides"
+        },
+        {
+          "title": "Apply constraints to define how layers resize",
+          "url": "https://help.figma.com/hc/en-us/articles/360039957734-Apply-constraints-to-define-how-layers-resize"
+        },
+        {
+          "title": "Combine layout guides and constraints",
+          "url": "https://help.figma.com/hc/en-us/articles/360039957934-Combine-layout-guides-and-constraints"
+        },
+        {
+          "title": "Grid Systems for Screen Design | Figma Blog",
+          "url": "https://www.figma.com/blog/grid-systems-for-screen-design/"
+        }
+      ],
+      "path": "skills/design/figma/zh-CN/responsive-columns/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/figma/zh-CN/responsive-columns/SKILL.md",
+      "webPath": "skills/design/figma/zh-CN/responsive-columns/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/figma/zh-CN/responsive-columns/",
+      "assets": [
+        "skills/design/figma/zh-CN/responsive-columns/assets/desktop.svg",
+        "skills/design/figma/zh-CN/responsive-columns/assets/mobile.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "figma/zh-CN/swipe-reveal",
+      "slug": "swipe-reveal",
+      "name": "figma-swipe-reveal",
+      "title": "用智能动画实现列表左滑露出操作按钮",
+      "description": "利用同名图层、裁剪内容和拖拽触发器，让消息行滑开并露出固定的归档按钮。",
+      "app": "figma",
+      "appName": "Figma",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "智能动画",
+        "拖拽交互",
+        "左滑操作",
+        "裁剪内容",
+        "微交互",
+        "Smart animate"
+      ],
+      "sources": [
+        {
+          "title": "Smart animate layers between frames",
+          "url": "https://help.figma.com/hc/en-us/articles/360039818874-Smart-animate-layers-between-frames"
+        },
+        {
+          "title": "Prototype triggers",
+          "url": "https://help.figma.com/hc/en-us/articles/360040035834-Prototype-triggers"
+        },
+        {
+          "title": "Play your prototypes",
+          "url": "https://help.figma.com/hc/en-us/articles/360040318013-Play-your-prototypes"
+        }
+      ],
+      "path": "skills/design/figma/zh-CN/swipe-reveal/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/figma/zh-CN/swipe-reveal/SKILL.md",
+      "webPath": "skills/design/figma/zh-CN/swipe-reveal/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/figma/zh-CN/swipe-reveal/",
+      "assets": [
+        "skills/design/figma/zh-CN/swipe-reveal/assets/offset.svg",
+        "skills/design/figma/zh-CN/swipe-reveal/assets/matching.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "figma/zh-CN/variable-themes",
+      "slug": "variable-themes",
+      "name": "figma-variable-themes",
+      "title": "用变量别名切换浅色与深色主题",
+      "description": "把语义化设计令牌映射到基础色板，让卡片内的文字和链接继承画框的明暗模式。",
+      "app": "figma",
+      "appName": "Figma",
+      "appVersion": "2025+",
+      "category": "design",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "变量",
+        "设计令牌",
+        "变量别名",
+        "深色模式",
+        "主题切换",
+        "Design Tokens"
+      ],
+      "sources": [
+        {
+          "title": "Create and manage variables and collections",
+          "url": "https://help.figma.com/hc/en-us/articles/15145852043927-Create-and-manage-variables-and-collections"
+        },
+        {
+          "title": "Modes for variables",
+          "url": "https://help.figma.com/hc/en-us/articles/15343816063383-Modes-for-variables"
+        },
+        {
+          "title": "Apply variables to designs",
+          "url": "https://help.figma.com/hc/en-us/articles/15343107263511-Apply-variables-to-designs"
+        }
+      ],
+      "path": "skills/design/figma/zh-CN/variable-themes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/design/figma/zh-CN/variable-themes/SKILL.md",
+      "webPath": "skills/design/figma/zh-CN/variable-themes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/design/figma/zh-CN/variable-themes/",
+      "assets": [
+        "skills/design/figma/zh-CN/variable-themes/assets/aliases.svg",
+        "skills/design/figma/zh-CN/variable-themes/assets/inheritance.svg"
+      ],
+      "imageCount": 2
+    },
     {
       "id": "photoshop/en/blend-if-compositing",
       "slug": "blend-if-compositing",
