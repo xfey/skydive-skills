@@ -29,10 +29,29 @@ skills/
 
 ## Validation & Indexing
 
-Run:
+Install the dependencies listed below, then run the indexer after editing skills.
 
 ```bash
-python3 scripts/build_index.py --check
+python3 scripts/build_index.py
 ```
 
 This validates all `app.json` and `SKILL.md` files (including relative image links and cross-language parity checks) and regenerates `INDEX.<lang>.md`, per-app `INDEX.md`, `llms.txt`, and `catalog.json`.
+
+Run `python3 scripts/build_index.py --check` to validate without writing files. It fails if any generated files are stale.
+
+## Website preview
+
+Use Python 3.12 and run these commands from the repository root.
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python3 -m pip install -r site/requirements.txt
+python3 scripts/build_index.py --check
+python3 scripts/build_site.py
+python3 -m http.server 8000 --directory dist
+```
+
+Open http://localhost:8000/. The build replaces `dist/` each time. Relative links support both the local root and the GitHub Pages project path. Edit templates in `site/` and styles, scripts, or artwork in `site/static/`. The `FEATURES` mapping in `scripts/build_site.py` pairs featured tutorials with their cover images.
+
+GitHub Pages should use **GitHub Actions** as its publishing source. The Pages workflow validates the checked-in indexes and deploys on pushes to `main` or a manual run.

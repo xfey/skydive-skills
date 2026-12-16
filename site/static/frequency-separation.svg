@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400">
+  <defs>
+    <linearGradient id="sky" x2=".95" y2=".6">
+      <stop stop-color="#9398ed"/><stop offset=".42" stop-color="#c3ceff"/><stop offset="1" stop-color="#f4daff"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".88" y2=".4">
+      <stop stop-color="#6c64ec"/><stop offset=".4" stop-color="#5d89ff"/><stop offset=".85" stop-color="#b8a0ff"/><stop offset="1" stop-color="#fccbef"/>
+    </linearGradient>
+    <linearGradient id="shine" x2=".75" y2=".65">
+      <stop stop-color="white"/><stop offset=".55" stop-color="white" stop-opacity=".25"/><stop offset="1" stop-color="#c8eeff"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-100%" width="200%" height="300%"><feGaussianBlur stdDeviation="31"/></filter>
+    <path id="tile" d="M315 100 468 28Q499 14 532 28L685 100Q710 114 685 126L532 198Q499 212 468 198L315 126Q290 114 315 100Z"/>
+    <g id="layer"><use href="#tile" y="10" fill="url(#glass)" stroke="#8586f5" stroke-width="2"/><use href="#tile" fill="url(#glass)" stroke="white" stroke-width="3"/></g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1000v400H0z"/>
+  <ellipse cx="500" cy="326" rx="181" ry="53" fill="#6862ee" filter="url(#blur)"/>
+  <use href="#layer" y="154"/><use href="#layer" y="80" opacity=".8"/>
+  <use href="#tile" y="80" fill="url(#shine)" opacity=".65"/>
+  <use href="#layer" y="6" opacity=".75"/><use href="#tile" fill="url(#shine)" stroke="white" stroke-width="3" y="6"/>
+</svg>

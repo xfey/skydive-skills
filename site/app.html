@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block title %}{{ app.name }} · {% endblock %}
+{% block description %}{{ app.description.get('en', app.name) }}{% endblock %}
+{% block main %}
+<div class="container overview">
+  <div class="tools">
+    <a href="{{ root }}">← {{ tr('Home', '首页') }}</a>
+    <a href="{{ root }}{{ app.indexPath }}">{{ tr('Raw INDEX.md', '查看 INDEX.md') }} {{ icon('external') }}</a>
+  </div>
+  <div class="app-hero">
+    <img src="{{ root }}{{ app.icon }}" alt="" width="84" height="84">
+    <div>
+      <h1>{{ app.name }}</h1>
+      <p>{{ tr(app.description.get('en', ''), app.description.get('zh-CN', '')) }}</p>
+      <div class="langs">{% for os in app.os %}<span class="badge">{{ platforms.get(os, os) }}</span>{% endfor %}</div>
+    </div>
+  </div>
+  <div class="section-heading">
+    <h2>{{ tr('Skills', '技能') }} <span class="total" aria-live="polite">{{ topics|length }}</span></h2>
+    {{ search('Filter skills…', '筛选技能…') }}
+  </div>
+  {{ skill_list(topics) }}
+</div>
+{% endblock %}

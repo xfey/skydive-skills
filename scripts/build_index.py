@@ -182,6 +182,7 @@ def collect_data(strict_parity: bool = True) -> tuple[list[dict[str, Any]], list
                     errors.extend(img_errors)
 
                     rel_path = skill_file.relative_to(ROOT).as_posix()
+                    web_path = f"{skill_file.parent.relative_to(ROOT).as_posix()}/"
                     slugs_by_lang[lang].add(skill_slug)
                     skills.append(
                         {
@@ -200,8 +201,8 @@ def collect_data(strict_parity: bool = True) -> tuple[list[dict[str, Any]], list
                             "sources": fm.get("sources", []),
                             "path": rel_path,
                             "rawUrl": f"{RAW_BASE_URL}/{rel_path}",
-                            "webPath": f"#/skill/{category_id}/{app_id}/{lang}/{skill_slug}",
-                            "webUrl": f"{SITE_BASE_URL}/#/skill/{category_id}/{app_id}/{lang}/{skill_slug}",
+                            "webPath": web_path,
+                            "webUrl": f"{SITE_BASE_URL}/{web_path}",
                             "assets": assets,
                             "imageCount": len(assets),
                         }

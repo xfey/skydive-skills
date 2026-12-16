@@ -1,0 +1,97 @@
+{% macro icon(name) -%}
+<svg class="icon {{ name }}" aria-hidden="true"><use href="{{ root }}static/icons.svg#{{ name }}"/></svg>
+{%- endmacro %}
+
+{% macro tr(en, zh) -%}
+{% if lang is defined %}{{ zh if lang == 'zh-CN' else en }}{% else %}
+<span data-lang="en">{{ en }}</span><span data-lang="zh-CN">{{ zh }}</span>
+{%- endif %}
+{%- endmacro %}
+
+{% macro search(en, zh) %}
+<label class="searchbox">
+  {{ icon('search') }}
+  <input type="search" autocomplete="off" spellcheck="false" placeholder="{{ en }}" aria-label="{{ en }}" data-en="{{ en }}" data-zh="{{ zh }}">
+  <kbd>/</kbd>
+</label>
+{% endmacro %}
+
+{% macro skill_list(topics, compact=false) %}
+<div class="skills">
+{% for group in topics %}
+  {% set first = group.values()|first %}
+  <div class="topic" data-app="{{ first.app }}" data-category="{{ first.category }}">
+  {% for code, item in group.items() %}
+    <a class="row" href="{{ root }}{{ item.webPath }}" data-lang="{{ code }}" lang="{{ code }}"
+       data-tags="{{ item.tags|join(' ') }} {{ item.slug }}">
+      {% if compact %}<img width="36" height="36" src="{{ root }}{{ apps[item.app].icon }}" alt="{{ item.appName }}">{% endif %}
+      <div class="row-content">
+        <h3>{{ item.title }}</h3>
+        <p>{{ item.description }}</p>
+        {% if not compact %}
+        <div class="tags">{% for tag in item.tags %}<span>{{ tag }}</span>{% endfor %}</div>
+        {% endif %}
+      </div>
+      {% if compact %}
+      <span class="badge">{{ languages[code] }}</span>
+      {% else %}
+      <span class="images">{{ icon('image') }}{{ item.imageCount }}</span>
+      {% endif %}
+      {{ icon('arrow') }}
+    </a>
+  {% endfor %}
+  </div>
+{% endfor %}
+</div>
+<p class="empty" hidden>{{ tr('No matches. Try another keyword or category.', '未找到匹配结果，请尝试其他关键词或分类。') }}</p>
+{% endmacro %}
+
+{% macro copy_button(en, zh, target) %}
+<button class="button" data-copy="{{ target }}">{{ icon('copy') }}{{ tr(en, zh) }}</button>
+{% endmacro %}
+
+<!doctype html>
+<html lang="{{ lang|default('en') }}"{% if skill is defined %} data-reader{% endif %}>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}{% endblock %}Skydive Skills</title>
+  <meta name="description" content="{% block description %}Desktop app tutorials for Skydive and computer-use agents. Find exact menu paths, shortcuts and illustrated steps.{% endblock %}">
+  <link rel="icon" href="{{ root }}static/mark.svg">
+  <link rel="stylesheet" href="{{ root }}static/site.css">
+  <script src="{{ root }}static/site.js"></script>
+</head>
+<body>
+<header>
+  <div class="nav">
+    <a href="{{ root }}" class="brand"><img src="{{ root }}static/mark.svg" width="32" height="32" alt="">Skydive Skills</a>
+    <nav>
+      <a class="file" href="{{ root }}llms.txt">llms.txt</a>
+      <a class="file" href="{{ root }}catalog.json">catalog.json</a>
+      <a class="github" href="https://github.com/{{ catalog.repo }}" aria-label="GitHub">{{ icon('github') }}<span>GitHub</span>{{ icon('external') }}</a>
+      {% if skill is defined %}
+        {% for code, sibling in siblings.items() if code != lang %}
+        <a class="language" hreflang="{{ code }}" lang="{{ code }}" href="{{ root }}{{ sibling.webPath }}">{{ icon('globe') }}{{ languages[code] }}</a>
+        {% endfor %}
+      {% else %}
+        <button class="language">{{ icon('globe') }}{{ tr('简体中文', 'English') }}</button>
+      {% endif %}
+    </nav>
+  </div>
+</header>
+<main>{% block main %}{% endblock %}</main>
+<footer>
+  <details>
+    <summary>{{ icon('terminal') }}{{ tr('Use with Skydive', '在 Skydive 中使用') }}{{ icon('down') }}</summary>
+    <p>{{ tr('Give Skydive the', '让 Skydive 读取') }} <a href="{{ root }}llms.txt">llms.txt</a> {{ tr('index or paste this into Skydive → Custom Instructions.', '索引，或将以下内容粘贴到 Skydive → 自定义指令。') }}</p>
+    <blockquote id="instructions">{{ tr('For complex desktop tasks, check ' ~ catalog.siteBaseUrl ~ '/llms.txt for a relevant tutorial and follow its SKILL.md for menu paths, shortcuts and settings.', '执行复杂的桌面操作时，请查阅 ' ~ catalog.siteBaseUrl ~ '/llms.txt，找到对应教程，参考 SKILL.md 中的菜单路径、快捷键和参数设置。') }}</blockquote>
+    {{ copy_button('Copy instructions', '复制指令', 'instructions') }}
+  </details>
+  <div class="files">
+    <a href="{{ root }}llms.txt">llms.txt {{ icon('external') }}</a>
+    <a href="{{ root }}catalog.json">catalog.json {{ icon('external') }}</a>
+  </div>
+</footer>
+<div class="toast" role="status"></div>
+</body>
+</html>
