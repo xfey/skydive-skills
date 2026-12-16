@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="306" viewBox="0 0 960 306" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">Merge Shapes and selection order</title>
+<desc id="desc">Union — A ∪ B · Combine — A △ B · Fragment — 3 pieces · Intersect — A ∩ B · Subtract — A − B</desc>
+<rect x="0" y="0" width="960" height="306" rx="18" fill="#101b2b" stroke="none" stroke-width="2" />
+<rect x="30" y="23" width="6" height="31" rx="3" fill="#ff986f" stroke="none" stroke-width="2" />
+<text x="52" y="48" text-anchor="start" font-size="26" font-weight="700" fill="#eff6ff" data-max="875">Merge Shapes and selection order</text>
+<path d="M30 70L930 70" fill="none" stroke="#31455b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="35.0" y="86" width="170" height="201" rx="10" fill="#1b2d43" stroke="none" stroke-width="2" />
+<text x="120.0" y="117" text-anchor="middle" font-size="20" font-weight="600" fill="#eff6ff" data-max="153">Union</text>
+<g transform="translate(120.0 187)">
+<circle cx="-22" cy="0" r="45" fill="none" stroke="#42607c" stroke-width="1.5"/>
+<circle cx="22" cy="0" r="45" fill="none" stroke="#42607c" stroke-width="1.5"/>
+<circle cx="-22" cy="0" r="45" fill="#59e2c2" stroke="none" stroke-width="2"/>
+<circle cx="22" cy="0" r="45" fill="#59e2c2" stroke="none" stroke-width="2"/>
+</g>
+<text x="120.0" y="272" text-anchor="middle" font-size="19" font-weight="600" fill="#80bfff" data-max="154">A ∪ B</text>
+<rect x="215.0" y="86" width="170" height="201" rx="10" fill="#1b2d43" stroke="none" stroke-width="2" />
+<text x="300.0" y="117" text-anchor="middle" font-size="20" font-weight="600" fill="#eff6ff" data-max="153">Combine</text>
+<g transform="translate(300.0 187)">
+<circle cx="-22" cy="0" r="45" fill="none" stroke="#42607c" stroke-width="1.5"/>
+<circle cx="22" cy="0" r="45" fill="none" stroke="#42607c" stroke-width="1.5"/>
+<path d="M0 -39.19 A45 45 0 1 0 0 39.19 A45 45 0 0 1 0 -39.19Z" fill="#59e2c2" stroke="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="scale(-1 1)">
+<path d="M0 -39.19 A45 45 0 1 0 0 39.19 A45 45 0 0 1 0 -39.19Z" fill="#59e2c2" stroke="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<text x="300.0" y="272" text-anchor="middle" font-size="19" font-weight="600" fill="#59e2c2" data-max="154">A △ B</text>
+<rect x="395.0" y="86" width="170" height="201" rx="10" fill="#1b2d43" stroke="none" stroke-width="2" />
+<text x="480.0" y="117" text-anchor="middle" font-size="20" font-weight="600" fill="#eff6ff" data-max="153">Fragment</text>
+<g transform="translate(480.0 187)">
+<circle cx="-22" cy="0" r="45" fill="none" stroke="#42607c" stroke-width="1.5"/>
+<circle cx="22" cy="0" r="45" fill="none" stroke="#42607c" stroke-width="1.5"/>
+<path d="M0 -39.19 A45 45 0 1 0 0 39.19 A45 45 0 0 1 0 -39.19Z" fill="#59e2c2" stroke="#101b2b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="scale(-1 1)">
+<path d="M0 -39.19 A45 45 0 1 0 0 39.19 A45 45 0 0 1 0 -39.19Z" fill="#80bfff" stroke="#101b2b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M0 -39.19 A45 45 0 0 1 0 39.19 A45 45 0 0 1 0 -39.19Z" fill="#ff986f" stroke="#101b2b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="480.0" y="272" text-anchor="middle" font-size="19" font-weight="600" fill="#ff986f" data-max="154">3 pieces</text>
+<rect x="575.0" y="86" width="170" height="201" rx="10" fill="#1b2d43" stroke="none" stroke-width="2" />
+<text x="660.0" y="117" text-anchor="middle" font-size="20" font-weight="600" fill="#eff6ff" data-max="153">Intersect</text>
+<g transform="translate(660.0 187)">
+<circle cx="-22" cy="0" r="45" fill="none" stroke="#42607c" stroke-width="1.5"/>
+<circle cx="22" cy="0" r="45" fill="none" stroke="#42607c" stroke-width="1.5"/>
+<path d="M0 -39.19 A45 45 0 0 1 0 39.19 A45 45 0 0 1 0 -39.19Z" fill="#59e2c2" stroke="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="660.0" y="272" text-anchor="middle" font-size="19" font-weight="600" fill="#80bfff" data-max="154">A ∩ B</text>
+<rect x="755.0" y="86" width="170" height="201" rx="10" fill="#1b2d43" stroke="none" stroke-width="2" />
+<text x="840.0" y="117" text-anchor="middle" font-size="20" font-weight="600" fill="#eff6ff" data-max="153">Subtract</text>
+<g transform="translate(840.0 187)">
+<circle cx="-22" cy="0" r="45" fill="none" stroke="#42607c" stroke-width="1.5"/>
+<circle cx="22" cy="0" r="45" fill="none" stroke="#42607c" stroke-width="1.5"/>
+<path d="M0 -39.19 A45 45 0 1 0 0 39.19 A45 45 0 0 1 0 -39.19Z" fill="#59e2c2" stroke="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="840.0" y="272" text-anchor="middle" font-size="19" font-weight="600" fill="#59e2c2" data-max="154">A − B</text>
+</svg>

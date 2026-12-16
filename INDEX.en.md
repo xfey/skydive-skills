@@ -662,3 +662,52 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 - **[Conditional weighted averages with SUMPRODUCT and SUMIF](./skills/office/excel/en/weighted-unit-cost/SKILL.md)** — Apply the same criterion to the weighted sum and total weight and handle zero denominators.
 - **[One- and two-variable Data Tables for sensitivity analysis](./skills/office/excel/en/what-if-data-tables/SKILL.md)** — Map row and column test values to model inputs and recalculate a complete sensitivity matrix.
 - **[WORKDAY.INTL and NETWORKDAYS.INTL with custom work calendars](./skills/office/excel/en/workday-custom-calendar/SKILL.md)** — Define a weekend mask, exclude holidays and handle irregular working weekends with a date list.
+
+### [Microsoft PowerPoint](./skills/office/powerpoint/en/INDEX.md)
+
+- **[Accessibility Checker, reading order and alt text](./skills/office/powerpoint/en/accessibility-order/SKILL.md)** — Control how assistive technology announces slides, decorative shapes and meaningful graphics.
+- **[Alignment targets and equal spacing](./skills/office/powerpoint/en/align-distribute/SKILL.md)** — Control which edges stay anchored when aligning objects or distributing uneven widths.
+- **[Animation Painter and paragraph builds](./skills/office/powerpoint/en/animation-painter/SKILL.md)** — Build reusable text animation sequences and copy timing without copying text formatting.
+- **[Animation Pane sequence, delay and duration](./skills/office/powerpoint/en/animation-timing/SKILL.md)** — Stack effects on one object and calculate start times from preceding effects.
+- **[Object triggers and independent click sequences](./skills/office/powerpoint/en/animation-triggers/SKILL.md)** — Bind an effect to a particular hit target and run several effects from one click.
+- **[Audio across slides, trim points and fades](./skills/office/powerpoint/en/audio-playback/SKILL.md)** — Control when a soundtrack starts, how far it continues and which portion of the clip plays.
+- **[Cameo camera framing and per-slide recording](./skills/office/powerpoint/en/cameo-recording/SKILL.md)** — Place a live camera feed inside a slide and retake narration or camera footage for an individual slide.
+- **[Chart animation by series, category or element](./skills/office/powerpoint/en/chart-animation/SKILL.md)** — Choose which dimension builds first and separate the chart background from the plotted marks.
+- **[Crop to Shape, Fill and Fit](./skills/office/powerpoint/en/crop-fill-fit/SKILL.md)** — Move an image inside a fixed frame and choose whether to preserve its edges or cover the frame.
+- **[Custom Slide Shows and show-and-return links](./skills/office/powerpoint/en/custom-shows/SKILL.md)** — Define alternate playback orders that share slides and link to a named sequence from an overview.
+- **[Edit Points and Bézier handle constraints](./skills/office/powerpoint/en/edit-points/SKILL.md)** — Change the tangent and curvature on either side of a vertex without resizing the shape.
+- **[Equation structures, linear input and LaTeX conversion](./skills/office/powerpoint/en/equation-input/SKILL.md)** — Build editable equations with structure slots and convert supported linear syntax to stacked notation.
+- **[Excel chart paste modes, refresh and broken links](./skills/office/powerpoint/en/excel-chart-links/SKILL.md)** — Choose who owns the chart data independently of which theme formats it.
+- **[Eyedropper sampling and Format Painter scope](./skills/office/powerpoint/en/eyedropper-painter/SKILL.md)** — Sample one screen color or transfer the full formatting of an object or text range.
+- **[Replace Fonts and embed editable type](./skills/office/powerpoint/en/font-portability/SKILL.md)** — Replace a typeface across slides and decide whether a saved file carries used characters or the full font.
+- **[Slide numbers and missing footer fields](./skills/office/powerpoint/en/footer-fields/SKILL.md)** — Set the starting number and trace a missing date, number or footer through the master and layout.
+- **[Drawing guides, grid spacing and temporary snap overrides](./skills/office/powerpoint/en/guides-grid/SKILL.md)** — Set recurring margins with guides and distinguish grid increments from object-to-object snap cues.
+- **[Handout Master, notes pages and print layouts](./skills/office/powerpoint/en/handout-master/SKILL.md)** — Control page furniture and distinguish audience handouts from speaker notes pages.
+- **[High-resolution PNG export and pixel dimensions](./skills/office/powerpoint/en/high-resolution-images/SKILL.md)** — Calculate slide export dimensions and control pixel output on Mac and Windows.
+- **[Inspect Presentation and remove hidden information](./skills/office/powerpoint/en/inspect-presentation/SKILL.md)** — Identify personal metadata and nonvisible slide content and remove selected categories from a distribution copy.
+- **[Keyboard focus, command search and Quick Access Toolbar](./skills/office/powerpoint/en/keyboard-quick-access/SKILL.md)** — Move between panes, find commands by name and give frequent tools a stable toolbar position.
+- **[Action buttons and self-running kiosk navigation](./skills/office/powerpoint/en/kiosk-actions/SKILL.md)** — Route clicks to chosen slides and use timed advances for unattended playback.
+- **[Slide Master inheritance and custom placeholders](./skills/office/powerpoint/en/master-layouts/SKILL.md)** — Separate shared graphics from editable fields and propagate a revised layout to existing slides.
+- **[Closed caption tracks and playback language](./skills/office/powerpoint/en/media-captions/SKILL.md)** — Attach selectable timed text to an embedded video and distinguish it from live speech subtitles.
+- **[Compress Media and retained playback tracks](./skills/office/powerpoint/en/media-compression/SKILL.md)** — Choose a video quality tier and account for trimmed data, alternate audio and embedded subtitles.
+- **[Merge Shapes and selection order](./skills/office/powerpoint/en/merge-shapes/SKILL.md)** — Use Boolean operations to cut holes, isolate overlaps or produce individually editable pieces.
+- **[3D model views, Turntable and Morph](./skills/office/powerpoint/en/model-rotation/SKILL.md)** — Separate rotation in 3D space from frame sizing and interpolate between saved model views.
+- **[Morph transitions and forced !! object matching](./skills/office/powerpoint/en/morph-matching/SKILL.md)** — Pair objects across adjacent slides and control whether Morph follows objects, words or characters.
+- **[Motion path anchors, custom curves and reversal](./skills/office/powerpoint/en/motion-paths/SKILL.md)** — Position path endpoints relative to an object’s center and join successive movements.
+- **[MP4 export quality, narration and slide durations](./skills/office/powerpoint/en/mp4-export/SKILL.md)** — Render a linear movie using per-slide recorded timings or a fixed interval.
+- **[PDF page ranges, notes and accessibility tags](./skills/office/powerpoint/en/pdf-export/SKILL.md)** — Choose static page content and preserve document structure when publishing a PDF.
+- **[Compress Pictures, effective resolution and crop data](./skills/office/powerpoint/en/picture-compression/SKILL.md)** — Match stored pixel density to displayed size and choose whether to retain hidden crop regions.
+- **[Presenter View displays, laser pointer and ink](./skills/office/powerpoint/en/presenter-view/SKILL.md)** — Separate speaker notes from audience output and switch pointer modes during playback.
+- **[Rehearse Timings and automatic slide advances](./skills/office/powerpoint/en/rehearse-timings/SKILL.md)** — Capture per-slide dwell times, adjust automatic advances and temporarily return to manual pacing.
+- **[Remove Background and refine the cutout](./skills/office/powerpoint/en/remove-background/SKILL.md)** — Refine PowerPoint’s foreground detection with short keep and remove strokes.
+- **[Sections, bulk reordering and slide reuse](./skills/office/powerpoint/en/sections-reuse/SKILL.md)** — Move slides as named blocks and control theme inheritance when importing another presentation.
+- **[Selection Pane stacking, visibility and named groups](./skills/office/powerpoint/en/selection-pane/SKILL.md)** — Select obscured objects, move groups in the drawing order and name targets for animations.
+- **[Slide dimensions, orientation and content scaling](./skills/office/powerpoint/en/slide-size/SKILL.md)** — Change the presentation’s aspect ratio and predict which edges will overflow or gain space.
+- **[SmartArt hierarchy and conversion to shapes](./skills/office/powerpoint/en/smartart-shapes/SKILL.md)** — Control a diagram through outline levels before separating its generated shapes.
+- **[SVG icons and editable shape conversion](./skills/office/powerpoint/en/svg-icons/SKILL.md)** — Recolor a vector as a unit or convert its paths for separate fills and point editing.
+- **[Table cell geometry, margins and border painting](./skills/office/powerpoint/en/table-layout/SKILL.md)** — Set row and column dimensions, align cell contents and target individual borders.
+- **[Text box AutoFit, internal margins and columns](./skills/office/powerpoint/en/text-box-fit/SKILL.md)** — Choose whether overflow changes text size, frame size or neither and calculate usable column width.
+- **[Theme colors, font pairs, effects and THMX files](./skills/office/powerpoint/en/theme-variants/SKILL.md)** — Choose linked color slots and heading or body fonts so a theme change updates the intended objects.
+- **[Picture transparency and gradient masks](./skills/office/powerpoint/en/transparency-mask/SKILL.md)** — Fade an entire bitmap, expose one color or simulate a directional fade against a solid background.
+- **[Video start modes, bookmarks and triggered playback](./skills/office/powerpoint/en/video-bookmarks/SKILL.md)** — Start a video from a shape or synchronize a slide effect to a point on the video timeline.
+- **[Summary, Section and Slide Zoom return behavior](./skills/office/powerpoint/en/zoom-navigation/SKILL.md)** — Build a navigable overview and choose where playback continues after each thumbnail jump.
