@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 344" role="img" lang="zh-CN" aria-labelledby="title" font-family="Inter, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="600" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">空间点、连线、缓冲区与距离 · MAKEPOINT — 纬度、经度 · MAKELINE — P → Q · BUFFER — 半径单位为千米</title>
+<rect x="0" y="0" width="960" height="344" rx="21" fill="#101c2c" stroke="none" stroke-width="1.5"/>
+<rect x="27" y="23" width="6" height="31" rx="3" fill="#ffbc66" stroke="none" stroke-width="1.5"/>
+<text x="50" y="48" font-size="26" fill="#f0f7ff" text-anchor="start" data-width="746">空间点、连线、缓冲区与距离</text>
+<text x="930" y="48" font-size="23" fill="#64beff" text-anchor="end" data-width="118">Tableau</text>
+<path d="M28 75L932 75" fill="none" stroke="#41617c" stroke-width="1.5"/>
+<rect x="28" y="95" width="290.667" height="225" rx="13" fill="#192d43" stroke="#41617c" stroke-width="1.5"/>
+<text x="173.333" y="130" font-size="22" fill="#f0f7ff" text-anchor="middle" data-width="267.667">MAKEPOINT</text>
+<text x="173.333" y="299" font-size="19" fill="#b7cfe4" text-anchor="middle" data-width="270.667">纬度、经度</text>
+<g transform="translate(63.3333 145) scale(1)">
+<circle cx="57" cy="79" r="7" fill="#50ddad" stroke="none" stroke-width="2"/>
+<text x="37" y="85" font-size="19" fill="#f0f7ff" text-anchor="middle" data-width="205">P</text>
+<circle cx="171" cy="33" r="7" fill="#50ddad" stroke="none" stroke-width="2"/>
+<text x="191" y="39" font-size="19" fill="#f0f7ff" text-anchor="middle" data-width="205">Q</text>
+</g>
+<rect x="334.667" y="95" width="290.667" height="225" rx="13" fill="#192d43" stroke="#41617c" stroke-width="1.5"/>
+<text x="480" y="130" font-size="22" fill="#f0f7ff" text-anchor="middle" data-width="267.667">MAKELINE</text>
+<text x="480" y="299" font-size="19" fill="#b7cfe4" text-anchor="middle" data-width="270.667">P → Q</text>
+<g transform="translate(370 145) scale(1)">
+<path d="M57 79L171 33" fill="none" stroke="#64beff" stroke-width="4"/>
+<circle cx="57" cy="79" r="7" fill="#50ddad" stroke="none" stroke-width="2"/>
+<text x="37" y="85" font-size="19" fill="#f0f7ff" text-anchor="middle" data-width="205">P</text>
+<circle cx="171" cy="33" r="7" fill="#50ddad" stroke="none" stroke-width="2"/>
+<text x="191" y="39" font-size="19" fill="#f0f7ff" text-anchor="middle" data-width="205">Q</text>
+</g>
+<rect x="641.333" y="95" width="290.667" height="225" rx="13" fill="#192d43" stroke="#41617c" stroke-width="1.5"/>
+<text x="786.667" y="130" font-size="22" fill="#f0f7ff" text-anchor="middle" data-width="267.667">BUFFER</text>
+<text x="786.667" y="299" font-size="19" fill="#b7cfe4" text-anchor="middle" data-width="270.667">半径单位为千米</text>
+<g transform="translate(676.667 145) scale(1)">
+<circle cx="108" cy="62" r="50" fill="#234f73" stroke="#64beff" stroke-width="2"/>
+<path d="M108 62L156 62" fill="none" stroke="#ffbc66" stroke-width="3"/>
+<path d="M156 62L147.635 67.4802" fill="none" stroke="#ffbc66" stroke-width="3"/>
+<path d="M156 62L147.635 56.5198" fill="none" stroke="#ffbc66" stroke-width="3"/>
+<circle cx="108" cy="62" r="6" fill="#50ddad" stroke="none" stroke-width="2"/>
+</g>
+</svg>

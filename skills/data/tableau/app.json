@@ -1,0 +1,166 @@
+{
+  "id": "tableau",
+  "name": "Tableau Desktop",
+  "shortName": "Tableau",
+  "category": "data",
+  "aliases": [
+    "Tableau",
+    "Tableau Desktop",
+    "Tableau Desktop Professional",
+    "Tableau 桌面版",
+    "TWB",
+    "TWBX",
+    "Hyper",
+    "可视化分析",
+    "商业智能"
+  ],
+  "description": {
+    "en": "Model data, build visual analyses and publish interactive dashboards with Tableau Desktop.",
+    "zh-CN": "使用 Tableau Desktop 建立数据模型、开展可视化分析并发布交互式仪表板。"
+  },
+  "website": "https://www.tableau.com/products/desktop",
+  "os": [
+    "macos",
+    "windows"
+  ],
+  "brandColor": "#1F77B4",
+  "sections": [
+    {
+      "id": "data-modeling",
+      "title": {
+        "en": "Data Modeling",
+        "zh-CN": "数据源与建模"
+      },
+      "skills": [
+        "interpreter-metadata",
+        "relationships",
+        "multi-fact-model",
+        "physical-joins",
+        "wildcard-union",
+        "pivot-split",
+        "data-blending",
+        "extract-storage",
+        "incremental-refresh",
+        "source-filter-scope",
+        "replace-source",
+        "field-properties"
+      ]
+    },
+    {
+      "id": "charts-marks",
+      "title": {
+        "en": "Charts & Visuals",
+        "zh-CN": "图表与标记"
+      },
+      "skills": [
+        "field-roles",
+        "marks-encoding",
+        "measure-values",
+        "bar-layouts",
+        "dual-axis",
+        "highlight-heatmap",
+        "show-me-scatter",
+        "bins-histogram",
+        "box-plot",
+        "bullet-graph",
+        "gantt-duration",
+        "donut-chart",
+        "waterfall",
+        "trellis"
+      ]
+    },
+    {
+      "id": "filters-sets",
+      "title": {
+        "en": "Filters, Sets & Dates",
+        "zh-CN": "筛选、集与日期"
+      },
+      "skills": [
+        "filter-order",
+        "filter-scope",
+        "top-condition",
+        "date-levels",
+        "date-filters",
+        "groups-hierarchies",
+        "set-membership",
+        "combined-sets",
+        "sort-scope",
+        "axis-ranges",
+        "color-labels",
+        "number-formats"
+      ]
+    },
+    {
+      "id": "calcs-lod",
+      "title": {
+        "en": "Calculations & LOD",
+        "zh-CN": "计算与表计算"
+      },
+      "skills": [
+        "calculation-grain",
+        "lod-grain",
+        "lod-denominator",
+        "quick-table-calcs",
+        "compute-using",
+        "rank-index",
+        "window-offsets",
+        "totals",
+        "dynamic-parameters",
+        "metric-switch"
+      ]
+    },
+    {
+      "id": "analytics-maps",
+      "title": {
+        "en": "Analytics & Maps",
+        "zh-CN": "统计与地图"
+      },
+      "skills": [
+        "reference-bands",
+        "trend-lines",
+        "forecast",
+        "clusters",
+        "geocoding-territories",
+        "background-maps",
+        "map-layers",
+        "spatial-functions",
+        "spatial-joins"
+      ]
+    },
+    {
+      "id": "dashboards-actions",
+      "title": {
+        "en": "Dashboards & Actions",
+        "zh-CN": "仪表板与交互"
+      },
+      "skills": [
+        "layout-containers",
+        "floating-layout",
+        "device-layouts",
+        "dashboard-buttons",
+        "zone-visibility",
+        "viz-tooltip",
+        "filter-highlight-actions",
+        "parameter-action",
+        "set-actions",
+        "navigation-actions",
+        "pages-history",
+        "story-points"
+      ]
+    },
+    {
+      "id": "export-publish",
+      "title": {
+        "en": "Publish & Performance",
+        "zh-CN": "发布与性能"
+      },
+      "skills": [
+        "performance-recording",
+        "packaged-workbook",
+        "export-data",
+        "export-views",
+        "publish-workbook"
+      ]
+    }
+  ]
+}

@@ -930,6 +930,91 @@
 - **[视图层的集合排除、阻隔与间接可见性](./skills/3d/blender/zh-CN/view-layer-holdout/SKILL.md)** — 按视图层设置集合可见性，区分完全排除、透明挖空与仅间接贡献。
 - **[体积散射的密度、散射方向与吸收](./skills/3d/blender/zh-CN/volume-scatter/SKILL.md)** — 限定介质范围，分别控制光学厚度与前向散射。
 
+### [Cinema 4D](./skills/3d/cinema-4d/zh-CN/INDEX.md)
+
+- **[Alembic 烘焙、坐标空间与缓存交换](./skills/3d/cinema-4d/zh-CN/alembic-export/SKILL.md)** — 指定帧范围、单位比例与变换空间，将计算后的动画烘焙到 .abc。
+- **[资产浏览器、丢失路径与项目打包](./skills/3d/cinema-4d/zh-CN/asset-dependencies/SKILL.md)** — 在数据库中查找可复用资产，并收集当前场景实际引用的外部文件。
+- **[轴心模式、建模枢轴与轴对齐](./skills/3d/cinema-4d/zh-CN/axis-center/SKILL.md)** — 区分修改对象原点、相对原点移动几何体和临时调整建模轴心。
+- **[摄像机矫正与安全框](./skills/3d/cinema-4d/zh-CN/camera-calibration/SKILL.md)** — 根据静帧中的平行边还原透视，在输出画框中核对构图。
+- **[摄像机层级与摄像机变换混合](./skills/3d/cinema-4d/zh-CN/camera-morph/SKILL.md)** — 由独立摄像机在多个视角间插值，源摄像机仍可编辑。
+- **[Cineware 标签、After Effects 提取与 AEC 文件](./skills/3d/cinema-4d/zh-CN/cineware-after-effects/SKILL.md)** — 可链接场景编辑三维控制项，也可导出引用已渲染通道的合成。
+- **[克隆间距、网格与放射排列](./skills/3d/cinema-4d/zh-CN/cloner-arrays/SKILL.md)** — 固定步长可延长阵列，固定总长可在同一范围重新分布克隆。
+- **[对象分布、法线朝向与克隆密度](./skills/3d/cinema-4d/zh-CN/cloner-object/SKILL.md)** — 可跟随目标拓扑精确布点，也可独立采样表面或内部。
+- **[布料响应、混合动画与气球超压](./skills/3d/cinema-4d/zh-CN/cloth-animation/SKILL.md)** — 在布料标签上平衡表面柔韧度、动画目标和封闭体积。
+- **[布料修整、缝合面收缩与撕裂](./skills/3d/cinema-4d/zh-CN/cloth-dresser-tear/SKILL.md)** — 将连接的裁片收缩至起始姿态，再用贴图限制撕裂区域。
+- **[命令行与对象管理器的层级插入快捷键](./skills/3d/cinema-4d/zh-CN/commander-hierarchy/SKILL.md)** — 创建对象时用修饰键直接确定父子关系，省去拖动层级的步骤。
+- **[约束通道与父对象切换](./skills/3d/cinema-4d/zh-CN/constraints-parent/SKILL.md)** — 按通道跟随变换，或在多个目标间交接控制权并保留对象层级。
+- **[循环切割、滑动边与实时倒角](./skills/3d/cinema-4d/zh-CN/cuts-slide-bevel/SKILL.md)** — 通过插入循环边、重新分布已有点或生成倒角来控制支撑边。
+- **[置换、表面绑定与点位修正](./skills/3d/cinema-4d/zh-CN/deformer-correction/SKILL.md)** — 可用纹理、目标表面、碰撞体或手动点偏移驱动变形。
+- **[变形器作用范围、控制框与计算顺序](./skills/3d/cinema-4d/zh-CN/deformer-order/SKILL.md)** — 同级变形器按对象管理器中的先后顺序处理父级的点。
+- **[继承、推离与目标对齐](./skills/3d/cinema-4d/zh-CN/effector-follow-separate/SKILL.md)** — 传递动作，分开过密的中心点，再按最终位置计算朝向。
+- **[按克隆索引使用步幅、公式与时间效果器](./skills/3d/cinema-4d/zh-CN/effector-index-time/SKILL.md)** — 分别按克隆次序、表达式或经过的秒数驱动同一变换。
+- **[着色器采样与声音探针](./skills/3d/cinema-4d/zh-CN/effector-shader-sound/SKILL.md)** — 将亮度或音频频段映射到克隆变换与颜色。
+- **[简易、随机与延迟效果器的计算顺序](./skills/3d/cinema-4d/zh-CN/effector-stack/SKILL.md)** — 先施加可控偏移，再打散排列，最后平滑合成后的运动。
+- **[域混合、组域与颜色重映射](./skills/3d/cinema-4d/zh-CN/field-blend-color/SKILL.md)** — 分别合成数值影响与颜色，再把结果共享给多个效果器。
+- **[随机域、着色器域、样条、对象与变量标签层](./skills/3d/cinema-4d/zh-CN/field-inputs/SKILL.md)** — 在同一域列表采样噪波、纹理、邻近几何或已有组件数据。
+- **[衰退、延迟与冻结修改层](./skills/3d/cinema-4d/zh-CN/field-memory/SKILL.md)** — 控制采样权重逐帧消退、滞后变化或向邻近点扩展。
+- **[线性域与形状域的衰减范围](./skills/3d/cinema-4d/zh-CN/field-shapes/SKILL.md)** — 按采样强度所依赖的空间距离选择域的形状。
+- **[网格补洞与适合圆](./skills/3d/cinema-4d/zh-CN/hole-grid-circle/SKILL.md)** — 可按周围布线补洞，也可先把边界整圆再填充。
+- **[IK 链末端、目标与极向量](./skills/3d/cinema-4d/zh-CN/ik-pole/SKILL.md)** — 分别指定链的范围、追踪目标与稳定弯曲平面的方向。
+- **[实例、渲染实例与多重实例](./skills/3d/cinema-4d/zh-CN/instance-modes/SKILL.md)** — 根据副本是否需要独立变形、多少对象数据可以共享来选择实例模式。
+- **[关节链、绑定与蒙皮权重标准化](./skills/3d/cinema-4d/zh-CN/joint-bind-weights/SKILL.md)** — 创建关节层级，生成蒙皮权重，再逐点重新分配影响。
+- **[层开关、视窗独显与取景](./skills/3d/cinema-4d/zh-CN/layers-viewport-solo/SKILL.md)** — 层可以跨层级组织对象，视窗独显则可跟随当前分支。
+- **[液体发射与网格重建](./skills/3d/cinema-4d/zh-CN/liquid-mesh/SKILL.md)** — 2025.3 起可选择初始填充或连续流动，并在粒子分辨率之外独立重建表面。
+- **[材质投射、UVW 转换与固定材质](./skills/3d/cinema-4d/zh-CN/material-projection/SKILL.md)** — 选择投射方式、生成坐标，或记录参考姿态让纹理随形变贴合。
+- **[矩阵布点、分裂与泰森分裂来源](./skills/3d/cinema-4d/zh-CN/matrix-fracture/SKILL.md)** — 区分生成位置、控制已有部件和切出新碎片三种用途。
+- **[MoGraph 选集、权重绘制与缓存回放](./skills/3d/cinema-4d/zh-CN/mograph-selection-cache/SKILL.md)** — 按克隆限制效果器，再烘焙计算后的变换以便稳定回放。
+- **[运动样条生长与文本效果器层级](./skills/3d/cinema-4d/zh-CN/mospline-text/SKILL.md)** — 可控制样条的生长区间，也可对字母、单词、行和整段文本分别施加变换。
+- **[运动剪辑片段、过渡与枢轴对象](./skills/3d/cinema-4d/zh-CN/motion-clips/SKILL.md)** — 把层级动画复用为非线性片段，并在混合处对齐根运动。
+- **[粒子力场、群集与捕食者和猎物](./skills/3d/cinema-4d/zh-CN/particle-flock/SKILL.md)** — 将外部加速度、邻域转向和两个群组间的交互结合起来。
+- **[基础发射器、粒子群组与缓存范围](./skills/3d/cinema-4d/zh-CN/particle-groups/SKILL.md)** — Cinema 4D 2024.4 起可控制出生速率、寿命和修改器所影响的粒子范围。
+- **[粒子数据映射器、碰撞与终止](./skills/3d/cinema-4d/zh-CN/particle-modifiers/SKILL.md)** — 将一种粒子属性映射到另一种，并把接触后的粒子转入新群组单独处理。
+- **[对齐曲线、目标与振动标签](./skills/3d/cinema-4d/zh-CN/path-animation/SKILL.md)** — 用层级分开控制路径位置、朝向与附加振动。
+- **[姿态变形的通道、目标与混合](./skills/3d/cinema-4d/zh-CN/pose-morph/SKILL.md)** — 把点形状或变换存为可复用姿态，并独立动画各姿态强度。
+- **[烟火发射、燃烧与平流](./skills/3d/cinema-4d/zh-CN/pyro-channels/SKILL.md)** — 区分发射源注入的网格通道与解算器输运这些通道的参数。
+- **[烟火输出的 VDB 序列与 Upres](./skills/3d/cinema-4d/zh-CN/pyro-vdb/SKILL.md)** — 先缓存可重复使用的基础模拟，再为另一套序列增加高频细节。
+- **[AOV 管理器、多通道 EXR 与直接输出](./skills/3d/cinema-4d/zh-CN/redshift-aov-output/SKILL.md)** — 在 Cinema 4D 多层图像流程和 Redshift 独立 AOV 文件设置之间选择。
+- **[区域光扩散、图案投影与灯光链接](./skills/3d/cinema-4d/zh-CN/redshift-area-link/SKILL.md)** — 区分发光面大小、出光方向、照明对象和投影对象。
+- **[凹凸高度、法线贴图与圆角节点](./skills/3d/cinema-4d/zh-CN/redshift-bump/SKILL.md)** — 通过标量高度、RGB 向量或到锐边的距离改变着色法线。
+- **[Redshift 曝光、对焦、辉光与 LUT](./skills/3d/cinema-4d/zh-CN/redshift-camera/SKILL.md)** — 可把光学模糊与亮度分开控制，也可按物理相机曝光，再叠加镜头和色彩效果。
+- **[Cryptomatte 名称、拼图遮罩 ID 与 Z 深度](./skills/3d/cinema-4d/zh-CN/redshift-cryptomatte/SKILL.md)** — 按合成需要选择名称拾取、指定 RGB 覆盖率或数值距离。
+- **[Redshift 置换范围与细分](./skills/3d/cinema-4d/zh-CN/redshift-displacement/SKILL.md)** — 将高度图转换成有正负方向的几何偏移，并分配足够的渲染细分。
+- **[穹顶光 HDRI 朝向与入口光方向](./skills/3d/cinema-4d/zh-CN/redshift-dome-portal/SKILL.md)** — 通过旋转定位环境高光，并从指定开口采样外部环境。
+- **[环境雾、灯光散射与 VDB 通道](./skills/3d/cinema-4d/zh-CN/redshift-fog-volume/SKILL.md)** — 用全局距离衰减表现雾霭，或用标准体积为有限密度网格着色。
+- **[曲率、环境光遮蔽与程序蒙版重映射](./skills/3d/cinema-4d/zh-CN/redshift-masks/SKILL.md)** — 生成边缘或凹槽蒙版，先整形取值范围，再用于混合两种表面响应。
+- **[通过 Redshift 用户数据读取 MoGraph 颜色](./skills/3d/cinema-4d/zh-CN/redshift-mograph-color/SKILL.md)** — 通过 MoGraph 属性把每个克隆的颜色传入同一标准材质。
+- **[运动模糊步数、快门角度与帧位置](./skills/3d/cinema-4d/zh-CN/redshift-motion-blur/SKILL.md)** — 分别控制曝光区间，以及描述曲线轨迹或网格形变所需的步数。
+- **[OCIO、ACEScg 与线性 EXR 交接](./skills/3d/cinema-4d/zh-CN/redshift-ocio/SKILL.md)** — 区分纹理输入解释、线性着色和观看渲染结果时的显示变换。
+- **[渐进交互预览、区块阈值与降噪](./skills/3d/cinema-4d/zh-CN/redshift-sampling/SKILL.md)** — 在同一渲染视图区域分别调整渐进预览与最终统一采样。
+- **[遮罩覆写、阴影捕捉与 Alpha](./skills/3d/cinema-4d/zh-CN/redshift-shadow-catcher/SKILL.md)** — 保留接收面的接触阴影，分别控制其相机可见性与反射表现。
+- **[Redshift 标准材质的分层与能量分配](./skills/3d/cinema-4d/zh-CN/redshift-standard/SKILL.md)** — 构建物理材质时分别控制基础表面、透射体积和外层涂层。
+- **[三平面投射的轴向、混合与参考空间](./skills/3d/cinema-4d/zh-CN/redshift-triplanar/SKILL.md)** — 无需 UV 接缝即可投射纹理，并可决定投射是否跟随对象运动与形变。
+- **[刚体碰撞外形与动画接管时机](./skills/3d/cinema-4d/zh-CN/rigid-body-trigger/SKILL.md)** — 选择碰撞代理，指定关键帧运动何时交给动力学解算。
+- **[绳索约束、固定点与绑带标签](./skills/3d/cinema-4d/zh-CN/rope-belt/SKILL.md)** — 可固定样条点或把它们绑定到运动表面，让其余绳段自由模拟。
+- **[选集标签与域的阈值](./skills/3d/cinema-4d/zh-CN/selection-fields/SKILL.md)** — 用域把连续数值转为二值选集，或用顶点贴图保留连续权重。
+- **[循环选择、环状选择与平滑着色断开边界](./skills/3d/cinema-4d/zh-CN/selection-topology/SKILL.md)** — 根据拓扑选取相接的边链、跨面的对边，或由平滑着色断边包围的区域。
+- **[刚体连接器、弹簧与点约束](./skills/3d/cinema-4d/zh-CN/simulation-connectors/SKILL.md)** — 可用关节限制刚体运动、用弹簧恢复静止长度，或连接模拟点。
+- **[模拟场景的缩放、子步骤与缓存](./skills/3d/cinema-4d/zh-CN/simulation-scene/SKILL.md)** — 区分解算器的尺寸基准、时间采样和约束收敛，再缓存相互作用的对象。
+- **[捕捉、量化变换与工作平面](./skills/3d/cinema-4d/zh-CN/snap-workplane/SKILL.md)** — 捕捉决定落点，量化决定变换步长，工作平面决定倾斜表面上的建模基准。
+- **[柔体极点、柔软度与静止长度](./skills/3d/cinema-4d/zh-CN/soft-body-poles/SKILL.md)** — 柔体以内部距离约束支撑形体，表面仍能弯曲拉伸。
+- **[挤压、旋转、放样与样条遮罩](./skills/3d/cinema-4d/zh-CN/spline-generators/SKILL.md)** — 根据曲面由方向、旋转轴还是一系列截面决定来选择生成器。
+- **[缝合与桥接的点对匹配](./skills/3d/cinema-4d/zh-CN/stitch-bridge/SKILL.md)** — 边界可按点对焊接，也可保留两排点并生成连接面。
+- **[细分曲面权重与平滑着色断边](./skills/3d/cinema-4d/zh-CN/subdivision-phong/SKILL.md)** — 细分曲面改变轮廓，平滑着色控制光照如何跨越已有的边。
+- **[连接、加厚与重构网格](./skills/3d/cinema-4d/zh-CN/surface-topology/SKILL.md)** — 分别用生成器焊接重合接缝、添加壳厚、重建布线，保留各阶段参数。
+- **[扫描顺序、样条约束与导轨控制](./skills/3d/cinema-4d/zh-CN/sweep-rails/SKILL.md)** — 沿路径生成截面，或让已有分段的网格随样条导向变形。
+- **[建模对称中心与对称生成器](./skills/3d/cinema-4d/zh-CN/symmetry-hub/SKILL.md)** — 对称中心联动已有组件，对称生成器则由源侧生成副本。
+- **[标记场次、渲染令牌与队列任务](./skills/3d/cinema-4d/zh-CN/take-batch/SKILL.md)** — 将各版本分配到独立路径，按需立即渲染或加入场景队列。
+- **[主场次继承与子场次覆写](./skills/3d/cinema-4d/zh-CN/take-overrides/SKILL.md)** — 子场次只保存局部改动，共用参数继续继承上级。
+- **[摄影表时序与函数曲线切线](./skills/3d/cinema-4d/zh-CN/timeline-tangents/SKILL.md)** — 先成组调整关键帧时序，再控制各帧前后的速度变化。
+- **[追踪路径、连接模式与拖尾长度](./skills/3d/cinema-4d/zh-CN/tracer-modes/SKILL.md)** — 追踪对象既能累积历史位置，也能在当前帧将多个位置连成样条。
+- **[关键帧前后的轨迹外推](./skills/3d/cinema-4d/zh-CN/track-cycles/SKILL.md)** — 让已完成的动画区间从头重播、往返播放或逐次累加位移。
+- **[USD 层、USDZ 打包与 glTF 动画](./skills/3d/cinema-4d/zh-CN/usd-gltf-export/SKILL.md)** — 按场景结构、烘焙纹理或紧凑动画交付选择交换选项。
+- **[纹素密度与 UV 打包缩放](./skills/3d/cinema-4d/zh-CN/uv-density-pack/SKILL.md)** — 先指定单位表面长度使用的像素数，再决定打包时能否重新缩放区块。
+- **[UV 接缝、拆解与约束松弛](./skills/3d/cinema-4d/zh-CN/uv-seams-relax/SKILL.md)** — 在模型上指定切口，展开 UV 区块，再通过固定边界控制松弛。
+- **[SDF 平滑、扩张与表面提取](./skills/3d/cinema-4d/zh-CN/volume-filters/SKILL.md)** — 转成多边形前先过滤距离值，控制圆角与壁厚。
+- **[体素生成的 SDF 布尔运算与网格化](./skills/3d/cinema-4d/zh-CN/volume-sdf/SKILL.md)** — 先对有符号距离场做布尔运算，再用体积网格提取表面。
+- **[XPresso 驱动与范围映射端口](./skills/3d/cinema-4d/zh-CN/xpresso-driver/SKILL.md)** — 把自定义控制项连接到目标参数，在节点图中换算取值范围。
+
 ### [Autodesk Fusion](./skills/3d/fusion/zh-CN/INDEX.md)
 
 - **[物理材料、外观替代与贴图](./skills/3d/fusion/zh-CN/appearance-material/SKILL.md)** — 设定物理属性、覆盖指定面的外观，并让图像跨越相切面。
@@ -1646,3 +1731,80 @@
 - **[使用 SQLite 与 SpatiaLite 查询虚拟图层](./skills/data/qgis/zh-CN/virtual-layers/SKILL.md)** — 通过 SQL 构建动态查询层，指定稳定要素 ID、几何列与 CRS。
 - **[XYZ 切片、WMS 图像与 WFS 要素](./skills/data/qgis/zh-CN/web-map-services/SKILL.md)** — 根据请求方式、几何需求和服务限制选择网络图层。
 - **[栅格分区统计与点位取样](./skills/data/qgis/zh-CN/zonal-sampling/SKILL.md)** — 把波段统计量附到多边形，或在点位提取像元值。
+
+### [Tableau Desktop](./skills/data/tableau/zh-CN/INDEX.md)
+
+- **[固定轴、独立轴与参数驱动的轴范围](./skills/data/tableau/zh-CN/axis-ranges/SKILL.md)** — 控制轴标度、刻度间隔与交互边界，保留计算所需的记录。
+- **[背景地图样式、Mapbox 与 WMS](./skills/data/tableau/zh-CN/background-maps/SKILL.md)** — 切换底图，管理分析标记背后的地图服务图层。
+- **[堆叠、并排与重叠条形图](./skills/data/tableau/zh-CN/bar-layouts/SKILL.md)** — 在颜色和功能区之间移动分组维度，改变条形的比较基线。
+- **[数值数据桶与直方图计数](./skills/data/tableau/zh-CN/bins-histogram/SKILL.md)** — 指定区间宽度，按桶统计记录数或不同键的数量。
+- **[盒形图、须的范围与基础标记](./skills/data/tableau/zh-CN/box-plot/SKILL.md)** — 指定观测粒度，比较四分位点，在 1.5 倍四分位距和数据全距间选择须的范围。
+- **[标靶图中的条形、目标线与分布带](./skills/data/tableau/zh-CN/bullet-graph/SKILL.md)** — 分别指定实际值与目标值的图层，按单元格调整相对目标的区间。
+- **[行级公式、聚合比率与 ATTR](./skills/data/tableau/zh-CN/calculation-grain/SKILL.md)** — 控制除法与空值处理的计算阶段，并识别一个标记中存在多个维度值的情况。
+- **[K 均值群集与保存的组成员](./skills/data/tableau/zh-CN/clusters/SKILL.md)** — 选择聚类变量和群集数，查看中心并保存成员分配以供复用。
+- **[色阶边界与选择性标记标签](./skills/data/tableau/zh-CN/color-labels/SKILL.md)** — 固定发散调色板的中心，仅标注端点、极值或所选标记。
+- **[合并集与有方向的差集](./skills/data/tableau/zh-CN/combined-sets/SKILL.md)** — 合并同一维度的两个集，区分共同成员与两个方向的剩余成员。
+- **[计算依据、寻址与分区边界](./skills/data/tableau/zh-CN/compute-using/SKILL.md)** — 追踪标记遍历次序，指定表计算从哪里重新开始。
+- **[显示/隐藏按钮与导航对象](./skills/data/tableau/zh-CN/dashboard-buttons/SKILL.md)** — 切换整个容器的可见性，或直接导航而无需选择数据标记。
+- **[数据混合与活动链接字段](./skills/data/tableau/zh-CN/data-blending/SKILL.md)** — 在工作表中混合独立聚合结果，定位辅助值缺失或多值的原因。
+- **[相对日期窗口与最新日期预设](./skills/data/tableau/zh-CN/date-filters/SKILL.md)** — 区分滚动日历周期、固定区间与工作簿中最新的可用日期。
+- **[日期部分、日期截断与缺失时段](./skills/data/tableau/zh-CN/date-levels/SKILL.md)** — 跨年汇总同一时段，或保留时间顺序并显示轴上缺失的时段。
+- **[设备设计器与布局继承](./skills/data/tableau/zh-CN/device-layouts/SKILL.md)** — 制作各设备专用布局，判断浏览器框架将显示哪种布局。
+- **[用双轴叠出环形图中心](./skills/data/tableau/zh-CN/donut-chart/SKILL.md)** — 在分片饼图上叠加较小的实心标记，使中心标签保持总计粒度。
+- **[双轴、独立标记卡与轴同步](./skills/data/tableau/zh-CN/dual-axis/SKILL.md)** — 叠加条形与折线，调整前后层次，并在单位相同时对齐刻度。
+- **[参数值域与动态初始值](./skills/data/tableau/zh-CN/dynamic-parameters/SKILL.md)** — 设置单个参数的类型、动态列表或范围，以及与视图无关的打开时默认值。
+- **[交叉表导出、视图数据与源 CSV](./skills/data/tableau/zh-CN/export-data/SKILL.md)** — 分别导出格式化矩阵、视图使用的数据或数据源中的全部记录。
+- **[图像、PDF 与 PowerPoint 导出控制](./skills/data/tableau/zh-CN/export-views/SKILL.md)** — 为静态视图导出指定图像元素、页面缩放和幻灯片尺寸。
+- **[实时查询、数据提取筛选器与聚合](./skills/data/tableau/zh-CN/extract-storage/SKILL.md)** — 控制本地 Hyper 数据提取保留的行和详细级别。
+- **[数据窗格中的角色、别名与默认属性](./skills/data/tableau/zh-CN/field-properties/SKILL.md)** — 分别控制字段名称、成员标签、显示角色与新视图的默认行为。
+- **[维度、度量与蓝绿字段胶囊](./skills/data/tableau/zh-CN/field-roles/SKILL.md)** — 分别决定字段如何分组或聚合，以及在视图中生成标题还是轴。
+- **[仪表板筛选与突出显示动作](./skills/data/tableau/zh-CN/filter-highlight-actions/SKILL.md)** — 把源标记的键映射至目标，选择触发方式并定义清除选择后的结果。
+- **[操作顺序与上下文筛选器](./skills/data/tableau/zh-CN/filter-order/SKILL.md)** — 判断筛选器改变的是排名范围、详细级别表达式的分母，还是最终显示的标记。
+- **[筛选器的工作表范围与级联列表](./skills/data/tableau/zh-CN/filter-scope/SKILL.md)** — 跨工作表共享选择，并限制下级筛选器卡可选的值。
+- **[浮动定位、对象层次与像素微调](./skills/data/tableau/zh-CN/floating-layout/SKILL.md)** — 精确定位叠加对象，控制仪表板尺寸与对象边界的关系。
+- **[指数平滑与预测区间](./skills/data/tableau/zh-CN/forecast/SKILL.md)** — 指定时间粒度、排除未完结周期，比较平滑模型和预测的不确定性。
+- **[甘特条形图的开始日期与持续时间单位](./skills/data/tableau/zh-CN/gantt-duration/SKILL.md)** — 在连续日期上定位区间起点，用天数或不足一天的时长控制条形长度。
+- **[地理角色、位置歧义与自定义区域](./skills/data/tableau/zh-CN/geocoding-territories/SKILL.md)** — 借助上级地理信息消除地名歧义，将识别出的区域合成可复用边界。
+- **[成员分组与分层结构下钻](./skills/data/tableau/zh-CN/groups-hierarchies/SKILL.md)** — 把选定成员合并为新类别，或将多个字段组织成可逐层展开的结构。
+- **[突出显示表、热图与树状图](./skills/data/tableau/zh-CN/highlight-heatmap/SKILL.md)** — 用固定单元格、可变方块或紧密排列的矩形分别表达颜色与大小。
+- **[增量刷新与历史回刷窗口](./skills/data/tableau/zh-CN/incremental-refresh/SKILL.md)** — 设置增量边界，替换同值行或重载近期的数据提取记录。
+- **[数据解释器与元数据检查](./skills/data/tableau/zh-CN/interpreter-metadata/SKILL.md)** — 从文件中识别子表，调整检测范围，在建视图前修正推断的数据类型。
+- **[平铺布局容器、固定尺寸与内外边距](./skills/data/tableau/zh-CN/layout-containers/SKILL.md)** — 嵌套水平和垂直容器，分配同级视图并分别调整内外间距。
+- **[固定分母与重复的详细级别结果](./skills/data/tableau/zh-CN/lod-denominator/SKILL.md)** — 让标记与固定总体比较，避免重复计入更粗粒度的结果。
+- **[FIXED、INCLUDE 与 EXCLUDE 的粒度](./skills/data/tableau/zh-CN/lod-grain/SKILL.md)** — 独立声明计算粒度，或相对当前视图添加、移除维度。
+- **[地图标记层与双轴叠加](./skills/data/tableau/zh-CN/map-layers/SKILL.md)** — 叠加面与符号，分层控制选择，并掌握双轴地图的配置。
+- **[标记卡编码与详细级别](./skills/data/tableau/zh-CN/marks-encoding/SKILL.md)** — 利用各标记类型提供的属性控制标记数量、外观与绘制顺序。
+- **[度量名称、度量值与共享轴](./skills/data/tableau/zh-CN/measure-values/SKILL.md)** — 构建多度量交叉表，或让多个度量共用一个连续刻度。
+- **[度量切换与动态轴标题](./skills/data/tableau/zh-CN/metric-switch/SKILL.md)** — 用参数键选择聚合公式，使轴标题随所选度量更新。
+- **[多个基表与共享维度](./skills/data/tableau/zh-CN/multi-fact-model/SKILL.md)** — 借助共享表关联独立事实表，按公共维度对齐度量。
+- **[转到工作表与字段驱动的 URL 动作](./skills/data/tableau/zh-CN/navigation-actions/SKILL.md)** — 通过标记跳转到工作簿内目标，或将字段值代入 URL。
+- **[自定义数字分段、零值与 Null 显示](./skills/data/tableau/zh-CN/number-formats/SKILL.md)** — 分别设置正数、负数与零值格式，并指定折线如何处理 Null。
+- **[工作簿链接与便携式 TWBX 包](./skills/data/tableau/zh-CN/packaged-workbook/SKILL.md)** — 打包本地文件和数据提取，并将已发布连接改指本地副本供离线使用。
+- **[页面功能区播放与标记历史记录](./skills/data/tableau/zh-CN/pages-history/SKILL.md)** — 按离散状态逐页播放，保留先前标记或连接轨迹。
+- **[参数动作与多标记聚合](./skills/data/tableau/zh-CN/parameter-action/SKILL.md)** — 从选中标记写入单个参数值，并定义清除选择后的行为。
+- **[性能记录与事件诊断](./skills/data/tableau/zh-CN/performance-recording/SKILL.md)** — 隔离耗时操作，区分数据库查询、布局与渲染开销。
+- **[物理联接与行数膨胀](./skills/data/tableau/zh-CN/physical-joins/SKILL.md)** — 按未匹配键的保留规则选择联接类型，预判聚合前的记录数。
+- **[列转行与字符串拆分](./skills/data/tableau/zh-CN/pivot-split/SKILL.md)** — 将重复列转换成名称和值两列，或按分隔符生成新字段。
+- **[将工作簿发布到 Tableau Server 或 Cloud](./skills/data/tableau/zh-CN/publish-workbook/SKILL.md)** — 发布时设置项目、工作表可见性、连接管理方式和刷新行为。
+- **[快速表计算与从属比较](./skills/data/tableau/zh-CN/quick-table-calcs/SKILL.md)** — 就地转换度量，再对累计结果应用第二层表计算。
+- **[INDEX、并列排名与后置筛选](./skills/data/tableau/zh-CN/rank-index/SKILL.md)** — 区分标记位置与数值名次，在后置筛选时保留完整计算范围。
+- **[参考线、参数区间与参考分布](./skills/data/tableau/zh-CN/reference-bands/SKILL.md)** — 按表、区或单元格设置基准，通过参数控件调节阈值。
+- **[逻辑表关系与性能选项](./skills/data/tableau/zh-CN/relationships/SKILL.md)** — 在保留各表粒度的同时设置关联键，分别指定两端的唯一性与匹配情况。
+- **[替换数据源与修复字段引用](./skills/data/tableau/zh-CN/replace-source/SKILL.md)** — 将工作表指向新数据源，重新映射改名字段并保留视图布局。
+- **[集动作与非对称下钻](./skills/data/tableau/zh-CN/set-actions/SKILL.md)** — 只展开选中的父成员，指定连续选择与清除选择如何改变集。
+- **[固定集、计算集与集控件](./skills/data/tableau/zh-CN/set-membership/SKILL.md)** — 捕获所选成员、按条件重算成员资格，或提供可编辑的集控件。
+- **[智能显示、散点图与标记粒度](./skills/data/tableau/zh-CN/show-me-scatter/SKILL.md)** — 按选字段要求生成散点图，在汇总、成员与原始行粒度之间切换。
+- **[嵌套排序、字段排序与手动排序](./skills/data/tableau/zh-CN/sort-scope/SKILL.md)** — 按窗格分别排名、全局统一次序或手动排列标题。
+- **[关系模型中的数据源筛选范围](./skills/data/tableau/zh-CN/source-filter-scope/SKILL.md)** — 在工作表筛选前，选择仅约束单表或同时约束相关表。
+- **[空间点、连线、缓冲区与距离](./skills/data/tableau/zh-CN/spatial-functions/SKILL.md)** — 用坐标生成空间字段，分别计算数值距离和缓冲区几何。
+- **[使用相交条件进行空间联接](./skills/data/tableau/zh-CN/spatial-joins/SKILL.md)** — 在物理层将坐标匹配到多边形，并处理未匹配与多重匹配的点。
+- **[故事点状态与演示控制](./skills/data/tableau/zh-CN/story-points/SKILL.md)** — 将不同视图状态保存为故事点，并通过导航器演示。
+- **[通配符、条件与参数化前 N 个筛选器](./skills/data/tableau/zh-CN/top-condition/SKILL.md)** — 匹配文本、检验聚合条件，并用参数改变排名入选的维度成员数。
+- **[总计、小计与两次聚合](./skills/data/tableau/zh-CN/totals/SKILL.md)** — 选择合计方向，区分基于底层行重算与对可见单元格再次聚合。
+- **[自动换行的小多图矩阵](./skills/data/tableau/zh-CN/trellis/SKILL.md)** — 将有序成员按固定列数折行，以统一轴范围比较各窗格。
+- **[趋势模型、置信区间与拟合统计量](./skills/data/tableau/zh-CN/trend-lines/SKILL.md)** — 选择模型类型，按颜色分别拟合，并查看入模标记的诊断统计量。
+- **[工具提示中的可视化及其尺寸与筛选字段](./skills/data/tableau/zh-CN/viz-tooltip/SKILL.md)** — 在工具提示中嵌入目标工作表，并指定悬停标记传递的维度。
+- **[用汇总计算和甘特条形构建瀑布图](./skills/data/tableau/zh-CN/waterfall/SKILL.md)** — 将每一步定位在累计终点，用甘特条形反向延伸至上一个累计值。
+- **[手动并集与通配符并集](./skills/data/tableau/zh-CN/wildcard-union/SKILL.md)** — 按名称模式追加文件或工作表中的行，并合并表头不一致的列。
+- **[LOOKUP 偏移与移动窗口](./skills/data/tableau/zh-CN/window-offsets/SKILL.md)** — 按分区顺序查找相邻值、求指定区间的和或计算最近三个标记的平均值。
+- **[动态区域可见性与工作表切换](./skills/data/tableau/zh-CN/zone-visibility/SKILL.md)** — 用一个参数和互补的布尔字段切换整张工作表或整个容器。

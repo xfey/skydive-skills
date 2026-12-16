@@ -930,6 +930,91 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 - **[View Layer exclusion, holdouts and indirect visibility](./skills/3d/blender/en/view-layer-holdout/SKILL.md)** — Separate collection visibility per layer and choose between removal, alpha cutouts and indirect contributions.
 - **[Volume Scatter density, phase direction and absorption](./skills/3d/blender/en/volume-scatter/SKILL.md)** — Bound a participating medium and tune optical thickness and forward scattering independently.
 
+### [Cinema 4D](./skills/3d/cinema-4d/en/INDEX.md)
+
+- **[Alembic baking, coordinate space and cache exchange](./skills/3d/cinema-4d/en/alembic-export/SKILL.md)** — Bake evaluated animation to .abc with an explicit frame range, unit scale and transform space.
+- **[Asset Browser, missing paths and project packaging](./skills/3d/cinema-4d/en/asset-dependencies/SKILL.md)** — Find reusable assets in databases and collect the external files referenced by a scene.
+- **[Axis mode, modeling pivots and Axis Center](./skills/3d/cinema-4d/en/axis-center/SKILL.md)** — Choose whether to move the object origin, reposition geometry around it or temporarily change the modeling pivot.
+- **[Camera Calibrator and Safe Frames](./skills/3d/cinema-4d/en/camera-calibration/SKILL.md)** — Recover perspective from parallel edges in a still and compare the solution with the output gate.
+- **[Camera rigs and Camera Morph blending](./skills/3d/cinema-4d/en/camera-morph/SKILL.md)** — Keep source cameras editable while a separate camera interpolates between their views.
+- **[Cineware tags, After Effects extraction and AEC files](./skills/3d/cinema-4d/en/cineware-after-effects/SKILL.md)** — Use a linked scene for editable 3D controls or export a composition that references rendered passes.
+- **[Cloner spacing, grids and radial arrays](./skills/3d/cinema-4d/en/cloner-arrays/SKILL.md)** — Choose a fixed step to grow an array or a fixed span to redistribute clones.
+- **[Object distribution, normals and clone density](./skills/3d/cinema-4d/en/cloner-object/SKILL.md)** — Use the target’s topology for exact positions or sample its surface and interior independently.
+- **[Cloth response, Mix Animation and Balloon pressure](./skills/3d/cinema-4d/en/cloth-animation/SKILL.md)** — Balance surface flexibility, animated targets and enclosed volume on a Cloth tag.
+- **[Dress-O-matic, seam setup and cloth tearing](./skills/3d/cinema-4d/en/cloth-dresser-tear/SKILL.md)** — Drape connected panels into a starting pose and restrict subsequent tearing with a map.
+- **[Commander and Object Manager insertion keys](./skills/3d/cinema-4d/en/commander-hierarchy/SKILL.md)** — Create a generator above the selection or fit a deformer beneath it without dragging rows.
+- **[Constraint channels and parent switching](./skills/3d/cinema-4d/en/constraints-parent/SKILL.md)** — Follow selected transform channels or hand control between targets without reparenting the object.
+- **[Loop cuts, sliding edges and live bevels](./skills/3d/cinema-4d/en/cuts-slide-bevel/SKILL.md)** — Control supporting edges by inserting loops, redistributing existing points or generating a chamfer.
+- **[Displacer, surface binding and point correction](./skills/3d/cinema-4d/en/deformer-correction/SKILL.md)** — Choose a texture, target surface, collider or hand-edited point offset to drive deformation.
+- **[Deformer scope, cage alignment and order](./skills/3d/cinema-4d/en/deformer-order/SKILL.md)** — Sibling deformers process the parent’s points in Object Manager order.
+- **[Inheritance, separation and target alignment](./skills/3d/cinema-4d/en/effector-follow-separate/SKILL.md)** — Transfer motion, resolve crowded centers and orient clones from their final positions.
+- **[Step, Formula and Time by clone index](./skills/3d/cinema-4d/en/effector-index-time/SKILL.md)** — Drive the same transform by clone order, an expression or elapsed seconds.
+- **[Shader sampling and Sound probes](./skills/3d/cinema-4d/en/effector-shader-sound/SKILL.md)** — Translate brightness or audio frequency bands into clone transforms and color.
+- **[Plain, Random and Delay in the effector list](./skills/3d/cinema-4d/en/effector-stack/SKILL.md)** — Apply a controlled offset, scatter the result and smooth the combined motion.
+- **[Field blending, Group Field and Color Remap](./skills/3d/cinema-4d/en/field-blend-color/SKILL.md)** — Combine scalar influence and color on separate channels, then share the result across effectors.
+- **[Random, Shader, spline, object and tag fields](./skills/3d/cinema-4d/en/field-inputs/SKILL.md)** — Sample generated noise, a texture, nearby geometry or existing component data in the same Fields list.
+- **[Decay, Delay and Freeze modifier layers](./skills/3d/cinema-4d/en/field-memory/SKILL.md)** — Control whether sampled weights fade, lag behind a change or spread to neighbors over successive frames.
+- **[Linear and shaped field falloffs](./skills/3d/cinema-4d/en/field-shapes/SKILL.md)** — Choose a field by the spatial distance that should determine each sample’s strength.
+- **[Grid hole filling and Fit Circle](./skills/3d/cinema-4d/en/hole-grid-circle/SKILL.md)** — Use neighboring edge flow to patch a hole or regularize its outline before filling.
+- **[IK endpoints, goals and pole vectors](./skills/3d/cinema-4d/en/ik-pole/SKILL.md)** — Locate the chain, define its target and stabilize the bending plane independently.
+- **[Instance, Render Instance and Multi-Instance](./skills/3d/cinema-4d/en/instance-modes/SKILL.md)** — Choose how much geometry and object bookkeeping repeated copies share.
+- **[Joint chains, Bind and normalized skin weights](./skills/3d/cinema-4d/en/joint-bind-weights/SKILL.md)** — Build a joint hierarchy, generate skinning weights and redistribute influence per point.
+- **[Layer switches, viewport isolation and framing](./skills/3d/cinema-4d/en/layers-viewport-solo/SKILL.md)** — Layer membership crosses hierarchies, while Viewport Solo can follow a selected branch.
+- **[Liquid emission and mesh reconstruction](./skills/3d/cinema-4d/en/liquid-mesh/SKILL.md)** — Choose an initial fill or a continuous stream, then reconstruct a surface independently of particle resolution in 2025.3+.
+- **[Material projections, UVW conversion and Pin Material](./skills/3d/cinema-4d/en/material-projection/SKILL.md)** — Choose a projector, bake its coordinates or capture a reference pose to keep textures attached.
+- **[Matrix positions, Fracture and Voronoi sources](./skills/3d/cinema-4d/en/matrix-fracture/SKILL.md)** — Separate placement, control of existing parts and generation of new fragments.
+- **[MoGraph selection, painted weights and cache playback](./skills/3d/cinema-4d/en/mograph-selection-cache/SKILL.md)** — Restrict effectors per clone and bake the resulting transforms for deterministic playback.
+- **[MoSpline growth and Text effector levels](./skills/3d/cinema-4d/en/mospline-text/SKILL.md)** — Animate spline intervals or assign transforms at the letter, word, line and whole-text levels.
+- **[Motion Clips, transitions and Pivot objects](./skills/3d/cinema-4d/en/motion-clips/SKILL.md)** — Reuse a recorded hierarchy as nonlinear clips and align their root motion at a blend.
+- **[Particle forces, Flock and Predator Prey](./skills/3d/cinema-4d/en/particle-flock/SKILL.md)** — Combine external acceleration with neighbor steering and interactions between two groups.
+- **[Basic Emitter, Particle Groups and cache scope](./skills/3d/cinema-4d/en/particle-groups/SKILL.md)** — Control birth rate, lifetime and which particles receive each modifier in Cinema 4D 2024.4 and later.
+- **[Particle Data Mapper, Collide and Kill](./skills/3d/cinema-4d/en/particle-modifiers/SKILL.md)** — Map one particle property onto another and route contacts to a new group for separate processing.
+- **[Align to Spline, Target and Vibrate tags](./skills/3d/cinema-4d/en/path-animation/SKILL.md)** — Separate path position, aiming and secondary movement across a small hierarchy.
+- **[Pose Morph channels, targets and mixing](./skills/3d/cinema-4d/en/pose-morph/SKILL.md)** — Store reusable point shapes or transforms as poses and animate their strengths independently.
+- **[Pyro emission, combustion and advection](./skills/3d/cinema-4d/en/pyro-channels/SKILL.md)** — Separate the grids a source injects from the solver settings that transport them.
+- **[Pyro Output VDB sequences and Upres](./skills/3d/cinema-4d/en/pyro-vdb/SKILL.md)** — Cache a reproducible base simulation and add higher-frequency detail to a separate sequence.
+- **[AOV Manager, Multi-Pass EXR and Direct Output](./skills/3d/cinema-4d/en/redshift-aov-output/SKILL.md)** — Choose Cinema 4D’s layered image pipeline or Redshift’s native per-AOV output and file options.
+- **[Area light spread, gobos and light linking](./skills/3d/cinema-4d/en/redshift-area-link/SKILL.md)** — Control emitter size, beam direction and which objects receive illumination or cast shadows.
+- **[Bump height, normal maps and Round Corners](./skills/3d/cinema-4d/en/redshift-bump/SKILL.md)** — Perturb shading normals from scalar height, RGB vectors or proximity to sharp edges.
+- **[Redshift exposure, focus, Bloom and LUTs](./skills/3d/cinema-4d/en/redshift-camera/SKILL.md)** — Decouple optical blur from brightness or use physical camera exposure, then apply lens and color effects.
+- **[Cryptomatte names, Puzzle Matte IDs and Z-depth](./skills/3d/cinema-4d/en/redshift-cryptomatte/SKILL.md)** — Choose name-based selection, explicit RGB coverage or numerical distance for compositing.
+- **[Redshift displacement range and subdivision](./skills/3d/cinema-4d/en/redshift-displacement/SKILL.md)** — Convert a height map into signed geometry offsets with enough render-time resolution.
+- **[Dome HDRI orientation and Portal Light direction](./skills/3d/cinema-4d/en/redshift-dome-portal/SKILL.md)** — Place environment highlights by rotation and sample an exterior environment through a defined opening.
+- **[Environment fog, light scattering and VDB channels](./skills/3d/cinema-4d/en/redshift-fog-volume/SKILL.md)** — Use global distance attenuation for haze or shade a bounded density grid with Standard Volume.
+- **[Curvature, AO and procedural mask remapping](./skills/3d/cinema-4d/en/redshift-masks/SKILL.md)** — Generate an edge or cavity mask and control its range before mixing two surface responses.
+- **[MoGraph color through Redshift User Data](./skills/3d/cinema-4d/en/redshift-mograph-color/SKILL.md)** — Feed each clone’s color into one shared Standard Material using its MoGraph attribute.
+- **[Motion blur steps, shutter angle and frame position](./skills/3d/cinema-4d/en/redshift-motion-blur/SKILL.md)** — Set the exposure interval separately from the number of samples describing a curved path or deforming mesh.
+- **[OCIO, ACEScg and linear EXR handoff](./skills/3d/cinema-4d/en/redshift-ocio/SKILL.md)** — Separate texture interpretation, linear shading and the transform used to view the render.
+- **[Progressive IPR, bucket thresholds and denoising](./skills/3d/cinema-4d/en/redshift-sampling/SKILL.md)** — Tune progressive feedback and final unified sampling against the same Render View region.
+- **[Matte overrides, shadow catching and alpha](./skills/3d/cinema-4d/en/redshift-shadow-catcher/SKILL.md)** — Keep contact shadows from a receiver while controlling its camera visibility and reflection behavior.
+- **[Redshift Standard Material layers and energy balance](./skills/3d/cinema-4d/en/redshift-standard/SKILL.md)** — Separate the base surface, transmissive volume and outer coat when building a physically based material.
+- **[Tri Planar axes, blending and reference space](./skills/3d/cinema-4d/en/redshift-triplanar/SKILL.md)** — Project textures without UV seams and choose whether the projection follows motion and deformation.
+- **[Rigid Body collision shapes and animation handoff](./skills/3d/cinema-4d/en/rigid-body-trigger/SKILL.md)** — Choose a collision proxy and specify when keyframed motion hands control to dynamics.
+- **[Rope constraints, anchors and belt tags](./skills/3d/cinema-4d/en/rope-belt/SKILL.md)** — Hold spline points in place or attach them to a moving surface while the remaining spans simulate.
+- **[Selection tags and field thresholds](./skills/3d/cinema-4d/en/selection-fields/SKILL.md)** — Convert a continuous field into binary component membership or retain fractional weights in a vertex map.
+- **[Loop, ring and Phong boundary selections](./skills/3d/cinema-4d/en/selection-topology/SKILL.md)** — Pick a continuous edge chain, parallel edges across faces or a region bounded by shading breaks.
+- **[Rigid connectors, springs and point attachments](./skills/3d/cinema-4d/en/simulation-connectors/SKILL.md)** — Constrain rigid motion at a joint, restore a rest length or join simulated points.
+- **[Simulation Scene scale, substeps and caching](./skills/3d/cinema-4d/en/simulation-scene/SKILL.md)** — Separate the solver’s length scale, time sampling and constraint convergence before baking interacting bodies.
+- **[Snapping, quantized transforms and workplanes](./skills/3d/cinema-4d/en/snap-workplane/SKILL.md)** — Use a geometric target for contact, an interval for repeated moves or a custom construction plane for tilted surfaces.
+- **[Soft Body poles, flexibility and rest lengths](./skills/3d/cinema-4d/en/soft-body-poles/SKILL.md)** — Internal distance constraints hold a soft body’s shape while its surface bends and stretches.
+- **[Extrude, Lathe, Loft and Spline Mask](./skills/3d/cinema-4d/en/spline-generators/SKILL.md)** — Choose a generator by whether the surface follows a direction, an axis or a sequence of sections.
+- **[Stitch and Sew versus Bridge](./skills/3d/cinema-4d/en/stitch-bridge/SKILL.md)** — Join border rows by collapsing pairs or keeping both rows and building connecting faces.
+- **[SDS weighting and Phong edge breaks](./skills/3d/cinema-4d/en/subdivision-phong/SKILL.md)** — Subdivision changes the silhouette. Phong interpolation controls how light crosses an existing edge.
+- **[Connect, Thicken and Remesh](./skills/3d/cinema-4d/en/surface-topology/SKILL.md)** — Weld coincident seams, add a shell and rebuild edge flow as separate live stages.
+- **[Sweep order, Spline Wrap and rail controls](./skills/3d/cinema-4d/en/sweep-rails/SKILL.md)** — Build a section along a path or bend an existing segmented mesh along spline guides.
+- **[Modeling symmetry and generated copies](./skills/3d/cinema-4d/en/symmetry-hub/SKILL.md)** — Choose between editing existing counterparts and generating geometry from a source side.
+- **[Marked Takes, render tokens and queue jobs](./skills/3d/cinema-4d/en/take-batch/SKILL.md)** — Route variants to distinct output paths and choose between immediate rendering and queued scene jobs.
+- **[Main Take inheritance and child overrides](./skills/3d/cinema-4d/en/take-overrides/SKILL.md)** — Store local parameter changes in a child while shared values continue to follow its ancestors.
+- **[Dope Sheet timing and F-Curve tangents](./skills/3d/cinema-4d/en/timeline-tangents/SKILL.md)** — Retime keys as a group, then shape the speed entering and leaving each key.
+- **[Tracer paths, connection modes and trail length](./skills/3d/cinema-4d/en/tracer-modes/SKILL.md)** — Tracer can accumulate positions over time or connect many current positions into a spline.
+- **[Track extrapolation before and after keys](./skills/3d/cinema-4d/en/track-cycles/SKILL.md)** — Choose whether a completed interval restarts, reverses or accumulates displacement.
+- **[USD layers, USDZ packaging and glTF animation](./skills/3d/cinema-4d/en/usd-gltf-export/SKILL.md)** — Select exchange settings for scene structure, baked textures or compact animated delivery.
+- **[Texel density and UV packing scale](./skills/3d/cinema-4d/en/uv-density-pack/SKILL.md)** — Set pixels per surface length before choosing whether packing can rescale the islands.
+- **[UV seams, unwrap and constrained relaxation](./skills/3d/cinema-4d/en/uv-seams-relax/SKILL.md)** — Choose cuts on the mesh, unfold islands and relax distortion while preserving pinned boundaries.
+- **[SDF smoothing, dilation and surface extraction](./skills/3d/cinema-4d/en/volume-filters/SKILL.md)** — Filter distance values to change corners and wall thickness before polygon conversion.
+- **[Volume Builder SDF operations and meshing](./skills/3d/cinema-4d/en/volume-sdf/SKILL.md)** — Combine shapes as signed distances before extracting one surface with Volume Mesher.
+- **[XPresso drivers and Range Mapper ports](./skills/3d/cinema-4d/en/xpresso-driver/SKILL.md)** — Connect an exposed control to another parameter and convert its range in the XPresso Editor.
+
 ### [Autodesk Fusion](./skills/3d/fusion/en/INDEX.md)
 
 - **[Physical materials, appearance overrides and decals](./skills/3d/fusion/en/appearance-material/SKILL.md)** — Set physical properties, override the finish on selected faces and position an image across tangent faces.
@@ -1646,3 +1731,80 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 - **[Virtual layers with SQLite and SpatiaLite queries](./skills/data/qgis/en/virtual-layers/SKILL.md)** — Expose a live SQL result with a stable feature ID, geometry column and CRS.
 - **[XYZ tiles, WMS images and WFS features](./skills/data/qgis/en/web-map-services/SKILL.md)** — Choose a web layer by request type, available geometry and server limits.
 - **[Zonal statistics and point sampling of rasters](./skills/data/qgis/en/zonal-sampling/SKILL.md)** — Attach band summaries to polygons or extract individual pixel values at point locations.
+
+### [Tableau Desktop](./skills/data/tableau/en/INDEX.md)
+
+- **[Fixed, independent and parameter-driven axes](./skills/data/tableau/en/axis-ranges/SKILL.md)** — Control scale, tick intervals and interactive limits without removing records from calculations.
+- **[Background map styles, Mapbox and WMS](./skills/data/tableau/en/background-maps/SKILL.md)** — Switch basemaps and manage the service layers drawn behind analytical marks.
+- **[Stacked, side-by-side and overlaid bars](./skills/data/tableau/en/bar-layouts/SKILL.md)** — Move the grouping dimension between Color and a shelf to change the comparison baseline.
+- **[Numeric bins and histogram counts](./skills/data/tableau/en/bins-histogram/SKILL.md)** — Choose an interval width and count records or distinct keys inside each bin.
+- **[Box plots, whisker rules and underlying marks](./skills/data/tableau/en/box-plot/SKILL.md)** — Set the observation grain, compare quartiles and choose between Tukey whiskers and full extent.
+- **[Bullet bars, target lines and distribution bands](./skills/data/tableau/en/bullet-graph/SKILL.md)** — Assign actual and target measures to separate layers and adjust target-relative bands per cell.
+- **[Row formulas, aggregate ratios and ATTR](./skills/data/tableau/en/calculation-grain/SKILL.md)** — Control when division and null handling occur and detect multiple dimension values within a mark.
+- **[K-means clusters and saved group membership](./skills/data/tableau/en/clusters/SKILL.md)** — Choose clustering variables and cluster count, inspect centers and save assignments for reuse.
+- **[Color scale bounds and selective mark labels](./skills/data/tableau/en/color-labels/SKILL.md)** — Anchor a diverging palette and label only endpoints, extrema or selected marks.
+- **[Combined sets and directional differences](./skills/data/tableau/en/combined-sets/SKILL.md)** — Combine two sets from one dimension and distinguish shared members from either directional remainder.
+- **[Compute Using, addressing and partition boundaries](./skills/data/tableau/en/compute-using/SKILL.md)** — Trace the sequence of marks and choose where a table calculation resets.
+- **[Show/Hide buttons and navigation objects](./skills/data/tableau/en/dashboard-buttons/SKILL.md)** — Toggle a whole container or navigate without selecting a data mark.
+- **[Data blending and active linking fields](./skills/data/tableau/en/data-blending/SKILL.md)** — Combine separate aggregate results on a worksheet and diagnose missing or ambiguous secondary values.
+- **[Relative date windows and latest-date presets](./skills/data/tableau/en/date-filters/SKILL.md)** — Distinguish a rolling calendar period from a fixed interval and a workbook’s latest available date.
+- **[Date parts, truncated dates and missing periods](./skills/data/tableau/en/date-levels/SKILL.md)** — Pool periods across years or keep a chronological series and expose gaps along its axis.
+- **[Device Designer and layout inheritance](./skills/data/tableau/en/device-layouts/SKILL.md)** — Prepare device-specific layouts and predict which one a browser frame displays.
+- **[Donut charts with a dual-axis center](./skills/data/tableau/en/donut-chart/SKILL.md)** — Overlay a smaller solid mark on a segmented pie while keeping the center label at total grain.
+- **[Dual axes, independent Marks cards and synchronization](./skills/data/tableau/en/dual-axis/SKILL.md)** — Overlay bars and lines, control their drawing order and align scales when units agree.
+- **[Parameter domains and dynamic opening values](./skills/data/tableau/en/dynamic-parameters/SKILL.md)** — Configure a typed scalar, a refreshed list or range and a view-independent opening default.
+- **[Crosstab export, view data and source CSV](./skills/data/tableau/en/export-data/SKILL.md)** — Choose between a formatted matrix, the data supporting a view and all rows in a data source.
+- **[Image, PDF and PowerPoint export controls](./skills/data/tableau/en/export-views/SKILL.md)** — Select visual elements, page scaling and slide dimensions for static view exports.
+- **[Live queries, extract filters and aggregation](./skills/data/tableau/en/extract-storage/SKILL.md)** — Control which rows and which level of detail a local Hyper extract retains.
+- **[Data pane roles, aliases and default properties](./skills/data/tableau/en/field-properties/SKILL.md)** — Separate a field’s name, member labels, display role and default behavior in new views.
+- **[Dimensions, measures and blue or green pills](./skills/data/tableau/en/field-roles/SKILL.md)** — Choose grouping or aggregation independently from the header or axis a field draws.
+- **[Dashboard filter and highlight actions](./skills/data/tableau/en/filter-highlight-actions/SKILL.md)** — Map selected source keys to targets, choose a trigger and determine what remains on clearing.
+- **[Order of operations and context filters](./skills/data/tableau/en/filter-order/SKILL.md)** — Choose which filters change a ranking population, an LOD denominator or only the displayed marks.
+- **[Worksheet scope and cascading filter cards](./skills/data/tableau/en/filter-scope/SKILL.md)** — Share a selection across sheets and constrain a dependent card’s available values.
+- **[Floating placement, object order and pixel nudges](./skills/data/tableau/en/floating-layout/SKILL.md)** — Position overlays precisely and control the relationship between dashboard size and object bounds.
+- **[Exponential smoothing and forecast intervals](./skills/data/tableau/en/forecast/SKILL.md)** — Set the time grain, exclude incomplete periods and compare smoothing models and uncertainty.
+- **[Gantt start dates and duration units](./skills/data/tableau/en/gantt-duration/SKILL.md)** — Anchor interval bars on continuous dates and size them with day or fractional-day calculations.
+- **[Geographic roles, ambiguous locations and territories](./skills/data/tableau/en/geocoding-territories/SKILL.md)** — Resolve place names with geographic context and group recognized areas into reusable boundaries.
+- **[Member groups and drillable hierarchies](./skills/data/tableau/en/groups-hierarchies/SKILL.md)** — Recode selected dimension members or expose successive levels of an ordered field hierarchy.
+- **[Highlight tables, heat maps and treemaps](./skills/data/tableau/en/highlight-heatmap/SKILL.md)** — Use fixed cells, scaled squares or packed rectangles to separate color from magnitude.
+- **[Incremental refresh and the historical window](./skills/data/tableau/en/incremental-refresh/SKILL.md)** — Set a high-water mark, replace equal keys or reload a recent period of a Hyper extract.
+- **[Data Interpreter and metadata inspection](./skills/data/tableau/en/interpreter-metadata/SKILL.md)** — Isolate file tables, adjust detected ranges and correct inferred types before building a view.
+- **[Tiled layout containers, fixed sizes and padding](./skills/data/tableau/en/layout-containers/SKILL.md)** — Nest horizontal and vertical containers, distribute sibling views and separate inner and outer spacing.
+- **[Stable denominators and repeated LOD values](./skills/data/tableau/en/lod-denominator/SKILL.md)** — Compare each mark with a fixed population and avoid double-counting a coarser result.
+- **[FIXED, INCLUDE and EXCLUDE granularity](./skills/data/tableau/en/lod-grain/SKILL.md)** — Declare an independent grain or add and remove dimensions relative to the current view.
+- **[Map marks layers and dual-axis overlays](./skills/data/tableau/en/map-layers/SKILL.md)** — Overlay polygons and symbols, control selection by layer and compare the two-axis alternative.
+- **[Marks card channels and level of detail](./skills/data/tableau/en/marks-encoding/SKILL.md)** — Control mark count, appearance and drawing order with the channels available for each mark type.
+- **[Measure Names, Measure Values and shared axes](./skills/data/tableau/en/measure-values/SKILL.md)** — Build a multi-measure crosstab or draw several measures on a single continuous scale.
+- **[Measure switching and dynamic axis titles](./skills/data/tableau/en/metric-switch/SKILL.md)** — Map parameter keys to aggregate formulas and keep the axis title aligned with the selected measure.
+- **[Multiple base tables and shared dimensions](./skills/data/tableau/en/multi-fact-model/SKILL.md)** — Connect independent fact tables through a shared table and align measures on its dimensions.
+- **[Go to Sheet and field-driven URL actions](./skills/data/tableau/en/navigation-actions/SKILL.md)** — Route a mark to a workbook destination or substitute its field values into a URL.
+- **[Custom number sections, zeros and null display](./skills/data/tableau/en/number-formats/SKILL.md)** — Format positive, negative and zero values separately and choose how nulls break a line.
+- **[Workbook links and portable TWBX packages](./skills/data/tableau/en/packaged-workbook/SKILL.md)** — Bundle local files and extracts and redirect published connections to local copies for offline use.
+- **[Pages shelf playback and mark history](./skills/data/tableau/en/pages-history/SKILL.md)** — Step through discrete states and retain previous marks or connecting trails during playback.
+- **[Parameter actions and multi-mark aggregation](./skills/data/tableau/en/parameter-action/SKILL.md)** — Write one value from a selection into a parameter and define the result when marks are cleared.
+- **[Performance Recording and event diagnosis](./skills/data/tableau/en/performance-recording/SKILL.md)** — Isolate a slow operation and distinguish database work from layout and rendering time.
+- **[Physical joins and row multiplication](./skills/data/tableau/en/physical-joins/SKILL.md)** — Choose which unmatched keys survive and predict row counts before aggregating joined fields.
+- **[Pivot columns to rows and split strings](./skills/data/tableau/en/pivot-split/SKILL.md)** — Reshape repeated columns into name/value pairs or separate delimited values into new fields.
+- **[Publish workbooks to Tableau Server or Cloud](./skills/data/tableau/en/publish-workbook/SKILL.md)** — Choose project, sheet visibility, connection ownership and refresh behavior during publication.
+- **[Quick table calculations and secondary comparisons](./skills/data/tableau/en/quick-table-calcs/SKILL.md)** — Transform a measure in place and compare cumulative values with a second table calculation.
+- **[INDEX, ranking ties and late filters](./skills/data/tableau/en/rank-index/SKILL.md)** — Distinguish mark position from value rank and retain the full population for late comparisons.
+- **[Reference lines, parameter bands and distributions](./skills/data/tableau/en/reference-bands/SKILL.md)** — Scope benchmarks to the table, pane or cell and bind thresholds to parameter controls.
+- **[Logical relationships and performance options](./skills/data/tableau/en/relationships/SKILL.md)** — Relate tables at independent grains and tune matching assumptions on each end of the relationship.
+- **[Replace a data source and repair field references](./skills/data/tableau/en/replace-source/SKILL.md)** — Redirect worksheets to a replacement connection and map renamed fields without rebuilding the view.
+- **[Set actions and asymmetric drill-down](./skills/data/tableau/en/set-actions/SKILL.md)** — Expand selected parents only and control how repeated selections or clearing change membership.
+- **[Fixed selections, computed sets and set controls](./skills/data/tableau/en/set-membership/SKILL.md)** — Capture selected members, recalculate membership from conditions or expose an editable set control.
+- **[Show Me, scatter plots and mark granularity](./skills/data/tableau/en/show-me-scatter/SKILL.md)** — Use selection requirements to build a scatter plot and switch between aggregate, member and row marks.
+- **[Nested, field and manual sorting](./skills/data/tableau/en/sort-scope/SKILL.md)** — Rank members separately in each pane, enforce one global order or arrange headers by hand.
+- **[Data source filters across related tables](./skills/data/tableau/en/source-filter-scope/SKILL.md)** — Choose a per-table or pervasive restriction before worksheet filters run.
+- **[Points, connecting lines, buffers and distances](./skills/data/tableau/en/spatial-functions/SKILL.md)** — Build spatial fields from coordinates and distinguish numeric distance from buffer geometry.
+- **[Spatial joins with Intersects](./skills/data/tableau/en/spatial-joins/SKILL.md)** — Match coordinates to polygons in the physical layer and account for unmatched or multiply matched points.
+- **[Story point state and presentation controls](./skills/data/tableau/en/story-points/SKILL.md)** — Save alternate view states as story points and present them with the navigator.
+- **[Wildcard, condition and parameterized Top N filters](./skills/data/tableau/en/top-condition/SKILL.md)** — Match text, test aggregates and vary the number of ranked dimension members with a parameter.
+- **[Grand totals, subtotals and two-pass aggregation](./skills/data/tableau/en/totals/SKILL.md)** — Choose total direction and distinguish recalculation on underlying rows from aggregation of visible cells.
+- **[Small multiples with a wrapping trellis](./skills/data/tableau/en/trellis/SKILL.md)** — Wrap a sorted member list into a fixed number of columns and compare panels with common axes.
+- **[Trend models, confidence bands and fit statistics](./skills/data/tableau/en/trend-lines/SKILL.md)** — Choose a model family, split fits by color and read model diagnostics for the included marks.
+- **[Viz in Tooltip size and filter fields](./skills/data/tableau/en/viz-tooltip/SKILL.md)** — Embed a target worksheet in a tooltip and control the dimensions passed by each hovered mark.
+- **[Waterfall bars from a running total](./skills/data/tableau/en/waterfall/SKILL.md)** — Anchor each step at its cumulative endpoint and extend a Gantt bar back to the previous level.
+- **[Manual and wildcard unions](./skills/data/tableau/en/wildcard-union/SKILL.md)** — Append rows across matching files or sheets and reconcile columns with different headers.
+- **[LOOKUP offsets and moving windows](./skills/data/tableau/en/window-offsets/SKILL.md)** — Locate a neighbor, sum a bounded frame or average the last three marks in partition order.
+- **[Dynamic Zone Visibility and sheet swapping](./skills/data/tableau/en/zone-visibility/SKILL.md)** — Switch entire sheets or containers with complementary Boolean fields and a single parameter.

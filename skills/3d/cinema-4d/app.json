@@ -1,0 +1,185 @@
+{
+  "id": "cinema-4d",
+  "name": "Cinema 4D",
+  "shortName": "Cinema 4D",
+  "category": "3d",
+  "aliases": [
+    "Cinema 4D",
+    "Maxon Cinema 4D",
+    "Cinema4D",
+    "C4D",
+    "MoGraph",
+    "Redshift",
+    "Cineware",
+    "运动图形",
+    "三维动画",
+    "域",
+    "效果器"
+  ],
+  "description": {
+    "en": "Maxon’s 3D application for procedural modeling, MoGraph animation, simulation, character rigging and Redshift rendering.",
+    "zh-CN": "Maxon 三维创作软件，支持程序化建模、运动图形、动力学模拟、角色绑定与 Redshift 渲染。"
+  },
+  "website": "https://www.maxon.net/en/cinema-4d",
+  "os": [
+    "macos",
+    "windows"
+  ],
+  "brandColor": "#4267F5",
+  "sections": [
+    {
+      "id": "scene-workflow",
+      "title": {
+        "en": "Scene & Viewport",
+        "zh-CN": "场景与视窗"
+      },
+      "skills": [
+        "commander-hierarchy",
+        "layers-viewport-solo",
+        "axis-center",
+        "snap-workplane",
+        "instance-modes"
+      ]
+    },
+    {
+      "id": "modeling-volumes",
+      "title": {
+        "en": "Modeling & Volumes",
+        "zh-CN": "建模与体素"
+      },
+      "skills": [
+        "selection-topology",
+        "selection-fields",
+        "cuts-slide-bevel",
+        "stitch-bridge",
+        "hole-grid-circle",
+        "subdivision-phong",
+        "symmetry-hub",
+        "surface-topology",
+        "spline-generators",
+        "sweep-rails",
+        "deformer-order",
+        "deformer-correction",
+        "volume-sdf",
+        "volume-filters"
+      ]
+    },
+    {
+      "id": "mograph-fields",
+      "title": {
+        "en": "MoGraph & Fields",
+        "zh-CN": "运动图形与域"
+      },
+      "skills": [
+        "cloner-arrays",
+        "cloner-object",
+        "matrix-fracture",
+        "mospline-text",
+        "tracer-modes",
+        "mograph-selection-cache",
+        "effector-stack",
+        "effector-index-time",
+        "effector-shader-sound",
+        "effector-follow-separate",
+        "field-shapes",
+        "field-inputs",
+        "field-blend-color",
+        "field-memory"
+      ]
+    },
+    {
+      "id": "simulation",
+      "title": {
+        "en": "Simulation & Pyro",
+        "zh-CN": "模拟与粒子"
+      },
+      "skills": [
+        "simulation-scene",
+        "rigid-body-trigger",
+        "simulation-connectors",
+        "cloth-animation",
+        "cloth-dresser-tear",
+        "soft-body-poles",
+        "rope-belt",
+        "particle-groups",
+        "particle-modifiers",
+        "particle-flock",
+        "pyro-channels",
+        "pyro-vdb",
+        "liquid-mesh"
+      ]
+    },
+    {
+      "id": "animation-rigging",
+      "title": {
+        "en": "Animation & Rigging",
+        "zh-CN": "动画与绑定"
+      },
+      "skills": [
+        "timeline-tangents",
+        "track-cycles",
+        "path-animation",
+        "camera-calibration",
+        "camera-morph",
+        "constraints-parent",
+        "joint-bind-weights",
+        "ik-pole",
+        "pose-morph",
+        "motion-clips",
+        "xpresso-driver"
+      ]
+    },
+    {
+      "id": "uv-materials",
+      "title": {
+        "en": "UV & Materials",
+        "zh-CN": "UV 与材质"
+      },
+      "skills": [
+        "uv-seams-relax",
+        "uv-density-pack",
+        "material-projection",
+        "redshift-standard",
+        "redshift-triplanar",
+        "redshift-bump",
+        "redshift-displacement",
+        "redshift-masks",
+        "redshift-mograph-color",
+        "redshift-fog-volume"
+      ]
+    },
+    {
+      "id": "lighting-rendering",
+      "title": {
+        "en": "Lighting & Render",
+        "zh-CN": "灯光与渲染"
+      },
+      "skills": [
+        "redshift-area-link",
+        "redshift-dome-portal",
+        "redshift-camera",
+        "redshift-ocio",
+        "redshift-sampling",
+        "redshift-motion-blur",
+        "redshift-shadow-catcher",
+        "redshift-aov-output",
+        "redshift-cryptomatte"
+      ]
+    },
+    {
+      "id": "takes-pipeline",
+      "title": {
+        "en": "Takes & Pipeline",
+        "zh-CN": "场次与管线"
+      },
+      "skills": [
+        "take-overrides",
+        "take-batch",
+        "asset-dependencies",
+        "alembic-export",
+        "usd-gltf-export",
+        "cineware-after-effects"
+      ]
+    }
+  ]
+}

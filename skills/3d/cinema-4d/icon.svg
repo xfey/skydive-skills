@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">Cinema 4D</title>
+  <defs>
+    <radialGradient id="core" cx=".7" cy=".23" r=".8">
+      <stop stop-color="#90caff"/><stop offset=".32" stop-color="#456efe"/>
+      <stop offset=".72" stop-color="#2026c7"/><stop offset="1" stop-color="#101363"/>
+    </radialGradient>
+    <linearGradient id="shell" x1=".2" x2=".78" y2="1">
+      <stop stop-color="#ffffff"/><stop offset=".38" stop-color="#c4d1eb"/>
+      <stop offset=".66" stop-color="#8798c4"/><stop offset="1" stop-color="#f4f8ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="#101738"/>
+  <circle cx="64" cy="64" r="48" fill="url(#core)"/>
+  <path d="M96 28A48 48 0 1 0 102 35C114 56 98 84 78 94C51 108 23 91 34 64C42 43 69 19 96 28Z" fill="url(#shell)"/>
+  <path d="M34 64C43 40 76 17 96 28C71 24 40 57 40 77Q40 86 49 94C34 90 28 78 34 64Z" fill="#17247e"/>
+  <path d="M51 84C60 75 66 72 76 69Q99 61 100 38C107 66 78 95 51 84Z" fill="#a9cdff" opacity=".68"/>
+</svg>

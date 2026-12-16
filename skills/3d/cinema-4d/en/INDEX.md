@@ -1,0 +1,273 @@
+# Cinema 4D Skills Index (English)
+
+Maxon’s 3D application for procedural modeling, MoGraph animation, simulation, character rigging and Redshift rendering.
+
+## Scene & Viewport
+
+- **[Commander and Object Manager insertion keys](./commander-hierarchy/SKILL.md)**
+  - Create a generator above the selection or fit a deformer beneath it without dragging rows.
+  - `Commander` · `Object Manager` · `Generator` · `Deformer`
+- **[Layer switches, viewport isolation and framing](./layers-viewport-solo/SKILL.md)**
+  - Layer membership crosses hierarchies, while Viewport Solo can follow a selected branch.
+  - `Viewport Solo` · `Hierarchy` · `Layer Manager` · `Frame Selected`
+- **[Axis mode, modeling pivots and Axis Center](./axis-center/SKILL.md)**
+  - Choose whether to move the object origin, reposition geometry around it or temporarily change the modeling pivot.
+  - `Axis Center` · `Model` · `Axis to` · `Object to`
+- **[Snapping, quantized transforms and workplanes](./snap-workplane/SKILL.md)**
+  - Use a geometric target for contact, an interval for repeated moves or a custom construction plane for tilted surfaces.
+  - `Point Snap` · `Quantize` · `Workplane`
+- **[Instance, Render Instance and Multi-Instance](./instance-modes/SKILL.md)**
+  - Choose how much geometry and object bookkeeping repeated copies share.
+  - `Instance` · `Render Instance` · `Multi-Instance`
+
+## Modeling & Volumes
+
+- **[Loop, ring and Phong boundary selections](./selection-topology/SKILL.md)**
+  - Pick a continuous edge chain, parallel edges across faces or a region bounded by shading breaks.
+  - `Loop Selection` · `Ring Selection` · `Phong Break`
+- **[Selection tags and field thresholds](./selection-fields/SKILL.md)**
+  - Convert a continuous field into binary component membership or retain fractional weights in a vertex map.
+  - `Linear Field` · `Vertex Map` · `Selection`
+- **[Loop cuts, sliding edges and live bevels](./cuts-slide-bevel/SKILL.md)**
+  - Control supporting edges by inserting loops, redistributing existing points or generating a chamfer.
+  - `Slide` · `Bevel Deformer` · `Loop Cut` · `Bevel` · `Subdivision`
+- **[Stitch and Sew versus Bridge](./stitch-bridge/SKILL.md)**
+  - Join border rows by collapsing pairs or keeping both rows and building connecting faces.
+  - `Stitch and Sew` · `Bridge` · `Border pairs` · `Midpoint` · `Bridge strip`
+- **[Grid hole filling and Fit Circle](./hole-grid-circle/SKILL.md)**
+  - Use neighboring edge flow to patch a hole or regularize its outline before filling.
+  - `Close Polygon Hole` · `Boundary` · `Grid` · `Fit Circle`
+- **[SDS weighting and Phong edge breaks](./subdivision-phong/SKILL.md)**
+  - Subdivision changes the silhouette. Phong interpolation controls how light crosses an existing edge.
+  - `Catmull-Clark` · `SDS Weight` · `Phong Angle`
+- **[Modeling symmetry and generated copies](./symmetry-hub/SKILL.md)**
+  - Choose between editing existing counterparts and generating geometry from a source side.
+  - `Symmetry Hub` · `Planar` · `Radial` · `Weld`
+- **[Connect, Thicken and Remesh](./surface-topology/SKILL.md)**
+  - Weld coincident seams, add a shell and rebuild edge flow as separate live stages.
+  - `Connect` · `Thicken` · `Remesh`
+- **[Extrude, Lathe, Loft and Spline Mask](./spline-generators/SKILL.md)**
+  - Choose a generator by whether the surface follows a direction, an axis or a sequence of sections.
+  - `Spline Mask` · `Extrude` · `Lathe` · `Loft`
+- **[Sweep order, Spline Wrap and rail controls](./sweep-rails/SKILL.md)**
+  - Build a section along a path or bend an existing segmented mesh along spline guides.
+  - `Sweep` · `Spline Wrap` · `Spline Rail`
+- **[Deformer scope, cage alignment and order](./deformer-order/SKILL.md)**
+  - Sibling deformers process the parent’s points in Object Manager order.
+  - `Object Manager` · `Bend` · `Twist`
+- **[Displacer, surface binding and point correction](./deformer-correction/SKILL.md)**
+  - Choose a texture, target surface, collider or hand-edited point offset to drive deformation.
+  - `Displacer` · `Surface` · `Correction`
+- **[Volume Builder SDF operations and meshing](./volume-sdf/SKILL.md)**
+  - Combine shapes as signed distances before extracting one surface with Volume Mesher.
+  - `Volume Builder` · `SDF` · `Union` · `Subtract` · `Intersect`
+- **[SDF smoothing, dilation and surface extraction](./volume-filters/SKILL.md)**
+  - Filter distance values to change corners and wall thickness before polygon conversion.
+  - `Volume Builder` · `SDF` · `Voxel Size` · `SDF Smooth` · `Dilate and Erode`
+
+## MoGraph & Fields
+
+- **[Cloner spacing, grids and radial arrays](./cloner-arrays/SKILL.md)**
+  - Choose a fixed step to grow an array or a fixed span to redistribute clones.
+  - `Cloner` · `Linear` · `Grid` · `Radial`
+- **[Object distribution, normals and clone density](./cloner-object/SKILL.md)**
+  - Use the target’s topology for exact positions or sample its surface and interior independently.
+  - `Cloner` · `Vertex` · `Edge` · `Surface`
+- **[Matrix positions, Fracture and Voronoi sources](./matrix-fracture/SKILL.md)**
+  - Separate placement, control of existing parts and generation of new fragments.
+  - `Matrix` · `Fracture` · `Voronoi Fracture`
+- **[MoSpline growth and Text effector levels](./mospline-text/SKILL.md)**
+  - Animate spline intervals or assign transforms at the letter, word, line and whole-text levels.
+  - `MoText` · `MoSpline` · `Sweep` · `Text`
+- **[Tracer paths, connection modes and trail length](./tracer-modes/SKILL.md)**
+  - Tracer can accumulate positions over time or connect many current positions into a spline.
+  - `Trace Paths` · `Connect All Objects` · `Connect Elements`
+- **[MoGraph selection, painted weights and cache playback](./mograph-selection-cache/SKILL.md)**
+  - Restrict effectors per clone and bake the resulting transforms for deterministic playback.
+  - `MoGraph Selection` · `MoGraph Weightmap` · `MoGraph Cache`
+- **[Plain, Random and Delay in the effector list](./effector-stack/SKILL.md)**
+  - Apply a controlled offset, scatter the result and smooth the combined motion.
+  - `MoGraph` · `Effector` · `Plain` · `Random` · `Delay`
+- **[Step, Formula and Time by clone index](./effector-index-time/SKILL.md)**
+  - Drive the same transform by clone order, an expression or elapsed seconds.
+  - `MoGraph` · `Effector` · `Step` · `Formula` · `Time`
+- **[Shader sampling and Sound probes](./effector-shader-sound/SKILL.md)**
+  - Translate brightness or audio frequency bands into clone transforms and color.
+  - `MoGraph` · `Effector` · `Shader` · `Sound` · `Distribution`
+- **[Inheritance, separation and target alignment](./effector-follow-separate/SKILL.md)**
+  - Transfer motion, resolve crowded centers and orient clones from their final positions.
+  - `MoGraph` · `Effector` · `Inheritance` · `Push Apart` · `Target`
+- **[Linear and shaped field falloffs](./field-shapes/SKILL.md)**
+  - Choose a field by the spatial distance that should determine each sample’s strength.
+  - `Fields` · `Linear Field` · `Spherical Field` · `Torus Field`
+- **[Random, Shader, spline, object and tag fields](./field-inputs/SKILL.md)**
+  - Sample generated noise, a texture, nearby geometry or existing component data in the same Fields list.
+  - `Fields` · `Random Field` · `Spline` · `Variable Tag`
+- **[Field blending, Group Field and Color Remap](./field-blend-color/SKILL.md)**
+  - Combine scalar influence and color on separate channels, then share the result across effectors.
+  - `Fields` · `Multiply` · `Color Remap`
+- **[Decay, Delay and Freeze modifier layers](./field-memory/SKILL.md)**
+  - Control whether sampled weights fade, lag behind a change or spread to neighbors over successive frames.
+  - `Fields` · `Decay` · `Delay` · `Freeze`
+
+## Simulation & Pyro
+
+- **[Simulation Scene scale, substeps and caching](./simulation-scene/SKILL.md)**
+  - Separate the solver’s length scale, time sampling and constraint convergence before baking interacting bodies.
+  - `Simulation Scene` · `XPBD` · `Frame` · `Substeps` · `Cache Scene`
+- **[Rigid Body collision shapes and animation handoff](./rigid-body-trigger/SKILL.md)**
+  - Choose a collision proxy and specify when keyframed motion hands control to dynamics.
+  - `Rigid Body` · `Bullet` · `XPBD` · `Immediately` · `At Velocity Peak` · `On Collision`
+- **[Rigid connectors, springs and point attachments](./simulation-connectors/SKILL.md)**
+  - Constrain rigid motion at a joint, restore a rest length or join simulated points.
+  - `Hinge` · `Spring` · `Connector tag`
+- **[Cloth response, Mix Animation and Balloon pressure](./cloth-animation/SKILL.md)**
+  - Balance surface flexibility, animated targets and enclosed volume on a Cloth tag.
+  - `Cloth` · `Surface` · `Mix Animation` · `Balloon`
+- **[Dress-O-matic, seam setup and cloth tearing](./cloth-dresser-tear/SKILL.md)**
+  - Drape connected panels into a starting pose and restrict subsequent tearing with a map.
+  - `Cloth` · `Seam Polys` · `Dress-O-matic` · `Cloth Tearing`
+- **[Soft Body poles, flexibility and rest lengths](./soft-body-poles/SKILL.md)**
+  - Internal distance constraints hold a soft body’s shape while its surface bends and stretches.
+  - `Soft Body` · `Surface` · `Poles` · `Target Length`
+- **[Rope constraints, anchors and belt tags](./rope-belt/SKILL.md)**
+  - Hold spline points in place or attach them to a moving surface while the remaining spans simulate.
+  - `Rope` · `Fixed` · `Rope Belt`
+- **[Basic Emitter, Particle Groups and cache scope](./particle-groups/SKILL.md)**
+  - Control birth rate, lifetime and which particles receive each modifier in Cinema 4D 2024.4 and later.
+  - `Particles` · `Basic Emitter` · `Modifiers` · `Cache Object`
+- **[Particle Data Mapper, Collide and Kill](./particle-modifiers/SKILL.md)**
+  - Map one particle property onto another and route contacts to a new group for separate processing.
+  - `Particles` · `Data Mapper` · `Collide` · `Kill`
+- **[Particle forces, Flock and Predator Prey](./particle-flock/SKILL.md)**
+  - Combine external acceleration with neighbor steering and interactions between two groups.
+  - `Particles` · `Attractor` · `Flock` · `Predator Prey`
+- **[Pyro emission, combustion and advection](./pyro-channels/SKILL.md)**
+  - Separate the grids a source injects from the solver settings that transport them.
+  - `Pyro` · `Pyro Emitter` · `Pyro Scene` · `Pyro Output`
+- **[Pyro Output VDB sequences and Upres](./pyro-vdb/SKILL.md)**
+  - Cache a reproducible base simulation and add higher-frequency detail to a separate sequence.
+  - `Pyro` · `Pyro Output` · `Cache Paths` · `Upres`
+- **[Liquid emission and mesh reconstruction](./liquid-mesh/SKILL.md)**
+  - Choose an initial fill or a continuous stream, then reconstruct a surface independently of particle resolution in 2025.3+.
+  - `Liquid Fill` · `Liquid Mesh` · `Surface`
+
+## Animation & Rigging
+
+- **[Dope Sheet timing and F-Curve tangents](./timeline-tangents/SKILL.md)**
+  - Retime keys as a group, then shape the speed entering and leaving each key.
+  - `Dope Sheet` · `Auto Tangents` · `Break Tangents`
+- **[Track extrapolation before and after keys](./track-cycles/SKILL.md)**
+  - Choose whether a completed interval restarts, reverses or accumulates displacement.
+  - `Track Properties` · `Repeat` · `Oscillate` · `Offset Repeat`
+- **[Align to Spline, Target and Vibrate tags](./path-animation/SKILL.md)**
+  - Separate path position, aiming and secondary movement across a small hierarchy.
+  - `Align to Spline` · `Target` · `Vibrate`
+- **[Camera Calibrator and Safe Frames](./camera-calibration/SKILL.md)**
+  - Recover perspective from parallel edges in a still and compare the solution with the output gate.
+  - `Camera Calibrator` · `Grid` · `Pin` · `Safe Frames`
+- **[Camera rigs and Camera Morph blending](./camera-morph/SKILL.md)**
+  - Keep source cameras editable while a separate camera interpolates between their views.
+  - `Rig` · `Camera Morph` · `Output camera`
+- **[Constraint channels and parent switching](./constraints-parent/SKILL.md)**
+  - Follow selected transform channels or hand control between targets without reparenting the object.
+  - `Constraint` · `PSR` · `Transform` · `Aim` · `Parent`
+- **[Joint chains, Bind and normalized skin weights](./joint-bind-weights/SKILL.md)**
+  - Build a joint hierarchy, generate skinning weights and redistribute influence per point.
+  - `Weight Manager` · `Joint Tool` · `Bind` · `Auto Normalize`
+- **[IK endpoints, goals and pole vectors](./ik-pole/SKILL.md)**
+  - Locate the chain, define its target and stabilize the bending plane independently.
+  - `IK` · `End` · `Goal` · `Pole Vector`
+- **[Pose Morph channels, targets and mixing](./pose-morph/SKILL.md)**
+  - Store reusable point shapes or transforms as poses and animate their strengths independently.
+  - `Pose Morph` · `Base Pose` · `Edit` · `Animate`
+- **[Motion Clips, transitions and Pivot objects](./motion-clips/SKILL.md)**
+  - Reuse a recorded hierarchy as nonlinear clips and align their root motion at a blend.
+  - `NLA` · `Motion Source` · `Motion Clips` · `Pivot`
+- **[XPresso drivers and Range Mapper ports](./xpresso-driver/SKILL.md)**
+  - Connect an exposed control to another parameter and convert its range in the XPresso Editor.
+  - `XPresso` · `Set Driver` · `Range Mapper` · `Set Driven`
+
+## UV & Materials
+
+- **[UV seams, unwrap and constrained relaxation](./uv-seams-relax/SKILL.md)**
+  - Choose cuts on the mesh, unfold islands and relax distortion while preserving pinned boundaries.
+  - `Mark as Seam` · `UV Unwrap` · `Relax UV`
+- **[Texel density and UV packing scale](./uv-density-pack/SKILL.md)**
+  - Set pixels per surface length before choosing whether packing can rescale the islands.
+  - `Get Texel Density` · `Set Texel Density` · `UV Packing`
+- **[Material projections, UVW conversion and Pin Material](./material-projection/SKILL.md)**
+  - Choose a projector, bake its coordinates or capture a reference pose to keep textures attached.
+  - `Stick Texture` · `UVW` · `Flat` · `Cylindrical` · `Pin Material`
+- **[Redshift Standard Material layers and energy balance](./redshift-standard/SKILL.md)**
+  - Separate the base surface, transmissive volume and outer coat when building a physically based material.
+  - `Standard Material` · `Metalness` · `Transmission` · `Redshift` · `Reflection` · `Coat`
+- **[Tri Planar axes, blending and reference space](./redshift-triplanar/SKILL.md)**
+  - Project textures without UV seams and choose whether the projection follows motion and deformation.
+  - `Tri Planar` · `Redshift` · `World` · `Object` · `Reference`
+- **[Bump height, normal maps and Round Corners](./redshift-bump/SKILL.md)**
+  - Perturb shading normals from scalar height, RGB vectors or proximity to sharp edges.
+  - `Redshift` · `Bump Map` · `Normal Map` · `Round Corners`
+- **[Redshift displacement range and subdivision](./redshift-displacement/SKILL.md)**
+  - Convert a height map into signed geometry offsets with enough render-time resolution.
+  - `Redshift` · `Texture` · `Displacement` · `RS Object`
+- **[Curvature, AO and procedural mask remapping](./redshift-masks/SKILL.md)**
+  - Generate an edge or cavity mask and control its range before mixing two surface responses.
+  - `Redshift` · `Curvature` · `Maxon Noise` · `Ramp`
+- **[MoGraph color through Redshift User Data](./redshift-mograph-color/SKILL.md)**
+  - Feed each clone’s color into one shared Standard Material using its MoGraph attribute.
+  - `RSMGColor` · `Redshift` · `Fields Color` · `Color User Data` · `Standard Material`
+- **[Environment fog, light scattering and VDB channels](./redshift-fog-volume/SKILL.md)**
+  - Use global distance attenuation for haze or shade a bounded density grid with Standard Volume.
+  - `Redshift` · `Environment Fog` · `Scattering` · `Standard Volume`
+
+## Lighting & Render
+
+- **[Area light spread, gobos and light linking](./redshift-area-link/SKILL.md)**
+  - Control emitter size, beam direction and which objects receive illumination or cast shadows.
+  - `Redshift` · `Area Shape` · `Spread` · `Project`
+- **[Dome HDRI orientation and Portal Light direction](./redshift-dome-portal/SKILL.md)**
+  - Place environment highlights by rotation and sample an exterior environment through a defined opening.
+  - `Redshift` · `Dome Light` · `Heading` · `Portal Light`
+- **[Redshift exposure, focus, Bloom and LUTs](./redshift-camera/SKILL.md)**
+  - Decouple optical blur from brightness or use physical camera exposure, then apply lens and color effects.
+  - `Exposure` · `LUT` · `Redshift` · `Optical` · `Bokeh` · `Post FX`
+- **[OCIO, ACEScg and linear EXR handoff](./redshift-ocio/SKILL.md)**
+  - Separate texture interpretation, linear shading and the transform used to view the render.
+  - `OCIO` · `ACEScg` · `Redshift` · `Input` · `Render Space` · `View`
+- **[Progressive IPR, bucket thresholds and denoising](./redshift-sampling/SKILL.md)**
+  - Tune progressive feedback and final unified sampling against the same Render View region.
+  - `OIDN` · `OptiX` · `Redshift` · `Progressive` · `Bucket` · `Denoising`
+- **[Motion blur steps, shutter angle and frame position](./redshift-motion-blur/SKILL.md)**
+  - Set the exposure interval separately from the number of samples describing a curved path or deforming mesh.
+  - `Motion Blur` · `Redshift` · `Frame` · `Movie shutter` · `Transformation Steps`
+- **[Matte overrides, shadow catching and alpha](./redshift-shadow-catcher/SKILL.md)**
+  - Keep contact shadows from a receiver while controlling its camera visibility and reflection behavior.
+  - `Shadow Catcher` · `Redshift` · `Receiver` · `Matte` · `Shadow`
+- **[AOV Manager, Multi-Pass EXR and Direct Output](./redshift-aov-output/SKILL.md)**
+  - Choose Cinema 4D’s layered image pipeline or Redshift’s native per-AOV output and file options.
+  - `Redshift` · `AOV Manager` · `Multi-Pass` · `Direct Output`
+- **[Cryptomatte names, Puzzle Matte IDs and Z-depth](./redshift-cryptomatte/SKILL.md)**
+  - Choose name-based selection, explicit RGB coverage or numerical distance for compositing.
+  - `AOV` · `Redshift` · `Cryptomatte` · `Puzzle Matte` · `Depth`
+
+## Takes & Pipeline
+
+- **[Main Take inheritance and child overrides](./take-overrides/SKILL.md)**
+  - Store local parameter changes in a child while shared values continue to follow its ancestors.
+  - `Take Manager` · `Take Tree` · `Override Tree` · `Camera`
+- **[Marked Takes, render tokens and queue jobs](./take-batch/SKILL.md)**
+  - Route variants to distinct output paths and choose between immediate rendering and queued scene jobs.
+  - `Take Manager` · `Marked Takes` · `Save` · `Render Queue`
+- **[Asset Browser, missing paths and project packaging](./asset-dependencies/SKILL.md)**
+  - Find reusable assets in databases and collect the external files referenced by a scene.
+  - `Project Asset Inspector` · `Asset Browser` · `Relink Assets` · `Project folder`
+- **[Alembic baking, coordinate space and cache exchange](./alembic-export/SKILL.md)**
+  - Bake evaluated animation to .abc with an explicit frame range, unit scale and transform space.
+  - `Source` · `Frame range` · `Alembic`
+- **[USD layers, USDZ packaging and glTF animation](./usd-gltf-export/SKILL.md)**
+  - Select exchange settings for scene structure, baked textures or compact animated delivery.
+  - `glTF` · `USD` · `USDZ` · `GLB`
+- **[Cineware tags, After Effects extraction and AEC files](./cineware-after-effects/SKILL.md)**
+  - Use a linked scene for editable 3D controls or export a composition that references rendered passes.
+  - `Cineware` · `External Compositing Tag` · `Render Tags` · `Cinema 4D` · `After Effects`

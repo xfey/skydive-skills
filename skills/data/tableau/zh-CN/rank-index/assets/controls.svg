@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 344" role="img" lang="zh-CN" aria-labelledby="title" font-family="Inter, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="600" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">INDEX、并列排名与后置筛选 · INDEX() — 位置 · RANK() — 并列后跳号 · RANK_DENSE() — 连续名次</title>
+<rect x="0" y="0" width="960" height="344" rx="21" fill="#101c2c" stroke="none" stroke-width="1.5"/>
+<rect x="27" y="23" width="6" height="31" rx="3" fill="#ffbc66" stroke="none" stroke-width="1.5"/>
+<text x="50" y="48" font-size="26" fill="#f0f7ff" text-anchor="start" data-width="746">INDEX、并列排名与后置筛选</text>
+<text x="930" y="48" font-size="23" fill="#64beff" text-anchor="end" data-width="118">Tableau</text>
+<path d="M28 75L932 75" fill="none" stroke="#41617c" stroke-width="1.5"/>
+<rect x="28" y="95" width="290.667" height="225" rx="13" fill="#192d43" stroke="#41617c" stroke-width="1.5"/>
+<text x="173.333" y="130" font-size="22" fill="#f0f7ff" text-anchor="middle" data-width="267.667">INDEX()</text>
+<text x="173.333" y="299" font-size="19" fill="#b7cfe4" text-anchor="middle" data-width="270.667">位置</text>
+<g transform="translate(63.3333 145) scale(1)">
+<rect x="13.5" y="18" width="44.5" height="34" rx="8" fill="#2e4861" stroke="none" stroke-width="1.5"/>
+<text x="35.75" y="41.46" font-size="19" fill="#f0f7ff" text-anchor="middle" data-width="34.5">9</text>
+<rect x="63" y="18" width="44.5" height="34" rx="8" fill="#2e4861" stroke="none" stroke-width="1.5"/>
+<text x="85.25" y="41.46" font-size="19" fill="#f0f7ff" text-anchor="middle" data-width="34.5">7</text>
+<rect x="112.5" y="18" width="44.5" height="34" rx="8" fill="#2e4861" stroke="none" stroke-width="1.5"/>
+<text x="134.75" y="41.46" font-size="19" fill="#f0f7ff" text-anchor="middle" data-width="34.5">7</text>
+<rect x="162" y="18" width="44.5" height="34" rx="8" fill="#2e4861" stroke="none" stroke-width="1.5"/>
+<text x="184.25" y="41.46" font-size="19" fill="#f0f7ff" text-anchor="middle" data-width="34.5">3</text>
+<rect x="13.5" y="73" width="44.5" height="34" rx="8" fill="#234f73" stroke="none" stroke-width="1.5"/>
+<text x="35.75" y="96.46" font-size="19" fill="#f0f7ff" text-anchor="middle" data-width="34.5">1</text>
+<rect x="63" y="73" width="44.5" height="34" rx="8" fill="#1e5c54" stroke="none" stroke-width="1.5"/>
+<text x="85.25" y="96.46" font-size="19" fill="#f0f7ff" text-anchor="middle" data-width="34.5">2</text>
+<rect x="112.5" y="73" width="44.5" height="34" rx="8" fill="#1e5c54" stroke="none" stroke-width="1.5"/>
+<text x="134.75" y="96.46" font-size="19" fill="#f0f7ff" text-anchor="middle" data-width="34.5">3</text>
+<rect x="162" y="73" width="44.5" height="34" rx="8" fill="#234f73" stroke="none" stroke-width="1.5"/>
+<text x="184.25" y="96.46" font-size="19" fill="#f0f7ff" text-anchor="middle" data-width="34.5">4</text>
+</g>
+<rect x="334.667" y="95" width="290.667" height="225" rx="13" fill="#192d43" stroke="#41617c" stroke-width="1.5"/>
+<text x="480" y="130" font-size="22" fill="#f0f7ff" text-anchor="middle" data-width="267.667">RANK()</text>
+<text x="480" y="299" font-size="19" fill="#b7cfe4" text-anchor="middle" data-width="270.667">并列后跳号</text>
+<g transform="translate(370 145) scale(1)">
+<rect x="13.5" y="18" width="44.5" height="34" rx="8" fill="#2e4861" stroke="none" stroke-width="1.5"/>
+<text x="35.75" y="41.46" font-size="19" fill="#f0f7ff" text-anchor="middle" data-width="34.5">9</text>
+<rect x="63" y="18" width="44.5" height="34" rx="8" fill="#2e4861" stroke="none" stroke-width="1.5"/>
+<text x="85.25" y="41.46" font-size="19" fill="#f0f7ff" text-anchor="middle" data-width="34.5">7</text>
+<rect x="112.5" y="18" width="44.5" height="34" rx="8" fill="#2e4861" stroke="none" stroke-width="1.5"/>
+<text x="134.75" y="41.46" font-size="19" fill="#f0f7ff" text-anchor="middle" data-width="34.5">7</text>
+<rect x="162" y="18" width="44.5" height="34" rx="8" fill="#2e4861" stroke="none" stroke-width="1.5"/>
+<text x="184.25" y="41.46" font-size="19" fill="#f0f7ff" text-anchor="middle" data-width="34.5">3</text>
+<rect x="13.5" y="73" width="44.5" height="34" rx="8" fill="#234f73" stroke="none" stroke-width="1.5"/>
+<text x="35.75" y="96.46" font-size="19" fill="#f0f7ff" text-anchor="middle" data-width="34.5">1</text>
+<rect x="63" y="73" width="44.5" height="34" rx="8" fill="#1e5c54" stroke="none" stroke-width="1.5"/>
+<text x="85.25" y="96.46" font-size="19" fill="#f0f7ff" text-anchor="middle" data-width="34.5">2</text>
+<rect x="112.5" y="73" width="44.5" height="34" rx="8" fill="#1e5c54" stroke="none" stroke-width="1.5"/>
+<text x="134.75" y="96.46" font-size="19" fill="#f0f7ff" text-anchor="middle" data-width="34.5">2</text>
+<rect x="162" y="73" width="44.5" height="34" rx="8" fill="#234f73" stroke="none" stroke-width="1.5"/>
+<text x="184.25" y="96.46" font-size="19" fill="#f0f7ff" text-anchor="middle" data-width="34.5">4</text>
+</g>
+<rect x="641.333" y="95" width="290.667" height="225" rx="13" fill="#192d43" stroke="#41617c" stroke-width="1.5"/>
+<text x="786.667" y="130" font-size="22" fill="#f0f7ff" text-anchor="middle" data-width="267.667">RANK_DENSE()</text>
+<text x="786.667" y="299" font-size="19" fill="#b7cfe4" text-anchor="middle" data-width="270.667">连续名次</text>
+<g transform="translate(676.667 145) scale(1)">
+<rect x="13.5" y="18" width="44.5" height="34" rx="8" fill="#2e4861" stroke="none" stroke-width="1.5"/>
+<text x="35.75" y="41.46" font-size="19" fill="#f0f7ff" text-anchor="middle" data-width="34.5">9</text>
+<rect x="63" y="18" width="44.5" height="34" rx="8" fill="#2e4861" stroke="none" stroke-width="1.5"/>
+<text x="85.25" y="41.46" font-size="19" fill="#f0f7ff" text-anchor="middle" data-width="34.5">7</text>
+<rect x="112.5" y="18" width="44.5" height="34" rx="8" fill="#2e4861" stroke="none" stroke-width="1.5"/>
+<text x="134.75" y="41.46" font-size="19" fill="#f0f7ff" text-anchor="middle" data-width="34.5">7</text>
+<rect x="162" y="18" width="44.5" height="34" rx="8" fill="#2e4861" stroke="none" stroke-width="1.5"/>
+<text x="184.25" y="41.46" font-size="19" fill="#f0f7ff" text-anchor="middle" data-width="34.5">3</text>
+<rect x="13.5" y="73" width="44.5" height="34" rx="8" fill="#234f73" stroke="none" stroke-width="1.5"/>
+<text x="35.75" y="96.46" font-size="19" fill="#f0f7ff" text-anchor="middle" data-width="34.5">1</text>
+<rect x="63" y="73" width="44.5" height="34" rx="8" fill="#1e5c54" stroke="none" stroke-width="1.5"/>
+<text x="85.25" y="96.46" font-size="19" fill="#f0f7ff" text-anchor="middle" data-width="34.5">2</text>
+<rect x="112.5" y="73" width="44.5" height="34" rx="8" fill="#1e5c54" stroke="none" stroke-width="1.5"/>
+<text x="134.75" y="96.46" font-size="19" fill="#f0f7ff" text-anchor="middle" data-width="34.5">2</text>
+<rect x="162" y="73" width="44.5" height="34" rx="8" fill="#234f73" stroke="none" stroke-width="1.5"/>
+<text x="184.25" y="96.46" font-size="19" fill="#f0f7ff" text-anchor="middle" data-width="34.5">3</text>
+</g>
+</svg>

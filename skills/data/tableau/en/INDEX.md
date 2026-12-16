@@ -1,0 +1,246 @@
+# Tableau Desktop Skills Index (English)
+
+Model data, build visual analyses and publish interactive dashboards with Tableau Desktop.
+
+## Data Modeling
+
+- **[Data Interpreter and metadata inspection](./interpreter-metadata/SKILL.md)**
+  - Isolate file tables, adjust detected ranges and correct inferred types before building a view.
+  - `Data Interpreter` · `Subtables` · `Data types`
+- **[Logical relationships and performance options](./relationships/SKILL.md)**
+  - Relate tables at independent grains and tune matching assumptions on each end of the relationship.
+  - `Relationships` · `Cardinality` · `Referential Integrity`
+- **[Multiple base tables and shared dimensions](./multi-fact-model/SKILL.md)**
+  - Connect independent fact tables through a shared table and align measures on its dimensions.
+  - `Multi-fact` · `Base tables` · `Stitching`
+- **[Physical joins and row multiplication](./physical-joins/SKILL.md)**
+  - Choose which unmatched keys survive and predict row counts before aggregating joined fields.
+  - `Join clauses` · `Inner` · `Left` · `Right` · `Full outer`
+- **[Manual and wildcard unions](./wildcard-union/SKILL.md)**
+  - Append rows across matching files or sheets and reconcile columns with different headers.
+  - `Union` · `Wildcard` · `Table Name`
+- **[Pivot columns to rows and split strings](./pivot-split/SKILL.md)**
+  - Reshape repeated columns into name/value pairs or separate delimited values into new fields.
+  - `Pivot` · `Split` · `Custom Split`
+- **[Data blending and active linking fields](./data-blending/SKILL.md)**
+  - Combine separate aggregate results on a worksheet and diagnose missing or ambiguous secondary values.
+  - `Primary` · `Secondary` · `Blend relationships`
+- **[Live queries, extract filters and aggregation](./extract-storage/SKILL.md)**
+  - Control which rows and which level of detail a local Hyper extract retains.
+  - `Live` · `Extract` · `Hyper` · `Aggregation`
+- **[Incremental refresh and the historical window](./incremental-refresh/SKILL.md)**
+  - Set a high-water mark, replace equal keys or reload a recent period of a Hyper extract.
+  - `Hyper` · `Incremental refresh` · `Subrange`
+- **[Data source filters across related tables](./source-filter-scope/SKILL.md)**
+  - Choose a per-table or pervasive restriction before worksheet filters run.
+  - `Data source filter` · `Scope` · `Logical table`
+- **[Replace a data source and repair field references](./replace-source/SKILL.md)**
+  - Redirect worksheets to a replacement connection and map renamed fields without rebuilding the view.
+  - `Replace Data Source` · `Replace References` · `Invalid fields`
+- **[Data pane roles, aliases and default properties](./field-properties/SKILL.md)**
+  - Separate a field’s name, member labels, display role and default behavior in new views.
+  - `Aliases` · `Default Properties` · `Image Role` · `Folders`
+
+## Charts & Visuals
+
+- **[Dimensions, measures and blue or green pills](./field-roles/SKILL.md)**
+  - Choose grouping or aggregation independently from the header or axis a field draws.
+  - `Discrete` · `Continuous` · `Drop Field` · `Aggregation`
+- **[Marks card channels and level of detail](./marks-encoding/SKILL.md)**
+  - Control mark count, appearance and drawing order with the channels available for each mark type.
+  - `Marks` · `Detail` · `Path` · `Angle` · `Shape`
+- **[Measure Names, Measure Values and shared axes](./measure-values/SKILL.md)**
+  - Build a multi-measure crosstab or draw several measures on a single continuous scale.
+  - `Measure Names` · `Measure Values` · `Combined axis`
+- **[Stacked, side-by-side and overlaid bars](./bar-layouts/SKILL.md)**
+  - Move the grouping dimension between Color and a shelf to change the comparison baseline.
+  - `Stack Marks` · `Bar` · `Color`
+- **[Dual axes, independent Marks cards and synchronization](./dual-axis/SKILL.md)**
+  - Overlay bars and lines, control their drawing order and align scales when units agree.
+  - `Dual Axis` · `Synchronize Axis` · `Combo chart`
+- **[Highlight tables, heat maps and treemaps](./highlight-heatmap/SKILL.md)**
+  - Use fixed cells, scaled squares or packed rectangles to separate color from magnitude.
+  - `Square` · `Heat map` · `Treemap`
+- **[Show Me, scatter plots and mark granularity](./show-me-scatter/SKILL.md)**
+  - Use selection requirements to build a scatter plot and switch between aggregate, member and row marks.
+  - `Show Me` · `Scatter plot` · `Aggregate Measures`
+- **[Numeric bins and histogram counts](./bins-histogram/SKILL.md)**
+  - Choose an interval width and count records or distinct keys inside each bin.
+  - `Bins` · `Histogram` · `Count`
+- **[Box plots, whisker rules and underlying marks](./box-plot/SKILL.md)**
+  - Set the observation grain, compare quartiles and choose between Tukey whiskers and full extent.
+  - `Box plot` · `IQR` · `Outliers`
+- **[Bullet bars, target lines and distribution bands](./bullet-graph/SKILL.md)**
+  - Assign actual and target measures to separate layers and adjust target-relative bands per cell.
+  - `Bullet graph` · `Reference line` · `Distribution`
+- **[Gantt start dates and duration units](./gantt-duration/SKILL.md)**
+  - Anchor interval bars on continuous dates and size them with day or fractional-day calculations.
+  - `Gantt Bar` · `DATEDIFF` · `Size`
+- **[Donut charts with a dual-axis center](./donut-chart/SKILL.md)**
+  - Overlay a smaller solid mark on a segmented pie while keeping the center label at total grain.
+  - `Pie` · `Dual Axis` · `Circle`
+- **[Waterfall bars from a running total](./waterfall/SKILL.md)**
+  - Anchor each step at its cumulative endpoint and extend a Gantt bar back to the previous level.
+  - `Gantt Bar` · `Running Total` · `Waterfall`
+- **[Small multiples with a wrapping trellis](./trellis/SKILL.md)**
+  - Wrap a sorted member list into a fixed number of columns and compare panels with common axes.
+  - `Trellis` · `INDEX` · `Specific Dimensions`
+
+## Filters, Sets & Dates
+
+- **[Order of operations and context filters](./filter-order/SKILL.md)**
+  - Choose which filters change a ranking population, an LOD denominator or only the displayed marks.
+  - `Order of operations` · `Context` · `FIXED` · `Top N` · `Table calculation`
+- **[Worksheet scope and cascading filter cards](./filter-scope/SKILL.md)**
+  - Share a selection across sheets and constrain a dependent card’s available values.
+  - `Apply to Worksheets` · `Only Relevant Values` · `Filter card`
+- **[Wildcard, condition and parameterized Top N filters](./top-condition/SKILL.md)**
+  - Match text, test aggregates and vary the number of ranked dimension members with a parameter.
+  - `Top N` · `Wildcard` · `Condition` · `Context`
+- **[Date parts, truncated dates and missing periods](./date-levels/SKILL.md)**
+  - Pool periods across years or keep a chronological series and expose gaps along its axis.
+  - `Date part` · `Date value` · `DATEPART` · `DATETRUNC`
+- **[Relative date windows and latest-date presets](./date-filters/SKILL.md)**
+  - Distinguish a rolling calendar period from a fixed interval and a workbook’s latest available date.
+  - `Relative Date` · `Range of Dates` · `Latest date`
+- **[Member groups and drillable hierarchies](./groups-hierarchies/SKILL.md)**
+  - Recode selected dimension members or expose successive levels of an ordered field hierarchy.
+  - `Groups` · `Hierarchy` · `Drill down`
+- **[Fixed selections, computed sets and set controls](./set-membership/SKILL.md)**
+  - Capture selected members, recalculate membership from conditions or expose an editable set control.
+  - `Set` · `In/Out` · `Show Set` · `Top N`
+- **[Combined sets and directional differences](./combined-sets/SKILL.md)**
+  - Combine two sets from one dimension and distinguish shared members from either directional remainder.
+  - `Combined set` · `Intersection` · `Union` · `Difference`
+- **[Nested, field and manual sorting](./sort-scope/SKILL.md)**
+  - Rank members separately in each pane, enforce one global order or arrange headers by hand.
+  - `Nested sort` · `Field sort` · `Manual sort`
+- **[Fixed, independent and parameter-driven axes](./axis-ranges/SKILL.md)**
+  - Control scale, tick intervals and interactive limits without removing records from calculations.
+  - `Edit Axis` · `Tick Marks` · `Dynamic Axis Range`
+- **[Color scale bounds and selective mark labels](./color-labels/SKILL.md)**
+  - Anchor a diverging palette and label only endpoints, extrema or selected marks.
+  - `Edit Colors` · `Palette` · `Mark labels`
+- **[Custom number sections, zeros and null display](./number-formats/SKILL.md)**
+  - Format positive, negative and zero values separately and choose how nulls break a line.
+  - `Custom format` · `Special Values` · `Number Format`
+
+## Calculations & LOD
+
+- **[Row formulas, aggregate ratios and ATTR](./calculation-grain/SKILL.md)**
+  - Control when division and null handling occur and detect multiple dimension values within a mark.
+  - `Calculated field` · `ATTR` · `IFNULL` · `ZN`
+- **[FIXED, INCLUDE and EXCLUDE granularity](./lod-grain/SKILL.md)**
+  - Declare an independent grain or add and remove dimensions relative to the current view.
+  - `LOD` · `Level of detail` · `FIXED` · `INCLUDE` · `EXCLUDE`
+- **[Stable denominators and repeated LOD values](./lod-denominator/SKILL.md)**
+  - Compare each mark with a fixed population and avoid double-counting a coarser result.
+  - `Percent of Total` · `FIXED` · `Context` · `Replication`
+- **[Quick table calculations and secondary comparisons](./quick-table-calcs/SKILL.md)**
+  - Transform a measure in place and compare cumulative values with a second table calculation.
+  - `Running Total` · `Percent of Total` · `Difference`
+- **[Compute Using, addressing and partition boundaries](./compute-using/SKILL.md)**
+  - Trace the sequence of marks and choose where a table calculation resets.
+  - `Specific Dimensions` · `At the Level` · `Restarting Every`
+- **[INDEX, ranking ties and late filters](./rank-index/SKILL.md)**
+  - Distinguish mark position from value rank and retain the full population for late comparisons.
+  - `INDEX` · `RANK` · `RANK_DENSE` · `Table calculation filter`
+- **[LOOKUP offsets and moving windows](./window-offsets/SKILL.md)**
+  - Locate a neighbor, sum a bounded frame or average the last three marks in partition order.
+  - `LOOKUP` · `WINDOW_SUM` · `WINDOW_AVG` · `Moving Average`
+- **[Grand totals, subtotals and two-pass aggregation](./totals/SKILL.md)**
+  - Choose total direction and distinguish recalculation on underlying rows from aggregation of visible cells.
+  - `Totals` · `Subtotals` · `Total Using`
+- **[Parameter domains and dynamic opening values](./dynamic-parameters/SKILL.md)**
+  - Configure a typed scalar, a refreshed list or range and a view-independent opening default.
+  - `Create Parameter` · `Current value` · `Dynamic parameter`
+- **[Measure switching and dynamic axis titles](./metric-switch/SKILL.md)**
+  - Map parameter keys to aggregate formulas and keep the axis title aligned with the selected measure.
+  - `Parameter` · `CASE` · `Axis title`
+
+## Analytics & Maps
+
+- **[Reference lines, parameter bands and distributions](./reference-bands/SKILL.md)**
+  - Scope benchmarks to the table, pane or cell and bind thresholds to parameter controls.
+  - `Analytics` · `Constant Line` · `Average Line` · `Reference Band` · `Distribution Band`
+- **[Trend models, confidence bands and fit statistics](./trend-lines/SKILL.md)**
+  - Choose a model family, split fits by color and read model diagnostics for the included marks.
+  - `Trend Lines` · `R²` · `p-value` · `Polynomial`
+- **[Exponential smoothing and forecast intervals](./forecast/SKILL.md)**
+  - Set the time grain, exclude incomplete periods and compare smoothing models and uncertainty.
+  - `Forecast` · `Seasonality` · `Prediction interval`
+- **[K-means clusters and saved group membership](./clusters/SKILL.md)**
+  - Choose clustering variables and cluster count, inspect centers and save assignments for reuse.
+  - `Cluster` · `k-means` · `Refit`
+- **[Geographic roles, ambiguous locations and territories](./geocoding-territories/SKILL.md)**
+  - Resolve place names with geographic context and group recognized areas into reusable boundaries.
+  - `Geographic Role` · `Edit Locations` · `Territories`
+- **[Background map styles, Mapbox and WMS](./background-maps/SKILL.md)**
+  - Switch basemaps and manage the service layers drawn behind analytical marks.
+  - `Map Layers` · `Mapbox` · `WMS`
+- **[Map marks layers and dual-axis overlays](./map-layers/SKILL.md)**
+  - Overlay polygons and symbols, control selection by layer and compare the two-axis alternative.
+  - `Marks layers` · `Layer Control` · `Dual-axis map`
+- **[Points, connecting lines, buffers and distances](./spatial-functions/SKILL.md)**
+  - Build spatial fields from coordinates and distinguish numeric distance from buffer geometry.
+  - `MAKEPOINT` · `MAKELINE` · `BUFFER` · `DISTANCE`
+- **[Spatial joins with Intersects](./spatial-joins/SKILL.md)**
+  - Match coordinates to polygons in the physical layer and account for unmatched or multiply matched points.
+  - `Intersects` · `Spatial join` · `MAKEPOINT`
+
+## Dashboards & Actions
+
+- **[Tiled layout containers, fixed sizes and padding](./layout-containers/SKILL.md)**
+  - Nest horizontal and vertical containers, distribute sibling views and separate inner and outer spacing.
+  - `Horizontal` · `Vertical` · `Item Hierarchy` · `Padding`
+- **[Floating placement, object order and pixel nudges](./floating-layout/SKILL.md)**
+  - Position overlays precisely and control the relationship between dashboard size and object bounds.
+  - `Floating` · `Tiled` · `Layout` · `Grid`
+- **[Device Designer and layout inheritance](./device-layouts/SKILL.md)**
+  - Prepare device-specific layouts and predict which one a browser frame displays.
+  - `Device Preview` · `Default` · `Desktop` · `Tablet` · `Phone`
+- **[Show/Hide buttons and navigation objects](./dashboard-buttons/SKILL.md)**
+  - Toggle a whole container or navigate without selecting a data mark.
+  - `Show/Hide` · `Navigation` · `Container`
+- **[Dynamic Zone Visibility and sheet swapping](./zone-visibility/SKILL.md)**
+  - Switch entire sheets or containers with complementary Boolean fields and a single parameter.
+  - `Control visibility using value` · `Boolean` · `Sheet swap`
+- **[Viz in Tooltip size and filter fields](./viz-tooltip/SKILL.md)**
+  - Embed a target worksheet in a tooltip and control the dimensions passed by each hovered mark.
+  - `Viz in Tooltip` · `Insert Sheets` · `All Fields`
+- **[Dashboard filter and highlight actions](./filter-highlight-actions/SKILL.md)**
+  - Map selected source keys to targets, choose a trigger and determine what remains on clearing.
+  - `Filter action` · `Highlight action` · `Selected Fields`
+- **[Parameter actions and multi-mark aggregation](./parameter-action/SKILL.md)**
+  - Write one value from a selection into a parameter and define the result when marks are cleared.
+  - `Change Parameter` · `Source Field` · `Aggregation`
+- **[Set actions and asymmetric drill-down](./set-actions/SKILL.md)**
+  - Expand selected parents only and control how repeated selections or clearing change membership.
+  - `Change Set Values` · `Drill-down` · `Selection`
+- **[Go to Sheet and field-driven URL actions](./navigation-actions/SKILL.md)**
+  - Route a mark to a workbook destination or substitute its field values into a URL.
+  - `Go to Sheet` · `Go to URL` · `Web Page`
+- **[Pages shelf playback and mark history](./pages-history/SKILL.md)**
+  - Step through discrete states and retain previous marks or connecting trails during playback.
+  - `Pages` · `Show History` · `Trails`
+- **[Story point state and presentation controls](./story-points/SKILL.md)**
+  - Save alternate view states as story points and present them with the navigator.
+  - `Story` · `Update` · `Presentation Mode`
+
+## Publish & Performance
+
+- **[Performance Recording and event diagnosis](./performance-recording/SKILL.md)**
+  - Isolate a slow operation and distinguish database work from layout and rendering time.
+  - `Performance Summary` · `Timeline` · `Query` · `Optimizer`
+- **[Workbook links and portable TWBX packages](./packaged-workbook/SKILL.md)**
+  - Bundle local files and extracts and redirect published connections to local copies for offline use.
+  - `TWB` · `TWBX` · `Local copy` · `Hyper`
+- **[Crosstab export, view data and source CSV](./export-data/SKILL.md)**
+  - Choose between a formatted matrix, the data supporting a view and all rows in a data source.
+  - `Crosstab` · `CSV` · `View Data` · `Excel`
+- **[Image, PDF and PowerPoint export controls](./export-views/SKILL.md)**
+  - Select visual elements, page scaling and slide dimensions for static view exports.
+  - `Export Image` · `Page Setup` · `Print to PDF` · `PowerPoint`
+- **[Publish workbooks to Tableau Server or Cloud](./publish-workbook/SKILL.md)**
+  - Choose project, sheet visibility, connection ownership and refresh behavior during publication.
+  - `Publish Workbook` · `Authentication` · `Refresh` · `Permissions`

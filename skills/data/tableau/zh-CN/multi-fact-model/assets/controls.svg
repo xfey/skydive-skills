@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 344" role="img" lang="zh-CN" aria-labelledby="title" font-family="Inter, Arial, PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="600" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">多个基表与共享维度 · 基表 — 各自保留粒度 · 共享表 — 两条传入关系 · 视图 — 每个键一行</title>
+<rect x="0" y="0" width="960" height="344" rx="21" fill="#101c2c" stroke="none" stroke-width="1.5"/>
+<rect x="27" y="23" width="6" height="31" rx="3" fill="#ffbc66" stroke="none" stroke-width="1.5"/>
+<text x="50" y="48" font-size="26" fill="#f0f7ff" text-anchor="start" data-width="746">多个基表与共享维度</text>
+<text x="930" y="48" font-size="23" fill="#64beff" text-anchor="end" data-width="118">Tableau</text>
+<path d="M28 75L932 75" fill="none" stroke="#41617c" stroke-width="1.5"/>
+<rect x="28" y="95" width="290.667" height="225" rx="13" fill="#192d43" stroke="#41617c" stroke-width="1.5"/>
+<text x="173.333" y="130" font-size="22" fill="#f0f7ff" text-anchor="middle" data-width="267.667">基表</text>
+<text x="173.333" y="299" font-size="19" fill="#b7cfe4" text-anchor="middle" data-width="270.667">各自保留粒度</text>
+<g transform="translate(63.3333 145) scale(1)">
+<rect x="20" y="17" width="64" height="32" rx="8" fill="#234f73" stroke="none" stroke-width="1.5"/>
+<text x="52" y="39.12" font-size="18" fill="#f0f7ff" text-anchor="middle" data-width="54">F1</text>
+<rect x="97" y="15" width="29.3333" height="16" rx="3" fill="#64beff" stroke="none" stroke-width="1.5"/>
+<rect x="130.333" y="15" width="29.3333" height="16" rx="3" fill="#64beff" stroke="none" stroke-width="1.5"/>
+<rect x="163.667" y="15" width="29.3333" height="16" rx="3" fill="#64beff" stroke="none" stroke-width="1.5"/>
+<rect x="97" y="35" width="29.3333" height="16" rx="3" fill="#64beff" stroke="none" stroke-width="1.5"/>
+<rect x="130.333" y="35" width="29.3333" height="16" rx="3" fill="#64beff" stroke="none" stroke-width="1.5"/>
+<rect x="163.667" y="35" width="29.3333" height="16" rx="3" fill="#64beff" stroke="none" stroke-width="1.5"/>
+<rect x="20" y="76" width="64" height="32" rx="8" fill="#234f73" stroke="none" stroke-width="1.5"/>
+<text x="52" y="98.12" font-size="18" fill="#f0f7ff" text-anchor="middle" data-width="54">F2</text>
+<rect x="97" y="74" width="29.3333" height="16" rx="3" fill="#50ddad" stroke="none" stroke-width="1.5"/>
+<rect x="130.333" y="74" width="29.3333" height="16" rx="3" fill="#50ddad" stroke="none" stroke-width="1.5"/>
+<rect x="163.667" y="74" width="29.3333" height="16" rx="3" fill="#50ddad" stroke="none" stroke-width="1.5"/>
+<rect x="97" y="94" width="29.3333" height="16" rx="3" fill="#50ddad" stroke="none" stroke-width="1.5"/>
+<rect x="130.333" y="94" width="29.3333" height="16" rx="3" fill="#50ddad" stroke="none" stroke-width="1.5"/>
+<rect x="163.667" y="94" width="29.3333" height="16" rx="3" fill="#50ddad" stroke="none" stroke-width="1.5"/>
+</g>
+<rect x="334.667" y="95" width="290.667" height="225" rx="13" fill="#192d43" stroke="#41617c" stroke-width="1.5"/>
+<text x="480" y="130" font-size="22" fill="#f0f7ff" text-anchor="middle" data-width="267.667">共享表</text>
+<text x="480" y="299" font-size="19" fill="#b7cfe4" text-anchor="middle" data-width="270.667">两条传入关系</text>
+<g transform="translate(370 145) scale(1)">
+<rect x="20" y="17" width="64" height="32" rx="8" fill="#234f73" stroke="none" stroke-width="1.5"/>
+<text x="52" y="39.12" font-size="18" fill="#f0f7ff" text-anchor="middle" data-width="54">F1</text>
+<path d="M88 33L150 52" fill="none" stroke="#ffbc66" stroke-width="3"/>
+<path d="M150 52L140.397 54.7889" fill="none" stroke="#ffbc66" stroke-width="3"/>
+<path d="M150 52L143.608 44.3094" fill="none" stroke="#ffbc66" stroke-width="3"/>
+<rect x="20" y="76" width="64" height="32" rx="8" fill="#234f73" stroke="none" stroke-width="1.5"/>
+<text x="52" y="98.12" font-size="18" fill="#f0f7ff" text-anchor="middle" data-width="54">F2</text>
+<path d="M88 92L150 72" fill="none" stroke="#ffbc66" stroke-width="3"/>
+<path d="M150 72L143.722 79.7836" fill="none" stroke="#ffbc66" stroke-width="3"/>
+<path d="M150 72L140.357 69.3524" fill="none" stroke="#ffbc66" stroke-width="3"/>
+<rect x="156" y="46" width="44" height="32" rx="8" fill="#1e5c54" stroke="none" stroke-width="1.5"/>
+<text x="178" y="68.12" font-size="18" fill="#f0f7ff" text-anchor="middle" data-width="34">K</text>
+</g>
+<rect x="641.333" y="95" width="290.667" height="225" rx="13" fill="#192d43" stroke="#41617c" stroke-width="1.5"/>
+<text x="786.667" y="130" font-size="22" fill="#f0f7ff" text-anchor="middle" data-width="267.667">视图</text>
+<text x="786.667" y="299" font-size="19" fill="#b7cfe4" text-anchor="middle" data-width="270.667">每个键一行</text>
+<g transform="translate(676.667 145) scale(1)">
+<rect x="13.5" y="5" width="61" height="34" rx="8" fill="#1e5c54" stroke="none" stroke-width="1.5"/>
+<text x="44" y="28.46" font-size="19" fill="#f0f7ff" text-anchor="middle" data-width="51">K</text>
+<rect x="79.5" y="5" width="61" height="34" rx="8" fill="#234f73" stroke="none" stroke-width="1.5"/>
+<text x="110" y="28.46" font-size="19" fill="#f0f7ff" text-anchor="middle" data-width="51">F1</text>
+<rect x="145.5" y="5" width="61" height="34" rx="8" fill="#234f73" stroke="none" stroke-width="1.5"/>
+<text x="176" y="28.46" font-size="19" fill="#f0f7ff" text-anchor="middle" data-width="51">F2</text>
+<rect x="13.5" y="45" width="61" height="34" rx="8" fill="#1e5c54" stroke="none" stroke-width="1.5"/>
+<text x="44" y="68.46" font-size="19" fill="#f0f7ff" text-anchor="middle" data-width="51">A</text>
+<rect x="79.5" y="45" width="61" height="34" rx="8" fill="#234f73" stroke="none" stroke-width="1.5"/>
+<text x="110" y="68.46" font-size="19" fill="#f0f7ff" text-anchor="middle" data-width="51">3</text>
+<rect x="145.5" y="45" width="61" height="34" rx="8" fill="#234f73" stroke="none" stroke-width="1.5"/>
+<text x="176" y="68.46" font-size="19" fill="#f0f7ff" text-anchor="middle" data-width="51">8</text>
+<rect x="13.5" y="85" width="61" height="34" rx="8" fill="#1e5c54" stroke="none" stroke-width="1.5"/>
+<text x="44" y="108.46" font-size="19" fill="#f0f7ff" text-anchor="middle" data-width="51">B</text>
+<rect x="79.5" y="85" width="61" height="34" rx="8" fill="#234f73" stroke="none" stroke-width="1.5"/>
+<text x="110" y="108.46" font-size="19" fill="#f0f7ff" text-anchor="middle" data-width="51">5</text>
+<rect x="145.5" y="85" width="61" height="34" rx="8" fill="#234f73" stroke="none" stroke-width="1.5"/>
+<text x="176" y="108.46" font-size="19" fill="#f0f7ff" text-anchor="middle" data-width="51">4</text>
+</g>
+</svg>
