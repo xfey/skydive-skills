@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="350" viewBox="0 0 960 350" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">SDR 与 HDR 色彩格式及范围</title>
+<desc id="desc">分别使用 NV12 和 P010 的有限范围 SDR 与 HDR 组合</desc>
+<rect x="0" y="0" width="960" height="350" rx="18" fill="#101b2b" stroke="none" stroke-width="2"/>
+<rect x="32" y="24" width="6" height="32" rx="3" fill="#56e4c1" stroke="none" stroke-width="2"/>
+<text x="54" y="50" font-size="27" font-weight="600" text-anchor="start" fill="#eff6ff" data-max="872">SDR 与 HDR 色彩格式及范围</text>
+<path d="M32 74L928 74" stroke="#3b536f" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="32" y="103" width="896" height="94" rx="9" fill="#1b2d43" stroke="none" stroke-width="2"/>
+<text x="146.25" y="157" font-size="20" font-weight="600" text-anchor="middle" fill="#56e4c1" data-max="172.5">SDR</text>
+<text x="368.75" y="157" font-size="20" font-weight="600" text-anchor="middle" fill="#eff6ff" data-max="172.5">NV12 · 8 bit</text>
+<path d="M243 150L271 150" stroke="#3b536f" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M261 143L271 150L261 157" stroke="#3b536f" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="591.25" y="157" font-size="20" font-weight="600" text-anchor="middle" fill="#b9cde2" data-max="172.5">Rec. 709</text>
+<path d="M466 150L494 150" stroke="#3b536f" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M484 143L494 150L484 157" stroke="#3b536f" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="813.75" y="157" font-size="20" font-weight="600" text-anchor="middle" fill="#ffb679" data-max="172.5">16 – 235</text>
+<path d="M688 150L716 150" stroke="#3b536f" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M706 143L716 150L706 157" stroke="#3b536f" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="32" y="218" width="896" height="94" rx="9" fill="#1b2d43" stroke="none" stroke-width="2"/>
+<text x="146.25" y="272" font-size="20" font-weight="600" text-anchor="middle" fill="#74baff" data-max="172.5">HDR</text>
+<text x="368.75" y="272" font-size="20" font-weight="600" text-anchor="middle" fill="#eff6ff" data-max="172.5">P010 · 10 bit</text>
+<path d="M243 265L271 265" stroke="#3b536f" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M261 258L271 265L261 272" stroke="#3b536f" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="591.25" y="272" font-size="20" font-weight="600" text-anchor="middle" fill="#b9cde2" data-max="172.5">Rec. 2100 (PQ)</text>
+<path d="M466 265L494 265" stroke="#3b536f" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M484 258L494 265L484 272" stroke="#3b536f" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="813.75" y="272" font-size="20" font-weight="600" text-anchor="middle" fill="#ffb679" data-max="172.5">64 – 940</text>
+<path d="M688 265L716 265" stroke="#3b536f" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M706 258L716 265L706 272" stroke="#3b536f" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

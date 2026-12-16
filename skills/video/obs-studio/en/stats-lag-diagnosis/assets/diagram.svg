@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="350" viewBox="0 0 960 350" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">Stats and frame loss diagnosis</title>
+<desc id="desc">Rendering, encoding and transmission losses occur at distinct pipeline stages</desc>
+<rect x="0" y="0" width="960" height="350" rx="18" fill="#101b2b" stroke="none" stroke-width="2"/>
+<rect x="32" y="24" width="6" height="32" rx="3" fill="#56e4c1" stroke="none" stroke-width="2"/>
+<text x="54" y="50" font-size="27" font-weight="600" text-anchor="start" fill="#eff6ff" data-max="872">Stats and frame loss diagnosis</text>
+<path d="M32 74L928 74" stroke="#3b536f" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="50" y="104" width="260" height="204" rx="9" fill="#1b2d43" stroke="none" stroke-width="2"/>
+<text x="180" y="145" font-size="21" font-weight="600" text-anchor="middle" fill="#56e4c1" data-max="242">Render</text>
+<rect x="89" y="179" width="14" height="45" rx="3" fill="#56e4c1" stroke="none" stroke-width="2"/>
+<rect x="108" y="179" width="14" height="45" rx="3" fill="#56e4c1" stroke="none" stroke-width="2"/>
+<rect x="127" y="179" width="14" height="45" rx="3" fill="#56e4c1" stroke="none" stroke-width="2"/>
+<rect x="146" y="179" width="14" height="45" rx="3" fill="#3b536f" stroke="none" stroke-width="2"/>
+<rect x="165" y="179" width="14" height="45" rx="3" fill="#56e4c1" stroke="none" stroke-width="2"/>
+<rect x="184" y="179" width="14" height="45" rx="3" fill="#56e4c1" stroke="none" stroke-width="2"/>
+<rect x="203" y="179" width="14" height="45" rx="3" fill="#56e4c1" stroke="none" stroke-width="2"/>
+<rect x="222" y="179" width="14" height="45" rx="3" fill="#56e4c1" stroke="none" stroke-width="2"/>
+<rect x="241" y="179" width="14" height="45" rx="3" fill="#56e4c1" stroke="none" stroke-width="2"/>
+<rect x="260" y="179" width="14" height="45" rx="3" fill="#56e4c1" stroke="none" stroke-width="2"/>
+<text x="180" y="274" font-size="20" font-weight="600" text-anchor="middle" fill="#eff6ff" data-max="240">GPU · 16.7 ms</text>
+<rect x="350" y="104" width="260" height="204" rx="9" fill="#1b2d43" stroke="none" stroke-width="2"/>
+<text x="480" y="145" font-size="21" font-weight="600" text-anchor="middle" fill="#74baff" data-max="242">Encode</text>
+<rect x="389" y="179" width="14" height="45" rx="3" fill="#74baff" stroke="none" stroke-width="2"/>
+<rect x="408" y="179" width="14" height="45" rx="3" fill="#74baff" stroke="none" stroke-width="2"/>
+<rect x="427" y="179" width="14" height="45" rx="3" fill="#74baff" stroke="none" stroke-width="2"/>
+<rect x="446" y="179" width="14" height="45" rx="3" fill="#74baff" stroke="none" stroke-width="2"/>
+<rect x="465" y="179" width="14" height="45" rx="3" fill="#74baff" stroke="none" stroke-width="2"/>
+<rect x="484" y="179" width="14" height="45" rx="3" fill="#74baff" stroke="none" stroke-width="2"/>
+<rect x="503" y="179" width="14" height="45" rx="3" fill="#3b536f" stroke="none" stroke-width="2"/>
+<rect x="522" y="179" width="14" height="45" rx="3" fill="#74baff" stroke="none" stroke-width="2"/>
+<rect x="541" y="179" width="14" height="45" rx="3" fill="#74baff" stroke="none" stroke-width="2"/>
+<rect x="560" y="179" width="14" height="45" rx="3" fill="#74baff" stroke="none" stroke-width="2"/>
+<text x="480" y="274" font-size="20" font-weight="600" text-anchor="middle" fill="#eff6ff" data-max="240">Preset · fps</text>
+<rect x="650" y="104" width="260" height="204" rx="9" fill="#1b2d43" stroke="none" stroke-width="2"/>
+<text x="780" y="145" font-size="21" font-weight="600" text-anchor="middle" fill="#ffb679" data-max="242">Network</text>
+<rect x="689" y="179" width="14" height="45" rx="3" fill="#ffb679" stroke="none" stroke-width="2"/>
+<rect x="708" y="179" width="14" height="45" rx="3" fill="#ffb679" stroke="none" stroke-width="2"/>
+<rect x="727" y="179" width="14" height="45" rx="3" fill="#ffb679" stroke="none" stroke-width="2"/>
+<rect x="746" y="179" width="14" height="45" rx="3" fill="#ffb679" stroke="none" stroke-width="2"/>
+<rect x="765" y="179" width="14" height="45" rx="3" fill="#ffb679" stroke="none" stroke-width="2"/>
+<rect x="784" y="179" width="14" height="45" rx="3" fill="#ffb679" stroke="none" stroke-width="2"/>
+<rect x="803" y="179" width="14" height="45" rx="3" fill="#ffb679" stroke="none" stroke-width="2"/>
+<rect x="822" y="179" width="14" height="45" rx="3" fill="#ffb679" stroke="none" stroke-width="2"/>
+<rect x="841" y="179" width="14" height="45" rx="3" fill="#3b536f" stroke="none" stroke-width="2"/>
+<rect x="860" y="179" width="14" height="45" rx="3" fill="#ffb679" stroke="none" stroke-width="2"/>
+<text x="780" y="274" font-size="20" font-weight="600" text-anchor="middle" fill="#eff6ff" data-max="240">Upload · Mb/s</text>
+<path d="M314 205L345 205" stroke="#b9cde2" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M335 198L345 205L335 212" stroke="#b9cde2" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M614 205L645 205" stroke="#b9cde2" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M635 198L645 205L635 212" stroke="#b9cde2" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

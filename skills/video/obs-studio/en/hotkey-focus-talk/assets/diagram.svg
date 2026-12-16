@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="350" viewBox="0 0 960 350" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">Hotkey focus and push-to-talk timing</title>
+<desc id="desc">Talk and mute states persist for 200 ms after key release</desc>
+<rect x="0" y="0" width="960" height="350" rx="18" fill="#101b2b" stroke="none" stroke-width="2"/>
+<rect x="32" y="24" width="6" height="32" rx="3" fill="#56e4c1" stroke="none" stroke-width="2"/>
+<text x="54" y="50" font-size="27" font-weight="600" text-anchor="start" fill="#eff6ff" data-max="872">Hotkey focus and push-to-talk timing</text>
+<path d="M32 74L928 74" stroke="#3b536f" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="351" y="122" font-size="21" font-weight="600" text-anchor="middle" fill="#56e4c1" data-max="177">Key down</text>
+<path d="M351 139L351 306" stroke="#56e4c1" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
+<text x="653" y="122" font-size="21" font-weight="600" text-anchor="middle" fill="#74baff" data-max="177">Release</text>
+<path d="M653 139L653 306" stroke="#74baff" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
+<text x="773" y="122" font-size="21" font-weight="600" text-anchor="middle" fill="#ffb679" data-max="177">+ 200 ms</text>
+<path d="M773 139L773 306" stroke="#ffb679" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
+<text x="127" y="194" font-size="21" font-weight="600" text-anchor="middle" fill="#eff6ff" data-max="191">Push-to-talk</text>
+<path d="M243 207L910 207" stroke="#3b536f" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M245 206H351v-38H773v38H910" stroke="#56e4c1" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="127" y="281" font-size="21" font-weight="600" text-anchor="middle" fill="#eff6ff" data-max="191">Push-to-mute</text>
+<path d="M243 294L910 294" stroke="#3b536f" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M245 255H351v38H773v-38H910" stroke="#74baff" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

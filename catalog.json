@@ -596,6 +596,44 @@
       "indexPath": "skills/video/final-cut-pro/INDEX.md"
     },
     {
+      "id": "obs-studio",
+      "name": "OBS Studio",
+      "shortName": "OBS",
+      "category": "video",
+      "aliases": [
+        "OBS",
+        "OBS Studio",
+        "Open Broadcaster Software",
+        "obs-studio",
+        "OBS 直播",
+        "OBS 录屏",
+        "推流",
+        "直播录制"
+      ],
+      "description": {
+        "en": "Compose live scenes, mix and route audio, stream video and record multiple tracks.",
+        "zh-CN": "编排直播场景，混合与分配音频，进行视频推流和多轨录制。"
+      },
+      "website": "https://obsproject.com/",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "brandColor": "#302E31",
+      "icon": "skills/video/obs-studio/icon.svg",
+      "languages": [
+        "en",
+        "zh-CN"
+      ],
+      "skillCounts": {
+        "en": 52,
+        "zh-CN": 52
+      },
+      "uniqueSkillCount": 52,
+      "indexPath": "skills/video/obs-studio/INDEX.md"
+    },
+    {
       "id": "premiere-pro",
       "name": "Adobe Premiere Pro",
       "shortName": "Premiere Pro",
@@ -69930,6 +69968,4526 @@
       "webUrl": "https://xfey.github.io/skydive-skills/skills/video/final-cut-pro/zh-CN/white-balance-match/",
       "assets": [
         "skills/video/final-cut-pro/zh-CN/white-balance-match/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/en/alignment-snapping",
+      "slug": "alignment-snapping",
+      "name": "obs-studio-alignment-snapping",
+      "title": "Source snapping and pixel alignment",
+      "description": "Align sources to canvas guides, bypass snapping temporarily and position an item numerically.",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Source Alignment Snapping",
+        "Snap Sensitivity",
+        "Center to screen"
+      ],
+      "sources": [
+        {
+          "title": "Keyboard Shortcuts",
+          "url": "https://obsproject.com/kb/keyboard-shortcuts"
+        },
+        {
+          "title": "OBS Studio · frontend · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/frontend/data/locale/en-US.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/en/alignment-snapping/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/en/alignment-snapping/SKILL.md",
+      "webPath": "skills/video/obs-studio/en/alignment-snapping/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/en/alignment-snapping/",
+      "assets": [
+        "skills/video/obs-studio/en/alignment-snapping/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/en/application-audio-routing",
+      "slug": "application-audio-routing",
+      "name": "obs-studio-application-audio-routing",
+      "title": "Global devices and application audio capture",
+      "description": "Separate desktop, microphone and application signals without recording the same playback twice.",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Global Audio Devices",
+        "macOS Audio Capture",
+        "Application Audio Capture (BETA)"
+      ],
+      "sources": [
+        {
+          "title": "Application Audio Capture Guide",
+          "url": "https://obsproject.com/kb/application-audio-capture-guide"
+        },
+        {
+          "title": "macOS Desktop Audio Capture Guide",
+          "url": "https://obsproject.com/kb/macos-desktop-audio-capture-guide"
+        },
+        {
+          "title": "OBS Studio · win-wasapi · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/win-wasapi/data/locale/en-US.ini"
+        },
+        {
+          "title": "OBS Studio · mac-capture · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/mac-capture/data/locale/en-US.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/en/application-audio-routing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/en/application-audio-routing/SKILL.md",
+      "webPath": "skills/video/obs-studio/en/application-audio-routing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/en/application-audio-routing/",
+      "assets": [
+        "skills/video/obs-studio/en/application-audio-routing/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/en/audio-monitoring",
+      "slug": "audio-monitoring",
+      "name": "obs-studio-audio-monitoring",
+      "title": "Audio monitoring and output paths",
+      "description": "Send a source to headphones, output tracks or both while avoiding a desktop capture loop.",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Audio Monitoring",
+        "Monitoring Device",
+        "Monitor and Output"
+      ],
+      "sources": [
+        {
+          "title": "Audio Mixer Guide",
+          "url": "https://obsproject.com/kb/audio-mixer-guide"
+        },
+        {
+          "title": "OBS Studio · frontend · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/frontend/data/locale/en-US.ini"
+        },
+        {
+          "title": "OBS Studio 31.0 · frontend · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/31.0.0/UI/data/locale/en-US.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/en/audio-monitoring/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/en/audio-monitoring/SKILL.md",
+      "webPath": "skills/video/obs-studio/en/audio-monitoring/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/en/audio-monitoring/",
+      "assets": [
+        "skills/video/obs-studio/en/audio-monitoring/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/en/browser-source",
+      "slug": "browser-source",
+      "name": "obs-studio-browser-source",
+      "title": "Browser viewport, lifecycle and audio",
+      "description": "Size a web page independently of its transform and control reloads, interaction and mixer audio.",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Browser",
+        "Custom CSS",
+        "Control audio via OBS",
+        "Interact"
+      ],
+      "sources": [
+        {
+          "title": "Browser Source",
+          "url": "https://obsproject.com/kb/browser-source"
+        },
+        {
+          "title": "OBS Studio · obs-browser · en-US",
+          "url": "https://github.com/obsproject/obs-browser/blob/master/data/locale/en-US.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/en/browser-source/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/en/browser-source/SKILL.md",
+      "webPath": "skills/video/obs-studio/en/browser-source/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/en/browser-source/",
+      "assets": [
+        "skills/video/obs-studio/en/browser-source/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/en/canvas-output-scaling",
+      "slug": "canvas-output-scaling",
+      "name": "obs-studio-canvas-output-scaling",
+      "title": "Canvas resolution, downscaling and frame rate",
+      "description": "Keep layout coordinates stable while changing output size, sampling and frame cadence.",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Base (Canvas) Resolution",
+        "Output (Scaled) Resolution",
+        "Downscale Filter",
+        "Fractional FPS Value"
+      ],
+      "sources": [
+        {
+          "title": "Aspect Ratio Guide",
+          "url": "https://obsproject.com/kb/aspect-ratio-guide"
+        },
+        {
+          "title": "Encoding Performance Troubleshooting",
+          "url": "https://obsproject.com/kb/encoding-performance-troubleshooting"
+        },
+        {
+          "title": "OBS Studio · frontend · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/frontend/data/locale/en-US.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/en/canvas-output-scaling/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/en/canvas-output-scaling/SKILL.md",
+      "webPath": "skills/video/obs-studio/en/canvas-output-scaling/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/en/canvas-output-scaling/",
+      "assets": [
+        "skills/video/obs-studio/en/canvas-output-scaling/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/en/capture-device-timing",
+      "slug": "capture-device-timing",
+      "name": "obs-studio-capture-device-timing",
+      "title": "Capture device buffering and input range",
+      "description": "Negotiate a camera mode, trade latency against jitter and interpret incoming video levels.",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Video Capture Device",
+        "Buffering",
+        "Color Range"
+      ],
+      "sources": [
+        {
+          "title": "Video Capture Sources",
+          "url": "https://obsproject.com/kb/video-capture-sources"
+        },
+        {
+          "title": "OBS Studio · mac-avcapture · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/mac-avcapture/data/locale/en-US.ini"
+        },
+        {
+          "title": "OBS Studio · win-dshow · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/win-dshow/data/locale/en-US.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/en/capture-device-timing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/en/capture-device-timing/SKILL.md",
+      "webPath": "skills/video/obs-studio/en/capture-device-timing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/en/capture-device-timing/",
+      "assets": [
+        "skills/video/obs-studio/en/capture-device-timing/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/en/chroma-color-luma-key",
+      "slug": "chroma-color-luma-key",
+      "name": "obs-studio-chroma-color-luma-key",
+      "title": "Chroma, color and luma key selection",
+      "description": "Remove a colored backdrop, an exact graphic color or a brightness band with separate edge controls.",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Chroma Key",
+        "Color Key",
+        "Luma Key"
+      ],
+      "sources": [
+        {
+          "title": "Chroma Key Filter",
+          "url": "https://obsproject.com/kb/chroma-key-filter"
+        },
+        {
+          "title": "Color Key Filter",
+          "url": "https://obsproject.com/kb/color-key-filter"
+        },
+        {
+          "title": "Luma Key Filter",
+          "url": "https://obsproject.com/kb/luma-key-filter"
+        },
+        {
+          "title": "OBS Studio · obs-filters · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/obs-filters/data/locale/en-US.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/en/chroma-color-luma-key/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/en/chroma-color-luma-key/SKILL.md",
+      "webPath": "skills/video/obs-studio/en/chroma-color-luma-key/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/en/chroma-color-luma-key/",
+      "assets": [
+        "skills/video/obs-studio/en/chroma-color-luma-key/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/en/color-correction-lut",
+      "slug": "color-correction-lut",
+      "name": "obs-studio-color-correction-lut",
+      "title": "Color correction and LUT strength",
+      "description": "Order SDR tonal adjustments and a lookup table, then blend the transformed colors with the input.",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Color Correction",
+        "Apply LUT",
+        "Amount"
+      ],
+      "sources": [
+        {
+          "title": "Color Correction Filter",
+          "url": "https://obsproject.com/kb/color-correction-filter"
+        },
+        {
+          "title": "Apply LUT Filter",
+          "url": "https://obsproject.com/kb/apply-lut-filter"
+        },
+        {
+          "title": "OBS Studio · obs-filters · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/obs-filters/data/locale/en-US.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/en/color-correction-lut/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/en/color-correction-lut/SKILL.md",
+      "webPath": "skills/video/obs-studio/en/color-correction-lut/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/en/color-correction-lut/",
+      "assets": [
+        "skills/video/obs-studio/en/color-correction-lut/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/en/color-format-hdr",
+      "slug": "color-format-hdr",
+      "name": "obs-studio-color-format-hdr",
+      "title": "SDR and HDR color formats and ranges",
+      "description": "Coordinate bit depth, transfer function, signal range and encoder support across the output pipeline.",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Color Format",
+        "Color Space",
+        "Color Range",
+        "P010",
+        "HDR"
+      ],
+      "sources": [
+        {
+          "title": "Video Capture Devices with HDR support",
+          "url": "https://obsproject.com/kb/video-capture-devices-with-hdr-support"
+        },
+        {
+          "title": "Audio/Video Formats Guide",
+          "url": "https://obsproject.com/kb/audio-video-formats-guide"
+        },
+        {
+          "title": "OBS Studio · frontend · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/frontend/data/locale/en-US.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/en/color-format-hdr/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/en/color-format-hdr/SKILL.md",
+      "webPath": "skills/video/obs-studio/en/color-format-hdr/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/en/color-format-hdr/",
+      "assets": [
+        "skills/video/obs-studio/en/color-format-hdr/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/en/compressor-dynamics",
+      "slug": "compressor-dynamics",
+      "name": "obs-studio-compressor-dynamics",
+      "title": "Compressor threshold and makeup gain",
+      "description": "Calculate steady gain reduction and tune attack and release for changing speech levels.",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Compressor",
+        "Ratio",
+        "Output Gain"
+      ],
+      "sources": [
+        {
+          "title": "Compressor Filter",
+          "url": "https://obsproject.com/kb/compressor-filter"
+        },
+        {
+          "title": "OBS Studio · obs-filters · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/obs-filters/data/locale/en-US.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/en/compressor-dynamics/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/en/compressor-dynamics/SKILL.md",
+      "webPath": "skills/video/obs-studio/en/compressor-dynamics/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/en/compressor-dynamics/",
+      "assets": [
+        "skills/video/obs-studio/en/compressor-dynamics/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/en/configuration-wizard",
+      "slug": "configuration-wizard",
+      "name": "obs-studio-configuration-wizard",
+      "title": "Auto-Configuration Wizard and profile tests",
+      "description": "Compare a bandwidth-tested streaming profile with a local recording configuration.",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Auto-Configuration Wizard",
+        "Profile",
+        "Prefer hardware encoding"
+      ],
+      "sources": [
+        {
+          "title": "Quick Start Guide",
+          "url": "https://obsproject.com/kb/quick-start-guide"
+        },
+        {
+          "title": "Profiles",
+          "url": "https://obsproject.com/kb/profiles"
+        },
+        {
+          "title": "OBS Studio · frontend · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/frontend/data/locale/en-US.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/en/configuration-wizard/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/en/configuration-wizard/SKILL.md",
+      "webPath": "skills/video/obs-studio/en/configuration-wizard/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/en/configuration-wizard/",
+      "assets": [
+        "skills/video/obs-studio/en/configuration-wizard/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/en/crop-pad",
+      "slug": "crop-pad",
+      "name": "obs-studio-crop-pad",
+      "title": "Item cropping and source padding",
+      "description": "Trim one placement with handles or change a shared source’s dimensions with a filter.",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Crop",
+        "Crop/Pad",
+        "Relative"
+      ],
+      "sources": [
+        {
+          "title": "Keyboard Shortcuts",
+          "url": "https://obsproject.com/kb/keyboard-shortcuts"
+        },
+        {
+          "title": "Crop/Pad Filter",
+          "url": "https://obsproject.com/kb/crop-pad-filter"
+        },
+        {
+          "title": "OBS Studio · obs-filters · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/obs-filters/data/locale/en-US.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/en/crop-pad/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/en/crop-pad/SKILL.md",
+      "webPath": "skills/video/obs-studio/en/crop-pad/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/en/crop-pad/",
+      "assets": [
+        "skills/video/obs-studio/en/crop-pad/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/en/custom-ffmpeg-output",
+      "slug": "custom-ffmpeg-output",
+      "name": "obs-studio-custom-ffmpeg-output",
+      "title": "Custom FFmpeg output and codec mapping",
+      "description": "Map recording tracks to a file or URL and distinguish muxer options from encoder settings.",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Custom Output (FFmpeg)",
+        "Container Format",
+        "Keyframe interval (frames)",
+        "SRT"
+      ],
+      "sources": [
+        {
+          "title": "SRT Protocol Streaming Guide",
+          "url": "https://obsproject.com/kb/srt-protocol-streaming-guide"
+        },
+        {
+          "title": "Audio/Video Formats Guide",
+          "url": "https://obsproject.com/kb/audio-video-formats-guide"
+        },
+        {
+          "title": "OBS Studio · frontend · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/frontend/data/locale/en-US.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/en/custom-ffmpeg-output/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/en/custom-ffmpeg-output/SKILL.md",
+      "webPath": "skills/video/obs-studio/en/custom-ffmpeg-output/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/en/custom-ffmpeg-output/",
+      "assets": [
+        "skills/video/obs-studio/en/custom-ffmpeg-output/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/en/docks-browser-panels",
+      "slug": "docks-browser-panels",
+      "name": "obs-studio-docks-browser-panels",
+      "title": "Dock layouts and custom browser panels",
+      "description": "Tab, float and restore panels and embed an operator page outside the video canvas.",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Docks",
+        "Custom Browser Docks",
+        "Lock Docks"
+      ],
+      "sources": [
+        {
+          "title": "OBS Studio Overview Guide",
+          "url": "https://obsproject.com/kb/obs-studio-overview"
+        },
+        {
+          "title": "OBS Studio · frontend · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/frontend/data/locale/en-US.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/en/docks-browser-panels/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/en/docks-browser-panels/SKILL.md",
+      "webPath": "skills/video/obs-studio/en/docks-browser-panels/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/en/docks-browser-panels/",
+      "assets": [
+        "skills/video/obs-studio/en/docks-browser-panels/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/en/encoder-selection",
+      "slug": "encoder-selection",
+      "name": "obs-studio-encoder-selection",
+      "title": "Hardware encoders and x264 workload",
+      "description": "Match a platform encoder to the required codec and adjust preset cost independently of rendering.",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "VideoToolbox",
+        "NVENC",
+        "QSV",
+        "AMF",
+        "x264"
+      ],
+      "sources": [
+        {
+          "title": "Recording Encoder Presets Guide",
+          "url": "https://obsproject.com/kb/recording-encoder-presets-guide"
+        },
+        {
+          "title": "Advanced NVENC Options (31.0)",
+          "url": "https://obsproject.com/kb/advanced-nvenc-options"
+        },
+        {
+          "title": "OBS Studio · mac-videotoolbox · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/mac-videotoolbox/data/locale/en-US.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/en/encoder-selection/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/en/encoder-selection/SKILL.md",
+      "webPath": "skills/video/obs-studio/en/encoder-selection/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/en/encoder-selection/",
+      "assets": [
+        "skills/video/obs-studio/en/encoder-selection/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/en/equalizer-vst",
+      "slug": "equalizer-vst",
+      "name": "obs-studio-equalizer-vst",
+      "title": "Three-band EQ and VST 2.x effects",
+      "description": "Shape broad frequency ranges or insert a compatible external processor in the source filter chain.",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "3-Band Equalizer",
+        "VST 2.x Plug-in",
+        "Open Plug-in Interface"
+      ],
+      "sources": [
+        {
+          "title": "Filters Guide",
+          "url": "https://obsproject.com/kb/filters-guide"
+        },
+        {
+          "title": "Plugins Guide",
+          "url": "https://obsproject.com/kb/plugins-guide"
+        },
+        {
+          "title": "OBS Studio · obs-filters · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/obs-filters/data/locale/en-US.ini"
+        },
+        {
+          "title": "OBS Studio · obs-vst · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/obs-vst/data/locale/en-US.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/en/equalizer-vst/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/en/equalizer-vst/SKILL.md",
+      "webPath": "skills/video/obs-studio/en/equalizer-vst/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/en/equalizer-vst/",
+      "assets": [
+        "skills/video/obs-studio/en/equalizer-vst/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/en/expander-detection",
+      "slug": "expander-detection",
+      "name": "obs-studio-expander-detection",
+      "title": "Expander ratio and detection",
+      "description": "Reduce quiet signals proportionally and select RMS or peak detection for the opening response.",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Expander",
+        "Detection",
+        "RMS"
+      ],
+      "sources": [
+        {
+          "title": "Expander Filter",
+          "url": "https://obsproject.com/kb/expander-filter"
+        },
+        {
+          "title": "OBS Studio · obs-filters · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/obs-filters/data/locale/en-US.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/en/expander-detection/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/en/expander-detection/SKILL.md",
+      "webPath": "skills/video/obs-studio/en/expander-detection/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/en/expander-detection/",
+      "assets": [
+        "skills/video/obs-studio/en/expander-detection/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/en/game-capture",
+      "slug": "game-capture",
+      "name": "obs-studio-game-capture",
+      "title": "Game Capture targeting on Windows",
+      "description": "Choose a fullscreen, fixed-window or hotkey target and control overlay and frame capture.",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Game Capture",
+        "Mode",
+        "Limit capture framerate"
+      ],
+      "sources": [
+        {
+          "title": "Game Capture Setup Guide",
+          "url": "https://obsproject.com/kb/game-capture-setup-guide"
+        },
+        {
+          "title": "Game Capture Source",
+          "url": "https://obsproject.com/kb/game-capture-source"
+        },
+        {
+          "title": "OBS Studio · win-capture · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/win-capture/data/locale/en-US.ini"
+        },
+        {
+          "title": "OBS Studio · mac-capture · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/mac-capture/data/locale/en-US.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/en/game-capture/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/en/game-capture/SKILL.md",
+      "webPath": "skills/video/obs-studio/en/game-capture/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/en/game-capture/",
+      "assets": [
+        "skills/video/obs-studio/en/game-capture/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/en/hotkey-focus-talk",
+      "slug": "hotkey-focus-talk",
+      "name": "obs-studio-hotkey-focus-talk",
+      "title": "Hotkey focus and push-to-talk timing",
+      "description": "Separate editor shortcuts from global actions and tune microphone release delays.",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Hotkeys",
+        "Hotkey Focus Behavior",
+        "Push-to-talk",
+        "Push-to-mute"
+      ],
+      "sources": [
+        {
+          "title": "Keyboard Shortcuts",
+          "url": "https://obsproject.com/kb/keyboard-shortcuts"
+        },
+        {
+          "title": "macOS Permissions Guide",
+          "url": "https://obsproject.com/kb/macos-permissions-guide"
+        },
+        {
+          "title": "OBS Studio · frontend · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/frontend/data/locale/en-US.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/en/hotkey-focus-talk/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/en/hotkey-focus-talk/SKILL.md",
+      "webPath": "skills/video/obs-studio/en/hotkey-focus-talk/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/en/hotkey-focus-talk/",
+      "assets": [
+        "skills/video/obs-studio/en/hotkey-focus-talk/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/en/hybrid-mp4-remux",
+      "slug": "hybrid-mp4-remux",
+      "name": "obs-studio-hybrid-mp4-remux",
+      "title": "Hybrid MP4 and MKV remuxing",
+      "description": "Choose a recoverable recording path and produce an MP4 without re-encoding the video.",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Hybrid MP4 (.mp4)",
+        "MKV",
+        "Remux Recordings"
+      ],
+      "sources": [
+        {
+          "title": "Hybrid MP4 & Hybrid MOV Formats",
+          "url": "https://obsproject.com/kb/hybrid-mp4"
+        },
+        {
+          "title": "Standard Recording Output Guide",
+          "url": "https://obsproject.com/kb/standard-recording-output-guide"
+        },
+        {
+          "title": "OBS Studio · frontend · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/frontend/data/locale/en-US.ini"
+        },
+        {
+          "title": "OBS Studio 31.0 · frontend · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/31.0.0/UI/data/locale/en-US.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/en/hybrid-mp4-remux/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/en/hybrid-mp4-remux/SKILL.md",
+      "webPath": "skills/video/obs-studio/en/hybrid-mp4-remux/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/en/hybrid-mp4-remux/",
+      "assets": [
+        "skills/video/obs-studio/en/hybrid-mp4-remux/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/en/image-mask-blend",
+      "slug": "image-mask-blend",
+      "name": "obs-studio-image-mask-blend",
+      "title": "Image masks, alpha and blend modes",
+      "description": "Select the mask channel, preserve image proportions and distinguish masking from RGB blending.",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Image Mask/Blend",
+        "Alpha Mask (Color Channel)",
+        "Alpha Mask (Alpha Channel)"
+      ],
+      "sources": [
+        {
+          "title": "Image Mask/Blend Filter",
+          "url": "https://obsproject.com/kb/image-mask-blend-filter"
+        },
+        {
+          "title": "OBS Studio · obs-filters · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/obs-filters/data/locale/en-US.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/en/image-mask-blend/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/en/image-mask-blend/SKILL.md",
+      "webPath": "skills/video/obs-studio/en/image-mask-blend/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/en/image-mask-blend/",
+      "assets": [
+        "skills/video/obs-studio/en/image-mask-blend/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/en/limiter-headroom",
+      "slug": "limiter-headroom",
+      "name": "obs-studio-limiter-headroom",
+      "title": "Limiter ceiling and mix headroom",
+      "description": "Catch source peaks after processing and account for gain added by faders and summation.",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Limiter",
+        "Threshold",
+        "True Peak (Higher CPU usage)"
+      ],
+      "sources": [
+        {
+          "title": "Limiter Filter",
+          "url": "https://obsproject.com/kb/limiter-filter"
+        },
+        {
+          "title": "Audio Mixer Guide",
+          "url": "https://obsproject.com/kb/audio-mixer-guide"
+        },
+        {
+          "title": "OBS Studio · obs-filters · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/obs-filters/data/locale/en-US.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/en/limiter-headroom/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/en/limiter-headroom/SKILL.md",
+      "webPath": "skills/video/obs-studio/en/limiter-headroom/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/en/limiter-headroom/",
+      "assets": [
+        "skills/video/obs-studio/en/limiter-headroom/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/en/media-vlc-playback",
+      "slug": "media-vlc-playback",
+      "name": "obs-studio-media-vlc-playback",
+      "title": "Media playback and VLC playlist visibility",
+      "description": "Choose between restart, pause and continuous playback when a source leaves the active scene.",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Media Source",
+        "VLC Video Source",
+        "Visibility behavior"
+      ],
+      "sources": [
+        {
+          "title": "Media Sources",
+          "url": "https://obsproject.com/kb/media-sources"
+        },
+        {
+          "title": "OBS Studio · obs-ffmpeg · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/obs-ffmpeg/data/locale/en-US.ini"
+        },
+        {
+          "title": "OBS Studio · vlc-video · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/vlc-video/data/locale/en-US.ini"
+        },
+        {
+          "title": "OBS Studio 31.0 · obs-ffmpeg · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/31.0.0/plugins/obs-ffmpeg/data/locale/en-US.ini"
+        },
+        {
+          "title": "OBS Studio 31.0 · vlc-video · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/31.0.0/plugins/vlc-video/data/locale/en-US.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/en/media-vlc-playback/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/en/media-vlc-playback/SKILL.md",
+      "webPath": "skills/video/obs-studio/en/media-vlc-playback/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/en/media-vlc-playback/",
+      "assets": [
+        "skills/video/obs-studio/en/media-vlc-playback/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/en/mixer-mono-sync",
+      "slug": "mixer-mono-sync",
+      "name": "obs-studio-mixer-mono-sync",
+      "title": "Mixer gain, mono, balance and sync offset",
+      "description": "Center a one-sided microphone and calculate millisecond offsets from recorded sync events.",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Audio Mixer",
+        "Mono",
+        "Balance",
+        "Sync Offset"
+      ],
+      "sources": [
+        {
+          "title": "Audio Mixer Guide",
+          "url": "https://obsproject.com/kb/audio-mixer-guide"
+        },
+        {
+          "title": "OBS Studio · frontend · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/frontend/data/locale/en-US.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/en/mixer-mono-sync/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/en/mixer-mono-sync/SKILL.md",
+      "webPath": "skills/video/obs-studio/en/mixer-mono-sync/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/en/mixer-mono-sync/",
+      "assets": [
+        "skills/video/obs-studio/en/mixer-mono-sync/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/en/multitrack-recording",
+      "slug": "multitrack-recording",
+      "name": "obs-studio-multitrack-recording",
+      "title": "Six-track recording and isolated inputs",
+      "description": "Build a full mix and separate microphone, desktop and call tracks for editing.",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Tracks",
+        "Advanced Audio Properties",
+        "Recording",
+        "MKV"
+      ],
+      "sources": [
+        {
+          "title": "Multiple Audio Track Recording Guide",
+          "url": "https://obsproject.com/kb/multiple-audio-track-recording-guide"
+        },
+        {
+          "title": "Standard Recording Output Guide",
+          "url": "https://obsproject.com/kb/standard-recording-output-guide"
+        }
+      ],
+      "path": "skills/video/obs-studio/en/multitrack-recording/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/en/multitrack-recording/SKILL.md",
+      "webPath": "skills/video/obs-studio/en/multitrack-recording/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/en/multitrack-recording/",
+      "assets": [
+        "skills/video/obs-studio/en/multitrack-recording/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/en/multitrack-video",
+      "slug": "multitrack-video",
+      "name": "obs-studio-multitrack-video",
+      "title": "Multitrack video bandwidth and encode limits",
+      "description": "Budget simultaneous video renditions separately from audio tracks and platform transcoding.",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Multitrack Video",
+        "Maximum Streaming Bandwidth",
+        "Maximum Video Tracks"
+      ],
+      "sources": [
+        {
+          "title": "Transcodes / Transcoding",
+          "url": "https://obsproject.com/kb/transcodes-transcoding"
+        },
+        {
+          "title": "Encoding Performance Troubleshooting",
+          "url": "https://obsproject.com/kb/encoding-performance-troubleshooting"
+        },
+        {
+          "title": "OBS Studio · frontend · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/frontend/data/locale/en-US.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/en/multitrack-video/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/en/multitrack-video/SKILL.md",
+      "webPath": "skills/video/obs-studio/en/multitrack-video/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/en/multitrack-video/",
+      "assets": [
+        "skills/video/obs-studio/en/multitrack-video/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/en/multiview-projectors",
+      "slug": "multiview-projectors",
+      "name": "obs-studio-multiview-projectors",
+      "title": "Multiview switching and projector feeds",
+      "description": "Choose a window or full display for a switching grid, a fixed scene or the live program.",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Multiview",
+        "Projector",
+        "Multiview Layout"
+      ],
+      "sources": [
+        {
+          "title": "Power of Projectors",
+          "url": "https://obsproject.com/kb/power-of-projectors"
+        },
+        {
+          "title": "OBS Studio · frontend · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/frontend/data/locale/en-US.ini"
+        },
+        {
+          "title": "OBS Studio 31.0 · frontend · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/31.0.0/UI/data/locale/en-US.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/en/multiview-projectors/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/en/multiview-projectors/SKILL.md",
+      "webPath": "skills/video/obs-studio/en/multiview-projectors/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/en/multiview-projectors/",
+      "assets": [
+        "skills/video/obs-studio/en/multiview-projectors/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/en/nested-scenes-groups",
+      "slug": "nested-scenes-groups",
+      "name": "obs-studio-nested-scenes-groups",
+      "title": "Nested scenes and local groups",
+      "description": "Build a reusable camera composition and distinguish its canvas from a group’s content bounds.",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Scene",
+        "Group",
+        "Group Selected Items"
+      ],
+      "sources": [
+        {
+          "title": "Sources Guide",
+          "url": "https://obsproject.com/kb/sources-guide"
+        },
+        {
+          "title": "OBS Studio · frontend · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/frontend/data/locale/en-US.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/en/nested-scenes-groups/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/en/nested-scenes-groups/SKILL.md",
+      "webPath": "skills/video/obs-studio/en/nested-scenes-groups/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/en/nested-scenes-groups/",
+      "assets": [
+        "skills/video/obs-studio/en/nested-scenes-groups/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/en/noise-gate",
+      "slug": "noise-gate",
+      "name": "obs-studio-noise-gate",
+      "title": "Noise Gate thresholds and timing",
+      "description": "Set separate opening and closing levels and preserve syllables with attack, hold and release.",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Noise Gate",
+        "Open Threshold",
+        "Close Threshold"
+      ],
+      "sources": [
+        {
+          "title": "Noise Gate Filter",
+          "url": "https://obsproject.com/kb/noise-gate-filter"
+        },
+        {
+          "title": "OBS Studio · obs-filters · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/obs-filters/data/locale/en-US.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/en/noise-gate/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/en/noise-gate/SKILL.md",
+      "webPath": "skills/video/obs-studio/en/noise-gate/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/en/noise-gate/",
+      "assets": [
+        "skills/video/obs-studio/en/noise-gate/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/en/noise-suppression",
+      "slug": "noise-suppression",
+      "name": "obs-studio-noise-suppression",
+      "title": "RNNoise and Speex suppression",
+      "description": "Choose a voice denoiser, adjust Speex attenuation and place suppression before level detection.",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Noise Suppression",
+        "RNNoise",
+        "Speex"
+      ],
+      "sources": [
+        {
+          "title": "Noise Suppression Filter",
+          "url": "https://obsproject.com/kb/noise-suppression-filter"
+        },
+        {
+          "title": "OBS Studio · obs-filters · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/obs-filters/data/locale/en-US.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/en/noise-suppression/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/en/noise-suppression/SKILL.md",
+      "webPath": "skills/video/obs-studio/en/noise-suppression/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/en/noise-suppression/",
+      "assets": [
+        "skills/video/obs-studio/en/noise-suppression/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/en/output-modes",
+      "slug": "output-modes",
+      "name": "obs-studio-output-modes",
+      "title": "Simple and Advanced output modes",
+      "description": "Choose shared stream encoding or independent recording quality and track settings.",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Output Mode",
+        "Simple",
+        "Advanced",
+        "Recording Quality"
+      ],
+      "sources": [
+        {
+          "title": "Standard Recording Output Guide",
+          "url": "https://obsproject.com/kb/standard-recording-output-guide"
+        },
+        {
+          "title": "Advanced Recording Settings Guide",
+          "url": "https://obsproject.com/kb/advanced-recording-settings-guide"
+        },
+        {
+          "title": "OBS Studio · frontend · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/frontend/data/locale/en-US.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/en/output-modes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/en/output-modes/SKILL.md",
+      "webPath": "skills/video/obs-studio/en/output-modes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/en/output-modes/",
+      "assets": [
+        "skills/video/obs-studio/en/output-modes/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/en/profiles-scene-collections",
+      "slug": "profiles-scene-collections",
+      "name": "obs-studio-profiles-scene-collections",
+      "title": "Profiles and scene collections",
+      "description": "Switch delivery settings independently of layouts and move both to another installation.",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Profile",
+        "Scene Collection",
+        "Global Audio Devices"
+      ],
+      "sources": [
+        {
+          "title": "Profiles",
+          "url": "https://obsproject.com/kb/profiles"
+        },
+        {
+          "title": "Scene Collections",
+          "url": "https://obsproject.com/kb/scene-collections"
+        }
+      ],
+      "path": "skills/video/obs-studio/en/profiles-scene-collections/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/en/profiles-scene-collections/SKILL.md",
+      "webPath": "skills/video/obs-studio/en/profiles-scene-collections/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/en/profiles-scene-collections/",
+      "assets": [
+        "skills/video/obs-studio/en/profiles-scene-collections/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/en/rate-control",
+      "slug": "rate-control",
+      "name": "obs-studio-rate-control",
+      "title": "CBR, VBR, CQP and CRF rate control",
+      "description": "Choose a bitrate target or a quality target and estimate recording size from measured throughput.",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "CBR",
+        "VBR",
+        "CQP",
+        "CRF"
+      ],
+      "sources": [
+        {
+          "title": "Advanced Recording Settings Guide",
+          "url": "https://obsproject.com/kb/advanced-recording-settings-guide"
+        },
+        {
+          "title": "Recording Encoder Presets Guide",
+          "url": "https://obsproject.com/kb/recording-encoder-presets-guide"
+        },
+        {
+          "title": "OBS Studio · obs-nvenc · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/obs-nvenc/data/locale/en-US.ini"
+        },
+        {
+          "title": "OBS Studio · obs-x264 · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/obs-x264/data/locale/en-US.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/en/rate-control/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/en/rate-control/SKILL.md",
+      "webPath": "skills/video/obs-studio/en/rate-control/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/en/rate-control/",
+      "assets": [
+        "skills/video/obs-studio/en/rate-control/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/en/recording-splits-chapters",
+      "slug": "recording-splits-chapters",
+      "name": "obs-studio-recording-splits-chapters",
+      "title": "Recording splits, names and chapter markers",
+      "description": "Rotate files by elapsed time, size or hotkey and mark navigation points inside a hybrid recording.",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Automatic File Splitting",
+        "Filename Formatting",
+        "Split Recording File"
+      ],
+      "sources": [
+        {
+          "title": "Hybrid MP4 & Hybrid MOV Formats",
+          "url": "https://obsproject.com/kb/hybrid-mp4"
+        },
+        {
+          "title": "Standard Recording Output Guide",
+          "url": "https://obsproject.com/kb/standard-recording-output-guide"
+        },
+        {
+          "title": "OBS Studio · frontend · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/frontend/data/locale/en-US.ini"
+        },
+        {
+          "title": "OBS Studio 31.0 · frontend · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/31.0.0/UI/data/locale/en-US.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/en/recording-splits-chapters/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/en/recording-splits-chapters/SKILL.md",
+      "webPath": "skills/video/obs-studio/en/recording-splits-chapters/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/en/recording-splits-chapters/",
+      "assets": [
+        "skills/video/obs-studio/en/recording-splits-chapters/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/en/replay-buffer",
+      "slug": "replay-buffer",
+      "name": "obs-studio-replay-buffer",
+      "title": "Replay Buffer duration and instant saves",
+      "description": "Size the rolling memory window and save the preceding interval without stopping the buffer.",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Replay Buffer",
+        "Maximum Replay Time",
+        "Save Replay"
+      ],
+      "sources": [
+        {
+          "title": "Standard Recording Output Guide",
+          "url": "https://obsproject.com/kb/standard-recording-output-guide"
+        },
+        {
+          "title": "OBS Studio · frontend · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/frontend/data/locale/en-US.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/en/replay-buffer/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/en/replay-buffer/SKILL.md",
+      "webPath": "skills/video/obs-studio/en/replay-buffer/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/en/replay-buffer/",
+      "assets": [
+        "skills/video/obs-studio/en/replay-buffer/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/en/safe-mode-logs",
+      "slug": "safe-mode-logs",
+      "name": "obs-studio-safe-mode-logs",
+      "title": "Safe Mode and session logs",
+      "description": "Isolate third-party extensions and compare the failing session with a clean restart.",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "SAFE MODE",
+        "Log Files",
+        "View Current Log"
+      ],
+      "sources": [
+        {
+          "title": "Launch Parameters",
+          "url": "https://obsproject.com/kb/launch-parameters"
+        },
+        {
+          "title": "Plugins Guide",
+          "url": "https://obsproject.com/kb/plugins-guide"
+        },
+        {
+          "title": "OBS Studio · frontend · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/frontend/data/locale/en-US.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/en/safe-mode-logs/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/en/safe-mode-logs/SKILL.md",
+      "webPath": "skills/video/obs-studio/en/safe-mode-logs/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/en/safe-mode-logs/",
+      "assets": [
+        "skills/video/obs-studio/en/safe-mode-logs/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/en/scene-transition-overrides",
+      "slug": "scene-transition-overrides",
+      "name": "obs-studio-scene-transition-overrides",
+      "title": "Scene transitions and destination overrides",
+      "description": "Set a default cut, fade or luma wipe and give one destination a different transition.",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Scene Transitions",
+        "Transition Override",
+        "Luma Wipe"
+      ],
+      "sources": [
+        {
+          "title": "OBS Studio Overview Guide",
+          "url": "https://obsproject.com/kb/obs-studio-overview"
+        },
+        {
+          "title": "OBS Studio · obs-transitions · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/obs-transitions/data/locale/en-US.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/en/scene-transition-overrides/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/en/scene-transition-overrides/SKILL.md",
+      "webPath": "skills/video/obs-studio/en/scene-transition-overrides/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/en/scene-transition-overrides/",
+      "assets": [
+        "skills/video/obs-studio/en/scene-transition-overrides/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/en/screen-window-capture",
+      "slug": "screen-window-capture",
+      "name": "obs-studio-screen-window-capture",
+      "title": "Display, application and window capture",
+      "description": "Choose a capture boundary and switch between ScreenCaptureKit, Windows Graphics Capture and Linux backends.",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "macOS Screen Capture",
+        "Display Capture",
+        "Window Capture",
+        "PipeWire"
+      ],
+      "sources": [
+        {
+          "title": "Window Capture Sources",
+          "url": "https://obsproject.com/kb/window-capture-sources"
+        },
+        {
+          "title": "macOS Screen Capture Source",
+          "url": "https://obsproject.com/kb/macos-screen-capture-source"
+        },
+        {
+          "title": "OBS Studio · mac-capture · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/mac-capture/data/locale/en-US.ini"
+        },
+        {
+          "title": "OBS Studio · win-capture · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/win-capture/data/locale/en-US.ini"
+        },
+        {
+          "title": "OBS Studio 31.0 · win-capture · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/31.0.0/plugins/win-capture/data/locale/en-US.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/en/screen-window-capture/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/en/screen-window-capture/SKILL.md",
+      "webPath": "skills/video/obs-studio/en/screen-window-capture/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/en/screen-window-capture/",
+      "assets": [
+        "skills/video/obs-studio/en/screen-window-capture/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/en/scroll-viewport",
+      "slug": "scroll-viewport",
+      "name": "obs-studio-scroll-viewport",
+      "title": "Scroll speed and viewport limits",
+      "description": "Calculate a repeat period from source size and speed and restrict the visible scrolling area.",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Scroll",
+        "Horizontal Speed",
+        "Loop"
+      ],
+      "sources": [
+        {
+          "title": "Scroll Filter",
+          "url": "https://obsproject.com/kb/scroll-filter"
+        },
+        {
+          "title": "OBS Studio · obs-filters · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/obs-filters/data/locale/en-US.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/en/scroll-viewport/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/en/scroll-viewport/SKILL.md",
+      "webPath": "skills/video/obs-studio/en/scroll-viewport/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/en/scroll-viewport/",
+      "assets": [
+        "skills/video/obs-studio/en/scroll-viewport/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/en/sidechain-ducking",
+      "slug": "sidechain-ducking",
+      "name": "obs-studio-sidechain-ducking",
+      "title": "Sidechain ducking with a microphone",
+      "description": "Use a microphone as the compressor detector to lower a separate background source only during speech.",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Compressor",
+        "Sidechain/Ducking Source",
+        "Ducking"
+      ],
+      "sources": [
+        {
+          "title": "Compressor Filter",
+          "url": "https://obsproject.com/kb/compressor-filter"
+        },
+        {
+          "title": "OBS Studio · obs-filters · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/obs-filters/data/locale/en-US.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/en/sidechain-ducking/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/en/sidechain-ducking/SKILL.md",
+      "webPath": "skills/video/obs-studio/en/sidechain-ducking/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/en/sidechain-ducking/",
+      "assets": [
+        "skills/video/obs-studio/en/sidechain-ducking/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/en/source-references",
+      "slug": "source-references",
+      "name": "obs-studio-source-references",
+      "title": "Shared sources and independent duplicates",
+      "description": "Separate scene-item transforms from source properties when copying inputs between scenes.",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Paste (Reference)",
+        "Paste (Duplicate)",
+        "Filters"
+      ],
+      "sources": [
+        {
+          "title": "Sources Guide",
+          "url": "https://obsproject.com/kb/sources-guide"
+        },
+        {
+          "title": "Keyboard Shortcuts",
+          "url": "https://obsproject.com/kb/keyboard-shortcuts"
+        },
+        {
+          "title": "OBS Studio · frontend · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/frontend/data/locale/en-US.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/en/source-references/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/en/source-references/SKILL.md",
+      "webPath": "skills/video/obs-studio/en/source-references/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/en/source-references/",
+      "assets": [
+        "skills/video/obs-studio/en/source-references/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/en/source-scaling-delay",
+      "slug": "source-scaling-delay",
+      "name": "obs-studio-source-scaling-delay",
+      "title": "Source scaling and render delay",
+      "description": "Resize a source before later filters and delay an early picture by a measured number of frames.",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Scaling/Aspect Ratio",
+        "Render Delay",
+        "Scale Filtering"
+      ],
+      "sources": [
+        {
+          "title": "Scaling/Aspect Ratio Filter",
+          "url": "https://obsproject.com/kb/scaling-aspect-ratio-filter"
+        },
+        {
+          "title": "Render Delay Filter",
+          "url": "https://obsproject.com/kb/render-delay-filter"
+        },
+        {
+          "title": "OBS Studio · obs-filters · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/obs-filters/data/locale/en-US.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/en/source-scaling-delay/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/en/source-scaling-delay/SKILL.md",
+      "webPath": "skills/video/obs-studio/en/source-scaling-delay/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/en/source-scaling-delay/",
+      "assets": [
+        "skills/video/obs-studio/en/source-scaling-delay/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/en/source-visibility-transitions",
+      "slug": "source-visibility-transitions",
+      "name": "obs-studio-source-visibility-transitions",
+      "title": "Source show and hide transitions",
+      "description": "Assign separate entrance and exit effects to one item while the scene stays on air.",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Show Transition",
+        "Hide Transition",
+        "Duration"
+      ],
+      "sources": [
+        {
+          "title": "Sources Guide",
+          "url": "https://obsproject.com/kb/sources-guide"
+        },
+        {
+          "title": "OBS Studio · obs-transitions · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/obs-transitions/data/locale/en-US.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/en/source-visibility-transitions/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/en/source-visibility-transitions/SKILL.md",
+      "webPath": "skills/video/obs-studio/en/source-visibility-transitions/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/en/source-visibility-transitions/",
+      "assets": [
+        "skills/video/obs-studio/en/source-visibility-transitions/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/en/stats-lag-diagnosis",
+      "slug": "stats-lag-diagnosis",
+      "name": "obs-studio-stats-lag-diagnosis",
+      "title": "Stats and frame loss diagnosis",
+      "description": "Distinguish rendering misses, encoding skips and network drops using separate counters and frame budgets.",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Stats",
+        "Frames missed due to rendering lag",
+        "Skipped frames due to encoding lag",
+        "Dropped Frames (Network)"
+      ],
+      "sources": [
+        {
+          "title": "Encoding Performance Troubleshooting",
+          "url": "https://obsproject.com/kb/encoding-performance-troubleshooting"
+        },
+        {
+          "title": "Stream Connection Troubleshooting",
+          "url": "https://obsproject.com/kb/stream-connection-troubleshooting"
+        },
+        {
+          "title": "OBS Studio · frontend · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/frontend/data/locale/en-US.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/en/stats-lag-diagnosis/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/en/stats-lag-diagnosis/SKILL.md",
+      "webPath": "skills/video/obs-studio/en/stats-lag-diagnosis/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/en/stats-lag-diagnosis/",
+      "assets": [
+        "skills/video/obs-studio/en/stats-lag-diagnosis/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/en/stinger-track-matte",
+      "slug": "stinger-track-matte",
+      "name": "obs-studio-stinger-track-matte",
+      "title": "Track matte layouts and pixel mixing",
+      "description": "Pack a Stinger overlay with a synchronized matte and map grayscale to scene visibility.",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Stinger",
+        "Use a Track Matte",
+        "Matte Layout"
+      ],
+      "sources": [
+        {
+          "title": "Track Matte Stinger Transitions",
+          "url": "https://obsproject.com/kb/track-matte-stinger-transitions"
+        },
+        {
+          "title": "OBS Studio · obs-transitions · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/obs-transitions/data/locale/en-US.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/en/stinger-track-matte/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/en/stinger-track-matte/SKILL.md",
+      "webPath": "skills/video/obs-studio/en/stinger-track-matte/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/en/stinger-track-matte/",
+      "assets": [
+        "skills/video/obs-studio/en/stinger-track-matte/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/en/stinger-transition-point",
+      "slug": "stinger-transition-point",
+      "name": "obs-studio-stinger-transition-point",
+      "title": "Stinger transition point and audio fade",
+      "description": "Place a scene cut behind an opaque video frame and choose when the outgoing audio fades.",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Stinger",
+        "Transition Point",
+        "Audio Fade Style"
+      ],
+      "sources": [
+        {
+          "title": "Track Matte Stinger Transitions",
+          "url": "https://obsproject.com/kb/track-matte-stinger-transitions"
+        },
+        {
+          "title": "OBS Studio · obs-transitions · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/obs-transitions/data/locale/en-US.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/en/stinger-transition-point/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/en/stinger-transition-point/SKILL.md",
+      "webPath": "skills/video/obs-studio/en/stinger-transition-point/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/en/stinger-transition-point/",
+      "assets": [
+        "skills/video/obs-studio/en/stinger-transition-point/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/en/stream-service-reconnect",
+      "slug": "stream-service-reconnect",
+      "name": "obs-studio-stream-service-reconnect",
+      "title": "Stream servers, delay and reconnection",
+      "description": "Configure a service or custom ingest endpoint and distinguish delayed delivery from reconnect timing.",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Stream",
+        "Server",
+        "Stream Delay",
+        "Automatically Reconnect"
+      ],
+      "sources": [
+        {
+          "title": "Stream Connection Troubleshooting",
+          "url": "https://obsproject.com/kb/stream-connection-troubleshooting"
+        },
+        {
+          "title": "SRT Protocol Streaming Guide",
+          "url": "https://obsproject.com/kb/srt-protocol-streaming-guide"
+        },
+        {
+          "title": "OBS Studio · frontend · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/frontend/data/locale/en-US.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/en/stream-service-reconnect/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/en/stream-service-reconnect/SKILL.md",
+      "webPath": "skills/video/obs-studio/en/stream-service-reconnect/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/en/stream-service-reconnect/",
+      "assets": [
+        "skills/video/obs-studio/en/stream-service-reconnect/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/en/studio-mode",
+      "slug": "studio-mode",
+      "name": "obs-studio-studio-mode",
+      "title": "Studio Mode and scene duplication",
+      "description": "Stage layout changes in Preview, take them to Program and control which source edits remain shared.",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Studio Mode",
+        "Preview",
+        "Program",
+        "Duplicate Scene"
+      ],
+      "sources": [
+        {
+          "title": "OBS Studio Overview Guide",
+          "url": "https://obsproject.com/kb/obs-studio-overview"
+        },
+        {
+          "title": "OBS Studio · frontend · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/frontend/data/locale/en-US.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/en/studio-mode/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/en/studio-mode/SKILL.md",
+      "webPath": "skills/video/obs-studio/en/studio-mode/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/en/studio-mode/",
+      "assets": [
+        "skills/video/obs-studio/en/studio-mode/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/en/transform-bounds",
+      "slug": "transform-bounds",
+      "name": "obs-studio-transform-bounds",
+      "title": "Transform anchors and bounding box scaling",
+      "description": "Calculate inner fit, outer cover and stretch, then align or clip the result within the box.",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Transform",
+        "Bounding Box Type",
+        "Crop to Bounding Box"
+      ],
+      "sources": [
+        {
+          "title": "Keyboard Shortcuts",
+          "url": "https://obsproject.com/kb/keyboard-shortcuts"
+        },
+        {
+          "title": "OBS Studio · frontend · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/frontend/data/locale/en-US.ini"
+        },
+        {
+          "title": "OBS Studio 31.0 · frontend · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/31.0.0/UI/data/locale/en-US.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/en/transform-bounds/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/en/transform-bounds/SKILL.md",
+      "webPath": "skills/video/obs-studio/en/transform-bounds/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/en/transform-bounds/",
+      "assets": [
+        "skills/video/obs-studio/en/transform-bounds/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/en/twitch-vod-track",
+      "slug": "twitch-vod-track",
+      "name": "obs-studio-twitch-vod-track",
+      "title": "Twitch live and VOD mixes",
+      "description": "Route a complete live mix and a different archive mix without changing local recording tracks.",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Twitch VOD Track",
+        "Streaming",
+        "Tracks"
+      ],
+      "sources": [
+        {
+          "title": "Twitch VOD Track Guide",
+          "url": "https://obsproject.com/kb/twitch-vod-track-guide"
+        },
+        {
+          "title": "Multiple Audio Track Recording Guide",
+          "url": "https://obsproject.com/kb/multiple-audio-track-recording-guide"
+        }
+      ],
+      "path": "skills/video/obs-studio/en/twitch-vod-track/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/en/twitch-vod-track/SKILL.md",
+      "webPath": "skills/video/obs-studio/en/twitch-vod-track/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/en/twitch-vod-track/",
+      "assets": [
+        "skills/video/obs-studio/en/twitch-vod-track/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/en/virtual-camera-routing",
+      "slug": "virtual-camera-routing",
+      "name": "obs-studio-virtual-camera-routing",
+      "title": "Virtual Camera output selection",
+      "description": "Route Program, Preview, one scene or one source to a camera consumer independently of the stream.",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Virtual Camera",
+        "Output Type",
+        "Output Selection"
+      ],
+      "sources": [
+        {
+          "title": "Virtual Camera Guide",
+          "url": "https://obsproject.com/kb/virtual-camera-guide"
+        },
+        {
+          "title": "Virtual Camera Troubleshooting",
+          "url": "https://obsproject.com/kb/virtual-camera-troubleshooting"
+        },
+        {
+          "title": "OBS Studio · frontend · en-US",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/frontend/data/locale/en-US.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/en/virtual-camera-routing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/en/virtual-camera-routing/SKILL.md",
+      "webPath": "skills/video/obs-studio/en/virtual-camera-routing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/en/virtual-camera-routing/",
+      "assets": [
+        "skills/video/obs-studio/en/virtual-camera-routing/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/en/websocket-sessions",
+      "slug": "websocket-sessions",
+      "name": "obs-studio-websocket-sessions",
+      "title": "WebSocket server and client sessions",
+      "description": "Connect a remote controller and distinguish server availability from an identified session.",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "WebSocket Server Settings",
+        "Enable Authentication",
+        "Connected WebSocket Sessions"
+      ],
+      "sources": [
+        {
+          "title": "Remote Control Guide",
+          "url": "https://obsproject.com/kb/remote-control-guide"
+        },
+        {
+          "title": "OBS Studio · obs-websocket · en-US",
+          "url": "https://github.com/obsproject/obs-websocket/blob/master/data/locale/en-US.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/en/websocket-sessions/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/en/websocket-sessions/SKILL.md",
+      "webPath": "skills/video/obs-studio/en/websocket-sessions/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/en/websocket-sessions/",
+      "assets": [
+        "skills/video/obs-studio/en/websocket-sessions/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/zh-CN/alignment-snapping",
+      "slug": "alignment-snapping",
+      "name": "obs-studio-alignment-snapping",
+      "title": "源吸附与像素对齐",
+      "description": "用画布参考线吸附源，临时绕过吸附并按坐标定位。",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "源对齐吸附",
+        "吸附敏感度",
+        "屏幕居中"
+      ],
+      "sources": [
+        {
+          "title": "Keyboard Shortcuts",
+          "url": "https://obsproject.com/zh-cn/kb/keyboard-shortcuts"
+        },
+        {
+          "title": "OBS Studio · frontend · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/frontend/data/locale/zh-CN.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/zh-CN/alignment-snapping/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/zh-CN/alignment-snapping/SKILL.md",
+      "webPath": "skills/video/obs-studio/zh-CN/alignment-snapping/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/zh-CN/alignment-snapping/",
+      "assets": [
+        "skills/video/obs-studio/zh-CN/alignment-snapping/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/zh-CN/application-audio-routing",
+      "slug": "application-audio-routing",
+      "name": "obs-studio-application-audio-routing",
+      "title": "全局设备与应用音频采集",
+      "description": "分别采集桌面、麦克风和应用声音，避免重复录入同一播放信号。",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "全局音频设备",
+        "macOS 音频采集",
+        "应用程序音频采集（测试）"
+      ],
+      "sources": [
+        {
+          "title": "Application Audio Capture Guide",
+          "url": "https://obsproject.com/zh-cn/kb/application-audio-capture-guide"
+        },
+        {
+          "title": "macOS Desktop Audio Capture Guide",
+          "url": "https://obsproject.com/zh-cn/kb/macos-desktop-audio-capture-guide"
+        },
+        {
+          "title": "OBS Studio · win-wasapi · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/win-wasapi/data/locale/zh-CN.ini"
+        },
+        {
+          "title": "OBS Studio · mac-capture · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/mac-capture/data/locale/zh-CN.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/zh-CN/application-audio-routing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/zh-CN/application-audio-routing/SKILL.md",
+      "webPath": "skills/video/obs-studio/zh-CN/application-audio-routing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/zh-CN/application-audio-routing/",
+      "assets": [
+        "skills/video/obs-studio/zh-CN/application-audio-routing/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/zh-CN/audio-monitoring",
+      "slug": "audio-monitoring",
+      "name": "obs-studio-audio-monitoring",
+      "title": "音频监听与输出路径",
+      "description": "分别把源送往耳机、输出音轨或两者，避免桌面回采。",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "音频监听",
+        "监听设备",
+        "监听并输出"
+      ],
+      "sources": [
+        {
+          "title": "Audio Mixer Guide",
+          "url": "https://obsproject.com/zh-cn/kb/audio-mixer-guide"
+        },
+        {
+          "title": "OBS Studio · frontend · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/frontend/data/locale/zh-CN.ini"
+        },
+        {
+          "title": "OBS Studio 31.0 · frontend · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/31.0.0/UI/data/locale/zh-CN.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/zh-CN/audio-monitoring/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/zh-CN/audio-monitoring/SKILL.md",
+      "webPath": "skills/video/obs-studio/zh-CN/audio-monitoring/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/zh-CN/audio-monitoring/",
+      "assets": [
+        "skills/video/obs-studio/zh-CN/audio-monitoring/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/zh-CN/browser-source",
+      "slug": "browser-source",
+      "name": "obs-studio-browser-source",
+      "title": "浏览器源的视口、生命周期与音频",
+      "description": "独立设置网页视口与场景缩放，控制重载、交互和混音器音频。",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "浏览器",
+        "自定义 CSS",
+        "通过OBS控制音频",
+        "交互"
+      ],
+      "sources": [
+        {
+          "title": "Browser Source",
+          "url": "https://obsproject.com/zh-cn/kb/browser-source"
+        },
+        {
+          "title": "OBS Studio · obs-browser · zh-CN",
+          "url": "https://github.com/obsproject/obs-browser/blob/master/data/locale/zh-CN.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/zh-CN/browser-source/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/zh-CN/browser-source/SKILL.md",
+      "webPath": "skills/video/obs-studio/zh-CN/browser-source/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/zh-CN/browser-source/",
+      "assets": [
+        "skills/video/obs-studio/zh-CN/browser-source/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/zh-CN/canvas-output-scaling",
+      "slug": "canvas-output-scaling",
+      "name": "obs-studio-canvas-output-scaling",
+      "title": "画布分辨率、输出缩放与帧率",
+      "description": "保持布局坐标稳定，单独改变输出尺寸、缩小算法与帧率。",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "基础（画布）分辨率",
+        "输出 (缩放) 分辨率",
+        "缩小算法",
+        "分数帧率"
+      ],
+      "sources": [
+        {
+          "title": "Aspect Ratio Guide",
+          "url": "https://obsproject.com/zh-cn/kb/aspect-ratio-guide"
+        },
+        {
+          "title": "Encoding Performance Troubleshooting",
+          "url": "https://obsproject.com/kb/encoding-performance-troubleshooting"
+        },
+        {
+          "title": "OBS Studio · frontend · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/frontend/data/locale/zh-CN.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/zh-CN/canvas-output-scaling/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/zh-CN/canvas-output-scaling/SKILL.md",
+      "webPath": "skills/video/obs-studio/zh-CN/canvas-output-scaling/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/zh-CN/canvas-output-scaling/",
+      "assets": [
+        "skills/video/obs-studio/zh-CN/canvas-output-scaling/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/zh-CN/capture-device-timing",
+      "slug": "capture-device-timing",
+      "name": "obs-studio-capture-device-timing",
+      "title": "视频采集设备的缓冲与输入范围",
+      "description": "协商摄像机模式，平衡延迟与抖动，正确解释输入视频电平。",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "视频采集设备",
+        "缓冲",
+        "色彩范围"
+      ],
+      "sources": [
+        {
+          "title": "Video Capture Sources",
+          "url": "https://obsproject.com/zh-cn/kb/video-capture-sources"
+        },
+        {
+          "title": "OBS Studio · mac-avcapture · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/mac-avcapture/data/locale/zh-CN.ini"
+        },
+        {
+          "title": "OBS Studio · win-dshow · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/win-dshow/data/locale/zh-CN.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/zh-CN/capture-device-timing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/zh-CN/capture-device-timing/SKILL.md",
+      "webPath": "skills/video/obs-studio/zh-CN/capture-device-timing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/zh-CN/capture-device-timing/",
+      "assets": [
+        "skills/video/obs-studio/zh-CN/capture-device-timing/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/zh-CN/chroma-color-luma-key",
+      "slug": "chroma-color-luma-key",
+      "name": "obs-studio-chroma-color-luma-key",
+      "title": "色度键、色值与亮度键的选择",
+      "description": "分别按背景色度、图形颜色或明暗范围抠像，独立调整边缘。",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "色度键",
+        "色值",
+        "亮度键"
+      ],
+      "sources": [
+        {
+          "title": "Chroma Key Filter",
+          "url": "https://obsproject.com/zh-cn/kb/chroma-key-filter"
+        },
+        {
+          "title": "Color Key Filter",
+          "url": "https://obsproject.com/zh-cn/kb/color-key-filter"
+        },
+        {
+          "title": "Luma Key Filter",
+          "url": "https://obsproject.com/zh-cn/kb/luma-key-filter"
+        },
+        {
+          "title": "OBS Studio · obs-filters · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/obs-filters/data/locale/zh-CN.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/zh-CN/chroma-color-luma-key/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/zh-CN/chroma-color-luma-key/SKILL.md",
+      "webPath": "skills/video/obs-studio/zh-CN/chroma-color-luma-key/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/zh-CN/chroma-color-luma-key/",
+      "assets": [
+        "skills/video/obs-studio/zh-CN/chroma-color-luma-key/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/zh-CN/color-correction-lut",
+      "slug": "color-correction-lut",
+      "name": "obs-studio-color-correction-lut",
+      "title": "色彩校正与 LUT 强度",
+      "description": "安排 SDR 明暗调整与查找表的顺序，控制变换颜色与输入的混合量。",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "色彩校正",
+        "应用 LUT",
+        "量"
+      ],
+      "sources": [
+        {
+          "title": "Color Correction Filter",
+          "url": "https://obsproject.com/zh-cn/kb/color-correction-filter"
+        },
+        {
+          "title": "Apply LUT Filter",
+          "url": "https://obsproject.com/zh-cn/kb/apply-lut-filter"
+        },
+        {
+          "title": "OBS Studio · obs-filters · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/obs-filters/data/locale/zh-CN.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/zh-CN/color-correction-lut/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/zh-CN/color-correction-lut/SKILL.md",
+      "webPath": "skills/video/obs-studio/zh-CN/color-correction-lut/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/zh-CN/color-correction-lut/",
+      "assets": [
+        "skills/video/obs-studio/zh-CN/color-correction-lut/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/zh-CN/color-format-hdr",
+      "slug": "color-format-hdr",
+      "name": "obs-studio-color-format-hdr",
+      "title": "SDR 与 HDR 色彩格式及范围",
+      "description": "让输出流程中的位深、传递函数、信号范围和编码器能力匹配。",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "色彩格式",
+        "色彩空间",
+        "色彩范围",
+        "P010",
+        "HDR"
+      ],
+      "sources": [
+        {
+          "title": "Video Capture Devices with HDR support",
+          "url": "https://obsproject.com/zh-cn/kb/video-capture-devices-with-hdr-support"
+        },
+        {
+          "title": "Audio/Video Formats Guide",
+          "url": "https://obsproject.com/zh-cn/kb/audio-video-formats-guide"
+        },
+        {
+          "title": "OBS Studio · frontend · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/frontend/data/locale/zh-CN.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/zh-CN/color-format-hdr/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/zh-CN/color-format-hdr/SKILL.md",
+      "webPath": "skills/video/obs-studio/zh-CN/color-format-hdr/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/zh-CN/color-format-hdr/",
+      "assets": [
+        "skills/video/obs-studio/zh-CN/color-format-hdr/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/zh-CN/compressor-dynamics",
+      "slug": "compressor-dynamics",
+      "name": "obs-studio-compressor-dynamics",
+      "title": "压缩器阈值与增益补偿",
+      "description": "计算稳定信号的增益衰减，按语音变化调整压缩起始与释放时间。",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "压缩器",
+        "比率",
+        "输出增益"
+      ],
+      "sources": [
+        {
+          "title": "Compressor Filter",
+          "url": "https://obsproject.com/zh-cn/kb/compressor-filter"
+        },
+        {
+          "title": "OBS Studio · obs-filters · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/obs-filters/data/locale/zh-CN.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/zh-CN/compressor-dynamics/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/zh-CN/compressor-dynamics/SKILL.md",
+      "webPath": "skills/video/obs-studio/zh-CN/compressor-dynamics/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/zh-CN/compressor-dynamics/",
+      "assets": [
+        "skills/video/obs-studio/zh-CN/compressor-dynamics/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/zh-CN/configuration-wizard",
+      "slug": "configuration-wizard",
+      "name": "obs-studio-configuration-wizard",
+      "title": "自动配置向导与配置文件测试",
+      "description": "用不同配置文件比较经过带宽测试的直播设置和本地录制设置。",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "自动配置向导",
+        "配置文件",
+        "优先选择硬件编码"
+      ],
+      "sources": [
+        {
+          "title": "Quick Start Guide",
+          "url": "https://obsproject.com/zh-cn/kb/quick-start-guide"
+        },
+        {
+          "title": "Profiles",
+          "url": "https://obsproject.com/zh-cn/kb/profiles"
+        },
+        {
+          "title": "OBS Studio · frontend · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/frontend/data/locale/zh-CN.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/zh-CN/configuration-wizard/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/zh-CN/configuration-wizard/SKILL.md",
+      "webPath": "skills/video/obs-studio/zh-CN/configuration-wizard/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/zh-CN/configuration-wizard/",
+      "assets": [
+        "skills/video/obs-studio/zh-CN/configuration-wizard/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/zh-CN/crop-pad",
+      "slug": "crop-pad",
+      "name": "obs-studio-crop-pad",
+      "title": "场景项裁剪与源填充",
+      "description": "用边框手柄单独裁剪一次放置，或用滤镜改变共享源尺寸。",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "裁剪",
+        "裁剪/填充",
+        "相对"
+      ],
+      "sources": [
+        {
+          "title": "Keyboard Shortcuts",
+          "url": "https://obsproject.com/zh-cn/kb/keyboard-shortcuts"
+        },
+        {
+          "title": "Crop/Pad Filter",
+          "url": "https://obsproject.com/zh-cn/kb/crop-pad-filter"
+        },
+        {
+          "title": "OBS Studio · obs-filters · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/obs-filters/data/locale/zh-CN.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/zh-CN/crop-pad/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/zh-CN/crop-pad/SKILL.md",
+      "webPath": "skills/video/obs-studio/zh-CN/crop-pad/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/zh-CN/crop-pad/",
+      "assets": [
+        "skills/video/obs-studio/zh-CN/crop-pad/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/zh-CN/custom-ffmpeg-output",
+      "slug": "custom-ffmpeg-output",
+      "name": "obs-studio-custom-ffmpeg-output",
+      "title": "自定义 FFmpeg 输出与编解码器映射",
+      "description": "将录制音轨送到文件或网址，区分混流器参数与编码器参数。",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "自定义输出 (FFmpeg)",
+        "容器格式",
+        "关键帧间隔（帧）",
+        "SRT"
+      ],
+      "sources": [
+        {
+          "title": "SRT Protocol Streaming Guide",
+          "url": "https://obsproject.com/zh-cn/kb/srt-protocol-streaming-guide"
+        },
+        {
+          "title": "Audio/Video Formats Guide",
+          "url": "https://obsproject.com/zh-cn/kb/audio-video-formats-guide"
+        },
+        {
+          "title": "OBS Studio · frontend · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/frontend/data/locale/zh-CN.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/zh-CN/custom-ffmpeg-output/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/zh-CN/custom-ffmpeg-output/SKILL.md",
+      "webPath": "skills/video/obs-studio/zh-CN/custom-ffmpeg-output/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/zh-CN/custom-ffmpeg-output/",
+      "assets": [
+        "skills/video/obs-studio/zh-CN/custom-ffmpeg-output/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/zh-CN/docks-browser-panels",
+      "slug": "docks-browser-panels",
+      "name": "obs-studio-docks-browser-panels",
+      "title": "停靠窗口布局与自定义网页面板",
+      "description": "组合标签页、浮动和还原面板，将操作网页放在画布之外。",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "停靠窗口",
+        "自定义浏览器停靠窗口",
+        "锁定停靠窗口"
+      ],
+      "sources": [
+        {
+          "title": "OBS Studio Overview Guide",
+          "url": "https://obsproject.com/zh-cn/kb/obs-studio-overview"
+        },
+        {
+          "title": "OBS Studio · frontend · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/frontend/data/locale/zh-CN.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/zh-CN/docks-browser-panels/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/zh-CN/docks-browser-panels/SKILL.md",
+      "webPath": "skills/video/obs-studio/zh-CN/docks-browser-panels/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/zh-CN/docks-browser-panels/",
+      "assets": [
+        "skills/video/obs-studio/zh-CN/docks-browser-panels/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/zh-CN/encoder-selection",
+      "slug": "encoder-selection",
+      "name": "obs-studio-encoder-selection",
+      "title": "硬件编码器与 x264 负载",
+      "description": "按平台选择支持目标编码格式的编码器，区分编码预设开销与渲染负载。",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "VideoToolbox",
+        "NVENC",
+        "QSV",
+        "AMF",
+        "x264"
+      ],
+      "sources": [
+        {
+          "title": "Recording Encoder Presets Guide",
+          "url": "https://obsproject.com/zh-cn/kb/recording-encoder-presets-guide"
+        },
+        {
+          "title": "Advanced NVENC Options (31.0)",
+          "url": "https://obsproject.com/zh-cn/kb/advanced-nvenc-options"
+        },
+        {
+          "title": "OBS Studio · mac-videotoolbox · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/mac-videotoolbox/data/locale/zh-CN.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/zh-CN/encoder-selection/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/zh-CN/encoder-selection/SKILL.md",
+      "webPath": "skills/video/obs-studio/zh-CN/encoder-selection/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/zh-CN/encoder-selection/",
+      "assets": [
+        "skills/video/obs-studio/zh-CN/encoder-selection/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/zh-CN/equalizer-vst",
+      "slug": "equalizer-vst",
+      "name": "obs-studio-equalizer-vst",
+      "title": "三段均衡与 VST 2.x 效果",
+      "description": "调整宽频段音色，或在源滤镜链中插入兼容的外部处理器。",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "3段式均衡器",
+        "VST 2.x 插件",
+        "打开插件界面"
+      ],
+      "sources": [
+        {
+          "title": "Filters Guide",
+          "url": "https://obsproject.com/zh-cn/kb/filters-guide"
+        },
+        {
+          "title": "Plugins Guide",
+          "url": "https://obsproject.com/zh-cn/kb/plugins-guide"
+        },
+        {
+          "title": "OBS Studio · obs-filters · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/obs-filters/data/locale/zh-CN.ini"
+        },
+        {
+          "title": "OBS Studio · obs-vst · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/obs-vst/data/locale/zh-CN.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/zh-CN/equalizer-vst/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/zh-CN/equalizer-vst/SKILL.md",
+      "webPath": "skills/video/obs-studio/zh-CN/equalizer-vst/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/zh-CN/equalizer-vst/",
+      "assets": [
+        "skills/video/obs-studio/zh-CN/equalizer-vst/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/zh-CN/expander-detection",
+      "slug": "expander-detection",
+      "name": "obs-studio-expander-detection",
+      "title": "扩展效果的比率与检测方式",
+      "description": "按比例衰减轻声信号，通过均方根或峰值检测控制开启响应。",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "扩展效果",
+        "检测",
+        "RMS"
+      ],
+      "sources": [
+        {
+          "title": "Expander Filter",
+          "url": "https://obsproject.com/zh-cn/kb/expander-filter"
+        },
+        {
+          "title": "OBS Studio · obs-filters · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/obs-filters/data/locale/zh-CN.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/zh-CN/expander-detection/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/zh-CN/expander-detection/SKILL.md",
+      "webPath": "skills/video/obs-studio/zh-CN/expander-detection/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/zh-CN/expander-detection/",
+      "assets": [
+        "skills/video/obs-studio/zh-CN/expander-detection/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/zh-CN/game-capture",
+      "slug": "game-capture",
+      "name": "obs-studio-game-capture",
+      "title": "Windows 游戏采集的目标匹配",
+      "description": "按全屏、指定窗口或快捷键选取目标，控制浮窗和采集帧率。",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "游戏采集",
+        "模式",
+        "限制采集帧率"
+      ],
+      "sources": [
+        {
+          "title": "Game Capture Setup Guide",
+          "url": "https://obsproject.com/zh-cn/kb/game-capture-setup-guide"
+        },
+        {
+          "title": "Game Capture Source",
+          "url": "https://obsproject.com/zh-cn/kb/game-capture-source"
+        },
+        {
+          "title": "OBS Studio · win-capture · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/win-capture/data/locale/zh-CN.ini"
+        },
+        {
+          "title": "OBS Studio · mac-capture · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/mac-capture/data/locale/zh-CN.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/zh-CN/game-capture/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/zh-CN/game-capture/SKILL.md",
+      "webPath": "skills/video/obs-studio/zh-CN/game-capture/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/zh-CN/game-capture/",
+      "assets": [
+        "skills/video/obs-studio/zh-CN/game-capture/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/zh-CN/hotkey-focus-talk",
+      "slug": "hotkey-focus-talk",
+      "name": "obs-studio-hotkey-focus-talk",
+      "title": "快捷键焦点与按住讲话的延时",
+      "description": "区分编辑快捷操作和全局热键，调整松键后的麦克风延时。",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "快捷键",
+        "快捷键与窗口焦点",
+        "按住讲话",
+        "按住静音"
+      ],
+      "sources": [
+        {
+          "title": "Keyboard Shortcuts",
+          "url": "https://obsproject.com/zh-cn/kb/keyboard-shortcuts"
+        },
+        {
+          "title": "macOS Permissions Guide",
+          "url": "https://obsproject.com/zh-cn/kb/macos-permissions-guide"
+        },
+        {
+          "title": "OBS Studio · frontend · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/frontend/data/locale/zh-CN.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/zh-CN/hotkey-focus-talk/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/zh-CN/hotkey-focus-talk/SKILL.md",
+      "webPath": "skills/video/obs-studio/zh-CN/hotkey-focus-talk/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/zh-CN/hotkey-focus-talk/",
+      "assets": [
+        "skills/video/obs-studio/zh-CN/hotkey-focus-talk/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/zh-CN/hybrid-mp4-remux",
+      "slug": "hybrid-mp4-remux",
+      "name": "obs-studio-hybrid-mp4-remux",
+      "title": "混合 MP4 与 MKV 转封装",
+      "description": "选择可恢复的录制路径，无需重新编码视频即可得到 MP4。",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "混合 MP4 (.mp4)",
+        "MKV",
+        "录像转封装"
+      ],
+      "sources": [
+        {
+          "title": "Hybrid MP4 & Hybrid MOV Formats",
+          "url": "https://obsproject.com/zh-cn/kb/hybrid-mp4"
+        },
+        {
+          "title": "Standard Recording Output Guide",
+          "url": "https://obsproject.com/zh-cn/kb/standard-recording-output-guide"
+        },
+        {
+          "title": "OBS Studio · frontend · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/frontend/data/locale/zh-CN.ini"
+        },
+        {
+          "title": "OBS Studio 31.0 · frontend · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/31.0.0/UI/data/locale/zh-CN.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/zh-CN/hybrid-mp4-remux/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/zh-CN/hybrid-mp4-remux/SKILL.md",
+      "webPath": "skills/video/obs-studio/zh-CN/hybrid-mp4-remux/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/zh-CN/hybrid-mp4-remux/",
+      "assets": [
+        "skills/video/obs-studio/zh-CN/hybrid-mp4-remux/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/zh-CN/image-mask-blend",
+      "slug": "image-mask-blend",
+      "name": "obs-studio-image-mask-blend",
+      "title": "图像蒙版、透明通道与混合模式",
+      "description": "指定蒙版通道，保留图像比例，区分透明度遮挡和 RGB 混合。",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "图像蒙版/混合",
+        "Alpha 蒙版（颜色通道）",
+        "Alpha 蒙版（Alpha 通道）"
+      ],
+      "sources": [
+        {
+          "title": "Image Mask/Blend Filter",
+          "url": "https://obsproject.com/zh-cn/kb/image-mask-blend-filter"
+        },
+        {
+          "title": "OBS Studio · obs-filters · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/obs-filters/data/locale/zh-CN.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/zh-CN/image-mask-blend/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/zh-CN/image-mask-blend/SKILL.md",
+      "webPath": "skills/video/obs-studio/zh-CN/image-mask-blend/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/zh-CN/image-mask-blend/",
+      "assets": [
+        "skills/video/obs-studio/zh-CN/image-mask-blend/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/zh-CN/limiter-headroom",
+      "slug": "limiter-headroom",
+      "name": "obs-studio-limiter-headroom",
+      "title": "限幅上限与混音余量",
+      "description": "在处理链末端限制单源峰值，并为推子增益与多源叠加留出余量。",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "限幅",
+        "阈值",
+        "真峰值 (更高的 CPU 使用率)"
+      ],
+      "sources": [
+        {
+          "title": "Limiter Filter",
+          "url": "https://obsproject.com/zh-cn/kb/limiter-filter"
+        },
+        {
+          "title": "Audio Mixer Guide",
+          "url": "https://obsproject.com/zh-cn/kb/audio-mixer-guide"
+        },
+        {
+          "title": "OBS Studio · obs-filters · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/obs-filters/data/locale/zh-CN.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/zh-CN/limiter-headroom/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/zh-CN/limiter-headroom/SKILL.md",
+      "webPath": "skills/video/obs-studio/zh-CN/limiter-headroom/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/zh-CN/limiter-headroom/",
+      "assets": [
+        "skills/video/obs-studio/zh-CN/limiter-headroom/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/zh-CN/media-vlc-playback",
+      "slug": "media-vlc-playback",
+      "name": "obs-studio-media-vlc-playback",
+      "title": "媒体播放与 VLC 列表的可见性行为",
+      "description": "源离开活动场景时，在重新开始、暂停和持续播放之间选择。",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "媒体源",
+        "VLC 视频源",
+        "可见性行为"
+      ],
+      "sources": [
+        {
+          "title": "Media Sources",
+          "url": "https://obsproject.com/zh-cn/kb/media-sources"
+        },
+        {
+          "title": "OBS Studio · obs-ffmpeg · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/obs-ffmpeg/data/locale/zh-CN.ini"
+        },
+        {
+          "title": "OBS Studio · vlc-video · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/vlc-video/data/locale/zh-CN.ini"
+        },
+        {
+          "title": "OBS Studio 31.0 · obs-ffmpeg · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/31.0.0/plugins/obs-ffmpeg/data/locale/zh-CN.ini"
+        },
+        {
+          "title": "OBS Studio 31.0 · vlc-video · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/31.0.0/plugins/vlc-video/data/locale/zh-CN.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/zh-CN/media-vlc-playback/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/zh-CN/media-vlc-playback/SKILL.md",
+      "webPath": "skills/video/obs-studio/zh-CN/media-vlc-playback/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/zh-CN/media-vlc-playback/",
+      "assets": [
+        "skills/video/obs-studio/zh-CN/media-vlc-playback/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/zh-CN/mixer-mono-sync",
+      "slug": "mixer-mono-sync",
+      "name": "obs-studio-mixer-mono-sync",
+      "title": "混音器增益、单声道、平衡与同步偏移",
+      "description": "把单侧麦克风信号置中，通过录制的同步事件计算毫秒偏移。",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "混音器",
+        "单声道",
+        "平衡",
+        "同步偏移"
+      ],
+      "sources": [
+        {
+          "title": "Audio Mixer Guide",
+          "url": "https://obsproject.com/zh-cn/kb/audio-mixer-guide"
+        },
+        {
+          "title": "OBS Studio · frontend · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/frontend/data/locale/zh-CN.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/zh-CN/mixer-mono-sync/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/zh-CN/mixer-mono-sync/SKILL.md",
+      "webPath": "skills/video/obs-studio/zh-CN/mixer-mono-sync/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/zh-CN/mixer-mono-sync/",
+      "assets": [
+        "skills/video/obs-studio/zh-CN/mixer-mono-sync/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/zh-CN/multitrack-recording",
+      "slug": "multitrack-recording",
+      "name": "obs-studio-multitrack-recording",
+      "title": "六音轨录制与独立音源",
+      "description": "录制完整混音，同时保留麦克风、桌面和通话的独立音轨供剪辑。",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "音轨",
+        "高级音频设置",
+        "录制",
+        "MKV"
+      ],
+      "sources": [
+        {
+          "title": "Multiple Audio Track Recording Guide",
+          "url": "https://obsproject.com/zh-cn/kb/multiple-audio-track-recording-guide"
+        },
+        {
+          "title": "Standard Recording Output Guide",
+          "url": "https://obsproject.com/zh-cn/kb/standard-recording-output-guide"
+        }
+      ],
+      "path": "skills/video/obs-studio/zh-CN/multitrack-recording/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/zh-CN/multitrack-recording/SKILL.md",
+      "webPath": "skills/video/obs-studio/zh-CN/multitrack-recording/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/zh-CN/multitrack-recording/",
+      "assets": [
+        "skills/video/obs-studio/zh-CN/multitrack-recording/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/zh-CN/multitrack-video",
+      "slug": "multitrack-video",
+      "name": "obs-studio-multitrack-video",
+      "title": "多轨视频的带宽与编码路数",
+      "description": "规划多路视频编码的上行总量，区分音轨分配与平台转码。",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "多轨视频",
+        "最大串流带宽",
+        "最大视频轨道数"
+      ],
+      "sources": [
+        {
+          "title": "Transcodes / Transcoding",
+          "url": "https://obsproject.com/zh-cn/kb/transcodes-transcoding"
+        },
+        {
+          "title": "Encoding Performance Troubleshooting",
+          "url": "https://obsproject.com/kb/encoding-performance-troubleshooting"
+        },
+        {
+          "title": "OBS Studio · frontend · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/frontend/data/locale/zh-CN.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/zh-CN/multitrack-video/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/zh-CN/multitrack-video/SKILL.md",
+      "webPath": "skills/video/obs-studio/zh-CN/multitrack-video/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/zh-CN/multitrack-video/",
+      "assets": [
+        "skills/video/obs-studio/zh-CN/multitrack-video/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/zh-CN/multiview-projectors",
+      "slug": "multiview-projectors",
+      "name": "obs-studio-multiview-projectors",
+      "title": "多视图切换与独立投影",
+      "description": "将切换网格、固定场景或当前输出单独送到窗口或整块屏幕。",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "多视图",
+        "投影",
+        "多视图布局"
+      ],
+      "sources": [
+        {
+          "title": "Power of Projectors",
+          "url": "https://obsproject.com/zh-cn/kb/power-of-projectors"
+        },
+        {
+          "title": "OBS Studio · frontend · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/frontend/data/locale/zh-CN.ini"
+        },
+        {
+          "title": "OBS Studio 31.0 · frontend · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/31.0.0/UI/data/locale/zh-CN.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/zh-CN/multiview-projectors/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/zh-CN/multiview-projectors/SKILL.md",
+      "webPath": "skills/video/obs-studio/zh-CN/multiview-projectors/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/zh-CN/multiview-projectors/",
+      "assets": [
+        "skills/video/obs-studio/zh-CN/multiview-projectors/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/zh-CN/nested-scenes-groups",
+      "slug": "nested-scenes-groups",
+      "name": "obs-studio-nested-scenes-groups",
+      "title": "嵌套场景与局部分组",
+      "description": "复用带边框的摄像画面，区分子场景画布和群组内容边界。",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "场景",
+        "群组",
+        "对所选项目进行分组"
+      ],
+      "sources": [
+        {
+          "title": "Sources Guide",
+          "url": "https://obsproject.com/zh-cn/kb/sources-guide"
+        },
+        {
+          "title": "OBS Studio · frontend · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/frontend/data/locale/zh-CN.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/zh-CN/nested-scenes-groups/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/zh-CN/nested-scenes-groups/SKILL.md",
+      "webPath": "skills/video/obs-studio/zh-CN/nested-scenes-groups/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/zh-CN/nested-scenes-groups/",
+      "assets": [
+        "skills/video/obs-studio/zh-CN/nested-scenes-groups/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/zh-CN/noise-gate",
+      "slug": "noise-gate",
+      "name": "obs-studio-noise-gate",
+      "title": "噪声门限的双阈值与时间",
+      "description": "分设开关阈值，通过起效、保持和释放保留语音头尾。",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "噪声门限",
+        "打开阈值",
+        "关闭阈值"
+      ],
+      "sources": [
+        {
+          "title": "Noise Gate Filter",
+          "url": "https://obsproject.com/zh-cn/kb/noise-gate-filter"
+        },
+        {
+          "title": "OBS Studio · obs-filters · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/obs-filters/data/locale/zh-CN.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/zh-CN/noise-gate/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/zh-CN/noise-gate/SKILL.md",
+      "webPath": "skills/video/obs-studio/zh-CN/noise-gate/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/zh-CN/noise-gate/",
+      "assets": [
+        "skills/video/obs-studio/zh-CN/noise-gate/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/zh-CN/noise-suppression",
+      "slug": "noise-suppression",
+      "name": "obs-studio-noise-suppression",
+      "title": "RNNoise 与 Speex 噪声抑制",
+      "description": "选择人声降噪方式，调整 Speex 衰减量，并在电平检测前处理底噪。",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "噪声抑制",
+        "RNNoise",
+        "Speex"
+      ],
+      "sources": [
+        {
+          "title": "Noise Suppression Filter",
+          "url": "https://obsproject.com/zh-cn/kb/noise-suppression-filter"
+        },
+        {
+          "title": "OBS Studio · obs-filters · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/obs-filters/data/locale/zh-CN.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/zh-CN/noise-suppression/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/zh-CN/noise-suppression/SKILL.md",
+      "webPath": "skills/video/obs-studio/zh-CN/noise-suppression/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/zh-CN/noise-suppression/",
+      "assets": [
+        "skills/video/obs-studio/zh-CN/noise-suppression/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/zh-CN/output-modes",
+      "slug": "output-modes",
+      "name": "obs-studio-output-modes",
+      "title": "简单与高级输出模式",
+      "description": "选择复用直播编码或独立设置录像画质和音轨。",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "输出模式",
+        "简单",
+        "高级",
+        "录像质量"
+      ],
+      "sources": [
+        {
+          "title": "Standard Recording Output Guide",
+          "url": "https://obsproject.com/zh-cn/kb/standard-recording-output-guide"
+        },
+        {
+          "title": "Advanced Recording Settings Guide",
+          "url": "https://obsproject.com/zh-cn/kb/advanced-recording-settings-guide"
+        },
+        {
+          "title": "OBS Studio · frontend · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/frontend/data/locale/zh-CN.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/zh-CN/output-modes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/zh-CN/output-modes/SKILL.md",
+      "webPath": "skills/video/obs-studio/zh-CN/output-modes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/zh-CN/output-modes/",
+      "assets": [
+        "skills/video/obs-studio/zh-CN/output-modes/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/zh-CN/profiles-scene-collections",
+      "slug": "profiles-scene-collections",
+      "name": "obs-studio-profiles-scene-collections",
+      "title": "配置文件与场景集合",
+      "description": "独立切换输出参数和场景布局，分别迁移两类设置。",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "配置文件",
+        "场景集合",
+        "全局音频设备"
+      ],
+      "sources": [
+        {
+          "title": "Profiles",
+          "url": "https://obsproject.com/zh-cn/kb/profiles"
+        },
+        {
+          "title": "Scene Collections",
+          "url": "https://obsproject.com/zh-cn/kb/scene-collections"
+        }
+      ],
+      "path": "skills/video/obs-studio/zh-CN/profiles-scene-collections/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/zh-CN/profiles-scene-collections/SKILL.md",
+      "webPath": "skills/video/obs-studio/zh-CN/profiles-scene-collections/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/zh-CN/profiles-scene-collections/",
+      "assets": [
+        "skills/video/obs-studio/zh-CN/profiles-scene-collections/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/zh-CN/rate-control",
+      "slug": "rate-control",
+      "name": "obs-studio-rate-control",
+      "title": "CBR、VBR、CQP 与 CRF 码率控制",
+      "description": "选择码率目标或质量目标，根据实测吞吐量估算录像体积。",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "CBR",
+        "VBR",
+        "CQP",
+        "CRF"
+      ],
+      "sources": [
+        {
+          "title": "Advanced Recording Settings Guide",
+          "url": "https://obsproject.com/zh-cn/kb/advanced-recording-settings-guide"
+        },
+        {
+          "title": "Recording Encoder Presets Guide",
+          "url": "https://obsproject.com/zh-cn/kb/recording-encoder-presets-guide"
+        },
+        {
+          "title": "OBS Studio · obs-nvenc · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/obs-nvenc/data/locale/zh-CN.ini"
+        },
+        {
+          "title": "OBS Studio · obs-x264 · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/obs-x264/data/locale/zh-CN.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/zh-CN/rate-control/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/zh-CN/rate-control/SKILL.md",
+      "webPath": "skills/video/obs-studio/zh-CN/rate-control/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/zh-CN/rate-control/",
+      "assets": [
+        "skills/video/obs-studio/zh-CN/rate-control/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/zh-CN/recording-splits-chapters",
+      "slug": "recording-splits-chapters",
+      "name": "obs-studio-recording-splits-chapters",
+      "title": "录像分割、命名与章节标记",
+      "description": "按时间、大小或快捷键分割文件，也可在混合录像内设置导航点。",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "自动分割文件",
+        "文件名格式",
+        "分割录制文件"
+      ],
+      "sources": [
+        {
+          "title": "Hybrid MP4 & Hybrid MOV Formats",
+          "url": "https://obsproject.com/zh-cn/kb/hybrid-mp4"
+        },
+        {
+          "title": "Standard Recording Output Guide",
+          "url": "https://obsproject.com/zh-cn/kb/standard-recording-output-guide"
+        },
+        {
+          "title": "OBS Studio · frontend · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/frontend/data/locale/zh-CN.ini"
+        },
+        {
+          "title": "OBS Studio 31.0 · frontend · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/31.0.0/UI/data/locale/zh-CN.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/zh-CN/recording-splits-chapters/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/zh-CN/recording-splits-chapters/SKILL.md",
+      "webPath": "skills/video/obs-studio/zh-CN/recording-splits-chapters/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/zh-CN/recording-splits-chapters/",
+      "assets": [
+        "skills/video/obs-studio/zh-CN/recording-splits-chapters/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/zh-CN/replay-buffer",
+      "slug": "replay-buffer",
+      "name": "obs-studio-replay-buffer",
+      "title": "回放缓存时长与即时保存",
+      "description": "估算滚动缓存所需内存，在保持缓存运行的同时保存刚过去的片段。",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "回放缓存",
+        "回放时长上限",
+        "保存回放"
+      ],
+      "sources": [
+        {
+          "title": "Standard Recording Output Guide",
+          "url": "https://obsproject.com/zh-cn/kb/standard-recording-output-guide"
+        },
+        {
+          "title": "OBS Studio · frontend · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/frontend/data/locale/zh-CN.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/zh-CN/replay-buffer/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/zh-CN/replay-buffer/SKILL.md",
+      "webPath": "skills/video/obs-studio/zh-CN/replay-buffer/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/zh-CN/replay-buffer/",
+      "assets": [
+        "skills/video/obs-studio/zh-CN/replay-buffer/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/zh-CN/safe-mode-logs",
+      "slug": "safe-mode-logs",
+      "name": "obs-studio-safe-mode-logs",
+      "title": "安全模式与会话日志",
+      "description": "隔离第三方扩展，对照故障会话和安全模式下的启动日志。",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "安全模式",
+        "日志文件",
+        "查看当前日志"
+      ],
+      "sources": [
+        {
+          "title": "Launch Parameters",
+          "url": "https://obsproject.com/zh-cn/kb/launch-parameters"
+        },
+        {
+          "title": "Plugins Guide",
+          "url": "https://obsproject.com/zh-cn/kb/plugins-guide"
+        },
+        {
+          "title": "OBS Studio · frontend · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/frontend/data/locale/zh-CN.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/zh-CN/safe-mode-logs/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/zh-CN/safe-mode-logs/SKILL.md",
+      "webPath": "skills/video/obs-studio/zh-CN/safe-mode-logs/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/zh-CN/safe-mode-logs/",
+      "assets": [
+        "skills/video/obs-studio/zh-CN/safe-mode-logs/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/zh-CN/scene-transition-overrides",
+      "slug": "scene-transition-overrides",
+      "name": "obs-studio-scene-transition-overrides",
+      "title": "场景转场与目标场景覆盖",
+      "description": "设置默认硬切、淡入淡出或亮度擦除，再为指定目标场景覆盖转场。",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "转场动画",
+        "覆盖转场动画",
+        "亮度擦除"
+      ],
+      "sources": [
+        {
+          "title": "OBS Studio Overview Guide",
+          "url": "https://obsproject.com/zh-cn/kb/obs-studio-overview"
+        },
+        {
+          "title": "OBS Studio · obs-transitions · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/obs-transitions/data/locale/zh-CN.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/zh-CN/scene-transition-overrides/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/zh-CN/scene-transition-overrides/SKILL.md",
+      "webPath": "skills/video/obs-studio/zh-CN/scene-transition-overrides/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/zh-CN/scene-transition-overrides/",
+      "assets": [
+        "skills/video/obs-studio/zh-CN/scene-transition-overrides/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/zh-CN/screen-window-capture",
+      "slug": "screen-window-capture",
+      "name": "obs-studio-screen-window-capture",
+      "title": "显示器、应用与窗口采集",
+      "description": "选择采集范围，区分 ScreenCaptureKit、Windows 图形采集和 Linux 后端。",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "macOS 屏幕采集",
+        "显示器采集",
+        "窗口采集",
+        "PipeWire"
+      ],
+      "sources": [
+        {
+          "title": "Window Capture Sources",
+          "url": "https://obsproject.com/zh-cn/kb/window-capture-sources"
+        },
+        {
+          "title": "macOS Screen Capture Source",
+          "url": "https://obsproject.com/zh-cn/kb/macos-screen-capture-source"
+        },
+        {
+          "title": "OBS Studio · mac-capture · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/mac-capture/data/locale/zh-CN.ini"
+        },
+        {
+          "title": "OBS Studio · win-capture · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/win-capture/data/locale/zh-CN.ini"
+        },
+        {
+          "title": "OBS Studio 31.0 · win-capture · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/31.0.0/plugins/win-capture/data/locale/zh-CN.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/zh-CN/screen-window-capture/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/zh-CN/screen-window-capture/SKILL.md",
+      "webPath": "skills/video/obs-studio/zh-CN/screen-window-capture/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/zh-CN/screen-window-capture/",
+      "assets": [
+        "skills/video/obs-studio/zh-CN/screen-window-capture/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/zh-CN/scroll-viewport",
+      "slug": "scroll-viewport",
+      "name": "obs-studio-scroll-viewport",
+      "title": "滚动速度与可视范围",
+      "description": "按源尺寸和速度计算重复周期，限定滚动画面的可见区域。",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "滚动",
+        "水平速度",
+        "循环"
+      ],
+      "sources": [
+        {
+          "title": "Scroll Filter",
+          "url": "https://obsproject.com/zh-cn/kb/scroll-filter"
+        },
+        {
+          "title": "OBS Studio · obs-filters · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/obs-filters/data/locale/zh-CN.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/zh-CN/scroll-viewport/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/zh-CN/scroll-viewport/SKILL.md",
+      "webPath": "skills/video/obs-studio/zh-CN/scroll-viewport/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/zh-CN/scroll-viewport/",
+      "assets": [
+        "skills/video/obs-studio/zh-CN/scroll-viewport/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/zh-CN/sidechain-ducking",
+      "slug": "sidechain-ducking",
+      "name": "obs-studio-sidechain-ducking",
+      "title": "麦克风侧链闪避",
+      "description": "用麦克风驱动压缩检测，仅在讲话时压低独立背景源。",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "压缩器",
+        "闪避目标",
+        "Ducking"
+      ],
+      "sources": [
+        {
+          "title": "Compressor Filter",
+          "url": "https://obsproject.com/zh-cn/kb/compressor-filter"
+        },
+        {
+          "title": "OBS Studio · obs-filters · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/obs-filters/data/locale/zh-CN.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/zh-CN/sidechain-ducking/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/zh-CN/sidechain-ducking/SKILL.md",
+      "webPath": "skills/video/obs-studio/zh-CN/sidechain-ducking/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/zh-CN/sidechain-ducking/",
+      "assets": [
+        "skills/video/obs-studio/zh-CN/sidechain-ducking/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/zh-CN/source-references",
+      "slug": "source-references",
+      "name": "obs-studio-source-references",
+      "title": "源引用与独立副本",
+      "description": "跨场景复制输入时，分清场景项变换和源设置的作用范围。",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "粘贴 (引用)",
+        "粘贴 (副本)",
+        "滤镜"
+      ],
+      "sources": [
+        {
+          "title": "Sources Guide",
+          "url": "https://obsproject.com/zh-cn/kb/sources-guide"
+        },
+        {
+          "title": "Keyboard Shortcuts",
+          "url": "https://obsproject.com/zh-cn/kb/keyboard-shortcuts"
+        },
+        {
+          "title": "OBS Studio · frontend · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/frontend/data/locale/zh-CN.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/zh-CN/source-references/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/zh-CN/source-references/SKILL.md",
+      "webPath": "skills/video/obs-studio/zh-CN/source-references/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/zh-CN/source-references/",
+      "assets": [
+        "skills/video/obs-studio/zh-CN/source-references/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/zh-CN/source-scaling-delay",
+      "slug": "source-scaling-delay",
+      "name": "obs-studio-source-scaling-delay",
+      "title": "源缩放与渲染延迟",
+      "description": "在后续滤镜前缩放源，按实测帧差延迟提前到达的画面。",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "缩放/纵横比",
+        "渲染延迟",
+        "缩放算法"
+      ],
+      "sources": [
+        {
+          "title": "Scaling/Aspect Ratio Filter",
+          "url": "https://obsproject.com/zh-cn/kb/scaling-aspect-ratio-filter"
+        },
+        {
+          "title": "Render Delay Filter",
+          "url": "https://obsproject.com/zh-cn/kb/render-delay-filter"
+        },
+        {
+          "title": "OBS Studio · obs-filters · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/obs-filters/data/locale/zh-CN.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/zh-CN/source-scaling-delay/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/zh-CN/source-scaling-delay/SKILL.md",
+      "webPath": "skills/video/obs-studio/zh-CN/source-scaling-delay/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/zh-CN/source-scaling-delay/",
+      "assets": [
+        "skills/video/obs-studio/zh-CN/source-scaling-delay/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/zh-CN/source-visibility-transitions",
+      "slug": "source-visibility-transitions",
+      "name": "obs-studio-source-visibility-transitions",
+      "title": "源的显示与隐藏转场",
+      "description": "为同一场景项分别配置入场和退场效果，保持当前场景持续输出。",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "显示转场动画",
+        "隐藏转场动画",
+        "时长"
+      ],
+      "sources": [
+        {
+          "title": "Sources Guide",
+          "url": "https://obsproject.com/zh-cn/kb/sources-guide"
+        },
+        {
+          "title": "OBS Studio · obs-transitions · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/obs-transitions/data/locale/zh-CN.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/zh-CN/source-visibility-transitions/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/zh-CN/source-visibility-transitions/SKILL.md",
+      "webPath": "skills/video/obs-studio/zh-CN/source-visibility-transitions/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/zh-CN/source-visibility-transitions/",
+      "assets": [
+        "skills/video/obs-studio/zh-CN/source-visibility-transitions/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/zh-CN/stats-lag-diagnosis",
+      "slug": "stats-lag-diagnosis",
+      "name": "obs-studio-stats-lag-diagnosis",
+      "title": "统计面板与丢帧定位",
+      "description": "用独立计数器与每帧时间预算区分渲染漏帧、编码跳帧和网络丢帧。",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "统计",
+        "由于渲染延迟错过的帧",
+        "由于编码延迟跳过的帧",
+        "丢弃的帧(网络)"
+      ],
+      "sources": [
+        {
+          "title": "Encoding Performance Troubleshooting",
+          "url": "https://obsproject.com/kb/encoding-performance-troubleshooting"
+        },
+        {
+          "title": "Stream Connection Troubleshooting",
+          "url": "https://obsproject.com/kb/stream-connection-troubleshooting"
+        },
+        {
+          "title": "OBS Studio · frontend · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/frontend/data/locale/zh-CN.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/zh-CN/stats-lag-diagnosis/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/zh-CN/stats-lag-diagnosis/SKILL.md",
+      "webPath": "skills/video/obs-studio/zh-CN/stats-lag-diagnosis/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/zh-CN/stats-lag-diagnosis/",
+      "assets": [
+        "skills/video/obs-studio/zh-CN/stats-lag-diagnosis/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/zh-CN/stinger-track-matte",
+      "slug": "stinger-track-matte",
+      "name": "obs-studio-stinger-track-matte",
+      "title": "轨迹遮罩布局与逐像素混合",
+      "description": "把转场覆盖层与同步遮罩打包，用灰度控制两侧场景的可见度。",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "插入视频",
+        "使用轨迹遮罩",
+        "遮罩布局"
+      ],
+      "sources": [
+        {
+          "title": "Track Matte Stinger Transitions",
+          "url": "https://obsproject.com/zh-cn/kb/track-matte-stinger-transitions"
+        },
+        {
+          "title": "OBS Studio · obs-transitions · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/obs-transitions/data/locale/zh-CN.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/zh-CN/stinger-track-matte/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/zh-CN/stinger-track-matte/SKILL.md",
+      "webPath": "skills/video/obs-studio/zh-CN/stinger-track-matte/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/zh-CN/stinger-track-matte/",
+      "assets": [
+        "skills/video/obs-studio/zh-CN/stinger-track-matte/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/zh-CN/stinger-transition-point",
+      "slug": "stinger-transition-point",
+      "name": "obs-studio-stinger-transition-point",
+      "title": "插入视频转场的转换点与音频淡变",
+      "description": "把场景切点藏在视频完全遮挡画面的时刻，单独选择声音淡变方式。",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "插入视频",
+        "转换点",
+        "音频淡入淡出样式"
+      ],
+      "sources": [
+        {
+          "title": "Track Matte Stinger Transitions",
+          "url": "https://obsproject.com/zh-cn/kb/track-matte-stinger-transitions"
+        },
+        {
+          "title": "OBS Studio · obs-transitions · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/plugins/obs-transitions/data/locale/zh-CN.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/zh-CN/stinger-transition-point/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/zh-CN/stinger-transition-point/SKILL.md",
+      "webPath": "skills/video/obs-studio/zh-CN/stinger-transition-point/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/zh-CN/stinger-transition-point/",
+      "assets": [
+        "skills/video/obs-studio/zh-CN/stinger-transition-point/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/zh-CN/stream-service-reconnect",
+      "slug": "stream-service-reconnect",
+      "name": "obs-studio-stream-service-reconnect",
+      "title": "推流服务器、直播延迟与重连",
+      "description": "配置平台或自定义推流地址，区分直播延迟与重连间隔。",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "直播",
+        "服务器",
+        "直播延迟",
+        "自动重连"
+      ],
+      "sources": [
+        {
+          "title": "Stream Connection Troubleshooting",
+          "url": "https://obsproject.com/kb/stream-connection-troubleshooting"
+        },
+        {
+          "title": "SRT Protocol Streaming Guide",
+          "url": "https://obsproject.com/zh-cn/kb/srt-protocol-streaming-guide"
+        },
+        {
+          "title": "OBS Studio · frontend · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/frontend/data/locale/zh-CN.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/zh-CN/stream-service-reconnect/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/zh-CN/stream-service-reconnect/SKILL.md",
+      "webPath": "skills/video/obs-studio/zh-CN/stream-service-reconnect/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/zh-CN/stream-service-reconnect/",
+      "assets": [
+        "skills/video/obs-studio/zh-CN/stream-service-reconnect/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/zh-CN/studio-mode",
+      "slug": "studio-mode",
+      "name": "obs-studio-studio-mode",
+      "title": "工作室模式与场景复制",
+      "description": "在预览中调整布局，转场送到输出，区分场景副本与共享源的修改范围。",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "工作室模式",
+        "预览",
+        "输出",
+        "复制场景"
+      ],
+      "sources": [
+        {
+          "title": "OBS Studio Overview Guide",
+          "url": "https://obsproject.com/zh-cn/kb/obs-studio-overview"
+        },
+        {
+          "title": "OBS Studio · frontend · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/frontend/data/locale/zh-CN.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/zh-CN/studio-mode/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/zh-CN/studio-mode/SKILL.md",
+      "webPath": "skills/video/obs-studio/zh-CN/studio-mode/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/zh-CN/studio-mode/",
+      "assets": [
+        "skills/video/obs-studio/zh-CN/studio-mode/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/zh-CN/transform-bounds",
+      "slug": "transform-bounds",
+      "name": "obs-studio-transform-bounds",
+      "title": "变换锚点与边框缩放",
+      "description": "计算框内适配、框外覆盖与拉伸比例，再控制框内对齐和裁切。",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "变换",
+        "边框类型",
+        "裁剪到边框"
+      ],
+      "sources": [
+        {
+          "title": "Keyboard Shortcuts",
+          "url": "https://obsproject.com/zh-cn/kb/keyboard-shortcuts"
+        },
+        {
+          "title": "OBS Studio · frontend · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/frontend/data/locale/zh-CN.ini"
+        },
+        {
+          "title": "OBS Studio 31.0 · frontend · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/31.0.0/UI/data/locale/zh-CN.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/zh-CN/transform-bounds/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/zh-CN/transform-bounds/SKILL.md",
+      "webPath": "skills/video/obs-studio/zh-CN/transform-bounds/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/zh-CN/transform-bounds/",
+      "assets": [
+        "skills/video/obs-studio/zh-CN/transform-bounds/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/zh-CN/twitch-vod-track",
+      "slug": "twitch-vod-track",
+      "name": "obs-studio-twitch-vod-track",
+      "title": "Twitch 直播与 VOD 音轨",
+      "description": "分开配置直播与回放混音，独立选择本地录制音轨。",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Twitch VOD 音轨",
+        "直播",
+        "音轨"
+      ],
+      "sources": [
+        {
+          "title": "Twitch VOD Track Guide",
+          "url": "https://obsproject.com/zh-cn/kb/twitch-vod-track-guide"
+        },
+        {
+          "title": "Multiple Audio Track Recording Guide",
+          "url": "https://obsproject.com/zh-cn/kb/multiple-audio-track-recording-guide"
+        }
+      ],
+      "path": "skills/video/obs-studio/zh-CN/twitch-vod-track/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/zh-CN/twitch-vod-track/SKILL.md",
+      "webPath": "skills/video/obs-studio/zh-CN/twitch-vod-track/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/zh-CN/twitch-vod-track/",
+      "assets": [
+        "skills/video/obs-studio/zh-CN/twitch-vod-track/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/zh-CN/virtual-camera-routing",
+      "slug": "virtual-camera-routing",
+      "name": "obs-studio-virtual-camera-routing",
+      "title": "虚拟摄像机输出选择",
+      "description": "将输出、预览、指定场景或单个源送给使用摄像头的应用。",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "虚拟摄像头",
+        "输出类型",
+        "输出选择"
+      ],
+      "sources": [
+        {
+          "title": "Virtual Camera Guide",
+          "url": "https://obsproject.com/zh-cn/kb/virtual-camera-guide"
+        },
+        {
+          "title": "Virtual Camera Troubleshooting",
+          "url": "https://obsproject.com/kb/virtual-camera-troubleshooting"
+        },
+        {
+          "title": "OBS Studio · frontend · zh-CN",
+          "url": "https://github.com/obsproject/obs-studio/blob/master/frontend/data/locale/zh-CN.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/zh-CN/virtual-camera-routing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/zh-CN/virtual-camera-routing/SKILL.md",
+      "webPath": "skills/video/obs-studio/zh-CN/virtual-camera-routing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/zh-CN/virtual-camera-routing/",
+      "assets": [
+        "skills/video/obs-studio/zh-CN/virtual-camera-routing/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "obs-studio/zh-CN/websocket-sessions",
+      "slug": "websocket-sessions",
+      "name": "obs-studio-websocket-sessions",
+      "title": "WebSocket 服务器与客户端会话",
+      "description": "连接远程控制器，区分服务器已启动与客户端已通过身份识别。",
+      "app": "obs-studio",
+      "appName": "OBS Studio",
+      "appVersion": "30+",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "WebSocket 服务器设置",
+        "开启身份认证",
+        "已连接的 WebSocket 会话"
+      ],
+      "sources": [
+        {
+          "title": "Remote Control Guide",
+          "url": "https://obsproject.com/zh-cn/kb/remote-control-guide"
+        },
+        {
+          "title": "OBS Studio · obs-websocket · zh-CN",
+          "url": "https://github.com/obsproject/obs-websocket/blob/master/data/locale/zh-CN.ini"
+        }
+      ],
+      "path": "skills/video/obs-studio/zh-CN/websocket-sessions/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/obs-studio/zh-CN/websocket-sessions/SKILL.md",
+      "webPath": "skills/video/obs-studio/zh-CN/websocket-sessions/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/obs-studio/zh-CN/websocket-sessions/",
+      "assets": [
+        "skills/video/obs-studio/zh-CN/websocket-sessions/assets/diagram.svg"
       ],
       "imageCount": 1
     },

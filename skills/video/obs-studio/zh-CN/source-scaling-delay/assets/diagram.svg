@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="350" viewBox="0 0 960 350" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">源缩放与渲染延迟</title>
+<desc id="desc">画面缩小一半后按 60 fps 缓存三个帧间隔</desc>
+<rect x="0" y="0" width="960" height="350" rx="18" fill="#101b2b" stroke="none" stroke-width="2"/>
+<rect x="32" y="24" width="6" height="32" rx="3" fill="#56e4c1" stroke="none" stroke-width="2"/>
+<text x="54" y="50" font-size="27" font-weight="600" text-anchor="start" fill="#eff6ff" data-max="872">源缩放与渲染延迟</text>
+<path d="M32 74L928 74" stroke="#3b536f" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="218" y="118" font-size="21" font-weight="600" text-anchor="middle" fill="#56e4c1" data-max="377">缩放/纵横比</text>
+<text x="727" y="118" font-size="21" font-weight="600" text-anchor="middle" fill="#74baff" data-max="380">渲染延迟</text>
+<rect x="79.5" y="133" width="277" height="156" rx="3" fill="#29496b" stroke="none" stroke-width="2"/>
+<ellipse cx="270.63" cy="184.48" rx="19.5" ry="19.5" fill="#ffb679"/>
+<path d="M79.5 289l96.95 -102.96l63.71 65.52l38.78 -31.2L356.5 289Z" stroke="none" fill="#74baff" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M399 210L526 210" stroke="#56e4c1" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M516 203L526 210L516 217" stroke="#56e4c1" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="621" y="144" width="182" height="106" rx="4" fill="#1b2d43" stroke="#3b536f" stroke-width="2"/>
+<rect x="638" y="157" width="182" height="106" rx="4" fill="#1b2d43" stroke="#3b536f" stroke-width="2"/>
+<rect x="655" y="170" width="182" height="106" rx="4" fill="#1b2d43" stroke="#3b536f" stroke-width="2"/>
+<rect x="656" y="171.5" width="180" height="103" rx="3" fill="#29496b" stroke="none" stroke-width="2"/>
+<ellipse cx="780.2" cy="205.49" rx="12.875" ry="12.875" fill="#ffb679"/>
+<path d="M656 274.5l63 -67.98l41.4 43.26l25.2 -20.6L836 274.5Z" stroke="none" fill="#74baff" stroke-width="0" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="463" y="186" font-size="18" font-weight="600" text-anchor="middle" fill="#b9cde2" data-max="150">60 fps</text>
+<text x="219" y="319" font-size="21" font-weight="600" text-anchor="middle" fill="#eff6ff" data-max="393">1920 × 1080 → 960 × 540</text>
+<text x="729" y="319" font-size="21" font-weight="600" text-anchor="middle" fill="#eff6ff" data-max="353">3 × 16.67 ms</text>
+</svg>

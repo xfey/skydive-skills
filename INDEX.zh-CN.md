@@ -530,6 +530,61 @@
 - **[范围压低与音量关键帧](./skills/video/final-cut-pro/zh-CN/volume-ducking/SKILL.md)** — 用四个可编辑关键帧在指定区间压低音乐。
 - **[手动白平衡与镜头颜色匹配](./skills/video/final-cut-pro/zh-CN/white-balance-match/SKILL.md)** — 消除偏色或匹配参考帧的整体外观。
 
+### [OBS Studio](./skills/video/obs-studio/zh-CN/INDEX.md)
+
+- **[源吸附与像素对齐](./skills/video/obs-studio/zh-CN/alignment-snapping/SKILL.md)** — 用画布参考线吸附源，临时绕过吸附并按坐标定位。
+- **[全局设备与应用音频采集](./skills/video/obs-studio/zh-CN/application-audio-routing/SKILL.md)** — 分别采集桌面、麦克风和应用声音，避免重复录入同一播放信号。
+- **[音频监听与输出路径](./skills/video/obs-studio/zh-CN/audio-monitoring/SKILL.md)** — 分别把源送往耳机、输出音轨或两者，避免桌面回采。
+- **[浏览器源的视口、生命周期与音频](./skills/video/obs-studio/zh-CN/browser-source/SKILL.md)** — 独立设置网页视口与场景缩放，控制重载、交互和混音器音频。
+- **[画布分辨率、输出缩放与帧率](./skills/video/obs-studio/zh-CN/canvas-output-scaling/SKILL.md)** — 保持布局坐标稳定，单独改变输出尺寸、缩小算法与帧率。
+- **[视频采集设备的缓冲与输入范围](./skills/video/obs-studio/zh-CN/capture-device-timing/SKILL.md)** — 协商摄像机模式，平衡延迟与抖动，正确解释输入视频电平。
+- **[色度键、色值与亮度键的选择](./skills/video/obs-studio/zh-CN/chroma-color-luma-key/SKILL.md)** — 分别按背景色度、图形颜色或明暗范围抠像，独立调整边缘。
+- **[色彩校正与 LUT 强度](./skills/video/obs-studio/zh-CN/color-correction-lut/SKILL.md)** — 安排 SDR 明暗调整与查找表的顺序，控制变换颜色与输入的混合量。
+- **[SDR 与 HDR 色彩格式及范围](./skills/video/obs-studio/zh-CN/color-format-hdr/SKILL.md)** — 让输出流程中的位深、传递函数、信号范围和编码器能力匹配。
+- **[压缩器阈值与增益补偿](./skills/video/obs-studio/zh-CN/compressor-dynamics/SKILL.md)** — 计算稳定信号的增益衰减，按语音变化调整压缩起始与释放时间。
+- **[自动配置向导与配置文件测试](./skills/video/obs-studio/zh-CN/configuration-wizard/SKILL.md)** — 用不同配置文件比较经过带宽测试的直播设置和本地录制设置。
+- **[场景项裁剪与源填充](./skills/video/obs-studio/zh-CN/crop-pad/SKILL.md)** — 用边框手柄单独裁剪一次放置，或用滤镜改变共享源尺寸。
+- **[自定义 FFmpeg 输出与编解码器映射](./skills/video/obs-studio/zh-CN/custom-ffmpeg-output/SKILL.md)** — 将录制音轨送到文件或网址，区分混流器参数与编码器参数。
+- **[停靠窗口布局与自定义网页面板](./skills/video/obs-studio/zh-CN/docks-browser-panels/SKILL.md)** — 组合标签页、浮动和还原面板，将操作网页放在画布之外。
+- **[硬件编码器与 x264 负载](./skills/video/obs-studio/zh-CN/encoder-selection/SKILL.md)** — 按平台选择支持目标编码格式的编码器，区分编码预设开销与渲染负载。
+- **[三段均衡与 VST 2.x 效果](./skills/video/obs-studio/zh-CN/equalizer-vst/SKILL.md)** — 调整宽频段音色，或在源滤镜链中插入兼容的外部处理器。
+- **[扩展效果的比率与检测方式](./skills/video/obs-studio/zh-CN/expander-detection/SKILL.md)** — 按比例衰减轻声信号，通过均方根或峰值检测控制开启响应。
+- **[Windows 游戏采集的目标匹配](./skills/video/obs-studio/zh-CN/game-capture/SKILL.md)** — 按全屏、指定窗口或快捷键选取目标，控制浮窗和采集帧率。
+- **[快捷键焦点与按住讲话的延时](./skills/video/obs-studio/zh-CN/hotkey-focus-talk/SKILL.md)** — 区分编辑快捷操作和全局热键，调整松键后的麦克风延时。
+- **[混合 MP4 与 MKV 转封装](./skills/video/obs-studio/zh-CN/hybrid-mp4-remux/SKILL.md)** — 选择可恢复的录制路径，无需重新编码视频即可得到 MP4。
+- **[图像蒙版、透明通道与混合模式](./skills/video/obs-studio/zh-CN/image-mask-blend/SKILL.md)** — 指定蒙版通道，保留图像比例，区分透明度遮挡和 RGB 混合。
+- **[限幅上限与混音余量](./skills/video/obs-studio/zh-CN/limiter-headroom/SKILL.md)** — 在处理链末端限制单源峰值，并为推子增益与多源叠加留出余量。
+- **[媒体播放与 VLC 列表的可见性行为](./skills/video/obs-studio/zh-CN/media-vlc-playback/SKILL.md)** — 源离开活动场景时，在重新开始、暂停和持续播放之间选择。
+- **[混音器增益、单声道、平衡与同步偏移](./skills/video/obs-studio/zh-CN/mixer-mono-sync/SKILL.md)** — 把单侧麦克风信号置中，通过录制的同步事件计算毫秒偏移。
+- **[六音轨录制与独立音源](./skills/video/obs-studio/zh-CN/multitrack-recording/SKILL.md)** — 录制完整混音，同时保留麦克风、桌面和通话的独立音轨供剪辑。
+- **[多轨视频的带宽与编码路数](./skills/video/obs-studio/zh-CN/multitrack-video/SKILL.md)** — 规划多路视频编码的上行总量，区分音轨分配与平台转码。
+- **[多视图切换与独立投影](./skills/video/obs-studio/zh-CN/multiview-projectors/SKILL.md)** — 将切换网格、固定场景或当前输出单独送到窗口或整块屏幕。
+- **[嵌套场景与局部分组](./skills/video/obs-studio/zh-CN/nested-scenes-groups/SKILL.md)** — 复用带边框的摄像画面，区分子场景画布和群组内容边界。
+- **[噪声门限的双阈值与时间](./skills/video/obs-studio/zh-CN/noise-gate/SKILL.md)** — 分设开关阈值，通过起效、保持和释放保留语音头尾。
+- **[RNNoise 与 Speex 噪声抑制](./skills/video/obs-studio/zh-CN/noise-suppression/SKILL.md)** — 选择人声降噪方式，调整 Speex 衰减量，并在电平检测前处理底噪。
+- **[简单与高级输出模式](./skills/video/obs-studio/zh-CN/output-modes/SKILL.md)** — 选择复用直播编码或独立设置录像画质和音轨。
+- **[配置文件与场景集合](./skills/video/obs-studio/zh-CN/profiles-scene-collections/SKILL.md)** — 独立切换输出参数和场景布局，分别迁移两类设置。
+- **[CBR、VBR、CQP 与 CRF 码率控制](./skills/video/obs-studio/zh-CN/rate-control/SKILL.md)** — 选择码率目标或质量目标，根据实测吞吐量估算录像体积。
+- **[录像分割、命名与章节标记](./skills/video/obs-studio/zh-CN/recording-splits-chapters/SKILL.md)** — 按时间、大小或快捷键分割文件，也可在混合录像内设置导航点。
+- **[回放缓存时长与即时保存](./skills/video/obs-studio/zh-CN/replay-buffer/SKILL.md)** — 估算滚动缓存所需内存，在保持缓存运行的同时保存刚过去的片段。
+- **[安全模式与会话日志](./skills/video/obs-studio/zh-CN/safe-mode-logs/SKILL.md)** — 隔离第三方扩展，对照故障会话和安全模式下的启动日志。
+- **[场景转场与目标场景覆盖](./skills/video/obs-studio/zh-CN/scene-transition-overrides/SKILL.md)** — 设置默认硬切、淡入淡出或亮度擦除，再为指定目标场景覆盖转场。
+- **[显示器、应用与窗口采集](./skills/video/obs-studio/zh-CN/screen-window-capture/SKILL.md)** — 选择采集范围，区分 ScreenCaptureKit、Windows 图形采集和 Linux 后端。
+- **[滚动速度与可视范围](./skills/video/obs-studio/zh-CN/scroll-viewport/SKILL.md)** — 按源尺寸和速度计算重复周期，限定滚动画面的可见区域。
+- **[麦克风侧链闪避](./skills/video/obs-studio/zh-CN/sidechain-ducking/SKILL.md)** — 用麦克风驱动压缩检测，仅在讲话时压低独立背景源。
+- **[源引用与独立副本](./skills/video/obs-studio/zh-CN/source-references/SKILL.md)** — 跨场景复制输入时，分清场景项变换和源设置的作用范围。
+- **[源缩放与渲染延迟](./skills/video/obs-studio/zh-CN/source-scaling-delay/SKILL.md)** — 在后续滤镜前缩放源，按实测帧差延迟提前到达的画面。
+- **[源的显示与隐藏转场](./skills/video/obs-studio/zh-CN/source-visibility-transitions/SKILL.md)** — 为同一场景项分别配置入场和退场效果，保持当前场景持续输出。
+- **[统计面板与丢帧定位](./skills/video/obs-studio/zh-CN/stats-lag-diagnosis/SKILL.md)** — 用独立计数器与每帧时间预算区分渲染漏帧、编码跳帧和网络丢帧。
+- **[轨迹遮罩布局与逐像素混合](./skills/video/obs-studio/zh-CN/stinger-track-matte/SKILL.md)** — 把转场覆盖层与同步遮罩打包，用灰度控制两侧场景的可见度。
+- **[插入视频转场的转换点与音频淡变](./skills/video/obs-studio/zh-CN/stinger-transition-point/SKILL.md)** — 把场景切点藏在视频完全遮挡画面的时刻，单独选择声音淡变方式。
+- **[推流服务器、直播延迟与重连](./skills/video/obs-studio/zh-CN/stream-service-reconnect/SKILL.md)** — 配置平台或自定义推流地址，区分直播延迟与重连间隔。
+- **[工作室模式与场景复制](./skills/video/obs-studio/zh-CN/studio-mode/SKILL.md)** — 在预览中调整布局，转场送到输出，区分场景副本与共享源的修改范围。
+- **[变换锚点与边框缩放](./skills/video/obs-studio/zh-CN/transform-bounds/SKILL.md)** — 计算框内适配、框外覆盖与拉伸比例，再控制框内对齐和裁切。
+- **[Twitch 直播与 VOD 音轨](./skills/video/obs-studio/zh-CN/twitch-vod-track/SKILL.md)** — 分开配置直播与回放混音，独立选择本地录制音轨。
+- **[虚拟摄像机输出选择](./skills/video/obs-studio/zh-CN/virtual-camera-routing/SKILL.md)** — 将输出、预览、指定场景或单个源送给使用摄像头的应用。
+- **[WebSocket 服务器与客户端会话](./skills/video/obs-studio/zh-CN/websocket-sessions/SKILL.md)** — 连接远程控制器，区分服务器已启动与客户端已通过身份识别。
+
 ### [Adobe Premiere Pro](./skills/video/premiere-pro/zh-CN/INDEX.md)
 
 - **[AAF 导出：单声道拆分、音频文件与过渡帧](./skills/video/premiere-pro/zh-CN/aaf-audio-interchange/SKILL.md)** — 配置 AAF 链接或渲染音频，保留无效果副本并设置混音修剪余量。

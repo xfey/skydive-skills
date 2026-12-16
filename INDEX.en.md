@@ -530,6 +530,61 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 - **[Range ducking and volume keyframes](./skills/video/final-cut-pro/en/volume-ducking/SKILL.md)** — Lower a music bed for a defined interval with four editable keyframes.
 - **[Manual white balance and shot matching](./skills/video/final-cut-pro/en/white-balance-match/SKILL.md)** — Neutralize a cast or transfer the appearance of a reference frame.
 
+### [OBS Studio](./skills/video/obs-studio/en/INDEX.md)
+
+- **[Source snapping and pixel alignment](./skills/video/obs-studio/en/alignment-snapping/SKILL.md)** — Align sources to canvas guides, bypass snapping temporarily and position an item numerically.
+- **[Global devices and application audio capture](./skills/video/obs-studio/en/application-audio-routing/SKILL.md)** — Separate desktop, microphone and application signals without recording the same playback twice.
+- **[Audio monitoring and output paths](./skills/video/obs-studio/en/audio-monitoring/SKILL.md)** — Send a source to headphones, output tracks or both while avoiding a desktop capture loop.
+- **[Browser viewport, lifecycle and audio](./skills/video/obs-studio/en/browser-source/SKILL.md)** — Size a web page independently of its transform and control reloads, interaction and mixer audio.
+- **[Canvas resolution, downscaling and frame rate](./skills/video/obs-studio/en/canvas-output-scaling/SKILL.md)** — Keep layout coordinates stable while changing output size, sampling and frame cadence.
+- **[Capture device buffering and input range](./skills/video/obs-studio/en/capture-device-timing/SKILL.md)** — Negotiate a camera mode, trade latency against jitter and interpret incoming video levels.
+- **[Chroma, color and luma key selection](./skills/video/obs-studio/en/chroma-color-luma-key/SKILL.md)** — Remove a colored backdrop, an exact graphic color or a brightness band with separate edge controls.
+- **[Color correction and LUT strength](./skills/video/obs-studio/en/color-correction-lut/SKILL.md)** — Order SDR tonal adjustments and a lookup table, then blend the transformed colors with the input.
+- **[SDR and HDR color formats and ranges](./skills/video/obs-studio/en/color-format-hdr/SKILL.md)** — Coordinate bit depth, transfer function, signal range and encoder support across the output pipeline.
+- **[Compressor threshold and makeup gain](./skills/video/obs-studio/en/compressor-dynamics/SKILL.md)** — Calculate steady gain reduction and tune attack and release for changing speech levels.
+- **[Auto-Configuration Wizard and profile tests](./skills/video/obs-studio/en/configuration-wizard/SKILL.md)** — Compare a bandwidth-tested streaming profile with a local recording configuration.
+- **[Item cropping and source padding](./skills/video/obs-studio/en/crop-pad/SKILL.md)** — Trim one placement with handles or change a shared source’s dimensions with a filter.
+- **[Custom FFmpeg output and codec mapping](./skills/video/obs-studio/en/custom-ffmpeg-output/SKILL.md)** — Map recording tracks to a file or URL and distinguish muxer options from encoder settings.
+- **[Dock layouts and custom browser panels](./skills/video/obs-studio/en/docks-browser-panels/SKILL.md)** — Tab, float and restore panels and embed an operator page outside the video canvas.
+- **[Hardware encoders and x264 workload](./skills/video/obs-studio/en/encoder-selection/SKILL.md)** — Match a platform encoder to the required codec and adjust preset cost independently of rendering.
+- **[Three-band EQ and VST 2.x effects](./skills/video/obs-studio/en/equalizer-vst/SKILL.md)** — Shape broad frequency ranges or insert a compatible external processor in the source filter chain.
+- **[Expander ratio and detection](./skills/video/obs-studio/en/expander-detection/SKILL.md)** — Reduce quiet signals proportionally and select RMS or peak detection for the opening response.
+- **[Game Capture targeting on Windows](./skills/video/obs-studio/en/game-capture/SKILL.md)** — Choose a fullscreen, fixed-window or hotkey target and control overlay and frame capture.
+- **[Hotkey focus and push-to-talk timing](./skills/video/obs-studio/en/hotkey-focus-talk/SKILL.md)** — Separate editor shortcuts from global actions and tune microphone release delays.
+- **[Hybrid MP4 and MKV remuxing](./skills/video/obs-studio/en/hybrid-mp4-remux/SKILL.md)** — Choose a recoverable recording path and produce an MP4 without re-encoding the video.
+- **[Image masks, alpha and blend modes](./skills/video/obs-studio/en/image-mask-blend/SKILL.md)** — Select the mask channel, preserve image proportions and distinguish masking from RGB blending.
+- **[Limiter ceiling and mix headroom](./skills/video/obs-studio/en/limiter-headroom/SKILL.md)** — Catch source peaks after processing and account for gain added by faders and summation.
+- **[Media playback and VLC playlist visibility](./skills/video/obs-studio/en/media-vlc-playback/SKILL.md)** — Choose between restart, pause and continuous playback when a source leaves the active scene.
+- **[Mixer gain, mono, balance and sync offset](./skills/video/obs-studio/en/mixer-mono-sync/SKILL.md)** — Center a one-sided microphone and calculate millisecond offsets from recorded sync events.
+- **[Six-track recording and isolated inputs](./skills/video/obs-studio/en/multitrack-recording/SKILL.md)** — Build a full mix and separate microphone, desktop and call tracks for editing.
+- **[Multitrack video bandwidth and encode limits](./skills/video/obs-studio/en/multitrack-video/SKILL.md)** — Budget simultaneous video renditions separately from audio tracks and platform transcoding.
+- **[Multiview switching and projector feeds](./skills/video/obs-studio/en/multiview-projectors/SKILL.md)** — Choose a window or full display for a switching grid, a fixed scene or the live program.
+- **[Nested scenes and local groups](./skills/video/obs-studio/en/nested-scenes-groups/SKILL.md)** — Build a reusable camera composition and distinguish its canvas from a group’s content bounds.
+- **[Noise Gate thresholds and timing](./skills/video/obs-studio/en/noise-gate/SKILL.md)** — Set separate opening and closing levels and preserve syllables with attack, hold and release.
+- **[RNNoise and Speex suppression](./skills/video/obs-studio/en/noise-suppression/SKILL.md)** — Choose a voice denoiser, adjust Speex attenuation and place suppression before level detection.
+- **[Simple and Advanced output modes](./skills/video/obs-studio/en/output-modes/SKILL.md)** — Choose shared stream encoding or independent recording quality and track settings.
+- **[Profiles and scene collections](./skills/video/obs-studio/en/profiles-scene-collections/SKILL.md)** — Switch delivery settings independently of layouts and move both to another installation.
+- **[CBR, VBR, CQP and CRF rate control](./skills/video/obs-studio/en/rate-control/SKILL.md)** — Choose a bitrate target or a quality target and estimate recording size from measured throughput.
+- **[Recording splits, names and chapter markers](./skills/video/obs-studio/en/recording-splits-chapters/SKILL.md)** — Rotate files by elapsed time, size or hotkey and mark navigation points inside a hybrid recording.
+- **[Replay Buffer duration and instant saves](./skills/video/obs-studio/en/replay-buffer/SKILL.md)** — Size the rolling memory window and save the preceding interval without stopping the buffer.
+- **[Safe Mode and session logs](./skills/video/obs-studio/en/safe-mode-logs/SKILL.md)** — Isolate third-party extensions and compare the failing session with a clean restart.
+- **[Scene transitions and destination overrides](./skills/video/obs-studio/en/scene-transition-overrides/SKILL.md)** — Set a default cut, fade or luma wipe and give one destination a different transition.
+- **[Display, application and window capture](./skills/video/obs-studio/en/screen-window-capture/SKILL.md)** — Choose a capture boundary and switch between ScreenCaptureKit, Windows Graphics Capture and Linux backends.
+- **[Scroll speed and viewport limits](./skills/video/obs-studio/en/scroll-viewport/SKILL.md)** — Calculate a repeat period from source size and speed and restrict the visible scrolling area.
+- **[Sidechain ducking with a microphone](./skills/video/obs-studio/en/sidechain-ducking/SKILL.md)** — Use a microphone as the compressor detector to lower a separate background source only during speech.
+- **[Shared sources and independent duplicates](./skills/video/obs-studio/en/source-references/SKILL.md)** — Separate scene-item transforms from source properties when copying inputs between scenes.
+- **[Source scaling and render delay](./skills/video/obs-studio/en/source-scaling-delay/SKILL.md)** — Resize a source before later filters and delay an early picture by a measured number of frames.
+- **[Source show and hide transitions](./skills/video/obs-studio/en/source-visibility-transitions/SKILL.md)** — Assign separate entrance and exit effects to one item while the scene stays on air.
+- **[Stats and frame loss diagnosis](./skills/video/obs-studio/en/stats-lag-diagnosis/SKILL.md)** — Distinguish rendering misses, encoding skips and network drops using separate counters and frame budgets.
+- **[Track matte layouts and pixel mixing](./skills/video/obs-studio/en/stinger-track-matte/SKILL.md)** — Pack a Stinger overlay with a synchronized matte and map grayscale to scene visibility.
+- **[Stinger transition point and audio fade](./skills/video/obs-studio/en/stinger-transition-point/SKILL.md)** — Place a scene cut behind an opaque video frame and choose when the outgoing audio fades.
+- **[Stream servers, delay and reconnection](./skills/video/obs-studio/en/stream-service-reconnect/SKILL.md)** — Configure a service or custom ingest endpoint and distinguish delayed delivery from reconnect timing.
+- **[Studio Mode and scene duplication](./skills/video/obs-studio/en/studio-mode/SKILL.md)** — Stage layout changes in Preview, take them to Program and control which source edits remain shared.
+- **[Transform anchors and bounding box scaling](./skills/video/obs-studio/en/transform-bounds/SKILL.md)** — Calculate inner fit, outer cover and stretch, then align or clip the result within the box.
+- **[Twitch live and VOD mixes](./skills/video/obs-studio/en/twitch-vod-track/SKILL.md)** — Route a complete live mix and a different archive mix without changing local recording tracks.
+- **[Virtual Camera output selection](./skills/video/obs-studio/en/virtual-camera-routing/SKILL.md)** — Route Program, Preview, one scene or one source to a camera consumer independently of the stream.
+- **[WebSocket server and client sessions](./skills/video/obs-studio/en/websocket-sessions/SKILL.md)** — Connect a remote controller and distinguish server availability from an identified session.
+
 ### [Adobe Premiere Pro](./skills/video/premiere-pro/en/INDEX.md)
 
 - **[AAF Export: Channel Breakout, Audio Files and Handles](./skills/video/premiere-pro/en/aaf-audio-interchange/SKILL.md)** — Configure linked or rendered AAF audio, preserve clean copies and set trim handles for a mix session.

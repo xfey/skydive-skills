@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="350" viewBox="0 0 960 350" font-family="Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">插入视频转场的转换点与音频淡变</title>
+<desc id="desc">400 至 600 毫秒的完全遮挡覆盖 500 毫秒切点，下方为音频交叉淡变</desc>
+<rect x="0" y="0" width="960" height="350" rx="18" fill="#101b2b" stroke="none" stroke-width="2"/>
+<rect x="32" y="24" width="6" height="32" rx="3" fill="#56e4c1" stroke="none" stroke-width="2"/>
+<text x="54" y="50" font-size="27" font-weight="600" text-anchor="start" fill="#eff6ff" data-max="872">插入视频转场的转换点与音频淡变</text>
+<path d="M32 74L928 74" stroke="#3b536f" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="480" y="111" font-size="21" font-weight="600" text-anchor="middle" fill="#56e4c1" data-max="416">转换点  ·  500 ms</text>
+<rect x="84" y="134" width="396" height="54" rx="5" fill="#74baff" stroke="none" stroke-width="2"/>
+<rect x="480" y="134" width="396" height="54" rx="5" fill="#ffb679" stroke="none" stroke-width="2"/>
+<text x="207" y="169" font-size="21" font-weight="600" text-anchor="middle" fill="#0e2032" data-max="65">A</text>
+<text x="744" y="169" font-size="21" font-weight="600" text-anchor="middle" fill="#0e2032" data-max="65">B</text>
+<rect x="362" y="134" width="236" height="54" rx="0" fill="#eff6ff" stroke="none" stroke-width="2"/>
+<text x="480" y="168" font-size="18" font-weight="600" text-anchor="middle" fill="#0e2032" data-max="220">完全遮挡区间</text>
+<path d="M480 119L480 134" stroke="#56e4c1" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
+<path d="M480 188L480 309" stroke="#56e4c1" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6"/>
+<text x="358" y="214" font-size="17" font-weight="600" text-anchor="middle" fill="#b9cde2" data-max="170">400 ms</text>
+<text x="601" y="214" font-size="17" font-weight="600" text-anchor="middle" fill="#b9cde2" data-max="170">600 ms</text>
+<path d="M84 236H302L658 302H876" stroke="#74baff" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M84 302H302L658 236H876" stroke="#ffb679" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="195" y="275" font-size="18" font-weight="600" text-anchor="middle" fill="#eff6ff" data-max="214">交叉淡入淡出</text>
+</svg>
