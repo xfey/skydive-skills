@@ -1,0 +1,112 @@
+# Adobe Premiere Pro Skills Index (English)
+
+Cut and retime footage, grade color, mix dialogue and music, and deliver captioned video in multiple formats.
+
+- **[Save a fixed-length push-in as an anchored preset](./anchored-effect-presets/SKILL.md)**
+  - Save a ten-frame move, anchor it to either edge or scale it proportionally across new shots.
+  - `effect preset` · `keyframes` · `anchor to in point` · `scale`
+- **[Reframe a landscape edit to vertical and fix tracking jumps](./auto-reframe-vertical/SKILL.md)**
+  - Create a 9:16 sequence, preserve existing moves and correct shots where the tracker changes subjects.
+  - `Auto Reframe` · `9:16` · `vertical video` · `motion tracking`
+- **[Style a subtitle track and deliver burn-in or SRT](./caption-track-styling/SKILL.md)**
+  - Segment a transcript, save a reusable track style and choose a rendered or switchable subtitle output.
+  - `captions` · `track style` · `SRT` · `burn-in` · `Speech to Text`
+- **[Match camera angles under a shared adjustment layer](./color-match-adjustment-layer/SKILL.md)**
+  - Match a reverse shot to a reference frame and keep the shared look independent of local corrections and titles.
+  - `Color Match` · `Comparison View` · `adjustment layer` · `Lumetri`
+- **[Clean interview noise without thinning consonants](./dialogue-repair/SKILL.md)**
+  - Match dialogue clips, distinguish hum from broadband noise and reduce room tails selectively.
+  - `Essential Sound` · `dialogue` · `DeHum` · `DeEss` · `noise reduction`
+- **[Route two voices through a shared EQ submix](./dialogue-submix-eq/SKILL.md)**
+  - Route two mics through one bus, shape speech with a high-pass and bell cut, and ride a phrase with Touch automation.
+  - `Audio Track Mixer` · `submix` · `Parametric Equalizer` · `Touch` · `automation`
+- **[Split a stereo interview recording into two mono mics](./dual-mono-interviews/SKILL.md)**
+  - Map each source channel to a separate mono clip so two voices can be centered and mixed independently.
+  - `dual mono` · `audio channels` · `channel mapping` · `lavalier`
+- **[Round-trip an After Effects shot and cache it for playback](./dynamic-link-render-replace/SKILL.md)**
+  - Replace selected layers with an After Effects composition, render a playback copy and restore the live link for revisions.
+  - `Dynamic Link` · `After Effects` · `Render and Replace` · `alpha`
+- **[Hold one action frame and resume the same shot](./freeze-frame-hold/SKILL.md)**
+  - Create a variable-length freeze inside Time Remapping and compare it with holding a full cutaway.
+  - `freeze frame` · `time remapping` · `frame hold` · `callout`
+- **[Isolate skin with HSL Secondary and read hue on the vectorscope](./hsl-skin-tone/SKILL.md)**
+  - Refine a cheek sample into a clean matte, separate a similar wall and correct a green cast locally.
+  - `skin tone` · `HSL Secondary` · `vectorscope` · `Lumetri` · `mask`
+- **[Normalize mixed Log and Rec.709 footage for SDR](./log-rec709-color-management/SKILL.md)**
+  - Correct source color tags, tone-map once and check the Rec.709 output with Lumetri Scopes.
+  - `Log` · `Rec.709` · `color management` · `input LUT` · `tone mapping`
+- **[Master a web mix to −14 LUFS with a true-peak check](./loudness-meter-limiter/SKILL.md)**
+  - Place a meter after the limiter, measure the whole program and adjust gain using the integrated reading.
+  - `LUFS` · `Hard Limiter` · `Loudness Meter` · `true peak` · `mastering`
+- **[Balance an interview with waveform and RGB parade](./lumetri-scope-balance/SKILL.md)**
+  - Read spatial traces, neutralize a gray card and protect bright detail in an SDR interview.
+  - `Lumetri Scopes` · `RGB parade` · `waveform` · `IRE` · `white balance`
+- **[Queue review and master exports with reusable presets](./media-encoder-batch/SKILL.md)**
+  - Save a review encode, queue several sequences and add a second master output per source in Media Encoder.
+  - `Media Encoder` · `batch export` · `H.264` · `ProRes` · `preset`
+- **[Replace MOGRT media and choose local or shared titles](./mogrt-media-replacement/SKILL.md)**
+  - Install a template, fit an image into an exposed slot and choose how title changes propagate.
+  - `MOGRT` · `Graphics Templates` · `media replacement` · `source graphic` · `Essential Graphics`
+- **[Switch interview angles while keeping one microphone live](./multicam-interview/SKILL.md)**
+  - Sync cameras by shared audio, record live angle cuts and roll late switches without changing the dialogue.
+  - `multicam` · `waveform sync` · `interview` · `rolling edit`
+- **[Duck music under dialogue and bridge short pauses](./music-auto-ducking/SKILL.md)**
+  - Generate music volume keyframes from speech, then flatten unwanted rises between phrases.
+  - `Essential Sound` · `ducking` · `voiceover` · `volume keyframes`
+- **[Nest a layered inset and animate the group as one](./nested-picture-in-picture/SKILL.md)**
+  - Keep inset footage and labels aligned while reusing one source sequence with different outer transforms.
+  - `nest` · `picture in picture` · `Motion` · `sequence reuse`
+- **[Place a title behind a moving subject with Object Mask](./object-mask-title-reveal/SKILL.md)**
+  - Stack a synchronized foreground copy over type and isolate the subject with a tracked opacity mask.
+  - `Object Mask` · `occlusion` · `opacity` · `foreground` · `title reveal`
+- **[Consolidate a locked edit with handles for revisions](./project-manager-archive/SKILL.md)**
+  - Simplify a finishing copy, flatten approved multicam choices and transcode used media with trim handles.
+  - `Project Manager` · `archive` · `transcode` · `handles` · `Simplify Sequence`
+- **[Cut with proxies and reconnect camera originals](./proxy-reconnect/SKILL.md)**
+  - Make lightweight editorial copies, attach camera proxies by timecode, and switch back to full resolution for delivery.
+  - `proxy` · `ingest` · `ProRes` · `offline editing` · `Media Encoder`
+- **[Relink moved media across duplicate camera filenames](./relink-offline-media/SKILL.md)**
+  - Use Last Path and timecode to keep repeated filenames on separate cards from linking to the wrong takes.
+  - `Link Media` · `offline` · `timecode` · `media browser`
+- **[Fit a song to a 30-second spot with Remix](./remix-music-duration/SKILL.md)**
+  - Rearrange musical sections without a global speed change and audition alternate joins against the end card.
+  - `Remix` · `music` · `segments` · `variations` · `duration`
+- **[Pin a lower third to text and protect its animation](./responsive-lower-third/SKILL.md)**
+  - Pin a rectangle to a name, preserve two ten-frame moves and export a reusable Premiere MOGRT.
+  - `responsive design` · `Pin To` · `lower third` · `MOGRT` · `Essential Graphics`
+- **[Tighten dialogue with ripple trims and J and L cuts](./ripple-roll-split-edits/SKILL.md)**
+  - Remove dead time with sync locks, then move only the sound boundary to lead or trail picture.
+  - `ripple` · `rolling edit` · `J-cut` · `L-cut` · `sync lock`
+- **[Recover shot boundaries from a flattened master](./scene-edit-detection/SKILL.md)**
+  - Audit detected cuts with markers, preserve a continuous mix and turn a single master into gradeable shots.
+  - `scene edit detection` · `master` · `subclips` · `markers`
+- **[Slip an action onto a beat, then slide the whole shot](./slip-slide-beat/SKILL.md)**
+  - Change the source frames or the two neighboring edit points independently with four-frame feedback.
+  - `slip` · `slide` · `beat` · `trim` · `handles`
+- **[Choose frame sampling or Optical Flow for slow motion](./slow-motion-interpolation/SKILL.md)**
+  - Calculate a native slow-motion rate and render an interpolated version to check for motion artifacts.
+  - `Speed/Duration` · `Optical Flow` · `frame sampling` · `slow motion`
+- **[Correct every use of a camera roll with a source effect](./source-clip-color/SKILL.md)**
+  - Apply a camera-wide white balance fix at source level and keep individual exposure trims local.
+  - `source clip` · `Lumetri` · `white balance` · `multicam`
+- **[Ease a speed ramp around the peak of an action](./speed-ramp-curves/SKILL.md)**
+  - Split speed keyframes and shape Bézier handles so a fast move settles into slow motion and accelerates out.
+  - `time remapping` · `speed ramp` · `Bézier` · `keyframes`
+- **[Backtime a three-point B-roll edit over dialogue](./three-point-overwrite/SKILL.md)**
+  - Patch picture only to V2 and place a source Out precisely against a sequence cue.
+  - `three-point edit` · `source patching` · `overwrite` · `backtime` · `insert`
+- **[Track a local blur through motion and occlusion](./tracked-blur/SKILL.md)**
+  - Assign an ellipse to Gaussian Blur, track both ways from a clear frame and repair drift around an obstruction.
+  - `Gaussian Blur` · `mask tracking` · `feather` · `occlusion`
+- **[Build an interview rough cut from source transcripts](./transcript-rough-cut/SKILL.md)**
+  - Insert quotes from source text, rearrange the sequence transcript and ripple out selected pauses.
+  - `Text-Based Editing` · `transcription` · `pauses` · `interview`
+- **[Translate captions and lay out two language tracks](./translate-caption-tracks/SKILL.md)**
+  - Translate a timed subtitle track, offset the second language and deliver separately timed sidecars.
+  - `translate captions` · `bilingual` · `SRT` · `track style`
+- **[Clean a green-screen matte and suppress edge spill](./ultra-key-spill/SKILL.md)**
+  - Read the alpha channel, recover foreground detail and neutralize green edges without eating into the subject.
+  - `Ultra Key` · `green screen` · `spill suppression` · `alpha` · `matte`
+- **[Stabilize a walking shot without bending architecture](./warp-stabilizer-tuning/SKILL.md)**
+  - Choose a motion model, reveal the moving borders and trade smoothing against crop and perspective distortion.
+  - `Warp Stabilizer` · `handheld` · `subspace warp` · `auto-scale`

@@ -124,6 +124,45 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 - **[Relight a moving face with a tracked Power Window](./skills/video/davinci-resolve/en/tracked-window-relight/SKILL.md)** — Follow a face with a feathered ellipse and repair drift through a brief occlusion in Frame mode.
 - **[Clean dialogue and duck music for a −14 LUFS mix](./skills/video/davinci-resolve/en/voice-sidechain-ducking/SKILL.md)** — Learn room noise, drive music compression from dialogue and measure the complete mix in Fairlight.
 
+### [Adobe Premiere Pro](./skills/video/premiere-pro/en/INDEX.md)
+
+- **[Save a fixed-length push-in as an anchored preset](./skills/video/premiere-pro/en/anchored-effect-presets/SKILL.md)** — Save a ten-frame move, anchor it to either edge or scale it proportionally across new shots.
+- **[Reframe a landscape edit to vertical and fix tracking jumps](./skills/video/premiere-pro/en/auto-reframe-vertical/SKILL.md)** — Create a 9:16 sequence, preserve existing moves and correct shots where the tracker changes subjects.
+- **[Style a subtitle track and deliver burn-in or SRT](./skills/video/premiere-pro/en/caption-track-styling/SKILL.md)** — Segment a transcript, save a reusable track style and choose a rendered or switchable subtitle output.
+- **[Match camera angles under a shared adjustment layer](./skills/video/premiere-pro/en/color-match-adjustment-layer/SKILL.md)** — Match a reverse shot to a reference frame and keep the shared look independent of local corrections and titles.
+- **[Clean interview noise without thinning consonants](./skills/video/premiere-pro/en/dialogue-repair/SKILL.md)** — Match dialogue clips, distinguish hum from broadband noise and reduce room tails selectively.
+- **[Route two voices through a shared EQ submix](./skills/video/premiere-pro/en/dialogue-submix-eq/SKILL.md)** — Route two mics through one bus, shape speech with a high-pass and bell cut, and ride a phrase with Touch automation.
+- **[Split a stereo interview recording into two mono mics](./skills/video/premiere-pro/en/dual-mono-interviews/SKILL.md)** — Map each source channel to a separate mono clip so two voices can be centered and mixed independently.
+- **[Round-trip an After Effects shot and cache it for playback](./skills/video/premiere-pro/en/dynamic-link-render-replace/SKILL.md)** — Replace selected layers with an After Effects composition, render a playback copy and restore the live link for revisions.
+- **[Hold one action frame and resume the same shot](./skills/video/premiere-pro/en/freeze-frame-hold/SKILL.md)** — Create a variable-length freeze inside Time Remapping and compare it with holding a full cutaway.
+- **[Isolate skin with HSL Secondary and read hue on the vectorscope](./skills/video/premiere-pro/en/hsl-skin-tone/SKILL.md)** — Refine a cheek sample into a clean matte, separate a similar wall and correct a green cast locally.
+- **[Normalize mixed Log and Rec.709 footage for SDR](./skills/video/premiere-pro/en/log-rec709-color-management/SKILL.md)** — Correct source color tags, tone-map once and check the Rec.709 output with Lumetri Scopes.
+- **[Master a web mix to −14 LUFS with a true-peak check](./skills/video/premiere-pro/en/loudness-meter-limiter/SKILL.md)** — Place a meter after the limiter, measure the whole program and adjust gain using the integrated reading.
+- **[Balance an interview with waveform and RGB parade](./skills/video/premiere-pro/en/lumetri-scope-balance/SKILL.md)** — Read spatial traces, neutralize a gray card and protect bright detail in an SDR interview.
+- **[Queue review and master exports with reusable presets](./skills/video/premiere-pro/en/media-encoder-batch/SKILL.md)** — Save a review encode, queue several sequences and add a second master output per source in Media Encoder.
+- **[Replace MOGRT media and choose local or shared titles](./skills/video/premiere-pro/en/mogrt-media-replacement/SKILL.md)** — Install a template, fit an image into an exposed slot and choose how title changes propagate.
+- **[Switch interview angles while keeping one microphone live](./skills/video/premiere-pro/en/multicam-interview/SKILL.md)** — Sync cameras by shared audio, record live angle cuts and roll late switches without changing the dialogue.
+- **[Duck music under dialogue and bridge short pauses](./skills/video/premiere-pro/en/music-auto-ducking/SKILL.md)** — Generate music volume keyframes from speech, then flatten unwanted rises between phrases.
+- **[Nest a layered inset and animate the group as one](./skills/video/premiere-pro/en/nested-picture-in-picture/SKILL.md)** — Keep inset footage and labels aligned while reusing one source sequence with different outer transforms.
+- **[Place a title behind a moving subject with Object Mask](./skills/video/premiere-pro/en/object-mask-title-reveal/SKILL.md)** — Stack a synchronized foreground copy over type and isolate the subject with a tracked opacity mask.
+- **[Consolidate a locked edit with handles for revisions](./skills/video/premiere-pro/en/project-manager-archive/SKILL.md)** — Simplify a finishing copy, flatten approved multicam choices and transcode used media with trim handles.
+- **[Cut with proxies and reconnect camera originals](./skills/video/premiere-pro/en/proxy-reconnect/SKILL.md)** — Make lightweight editorial copies, attach camera proxies by timecode, and switch back to full resolution for delivery.
+- **[Relink moved media across duplicate camera filenames](./skills/video/premiere-pro/en/relink-offline-media/SKILL.md)** — Use Last Path and timecode to keep repeated filenames on separate cards from linking to the wrong takes.
+- **[Fit a song to a 30-second spot with Remix](./skills/video/premiere-pro/en/remix-music-duration/SKILL.md)** — Rearrange musical sections without a global speed change and audition alternate joins against the end card.
+- **[Pin a lower third to text and protect its animation](./skills/video/premiere-pro/en/responsive-lower-third/SKILL.md)** — Pin a rectangle to a name, preserve two ten-frame moves and export a reusable Premiere MOGRT.
+- **[Tighten dialogue with ripple trims and J and L cuts](./skills/video/premiere-pro/en/ripple-roll-split-edits/SKILL.md)** — Remove dead time with sync locks, then move only the sound boundary to lead or trail picture.
+- **[Recover shot boundaries from a flattened master](./skills/video/premiere-pro/en/scene-edit-detection/SKILL.md)** — Audit detected cuts with markers, preserve a continuous mix and turn a single master into gradeable shots.
+- **[Slip an action onto a beat, then slide the whole shot](./skills/video/premiere-pro/en/slip-slide-beat/SKILL.md)** — Change the source frames or the two neighboring edit points independently with four-frame feedback.
+- **[Choose frame sampling or Optical Flow for slow motion](./skills/video/premiere-pro/en/slow-motion-interpolation/SKILL.md)** — Calculate a native slow-motion rate and render an interpolated version to check for motion artifacts.
+- **[Correct every use of a camera roll with a source effect](./skills/video/premiere-pro/en/source-clip-color/SKILL.md)** — Apply a camera-wide white balance fix at source level and keep individual exposure trims local.
+- **[Ease a speed ramp around the peak of an action](./skills/video/premiere-pro/en/speed-ramp-curves/SKILL.md)** — Split speed keyframes and shape Bézier handles so a fast move settles into slow motion and accelerates out.
+- **[Backtime a three-point B-roll edit over dialogue](./skills/video/premiere-pro/en/three-point-overwrite/SKILL.md)** — Patch picture only to V2 and place a source Out precisely against a sequence cue.
+- **[Track a local blur through motion and occlusion](./skills/video/premiere-pro/en/tracked-blur/SKILL.md)** — Assign an ellipse to Gaussian Blur, track both ways from a clear frame and repair drift around an obstruction.
+- **[Build an interview rough cut from source transcripts](./skills/video/premiere-pro/en/transcript-rough-cut/SKILL.md)** — Insert quotes from source text, rearrange the sequence transcript and ripple out selected pauses.
+- **[Translate captions and lay out two language tracks](./skills/video/premiere-pro/en/translate-caption-tracks/SKILL.md)** — Translate a timed subtitle track, offset the second language and deliver separately timed sidecars.
+- **[Clean a green-screen matte and suppress edge spill](./skills/video/premiere-pro/en/ultra-key-spill/SKILL.md)** — Read the alpha channel, recover foreground detail and neutralize green edges without eating into the subject.
+- **[Stabilize a walking shot without bending architecture](./skills/video/premiere-pro/en/warp-stabilizer-tuning/SKILL.md)** — Choose a motion model, reveal the moving borders and trade smoothing against crop and perspective distortion.
+
 ## Office & Docs (`office`)
 
 ### [Microsoft Excel](./skills/office/excel/en/INDEX.md)

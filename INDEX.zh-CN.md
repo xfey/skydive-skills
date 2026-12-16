@@ -124,6 +124,45 @@
 - **[用跟踪窗口为移动的人脸局部补光](./skills/video/davinci-resolve/zh-CN/tracked-window-relight/SKILL.md)** — 用柔边椭圆跟随人脸，在帧模式下手动修正遮挡造成的漂移。
 - **[对白降噪、背景音乐侧链闪避与 −14 LUFS 混音](./skills/video/davinci-resolve/zh-CN/voice-sidechain-ducking/SKILL.md)** — 采集底噪，用对白触发音乐压缩，再用 Fairlight 响度计测量整段节目。
 
+### [Adobe Premiere Pro](./skills/video/premiere-pro/zh-CN/INDEX.md)
+
+- **[用锚定预设让推近动画始终保持固定帧数](./skills/video/premiere-pro/zh-CN/anchored-effect-presets/SKILL.md)** — 保存十帧推近动画，选择锚定首尾或随新镜头等比伸缩。
+- **[横版自动重构为竖版并修正跟踪跳动](./skills/video/premiere-pro/zh-CN/auto-reframe-vertical/SKILL.md)** — 生成 9:16 序列，保留已有运动，并修复跟踪中途换人的镜头。
+- **[统一字幕轨道样式并分别交付硬字幕与 SRT](./skills/video/premiere-pro/zh-CN/caption-track-styling/SKILL.md)** — 从转录稿分行断句，保存轨道样式，再分别输出画内字幕和可切换的外挂文件。
+- **[用比较视图匹配机位，再用调整图层统一风格](./skills/video/premiere-pro/zh-CN/color-match-adjustment-layer/SKILL.md)** — 用参考帧匹配反打镜头，将全场风格、单镜校正和字幕分层控制。
+- **[用基本声音修复采访底噪并保留辅音](./skills/video/premiere-pro/zh-CN/dialogue-repair/SKILL.md)** — 匹配对白响度，区分电流嗡声和宽频底噪，按录音环境收短混响尾音。
+- **[用子混音和参数均衡器集中处理双人对白](./skills/video/premiere-pro/zh-CN/dialogue-submix-eq/SKILL.md)** — 把两支话筒送入同一总线，用高通与钟形衰减清理浑浊，再用触摸自动化推一句对白。
+- **[把左右分录的采访拆成两条单声道](./skills/video/premiere-pro/zh-CN/dual-mono-interviews/SKILL.md)** — 将左右声道分别映射到独立的单声道剪辑，让两个人声都居中并单独混音。
+- **[用动态链接往返 AE，再渲染替换加速回放](./skills/video/premiere-pro/zh-CN/dynamic-link-render-replace/SKILL.md)** — 将选中图层替换为 AE 合成，渲染回放副本，修改时恢复动态链接。
+- **[在动作中间定格一帧，再接回原镜头](./skills/video/premiere-pro/zh-CN/freeze-frame-hold/SKILL.md)** — 用时间重映射控制镜头内定格时长，区分局部暂停与整段帧保持。
+- **[用 HSL 辅助选肤色并用矢量示波器校偏色](./skills/video/premiere-pro/zh-CN/hsl-skin-tone/SKILL.md)** — 从脸颊取色，清理选区并隔离同色墙面，局部修正肤色偏绿。
+- **[混剪 Log 与 Rec.709 素材并输出 SDR](./skills/video/premiere-pro/zh-CN/log-rec709-color-management/SKILL.md)** — 校正源色彩空间标记，只做一次技术转换，用 Lumetri 示波器检查 Rec.709 输出。
+- **[用强制限幅和响度计把网络混音调到 −14 LUFS](./skills/video/premiere-pro/zh-CN/loudness-meter-limiter/SKILL.md)** — 在限幅器后测完整节目，按综合响度差值调增益，另查实际峰值。
+- **[用亮度波形与 RGB 分量校正采访曝光和白平衡](./skills/video/premiere-pro/zh-CN/lumetri-scope-balance/SKILL.md)** — 按画面位置读波形，对齐灰卡的三个通道，保留 SDR 采访的高光纹理。
+- **[用自定义预设批量排队输出审片版和母版](./skills/video/premiere-pro/zh-CN/media-encoder-batch/SKILL.md)** — 保存审片编码预设，把多条序列送入 Media Encoder，并为每个源追加母版输出。
+- **[替换 MOGRT 占位素材并区分独立标题与源图形](./skills/video/premiere-pro/zh-CN/mogrt-media-replacement/SKILL.md)** — 安装模板，替换公开的媒体占位，并控制标题改字是否同步到其他实例。
+- **[多机位采访同步切换画面并保留主麦](./skills/video/premiere-pro/zh-CN/multicam-interview/SKILL.md)** — 按共同音频同步机位，边播边切，再用滚动编辑修正切换时机，保持对白连续。
+- **[让配乐自动闪避对白并跨过短暂换气](./skills/video/premiere-pro/zh-CN/music-auto-ducking/SKILL.md)** — 用对白生成音乐音量关键帧，手调句间回升，避免背景音乐忽大忽小。
+- **[嵌套多层画中画并整体运镜](./skills/video/premiere-pro/zh-CN/nested-picture-in-picture/SKILL.md)** — 将小窗画面和标签作为整体，复用源序列并给各个外层实例设置不同运动。
+- **[用对象蒙版让移动主体从标题前经过](./skills/video/premiere-pro/zh-CN/object-mask-title-reveal/SKILL.md)** — 用同步副本和跟踪的不透明度蒙版提取前景，使标题被主体自然遮挡。
+- **[用项目管理器整合定剪并保留返修余量](./skills/video/premiere-pro/zh-CN/project-manager-archive/SKILL.md)** — 简化交接副本，平展已定机位，仅转码用到的素材并保留头尾余量。
+- **[用代理剪 4K 素材并重新连接原片](./skills/video/premiere-pro/zh-CN/proxy-reconnect/SKILL.md)** — 批量生成轻量副本，按时间码附加机内代理，再回到全分辨率交付。
+- **[按原卡路径找回多机位同名离线素材](./skills/video/premiere-pro/zh-CN/relink-offline-media/SKILL.md)** — 结合最后路径和起始时间码，分卡重链离线文件，避免同名镜头串接。
+- **[用 Remix 重排配乐，保留 30 秒广告的原曲收尾](./skills/video/premiere-pro/zh-CN/remix-music-duration/SKILL.md)** — 保持原速重组乐句，对比不同接缝，让尾奏落在落版画面上。
+- **[让姓名条底板跟随文字并保护进出动画](./skills/video/premiere-pro/zh-CN/responsive-lower-third/SKILL.md)** — 让矩形跟随姓名宽度，保护首尾各十帧动画，并导出可复用的动态图形模板。
+- **[波纹收紧停顿，再滚动做 J 剪切与 L 剪切](./skills/video/premiere-pro/zh-CN/ripple-roll-split-edits/SKILL.md)** — 用同步锁定联动波纹修剪，再单独移动声音切点，让对白先入或延续。
+- **[用场景编辑检测还原成片切点](./skills/video/premiere-pro/zh-CN/scene-edit-detection/SKILL.md)** — 先用标记排查误检，保留连续混音，再将单条母版拆成可独立调色的镜头。
+- **[用外滑对齐动作节拍，用内滑移动整镜](./skills/video/premiere-pro/zh-CN/slip-slide-beat/SKILL.md)** — 借助四帧预览，分别调整镜头内部取帧和两侧剪辑点。
+- **[按帧率选择慢动作的帧采样或光流补帧](./skills/video/premiere-pro/zh-CN/slow-motion-interpolation/SKILL.md)** — 计算高帧率素材的无补帧慢放速度，渲染对比光流在遮挡处的表现。
+- **[用源剪辑效果一次校正同一机位的所有引用](./skills/video/premiere-pro/zh-CN/source-clip-color/SKILL.md)** — 在源级修复整条素材的白平衡，再在时间轴独立调整个别镜头曝光。
+- **[用时间重映射曲线平滑进出慢动作](./skills/video/premiere-pro/zh-CN/speed-ramp-curves/SKILL.md)** — 拆分速度关键帧并调贝塞尔手柄，让快速动作平滑减速，再加速离开。
+- **[用三点编辑倒推空镜入点，保留对白](./skills/video/premiere-pro/zh-CN/three-point-overwrite/SKILL.md)** — 只把源画面修补到 V2，用序列落点和素材出点倒推空镜位置。
+- **[跟踪移动铭牌并在遮挡处修正局部模糊](./skills/video/premiere-pro/zh-CN/tracked-blur/SKILL.md)** — 把椭圆蒙版分配给高斯模糊，从清晰帧双向跟踪，在遮挡前后纠正漂移。
+- **[从源转录稿挑采访金句并精简停顿](./skills/video/premiere-pro/zh-CN/transcript-rough-cut/SKILL.md)** — 从源转录稿插入原声，在序列转录稿重排段落并波纹删除多余停顿。
+- **[翻译字幕并排布中英双语轨道](./skills/video/premiere-pro/zh-CN/translate-caption-tracks/SKILL.md)** — 沿用原字幕时间翻译新轨，错开双语位置，分语言交付外挂字幕。
+- **[用超级键清理绿幕遮罩并压制边缘溢色](./skills/video/premiere-pro/zh-CN/ultra-key-spill/SKILL.md)** — 查看 Alpha 通道，找回主体细节，再单独处理边缘反绿，避免过度收边。
+- **[用变形稳定器稳住跟拍并保留建筑直线](./skills/video/premiere-pro/zh-CN/warp-stabilizer-tuning/SKILL.md)** — 对比稳定方法，观察边界位移，平衡平滑度、裁切量和透视变形。
+
 ## 办公与演示 (`office`)
 
 ### [Microsoft Excel](./skills/office/excel/zh-CN/INDEX.md)
