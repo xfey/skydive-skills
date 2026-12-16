@@ -342,10 +342,10 @@
         "zh-CN"
       ],
       "skillCounts": {
-        "en": 10,
-        "zh-CN": 10
+        "en": 55,
+        "zh-CN": 55
       },
-      "uniqueSkillCount": 10,
+      "uniqueSkillCount": 55,
       "indexPath": "skills/video/capcut/INDEX.md"
     },
     {
@@ -10329,11 +10329,102 @@
       "imageCount": 2
     },
     {
+      "id": "capcut/en/auto-reframe-vertical",
+      "slug": "auto-reframe-vertical",
+      "name": "capcut-auto-reframe-vertical",
+      "title": "Auto reframe and manual 9:16 tracking",
+      "description": "Convert 16:9 footage to 9:16, correct drift with Position keys and use canvas fill when cropping removes essential content.",
+      "app": "capcut",
+      "appName": "CapCut Desktop",
+      "appVersion": "",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Auto reframe",
+        "9:16",
+        "vertical",
+        "Position",
+        "canvas blur"
+      ],
+      "sources": [
+        {
+          "title": "CapCut Auto Reframe: Resize & Optimize Video Content",
+          "url": "https://www.capcut.com/tools/auto-reframe"
+        },
+        {
+          "title": "How to Use Auto Reframe in CapCut PC Pro in 2026 · The Question Station",
+          "url": "https://www.youtube.com/watch?v=N9WSu5Ef7XI"
+        },
+        {
+          "title": "我如何用剪映智能裁剪，3秒完成横竖屏转换？ · AI Toolbox",
+          "url": "https://www.youtube.com/watch?v=pzd9-5MP0BM"
+        },
+        {
+          "title": "How to Blur Background in CapCut Like an Expert | Easy Guide",
+          "url": "https://www.capcut.com/resource/how-to-blur-background-in-capcut"
+        }
+      ],
+      "path": "skills/video/capcut/en/auto-reframe-vertical/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/en/auto-reframe-vertical/SKILL.md",
+      "webPath": "skills/video/capcut/en/auto-reframe-vertical/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/en/auto-reframe-vertical/",
+      "assets": [
+        "skills/video/capcut/en/auto-reframe-vertical/assets/comparison.svg",
+        "skills/video/capcut/en/auto-reframe-vertical/assets/before-after.png"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "capcut/en/beat-marker-montage",
+      "slug": "beat-marker-montage",
+      "name": "capcut-beat-marker-montage",
+      "title": "Automatic beat markers and frame-accurate cuts",
+      "description": "Detect beats, add manual markers and align clip boundaries or internal frames without changing speed.",
+      "app": "capcut",
+      "appName": "CapCut Desktop",
+      "appVersion": "",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "beats",
+        "beat markers",
+        "montage",
+        "rhythm",
+        "snapping"
+      ],
+      "sources": [
+        {
+          "title": "How to Use Auto Beat Feature in CapCut PC | Beat Sync Video Editing | Capcut Tutorials Ep. 26 · Creative Suite Tutorials",
+          "url": "https://www.youtube.com/watch?v=GJJXYa2ktaI"
+        },
+        {
+          "title": "极致音乐卡点视频教程：剪映自动踩点功能实操，治愈强迫症的踩点剪辑法 · 大东实战",
+          "url": "https://www.youtube.com/watch?v=1wt8LolU32E"
+        }
+      ],
+      "path": "skills/video/capcut/en/beat-marker-montage/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/en/beat-marker-montage/SKILL.md",
+      "webPath": "skills/video/capcut/en/beat-marker-montage/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/en/beat-marker-montage/",
+      "assets": [
+        "skills/video/capcut/en/beat-marker-montage/assets/tracks.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "capcut/en/beat-speed-ramp",
       "slug": "beat-speed-ramp",
       "name": "capcut-beat-speed-ramp",
-      "title": "Land a speed ramp on a drum hit",
-      "description": "Shape a custom speed curve and align its slowest frame with a music marker after retiming.",
+      "title": "Custom speed curves and beat alignment",
+      "description": "Set speed and duration with custom curve points, then align two retimed frames to fixed audio markers.",
       "app": "capcut",
       "appName": "CapCut Desktop",
       "appVersion": "",
@@ -10375,10 +10466,106 @@
       "imageCount": 2
     },
     {
+      "id": "capcut/en/bilingual-captions",
+      "slug": "bilingual-captions",
+      "name": "capcut-bilingual-captions",
+      "title": "Bilingual caption generation and paired timing",
+      "description": "Generate bilingual captions, correct translation boundaries and balance the two lines in portrait video.",
+      "app": "capcut",
+      "appName": "CapCut Desktop",
+      "appVersion": "",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "bilingual captions",
+        "translation",
+        "Auto captions",
+        "line breaks",
+        "subtitles"
+      ],
+      "sources": [
+        {
+          "title": "How to Add Bilingual Subtitles in CapCut on PC · How To Tutorials and Tips",
+          "url": "https://www.youtube.com/watch?v=ZtnmQ0hvKzo"
+        },
+        {
+          "title": "剪映字幕操作指南：加字幕、字幕对齐、双语字幕、竖版字幕、文稿匹配，一条视频讲完字幕设置 · 网络便利屋",
+          "url": "https://www.youtube.com/watch?v=Bl2SLaUue1M"
+        },
+        {
+          "title": "剪映5.9.0免费字幕功能！这样操作双字幕+翻译全搞定。Mac版剪映教程：免费使用字幕功能+双字幕翻译方法！ · 艾特科技@Channel",
+          "url": "https://www.youtube.com/watch?v=szgTfq-qy9g"
+        },
+        {
+          "title": "How to Edit Subtitles in CapCut and Fix Their Timing",
+          "url": "https://www.capcut.com/resource/how-to-edit-subtitles-in-capcut"
+        }
+      ],
+      "path": "skills/video/capcut/en/bilingual-captions/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/en/bilingual-captions/SKILL.md",
+      "webPath": "skills/video/capcut/en/bilingual-captions/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/en/bilingual-captions/",
+      "assets": [
+        "skills/video/capcut/en/bilingual-captions/assets/tracks.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "capcut/en/blend-light-overlays",
+      "slug": "blend-light-overlays",
+      "name": "capcut-blend-light-overlays",
+      "title": "Blend modes and overlay opacity",
+      "description": "Compare Screen, Multiply and Overlay by neutral background color, then animate opacity across a cut.",
+      "app": "capcut",
+      "appName": "CapCut Desktop",
+      "appVersion": "",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Blend",
+        "Screen",
+        "Multiply",
+        "Overlay",
+        "light leaks",
+        "particles"
+      ],
+      "sources": [
+        {
+          "title": "CapCut PC: Overlay Blending Mode Tutorial · How 2 Wow",
+          "url": "https://www.youtube.com/watch?v=br81TTzs3nE"
+        },
+        {
+          "title": "剪映的混合模式作用很大 详细教程来了 · 紅姐剪輯教學",
+          "url": "https://www.youtube.com/watch?v=7-ZOMvWfIY0"
+        },
+        {
+          "title": "剪辑你不能不会的进阶技巧，混合模式和透明图层！一个视频给你讲明白#剪映教程 · 爱叨叨的老张",
+          "url": "https://www.youtube.com/watch?v=KGAdXx1sgb4"
+        }
+      ],
+      "path": "skills/video/capcut/en/blend-light-overlays/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/en/blend-light-overlays/SKILL.md",
+      "webPath": "skills/video/capcut/en/blend-light-overlays/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/en/blend-light-overlays/",
+      "assets": [
+        "skills/video/capcut/en/blend-light-overlays/assets/comparison.svg",
+        "skills/video/capcut/en/blend-light-overlays/assets/before-after.png"
+      ],
+      "imageCount": 2
+    },
+    {
       "id": "capcut/en/caption-highlights",
       "slug": "caption-highlights",
       "name": "capcut-caption-highlights",
-      "title": "Batch-style captions and punch in one keyword",
+      "title": "Auto captions, shared styling and keyword animation",
       "description": "Correct auto captions by phrase, apply a shared style and animate one word on its own text layer.",
       "app": "capcut",
       "appName": "CapCut Desktop",
@@ -10425,11 +10612,148 @@
       "imageCount": 2
     },
     {
+      "id": "capcut/en/clean-plate-repair",
+      "slug": "clean-plate-repair",
+      "name": "capcut-clean-plate-repair",
+      "title": "Clean plate repair with a masked freeze frame",
+      "description": "Patch a locked shot with a feathered still, limit its duration and restore foreground crossings.",
+      "app": "capcut",
+      "appName": "CapCut Desktop",
+      "appVersion": "",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "object removal",
+        "Freeze",
+        "clean plate",
+        "AI remove",
+        "mask"
+      ],
+      "sources": [
+        {
+          "title": "Expert Guide: Seamlessly Remove Objects from Video in Easy Steps",
+          "url": "https://www.capcut.com/resource/how-to-remove-objects-from-video"
+        },
+        {
+          "title": "How to Remove Objects with AI Remove in CapCut PC | Easy Object Removal (2026 Step by Step Guide) · Claritics",
+          "url": "https://www.youtube.com/watch?v=jSWsr75p9M0"
+        },
+        {
+          "title": "【剪映教學】輕鬆消除影片不要的東西、AI去除路人、去Logo · 痞凱踏踏 PKstep",
+          "url": "https://www.youtube.com/watch?v=Ltx5HaSVHpc"
+        }
+      ],
+      "path": "skills/video/capcut/en/clean-plate-repair/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/en/clean-plate-repair/SKILL.md",
+      "webPath": "skills/video/capcut/en/clean-plate-repair/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/en/clean-plate-repair/",
+      "assets": [
+        "skills/video/capcut/en/clean-plate-repair/assets/tracks.svg",
+        "skills/video/capcut/en/clean-plate-repair/assets/before-after.png"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "capcut/en/clone-yourself",
+      "slug": "clone-yourself",
+      "name": "capcut-clone-yourself",
+      "title": "Split-screen cloning with a feathered mask",
+      "description": "Align two locked-camera takes, isolate complementary regions and use a masked freeze to extend one layer.",
+      "app": "capcut",
+      "appName": "CapCut Desktop",
+      "appVersion": "",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "clone yourself",
+        "Horizontal",
+        "Feather",
+        "Freeze",
+        "split screen"
+      ],
+      "sources": [
+        {
+          "title": "How To CLONE YOURSELF in CapCut PC (Just 3 MINUTES) · Joey Edits",
+          "url": "https://www.youtube.com/watch?v=sq_-3ZbmQxM"
+        },
+        {
+          "title": "剪映教学 | 如何剪出分身术 | 简单易学 | 手把手教你 · vilkiewong",
+          "url": "https://www.youtube.com/watch?v=mAhbDjI6zY0"
+        },
+        {
+          "title": "剪映蒙版的原理‖呈現三種影片效果‖綫性蒙版‖電腦版剪映‖剪映教學‖剪映專輯8#剪映蒙版 · 鑫創知識庫",
+          "url": "https://www.youtube.com/watch?v=Q2MIv3Xjb0M"
+        }
+      ],
+      "path": "skills/video/capcut/en/clone-yourself/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/en/clone-yourself/SKILL.md",
+      "webPath": "skills/video/capcut/en/clone-yourself/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/en/clone-yourself/",
+      "assets": [
+        "skills/video/capcut/en/clone-yourself/assets/comparison.svg",
+        "skills/video/capcut/en/clone-yourself/assets/before-after.png"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "capcut/en/color-wheel-balance",
+      "slug": "color-wheel-balance",
+      "name": "capcut-color-wheel-balance",
+      "title": "RGB parade and primary color wheels",
+      "description": "Diagnose a cast by tonal range and adjust Shadows, Midtones or Highlights while monitoring neutral areas.",
+      "app": "capcut",
+      "appName": "CapCut Desktop",
+      "appVersion": "",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Color wheels",
+        "RGB parade",
+        "scopes",
+        "shadows",
+        "white balance"
+      ],
+      "sources": [
+        {
+          "title": "How to Use the Color Wheel in CapCut PC Pro · Rebecca Sun",
+          "url": "https://www.youtube.com/watch?v=KOhyDJU8qsw"
+        },
+        {
+          "title": "【剪映百问百答】调色示波器 · 老张爱叨叨",
+          "url": "https://www.youtube.com/watch?v=rAsTRngTQRU"
+        },
+        {
+          "title": "剪映色轮调色入门｜一级色轮和LOG色轮有什么区别？亮部、暗部、中灰、偏移一次讲清#剪映教程 · 爱叨叨的老张",
+          "url": "https://www.youtube.com/watch?v=3BI1huMF_G4"
+        }
+      ],
+      "path": "skills/video/capcut/en/color-wheel-balance/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/en/color-wheel-balance/SKILL.md",
+      "webPath": "skills/video/capcut/en/color-wheel-balance/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/en/color-wheel-balance/",
+      "assets": [
+        "skills/video/capcut/en/color-wheel-balance/assets/comparison.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "capcut/en/compound-clip-zoom",
       "slug": "compound-clip-zoom",
       "name": "capcut-compound-clip-zoom",
-      "title": "Ease a compound clip into a close-up",
-      "description": "Nest a shot, arrow and label, then shape Scale and Position graphs so the callout lands with the zoom.",
+      "title": "Compound clips and eased transform keyframes",
+      "description": "Nest synchronized video and graphics, then match Scale and Position curves on the compound clip.",
       "app": "capcut",
       "appName": "CapCut Desktop",
       "appVersion": "",
@@ -10471,10 +10795,108 @@
       "imageCount": 2
     },
     {
+      "id": "capcut/en/cover-still-frame",
+      "slug": "cover-still-frame",
+      "name": "capcut-cover-still-frame",
+      "title": "Cover framing and still-frame export",
+      "description": "Choose a sharp frame, protect the central crop and export a PNG without adding a still to the running video.",
+      "app": "capcut",
+      "appName": "CapCut Desktop",
+      "appVersion": "",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Cover",
+        "Export still frame",
+        "thumbnail",
+        "PNG",
+        "title"
+      ],
+      "sources": [
+        {
+          "title": "How To Edit Cover Thumbnail In CapCut PC (Easy Guide) · Ash's Tutorials",
+          "url": "https://www.youtube.com/watch?v=bgj5mvdEkCo"
+        },
+        {
+          "title": "How To Export Frame as Image in CapCut PC (Full Guide) · SacredTimeline",
+          "url": "https://www.youtube.com/watch?v=kAGrgJq3J_o"
+        },
+        {
+          "title": "【剪映专业版2022】“导出静帧画面”功能：快速从视频中提取画面，并保存成图片。 · 老胡油管研究院",
+          "url": "https://www.youtube.com/watch?v=t9MnUtXLmYo"
+        },
+        {
+          "title": "如何用剪映輸出高畫質封面？ · 小貝同學 Beibeis | 數位多媒體學習日記",
+          "url": "https://www.youtube.com/watch?v=JS00XgYen3Q"
+        }
+      ],
+      "path": "skills/video/capcut/en/cover-still-frame/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/en/cover-still-frame/SKILL.md",
+      "webPath": "skills/video/capcut/en/cover-still-frame/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/en/cover-still-frame/",
+      "assets": [
+        "skills/video/capcut/en/cover-still-frame/assets/comparison.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "capcut/en/cutout-parallax",
+      "slug": "cutout-parallax",
+      "name": "capcut-cutout-parallax",
+      "title": "Custom cutouts and layered parallax",
+      "description": "Refine a custom cutout, fill the background hole and move the two depth planes at different speeds.",
+      "app": "capcut",
+      "appName": "CapCut Desktop",
+      "appVersion": "",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "parallax",
+        "Custom removal",
+        "photo animation",
+        "keyframes",
+        "depth"
+      ],
+      "sources": [
+        {
+          "title": "CapCut PC Pro Custom Removal: Cut Out Any Object Like a Pro! · Creative Suite Tutorials",
+          "url": "https://www.youtube.com/watch?v=OT1NWJejWgg"
+        },
+        {
+          "title": "剪映抠像完整教程！智能、自定义、色度抠像三种方法一次全搞懂 · 数字丛林",
+          "url": "https://www.youtube.com/watch?v=bs8-4bkpsPg"
+        },
+        {
+          "title": "How to Create Stunning 3D Parallax Effect in CapCut PC · Simply Put",
+          "url": "https://www.youtube.com/watch?v=VVcwPKiTrfQ"
+        },
+        {
+          "title": "CapCut 2.5D Parallax Effect Tutorial (PC) | Turn Any Photo Into 3D · CapCutt Tutorials",
+          "url": "https://www.youtube.com/watch?v=Owq0gTLYYig"
+        }
+      ],
+      "path": "skills/video/capcut/en/cutout-parallax/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/en/cutout-parallax/SKILL.md",
+      "webPath": "skills/video/capcut/en/cutout-parallax/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/en/cutout-parallax/",
+      "assets": [
+        "skills/video/capcut/en/cutout-parallax/assets/tracks.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "capcut/en/dialogue-music-ducking",
       "slug": "dialogue-music-ducking",
       "name": "capcut-dialogue-music-ducking",
-      "title": "Level dialogue and duck music under speech",
+      "title": "Vocal isolation, loudness normalization and music ducking",
       "description": "Isolate speech when needed, normalize dialogue clips and build a four-point music dip around each phrase.",
       "app": "capcut",
       "appName": "CapCut Desktop",
@@ -10521,11 +10943,60 @@
       "imageCount": 2
     },
     {
+      "id": "capcut/en/export-bitrate-test",
+      "slug": "export-bitrate-test",
+      "name": "capcut-export-bitrate-test",
+      "title": "Export bitrate comparison and file size estimation",
+      "description": "Mark a short range, compare two H.264 exports at fixed resolution and estimate the size of the full video.",
+      "app": "capcut",
+      "appName": "CapCut Desktop",
+      "appVersion": "",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Export",
+        "bitrate",
+        "H.264",
+        "4K",
+        "In and Out"
+      ],
+      "sources": [
+        {
+          "title": "How Do I Export 2K/4K Videos in CapCut?",
+          "url": "https://www.capcut.com/help/export-videos-in-capcut"
+        },
+        {
+          "title": "How Do I Export a Part or Clip of a Video in CapCut?",
+          "url": "https://www.capcut.com/help/export-clip-of-video"
+        },
+        {
+          "title": "How To Best Video Export Settings CapCut PC (Easy Guide) · Ash's Tutorials",
+          "url": "https://www.youtube.com/watch?v=XrbGXdRSmRQ"
+        },
+        {
+          "title": "剪映清晰视频导出参数详解 为什么明明拍摄视频很清晰发布之后总是感觉模糊？今天一个视频讲明白导出和上传那点事！#剪辑教程 · 看点挖掘社",
+          "url": "https://www.youtube.com/watch?v=wrhZRz1VgGU"
+        }
+      ],
+      "path": "skills/video/capcut/en/export-bitrate-test/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/en/export-bitrate-test/SKILL.md",
+      "webPath": "skills/video/capcut/en/export-bitrate-test/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/en/export-bitrate-test/",
+      "assets": [
+        "skills/video/capcut/en/export-bitrate-test/assets/tracks.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "capcut/en/foreground-mask-wipe",
       "slug": "foreground-mask-wipe",
       "name": "capcut-foreground-mask-wipe",
-      "title": "Hide a scene change behind a passing post",
-      "description": "Animate a straight mask edge across an overlap and match it to a foreground object frame by frame.",
+      "title": "Horizontal mask transitions with position and feather controls",
+      "description": "Keyframe the mask boundary across overlapping shots and control reveal direction, tilt and edge softness.",
       "app": "capcut",
       "appName": "CapCut Desktop",
       "appVersion": "",
@@ -10567,11 +11038,57 @@
       "imageCount": 2
     },
     {
+      "id": "capcut/en/framed-picture-in-picture",
+      "slug": "framed-picture-in-picture",
+      "name": "capcut-framed-picture-in-picture",
+      "title": "Picture-in-picture borders and drop shadows",
+      "description": "Use rectangular masks and opacity to build an inset with independently adjustable border width and shadow offset.",
+      "app": "capcut",
+      "appName": "CapCut Desktop",
+      "appVersion": "",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "picture in picture",
+        "border",
+        "drop shadow",
+        "Rectangle",
+        "compound clip"
+      ],
+      "sources": [
+        {
+          "title": "CapCut PC Drop Shadow Tutorial (Works on Videos, Images, Stickers & Cutouts!) · Ted's Tricks",
+          "url": "https://www.youtube.com/watch?v=L0jFI-hwuq8"
+        },
+        {
+          "title": "3天学会视频剪辑（二）关键帧/蒙版/画中画/跟踪/抠像功能 全方位实操讲解#剪辑教程 · 大头圆圆 ",
+          "url": "https://www.youtube.com/watch?v=E7uhnixtftA"
+        },
+        {
+          "title": "How to Create a Shadow Frame Effect on CapCut PC (2024) | Step-By-Step Guide · Rebecca Sun",
+          "url": "https://www.youtube.com/watch?v=tYp-ehE_skQ"
+        }
+      ],
+      "path": "skills/video/capcut/en/framed-picture-in-picture/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/en/framed-picture-in-picture/SKILL.md",
+      "webPath": "skills/video/capcut/en/framed-picture-in-picture/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/en/framed-picture-in-picture/",
+      "assets": [
+        "skills/video/capcut/en/framed-picture-in-picture/assets/comparison.svg",
+        "skills/video/capcut/en/framed-picture-in-picture/assets/before-after.png"
+      ],
+      "imageCount": 2
+    },
+    {
       "id": "capcut/en/freeze-cutout-reveal",
       "slug": "freeze-cutout-reveal",
       "name": "capcut-freeze-cutout-reveal",
-      "title": "Bring in a frozen cutout before the cut",
-      "description": "Animate a cutout of the next shot’s first frame over the outgoing shot and match it to live motion.",
+      "title": "Freeze frames and cutout transitions",
+      "description": "Animate a first-frame cutout over the previous clip, then match its final transform to the incoming video.",
       "app": "capcut",
       "appName": "CapCut Desktop",
       "appVersion": "",
@@ -10616,7 +11133,7 @@
       "id": "capcut/en/green-screen-key",
       "slug": "green-screen-key",
       "name": "capcut-green-screen-key",
-      "title": "Key a green screen without losing fine edges",
+      "title": "Chroma key sampling, intensity and edge refinement",
       "description": "Combine a rough mask with Chroma key and tune the edge against contrasting backgrounds.",
       "app": "capcut",
       "appName": "CapCut Desktop",
@@ -10667,8 +11184,8 @@
       "id": "capcut/en/hsl-curve-grade",
       "slug": "hsl-curve-grade",
       "name": "capcut-hsl-curve-grade",
-      "title": "Cool a blue backdrop and keep skin warm",
-      "description": "Shift blue toward cyan with HSL, then set contrast with a three-point master curve.",
+      "title": "HSL color ranges and luma curves",
+      "description": "Adjust hue, saturation and brightness by color range, then shape contrast with a three-point luma curve.",
       "app": "capcut",
       "appName": "CapCut Desktop",
       "appVersion": "",
@@ -10682,8 +11199,8 @@
         "color grading",
         "HSL",
         "curves",
-        "cyan",
-        "skin tones"
+        "luma",
+        "contrast"
       ],
       "sources": [
         {
@@ -10711,11 +11228,1203 @@
       "imageCount": 3
     },
     {
+      "id": "capcut/en/impact-shake",
+      "slug": "impact-shake",
+      "name": "capcut-impact-shake",
+      "title": "Camera shake with decaying position keyframes",
+      "description": "Alternate position offsets on an oversized clip and return the camera to rest within eight frames.",
+      "app": "capcut",
+      "appName": "CapCut Desktop",
+      "appVersion": "",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "camera shake",
+        "impact",
+        "Position",
+        "keyframes",
+        "overscan"
+      ],
+      "sources": [
+        {
+          "title": "How to Add Keyframes in CapCut PC (2025) – Complete Guide",
+          "url": "https://www.capcut.com/resource/how-to-add-keyframes-in-capcut"
+        },
+        {
+          "title": "How to Add Handheld Camera Shake in CapCut PC · Power and Profit",
+          "url": "https://www.youtube.com/watch?v=qRf6ouPcJDk"
+        },
+        {
+          "title": "剪映入门教程：关键帧的4个使用技巧，让你的视频更高级 ·  自媒体人佬王",
+          "url": "https://www.youtube.com/watch?v=Dtx2h9ALyR8"
+        }
+      ],
+      "path": "skills/video/capcut/en/impact-shake/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/en/impact-shake/SKILL.md",
+      "webPath": "skills/video/capcut/en/impact-shake/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/en/impact-shake/",
+      "assets": [
+        "skills/video/capcut/en/impact-shake/assets/curve.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "capcut/en/karaoke-lyrics",
+      "slug": "karaoke-lyrics",
+      "name": "capcut-karaoke-lyrics",
+      "title": "Auto lyrics and keyframed karaoke highlighting",
+      "description": "Use Auto lyrics for phrase timing and a masked color copy to follow uneven syllables.",
+      "app": "capcut",
+      "appName": "CapCut Desktop",
+      "appVersion": "",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Auto lyrics",
+        "karaoke",
+        "mask",
+        "highlight",
+        "syllables"
+      ],
+      "sources": [
+        {
+          "title": "How To Use Auto Lyrics PC CapCut | Quick & Easy · Tutorial Library",
+          "url": "https://www.youtube.com/watch?v=o71-15yjcaQ"
+        },
+        {
+          "title": "CapCut PC Tutorial: How to Create Lyrics or Karaoke Video | Step-by-Step Guide · Rebecca Sun",
+          "url": "https://www.youtube.com/watch?v=FoqZbaA5Tn0"
+        },
+        {
+          "title": "剪映电脑版 - 制作卡拉OK效果的几种方法：入场动画/歌词识别/字幕模板 · 桃李芬芳",
+          "url": "https://www.youtube.com/watch?v=Fb_y_bsf4Is"
+        }
+      ],
+      "path": "skills/video/capcut/en/karaoke-lyrics/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/en/karaoke-lyrics/SKILL.md",
+      "webPath": "skills/video/capcut/en/karaoke-lyrics/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/en/karaoke-lyrics/",
+      "assets": [
+        "skills/video/capcut/en/karaoke-lyrics/assets/curve.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "capcut/en/layer-transition-sfx",
+      "slug": "layer-transition-sfx",
+      "name": "capcut-layer-transition-sfx",
+      "title": "Sound effects layering and transient alignment",
+      "description": "Align three sound effects by their waveform peaks, stagger their starts and leave space for speech.",
+      "app": "capcut",
+      "appName": "CapCut Desktop",
+      "appVersion": "",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "sound design",
+        "Sound effects",
+        "whoosh",
+        "impact",
+        "waveform"
+      ],
+      "sources": [
+        {
+          "title": "Add Voiceover, Music and Sound Effects to Video in CapCut",
+          "url": "https://www.capcut.com/resource/how-to-add-or-replace-voiceovers-music-and-sound-effects-in-capcut"
+        },
+        {
+          "title": "How To USE SOUND DESIGN LIKE A PRO IN CAPCUT | SFX MASTERY · BeTheCut",
+          "url": "https://www.youtube.com/watch?v=v1axXwWGmJ4"
+        },
+        {
+          "title": "别在靠感觉乱搜音效了，一分钟教会你邪修万能转场公式！ · Huang Chen TT",
+          "url": "https://www.youtube.com/watch?v=Gi3CQyIIk2c"
+        }
+      ],
+      "path": "skills/video/capcut/en/layer-transition-sfx/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/en/layer-transition-sfx/SKILL.md",
+      "webPath": "skills/video/capcut/en/layer-transition-sfx/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/en/layer-transition-sfx/",
+      "assets": [
+        "skills/video/capcut/en/layer-transition-sfx/assets/tracks.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "capcut/en/loop-music-bed",
+      "slug": "loop-music-bed",
+      "name": "capcut-loop-music-bed",
+      "title": "Bar-aligned music loops and crossfades",
+      "description": "Join matching downbeats, preserve a reverb tail and keep the original musical ending.",
+      "app": "capcut",
+      "appName": "CapCut Desktop",
+      "appVersion": "",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "music loop",
+        "downbeat",
+        "crossfade",
+        "beat markers",
+        "soundtrack"
+      ],
+      "sources": [
+        {
+          "title": "CapCut PC Tutorial: How to Create a Seamless Audio Loop · How 2 Wow",
+          "url": "https://www.youtube.com/watch?v=xLvJh8YlVQk"
+        },
+        {
+          "title": "兩段音頻如何無縫銜接 今天學習音樂急停收尾 · 教你學剪輯",
+          "url": "https://www.youtube.com/watch?v=lRTNUv8RPQg"
+        }
+      ],
+      "path": "skills/video/capcut/en/loop-music-bed/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/en/loop-music-bed/SKILL.md",
+      "webPath": "skills/video/capcut/en/loop-music-bed/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/en/loop-music-bed/",
+      "assets": [
+        "skills/video/capcut/en/loop-music-bed/assets/tracks.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "capcut/en/low-light-denoise",
+      "slug": "low-light-denoise",
+      "name": "capcut-low-light-denoise",
+      "title": "Video noise reduction and motion detail",
+      "description": "Compare video noise reduction on moving edges and lift dark detail only after choosing a strength.",
+      "app": "capcut",
+      "appName": "CapCut Desktop",
+      "appVersion": "",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Reduce image noise",
+        "low light",
+        "grain",
+        "sharpen",
+        "shadows"
+      ],
+      "sources": [
+        {
+          "title": "How to reduce video noise in CapCut for PC - BASICS · CapCut PC",
+          "url": "https://www.youtube.com/watch?v=9PwC9_RUEZg"
+        },
+        {
+          "title": "剪映視頻防抖處理‖高清畫質‖視頻降噪的操作技巧‖【剪映教學27】‖鑫創知識庫 · 鑫創知識庫",
+          "url": "https://www.youtube.com/watch?v=67qx15dLRcE"
+        }
+      ],
+      "path": "skills/video/capcut/en/low-light-denoise/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/en/low-light-denoise/SKILL.md",
+      "webPath": "skills/video/capcut/en/low-light-denoise/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/en/low-light-denoise/",
+      "assets": [
+        "skills/video/capcut/en/low-light-denoise/assets/comparison.svg",
+        "skills/video/capcut/en/low-light-denoise/assets/before-after.png"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "capcut/en/lower-third-preset",
+      "slug": "lower-third-preset",
+      "name": "capcut-lower-third-preset",
+      "title": "Text templates and reusable style presets",
+      "description": "Save editable text styles as presets and reuse clip pairs when timing or animation must also be preserved.",
+      "app": "capcut",
+      "appName": "CapCut Desktop",
+      "appVersion": "",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Text templates",
+        "Save as preset",
+        "lower third",
+        "typography",
+        "animation"
+      ],
+      "sources": [
+        {
+          "title": "How To Save Text Preset In CapCut PC (Quick Guide) · Your Fix Guide",
+          "url": "https://www.youtube.com/watch?v=_29DWaUzheA"
+        },
+        {
+          "title": "How To Add Text Templates In CapCut PC · HelperMan",
+          "url": "https://www.youtube.com/watch?v=9_nSYZd5iD0"
+        },
+        {
+          "title": "剪映导入字幕预设和LUT完整教程！Mac和Windows版本操作全讲清楚 · 数字丛林",
+          "url": "https://www.youtube.com/watch?v=tZJfmDMPPGE"
+        },
+        {
+          "title": "剪映动画与模板全攻略：从单个素材动效到快速套用模板，剪辑效率翻倍 · AI研习课堂",
+          "url": "https://www.youtube.com/watch?v=7iCxSw4bpLc"
+        }
+      ],
+      "path": "skills/video/capcut/en/lower-third-preset/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/en/lower-third-preset/SKILL.md",
+      "webPath": "skills/video/capcut/en/lower-third-preset/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/en/lower-third-preset/",
+      "assets": [
+        "skills/video/capcut/en/lower-third-preset/assets/tracks.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "capcut/en/lut-adjustment-layer",
+      "slug": "lut-adjustment-layer",
+      "name": "capcut-lut-adjustment-layer",
+      "title": "LUT conversion and shared adjustment layers",
+      "description": "Apply a camera-specific conversion LUT only to Log footage, then span mixed cameras with a custom adjustment.",
+      "app": "capcut",
+      "appName": "CapCut Desktop",
+      "appVersion": "",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "LUT",
+        "adjustment layer",
+        "Log",
+        "Rec.709",
+        "color grading"
+      ],
+      "sources": [
+        {
+          "title": "How to Add a LUT to CapCut on Desktop · Gamut",
+          "url": "https://www.youtube.com/watch?v=mBwSbWQRWJ0"
+        },
+        {
+          "title": "剪映电脑版调色教程｜S-Log3灰片还原到Rec.709与调节层顺序 · 爱叨叨的老张",
+          "url": "https://www.youtube.com/watch?v=TD08FXOqYtI"
+        },
+        {
+          "title": "Master Capcut Color Grading in 30 Minutes · Content Creators",
+          "url": "https://www.youtube.com/watch?v=6ZQLtduEbZ4"
+        }
+      ],
+      "path": "skills/video/capcut/en/lut-adjustment-layer/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/en/lut-adjustment-layer/SKILL.md",
+      "webPath": "skills/video/capcut/en/lut-adjustment-layer/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/en/lut-adjustment-layer/",
+      "assets": [
+        "skills/video/capcut/en/lut-adjustment-layer/assets/tracks.svg",
+        "skills/video/capcut/en/lut-adjustment-layer/assets/before-after.png"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "capcut/en/magnetic-timeline",
+      "slug": "magnetic-timeline",
+      "name": "capcut-magnetic-timeline",
+      "title": "Main track magnet, linkage and snapping",
+      "description": "Combine Main track magnet, linkage, snapping and track locks to control which clips follow a deletion.",
+      "app": "capcut",
+      "appName": "CapCut Desktop",
+      "appVersion": "",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Main track magnet",
+        "Auto linkage",
+        "ripple delete",
+        "Auto snapping",
+        "lock track"
+      ],
+      "sources": [
+        {
+          "title": "Turn Off Track Magnet & Auto linkage In CapCut | Works Like a Pro Editor · Comet Creator",
+          "url": "https://www.youtube.com/watch?v=zBinwgNjgOo"
+        },
+        {
+          "title": "How To Turn On/Off Main Track Magnet & Auto-Snapping for Cursor Line in Capcut · 4ZEAZONS",
+          "url": "https://www.youtube.com/watch?v=tzZ4Rv9YDpM"
+        },
+        {
+          "title": "16 主轨磁吸 自动吸附 联动 预览轴 时间轴放大缩小 · 崔老师课堂",
+          "url": "https://www.youtube.com/watch?v=WBM5IYRO214"
+        }
+      ],
+      "path": "skills/video/capcut/en/magnetic-timeline/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/en/magnetic-timeline/SKILL.md",
+      "webPath": "skills/video/capcut/en/magnetic-timeline/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/en/magnetic-timeline/",
+      "assets": [
+        "skills/video/capcut/en/magnetic-timeline/assets/tracks.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "capcut/en/match-camera-color",
+      "slug": "match-camera-color",
+      "name": "capcut-match-camera-color",
+      "title": "Color match and selective attribute transfer",
+      "description": "Choose a reference frame for Color match, refine mixed lighting and transfer the correction without copying transforms.",
+      "app": "capcut",
+      "appName": "CapCut Desktop",
+      "appVersion": "",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Color match",
+        "reference frame",
+        "Paste attributes",
+        "white balance",
+        "multicam"
+      ],
+      "sources": [
+        {
+          "title": "Step-by-Step Guide: AI Color Match in CapCut PC | How to Copy Movie Color Grading Using Screenshot · Creative Suite Tutorials",
+          "url": "https://www.youtube.com/watch?v=6zZlVTEsn7o"
+        },
+        {
+          "title": "新手视频调色外挂：一键色彩匹配【剪映教程】 · JimChannel",
+          "url": "https://www.youtube.com/watch?v=cIzFgwm2YKg"
+        },
+        {
+          "title": "How to Copy and Paste Attributes on CapCut | Mac & PC · Junius Ong",
+          "url": "https://www.youtube.com/watch?v=LjzmxUGI8XM"
+        },
+        {
+          "title": "20241007 #剪映 #複製屬性 · Gary Kan",
+          "url": "https://www.youtube.com/watch?v=uSsIe38QirQ"
+        }
+      ],
+      "path": "skills/video/capcut/en/match-camera-color/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/en/match-camera-color/SKILL.md",
+      "webPath": "skills/video/capcut/en/match-camera-color/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/en/match-camera-color/",
+      "assets": [
+        "skills/video/capcut/en/match-camera-color/assets/tracks.svg",
+        "skills/video/capcut/en/match-camera-color/assets/before-after.png"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "capcut/en/moving-mosaic",
+      "slug": "moving-mosaic",
+      "name": "capcut-moving-mosaic",
+      "title": "Local mosaic and blur with animated masks",
+      "description": "Confine Mosaic or Blur to a compound clip and keyframe the mask through changes of speed and size.",
+      "app": "capcut",
+      "appName": "CapCut Desktop",
+      "appVersion": "",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Mosaic",
+        "Blur",
+        "mask keyframes",
+        "Circle",
+        "Invert"
+      ],
+      "sources": [
+        {
+          "title": "How to Blur a Moving Face in CapCut PC (Easy Tutorial) · Internet Things",
+          "url": "https://www.youtube.com/watch?v=SoNhzFWo8ro"
+        },
+        {
+          "title": "电脑版剪映运动跟踪遮挡功能如何使用？分享手动跟自动两个方法。 · 国强极客",
+          "url": "https://www.youtube.com/watch?v=WWoJMBQpO5c"
+        },
+        {
+          "title": "How To MOTION TRACK a MASK In CapCut PC · CapCut Made Simple",
+          "url": "https://www.youtube.com/watch?v=b6wbmA3aP3Y"
+        }
+      ],
+      "path": "skills/video/capcut/en/moving-mosaic/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/en/moving-mosaic/SKILL.md",
+      "webPath": "skills/video/capcut/en/moving-mosaic/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/en/moving-mosaic/",
+      "assets": [
+        "skills/video/capcut/en/moving-mosaic/assets/comparison.svg",
+        "skills/video/capcut/en/moving-mosaic/assets/before-after.png"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "capcut/en/multicam-interview",
+      "slug": "multicam-interview",
+      "name": "capcut-multicam-interview",
+      "title": "Multi-camera synchronization and angle switching",
+      "description": "Create a multi-camera clip from audio or clip markers and switch video angles over a continuous audio track.",
+      "app": "capcut",
+      "appName": "CapCut Desktop",
+      "appVersion": "",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "multicam",
+        "Create multi-camera clip",
+        "sync",
+        "angles",
+        "switching"
+      ],
+      "sources": [
+        {
+          "title": "Multicam Editing Made Simple: Create Multi Camera Source Sequences",
+          "url": "https://www.capcut.com/resource/multicam-editing"
+        },
+        {
+          "title": "How to Edit Multi Cam Sequences Easily on CapCut | Mac & PC · Junius Ong",
+          "url": "https://www.youtube.com/watch?v=1mBPWtozuaQ"
+        },
+        {
+          "title": "剪映Capcut可以多機位剪輯了，教學奉上！剪下7.0新功能，多機位剪輯真的好用嗎？使用流程演示，問題分析。 · 虚空光影CosmosFilm",
+          "url": "https://www.youtube.com/watch?v=2y6pUs_awIM"
+        }
+      ],
+      "path": "skills/video/capcut/en/multicam-interview/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/en/multicam-interview/SKILL.md",
+      "webPath": "skills/video/capcut/en/multicam-interview/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/en/multicam-interview/",
+      "assets": [
+        "skills/video/capcut/en/multicam-interview/assets/tracks.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "capcut/en/optical-flow-slow-motion",
+      "slug": "optical-flow-slow-motion",
+      "name": "capcut-optical-flow-slow-motion",
+      "title": "Smooth slow motion with Optical flow and Frame blending",
+      "description": "Calculate the slowest speed that preserves unique frames and compare interpolation modes on moving edges.",
+      "app": "capcut",
+      "appName": "CapCut Desktop",
+      "appVersion": "",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Smooth slow-mo",
+        "Optical flow",
+        "Frame blending",
+        "frame rate",
+        "interpolation"
+      ],
+      "sources": [
+        {
+          "title": "CapCut PC Optical Flow Tutorial: Smooth Slow Mo Method Explained · GraphixGrove",
+          "url": "https://www.youtube.com/watch?v=IRbqObj8ojI"
+        },
+        {
+          "title": "剪映视频变速后卡顿？一键开启“智能补帧”光流法，慢动作也能丝滑流畅 · AI研习课堂",
+          "url": "https://www.youtube.com/watch?v=oLywjUpT3Fk"
+        },
+        {
+          "title": "【剪映进阶课】常规变速和智能补帧 · 老张爱叨叨",
+          "url": "https://www.youtube.com/watch?v=RzH01uQDqjw"
+        }
+      ],
+      "path": "skills/video/capcut/en/optical-flow-slow-motion/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/en/optical-flow-slow-motion/SKILL.md",
+      "webPath": "skills/video/capcut/en/optical-flow-slow-motion/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/en/optical-flow-slow-motion/",
+      "assets": [
+        "skills/video/capcut/en/optical-flow-slow-motion/assets/comparison.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "capcut/en/pen-mask-window",
+      "slug": "pen-mask-window",
+      "name": "capcut-pen-mask-window",
+      "title": "Custom Pen masks, inversion and feathering",
+      "description": "Trace irregular boundaries, switch the visible side and refine an opening for background replacement.",
+      "app": "capcut",
+      "appName": "CapCut Desktop",
+      "appVersion": "",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Pen",
+        "custom mask",
+        "Invert",
+        "Feather",
+        "background replacement"
+      ],
+      "sources": [
+        {
+          "title": "How To Use The Pen Tool For Masking In CapCut (Easy Guide) · Ash's Tutorials",
+          "url": "https://www.youtube.com/watch?v=Z5kVm02qkFk"
+        },
+        {
+          "title": "剪映电脑版 - 新增功能：钢笔蒙版 使用不规则形状的蒙版替换背景/调整素材中某一部分的颜色 · 桃李芬芳",
+          "url": "https://www.youtube.com/watch?v=Y3XTNYm8STk"
+        },
+        {
+          "title": "我如何用 3 个步骤掌握剪映专业版的「钢笔蒙版」功能？ · AI Toolbox",
+          "url": "https://www.youtube.com/watch?v=2O9ZZrMpYs8"
+        }
+      ],
+      "path": "skills/video/capcut/en/pen-mask-window/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/en/pen-mask-window/SKILL.md",
+      "webPath": "skills/video/capcut/en/pen-mask-window/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/en/pen-mask-window/",
+      "assets": [
+        "skills/video/capcut/en/pen-mask-window/assets/comparison.svg",
+        "skills/video/capcut/en/pen-mask-window/assets/before-after.png"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "capcut/en/portrait-retouch",
+      "slug": "portrait-retouch",
+      "name": "capcut-portrait-retouch",
+      "title": "Face retouching and smoothing intensity",
+      "description": "Set smoothing against fine texture and reduce it around interruptions in face detection.",
+      "app": "capcut",
+      "appName": "CapCut Desktop",
+      "appVersion": "",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Retouch",
+        "Face",
+        "Smooth",
+        "portrait",
+        "skin"
+      ],
+      "sources": [
+        {
+          "title": "How to Retouch Face in CapCut PC | Smooth Skin & Beauty Retouch Tutorial · Graphic Guru",
+          "url": "https://www.youtube.com/watch?v=LIJhJ2l4m5g"
+        },
+        {
+          "title": "【剪映进阶技巧】AI美颜美体 · 老张爱叨叨",
+          "url": "https://www.youtube.com/watch?v=6sMb8ox0Rcw"
+        }
+      ],
+      "path": "skills/video/capcut/en/portrait-retouch/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/en/portrait-retouch/SKILL.md",
+      "webPath": "skills/video/capcut/en/portrait-retouch/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/en/portrait-retouch/",
+      "assets": [
+        "skills/video/capcut/en/portrait-retouch/assets/tracks.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "capcut/en/proxy-4k-playback",
+      "slug": "proxy-4k-playback",
+      "name": "capcut-proxy-4k-playback",
+      "title": "Proxy editing and 4K preview performance",
+      "description": "Separate source decoding from effects load, reduce preview cost and return to originals for detail work.",
+      "app": "capcut",
+      "appName": "CapCut Desktop",
+      "appVersion": "",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "proxy",
+        "Performance",
+        "4K",
+        "playback",
+        "hardware decoding"
+      ],
+      "sources": [
+        {
+          "title": "How to Use Proxies in CapCut PC - Better Performance and Smooth Editing - Lesson 80 CapCut Tutorial · Edit in Minutes - Quick Tutorials",
+          "url": "https://www.youtube.com/watch?v=UIzwFChWvt8"
+        },
+        {
+          "title": "剪映电脑版 - 如何解决剪映剪辑过程中的卡顿现象 : 代理模式／清除缓存文件／使用新建复合片段 · 桃李芬芳",
+          "url": "https://www.youtube.com/watch?v=LY5WblG1TL8"
+        },
+        {
+          "title": "【剪映百问百答】监视器模糊和代理模式 · 老张爱叨叨",
+          "url": "https://www.youtube.com/watch?v=h__jngboi9E"
+        },
+        {
+          "title": "How Do I Export 2K/4K Videos in CapCut?",
+          "url": "https://www.capcut.com/help/export-videos-in-capcut"
+        }
+      ],
+      "path": "skills/video/capcut/en/proxy-4k-playback/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/en/proxy-4k-playback/SKILL.md",
+      "webPath": "skills/video/capcut/en/proxy-4k-playback/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/en/proxy-4k-playback/",
+      "assets": [
+        "skills/video/capcut/en/proxy-4k-playback/assets/comparison.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "capcut/en/record-clean-voiceover",
+      "slug": "record-clean-voiceover",
+      "name": "capcut-record-clean-voiceover",
+      "title": "Voice-over recording, noise reduction and fades",
+      "description": "Record against picture, compare Reduce noise and Enhance voice, then hide joins in consistent room tone.",
+      "app": "capcut",
+      "appName": "CapCut Desktop",
+      "appVersion": "",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "voiceover",
+        "Record",
+        "Reduce noise",
+        "Enhance voice",
+        "room tone"
+      ],
+      "sources": [
+        {
+          "title": "How To Record and Add Voiceover in CapCut PC - CapCut Voiceover Tutorial · KnowledgeBase",
+          "url": "https://www.youtube.com/watch?v=A6CRzL0bpNc"
+        },
+        {
+          "title": "CapCut PC Tutorial: How to Remove Background Noise from Your Audio (2026 Guide) · How 2 Wow",
+          "url": "https://www.youtube.com/watch?v=9p8_9575Qqw"
+        },
+        {
+          "title": "剪映Capcut四大聲音處理方法：讓你秒變百靈鳥。音訊模組進過一年的更新迭代，已經趨於成熟。口播IP製作必修技能！ · 虚空光影CosmosFilm",
+          "url": "https://www.youtube.com/watch?v=jcjEO2_3kdQ"
+        },
+        {
+          "title": "Unlock Audio Possibilities with Advanced Voice Enhancer",
+          "url": "https://www.capcut.com/tools/voice-enhancer"
+        }
+      ],
+      "path": "skills/video/capcut/en/record-clean-voiceover/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/en/record-clean-voiceover/SKILL.md",
+      "webPath": "skills/video/capcut/en/record-clean-voiceover/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/en/record-clean-voiceover/",
+      "assets": [
+        "skills/video/capcut/en/record-clean-voiceover/assets/tracks.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "capcut/en/relink-moved-media",
+      "slug": "relink-moved-media",
+      "name": "capcut-relink-moved-media",
+      "title": "Missing media and folder-based relinking",
+      "description": "Reconnect missing media folder by folder and avoid confusing identically named camera files or proxies.",
+      "app": "capcut",
+      "appName": "CapCut Desktop",
+      "appVersion": "",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Media lost",
+        "Link to media",
+        "relink",
+        "migration",
+        "offline"
+      ],
+      "sources": [
+        {
+          "title": "How to bulk correct Media Lost in CapCut for Desktop · Ben King",
+          "url": "https://www.youtube.com/watch?v=WdkUxhE5uPg"
+        },
+        {
+          "title": "剪映专业版跨设备剪辑全攻略！工程文件备份与迁移技巧，教你无缝恢复草稿，换台电脑也能接着剪，再也不用担心素材丢失！ · 哼哼AI_您的AI朋友",
+          "url": "https://www.youtube.com/watch?v=tp4EFpxvdUw"
+        },
+        {
+          "title": "【剪映专业版】一招解决剪映的媒体丢失问题！ · 后期老蒋",
+          "url": "https://www.youtube.com/watch?v=6Y-HmY7dGo0"
+        }
+      ],
+      "path": "skills/video/capcut/en/relink-moved-media/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/en/relink-moved-media/SKILL.md",
+      "webPath": "skills/video/capcut/en/relink-moved-media/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/en/relink-moved-media/",
+      "assets": [
+        "skills/video/capcut/en/relink-moved-media/assets/tracks.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "capcut/en/repair-one-sided-audio",
+      "slug": "repair-one-sided-audio",
+      "name": "capcut-repair-one-sided-audio",
+      "title": "Audio channel mapping and dual-mono separation",
+      "description": "Route one recorded channel to both ears or duplicate a stereo recording to mix two microphones independently.",
+      "app": "capcut",
+      "appName": "CapCut Desktop",
+      "appVersion": "",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Audio channels",
+        "one-sided audio",
+        "dual mono",
+        "stereo",
+        "microphone"
+      ],
+      "sources": [
+        {
+          "title": "Fix Audio Playing On One Side | CapCut PC Tutorial · Himel 356",
+          "url": "https://www.youtube.com/watch?v=le9m3WWDXWU"
+        },
+        {
+          "title": "Fix Left or Right Audio Channel Issues in CapCut PC (2026) · GraphixGrove",
+          "url": "https://www.youtube.com/watch?v=Y2fLjxq1NLw"
+        },
+        {
+          "title": "剪映Capcut四大聲音處理方法：讓你秒變百靈鳥。音訊模組進過一年的更新迭代，已經趨於成熟。口播IP製作必修技能！ · 虚空光影CosmosFilm",
+          "url": "https://www.youtube.com/watch?v=jcjEO2_3kdQ"
+        },
+        {
+          "title": "如何利用剪映制作左右声道✓#剪映 · 小楓葉🍁",
+          "url": "https://www.youtube.com/watch?v=1QQ5r4ZUcmc"
+        }
+      ],
+      "path": "skills/video/capcut/en/repair-one-sided-audio/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/en/repair-one-sided-audio/SKILL.md",
+      "webPath": "skills/video/capcut/en/repair-one-sided-audio/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/en/repair-one-sided-audio/",
+      "assets": [
+        "skills/video/capcut/en/repair-one-sided-audio/assets/tracks.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "capcut/en/reusable-project-template",
+      "slug": "reusable-project-template",
+      "name": "capcut-reusable-project-template",
+      "title": "Project duplication and in-place clip replacement",
+      "description": "Build a reusable local template by duplicating a project and replacing clips within fixed timeline boundaries.",
+      "app": "capcut",
+      "appName": "CapCut Desktop",
+      "appVersion": "",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Duplicate",
+        "Replace clip",
+        "project template",
+        "placeholders",
+        "series"
+      ],
+      "sources": [
+        {
+          "title": "How to Duplicate a Project in CapCut PC (Step by Step Tutorial) · Easy Edits Hub",
+          "url": "https://www.youtube.com/watch?v=RR_AHkLYsrg"
+        },
+        {
+          "title": "How to Replace a Clip or Video - CapCut PC DESKTOP for YouTube | Tutorial for Beginners | LESSON 4 · Digital Tutorials and Guides",
+          "url": "https://www.youtube.com/watch?v=jInkB4pd74o"
+        },
+        {
+          "title": "剪映动画与模板全攻略：从单个素材动效到快速套用模板，剪辑效率翻倍 · AI研习课堂",
+          "url": "https://www.youtube.com/watch?v=7iCxSw4bpLc"
+        },
+        {
+          "title": "剪映电脑版｜8个实用剪辑技巧，少做重复操作！变速、关键帧、字幕补识别一次讲清#剪映教程 · 爱叨叨的老张",
+          "url": "https://www.youtube.com/watch?v=yhhV_A83yL0"
+        }
+      ],
+      "path": "skills/video/capcut/en/reusable-project-template/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/en/reusable-project-template/SKILL.md",
+      "webPath": "skills/video/capcut/en/reusable-project-template/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/en/reusable-project-template/",
+      "assets": [
+        "skills/video/capcut/en/reusable-project-template/assets/tracks.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "capcut/en/scene-detection-selects",
+      "slug": "scene-detection-selects",
+      "name": "capcut-scene-detection-selects",
+      "title": "Scene detection and range export",
+      "description": "Detect baked-in cuts, repair flash-frame splits and export clean ranges without rebuilding the timeline.",
+      "app": "capcut",
+      "appName": "CapCut Desktop",
+      "appVersion": "",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Split scenes",
+        "scene detection",
+        "selects",
+        "In and Out",
+        "export"
+      ],
+      "sources": [
+        {
+          "title": "How To Detect and Split Scenes Automatically in CapCut - Tutorial · How to with Sonny",
+          "url": "https://www.youtube.com/watch?v=u7RlCus-Eb0"
+        },
+        {
+          "title": "我用剪映3步完成智能镜头分割，高效剪辑必学技巧 · AI Toolbox",
+          "url": "https://www.youtube.com/watch?v=sWJocdssPcI"
+        },
+        {
+          "title": "【剪映教学】 “片段导出”和“智能分割”功能结合使用，可以快速提取素材，非常快捷方便。 · 老胡油管研究院",
+          "url": "https://www.youtube.com/watch?v=GxhfK-jKkKc"
+        },
+        {
+          "title": "How Do I Export a Part or Clip of a Video in CapCut?",
+          "url": "https://www.capcut.com/help/export-clip-of-video"
+        }
+      ],
+      "path": "skills/video/capcut/en/scene-detection-selects/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/en/scene-detection-selects/SKILL.md",
+      "webPath": "skills/video/capcut/en/scene-detection-selects/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/en/scene-detection-selects/",
+      "assets": [
+        "skills/video/capcut/en/scene-detection-selects/assets/tracks.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "capcut/en/seamless-video-loop",
+      "slug": "seamless-video-loop",
+      "name": "capcut-seamless-video-loop",
+      "title": "Seamless video loops with an internal crossfade",
+      "description": "Swap the two halves of a moving texture and dissolve the mismatched ends inside the loop.",
+      "app": "capcut",
+      "appName": "CapCut Desktop",
+      "appVersion": "",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "seamless loop",
+        "opacity",
+        "crossfade",
+        "Reverse",
+        "background"
+      ],
+      "sources": [
+        {
+          "title": "How to Loop a Video Smoothly in CapCut Desktop in 2026 · The Question Station",
+          "url": "https://www.youtube.com/watch?v=CYsvQo9CCTA"
+        },
+        {
+          "title": "How to Make a Smooth Reverse Edit in CapCut PC | Easy Tutorial · Shayan",
+          "url": "https://www.youtube.com/watch?v=k5XlAhzZqWI"
+        },
+        {
+          "title": "剪映电脑版入门 - 视频的定格，镜像，倒放 · 桃李芬芳",
+          "url": "https://www.youtube.com/watch?v=NFnef1pifoo"
+        }
+      ],
+      "path": "skills/video/capcut/en/seamless-video-loop/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/en/seamless-video-loop/SKILL.md",
+      "webPath": "skills/video/capcut/en/seamless-video-loop/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/en/seamless-video-loop/",
+      "assets": [
+        "skills/video/capcut/en/seamless-video-loop/assets/tracks.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "capcut/en/selective-recolor",
+      "slug": "selective-recolor",
+      "name": "capcut-selective-recolor",
+      "title": "Selective HSL adjustment with a moving mask",
+      "description": "Combine spatial masking and hue-range selection to isolate a color change from similar areas outside the mask.",
+      "app": "capcut",
+      "appName": "CapCut Desktop",
+      "appVersion": "",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "secondary correction",
+        "HSL",
+        "selective color",
+        "mask",
+        "hue"
+      ],
+      "sources": [
+        {
+          "title": "How to change color of things in CapCut PC - TRICKS · CapCut PC",
+          "url": "https://www.youtube.com/watch?v=DW_5ktJhJCA"
+        },
+        {
+          "title": "别再只会基础调色!剪映蒙版+调色组合技，让视频质感翻倍! · 爱叨叨的老张",
+          "url": "https://www.youtube.com/watch?v=3G5VvSFuDK0"
+        },
+        {
+          "title": "剪映电脑版 - 新增功能：钢笔蒙版 使用不规则形状的蒙版替换背景/调整素材中某一部分的颜色 · 桃李芬芳",
+          "url": "https://www.youtube.com/watch?v=Y3XTNYm8STk"
+        }
+      ],
+      "path": "skills/video/capcut/en/selective-recolor/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/en/selective-recolor/SKILL.md",
+      "webPath": "skills/video/capcut/en/selective-recolor/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/en/selective-recolor/",
+      "assets": [
+        "skills/video/capcut/en/selective-recolor/assets/comparison.svg",
+        "skills/video/capcut/en/selective-recolor/assets/before-after.png"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "capcut/en/split-edits",
+      "slug": "split-edits",
+      "name": "capcut-split-edits",
+      "title": "J and L cuts with detached audio",
+      "description": "Offset picture edits from audio edits using trim handles while keeping the remaining source frames in sync.",
+      "app": "capcut",
+      "appName": "CapCut Desktop",
+      "appVersion": "",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "J cut",
+        "L cut",
+        "Extract audio",
+        "trim handles",
+        "dialogue"
+      ],
+      "sources": [
+        {
+          "title": "How to Create J and L Cut Sound Transitions in CapCut PC | Step-by-Step Tutorial · Rebecca Sun",
+          "url": "https://www.youtube.com/watch?v=MUus7vE8o28"
+        },
+        {
+          "title": "How to Make a J-Cut in CapCut for DeskTop · Presentation Zen",
+          "url": "https://www.youtube.com/watch?v=71TH0lCWZ64"
+        },
+        {
+          "title": "【剪映专业版2023】强大的剪映\"视音频对齐\"功能，极大提高了多机位/分镜拍摄后期制作的效率。同样适用单机位+独立录音的解决方案。 · 老胡油管研究院",
+          "url": "https://www.youtube.com/watch?v=mCpI5H__k4Y"
+        }
+      ],
+      "path": "skills/video/capcut/en/split-edits/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/en/split-edits/SKILL.md",
+      "webPath": "skills/video/capcut/en/split-edits/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/en/split-edits/",
+      "assets": [
+        "skills/video/capcut/en/split-edits/assets/tracks.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "capcut/en/srt-round-trip",
+      "slug": "srt-round-trip",
+      "name": "capcut-srt-round-trip",
+      "title": "SRT import, timing correction and caption export",
+      "description": "Diagnose a fixed offset or a changed cut, adjust caption blocks and deliver clean video plus a timed subtitle file.",
+      "app": "capcut",
+      "appName": "CapCut Desktop",
+      "appVersion": "",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "SRT",
+        "Import file",
+        "Caption export",
+        "subtitles",
+        "timing"
+      ],
+      "sources": [
+        {
+          "title": "How to Edit Subtitles in CapCut and Fix Their Timing",
+          "url": "https://www.capcut.com/resource/how-to-edit-subtitles-in-capcut"
+        },
+        {
+          "title": "How to Import SRT LRC and ASS Subtitles in CapCut for Windows PC · David Mbugua",
+          "url": "https://www.youtube.com/watch?v=PHyzxofiWo0"
+        },
+        {
+          "title": "How to Save or Export SRT Subtitles from CapCut for Windows PC and Mac · David Mbugua",
+          "url": "https://www.youtube.com/watch?v=5ls7EGBYaM4"
+        },
+        {
+          "title": "【剪映電腦版教程】如何使用剪映识别并导出视频字幕SRT和TXT文件！史上最简单的方法 · 小麥Nana",
+          "url": "https://www.youtube.com/watch?v=UJhax0gehnc"
+        }
+      ],
+      "path": "skills/video/capcut/en/srt-round-trip/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/en/srt-round-trip/SKILL.md",
+      "webPath": "skills/video/capcut/en/srt-round-trip/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/en/srt-round-trip/",
+      "assets": [
+        "skills/video/capcut/en/srt-round-trip/assets/tracks.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "capcut/en/stabilize-handheld",
+      "slug": "stabilize-handheld",
+      "name": "capcut-stabilize-handheld",
+      "title": "Stabilization modes and crop control",
+      "description": "Compare Minimum cut, Recommended and Most stable by retained framing, residual shake and edge distortion.",
+      "app": "capcut",
+      "appName": "CapCut Desktop",
+      "appVersion": "",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Stabilize",
+        "Minimum cut",
+        "Recommended",
+        "Most stable",
+        "crop"
+      ],
+      "sources": [
+        {
+          "title": "How to Stabilize Videos in CapCut PC (EASY) · App Tutor",
+          "url": "https://www.youtube.com/watch?v=vQPZ1aRuf0Q"
+        },
+        {
+          "title": "剪映視頻防抖處理‖高清畫質‖視頻降噪的操作技巧‖【剪映教學27】‖鑫創知識庫 · 鑫創知識庫",
+          "url": "https://www.youtube.com/watch?v=67qx15dLRcE"
+        }
+      ],
+      "path": "skills/video/capcut/en/stabilize-handheld/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/en/stabilize-handheld/SKILL.md",
+      "webPath": "skills/video/capcut/en/stabilize-handheld/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/en/stabilize-handheld/",
+      "assets": [
+        "skills/video/capcut/en/stabilize-handheld/assets/comparison.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "capcut/en/sync-external-audio",
+      "slug": "sync-external-audio",
+      "name": "capcut-sync-external-audio",
+      "title": "External audio synchronization and drift correction",
+      "description": "Align external audio by waveform and correct constant or cumulative timing offsets separately.",
+      "app": "capcut",
+      "appName": "CapCut Desktop",
+      "appVersion": "",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Sync video and audio",
+        "WAV",
+        "drift",
+        "waveform",
+        "dual system"
+      ],
+      "sources": [
+        {
+          "title": "How to Sync Audio and Video: 7 Easy Solutions You Should Know",
+          "url": "https://www.capcut.com/resource/how-to-sync-audio-and-video"
+        },
+        {
+          "title": "How to Auto Sync Video and Audio in CapCut PC · CapCut How To",
+          "url": "https://www.youtube.com/watch?v=wsWThmxUfi0"
+        },
+        {
+          "title": "【剪映专业版2023】强大的剪映\"视音频对齐\"功能，极大提高了多机位/分镜拍摄后期制作的效率。同样适用单机位+独立录音的解决方案。 · 老胡油管研究院",
+          "url": "https://www.youtube.com/watch?v=mCpI5H__k4Y"
+        }
+      ],
+      "path": "skills/video/capcut/en/sync-external-audio/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/en/sync-external-audio/SKILL.md",
+      "webPath": "skills/video/capcut/en/sync-external-audio/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/en/sync-external-audio/",
+      "assets": [
+        "skills/video/capcut/en/sync-external-audio/assets/tracks.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "capcut/en/text-behind-subject",
       "slug": "text-behind-subject",
       "name": "capcut-text-behind-subject",
-      "title": "Tuck a moving title behind a person",
-      "description": "Use a compound clip and a synchronized Auto removal layer to let a person occlude animated type.",
+      "title": "Text behind a subject with Auto removal",
+      "description": "Composite text between the source and an aligned foreground cutout, then animate the text inside a compound clip.",
       "app": "capcut",
       "appName": "CapCut Desktop",
       "appVersion": "",
@@ -10758,11 +12467,102 @@
       "imageCount": 3
     },
     {
+      "id": "capcut/en/three-panel-split",
+      "slug": "three-panel-split",
+      "name": "capcut-three-panel-split",
+      "title": "Split screens with Rectangle and Mirror masks",
+      "description": "Set fixed panel boundaries and adjust framing independently inside each panel.",
+      "app": "capcut",
+      "appName": "CapCut Desktop",
+      "appVersion": "",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "split screen",
+        "Mirror",
+        "Rectangle",
+        "triptych",
+        "mask"
+      ],
+      "sources": [
+        {
+          "title": "How to Create a Split Screen Using Masks in CapCut PC · Rebecca Sun",
+          "url": "https://www.youtube.com/watch?v=pzO7P5SW-Js"
+        },
+        {
+          "title": "剪映电脑版－蒙版+层 制作多屏拼接播放的效果 · 桃李芬芳",
+          "url": "https://www.youtube.com/watch?v=18ac4TB_4cM"
+        },
+        {
+          "title": "剪映电脑版入门 - 蒙版 矩形蒙版和镜面蒙版的基础用法 · 桃李芬芳",
+          "url": "https://www.youtube.com/watch?v=uO5Z1gOj5F0"
+        }
+      ],
+      "path": "skills/video/capcut/en/three-panel-split/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/en/three-panel-split/SKILL.md",
+      "webPath": "skills/video/capcut/en/three-panel-split/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/en/three-panel-split/",
+      "assets": [
+        "skills/video/capcut/en/three-panel-split/assets/comparison.svg",
+        "skills/video/capcut/en/three-panel-split/assets/before-after.png"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "capcut/en/timed-text-to-speech",
+      "slug": "timed-text-to-speech",
+      "name": "capcut-timed-text-to-speech",
+      "title": "Text to speech generation and timing",
+      "description": "Generate speech phrase by phrase, fix pronunciation in a separate script and retime only the line that overruns.",
+      "app": "capcut",
+      "appName": "CapCut Desktop",
+      "appVersion": "",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Text to speech",
+        "narration",
+        "timing",
+        "pronunciation",
+        "dubbing"
+      ],
+      "sources": [
+        {
+          "title": "How To Do Text To Speech In CapCut PC - Full Guide · GuideRealm",
+          "url": "https://www.youtube.com/watch?v=KkwKeus5bv4"
+        },
+        {
+          "title": "剪映如何配音(电脑和手机) | 文本转语音 | 文本朗读 · Allen Low",
+          "url": "https://www.youtube.com/watch?v=BNsttBPMh0c"
+        },
+        {
+          "title": "Text to Speech Online Free | 200+ AI Voices | CapCut TTS",
+          "url": "https://www.capcut.com/tools/text-to-speech"
+        }
+      ],
+      "path": "skills/video/capcut/en/timed-text-to-speech/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/en/timed-text-to-speech/SKILL.md",
+      "webPath": "skills/video/capcut/en/timed-text-to-speech/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/en/timed-text-to-speech/",
+      "assets": [
+        "skills/video/capcut/en/timed-text-to-speech/assets/tracks.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "capcut/en/tracked-callout",
       "slug": "tracked-callout",
       "name": "capcut-tracked-callout",
-      "title": "Track a callout through a brief occlusion",
-      "description": "Attach a text label to a moving detail and restart the track after an obstruction to prevent drift.",
+      "title": "Motion tracking, anchor selection and reacquisition",
+      "description": "Set the tracking box, direction and scale behavior for a text layer, then restart tracking after occlusion.",
       "app": "capcut",
       "appName": "CapCut Desktop",
       "appVersion": "",
@@ -10808,11 +12608,377 @@
       "imageCount": 2
     },
     {
+      "id": "capcut/en/transcript-rough-cut",
+      "slug": "transcript-rough-cut",
+      "name": "capcut-transcript-rough-cut",
+      "title": "Transcript-based editing and pause trimming",
+      "description": "Remove repeated phrases, filler words and excess silence through time-linked transcript selections.",
+      "app": "capcut",
+      "appName": "CapCut Desktop",
+      "appVersion": "",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Transcript-based editing",
+        "filler words",
+        "pauses",
+        "rough cut",
+        "B-roll"
+      ],
+      "sources": [
+        {
+          "title": "Transcript Editing: Simplify Video & Audio Edits | CapCut",
+          "url": "https://www.capcut.com/tools/video-transcript-editing"
+        },
+        {
+          "title": "How to Remove Filler Words Capcut PC - Remove Filler Words, Pauses, and Repeats in CapCut Desktop · TubeMasterTools",
+          "url": "https://www.youtube.com/watch?v=DlILnQgsKrE"
+        },
+        {
+          "title": "剪映智能粗剪和智能剪口播区别｜口播视频 AI 剪辑流程一次讲清 · AI效率狗GO",
+          "url": "https://www.youtube.com/watch?v=CDdvzMq2xN4"
+        }
+      ],
+      "path": "skills/video/capcut/en/transcript-rough-cut/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/en/transcript-rough-cut/SKILL.md",
+      "webPath": "skills/video/capcut/en/transcript-rough-cut/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/en/transcript-rough-cut/",
+      "assets": [
+        "skills/video/capcut/en/transcript-rough-cut/assets/tracks.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "capcut/en/transparent-overlay-export",
+      "slug": "transparent-overlay-export",
+      "name": "capcut-transparent-overlay-export",
+      "title": "Transparent video export and alpha verification",
+      "description": "Isolate an animated graphic, use an alpha-capable export when offered and test its edges over two backgrounds.",
+      "app": "capcut",
+      "appName": "CapCut Desktop",
+      "appVersion": "",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "alpha channel",
+        "transparency",
+        "MOV",
+        "overlay",
+        "export"
+      ],
+      "sources": [
+        {
+          "title": "CapCut PC: Export Video with Transparent Background (Alpha Channel) · Rebecca Sun",
+          "url": "https://www.youtube.com/watch?v=E0Qa7xsNaqU"
+        },
+        {
+          "title": "How to Export Transparent Video in CapCut PC | MOV Format (2026 Step by Step Guide) · Claritics",
+          "url": "https://www.youtube.com/watch?v=og1ohhJ2ZZ0"
+        },
+        {
+          "title": "剪映三個常用小技巧‖一鍵輸出透明影片 圖片‖給每段文字分別添加不同特效‖剪映製作純色背景 · 鑫創知識庫",
+          "url": "https://www.youtube.com/watch?v=TPmgyTaujLQ"
+        }
+      ],
+      "path": "skills/video/capcut/en/transparent-overlay-export/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/en/transparent-overlay-export/SKILL.md",
+      "webPath": "skills/video/capcut/en/transparent-overlay-export/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/en/transparent-overlay-export/",
+      "assets": [
+        "skills/video/capcut/en/transparent-overlay-export/assets/comparison.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "capcut/en/video-inside-text",
+      "slug": "video-inside-text",
+      "name": "capcut-video-inside-text",
+      "title": "Video-filled text with a compound Chroma key",
+      "description": "Key a solid title inside a compound clip and animate the footage independently through its letter shapes.",
+      "app": "capcut",
+      "appName": "CapCut Desktop",
+      "appVersion": "",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "video inside text",
+        "Chroma key",
+        "title",
+        "compound clip",
+        "knockout"
+      ],
+      "sources": [
+        {
+          "title": "How To Put VIDEO Inside TEXT In Capcut PC · CapCut Made Simple",
+          "url": "https://www.youtube.com/watch?v=j7oTWOx4EcM"
+        },
+        {
+          "title": "剪映电脑版－ 制作文字镂空的开场效果 · 桃李芬芳",
+          "url": "https://www.youtube.com/watch?v=hwaCwVygo10"
+        },
+        {
+          "title": "剪映电脑版 - 新增功能：文字蒙版 镂空文字/火焰文字 · 桃李芬芳",
+          "url": "https://www.youtube.com/watch?v=eiIWB_fi2Do"
+        }
+      ],
+      "path": "skills/video/capcut/en/video-inside-text/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/en/video-inside-text/SKILL.md",
+      "webPath": "skills/video/capcut/en/video-inside-text/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/en/video-inside-text/",
+      "assets": [
+        "skills/video/capcut/en/video-inside-text/assets/tracks.svg",
+        "skills/video/capcut/en/video-inside-text/assets/before-after.png"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "capcut/en/voice-effect-echo",
+      "slug": "voice-effect-echo",
+      "name": "capcut-voice-effect-echo",
+      "title": "Voice filters and tempo-synced echo",
+      "description": "Apply a voice filter to a separate copy and control echo spacing and attenuation with clip offsets and volume.",
+      "app": "capcut",
+      "appName": "CapCut Desktop",
+      "appVersion": "",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Voice changer",
+        "Voice filters",
+        "echo",
+        "pitch",
+        "delay"
+      ],
+      "sources": [
+        {
+          "title": "How To Change Voice In CapCut PC (Fast Edit Tutorial) – Quick & Easy Guide · Edit in a Minute",
+          "url": "https://www.youtube.com/watch?v=i-eCQEJPTGk"
+        },
+        {
+          "title": "CapCut PC: Add Echo & Reverb to Voiceovers (Easy Preset Guide) · Rebecca Sun",
+          "url": "https://www.youtube.com/watch?v=WYa-tYXtwcs"
+        },
+        {
+          "title": "【剪映教程2】电脑版｜手把手教你视频剪辑基本方法，如何生成字幕，变声工具的使用方法（ 小白教程） · Memory Story DC",
+          "url": "https://www.youtube.com/watch?v=B2Ce_6hUZCU"
+        },
+        {
+          "title": "剪映电脑版教学（二）｜如何添加音乐和音效｜如何消音｜如何变音 · Yenz Lee_岩哲",
+          "url": "https://www.youtube.com/watch?v=pe_RkbZFea8"
+        }
+      ],
+      "path": "skills/video/capcut/en/voice-effect-echo/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/en/voice-effect-echo/SKILL.md",
+      "webPath": "skills/video/capcut/en/voice-effect-echo/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/en/voice-effect-echo/",
+      "assets": [
+        "skills/video/capcut/en/voice-effect-echo/assets/tracks.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "capcut/en/whip-pan-transition",
+      "slug": "whip-pan-transition",
+      "name": "capcut-whip-pan-transition",
+      "title": "Whip pan transitions with paired X keyframes",
+      "description": "Accelerate the outgoing image and brake the incoming one with matched horizontal motion and a short blur.",
+      "app": "capcut",
+      "appName": "CapCut Desktop",
+      "appVersion": "",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "whip pan",
+        "directional blur",
+        "Position",
+        "transition",
+        "keyframes"
+      ],
+      "sources": [
+        {
+          "title": "How to Add Keyframes in CapCut PC (2025) – Complete Guide",
+          "url": "https://www.capcut.com/resource/how-to-add-keyframes-in-capcut"
+        },
+        {
+          "title": "CAPCUT PC EDITING: How to Use Whip Pan Directional Blur Transitions in CapCut PC · TONGTIPS",
+          "url": "https://www.youtube.com/watch?v=EDPvfDqv4OA"
+        },
+        {
+          "title": "剪映‖關鍵幀～運鏡‖怎樣用剪映關鍵幀做鏡頭拉動‖畫面推進拉遠【剪映專業版24】 · 鑫創知識庫",
+          "url": "https://www.youtube.com/watch?v=eUs9_wNy974"
+        }
+      ],
+      "path": "skills/video/capcut/en/whip-pan-transition/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/en/whip-pan-transition/SKILL.md",
+      "webPath": "skills/video/capcut/en/whip-pan-transition/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/en/whip-pan-transition/",
+      "assets": [
+        "skills/video/capcut/en/whip-pan-transition/assets/curve.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "capcut/en/zoom-match-transition",
+      "slug": "zoom-match-transition",
+      "name": "capcut-zoom-match-transition",
+      "title": "Zoom match cuts with Scale and Position",
+      "description": "Use a semitransparent reference frame to align two clips and carry zoom direction across the cut.",
+      "app": "capcut",
+      "appName": "CapCut Desktop",
+      "appVersion": "",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "zoom transition",
+        "match cut",
+        "Scale",
+        "Position",
+        "opacity"
+      ],
+      "sources": [
+        {
+          "title": "CapCut PC | Smooth Zoom Transitions Tutorial · ShadyEditZ",
+          "url": "https://www.youtube.com/watch?v=glAiTOz9f4E"
+        },
+        {
+          "title": "剪映無縫轉場三種實用技巧‖電腦版剪教學10‖一步步教你如何製作無縫轉場的效果‖曡化轉場‖蒙版+關鍵幀轉場‖不透明度+關鍵幀轉場‖鏡面蒙版轉場‖教學影片‖剪輯軟體‖ · 鑫創知識庫",
+          "url": "https://www.youtube.com/watch?v=5RGju1O6BiE"
+        },
+        {
+          "title": "How to Add Keyframes in CapCut PC (2025) – Complete Guide",
+          "url": "https://www.capcut.com/resource/how-to-add-keyframes-in-capcut"
+        }
+      ],
+      "path": "skills/video/capcut/en/zoom-match-transition/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/en/zoom-match-transition/SKILL.md",
+      "webPath": "skills/video/capcut/en/zoom-match-transition/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/en/zoom-match-transition/",
+      "assets": [
+        "skills/video/capcut/en/zoom-match-transition/assets/curve.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "capcut/zh-CN/auto-reframe-vertical",
+      "slug": "auto-reframe-vertical",
+      "name": "capcut-auto-reframe-vertical",
+      "title": "智能裁剪与横屏转竖屏关键帧跟随",
+      "description": "将 16:9 转成 9:16，用位置关键帧修正跟随漂移，裁切损失过多时改用背景填充。",
+      "app": "capcut",
+      "appName": "剪映专业版",
+      "appVersion": "",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "智能裁剪",
+        "横屏转竖屏",
+        "位置关键帧",
+        "主体跟随",
+        "背景填充"
+      ],
+      "sources": [
+        {
+          "title": "CapCut Auto Reframe: Resize & Optimize Video Content",
+          "url": "https://www.capcut.com/tools/auto-reframe"
+        },
+        {
+          "title": "How to Use Auto Reframe in CapCut PC Pro in 2026 · The Question Station",
+          "url": "https://www.youtube.com/watch?v=N9WSu5Ef7XI"
+        },
+        {
+          "title": "我如何用剪映智能裁剪，3秒完成横竖屏转换？ · AI Toolbox",
+          "url": "https://www.youtube.com/watch?v=pzd9-5MP0BM"
+        },
+        {
+          "title": "How to Blur Background in CapCut Like an Expert | Easy Guide",
+          "url": "https://www.capcut.com/resource/how-to-blur-background-in-capcut"
+        }
+      ],
+      "path": "skills/video/capcut/zh-CN/auto-reframe-vertical/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/zh-CN/auto-reframe-vertical/SKILL.md",
+      "webPath": "skills/video/capcut/zh-CN/auto-reframe-vertical/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/zh-CN/auto-reframe-vertical/",
+      "assets": [
+        "skills/video/capcut/zh-CN/auto-reframe-vertical/assets/comparison.svg",
+        "skills/video/capcut/zh-CN/auto-reframe-vertical/assets/before-after.png"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "capcut/zh-CN/beat-marker-montage",
+      "slug": "beat-marker-montage",
+      "name": "capcut-beat-marker-montage",
+      "title": "自动踩点与剪辑点吸附",
+      "description": "自动检测节拍，手动补标记，保持原速对齐片段边缘和内部目标帧。",
+      "app": "capcut",
+      "appName": "剪映专业版",
+      "appVersion": "",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "自动踩点",
+        "音乐卡点",
+        "标记",
+        "混剪",
+        "节奏"
+      ],
+      "sources": [
+        {
+          "title": "How to Use Auto Beat Feature in CapCut PC | Beat Sync Video Editing | Capcut Tutorials Ep. 26 · Creative Suite Tutorials",
+          "url": "https://www.youtube.com/watch?v=GJJXYa2ktaI"
+        },
+        {
+          "title": "极致音乐卡点视频教程：剪映自动踩点功能实操，治愈强迫症的踩点剪辑法 · 大东实战",
+          "url": "https://www.youtube.com/watch?v=1wt8LolU32E"
+        }
+      ],
+      "path": "skills/video/capcut/zh-CN/beat-marker-montage/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/zh-CN/beat-marker-montage/SKILL.md",
+      "webPath": "skills/video/capcut/zh-CN/beat-marker-montage/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/zh-CN/beat-marker-montage/",
+      "assets": [
+        "skills/video/capcut/zh-CN/beat-marker-montage/assets/tracks.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "capcut/zh-CN/beat-speed-ramp",
       "slug": "beat-speed-ramp",
       "name": "capcut-beat-speed-ramp",
-      "title": "用曲线变速把腾空瞬间卡在重拍上",
-      "description": "用自定义曲线控制起跳和落地速度，变速后再把最高点对齐音乐鼓点。",
+      "title": "曲线变速与节拍对齐",
+      "description": "用自定义控制点调节速度和区间时长，变速后将两个目标帧分别对齐音频标记。",
       "app": "capcut",
       "appName": "剪映专业版",
       "appVersion": "",
@@ -10858,10 +13024,106 @@
       "imageCount": 2
     },
     {
+      "id": "capcut/zh-CN/bilingual-captions",
+      "slug": "bilingual-captions",
+      "name": "capcut-bilingual-captions",
+      "title": "双语字幕识别、翻译与同步断句",
+      "description": "生成双语字幕，校正译文断句，在竖屏中设置原文和译文的位置与行距。",
+      "app": "capcut",
+      "appName": "剪映专业版",
+      "appVersion": "",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "双语字幕",
+        "字幕翻译",
+        "识别字幕",
+        "断句",
+        "中英字幕"
+      ],
+      "sources": [
+        {
+          "title": "How to Add Bilingual Subtitles in CapCut on PC · How To Tutorials and Tips",
+          "url": "https://www.youtube.com/watch?v=ZtnmQ0hvKzo"
+        },
+        {
+          "title": "剪映字幕操作指南：加字幕、字幕对齐、双语字幕、竖版字幕、文稿匹配，一条视频讲完字幕设置 · 网络便利屋",
+          "url": "https://www.youtube.com/watch?v=Bl2SLaUue1M"
+        },
+        {
+          "title": "剪映5.9.0免费字幕功能！这样操作双字幕+翻译全搞定。Mac版剪映教程：免费使用字幕功能+双字幕翻译方法！ · 艾特科技@Channel",
+          "url": "https://www.youtube.com/watch?v=szgTfq-qy9g"
+        },
+        {
+          "title": "How to Edit Subtitles in CapCut and Fix Their Timing",
+          "url": "https://www.capcut.com/resource/how-to-edit-subtitles-in-capcut"
+        }
+      ],
+      "path": "skills/video/capcut/zh-CN/bilingual-captions/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/zh-CN/bilingual-captions/SKILL.md",
+      "webPath": "skills/video/capcut/zh-CN/bilingual-captions/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/zh-CN/bilingual-captions/",
+      "assets": [
+        "skills/video/capcut/zh-CN/bilingual-captions/assets/tracks.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "capcut/zh-CN/blend-light-overlays",
+      "slug": "blend-light-overlays",
+      "name": "capcut-blend-light-overlays",
+      "title": "混合模式与不透明度",
+      "description": "按底色选择滤色、正片叠底或叠加，给不透明度打关键帧控制混合强度。",
+      "app": "capcut",
+      "appName": "剪映专业版",
+      "appVersion": "",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "混合模式",
+        "滤色",
+        "正片叠底",
+        "叠加",
+        "漏光",
+        "粒子"
+      ],
+      "sources": [
+        {
+          "title": "CapCut PC: Overlay Blending Mode Tutorial · How 2 Wow",
+          "url": "https://www.youtube.com/watch?v=br81TTzs3nE"
+        },
+        {
+          "title": "剪映的混合模式作用很大 详细教程来了 · 紅姐剪輯教學",
+          "url": "https://www.youtube.com/watch?v=7-ZOMvWfIY0"
+        },
+        {
+          "title": "剪辑你不能不会的进阶技巧，混合模式和透明图层！一个视频给你讲明白#剪映教程 · 爱叨叨的老张",
+          "url": "https://www.youtube.com/watch?v=KGAdXx1sgb4"
+        }
+      ],
+      "path": "skills/video/capcut/zh-CN/blend-light-overlays/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/zh-CN/blend-light-overlays/SKILL.md",
+      "webPath": "skills/video/capcut/zh-CN/blend-light-overlays/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/zh-CN/blend-light-overlays/",
+      "assets": [
+        "skills/video/capcut/zh-CN/blend-light-overlays/assets/comparison.svg",
+        "skills/video/capcut/zh-CN/blend-light-overlays/assets/before-after.png"
+      ],
+      "imageCount": 2
+    },
+    {
       "id": "capcut/zh-CN/caption-highlights",
       "slug": "caption-highlights",
       "name": "capcut-caption-highlights",
-      "title": "批量统一字幕样式，单独弹出关键词",
+      "title": "智能字幕批量样式与关键词动画",
       "description": "校正智能字幕的断句和时间，再用独立文本轨给重读词做回弹动画。",
       "app": "capcut",
       "appName": "剪映专业版",
@@ -10908,11 +13170,148 @@
       "imageCount": 2
     },
     {
+      "id": "capcut/zh-CN/clean-plate-repair",
+      "slug": "clean-plate-repair",
+      "name": "capcut-clean-plate-repair",
+      "title": "定格补画与局部蒙版修复",
+      "description": "从固定镜头取干净帧，用羽化蒙版局部修补，前景遮挡处分段处理。",
+      "app": "capcut",
+      "appName": "剪映专业版",
+      "appVersion": "",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "去杂物",
+        "定格",
+        "空镜补画",
+        "智能消除",
+        "蒙版"
+      ],
+      "sources": [
+        {
+          "title": "Expert Guide: Seamlessly Remove Objects from Video in Easy Steps",
+          "url": "https://www.capcut.com/resource/how-to-remove-objects-from-video"
+        },
+        {
+          "title": "How to Remove Objects with AI Remove in CapCut PC | Easy Object Removal (2026 Step by Step Guide) · Claritics",
+          "url": "https://www.youtube.com/watch?v=jSWsr75p9M0"
+        },
+        {
+          "title": "【剪映教學】輕鬆消除影片不要的東西、AI去除路人、去Logo · 痞凱踏踏 PKstep",
+          "url": "https://www.youtube.com/watch?v=Ltx5HaSVHpc"
+        }
+      ],
+      "path": "skills/video/capcut/zh-CN/clean-plate-repair/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/zh-CN/clean-plate-repair/SKILL.md",
+      "webPath": "skills/video/capcut/zh-CN/clean-plate-repair/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/zh-CN/clean-plate-repair/",
+      "assets": [
+        "skills/video/capcut/zh-CN/clean-plate-repair/assets/tracks.svg",
+        "skills/video/capcut/zh-CN/clean-plate-repair/assets/before-after.png"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "capcut/zh-CN/clone-yourself",
+      "slug": "clone-yourself",
+      "name": "capcut-clone-yourself",
+      "title": "线性蒙版分身与接缝羽化",
+      "description": "对齐固定机位素材，用线性蒙版保留互补区域，必要时用同一蒙版的定格延长一层。",
+      "app": "capcut",
+      "appName": "剪映专业版",
+      "appVersion": "",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "分身术",
+        "线性蒙版",
+        "羽化",
+        "定格",
+        "同框"
+      ],
+      "sources": [
+        {
+          "title": "How To CLONE YOURSELF in CapCut PC (Just 3 MINUTES) · Joey Edits",
+          "url": "https://www.youtube.com/watch?v=sq_-3ZbmQxM"
+        },
+        {
+          "title": "剪映教学 | 如何剪出分身术 | 简单易学 | 手把手教你 · vilkiewong",
+          "url": "https://www.youtube.com/watch?v=mAhbDjI6zY0"
+        },
+        {
+          "title": "剪映蒙版的原理‖呈現三種影片效果‖綫性蒙版‖電腦版剪映‖剪映教學‖剪映專輯8#剪映蒙版 · 鑫創知識庫",
+          "url": "https://www.youtube.com/watch?v=Q2MIv3Xjb0M"
+        }
+      ],
+      "path": "skills/video/capcut/zh-CN/clone-yourself/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/zh-CN/clone-yourself/SKILL.md",
+      "webPath": "skills/video/capcut/zh-CN/clone-yourself/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/zh-CN/clone-yourself/",
+      "assets": [
+        "skills/video/capcut/zh-CN/clone-yourself/assets/comparison.svg",
+        "skills/video/capcut/zh-CN/clone-yourself/assets/before-after.png"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "capcut/zh-CN/color-wheel-balance",
+      "slug": "color-wheel-balance",
+      "name": "capcut-color-wheel-balance",
+      "title": "RGB 分量示波器与一级色轮",
+      "description": "按明暗区域判断偏色，监看中性色的通道高度，分别调节暗部、中灰和亮部。",
+      "app": "capcut",
+      "appName": "剪映专业版",
+      "appVersion": "",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "色轮",
+        "示波器",
+        "RGB 分量",
+        "暗部",
+        "偏色"
+      ],
+      "sources": [
+        {
+          "title": "How to Use the Color Wheel in CapCut PC Pro · Rebecca Sun",
+          "url": "https://www.youtube.com/watch?v=KOhyDJU8qsw"
+        },
+        {
+          "title": "【剪映百问百答】调色示波器 · 老张爱叨叨",
+          "url": "https://www.youtube.com/watch?v=rAsTRngTQRU"
+        },
+        {
+          "title": "剪映色轮调色入门｜一级色轮和LOG色轮有什么区别？亮部、暗部、中灰、偏移一次讲清#剪映教程 · 爱叨叨的老张",
+          "url": "https://www.youtube.com/watch?v=3BI1huMF_G4"
+        }
+      ],
+      "path": "skills/video/capcut/zh-CN/color-wheel-balance/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/zh-CN/color-wheel-balance/SKILL.md",
+      "webPath": "skills/video/capcut/zh-CN/color-wheel-balance/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/zh-CN/color-wheel-balance/",
+      "assets": [
+        "skills/video/capcut/zh-CN/color-wheel-balance/assets/comparison.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "capcut/zh-CN/compound-clip-zoom",
       "slug": "compound-clip-zoom",
       "name": "capcut-compound-clip-zoom",
-      "title": "复合片段整体推近与关键帧缓出",
-      "description": "把产品、箭头和标注合成一层，再用相同的缓出曲线控制缩放和位置。",
+      "title": "复合片段的整体变换与关键帧缓出",
+      "description": "将同步的画面与图文嵌套，在复合片段外层统一缩放和位置曲线。",
       "app": "capcut",
       "appName": "剪映专业版",
       "appVersion": "",
@@ -10958,10 +13357,108 @@
       "imageCount": 2
     },
     {
+      "id": "capcut/zh-CN/cover-still-frame",
+      "slug": "cover-still-frame",
+      "name": "capcut-cover-still-frame",
+      "title": "封面构图与静帧画面导出",
+      "description": "选清晰帧，避开封面裁切区，单独导出 PNG，保持正片时长不变。",
+      "app": "capcut",
+      "appName": "剪映专业版",
+      "appVersion": "",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "封面",
+        "导出静帧画面",
+        "缩略图",
+        "PNG",
+        "标题"
+      ],
+      "sources": [
+        {
+          "title": "How To Edit Cover Thumbnail In CapCut PC (Easy Guide) · Ash's Tutorials",
+          "url": "https://www.youtube.com/watch?v=bgj5mvdEkCo"
+        },
+        {
+          "title": "How To Export Frame as Image in CapCut PC (Full Guide) · SacredTimeline",
+          "url": "https://www.youtube.com/watch?v=kAGrgJq3J_o"
+        },
+        {
+          "title": "【剪映专业版2022】“导出静帧画面”功能：快速从视频中提取画面，并保存成图片。 · 老胡油管研究院",
+          "url": "https://www.youtube.com/watch?v=t9MnUtXLmYo"
+        },
+        {
+          "title": "如何用剪映輸出高畫質封面？ · 小貝同學 Beibeis | 數位多媒體學習日記",
+          "url": "https://www.youtube.com/watch?v=JS00XgYen3Q"
+        }
+      ],
+      "path": "skills/video/capcut/zh-CN/cover-still-frame/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/zh-CN/cover-still-frame/SKILL.md",
+      "webPath": "skills/video/capcut/zh-CN/cover-still-frame/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/zh-CN/cover-still-frame/",
+      "assets": [
+        "skills/video/capcut/zh-CN/cover-still-frame/assets/comparison.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "capcut/zh-CN/cutout-parallax",
+      "slug": "cutout-parallax",
+      "name": "capcut-cutout-parallax",
+      "title": "自定义抠像与分层视差",
+      "description": "用自定义抠像细修前景，补齐背景空洞，再让远近两层以不同速度移动。",
+      "app": "capcut",
+      "appName": "剪映专业版",
+      "appVersion": "",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "照片视差",
+        "自定义抠像",
+        "照片运镜",
+        "关键帧",
+        "立体感"
+      ],
+      "sources": [
+        {
+          "title": "CapCut PC Pro Custom Removal: Cut Out Any Object Like a Pro! · Creative Suite Tutorials",
+          "url": "https://www.youtube.com/watch?v=OT1NWJejWgg"
+        },
+        {
+          "title": "剪映抠像完整教程！智能、自定义、色度抠像三种方法一次全搞懂 · 数字丛林",
+          "url": "https://www.youtube.com/watch?v=bs8-4bkpsPg"
+        },
+        {
+          "title": "How to Create Stunning 3D Parallax Effect in CapCut PC · Simply Put",
+          "url": "https://www.youtube.com/watch?v=VVcwPKiTrfQ"
+        },
+        {
+          "title": "CapCut 2.5D Parallax Effect Tutorial (PC) | Turn Any Photo Into 3D · CapCutt Tutorials",
+          "url": "https://www.youtube.com/watch?v=Owq0gTLYYig"
+        }
+      ],
+      "path": "skills/video/capcut/zh-CN/cutout-parallax/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/zh-CN/cutout-parallax/SKILL.md",
+      "webPath": "skills/video/capcut/zh-CN/cutout-parallax/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/zh-CN/cutout-parallax/",
+      "assets": [
+        "skills/video/capcut/zh-CN/cutout-parallax/assets/tracks.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "capcut/zh-CN/dialogue-music-ducking",
       "slug": "dialogue-music-ducking",
       "name": "capcut-dialogue-music-ducking",
-      "title": "统一口播响度，用关键帧压低配乐",
+      "title": "人声分离、响度统一与配乐压低",
       "description": "先分离人声、统一多段口播响度，再用四个音量关键帧给每句话让出空间。",
       "app": "capcut",
       "appName": "剪映专业版",
@@ -11008,11 +13505,60 @@
       "imageCount": 2
     },
     {
+      "id": "capcut/zh-CN/export-bitrate-test",
+      "slug": "export-bitrate-test",
+      "name": "capcut-export-bitrate-test",
+      "title": "导出码率对比与文件大小估算",
+      "description": "固定分辨率和帧率，按出入点试导两档 H.264 码率，估算整片体积。",
+      "app": "capcut",
+      "appName": "剪映专业版",
+      "appVersion": "",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "导出",
+        "码率",
+        "H.264",
+        "4K",
+        "出入点"
+      ],
+      "sources": [
+        {
+          "title": "How Do I Export 2K/4K Videos in CapCut?",
+          "url": "https://www.capcut.com/help/export-videos-in-capcut"
+        },
+        {
+          "title": "How Do I Export a Part or Clip of a Video in CapCut?",
+          "url": "https://www.capcut.com/help/export-clip-of-video"
+        },
+        {
+          "title": "How To Best Video Export Settings CapCut PC (Easy Guide) · Ash's Tutorials",
+          "url": "https://www.youtube.com/watch?v=XrbGXdRSmRQ"
+        },
+        {
+          "title": "剪映清晰视频导出参数详解 为什么明明拍摄视频很清晰发布之后总是感觉模糊？今天一个视频讲明白导出和上传那点事！#剪辑教程 · 看点挖掘社",
+          "url": "https://www.youtube.com/watch?v=wrhZRz1VgGU"
+        }
+      ],
+      "path": "skills/video/capcut/zh-CN/export-bitrate-test/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/zh-CN/export-bitrate-test/SKILL.md",
+      "webPath": "skills/video/capcut/zh-CN/export-bitrate-test/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/zh-CN/export-bitrate-test/",
+      "assets": [
+        "skills/video/capcut/zh-CN/export-bitrate-test/assets/tracks.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "capcut/zh-CN/foreground-mask-wipe",
       "slug": "foreground-mask-wipe",
       "name": "capcut-foreground-mask-wipe",
-      "title": "用前景立柱做无缝遮挡转场",
-      "description": "用线性蒙版跟随前景边缘，在立柱经过的位置逐帧露出下一镜。",
+      "title": "线性蒙版转场与边缘跟随",
+      "description": "在镜头重叠区给蒙版边界打关键帧，用反转、旋转和羽化控制揭示方向及边缘过渡。",
       "app": "capcut",
       "appName": "剪映专业版",
       "appVersion": "",
@@ -11058,11 +13604,57 @@
       "imageCount": 2
     },
     {
+      "id": "capcut/zh-CN/framed-picture-in-picture",
+      "slug": "framed-picture-in-picture",
+      "name": "capcut-framed-picture-in-picture",
+      "title": "画中画边框与投影",
+      "description": "用矩形蒙版和不透明度分别控制画中画边框宽度、投影偏移和虚实。",
+      "app": "capcut",
+      "appName": "剪映专业版",
+      "appVersion": "",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "画中画",
+        "白边",
+        "投影",
+        "矩形蒙版",
+        "复合片段"
+      ],
+      "sources": [
+        {
+          "title": "CapCut PC Drop Shadow Tutorial (Works on Videos, Images, Stickers & Cutouts!) · Ted's Tricks",
+          "url": "https://www.youtube.com/watch?v=L0jFI-hwuq8"
+        },
+        {
+          "title": "3天学会视频剪辑（二）关键帧/蒙版/画中画/跟踪/抠像功能 全方位实操讲解#剪辑教程 · 大头圆圆 ",
+          "url": "https://www.youtube.com/watch?v=E7uhnixtftA"
+        },
+        {
+          "title": "How to Create a Shadow Frame Effect on CapCut PC (2024) | Step-By-Step Guide · Rebecca Sun",
+          "url": "https://www.youtube.com/watch?v=tYp-ehE_skQ"
+        }
+      ],
+      "path": "skills/video/capcut/zh-CN/framed-picture-in-picture/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/zh-CN/framed-picture-in-picture/SKILL.md",
+      "webPath": "skills/video/capcut/zh-CN/framed-picture-in-picture/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/zh-CN/framed-picture-in-picture/",
+      "assets": [
+        "skills/video/capcut/zh-CN/framed-picture-in-picture/assets/comparison.svg",
+        "skills/video/capcut/zh-CN/framed-picture-in-picture/assets/before-after.png"
+      ],
+      "imageCount": 2
+    },
+    {
       "id": "capcut/zh-CN/freeze-cutout-reveal",
       "slug": "freeze-cutout-reveal",
       "name": "capcut-freeze-cutout-reveal",
-      "title": "用下一镜首帧做人物定格入场",
-      "description": "把下一镜首帧抠成人物定格，提前滑入上一镜，在切点接回真人动作。",
+      "title": "定格抠像与切点对位",
+      "description": "用首帧定格抠像提前入场，让动画末帧的变换参数与下一段视频对齐。",
       "app": "capcut",
       "appName": "剪映专业版",
       "appVersion": "",
@@ -11074,7 +13666,7 @@
       ],
       "tags": [
         "定格转场",
-        "人物出场",
+        "抠像入场",
         "智能抠像",
         "首帧",
         "关键帧"
@@ -11111,8 +13703,8 @@
       "id": "capcut/zh-CN/green-screen-key",
       "slug": "green-screen-key",
       "name": "capcut-green-screen-key",
-      "title": "绿幕色度抠图与发丝修边",
-      "description": "先用矩形蒙版排除灯架和暗角，再取色抠掉绿幕，用深浅底色检查边缘。",
+      "title": "色度抠图的取色、强度与边缘控制",
+      "description": "用矩形蒙版限定取色区域，调节抠像强度、阴影与羽化，用深浅底色检查边缘。",
       "app": "capcut",
       "appName": "剪映专业版",
       "appVersion": "",
@@ -11162,8 +13754,8 @@
       "id": "capcut/zh-CN/hsl-curve-grade",
       "slug": "hsl-curve-grade",
       "name": "capcut-hsl-curve-grade",
-      "title": "用 HSL 和曲线调出青蓝背景与暖肤色",
-      "description": "把蓝色往青色偏移，单独提亮橙色，再用三点曲线拉开明暗。",
+      "title": "HSL 分色调节与亮度曲线",
+      "description": "按颜色范围分别调节色相、饱和度、亮度，再用三点亮度曲线控制反差。",
       "app": "capcut",
       "appName": "剪映专业版",
       "appVersion": "",
@@ -11174,11 +13766,11 @@
         "windows"
       ],
       "tags": [
-        "电影感调色",
+        "调色",
         "HSL",
         "曲线",
-        "青橙色",
-        "肤色"
+        "亮度",
+        "对比度"
       ],
       "sources": [
         {
@@ -11210,11 +13802,11 @@
       "imageCount": 3
     },
     {
-      "id": "capcut/zh-CN/text-behind-subject",
-      "slug": "text-behind-subject",
-      "name": "capcut-text-behind-subject",
-      "title": "让横移大字从人物身后穿过",
-      "description": "用复合片段收纳文字和底片，在上轨用智能抠像遮住经过人物的字。",
+      "id": "capcut/zh-CN/impact-shake",
+      "slug": "impact-shake",
+      "name": "capcut-impact-shake",
+      "title": "位置关键帧震屏与振幅衰减",
+      "description": "预留裁切余量，用交替减小的位置偏移在八帧内收住震动。",
       "app": "capcut",
       "appName": "剪映专业版",
       "appVersion": "",
@@ -11225,7 +13817,1199 @@
         "windows"
       ],
       "tags": [
-        "人物遮挡文字",
+        "震屏",
+        "撞击感",
+        "位置",
+        "关键帧",
+        "画面抖动"
+      ],
+      "sources": [
+        {
+          "title": "How to Add Keyframes in CapCut PC (2025) – Complete Guide",
+          "url": "https://www.capcut.com/resource/how-to-add-keyframes-in-capcut"
+        },
+        {
+          "title": "How to Add Handheld Camera Shake in CapCut PC · Power and Profit",
+          "url": "https://www.youtube.com/watch?v=qRf6ouPcJDk"
+        },
+        {
+          "title": "剪映入门教程：关键帧的4个使用技巧，让你的视频更高级 ·  自媒体人佬王",
+          "url": "https://www.youtube.com/watch?v=Dtx2h9ALyR8"
+        }
+      ],
+      "path": "skills/video/capcut/zh-CN/impact-shake/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/zh-CN/impact-shake/SKILL.md",
+      "webPath": "skills/video/capcut/zh-CN/impact-shake/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/zh-CN/impact-shake/",
+      "assets": [
+        "skills/video/capcut/zh-CN/impact-shake/assets/curve.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "capcut/zh-CN/karaoke-lyrics",
+      "slug": "karaoke-lyrics",
+      "name": "capcut-karaoke-lyrics",
+      "title": "歌词识别与逐字扫色关键帧",
+      "description": "歌词识别确定整句时间，叠加彩色副本，用蒙版关键帧跟随每个字的长短。",
+      "app": "capcut",
+      "appName": "剪映专业版",
+      "appVersion": "",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "歌词识别",
+        "卡拉OK",
+        "逐字变色",
+        "蒙版",
+        "歌词字幕"
+      ],
+      "sources": [
+        {
+          "title": "How To Use Auto Lyrics PC CapCut | Quick & Easy · Tutorial Library",
+          "url": "https://www.youtube.com/watch?v=o71-15yjcaQ"
+        },
+        {
+          "title": "CapCut PC Tutorial: How to Create Lyrics or Karaoke Video | Step-by-Step Guide · Rebecca Sun",
+          "url": "https://www.youtube.com/watch?v=FoqZbaA5Tn0"
+        },
+        {
+          "title": "剪映电脑版 - 制作卡拉OK效果的几种方法：入场动画/歌词识别/字幕模板 · 桃李芬芳",
+          "url": "https://www.youtube.com/watch?v=Fb_y_bsf4Is"
+        }
+      ],
+      "path": "skills/video/capcut/zh-CN/karaoke-lyrics/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/zh-CN/karaoke-lyrics/SKILL.md",
+      "webPath": "skills/video/capcut/zh-CN/karaoke-lyrics/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/zh-CN/karaoke-lyrics/",
+      "assets": [
+        "skills/video/capcut/zh-CN/karaoke-lyrics/assets/curve.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "capcut/zh-CN/layer-transition-sfx",
+      "slug": "layer-transition-sfx",
+      "name": "capcut-layer-transition-sfx",
+      "title": "多轨音效叠加与瞬态对齐",
+      "description": "按波形峰值对齐三层音效，错开起点，让转场有力度又不压台词。",
+      "app": "capcut",
+      "appName": "剪映专业版",
+      "appVersion": "",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "音效设计",
+        "转场音效",
+        "呼啸",
+        "撞击",
+        "波形"
+      ],
+      "sources": [
+        {
+          "title": "Add Voiceover, Music and Sound Effects to Video in CapCut",
+          "url": "https://www.capcut.com/resource/how-to-add-or-replace-voiceovers-music-and-sound-effects-in-capcut"
+        },
+        {
+          "title": "How To USE SOUND DESIGN LIKE A PRO IN CAPCUT | SFX MASTERY · BeTheCut",
+          "url": "https://www.youtube.com/watch?v=v1axXwWGmJ4"
+        },
+        {
+          "title": "别在靠感觉乱搜音效了，一分钟教会你邪修万能转场公式！ · Huang Chen TT",
+          "url": "https://www.youtube.com/watch?v=Gi3CQyIIk2c"
+        }
+      ],
+      "path": "skills/video/capcut/zh-CN/layer-transition-sfx/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/zh-CN/layer-transition-sfx/SKILL.md",
+      "webPath": "skills/video/capcut/zh-CN/layer-transition-sfx/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/zh-CN/layer-transition-sfx/",
+      "assets": [
+        "skills/video/capcut/zh-CN/layer-transition-sfx/assets/tracks.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "capcut/zh-CN/loop-music-bed",
+      "slug": "loop-music-bed",
+      "name": "capcut-loop-music-bed",
+      "title": "整小节配乐循环与交叉淡化",
+      "description": "对齐相似乐句的强拍，保留混响尾音和原曲收尾。",
+      "app": "capcut",
+      "appName": "剪映专业版",
+      "appVersion": "",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "配乐循环",
+        "强拍",
+        "交叉淡化",
+        "卡点",
+        "配乐延长"
+      ],
+      "sources": [
+        {
+          "title": "CapCut PC Tutorial: How to Create a Seamless Audio Loop · How 2 Wow",
+          "url": "https://www.youtube.com/watch?v=xLvJh8YlVQk"
+        },
+        {
+          "title": "兩段音頻如何無縫銜接 今天學習音樂急停收尾 · 教你學剪輯",
+          "url": "https://www.youtube.com/watch?v=lRTNUv8RPQg"
+        }
+      ],
+      "path": "skills/video/capcut/zh-CN/loop-music-bed/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/zh-CN/loop-music-bed/SKILL.md",
+      "webPath": "skills/video/capcut/zh-CN/loop-music-bed/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/zh-CN/loop-music-bed/",
+      "assets": [
+        "skills/video/capcut/zh-CN/loop-music-bed/assets/tracks.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "capcut/zh-CN/low-light-denoise",
+      "slug": "low-light-denoise",
+      "name": "capcut-low-light-denoise",
+      "title": "视频降噪强度与运动细节",
+      "description": "用移动边缘比较视频降噪强度，再提亮暗部，避免夜景出现拖影。",
+      "app": "capcut",
+      "appName": "剪映专业版",
+      "appVersion": "",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "视频降噪",
+        "夜景",
+        "噪点",
+        "锐化",
+        "阴影"
+      ],
+      "sources": [
+        {
+          "title": "How to reduce video noise in CapCut for PC - BASICS · CapCut PC",
+          "url": "https://www.youtube.com/watch?v=9PwC9_RUEZg"
+        },
+        {
+          "title": "剪映視頻防抖處理‖高清畫質‖視頻降噪的操作技巧‖【剪映教學27】‖鑫創知識庫 · 鑫創知識庫",
+          "url": "https://www.youtube.com/watch?v=67qx15dLRcE"
+        }
+      ],
+      "path": "skills/video/capcut/zh-CN/low-light-denoise/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/zh-CN/low-light-denoise/SKILL.md",
+      "webPath": "skills/video/capcut/zh-CN/low-light-denoise/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/zh-CN/low-light-denoise/",
+      "assets": [
+        "skills/video/capcut/zh-CN/low-light-denoise/assets/comparison.svg",
+        "skills/video/capcut/zh-CN/low-light-denoise/assets/before-after.png"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "capcut/zh-CN/lower-third-preset",
+      "slug": "lower-third-preset",
+      "name": "capcut-lower-third-preset",
+      "title": "文字模板与自定义样式预设",
+      "description": "将可编辑的文字样式存为预设，需要保留时长和入出场动画时复制对应文本片段。",
+      "app": "capcut",
+      "appName": "剪映专业版",
+      "appVersion": "",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "文字模板",
+        "存为预设",
+        "人名条",
+        "文本样式",
+        "出入场动画"
+      ],
+      "sources": [
+        {
+          "title": "How To Save Text Preset In CapCut PC (Quick Guide) · Your Fix Guide",
+          "url": "https://www.youtube.com/watch?v=_29DWaUzheA"
+        },
+        {
+          "title": "How To Add Text Templates In CapCut PC · HelperMan",
+          "url": "https://www.youtube.com/watch?v=9_nSYZd5iD0"
+        },
+        {
+          "title": "剪映导入字幕预设和LUT完整教程！Mac和Windows版本操作全讲清楚 · 数字丛林",
+          "url": "https://www.youtube.com/watch?v=tZJfmDMPPGE"
+        },
+        {
+          "title": "剪映动画与模板全攻略：从单个素材动效到快速套用模板，剪辑效率翻倍 · AI研习课堂",
+          "url": "https://www.youtube.com/watch?v=7iCxSw4bpLc"
+        }
+      ],
+      "path": "skills/video/capcut/zh-CN/lower-third-preset/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/zh-CN/lower-third-preset/SKILL.md",
+      "webPath": "skills/video/capcut/zh-CN/lower-third-preset/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/zh-CN/lower-third-preset/",
+      "assets": [
+        "skills/video/capcut/zh-CN/lower-third-preset/assets/tracks.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "capcut/zh-CN/lut-adjustment-layer",
+      "slug": "lut-adjustment-layer",
+      "name": "capcut-lut-adjustment-layer",
+      "title": "LUT 色彩还原与跨片段调节层",
+      "description": "只给灰片加对应机型的还原 LUT，再用自定义调节覆盖不同机位。",
+      "app": "capcut",
+      "appName": "剪映专业版",
+      "appVersion": "",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "还原 LUT",
+        "自定义调节",
+        "调节层",
+        "灰片",
+        "Rec.709"
+      ],
+      "sources": [
+        {
+          "title": "How to Add a LUT to CapCut on Desktop · Gamut",
+          "url": "https://www.youtube.com/watch?v=mBwSbWQRWJ0"
+        },
+        {
+          "title": "剪映电脑版调色教程｜S-Log3灰片还原到Rec.709与调节层顺序 · 爱叨叨的老张",
+          "url": "https://www.youtube.com/watch?v=TD08FXOqYtI"
+        },
+        {
+          "title": "Master Capcut Color Grading in 30 Minutes · Content Creators",
+          "url": "https://www.youtube.com/watch?v=6ZQLtduEbZ4"
+        }
+      ],
+      "path": "skills/video/capcut/zh-CN/lut-adjustment-layer/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/zh-CN/lut-adjustment-layer/SKILL.md",
+      "webPath": "skills/video/capcut/zh-CN/lut-adjustment-layer/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/zh-CN/lut-adjustment-layer/",
+      "assets": [
+        "skills/video/capcut/zh-CN/lut-adjustment-layer/assets/tracks.svg",
+        "skills/video/capcut/zh-CN/lut-adjustment-layer/assets/before-after.png"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "capcut/zh-CN/magnetic-timeline",
+      "slug": "magnetic-timeline",
+      "name": "capcut-magnetic-timeline",
+      "title": "主轨磁吸、联动与自动吸附",
+      "description": "配合主轨磁吸、联动、自动吸附和锁轨，控制删片段时哪些素材前移。",
+      "app": "capcut",
+      "appName": "剪映专业版",
+      "appVersion": "",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "主轨磁吸",
+        "联动",
+        "波纹删除",
+        "自动吸附",
+        "锁定轨道"
+      ],
+      "sources": [
+        {
+          "title": "Turn Off Track Magnet & Auto linkage In CapCut | Works Like a Pro Editor · Comet Creator",
+          "url": "https://www.youtube.com/watch?v=zBinwgNjgOo"
+        },
+        {
+          "title": "How To Turn On/Off Main Track Magnet & Auto-Snapping for Cursor Line in Capcut · 4ZEAZONS",
+          "url": "https://www.youtube.com/watch?v=tzZ4Rv9YDpM"
+        },
+        {
+          "title": "16 主轨磁吸 自动吸附 联动 预览轴 时间轴放大缩小 · 崔老师课堂",
+          "url": "https://www.youtube.com/watch?v=WBM5IYRO214"
+        }
+      ],
+      "path": "skills/video/capcut/zh-CN/magnetic-timeline/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/zh-CN/magnetic-timeline/SKILL.md",
+      "webPath": "skills/video/capcut/zh-CN/magnetic-timeline/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/zh-CN/magnetic-timeline/",
+      "assets": [
+        "skills/video/capcut/zh-CN/magnetic-timeline/assets/tracks.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "capcut/zh-CN/match-camera-color",
+      "slug": "match-camera-color",
+      "name": "capcut-match-camera-color",
+      "title": "色彩匹配与调节属性粘贴",
+      "description": "用参考帧做色彩匹配，微调混合光源下的偏色，再复制调节而保留各镜头构图。",
+      "app": "capcut",
+      "appName": "剪映专业版",
+      "appVersion": "",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "色彩匹配",
+        "参考帧",
+        "粘贴属性",
+        "白平衡",
+        "多机位"
+      ],
+      "sources": [
+        {
+          "title": "Step-by-Step Guide: AI Color Match in CapCut PC | How to Copy Movie Color Grading Using Screenshot · Creative Suite Tutorials",
+          "url": "https://www.youtube.com/watch?v=6zZlVTEsn7o"
+        },
+        {
+          "title": "新手视频调色外挂：一键色彩匹配【剪映教程】 · JimChannel",
+          "url": "https://www.youtube.com/watch?v=cIzFgwm2YKg"
+        },
+        {
+          "title": "How to Copy and Paste Attributes on CapCut | Mac & PC · Junius Ong",
+          "url": "https://www.youtube.com/watch?v=LjzmxUGI8XM"
+        },
+        {
+          "title": "20241007 #剪映 #複製屬性 · Gary Kan",
+          "url": "https://www.youtube.com/watch?v=uSsIe38QirQ"
+        }
+      ],
+      "path": "skills/video/capcut/zh-CN/match-camera-color/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/zh-CN/match-camera-color/SKILL.md",
+      "webPath": "skills/video/capcut/zh-CN/match-camera-color/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/zh-CN/match-camera-color/",
+      "assets": [
+        "skills/video/capcut/zh-CN/match-camera-color/assets/tracks.svg",
+        "skills/video/capcut/zh-CN/match-camera-color/assets/before-after.png"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "capcut/zh-CN/moving-mosaic",
+      "slug": "moving-mosaic",
+      "name": "capcut-moving-mosaic",
+      "title": "局部马赛克、模糊与蒙版跟随",
+      "description": "将马赛克或模糊限制在复合片段内，按目标位移和大小调整蒙版关键帧。",
+      "app": "capcut",
+      "appName": "剪映专业版",
+      "appVersion": "",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "局部马赛克",
+        "模糊",
+        "蒙版关键帧",
+        "圆形",
+        "反转"
+      ],
+      "sources": [
+        {
+          "title": "How to Blur a Moving Face in CapCut PC (Easy Tutorial) · Internet Things",
+          "url": "https://www.youtube.com/watch?v=SoNhzFWo8ro"
+        },
+        {
+          "title": "电脑版剪映运动跟踪遮挡功能如何使用？分享手动跟自动两个方法。 · 国强极客",
+          "url": "https://www.youtube.com/watch?v=WWoJMBQpO5c"
+        },
+        {
+          "title": "How To MOTION TRACK a MASK In CapCut PC · CapCut Made Simple",
+          "url": "https://www.youtube.com/watch?v=b6wbmA3aP3Y"
+        }
+      ],
+      "path": "skills/video/capcut/zh-CN/moving-mosaic/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/zh-CN/moving-mosaic/SKILL.md",
+      "webPath": "skills/video/capcut/zh-CN/moving-mosaic/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/zh-CN/moving-mosaic/",
+      "assets": [
+        "skills/video/capcut/zh-CN/moving-mosaic/assets/comparison.svg",
+        "skills/video/capcut/zh-CN/moving-mosaic/assets/before-after.png"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "capcut/zh-CN/multicam-interview",
+      "slug": "multicam-interview",
+      "name": "capcut-multicam-interview",
+      "title": "多机位同步与机位切换",
+      "description": "用音频或片段标记创建多机位片段，切换画面时保持独立音轨连续。",
+      "app": "capcut",
+      "appName": "剪映专业版",
+      "appVersion": "",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "多机位剪辑",
+        "创建多机位片段",
+        "音频同步",
+        "机位同步",
+        "切机位"
+      ],
+      "sources": [
+        {
+          "title": "Multicam Editing Made Simple: Create Multi Camera Source Sequences",
+          "url": "https://www.capcut.com/resource/multicam-editing"
+        },
+        {
+          "title": "How to Edit Multi Cam Sequences Easily on CapCut | Mac & PC · Junius Ong",
+          "url": "https://www.youtube.com/watch?v=1mBPWtozuaQ"
+        },
+        {
+          "title": "剪映Capcut可以多機位剪輯了，教學奉上！剪下7.0新功能，多機位剪輯真的好用嗎？使用流程演示，問題分析。 · 虚空光影CosmosFilm",
+          "url": "https://www.youtube.com/watch?v=2y6pUs_awIM"
+        }
+      ],
+      "path": "skills/video/capcut/zh-CN/multicam-interview/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/zh-CN/multicam-interview/SKILL.md",
+      "webPath": "skills/video/capcut/zh-CN/multicam-interview/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/zh-CN/multicam-interview/",
+      "assets": [
+        "skills/video/capcut/zh-CN/multicam-interview/assets/tracks.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "capcut/zh-CN/optical-flow-slow-motion",
+      "slug": "optical-flow-slow-motion",
+      "name": "capcut-optical-flow-slow-motion",
+      "title": "智能补帧的光流法与帧混合",
+      "description": "按源帧率计算无需补帧的慢放下限，用运动边缘比较两种补帧模式。",
+      "app": "capcut",
+      "appName": "剪映专业版",
+      "appVersion": "",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "智能补帧",
+        "光流法",
+        "帧混合",
+        "慢动作",
+        "帧率"
+      ],
+      "sources": [
+        {
+          "title": "CapCut PC Optical Flow Tutorial: Smooth Slow Mo Method Explained · GraphixGrove",
+          "url": "https://www.youtube.com/watch?v=IRbqObj8ojI"
+        },
+        {
+          "title": "剪映视频变速后卡顿？一键开启“智能补帧”光流法，慢动作也能丝滑流畅 · AI研习课堂",
+          "url": "https://www.youtube.com/watch?v=oLywjUpT3Fk"
+        },
+        {
+          "title": "【剪映进阶课】常规变速和智能补帧 · 老张爱叨叨",
+          "url": "https://www.youtube.com/watch?v=RzH01uQDqjw"
+        }
+      ],
+      "path": "skills/video/capcut/zh-CN/optical-flow-slow-motion/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/zh-CN/optical-flow-slow-motion/SKILL.md",
+      "webPath": "skills/video/capcut/zh-CN/optical-flow-slow-motion/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/zh-CN/optical-flow-slow-motion/",
+      "assets": [
+        "skills/video/capcut/zh-CN/optical-flow-slow-motion/assets/comparison.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "capcut/zh-CN/pen-mask-window",
+      "slug": "pen-mask-window",
+      "name": "capcut-pen-mask-window",
+      "title": "钢笔蒙版的闭合路径、反转与羽化",
+      "description": "沿不规则轮廓绘制闭合路径，反转保留区域，用羽化修整换背景的边缘。",
+      "app": "capcut",
+      "appName": "剪映专业版",
+      "appVersion": "",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "钢笔蒙版",
+        "自定义蒙版",
+        "反转",
+        "羽化",
+        "换背景"
+      ],
+      "sources": [
+        {
+          "title": "How To Use The Pen Tool For Masking In CapCut (Easy Guide) · Ash's Tutorials",
+          "url": "https://www.youtube.com/watch?v=Z5kVm02qkFk"
+        },
+        {
+          "title": "剪映电脑版 - 新增功能：钢笔蒙版 使用不规则形状的蒙版替换背景/调整素材中某一部分的颜色 · 桃李芬芳",
+          "url": "https://www.youtube.com/watch?v=Y3XTNYm8STk"
+        },
+        {
+          "title": "我如何用 3 个步骤掌握剪映专业版的「钢笔蒙版」功能？ · AI Toolbox",
+          "url": "https://www.youtube.com/watch?v=2O9ZZrMpYs8"
+        }
+      ],
+      "path": "skills/video/capcut/zh-CN/pen-mask-window/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/zh-CN/pen-mask-window/SKILL.md",
+      "webPath": "skills/video/capcut/zh-CN/pen-mask-window/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/zh-CN/pen-mask-window/",
+      "assets": [
+        "skills/video/capcut/zh-CN/pen-mask-window/assets/comparison.svg",
+        "skills/video/capcut/zh-CN/pen-mask-window/assets/before-after.png"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "capcut/zh-CN/portrait-retouch",
+      "slug": "portrait-retouch",
+      "name": "capcut-portrait-retouch",
+      "title": "人像美颜与分段磨皮",
+      "description": "根据细节保留程度控制磨皮强度，在人脸识别不稳定处分段调整。",
+      "app": "capcut",
+      "appName": "剪映专业版",
+      "appVersion": "",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "美颜美体",
+        "美颜",
+        "磨皮",
+        "人像",
+        "肤质"
+      ],
+      "sources": [
+        {
+          "title": "How to Retouch Face in CapCut PC | Smooth Skin & Beauty Retouch Tutorial · Graphic Guru",
+          "url": "https://www.youtube.com/watch?v=LIJhJ2l4m5g"
+        },
+        {
+          "title": "【剪映进阶技巧】AI美颜美体 · 老张爱叨叨",
+          "url": "https://www.youtube.com/watch?v=6sMb8ox0Rcw"
+        }
+      ],
+      "path": "skills/video/capcut/zh-CN/portrait-retouch/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/zh-CN/portrait-retouch/SKILL.md",
+      "webPath": "skills/video/capcut/zh-CN/portrait-retouch/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/zh-CN/portrait-retouch/",
+      "assets": [
+        "skills/video/capcut/zh-CN/portrait-retouch/assets/tracks.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "capcut/zh-CN/proxy-4k-playback",
+      "slug": "proxy-4k-playback",
+      "name": "capcut-proxy-4k-playback",
+      "title": "4K 代理剪辑与预览性能",
+      "description": "区分解码卡顿和特效负担，降低预览开销，检查细节时切回原片。",
+      "app": "capcut",
+      "appName": "剪映专业版",
+      "appVersion": "",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "代理模式",
+        "性能",
+        "4K",
+        "预览卡顿",
+        "硬件解码"
+      ],
+      "sources": [
+        {
+          "title": "How to Use Proxies in CapCut PC - Better Performance and Smooth Editing - Lesson 80 CapCut Tutorial · Edit in Minutes - Quick Tutorials",
+          "url": "https://www.youtube.com/watch?v=UIzwFChWvt8"
+        },
+        {
+          "title": "剪映电脑版 - 如何解决剪映剪辑过程中的卡顿现象 : 代理模式／清除缓存文件／使用新建复合片段 · 桃李芬芳",
+          "url": "https://www.youtube.com/watch?v=LY5WblG1TL8"
+        },
+        {
+          "title": "【剪映百问百答】监视器模糊和代理模式 · 老张爱叨叨",
+          "url": "https://www.youtube.com/watch?v=h__jngboi9E"
+        },
+        {
+          "title": "How Do I Export 2K/4K Videos in CapCut?",
+          "url": "https://www.capcut.com/help/export-videos-in-capcut"
+        }
+      ],
+      "path": "skills/video/capcut/zh-CN/proxy-4k-playback/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/zh-CN/proxy-4k-playback/SKILL.md",
+      "webPath": "skills/video/capcut/zh-CN/proxy-4k-playback/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/zh-CN/proxy-4k-playback/",
+      "assets": [
+        "skills/video/capcut/zh-CN/proxy-4k-playback/assets/comparison.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "capcut/zh-CN/record-clean-voiceover",
+      "slug": "record-clean-voiceover",
+      "name": "capcut-record-clean-voiceover",
+      "title": "旁白录音、降噪与接缝淡化",
+      "description": "对画面分句录音，分别试听降噪和人声美化，用环境底声衔接录音。",
+      "app": "capcut",
+      "appName": "剪映专业版",
+      "appVersion": "",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "录音",
+        "旁白",
+        "降噪",
+        "人声美化",
+        "底噪"
+      ],
+      "sources": [
+        {
+          "title": "How To Record and Add Voiceover in CapCut PC - CapCut Voiceover Tutorial · KnowledgeBase",
+          "url": "https://www.youtube.com/watch?v=A6CRzL0bpNc"
+        },
+        {
+          "title": "CapCut PC Tutorial: How to Remove Background Noise from Your Audio (2026 Guide) · How 2 Wow",
+          "url": "https://www.youtube.com/watch?v=9p8_9575Qqw"
+        },
+        {
+          "title": "剪映Capcut四大聲音處理方法：讓你秒變百靈鳥。音訊模組進過一年的更新迭代，已經趨於成熟。口播IP製作必修技能！ · 虚空光影CosmosFilm",
+          "url": "https://www.youtube.com/watch?v=jcjEO2_3kdQ"
+        },
+        {
+          "title": "Unlock Audio Possibilities with Advanced Voice Enhancer",
+          "url": "https://www.capcut.com/tools/voice-enhancer"
+        }
+      ],
+      "path": "skills/video/capcut/zh-CN/record-clean-voiceover/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/zh-CN/record-clean-voiceover/SKILL.md",
+      "webPath": "skills/video/capcut/zh-CN/record-clean-voiceover/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/zh-CN/record-clean-voiceover/",
+      "assets": [
+        "skills/video/capcut/zh-CN/record-clean-voiceover/assets/tracks.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "capcut/zh-CN/relink-moved-media",
+      "slug": "relink-moved-media",
+      "name": "capcut-relink-moved-media",
+      "title": "媒体丢失与分目录重新链接",
+      "description": "按文件夹重新链接媒体，区分同名机位文件、代理和原片。",
+      "app": "capcut",
+      "appName": "剪映专业版",
+      "appVersion": "",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "媒体丢失",
+        "重新链接",
+        "草稿迁移",
+        "素材丢失",
+        "同名文件"
+      ],
+      "sources": [
+        {
+          "title": "How to bulk correct Media Lost in CapCut for Desktop · Ben King",
+          "url": "https://www.youtube.com/watch?v=WdkUxhE5uPg"
+        },
+        {
+          "title": "剪映专业版跨设备剪辑全攻略！工程文件备份与迁移技巧，教你无缝恢复草稿，换台电脑也能接着剪，再也不用担心素材丢失！ · 哼哼AI_您的AI朋友",
+          "url": "https://www.youtube.com/watch?v=tp4EFpxvdUw"
+        },
+        {
+          "title": "【剪映专业版】一招解决剪映的媒体丢失问题！ · 后期老蒋",
+          "url": "https://www.youtube.com/watch?v=6Y-HmY7dGo0"
+        }
+      ],
+      "path": "skills/video/capcut/zh-CN/relink-moved-media/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/zh-CN/relink-moved-media/SKILL.md",
+      "webPath": "skills/video/capcut/zh-CN/relink-moved-media/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/zh-CN/relink-moved-media/",
+      "assets": [
+        "skills/video/capcut/zh-CN/relink-moved-media/assets/tracks.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "capcut/zh-CN/repair-one-sided-audio",
+      "slug": "repair-one-sided-audio",
+      "name": "capcut-repair-one-sided-audio",
+      "title": "音频声道映射与双单声道分轨",
+      "description": "把有效声道送到双耳，或复制双麦录音，分别控制左右两支麦克风。",
+      "app": "capcut",
+      "appName": "剪映专业版",
+      "appVersion": "",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "音频声道",
+        "单边人声",
+        "双麦",
+        "左右声道",
+        "单声道"
+      ],
+      "sources": [
+        {
+          "title": "Fix Audio Playing On One Side | CapCut PC Tutorial · Himel 356",
+          "url": "https://www.youtube.com/watch?v=le9m3WWDXWU"
+        },
+        {
+          "title": "Fix Left or Right Audio Channel Issues in CapCut PC (2026) · GraphixGrove",
+          "url": "https://www.youtube.com/watch?v=Y2fLjxq1NLw"
+        },
+        {
+          "title": "剪映Capcut四大聲音處理方法：讓你秒變百靈鳥。音訊模組進過一年的更新迭代，已經趨於成熟。口播IP製作必修技能！ · 虚空光影CosmosFilm",
+          "url": "https://www.youtube.com/watch?v=jcjEO2_3kdQ"
+        },
+        {
+          "title": "如何利用剪映制作左右声道✓#剪映 · 小楓葉🍁",
+          "url": "https://www.youtube.com/watch?v=1QQ5r4ZUcmc"
+        }
+      ],
+      "path": "skills/video/capcut/zh-CN/repair-one-sided-audio/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/zh-CN/repair-one-sided-audio/SKILL.md",
+      "webPath": "skills/video/capcut/zh-CN/repair-one-sided-audio/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/zh-CN/repair-one-sided-audio/",
+      "assets": [
+        "skills/video/capcut/zh-CN/repair-one-sided-audio/assets/tracks.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "capcut/zh-CN/reusable-project-template",
+      "slug": "reusable-project-template",
+      "name": "capcut-reusable-project-template",
+      "title": "草稿复制与占位片段替换",
+      "description": "通过复制母版草稿、原位替换素材复用本地模板，保持时间线各段边界不变。",
+      "app": "capcut",
+      "appName": "剪映专业版",
+      "appVersion": "",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "复制草稿",
+        "替换片段",
+        "项目模板",
+        "占位素材",
+        "系列视频"
+      ],
+      "sources": [
+        {
+          "title": "How to Duplicate a Project in CapCut PC (Step by Step Tutorial) · Easy Edits Hub",
+          "url": "https://www.youtube.com/watch?v=RR_AHkLYsrg"
+        },
+        {
+          "title": "How to Replace a Clip or Video - CapCut PC DESKTOP for YouTube | Tutorial for Beginners | LESSON 4 · Digital Tutorials and Guides",
+          "url": "https://www.youtube.com/watch?v=jInkB4pd74o"
+        },
+        {
+          "title": "剪映动画与模板全攻略：从单个素材动效到快速套用模板，剪辑效率翻倍 · AI研习课堂",
+          "url": "https://www.youtube.com/watch?v=7iCxSw4bpLc"
+        },
+        {
+          "title": "剪映电脑版｜8个实用剪辑技巧，少做重复操作！变速、关键帧、字幕补识别一次讲清#剪映教程 · 爱叨叨的老张",
+          "url": "https://www.youtube.com/watch?v=yhhV_A83yL0"
+        }
+      ],
+      "path": "skills/video/capcut/zh-CN/reusable-project-template/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/zh-CN/reusable-project-template/SKILL.md",
+      "webPath": "skills/video/capcut/zh-CN/reusable-project-template/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/zh-CN/reusable-project-template/",
+      "assets": [
+        "skills/video/capcut/zh-CN/reusable-project-template/assets/tracks.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "capcut/zh-CN/scene-detection-selects",
+      "slug": "scene-detection-selects",
+      "name": "capcut-scene-detection-selects",
+      "title": "智能分割与片段范围导出",
+      "description": "自动识别成片切点，修正闪光误切，再用出入点单独导出所需镜头。",
+      "app": "capcut",
+      "appName": "剪映专业版",
+      "appVersion": "",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "智能分割",
+        "镜头识别",
+        "片段提取",
+        "出入点",
+        "片段导出"
+      ],
+      "sources": [
+        {
+          "title": "How To Detect and Split Scenes Automatically in CapCut - Tutorial · How to with Sonny",
+          "url": "https://www.youtube.com/watch?v=u7RlCus-Eb0"
+        },
+        {
+          "title": "我用剪映3步完成智能镜头分割，高效剪辑必学技巧 · AI Toolbox",
+          "url": "https://www.youtube.com/watch?v=sWJocdssPcI"
+        },
+        {
+          "title": "【剪映教学】 “片段导出”和“智能分割”功能结合使用，可以快速提取素材，非常快捷方便。 · 老胡油管研究院",
+          "url": "https://www.youtube.com/watch?v=GxhfK-jKkKc"
+        },
+        {
+          "title": "How Do I Export a Part or Clip of a Video in CapCut?",
+          "url": "https://www.capcut.com/help/export-clip-of-video"
+        }
+      ],
+      "path": "skills/video/capcut/zh-CN/scene-detection-selects/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/zh-CN/scene-detection-selects/SKILL.md",
+      "webPath": "skills/video/capcut/zh-CN/scene-detection-selects/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/zh-CN/scene-detection-selects/",
+      "assets": [
+        "skills/video/capcut/zh-CN/scene-detection-selects/assets/tracks.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "capcut/zh-CN/seamless-video-loop",
+      "slug": "seamless-video-loop",
+      "name": "capcut-seamless-video-loop",
+      "title": "视频无缝循环与内部叠化",
+      "description": "交换动态纹理的前后两半，在循环内部叠化首尾差异。",
+      "app": "capcut",
+      "appName": "剪映专业版",
+      "appVersion": "",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "无缝循环",
+        "不透明度",
+        "叠化",
+        "倒放",
+        "动态背景"
+      ],
+      "sources": [
+        {
+          "title": "How to Loop a Video Smoothly in CapCut Desktop in 2026 · The Question Station",
+          "url": "https://www.youtube.com/watch?v=CYsvQo9CCTA"
+        },
+        {
+          "title": "How to Make a Smooth Reverse Edit in CapCut PC | Easy Tutorial · Shayan",
+          "url": "https://www.youtube.com/watch?v=k5XlAhzZqWI"
+        },
+        {
+          "title": "剪映电脑版入门 - 视频的定格，镜像，倒放 · 桃李芬芳",
+          "url": "https://www.youtube.com/watch?v=NFnef1pifoo"
+        }
+      ],
+      "path": "skills/video/capcut/zh-CN/seamless-video-loop/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/zh-CN/seamless-video-loop/SKILL.md",
+      "webPath": "skills/video/capcut/zh-CN/seamless-video-loop/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/zh-CN/seamless-video-loop/",
+      "assets": [
+        "skills/video/capcut/zh-CN/seamless-video-loop/assets/tracks.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "capcut/zh-CN/selective-recolor",
+      "slug": "selective-recolor",
+      "name": "capcut-selective-recolor",
+      "title": "蒙版跟随与 HSL 局部换色",
+      "description": "用蒙版限定空间范围，再用 HSL 选取色相范围，保留区域外的同色部分。",
+      "app": "capcut",
+      "appName": "剪映专业版",
+      "appVersion": "",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "二级调色",
+        "HSL",
+        "局部换色",
+        "蒙版",
+        "色相"
+      ],
+      "sources": [
+        {
+          "title": "How to change color of things in CapCut PC - TRICKS · CapCut PC",
+          "url": "https://www.youtube.com/watch?v=DW_5ktJhJCA"
+        },
+        {
+          "title": "别再只会基础调色!剪映蒙版+调色组合技，让视频质感翻倍! · 爱叨叨的老张",
+          "url": "https://www.youtube.com/watch?v=3G5VvSFuDK0"
+        },
+        {
+          "title": "剪映电脑版 - 新增功能：钢笔蒙版 使用不规则形状的蒙版替换背景/调整素材中某一部分的颜色 · 桃李芬芳",
+          "url": "https://www.youtube.com/watch?v=Y3XTNYm8STk"
+        }
+      ],
+      "path": "skills/video/capcut/zh-CN/selective-recolor/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/zh-CN/selective-recolor/SKILL.md",
+      "webPath": "skills/video/capcut/zh-CN/selective-recolor/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/zh-CN/selective-recolor/",
+      "assets": [
+        "skills/video/capcut/zh-CN/selective-recolor/assets/comparison.svg",
+        "skills/video/capcut/zh-CN/selective-recolor/assets/before-after.png"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "capcut/zh-CN/split-edits",
+      "slug": "split-edits",
+      "name": "capcut-split-edits",
+      "title": "分离音频与 J 型、L 型剪辑",
+      "description": "分离并锁定音频，用修剪手柄错开画面与声音切点，保留片段内部同步。",
+      "app": "capcut",
+      "appName": "剪映专业版",
+      "appVersion": "",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "J 型剪辑",
+        "L 型剪辑",
+        "分离音频",
+        "声画分离",
+        "修剪手柄"
+      ],
+      "sources": [
+        {
+          "title": "How to Create J and L Cut Sound Transitions in CapCut PC | Step-by-Step Tutorial · Rebecca Sun",
+          "url": "https://www.youtube.com/watch?v=MUus7vE8o28"
+        },
+        {
+          "title": "How to Make a J-Cut in CapCut for DeskTop · Presentation Zen",
+          "url": "https://www.youtube.com/watch?v=71TH0lCWZ64"
+        },
+        {
+          "title": "【剪映专业版2023】强大的剪映\"视音频对齐\"功能，极大提高了多机位/分镜拍摄后期制作的效率。同样适用单机位+独立录音的解决方案。 · 老胡油管研究院",
+          "url": "https://www.youtube.com/watch?v=mCpI5H__k4Y"
+        }
+      ],
+      "path": "skills/video/capcut/zh-CN/split-edits/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/zh-CN/split-edits/SKILL.md",
+      "webPath": "skills/video/capcut/zh-CN/split-edits/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/zh-CN/split-edits/",
+      "assets": [
+        "skills/video/capcut/zh-CN/split-edits/assets/tracks.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "capcut/zh-CN/srt-round-trip",
+      "slug": "srt-round-trip",
+      "name": "capcut-srt-round-trip",
+      "title": "SRT 本地字幕导入、校时与导出",
+      "description": "区分整体偏移和剪辑改动，移动字幕片段，分别导出无字视频和带时间码的字幕文件。",
+      "app": "capcut",
+      "appName": "剪映专业版",
+      "appVersion": "",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "本地字幕",
+        "SRT",
+        "字幕导出",
+        "时间码",
+        "外挂字幕"
+      ],
+      "sources": [
+        {
+          "title": "How to Edit Subtitles in CapCut and Fix Their Timing",
+          "url": "https://www.capcut.com/resource/how-to-edit-subtitles-in-capcut"
+        },
+        {
+          "title": "How to Import SRT LRC and ASS Subtitles in CapCut for Windows PC · David Mbugua",
+          "url": "https://www.youtube.com/watch?v=PHyzxofiWo0"
+        },
+        {
+          "title": "How to Save or Export SRT Subtitles from CapCut for Windows PC and Mac · David Mbugua",
+          "url": "https://www.youtube.com/watch?v=5ls7EGBYaM4"
+        },
+        {
+          "title": "【剪映電腦版教程】如何使用剪映识别并导出视频字幕SRT和TXT文件！史上最简单的方法 · 小麥Nana",
+          "url": "https://www.youtube.com/watch?v=UJhax0gehnc"
+        }
+      ],
+      "path": "skills/video/capcut/zh-CN/srt-round-trip/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/zh-CN/srt-round-trip/SKILL.md",
+      "webPath": "skills/video/capcut/zh-CN/srt-round-trip/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/zh-CN/srt-round-trip/",
+      "assets": [
+        "skills/video/capcut/zh-CN/srt-round-trip/assets/tracks.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "capcut/zh-CN/stabilize-handheld",
+      "slug": "stabilize-handheld",
+      "name": "capcut-stabilize-handheld",
+      "title": "防抖模式与裁切范围",
+      "description": "按保留画幅、残余抖动和边缘形变比较最小裁剪、推荐与最稳定三档防抖。",
+      "app": "capcut",
+      "appName": "剪映专业版",
+      "appVersion": "",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "防抖",
+        "最小裁剪",
+        "推荐",
+        "最稳定",
+        "运镜"
+      ],
+      "sources": [
+        {
+          "title": "How to Stabilize Videos in CapCut PC (EASY) · App Tutor",
+          "url": "https://www.youtube.com/watch?v=vQPZ1aRuf0Q"
+        },
+        {
+          "title": "剪映視頻防抖處理‖高清畫質‖視頻降噪的操作技巧‖【剪映教學27】‖鑫創知識庫 · 鑫創知識庫",
+          "url": "https://www.youtube.com/watch?v=67qx15dLRcE"
+        }
+      ],
+      "path": "skills/video/capcut/zh-CN/stabilize-handheld/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/zh-CN/stabilize-handheld/SKILL.md",
+      "webPath": "skills/video/capcut/zh-CN/stabilize-handheld/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/zh-CN/stabilize-handheld/",
+      "assets": [
+        "skills/video/capcut/zh-CN/stabilize-handheld/assets/comparison.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "capcut/zh-CN/sync-external-audio",
+      "slug": "sync-external-audio",
+      "name": "capcut-sync-external-audio",
+      "title": "视音频对齐与外录漂移校正",
+      "description": "按波形同步外录，区分并修正固定偏移与累积漂移。",
+      "app": "capcut",
+      "appName": "剪映专业版",
+      "appVersion": "",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "视音频对齐",
+        "外录",
+        "音画不同步",
+        "波形",
+        "漂移"
+      ],
+      "sources": [
+        {
+          "title": "How to Sync Audio and Video: 7 Easy Solutions You Should Know",
+          "url": "https://www.capcut.com/resource/how-to-sync-audio-and-video"
+        },
+        {
+          "title": "How to Auto Sync Video and Audio in CapCut PC · CapCut How To",
+          "url": "https://www.youtube.com/watch?v=wsWThmxUfi0"
+        },
+        {
+          "title": "【剪映专业版2023】强大的剪映\"视音频对齐\"功能，极大提高了多机位/分镜拍摄后期制作的效率。同样适用单机位+独立录音的解决方案。 · 老胡油管研究院",
+          "url": "https://www.youtube.com/watch?v=mCpI5H__k4Y"
+        }
+      ],
+      "path": "skills/video/capcut/zh-CN/sync-external-audio/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/zh-CN/sync-external-audio/SKILL.md",
+      "webPath": "skills/video/capcut/zh-CN/sync-external-audio/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/zh-CN/sync-external-audio/",
+      "assets": [
+        "skills/video/capcut/zh-CN/sync-external-audio/assets/tracks.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "capcut/zh-CN/text-behind-subject",
+      "slug": "text-behind-subject",
+      "name": "capcut-text-behind-subject",
+      "title": "智能抠像与文字前后遮挡",
+      "description": "将文字置于原片和同步前景抠像之间，在复合片段内独立控制文字动画。",
+      "app": "capcut",
+      "appName": "剪映专业版",
+      "appVersion": "",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "主体遮挡文字",
         "智能抠像",
         "复合片段",
         "文字穿插",
@@ -11261,11 +15045,102 @@
       "imageCount": 3
     },
     {
+      "id": "capcut/zh-CN/three-panel-split",
+      "slug": "three-panel-split",
+      "name": "capcut-three-panel-split",
+      "title": "矩形蒙版与镜面蒙版分屏",
+      "description": "固定分屏边界，在各分区内独立调节画面构图。",
+      "app": "capcut",
+      "appName": "剪映专业版",
+      "appVersion": "",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "三分屏",
+        "镜面蒙版",
+        "矩形蒙版",
+        "多屏拼接",
+        "画中画"
+      ],
+      "sources": [
+        {
+          "title": "How to Create a Split Screen Using Masks in CapCut PC · Rebecca Sun",
+          "url": "https://www.youtube.com/watch?v=pzO7P5SW-Js"
+        },
+        {
+          "title": "剪映电脑版－蒙版+层 制作多屏拼接播放的效果 · 桃李芬芳",
+          "url": "https://www.youtube.com/watch?v=18ac4TB_4cM"
+        },
+        {
+          "title": "剪映电脑版入门 - 蒙版 矩形蒙版和镜面蒙版的基础用法 · 桃李芬芳",
+          "url": "https://www.youtube.com/watch?v=uO5Z1gOj5F0"
+        }
+      ],
+      "path": "skills/video/capcut/zh-CN/three-panel-split/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/zh-CN/three-panel-split/SKILL.md",
+      "webPath": "skills/video/capcut/zh-CN/three-panel-split/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/zh-CN/three-panel-split/",
+      "assets": [
+        "skills/video/capcut/zh-CN/three-panel-split/assets/comparison.svg",
+        "skills/video/capcut/zh-CN/three-panel-split/assets/before-after.png"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "capcut/zh-CN/timed-text-to-speech",
+      "slug": "timed-text-to-speech",
+      "name": "capcut-timed-text-to-speech",
+      "title": "文本朗读与分句时长控制",
+      "description": "分句生成配音，分开处理发音稿和显示稿，只修正超时的一句。",
+      "app": "capcut",
+      "appName": "剪映专业版",
+      "appVersion": "",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "文本朗读",
+        "配音",
+        "多音字",
+        "断句",
+        "声画同步"
+      ],
+      "sources": [
+        {
+          "title": "How To Do Text To Speech In CapCut PC - Full Guide · GuideRealm",
+          "url": "https://www.youtube.com/watch?v=KkwKeus5bv4"
+        },
+        {
+          "title": "剪映如何配音(电脑和手机) | 文本转语音 | 文本朗读 · Allen Low",
+          "url": "https://www.youtube.com/watch?v=BNsttBPMh0c"
+        },
+        {
+          "title": "Text to Speech Online Free | 200+ AI Voices | CapCut TTS",
+          "url": "https://www.capcut.com/tools/text-to-speech"
+        }
+      ],
+      "path": "skills/video/capcut/zh-CN/timed-text-to-speech/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/zh-CN/timed-text-to-speech/SKILL.md",
+      "webPath": "skills/video/capcut/zh-CN/timed-text-to-speech/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/zh-CN/timed-text-to-speech/",
+      "assets": [
+        "skills/video/capcut/zh-CN/timed-text-to-speech/assets/tracks.svg"
+      ],
+      "imageCount": 1
+    },
+    {
       "id": "capcut/zh-CN/tracked-callout",
       "slug": "tracked-callout",
       "name": "capcut-tracked-callout",
-      "title": "让文字跟踪骑手，遮挡后重新锁定",
-      "description": "用运动跟踪把文字标注绑到头盔贴纸上，分两段跟踪避免遮挡后跑偏。",
+      "title": "运动跟踪的锚点选择与遮挡重锁",
+      "description": "为文本图层设置跟踪框、方向和缩放方式，在遮挡后重新框选目标并跟踪。",
       "app": "capcut",
       "appName": "剪映专业版",
       "appVersion": "",
@@ -11309,6 +15184,281 @@
         "skills/video/capcut/zh-CN/tracked-callout/assets/passes.svg"
       ],
       "imageCount": 2
+    },
+    {
+      "id": "capcut/zh-CN/transcript-rough-cut",
+      "slug": "transcript-rough-cut",
+      "name": "capcut-transcript-rough-cut",
+      "title": "智能剪口播与停顿修剪",
+      "description": "用文字定位音画区间，删重复句、语气词并缩短过长停顿。",
+      "app": "capcut",
+      "appName": "剪映专业版",
+      "appVersion": "",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "智能剪口播",
+        "口播剪辑",
+        "文字剪辑",
+        "语气词",
+        "气口"
+      ],
+      "sources": [
+        {
+          "title": "Transcript Editing: Simplify Video & Audio Edits | CapCut",
+          "url": "https://www.capcut.com/tools/video-transcript-editing"
+        },
+        {
+          "title": "How to Remove Filler Words Capcut PC - Remove Filler Words, Pauses, and Repeats in CapCut Desktop · TubeMasterTools",
+          "url": "https://www.youtube.com/watch?v=DlILnQgsKrE"
+        },
+        {
+          "title": "剪映智能粗剪和智能剪口播区别｜口播视频 AI 剪辑流程一次讲清 · AI效率狗GO",
+          "url": "https://www.youtube.com/watch?v=CDdvzMq2xN4"
+        }
+      ],
+      "path": "skills/video/capcut/zh-CN/transcript-rough-cut/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/zh-CN/transcript-rough-cut/SKILL.md",
+      "webPath": "skills/video/capcut/zh-CN/transcript-rough-cut/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/zh-CN/transcript-rough-cut/",
+      "assets": [
+        "skills/video/capcut/zh-CN/transcript-rough-cut/assets/tracks.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "capcut/zh-CN/transparent-overlay-export",
+      "slug": "transparent-overlay-export",
+      "name": "capcut-transparent-overlay-export",
+      "title": "透明视频导出与通道检查",
+      "description": "单独保留动态图形，选择支持透明通道的导出选项，在深浅两种底色上回导检查。",
+      "app": "capcut",
+      "appName": "剪映专业版",
+      "appVersion": "",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "透明通道",
+        "透明背景",
+        "MOV",
+        "叠加素材",
+        "导出"
+      ],
+      "sources": [
+        {
+          "title": "CapCut PC: Export Video with Transparent Background (Alpha Channel) · Rebecca Sun",
+          "url": "https://www.youtube.com/watch?v=E0Qa7xsNaqU"
+        },
+        {
+          "title": "How to Export Transparent Video in CapCut PC | MOV Format (2026 Step by Step Guide) · Claritics",
+          "url": "https://www.youtube.com/watch?v=og1ohhJ2ZZ0"
+        },
+        {
+          "title": "剪映三個常用小技巧‖一鍵輸出透明影片 圖片‖給每段文字分別添加不同特效‖剪映製作純色背景 · 鑫創知識庫",
+          "url": "https://www.youtube.com/watch?v=TPmgyTaujLQ"
+        }
+      ],
+      "path": "skills/video/capcut/zh-CN/transparent-overlay-export/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/zh-CN/transparent-overlay-export/SKILL.md",
+      "webPath": "skills/video/capcut/zh-CN/transparent-overlay-export/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/zh-CN/transparent-overlay-export/",
+      "assets": [
+        "skills/video/capcut/zh-CN/transparent-overlay-export/assets/comparison.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "capcut/zh-CN/video-inside-text",
+      "slug": "video-inside-text",
+      "name": "capcut-video-inside-text",
+      "title": "复合片段色度抠图与镂空文字",
+      "description": "在复合片段内用纯色文字做色度抠图，让下层画面在字形里独立移动。",
+      "app": "capcut",
+      "appName": "剪映专业版",
+      "appVersion": "",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "镂空文字",
+        "文字蒙版",
+        "色度抠图",
+        "复合片段",
+        "开场大字"
+      ],
+      "sources": [
+        {
+          "title": "How To Put VIDEO Inside TEXT In Capcut PC · CapCut Made Simple",
+          "url": "https://www.youtube.com/watch?v=j7oTWOx4EcM"
+        },
+        {
+          "title": "剪映电脑版－ 制作文字镂空的开场效果 · 桃李芬芳",
+          "url": "https://www.youtube.com/watch?v=hwaCwVygo10"
+        },
+        {
+          "title": "剪映电脑版 - 新增功能：文字蒙版 镂空文字/火焰文字 · 桃李芬芳",
+          "url": "https://www.youtube.com/watch?v=eiIWB_fi2Do"
+        }
+      ],
+      "path": "skills/video/capcut/zh-CN/video-inside-text/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/zh-CN/video-inside-text/SKILL.md",
+      "webPath": "skills/video/capcut/zh-CN/video-inside-text/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/zh-CN/video-inside-text/",
+      "assets": [
+        "skills/video/capcut/zh-CN/video-inside-text/assets/tracks.svg",
+        "skills/video/capcut/zh-CN/video-inside-text/assets/before-after.png"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "capcut/zh-CN/voice-effect-echo",
+      "slug": "voice-effect-echo",
+      "name": "capcut-voice-effect-echo",
+      "title": "变声音色与节拍延迟回声",
+      "description": "在副本上应用变声，用片段偏移控制回声间隔，用音量控制逐次衰减。",
+      "app": "capcut",
+      "appName": "剪映专业版",
+      "appVersion": "",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "变声",
+        "音色",
+        "回声",
+        "音调",
+        "延迟"
+      ],
+      "sources": [
+        {
+          "title": "How To Change Voice In CapCut PC (Fast Edit Tutorial) – Quick & Easy Guide · Edit in a Minute",
+          "url": "https://www.youtube.com/watch?v=i-eCQEJPTGk"
+        },
+        {
+          "title": "CapCut PC: Add Echo & Reverb to Voiceovers (Easy Preset Guide) · Rebecca Sun",
+          "url": "https://www.youtube.com/watch?v=WYa-tYXtwcs"
+        },
+        {
+          "title": "【剪映教程2】电脑版｜手把手教你视频剪辑基本方法，如何生成字幕，变声工具的使用方法（ 小白教程） · Memory Story DC",
+          "url": "https://www.youtube.com/watch?v=B2Ce_6hUZCU"
+        },
+        {
+          "title": "剪映电脑版教学（二）｜如何添加音乐和音效｜如何消音｜如何变音 · Yenz Lee_岩哲",
+          "url": "https://www.youtube.com/watch?v=pe_RkbZFea8"
+        }
+      ],
+      "path": "skills/video/capcut/zh-CN/voice-effect-echo/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/zh-CN/voice-effect-echo/SKILL.md",
+      "webPath": "skills/video/capcut/zh-CN/voice-effect-echo/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/zh-CN/voice-effect-echo/",
+      "assets": [
+        "skills/video/capcut/zh-CN/voice-effect-echo/assets/tracks.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "capcut/zh-CN/whip-pan-transition",
+      "slug": "whip-pan-transition",
+      "name": "capcut-whip-pan-transition",
+      "title": "甩镜转场的水平位移与方向控制",
+      "description": "用同向横移衔接前镜加速和后镜减速，只在切口附近加模糊。",
+      "app": "capcut",
+      "appName": "剪映专业版",
+      "appVersion": "",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "甩镜转场",
+        "方向模糊",
+        "横移",
+        "位置关键帧",
+        "运镜"
+      ],
+      "sources": [
+        {
+          "title": "How to Add Keyframes in CapCut PC (2025) – Complete Guide",
+          "url": "https://www.capcut.com/resource/how-to-add-keyframes-in-capcut"
+        },
+        {
+          "title": "CAPCUT PC EDITING: How to Use Whip Pan Directional Blur Transitions in CapCut PC · TONGTIPS",
+          "url": "https://www.youtube.com/watch?v=EDPvfDqv4OA"
+        },
+        {
+          "title": "剪映‖關鍵幀～運鏡‖怎樣用剪映關鍵幀做鏡頭拉動‖畫面推進拉遠【剪映專業版24】 · 鑫創知識庫",
+          "url": "https://www.youtube.com/watch?v=eUs9_wNy974"
+        }
+      ],
+      "path": "skills/video/capcut/zh-CN/whip-pan-transition/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/zh-CN/whip-pan-transition/SKILL.md",
+      "webPath": "skills/video/capcut/zh-CN/whip-pan-transition/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/zh-CN/whip-pan-transition/",
+      "assets": [
+        "skills/video/capcut/zh-CN/whip-pan-transition/assets/curve.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "capcut/zh-CN/zoom-match-transition",
+      "slug": "zoom-match-transition",
+      "name": "capcut-zoom-match-transition",
+      "title": "缩放匹配转场与位置对齐",
+      "description": "用半透明参考帧对齐两段素材，通过缩放和位置关键帧延续推拉方向。",
+      "app": "capcut",
+      "appName": "剪映专业版",
+      "appVersion": "",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "缩放转场",
+        "匹配剪辑",
+        "推近",
+        "位置",
+        "不透明度"
+      ],
+      "sources": [
+        {
+          "title": "CapCut PC | Smooth Zoom Transitions Tutorial · ShadyEditZ",
+          "url": "https://www.youtube.com/watch?v=glAiTOz9f4E"
+        },
+        {
+          "title": "剪映無縫轉場三種實用技巧‖電腦版剪教學10‖一步步教你如何製作無縫轉場的效果‖曡化轉場‖蒙版+關鍵幀轉場‖不透明度+關鍵幀轉場‖鏡面蒙版轉場‖教學影片‖剪輯軟體‖ · 鑫創知識庫",
+          "url": "https://www.youtube.com/watch?v=5RGju1O6BiE"
+        },
+        {
+          "title": "How to Add Keyframes in CapCut PC (2025) – Complete Guide",
+          "url": "https://www.capcut.com/resource/how-to-add-keyframes-in-capcut"
+        }
+      ],
+      "path": "skills/video/capcut/zh-CN/zoom-match-transition/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/capcut/zh-CN/zoom-match-transition/SKILL.md",
+      "webPath": "skills/video/capcut/zh-CN/zoom-match-transition/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/capcut/zh-CN/zoom-match-transition/",
+      "assets": [
+        "skills/video/capcut/zh-CN/zoom-match-transition/assets/curve.svg"
+      ],
+      "imageCount": 1
     },
     {
       "id": "davinci-resolve/en/alpha-graphics-master",

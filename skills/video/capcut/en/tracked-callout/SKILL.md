@@ -1,7 +1,7 @@
 ---
 name: capcut-tracked-callout
-title: "Track a callout through a brief occlusion"
-description: "Attach a text label to a moving detail and restart the track after an obstruction to prevent drift."
+title: "Motion tracking, anchor selection and reacquisition"
+description: "Set the tracking box, direction and scale behavior for a text layer, then restart tracking after occlusion."
 app: capcut
 app_name: "CapCut Desktop"
 category: video
@@ -19,16 +19,16 @@ sources:
     url: "https://www.bilibili.com/video/BV1dmTEzmENy/"
 ---
 
-# Track a callout through a brief occlusion
+# Motion tracking, anchor selection and reacquisition
 
-For a cyclist passing a tree, track a patch on the helmet. Keep the label above the helmet so the marker stays visible.
+The tracking box defines which image detail drives the motion. The label’s starting position sets its offset from that detail.
 
-1. Use `Text > Add text` to make a label. Trim it to the first clear run, ending just before the tree covers the helmet. Park the playhead at the label’s first frame.
-2. Select the **text clip**, open `Tracking > Motion tracking` and fit the yellow box around a contrasting decal. Keep the box inside the helmet so it excludes passing scenery.
+1. Create a label with `Text > Add text`. Trim the text clip to a continuous interval of visibility. For forward tracking place the playhead on its first clear frame.
+2. Select the **text clip** and open `Tracking > Motion tracking`. Resize the yellow box around a high-contrast detail that stays on the subject. Exclude background motion and position the label separately.
 
-![A tight tracking box targets the decal while the label stays offset](./assets/target.svg)
+![Tracking box covers the anchor while the label stays offset](./assets/target.svg)
 
-3. Set **Direction** to **Forward** and click **Start**. For a constant-size label, leave **Scale** off. If the label creeps toward the background, shorten the interval to the last reliable frame and track again.
-4. Leave the label absent during full occlusion. Add a fresh text clip with the same styling on the first clear frame after the tree, reset the box on the decal and run **Forward** again.
+3. Set **Direction** to **Forward** and click **Start**. Disable **Scale** for constant label size. If the track drifts, end the interval on the last reliable frame and track that section again.
+4. Leave fully occluded frames unmarked. Start a second text clip on the first clear frame, match its style and offset, reset the box on the same feature and run **Forward** again.
 
-![Two independent tracking passes separated by the hidden frames](./assets/passes.svg)
+![Two tracking intervals separated by full occlusion](./assets/passes.svg)

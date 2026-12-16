@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 343" font-family="Inter, Arial, PingFang SC, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">位置和颜色两重限制</title>
+<desc id="desc">先用饱和度检查溢出，再局部改色</desc>
+<rect x="0" y="0" width="960" height="343" rx="18" fill="#101b2b" stroke="none" stroke-width="3" opacity="1"/>
+<rect x="32" y="27" width="6" height="30" rx="3" fill="#55e6c3" stroke="none" stroke-width="3" opacity="1"/>
+<text x="54" y="52" fill="#f2f7ff" font-size="29" font-weight="600" text-anchor="start" paint-order="stroke" stroke="#101b2b" stroke-width="0" data-width="690">位置和颜色两重限制</text>
+<path d="M32 79L928 79" fill="none" stroke="#33465c" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+<g transform="translate(39 105) scale(1)">
+<rect x="0" y="0" width="270" height="152" rx="0" fill="#22344b" stroke="none" stroke-width="3" opacity="1"/>
+<rect x="0" y="0" width="270" height="152" rx="0" fill="#4783b5" stroke="none" stroke-width="3" opacity="1"/>
+<path d="M45 0L45 152" fill="none" stroke="#3975a9" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+<path d="M135 0L135 152" fill="none" stroke="#3975a9" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+<path d="M225 0L225 152" fill="none" stroke="#3975a9" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+<path d="M109 59V41Q135 8 161 41V59" fill="none" stroke="#f2f7ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+<path d="M86 55H184L201 130H69Z" fill="#144eaf" stroke="#f2f7ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+<path d="M103 81L167 81" fill="none" stroke="#f2f7ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+</g>
+<text x="174" y="301" fill="#86bfff" font-size="23" font-weight="600" text-anchor="middle" paint-order="stroke" stroke="#101b2b" stroke-width="0" data-width="284">相同色相</text>
+<g transform="translate(345 105) scale(1)">
+<rect x="0" y="0" width="270" height="152" rx="0" fill="#22344b" stroke="none" stroke-width="3" opacity="1"/>
+<rect x="0" y="0" width="270" height="152" rx="0" fill="#4783b5" stroke="none" stroke-width="3" opacity="1"/>
+<path d="M45 0L45 152" fill="none" stroke="#3975a9" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+<path d="M135 0L135 152" fill="none" stroke="#3975a9" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+<path d="M225 0L225 152" fill="none" stroke="#3975a9" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+<path d="M109 59V41Q135 8 161 41V59" fill="none" stroke="#f2f7ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+<path d="M86 55H184L201 130H69Z" fill="#72767b" stroke="#f2f7ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+<path d="M103 81L167 81" fill="none" stroke="#f2f7ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+</g>
+<text x="480" y="301" fill="#ffb376" font-size="23" font-weight="600" text-anchor="middle" paint-order="stroke" stroke="#101b2b" stroke-width="0" data-width="284">降饱和查范围</text>
+<g transform="translate(651 105) scale(1)">
+<rect x="0" y="0" width="270" height="152" rx="0" fill="#22344b" stroke="none" stroke-width="3" opacity="1"/>
+<rect x="0" y="0" width="270" height="152" rx="0" fill="#4783b5" stroke="none" stroke-width="3" opacity="1"/>
+<path d="M45 0L45 152" fill="none" stroke="#3975a9" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+<path d="M135 0L135 152" fill="none" stroke="#3975a9" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+<path d="M225 0L225 152" fill="none" stroke="#3975a9" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+<path d="M109 59V41Q135 8 161 41V59" fill="none" stroke="#f2f7ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+<path d="M86 55H184L201 130H69Z" fill="#15ddc0" stroke="#f2f7ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+<path d="M103 81L167 81" fill="none" stroke="#f2f7ff" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+</g>
+<text x="786" y="301" fill="#55e6c3" font-size="23" font-weight="600" text-anchor="middle" paint-order="stroke" stroke="#101b2b" stroke-width="0" data-width="284">局部换色</text>
+<text x="927" y="51" fill="#55e6c3" font-size="20" font-weight="600" text-anchor="end" paint-order="stroke" stroke="#101b2b" stroke-width="0" data-width="150">效果示意</text>
+</svg>

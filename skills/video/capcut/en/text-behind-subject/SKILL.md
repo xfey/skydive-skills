@@ -1,7 +1,7 @@
 ---
 name: capcut-text-behind-subject
-title: "Tuck a moving title behind a person"
-description: "Use a compound clip and a synchronized Auto removal layer to let a person occlude animated type."
+title: "Text behind a subject with Auto removal"
+description: "Composite text between the source and an aligned foreground cutout, then animate the text inside a compound clip."
 app: capcut
 app_name: "CapCut Desktop"
 category: video
@@ -17,18 +17,18 @@ sources:
     url: "https://www.bilibili.com/video/BV1S24y1F7Ej/"
 ---
 
-# Tuck a moving title behind a person
+# Text behind a subject with Auto removal
 
-A title can pass behind a head while remaining visible over the rest of the shot. Both video layers must show the same source frame.
+The upper cutout hides only the overlapping part of the text. Match source timing, crop and transform between the two video layers.
 
 1. Select the trimmed shot. **Option-drag** (Windows **Alt-drag**) a copy straight up, snap both starts together and mute the upper copy. Leave room between the clips for a text track.
-2. Use `Text > Add text` to place a bold title across the head. Select only the title and lower video, right-click and choose **Create compound clip**. Keep the cutout copy above the compound.
+2. Use `Text > Add text` and position the title across the foreground boundary. Select only the title and lower video, then right-click **Create compound clip**. Leave the foreground copy above it.
 
 ![The title and original shot sit inside the lower compound](./assets/stack.svg)
 
 3. Select the upper copy and enable `Video > Remove BG > Auto removal`. A double outline during movement usually means the copies differ in timing, crop or scale.
-4. Double-click the compound to edit the title. Keyframe its horizontal position from just outside the left edge to center over **12 frames**. Return to the main timeline to see the person cover the passing letters.
+4. Double-click the compound. Set two **Position** keys on the text, for example **12 frames** apart, and change X to move it behind the cutout. Return to the main timeline to view the composite.
 
 ![Title travel inside the compound while both video copies stay aligned](./assets/travel.svg)
 
-![A foreground title compared with letters passing behind the head](./assets/before-after.png)
+![Title above the source compared with title below the cutout](./assets/before-after.png)

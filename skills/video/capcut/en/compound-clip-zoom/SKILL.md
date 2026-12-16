@@ -1,7 +1,7 @@
 ---
 name: capcut-compound-clip-zoom
-title: "Ease a compound clip into a close-up"
-description: "Nest a shot, arrow and label, then shape Scale and Position graphs so the callout lands with the zoom."
+title: "Compound clips and eased transform keyframes"
+description: "Nest synchronized video and graphics, then match Scale and Position curves on the compound clip."
 app: capcut
 app_name: "CapCut Desktop"
 category: video
@@ -17,16 +17,16 @@ sources:
     url: "https://www.bilibili.com/video/BV1R1421r7Eb/"
 ---
 
-# Ease a compound clip into a close-up
+# Compound clips and eased transform keyframes
 
-Use one outer transform to push in on a labeled product. The label keeps its distance from the product in the original composition.
+An outer transform scales and moves every nested layer together. Double-click the compound to adjust an individual layer without changing the outer animation.
 
-1. Align the shot, arrow and label. Select all three and right-click **Create compound clip**. Leave music and any screen-fixed captions outside.
-2. At the start of the push, open `Video > Basic > Transform` and click the diamonds for **Scale** and **Position**. Start at **100%**, centered. Move forward **15 frames**, set **125%** and drag the product toward center.
+1. Align the video and overlays. Select only the layers that should move together, then right-click **Create compound clip**. Leave screen-fixed elements outside.
+2. Select the compound. In `Video > Basic > Transform`, click the **Scale** and **Position** diamonds. Start centered at **100%**. Advance **15 frames**, set **125%** and reposition the framing anchor in the player.
 
-![Nested artwork shares a transform while captions stay outside](./assets/compound.svg)
+![Nested layers share a transform while fixed captions stay outside](./assets/compound.svg)
 
 3. Right-click the compound clip and choose **Show keyframe animation** (some versions show **Show variable speed animation**). Expand **Show keyframe graphs**, select the Scale interval and choose `Preset curves > Ease out`.
-4. Apply the same easing to each animated Position axis. A steep start and flat finish slow the landing. If the product swings sideways, check for a linear Position segment paired with eased Scale.
+4. Apply the same curve to each animated Position axis. A flatter end slows the change. Mismatched easing between position and scale can cause lateral drift.
 
 ![Equal end values with different travel at the halfway frame](./assets/easing.svg)

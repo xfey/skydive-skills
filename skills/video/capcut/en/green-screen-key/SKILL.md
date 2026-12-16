@@ -1,6 +1,6 @@
 ---
 name: capcut-green-screen-key
-title: "Key a green screen without losing fine edges"
+title: "Chroma key sampling, intensity and edge refinement"
 description: "Combine a rough mask with Chroma key and tune the edge against contrasting backgrounds."
 app: capcut
 app_name: "CapCut Desktop"
@@ -19,16 +19,16 @@ sources:
     url: "https://www.bilibili.com/video/BV1a7MSzYEeS/"
 ---
 
-# Key a green screen without losing fine edges
+# Chroma key sampling, intensity and edge refinement
 
-A rectangular mask can exclude stands and dark corners before you sample the screen. This leaves a narrower range of greens for the key to remove.
+A rough mask limits the area evaluated by the key. Excluding uneven outer regions lets a narrower color range clear the background.
 
-1. Place the green-screen shot above the replacement scene. Select the upper clip and open `Video > Mask > Rectangle`. Keep the subject’s widest gesture inside the rectangle. Keyframe the mask position if the subject crosses it.
-2. Under `Video > Remove BG > Chroma key` (older builds use **Cutout**), use the color picker on mid-green close to the shoulder. Avoid the bright hotspot and the green reflected in hair.
+1. Place the keyed footage above the replacement. Use `Video > Mask > Rectangle` on the upper layer to enclose the full motion range. Animate the mask if needed.
+2. Under `Video > Remove BG > Chroma key` (older builds use **Cutout**), use the color picker on a representative midtone near the subject. Avoid highlights and reflected color on the subject.
 
-![Mask bounds and three possible color samples](./assets/sample.svg)
+![Mask limits and representative versus outlier samples](./assets/sample.svg)
 
-3. Increase **Intensity** (**Strength** in some versions) until the last green patch clears. If a sleeve turns transparent first, resample the darker patch and lower the slider. Adjust **Shadow** a little at a time for the dark rim.
+3. Raise **Intensity** (**Strength** in some builds) until the background clears. If foreground detail disappears first, lower the value and sample the residual background color. Adjust **Shadow** in small steps for a dark rim.
 4. Temporarily put a light solid and then a dark solid underneath. Where **Feather edge** is available, start at zero and soften just the stepped outline. A wide translucent band means too much feather.
 
 ![Detail lost at high strength and halo caused by excess feather](./assets/edges.svg)

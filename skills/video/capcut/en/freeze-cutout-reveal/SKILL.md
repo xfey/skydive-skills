@@ -1,7 +1,7 @@
 ---
 name: capcut-freeze-cutout-reveal
-title: "Bring in a frozen cutout before the cut"
-description: "Animate a cutout of the next shot’s first frame over the outgoing shot and match it to live motion."
+title: "Freeze frames and cutout transitions"
+description: "Animate a first-frame cutout over the previous clip, then match its final transform to the incoming video."
 app: capcut
 app_name: "CapCut Desktop"
 category: video
@@ -17,9 +17,9 @@ sources:
     url: "https://www.bilibili.com/video/BV15G411M7Wy/"
 ---
 
-# Bring in a frozen cutout before the cut
+# Freeze frames and cutout transitions
 
-Let the person from shot B slide over A just before the scene changes. On the cut, the background switches and the person starts moving.
+The first source frame supplies both the still and the opening video frame. The still’s length controls the animation duration without changing the cut.
 
 1. Place B directly after A. Copy B with **Cmd+C** (Windows **Ctrl+C**). Move beyond the edit and paste with **Cmd+V** (Windows **Ctrl+V**). On its first frame click **Freeze** in the timeline toolbar. Keep only the generated still from that copy.
 2. Trim the still to **10 frames**. Place it above the last 10 frames of A, ending exactly where B starts. Use `Video > Remove BG > Auto removal` on the still.
@@ -27,6 +27,6 @@ Let the person from shot B slide over A just before the scene changes. On the cu
 ![A frozen copy of B ends where live B begins](./assets/bridge.svg)
 
 3. On the **last visible frame** of the still, match B’s **Scale** and **Position** in `Video > Basic` and add both keyframes. Keep the crop identical.
-4. Go back to the first frame of the still. Drag it just offscreen below and set Scale to **90%** of its final value. If the person jumps at the cut, step across it with **← / →** and compare the pose and framing.
+4. Return to the first still frame and move the cutout outside the canvas. Try **90%** of its final scale. Step across the cut with **← / →** to compare source frame, crop and transform.
 
-![Key the final pose first, then move the starting pose below the frame](./assets/poses.svg)
+![Match the final transform first, then offset the starting position](./assets/poses.svg)

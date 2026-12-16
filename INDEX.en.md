@@ -86,16 +86,61 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 
 ### [CapCut Desktop / 剪映专业版](./skills/video/capcut/en/INDEX.md)
 
-- **[Land a speed ramp on a drum hit](./skills/video/capcut/en/beat-speed-ramp/SKILL.md)** — Shape a custom speed curve and align its slowest frame with a music marker after retiming.
-- **[Batch-style captions and punch in one keyword](./skills/video/capcut/en/caption-highlights/SKILL.md)** — Correct auto captions by phrase, apply a shared style and animate one word on its own text layer.
-- **[Ease a compound clip into a close-up](./skills/video/capcut/en/compound-clip-zoom/SKILL.md)** — Nest a shot, arrow and label, then shape Scale and Position graphs so the callout lands with the zoom.
-- **[Level dialogue and duck music under speech](./skills/video/capcut/en/dialogue-music-ducking/SKILL.md)** — Isolate speech when needed, normalize dialogue clips and build a four-point music dip around each phrase.
-- **[Hide a scene change behind a passing post](./skills/video/capcut/en/foreground-mask-wipe/SKILL.md)** — Animate a straight mask edge across an overlap and match it to a foreground object frame by frame.
-- **[Bring in a frozen cutout before the cut](./skills/video/capcut/en/freeze-cutout-reveal/SKILL.md)** — Animate a cutout of the next shot’s first frame over the outgoing shot and match it to live motion.
-- **[Key a green screen without losing fine edges](./skills/video/capcut/en/green-screen-key/SKILL.md)** — Combine a rough mask with Chroma key and tune the edge against contrasting backgrounds.
-- **[Cool a blue backdrop and keep skin warm](./skills/video/capcut/en/hsl-curve-grade/SKILL.md)** — Shift blue toward cyan with HSL, then set contrast with a three-point master curve.
-- **[Tuck a moving title behind a person](./skills/video/capcut/en/text-behind-subject/SKILL.md)** — Use a compound clip and a synchronized Auto removal layer to let a person occlude animated type.
-- **[Track a callout through a brief occlusion](./skills/video/capcut/en/tracked-callout/SKILL.md)** — Attach a text label to a moving detail and restart the track after an obstruction to prevent drift.
+- **[Auto reframe and manual 9:16 tracking](./skills/video/capcut/en/auto-reframe-vertical/SKILL.md)** — Convert 16:9 footage to 9:16, correct drift with Position keys and use canvas fill when cropping removes essential content.
+- **[Automatic beat markers and frame-accurate cuts](./skills/video/capcut/en/beat-marker-montage/SKILL.md)** — Detect beats, add manual markers and align clip boundaries or internal frames without changing speed.
+- **[Custom speed curves and beat alignment](./skills/video/capcut/en/beat-speed-ramp/SKILL.md)** — Set speed and duration with custom curve points, then align two retimed frames to fixed audio markers.
+- **[Bilingual caption generation and paired timing](./skills/video/capcut/en/bilingual-captions/SKILL.md)** — Generate bilingual captions, correct translation boundaries and balance the two lines in portrait video.
+- **[Blend modes and overlay opacity](./skills/video/capcut/en/blend-light-overlays/SKILL.md)** — Compare Screen, Multiply and Overlay by neutral background color, then animate opacity across a cut.
+- **[Auto captions, shared styling and keyword animation](./skills/video/capcut/en/caption-highlights/SKILL.md)** — Correct auto captions by phrase, apply a shared style and animate one word on its own text layer.
+- **[Clean plate repair with a masked freeze frame](./skills/video/capcut/en/clean-plate-repair/SKILL.md)** — Patch a locked shot with a feathered still, limit its duration and restore foreground crossings.
+- **[Split-screen cloning with a feathered mask](./skills/video/capcut/en/clone-yourself/SKILL.md)** — Align two locked-camera takes, isolate complementary regions and use a masked freeze to extend one layer.
+- **[RGB parade and primary color wheels](./skills/video/capcut/en/color-wheel-balance/SKILL.md)** — Diagnose a cast by tonal range and adjust Shadows, Midtones or Highlights while monitoring neutral areas.
+- **[Compound clips and eased transform keyframes](./skills/video/capcut/en/compound-clip-zoom/SKILL.md)** — Nest synchronized video and graphics, then match Scale and Position curves on the compound clip.
+- **[Cover framing and still-frame export](./skills/video/capcut/en/cover-still-frame/SKILL.md)** — Choose a sharp frame, protect the central crop and export a PNG without adding a still to the running video.
+- **[Custom cutouts and layered parallax](./skills/video/capcut/en/cutout-parallax/SKILL.md)** — Refine a custom cutout, fill the background hole and move the two depth planes at different speeds.
+- **[Vocal isolation, loudness normalization and music ducking](./skills/video/capcut/en/dialogue-music-ducking/SKILL.md)** — Isolate speech when needed, normalize dialogue clips and build a four-point music dip around each phrase.
+- **[Export bitrate comparison and file size estimation](./skills/video/capcut/en/export-bitrate-test/SKILL.md)** — Mark a short range, compare two H.264 exports at fixed resolution and estimate the size of the full video.
+- **[Horizontal mask transitions with position and feather controls](./skills/video/capcut/en/foreground-mask-wipe/SKILL.md)** — Keyframe the mask boundary across overlapping shots and control reveal direction, tilt and edge softness.
+- **[Picture-in-picture borders and drop shadows](./skills/video/capcut/en/framed-picture-in-picture/SKILL.md)** — Use rectangular masks and opacity to build an inset with independently adjustable border width and shadow offset.
+- **[Freeze frames and cutout transitions](./skills/video/capcut/en/freeze-cutout-reveal/SKILL.md)** — Animate a first-frame cutout over the previous clip, then match its final transform to the incoming video.
+- **[Chroma key sampling, intensity and edge refinement](./skills/video/capcut/en/green-screen-key/SKILL.md)** — Combine a rough mask with Chroma key and tune the edge against contrasting backgrounds.
+- **[HSL color ranges and luma curves](./skills/video/capcut/en/hsl-curve-grade/SKILL.md)** — Adjust hue, saturation and brightness by color range, then shape contrast with a three-point luma curve.
+- **[Camera shake with decaying position keyframes](./skills/video/capcut/en/impact-shake/SKILL.md)** — Alternate position offsets on an oversized clip and return the camera to rest within eight frames.
+- **[Auto lyrics and keyframed karaoke highlighting](./skills/video/capcut/en/karaoke-lyrics/SKILL.md)** — Use Auto lyrics for phrase timing and a masked color copy to follow uneven syllables.
+- **[Sound effects layering and transient alignment](./skills/video/capcut/en/layer-transition-sfx/SKILL.md)** — Align three sound effects by their waveform peaks, stagger their starts and leave space for speech.
+- **[Bar-aligned music loops and crossfades](./skills/video/capcut/en/loop-music-bed/SKILL.md)** — Join matching downbeats, preserve a reverb tail and keep the original musical ending.
+- **[Video noise reduction and motion detail](./skills/video/capcut/en/low-light-denoise/SKILL.md)** — Compare video noise reduction on moving edges and lift dark detail only after choosing a strength.
+- **[Text templates and reusable style presets](./skills/video/capcut/en/lower-third-preset/SKILL.md)** — Save editable text styles as presets and reuse clip pairs when timing or animation must also be preserved.
+- **[LUT conversion and shared adjustment layers](./skills/video/capcut/en/lut-adjustment-layer/SKILL.md)** — Apply a camera-specific conversion LUT only to Log footage, then span mixed cameras with a custom adjustment.
+- **[Main track magnet, linkage and snapping](./skills/video/capcut/en/magnetic-timeline/SKILL.md)** — Combine Main track magnet, linkage, snapping and track locks to control which clips follow a deletion.
+- **[Color match and selective attribute transfer](./skills/video/capcut/en/match-camera-color/SKILL.md)** — Choose a reference frame for Color match, refine mixed lighting and transfer the correction without copying transforms.
+- **[Local mosaic and blur with animated masks](./skills/video/capcut/en/moving-mosaic/SKILL.md)** — Confine Mosaic or Blur to a compound clip and keyframe the mask through changes of speed and size.
+- **[Multi-camera synchronization and angle switching](./skills/video/capcut/en/multicam-interview/SKILL.md)** — Create a multi-camera clip from audio or clip markers and switch video angles over a continuous audio track.
+- **[Smooth slow motion with Optical flow and Frame blending](./skills/video/capcut/en/optical-flow-slow-motion/SKILL.md)** — Calculate the slowest speed that preserves unique frames and compare interpolation modes on moving edges.
+- **[Custom Pen masks, inversion and feathering](./skills/video/capcut/en/pen-mask-window/SKILL.md)** — Trace irregular boundaries, switch the visible side and refine an opening for background replacement.
+- **[Face retouching and smoothing intensity](./skills/video/capcut/en/portrait-retouch/SKILL.md)** — Set smoothing against fine texture and reduce it around interruptions in face detection.
+- **[Proxy editing and 4K preview performance](./skills/video/capcut/en/proxy-4k-playback/SKILL.md)** — Separate source decoding from effects load, reduce preview cost and return to originals for detail work.
+- **[Voice-over recording, noise reduction and fades](./skills/video/capcut/en/record-clean-voiceover/SKILL.md)** — Record against picture, compare Reduce noise and Enhance voice, then hide joins in consistent room tone.
+- **[Missing media and folder-based relinking](./skills/video/capcut/en/relink-moved-media/SKILL.md)** — Reconnect missing media folder by folder and avoid confusing identically named camera files or proxies.
+- **[Audio channel mapping and dual-mono separation](./skills/video/capcut/en/repair-one-sided-audio/SKILL.md)** — Route one recorded channel to both ears or duplicate a stereo recording to mix two microphones independently.
+- **[Project duplication and in-place clip replacement](./skills/video/capcut/en/reusable-project-template/SKILL.md)** — Build a reusable local template by duplicating a project and replacing clips within fixed timeline boundaries.
+- **[Scene detection and range export](./skills/video/capcut/en/scene-detection-selects/SKILL.md)** — Detect baked-in cuts, repair flash-frame splits and export clean ranges without rebuilding the timeline.
+- **[Seamless video loops with an internal crossfade](./skills/video/capcut/en/seamless-video-loop/SKILL.md)** — Swap the two halves of a moving texture and dissolve the mismatched ends inside the loop.
+- **[Selective HSL adjustment with a moving mask](./skills/video/capcut/en/selective-recolor/SKILL.md)** — Combine spatial masking and hue-range selection to isolate a color change from similar areas outside the mask.
+- **[J and L cuts with detached audio](./skills/video/capcut/en/split-edits/SKILL.md)** — Offset picture edits from audio edits using trim handles while keeping the remaining source frames in sync.
+- **[SRT import, timing correction and caption export](./skills/video/capcut/en/srt-round-trip/SKILL.md)** — Diagnose a fixed offset or a changed cut, adjust caption blocks and deliver clean video plus a timed subtitle file.
+- **[Stabilization modes and crop control](./skills/video/capcut/en/stabilize-handheld/SKILL.md)** — Compare Minimum cut, Recommended and Most stable by retained framing, residual shake and edge distortion.
+- **[External audio synchronization and drift correction](./skills/video/capcut/en/sync-external-audio/SKILL.md)** — Align external audio by waveform and correct constant or cumulative timing offsets separately.
+- **[Text behind a subject with Auto removal](./skills/video/capcut/en/text-behind-subject/SKILL.md)** — Composite text between the source and an aligned foreground cutout, then animate the text inside a compound clip.
+- **[Split screens with Rectangle and Mirror masks](./skills/video/capcut/en/three-panel-split/SKILL.md)** — Set fixed panel boundaries and adjust framing independently inside each panel.
+- **[Text to speech generation and timing](./skills/video/capcut/en/timed-text-to-speech/SKILL.md)** — Generate speech phrase by phrase, fix pronunciation in a separate script and retime only the line that overruns.
+- **[Motion tracking, anchor selection and reacquisition](./skills/video/capcut/en/tracked-callout/SKILL.md)** — Set the tracking box, direction and scale behavior for a text layer, then restart tracking after occlusion.
+- **[Transcript-based editing and pause trimming](./skills/video/capcut/en/transcript-rough-cut/SKILL.md)** — Remove repeated phrases, filler words and excess silence through time-linked transcript selections.
+- **[Transparent video export and alpha verification](./skills/video/capcut/en/transparent-overlay-export/SKILL.md)** — Isolate an animated graphic, use an alpha-capable export when offered and test its edges over two backgrounds.
+- **[Video-filled text with a compound Chroma key](./skills/video/capcut/en/video-inside-text/SKILL.md)** — Key a solid title inside a compound clip and animate the footage independently through its letter shapes.
+- **[Voice filters and tempo-synced echo](./skills/video/capcut/en/voice-effect-echo/SKILL.md)** — Apply a voice filter to a separate copy and control echo spacing and attenuation with clip offsets and volume.
+- **[Whip pan transitions with paired X keyframes](./skills/video/capcut/en/whip-pan-transition/SKILL.md)** — Accelerate the outgoing image and brake the incoming one with matched horizontal motion and a short blur.
+- **[Zoom match cuts with Scale and Position](./skills/video/capcut/en/zoom-match-transition/SKILL.md)** — Use a semitransparent reference frame to align two clips and carry zoom direction across the cut.
 
 ### [DaVinci Resolve](./skills/video/davinci-resolve/en/INDEX.md)
 

@@ -1,6 +1,6 @@
 ---
 name: capcut-dialogue-music-ducking
-title: "Level dialogue and duck music under speech"
+title: "Vocal isolation, loudness normalization and music ducking"
 description: "Isolate speech when needed, normalize dialogue clips and build a four-point music dip around each phrase."
 app: capcut
 app_name: "CapCut Desktop"
@@ -19,11 +19,11 @@ sources:
     url: "https://www.bilibili.com/video/BV18P411h7bj/"
 ---
 
-# Level dialogue and duck music under speech
+# Vocal isolation, loudness normalization and music ducking
 
-Treat each sentence as one dip. Music that rises between every two words competes with the next syllable.
+**Normalize loudness** balances dialogue across clips. Four **Volume** keyframes on the music track independently set the drop, hold and recovery.
 
-1. Keep speech and music on separate tracks. For a recording with baked-in music, select the recording and open `Audio > Basic > Isolate voice` (**Vocal isolation** in some builds) and choose **Keep vocal**. Bypass isolation if consonants break up.
+1. Keep dialogue and music on separate tracks. For mixed source audio use `Audio > Basic > Isolate voice` (**Vocal isolation** in some builds). **Keep vocal** retains speech, while **Remove vocal** retains the backing. Compare consonants with isolation bypassed.
 2. Enable **Normalize loudness** on the dialogue clips before balancing the music. Listen across a cut between takes and trim any remaining jump with **Volume**.
 
 ![Process only the dialogue and automate the separate music bed](./assets/tracks.svg)

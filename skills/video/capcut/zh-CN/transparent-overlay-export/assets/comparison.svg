@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 343" font-family="Inter, Arial, PingFang SC, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title desc">
+<title id="title">同一图形换两种底色检查</title>
+<desc id="desc">透明棋盘示意与深浅底回导效果</desc>
+<rect x="0" y="0" width="960" height="343" rx="18" fill="#101b2b" stroke="none" stroke-width="3" opacity="1"/>
+<rect x="32" y="27" width="6" height="30" rx="3" fill="#55e6c3" stroke="none" stroke-width="3" opacity="1"/>
+<text x="54" y="52" fill="#f2f7ff" font-size="29" font-weight="600" text-anchor="start" paint-order="stroke" stroke="#101b2b" stroke-width="0" data-width="690">同一图形换两种底色检查</text>
+<path d="M32 79L928 79" fill="none" stroke="#33465c" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+<defs><pattern id="check" patternUnits="userSpaceOnUse" width="24" height="24"><rect width="24" height="24" fill="#526680"/><path d="M0 0h12v12H0zM12 12h12v12H12z" fill="#6d829b"/></pattern></defs>
+<g transform="translate(39 105) scale(1)">
+<rect x="0" y="0" width="270" height="152" rx="0" fill="#22344b" stroke="none" stroke-width="3" opacity="1"/>
+<rect x="0" y="0" width="270" height="152" rx="0" fill="url(#check)" stroke="none" stroke-width="3" opacity="1"/>
+<circle cx="135" cy="76" r="51" fill="#3453ae" stroke="none" stroke-width="3" opacity="1"/>
+<path d="M119 48L164 76L119 104Z" fill="#55e6c3" stroke="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+</g>
+<text x="174" y="301" fill="#86bfff" font-size="23" font-weight="600" text-anchor="middle" paint-order="stroke" stroke="#101b2b" stroke-width="0" data-width="284">透明区域</text>
+<g transform="translate(345 105) scale(1)">
+<rect x="0" y="0" width="270" height="152" rx="0" fill="#22344b" stroke="none" stroke-width="3" opacity="1"/>
+<rect x="0" y="0" width="270" height="152" rx="0" fill="#f2f7ff" stroke="none" stroke-width="3" opacity="1"/>
+<circle cx="135" cy="76" r="51" fill="#3453ae" stroke="none" stroke-width="3" opacity="1"/>
+<path d="M119 48L164 76L119 104Z" fill="#55e6c3" stroke="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+</g>
+<text x="480" y="301" fill="#ffb376" font-size="23" font-weight="600" text-anchor="middle" paint-order="stroke" stroke="#101b2b" stroke-width="0" data-width="284">浅底检查</text>
+<g transform="translate(651 105) scale(1)">
+<rect x="0" y="0" width="270" height="152" rx="0" fill="#22344b" stroke="none" stroke-width="3" opacity="1"/>
+<rect x="0" y="0" width="270" height="152" rx="0" fill="#09111b" stroke="none" stroke-width="3" opacity="1"/>
+<circle cx="135" cy="76" r="51" fill="#3453ae" stroke="none" stroke-width="3" opacity="1"/>
+<path d="M119 48L164 76L119 104Z" fill="#55e6c3" stroke="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+</g>
+<text x="786" y="301" fill="#55e6c3" font-size="23" font-weight="600" text-anchor="middle" paint-order="stroke" stroke="#101b2b" stroke-width="0" data-width="284">深底检查</text>
+<text x="927" y="51" fill="#55e6c3" font-size="20" font-weight="600" text-anchor="end" paint-order="stroke" stroke="#101b2b" stroke-width="0" data-width="150">效果示意</text>
+</svg>

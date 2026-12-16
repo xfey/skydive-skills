@@ -86,16 +86,61 @@
 
 ### [CapCut Desktop / 剪映专业版](./skills/video/capcut/zh-CN/INDEX.md)
 
-- **[用曲线变速把腾空瞬间卡在重拍上](./skills/video/capcut/zh-CN/beat-speed-ramp/SKILL.md)** — 用自定义曲线控制起跳和落地速度，变速后再把最高点对齐音乐鼓点。
-- **[批量统一字幕样式，单独弹出关键词](./skills/video/capcut/zh-CN/caption-highlights/SKILL.md)** — 校正智能字幕的断句和时间，再用独立文本轨给重读词做回弹动画。
-- **[复合片段整体推近与关键帧缓出](./skills/video/capcut/zh-CN/compound-clip-zoom/SKILL.md)** — 把产品、箭头和标注合成一层，再用相同的缓出曲线控制缩放和位置。
-- **[统一口播响度，用关键帧压低配乐](./skills/video/capcut/zh-CN/dialogue-music-ducking/SKILL.md)** — 先分离人声、统一多段口播响度，再用四个音量关键帧给每句话让出空间。
-- **[用前景立柱做无缝遮挡转场](./skills/video/capcut/zh-CN/foreground-mask-wipe/SKILL.md)** — 用线性蒙版跟随前景边缘，在立柱经过的位置逐帧露出下一镜。
-- **[用下一镜首帧做人物定格入场](./skills/video/capcut/zh-CN/freeze-cutout-reveal/SKILL.md)** — 把下一镜首帧抠成人物定格，提前滑入上一镜，在切点接回真人动作。
-- **[绿幕色度抠图与发丝修边](./skills/video/capcut/zh-CN/green-screen-key/SKILL.md)** — 先用矩形蒙版排除灯架和暗角，再取色抠掉绿幕，用深浅底色检查边缘。
-- **[用 HSL 和曲线调出青蓝背景与暖肤色](./skills/video/capcut/zh-CN/hsl-curve-grade/SKILL.md)** — 把蓝色往青色偏移，单独提亮橙色，再用三点曲线拉开明暗。
-- **[让横移大字从人物身后穿过](./skills/video/capcut/zh-CN/text-behind-subject/SKILL.md)** — 用复合片段收纳文字和底片，在上轨用智能抠像遮住经过人物的字。
-- **[让文字跟踪骑手，遮挡后重新锁定](./skills/video/capcut/zh-CN/tracked-callout/SKILL.md)** — 用运动跟踪把文字标注绑到头盔贴纸上，分两段跟踪避免遮挡后跑偏。
+- **[智能裁剪与横屏转竖屏关键帧跟随](./skills/video/capcut/zh-CN/auto-reframe-vertical/SKILL.md)** — 将 16:9 转成 9:16，用位置关键帧修正跟随漂移，裁切损失过多时改用背景填充。
+- **[自动踩点与剪辑点吸附](./skills/video/capcut/zh-CN/beat-marker-montage/SKILL.md)** — 自动检测节拍，手动补标记，保持原速对齐片段边缘和内部目标帧。
+- **[曲线变速与节拍对齐](./skills/video/capcut/zh-CN/beat-speed-ramp/SKILL.md)** — 用自定义控制点调节速度和区间时长，变速后将两个目标帧分别对齐音频标记。
+- **[双语字幕识别、翻译与同步断句](./skills/video/capcut/zh-CN/bilingual-captions/SKILL.md)** — 生成双语字幕，校正译文断句，在竖屏中设置原文和译文的位置与行距。
+- **[混合模式与不透明度](./skills/video/capcut/zh-CN/blend-light-overlays/SKILL.md)** — 按底色选择滤色、正片叠底或叠加，给不透明度打关键帧控制混合强度。
+- **[智能字幕批量样式与关键词动画](./skills/video/capcut/zh-CN/caption-highlights/SKILL.md)** — 校正智能字幕的断句和时间，再用独立文本轨给重读词做回弹动画。
+- **[定格补画与局部蒙版修复](./skills/video/capcut/zh-CN/clean-plate-repair/SKILL.md)** — 从固定镜头取干净帧，用羽化蒙版局部修补，前景遮挡处分段处理。
+- **[线性蒙版分身与接缝羽化](./skills/video/capcut/zh-CN/clone-yourself/SKILL.md)** — 对齐固定机位素材，用线性蒙版保留互补区域，必要时用同一蒙版的定格延长一层。
+- **[RGB 分量示波器与一级色轮](./skills/video/capcut/zh-CN/color-wheel-balance/SKILL.md)** — 按明暗区域判断偏色，监看中性色的通道高度，分别调节暗部、中灰和亮部。
+- **[复合片段的整体变换与关键帧缓出](./skills/video/capcut/zh-CN/compound-clip-zoom/SKILL.md)** — 将同步的画面与图文嵌套，在复合片段外层统一缩放和位置曲线。
+- **[封面构图与静帧画面导出](./skills/video/capcut/zh-CN/cover-still-frame/SKILL.md)** — 选清晰帧，避开封面裁切区，单独导出 PNG，保持正片时长不变。
+- **[自定义抠像与分层视差](./skills/video/capcut/zh-CN/cutout-parallax/SKILL.md)** — 用自定义抠像细修前景，补齐背景空洞，再让远近两层以不同速度移动。
+- **[人声分离、响度统一与配乐压低](./skills/video/capcut/zh-CN/dialogue-music-ducking/SKILL.md)** — 先分离人声、统一多段口播响度，再用四个音量关键帧给每句话让出空间。
+- **[导出码率对比与文件大小估算](./skills/video/capcut/zh-CN/export-bitrate-test/SKILL.md)** — 固定分辨率和帧率，按出入点试导两档 H.264 码率，估算整片体积。
+- **[线性蒙版转场与边缘跟随](./skills/video/capcut/zh-CN/foreground-mask-wipe/SKILL.md)** — 在镜头重叠区给蒙版边界打关键帧，用反转、旋转和羽化控制揭示方向及边缘过渡。
+- **[画中画边框与投影](./skills/video/capcut/zh-CN/framed-picture-in-picture/SKILL.md)** — 用矩形蒙版和不透明度分别控制画中画边框宽度、投影偏移和虚实。
+- **[定格抠像与切点对位](./skills/video/capcut/zh-CN/freeze-cutout-reveal/SKILL.md)** — 用首帧定格抠像提前入场，让动画末帧的变换参数与下一段视频对齐。
+- **[色度抠图的取色、强度与边缘控制](./skills/video/capcut/zh-CN/green-screen-key/SKILL.md)** — 用矩形蒙版限定取色区域，调节抠像强度、阴影与羽化，用深浅底色检查边缘。
+- **[HSL 分色调节与亮度曲线](./skills/video/capcut/zh-CN/hsl-curve-grade/SKILL.md)** — 按颜色范围分别调节色相、饱和度、亮度，再用三点亮度曲线控制反差。
+- **[位置关键帧震屏与振幅衰减](./skills/video/capcut/zh-CN/impact-shake/SKILL.md)** — 预留裁切余量，用交替减小的位置偏移在八帧内收住震动。
+- **[歌词识别与逐字扫色关键帧](./skills/video/capcut/zh-CN/karaoke-lyrics/SKILL.md)** — 歌词识别确定整句时间，叠加彩色副本，用蒙版关键帧跟随每个字的长短。
+- **[多轨音效叠加与瞬态对齐](./skills/video/capcut/zh-CN/layer-transition-sfx/SKILL.md)** — 按波形峰值对齐三层音效，错开起点，让转场有力度又不压台词。
+- **[整小节配乐循环与交叉淡化](./skills/video/capcut/zh-CN/loop-music-bed/SKILL.md)** — 对齐相似乐句的强拍，保留混响尾音和原曲收尾。
+- **[视频降噪强度与运动细节](./skills/video/capcut/zh-CN/low-light-denoise/SKILL.md)** — 用移动边缘比较视频降噪强度，再提亮暗部，避免夜景出现拖影。
+- **[文字模板与自定义样式预设](./skills/video/capcut/zh-CN/lower-third-preset/SKILL.md)** — 将可编辑的文字样式存为预设，需要保留时长和入出场动画时复制对应文本片段。
+- **[LUT 色彩还原与跨片段调节层](./skills/video/capcut/zh-CN/lut-adjustment-layer/SKILL.md)** — 只给灰片加对应机型的还原 LUT，再用自定义调节覆盖不同机位。
+- **[主轨磁吸、联动与自动吸附](./skills/video/capcut/zh-CN/magnetic-timeline/SKILL.md)** — 配合主轨磁吸、联动、自动吸附和锁轨，控制删片段时哪些素材前移。
+- **[色彩匹配与调节属性粘贴](./skills/video/capcut/zh-CN/match-camera-color/SKILL.md)** — 用参考帧做色彩匹配，微调混合光源下的偏色，再复制调节而保留各镜头构图。
+- **[局部马赛克、模糊与蒙版跟随](./skills/video/capcut/zh-CN/moving-mosaic/SKILL.md)** — 将马赛克或模糊限制在复合片段内，按目标位移和大小调整蒙版关键帧。
+- **[多机位同步与机位切换](./skills/video/capcut/zh-CN/multicam-interview/SKILL.md)** — 用音频或片段标记创建多机位片段，切换画面时保持独立音轨连续。
+- **[智能补帧的光流法与帧混合](./skills/video/capcut/zh-CN/optical-flow-slow-motion/SKILL.md)** — 按源帧率计算无需补帧的慢放下限，用运动边缘比较两种补帧模式。
+- **[钢笔蒙版的闭合路径、反转与羽化](./skills/video/capcut/zh-CN/pen-mask-window/SKILL.md)** — 沿不规则轮廓绘制闭合路径，反转保留区域，用羽化修整换背景的边缘。
+- **[人像美颜与分段磨皮](./skills/video/capcut/zh-CN/portrait-retouch/SKILL.md)** — 根据细节保留程度控制磨皮强度，在人脸识别不稳定处分段调整。
+- **[4K 代理剪辑与预览性能](./skills/video/capcut/zh-CN/proxy-4k-playback/SKILL.md)** — 区分解码卡顿和特效负担，降低预览开销，检查细节时切回原片。
+- **[旁白录音、降噪与接缝淡化](./skills/video/capcut/zh-CN/record-clean-voiceover/SKILL.md)** — 对画面分句录音，分别试听降噪和人声美化，用环境底声衔接录音。
+- **[媒体丢失与分目录重新链接](./skills/video/capcut/zh-CN/relink-moved-media/SKILL.md)** — 按文件夹重新链接媒体，区分同名机位文件、代理和原片。
+- **[音频声道映射与双单声道分轨](./skills/video/capcut/zh-CN/repair-one-sided-audio/SKILL.md)** — 把有效声道送到双耳，或复制双麦录音，分别控制左右两支麦克风。
+- **[草稿复制与占位片段替换](./skills/video/capcut/zh-CN/reusable-project-template/SKILL.md)** — 通过复制母版草稿、原位替换素材复用本地模板，保持时间线各段边界不变。
+- **[智能分割与片段范围导出](./skills/video/capcut/zh-CN/scene-detection-selects/SKILL.md)** — 自动识别成片切点，修正闪光误切，再用出入点单独导出所需镜头。
+- **[视频无缝循环与内部叠化](./skills/video/capcut/zh-CN/seamless-video-loop/SKILL.md)** — 交换动态纹理的前后两半，在循环内部叠化首尾差异。
+- **[蒙版跟随与 HSL 局部换色](./skills/video/capcut/zh-CN/selective-recolor/SKILL.md)** — 用蒙版限定空间范围，再用 HSL 选取色相范围，保留区域外的同色部分。
+- **[分离音频与 J 型、L 型剪辑](./skills/video/capcut/zh-CN/split-edits/SKILL.md)** — 分离并锁定音频，用修剪手柄错开画面与声音切点，保留片段内部同步。
+- **[SRT 本地字幕导入、校时与导出](./skills/video/capcut/zh-CN/srt-round-trip/SKILL.md)** — 区分整体偏移和剪辑改动，移动字幕片段，分别导出无字视频和带时间码的字幕文件。
+- **[防抖模式与裁切范围](./skills/video/capcut/zh-CN/stabilize-handheld/SKILL.md)** — 按保留画幅、残余抖动和边缘形变比较最小裁剪、推荐与最稳定三档防抖。
+- **[视音频对齐与外录漂移校正](./skills/video/capcut/zh-CN/sync-external-audio/SKILL.md)** — 按波形同步外录，区分并修正固定偏移与累积漂移。
+- **[智能抠像与文字前后遮挡](./skills/video/capcut/zh-CN/text-behind-subject/SKILL.md)** — 将文字置于原片和同步前景抠像之间，在复合片段内独立控制文字动画。
+- **[矩形蒙版与镜面蒙版分屏](./skills/video/capcut/zh-CN/three-panel-split/SKILL.md)** — 固定分屏边界，在各分区内独立调节画面构图。
+- **[文本朗读与分句时长控制](./skills/video/capcut/zh-CN/timed-text-to-speech/SKILL.md)** — 分句生成配音，分开处理发音稿和显示稿，只修正超时的一句。
+- **[运动跟踪的锚点选择与遮挡重锁](./skills/video/capcut/zh-CN/tracked-callout/SKILL.md)** — 为文本图层设置跟踪框、方向和缩放方式，在遮挡后重新框选目标并跟踪。
+- **[智能剪口播与停顿修剪](./skills/video/capcut/zh-CN/transcript-rough-cut/SKILL.md)** — 用文字定位音画区间，删重复句、语气词并缩短过长停顿。
+- **[透明视频导出与通道检查](./skills/video/capcut/zh-CN/transparent-overlay-export/SKILL.md)** — 单独保留动态图形，选择支持透明通道的导出选项，在深浅两种底色上回导检查。
+- **[复合片段色度抠图与镂空文字](./skills/video/capcut/zh-CN/video-inside-text/SKILL.md)** — 在复合片段内用纯色文字做色度抠图，让下层画面在字形里独立移动。
+- **[变声音色与节拍延迟回声](./skills/video/capcut/zh-CN/voice-effect-echo/SKILL.md)** — 在副本上应用变声，用片段偏移控制回声间隔，用音量控制逐次衰减。
+- **[甩镜转场的水平位移与方向控制](./skills/video/capcut/zh-CN/whip-pan-transition/SKILL.md)** — 用同向横移衔接前镜加速和后镜减速，只在切口附近加模糊。
+- **[缩放匹配转场与位置对齐](./skills/video/capcut/zh-CN/zoom-match-transition/SKILL.md)** — 用半透明参考帧对齐两段素材，通过缩放和位置关键帧延续推拉方向。
 
 ### [DaVinci Resolve](./skills/video/davinci-resolve/zh-CN/INDEX.md)
 

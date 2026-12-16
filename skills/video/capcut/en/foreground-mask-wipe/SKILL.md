@@ -1,7 +1,7 @@
 ---
 name: capcut-foreground-mask-wipe
-title: "Hide a scene change behind a passing post"
-description: "Animate a straight mask edge across an overlap and match it to a foreground object frame by frame."
+title: "Horizontal mask transitions with position and feather controls"
+description: "Keyframe the mask boundary across overlapping shots and control reveal direction, tilt and edge softness."
 app: capcut
 app_name: "CapCut Desktop"
 category: video
@@ -17,16 +17,16 @@ sources:
     url: "https://www.bilibili.com/video/BV1bUkoYREWn/"
 ---
 
-# Hide a scene change behind a passing post
+# Horizontal mask transitions with position and feather controls
 
-Use a shot where a post crosses **left to right**. Reveal the incoming shot in the space the post has already passed.
+A straight mask reveals the upper shot on one side of its boundary. Animate the mask position to follow a foreground edge while keeping the underlying framing fixed.
 
-1. Keep outgoing shot A on the main track. Start B above it as the post enters and overlap the shots for the full crossing, for example **12 frames**.
-2. On B choose `Video > Mask > Horizontal` (the straight split mask). Rotate the line **90°** to stand upright. Use **Invert** if needed so B shows on the **left**. Drag the line just off the left edge.
+1. Place the outgoing clip A on the main track and the incoming clip B above it. Overlap them for the duration of the edge movement, for example **12 frames**.
+2. On B open `Video > Mask > Horizontal`. For a left-to-right reveal rotate the boundary **90°**. Use **Invert** so the left side shows B. Pull the mask just outside the starting edge.
 
-![The two shots overlap for the duration of the crossing](./assets/overlap.svg)
+![Clip overlap determines the available transition interval](./assets/overlap.svg)
 
-3. Add a keyframe beside **Position** in the Mask panel here. At frame **6** put the line just inside the post’s trailing edge. At frame **12** move it past the right edge. Drag the mask handle to keep the incoming scene stationary.
-4. If the post accelerates, add correction points halfway between the existing keys. Keyframe **Rotate** to follow a tilt and keep the **Feather** band narrower than the post to prevent a double image.
+3. Keyframe `Mask > Position` at the start. At frame **6** drag the boundary to the trailing edge of the foreground. At frame **12** move it clear of the opposite side. Use the mask handle to avoid moving the entire clip.
+4. Add intermediate keys where the edge changes speed. Animate **Rotate** when its angle changes. Keep the **Feather** band inside the occluding area to prevent double images.
 
-![The left side reveals B as the mask follows the post](./assets/wipe.svg)
+![Mask position reveals B behind the moving foreground edge](./assets/wipe.svg)
