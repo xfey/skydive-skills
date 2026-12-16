@@ -1,0 +1,142 @@
+{
+  "id": "league-of-legends",
+  "name": "League of Legends",
+  "shortName": "LoL",
+  "category": "games",
+  "aliases": [
+    "League of Legends",
+    "LoL",
+    "英雄联盟",
+    "LOL",
+    "召唤师峡谷",
+    "Summoner's Rift"
+  ],
+  "description": {
+    "en": "Navigate draft, controls, combat and map objectives in League of Legends on Summoner’s Rift.",
+    "zh-CN": "查阅《英雄联盟》召唤师峡谷的选人、按键、界面、对线、团战和地图资源机制。"
+  },
+  "website": "https://www.leagueoflegends.com/",
+  "os": [
+    "macos",
+    "windows"
+  ],
+  "brandColor": "#C89B3C",
+  "sections": [
+    {
+      "id": "lobby",
+      "title": {
+        "en": "Lobby",
+        "zh-CN": "大厅"
+      },
+      "skills": [
+        "queue",
+        "roles",
+        "draft",
+        "swaps",
+        "runes",
+        "practice",
+        "control-layout"
+      ]
+    },
+    {
+      "id": "controls",
+      "title": {
+        "en": "Controls",
+        "zh-CN": "操作"
+      },
+      "skills": [
+        "casting",
+        "movement",
+        "attack-move",
+        "champion-targeting",
+        "camera",
+        "ability-keys",
+        "active-items",
+        "summoner-spells"
+      ]
+    },
+    {
+      "id": "hud",
+      "title": {
+        "en": "HUD & Pings",
+        "zh-CN": "界面信号"
+      },
+      "skills": [
+        "interface",
+        "champion-hud",
+        "stats",
+        "minimap",
+        "scoreboard",
+        "smart-pings",
+        "ward-pings",
+        "chat"
+      ]
+    },
+    {
+      "id": "shop",
+      "title": {
+        "en": "Shop & Gold",
+        "zh-CN": "商店经济"
+      },
+      "skills": [
+        "shop",
+        "recipe",
+        "undo",
+        "starters",
+        "farm",
+        "bounties"
+      ]
+    },
+    {
+      "id": "lanes",
+      "title": {
+        "en": "Lanes",
+        "zh-CN": "兵线防御"
+      },
+      "skills": [
+        "wave-clock",
+        "push",
+        "freeze",
+        "turret-aggro",
+        "tower-farm",
+        "plates",
+        "recall",
+        "nexus"
+      ]
+    },
+    {
+      "id": "map",
+      "title": {
+        "en": "Rift",
+        "zh-CN": "峡谷资源"
+      },
+      "skills": [
+        "brush",
+        "wards",
+        "sweep",
+        "camps",
+        "smite",
+        "river",
+        "dragons",
+        "baron-pit"
+      ]
+    },
+    {
+      "id": "combat",
+      "title": {
+        "en": "Combat",
+        "zh-CN": "团战结算"
+      },
+      "skills": [
+        "damage",
+        "shields",
+        "crowd-control",
+        "cleanse",
+        "teamfights",
+        "death",
+        "surrender",
+        "replays"
+      ]
+    }
+  ]
+}

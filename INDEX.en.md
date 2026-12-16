@@ -3060,6 +3060,62 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 
 ## Games (`games`)
 
+### [League of Legends](./skills/games/league-of-legends/en/INDEX.md)
+
+- **[Ability ranks, tooltips and self-cast](./skills/games/league-of-legends/en/ability-keys/SKILL.md)** — Spend a skill point without casting and apply eligible spells to yourself.
+- **[Inventory keys, trinket and role slot](./skills/games/league-of-legends/en/active-items/SKILL.md)** — Read the six inventory bindings and separate item charges from trinket cooldown.
+- **[Attack Move, cursor priority and kiting](./skills/games/league-of-legends/en/attack-move/SKILL.md)** — Compare two-step A-click with direct Attack Move Click and time movement after a shot.
+- **[Voidgrubs, Rift Herald and Baron Nashor](./skills/games/league-of-legends/en/baron-pit/SKILL.md)** — Identify the upper pit’s occupant and convert each reward into structure pressure.
+- **[Assist credit, executions and shutdowns](./skills/games/league-of-legends/en/bounties/SKILL.md)** — Read the contribution window and distinguish the killer’s bounty from assist income.
+- **[Fog of war, brush and stealth](./skills/games/league-of-legends/en/brush/SKILL.md)** — Tell ordinary loss of sight apart from camouflage and invisibility.
+- **[Camera lock, ally views and minimap panning](./skills/games/league-of-legends/en/camera/SKILL.md)** — Inspect another lane and snap back without sending a movement command.
+- **[Camp patience and buff handoffs](./skills/games/league-of-legends/en/camps/SKILL.md)** — Read camp boundaries, identify buffs and collect a shared wisp.
+- **[Normal Cast, Quick Cast and indicators](./skills/games/league-of-legends/en/casting/SKILL.md)** — Choose whether a targeted ability fires on click, key press or release.
+- **[Health, resources, XP and ability states](./skills/games/league-of-legends/en/champion-hud/SKILL.md)** — Read the bottom HUD from the champion portrait through the active spell slots.
+- **[Target Champions Only and direct clicks](./skills/games/league-of-legends/en/champion-targeting/SKILL.md)** — Filter direct targeting inside a wave or beside a turret and restore normal selection.
+- **[Chat channels, message history and mute commands](./skills/games/league-of-legends/en/chat/SKILL.md)** — Select Party, Team or All and read previous calls without sending a message.
+- **[Cleanse and Quicksilver Sash](./skills/games/league-of-legends/en/cleanse/SKILL.md)** — Choose the correct removal key for ordinary disables, suppression and airborne effects.
+- **[Click-to-move and WASD bindings](./skills/games/league-of-legends/en/control-layout/SKILL.md)** — Identify the active movement scheme before interpreting attack and spell keys.
+- **[Control types and tenacity](./skills/games/league-of-legends/en/crowd-control/SKILL.md)** — Identify which commands remain usable under a root, silence, stun or displacement.
+- **[Damage types, resistances and penetration](./skills/games/league-of-legends/en/damage/SKILL.md)** — Read physical, magic and true damage against the target’s effective defenses.
+- **[Death Recap and respawn timers](./skills/games/league-of-legends/en/death/SKILL.md)** — Expand the damage breakdown and compare return times before a contested objective.
+- **[Champion grid, intent, bans and lock-in](./skills/games/league-of-legends/en/draft/SKILL.md)** — Use the active phase banner and timer to interpret a portrait click in draft.
+- **[Elemental drakes, Dragon Soul and Elder](./skills/games/league-of-legends/en/dragons/SKILL.md)** — Count each team’s drakes and recognize the shift from permanent bonuses to Elder.
+- **[Last hits, shared XP and passive gold](./skills/games/league-of-legends/en/farm/SKILL.md)** — Separate minion kill income from proximity experience and the automatic gold tick.
+- **[Freezing a lane and reading the bounce](./skills/games/league-of-legends/en/freeze/SKILL.md)** — Hold an enemy minion surplus outside turret range or release it to reset the lane.
+- **[HUD scale, costs and chat timestamps](./skills/games/league-of-legends/en/interface/SKILL.md)** — Tune the minimap independently and surface costs, range and event time.
+- **[Minimap portraits, camp icons and timers](./skills/games/league-of-legends/en/minimap/SKILL.md)** — Separate visible enemies and live pings from camp information inferred through fog.
+- **[Move, stop, hold and idle attacks](./skills/games/league-of-legends/en/movement/SKILL.md)** — Separate a ground order from an attack and suppress unwanted last hits.
+- **[Inhibitors, super minions and Nexus access](./skills/games/league-of-legends/en/nexus/SKILL.md)** — Read the structure chain and the conditions that reopen or protect the Nexus.
+- **[Turret plates, local gold and Bulwark](./skills/games/league-of-legends/en/plates/SKILL.md)** — Read segmented turret health and the current rules for plate gold after 14 minutes.
+- **[Practice Tool controls and target dummies](./skills/games/league-of-legends/en/practice/SKILL.md)** — Adjust levels, cooldowns, waves and dummy defenses from the sandbox panel.
+- **[Slow push, fast push and a full crash](./skills/games/league-of-legends/en/push/SKILL.md)** — Change the allied minion surplus to stack a wave or clear it into the enemy turret.
+- **[Position preferences and autofill](./skills/games/league-of-legends/en/queue/SKILL.md)** — Choose a draft queue and distinguish the requested positions from the one assigned.
+- **[Recall channel, interruption and wave timing](./skills/games/league-of-legends/en/recall/SKILL.md)** — Read the channel bar and judge whether the wave can cover an eight-second recall.
+- **[Recipe trees and remaining purchase cost](./skills/games/league-of-legends/en/recipe/SKILL.md)** — Follow component branches and calculate how much gold the finished item still requires.
+- **[Post-game stats, replays and highlights](./skills/games/league-of-legends/en/replays/SKILL.md)** — Move from the results lobby to a replay, isolate a fight and save a clip.
+- **[River shrine and jungle plant directions](./skills/games/league-of-legends/en/river/SKILL.md)** — Use positioning to choose a knockback or reveal cone and recognize river vision.
+- **[Starting lanes and the five roles](./skills/games/league-of-legends/en/roles/SKILL.md)** — Read the assigned lane and its quest before splitting farm or rotating to river.
+- **[Rune recommendations and manual pages](./skills/games/league-of-legends/en/runes/SKILL.md)** — Set the keystone, secondary path, shards and D/F spells before the draft closes.
+- **[Scoreboard rows, objective pings and mutes](./skills/games/league-of-legends/en/scoreboard/SKILL.md)** — Compare both teams and broadcast a timer without confusing it with a private ping.
+- **[Shield types, healing and Grievous Wounds](./skills/games/league-of-legends/en/shields/SKILL.md)** — Read temporary absorption separately from recovered health in a fight.
+- **[Shop tabs, class filters and search](./skills/games/league-of-legends/en/shop/SKILL.md)** — Find an item hidden by recommendations or by a combination of filters.
+- **[Eight directions of the Smart Ping wheel](./skills/games/league-of-legends/en/smart-pings/SKILL.md)** — Drag from the intended map location to announce movement, danger or a team action.
+- **[Smite upgrades and objective last hits](./skills/games/league-of-legends/en/smite/SKILL.md)** — Match the spell’s current monster damage to the remaining health of the selected objective.
+- **[Starting items and role-bound purchases](./skills/games/league-of-legends/en/starters/SKILL.md)** — Distinguish lane starters, support charges, jungle companions and consumable storage.
+- **[Advanced stats, runes and unit inspection](./skills/games/league-of-legends/en/stats/SKILL.md)** — Use C and the target frame to distinguish your own statistics from a selected unit’s.
+- **[D/F assignments and Flash across terrain](./skills/games/league-of-legends/en/summoner-spells/SKILL.md)** — Check which slot holds Flash and aim a short blink across a wall.
+- **[Surrender votes and remake eligibility](./skills/games/league-of-legends/en/surrender/SKILL.md)** — Read the vote panel and distinguish ending in defeat from an eligible remake.
+- **[Pick order, role and champion swaps](./skills/games/league-of-legends/en/swaps/SKILL.md)** — Choose which part of a teammate’s selection to exchange and check what stays with you.
+- **[Oracle Lens, Farsight and vision score](./skills/games/league-of-legends/en/sweep/SKILL.md)** — Trade ward placement for a mobile sweep or a long-range check and interpret the score.
+- **[Teamfight spacing, engage and peel](./skills/games/league-of-legends/en/teamfights/SKILL.md)** — Use range circles, ally frames and incoming movement to choose between engage and peel.
+- **[Last-hitting under a friendly turret](./skills/games/league-of-legends/en/tower-farm/SKILL.md)** — Time melee and caster last hits around turret impacts and allied projectiles.
+- **[Turret target priority and aggro transfer](./skills/games/league-of-legends/en/turret-aggro/SKILL.md)** — Distinguish normal target acquisition from the champion-defense override.
+- **[Undo history and resale value](./skills/games/league-of-legends/en/undo/SKILL.md)** — Recover a mistaken purchase at full value while the shop history remains valid.
+- **[Enemy Vision, ward timers and vision requests](./skills/games/league-of-legends/en/ward-pings/SKILL.md)** — Report a newly placed ward and distinguish its timer from a request to ward.
+- **[Stealth Wards, Control Wards and limits](./skills/games/league-of-legends/en/wards/SKILL.md)** — Manage active ward limits separately from charges carried in inventory.
+- **[Wave clock and cannon identification](./skills/games/league-of-legends/en/wave-clock/SKILL.md)** — Predict reinforcements from the spawn clock and identify wave composition.
+
 ### [Slay the Spire](./skills/games/slay-the-spire/en/INDEX.md)
 
 - **[Act 1 elite triggers and boss thresholds](./skills/games/slay-the-spire/en/act-one/SKILL.md)** — Read Enrage, sleep, Dazed lanes, Split, Divider and Mode Shift.

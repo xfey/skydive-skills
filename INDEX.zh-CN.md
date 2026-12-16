@@ -3060,6 +3060,62 @@
 
 ## 游戏 (`games`)
 
+### [League of Legends](./skills/games/league-of-legends/zh-CN/INDEX.md)
+
+- **[技能加点、说明与自我施法](./skills/games/league-of-legends/zh-CN/ability-keys/SKILL.md)** — 用组合键加点，区分学习技能和对自己施法。
+- **[装备主动键、饰品与位置任务栏](./skills/games/league-of-legends/zh-CN/active-items/SKILL.md)** — 按六格装备栏的实际键位使用主动效果，分清物品层数和饰品冷却。
+- **[攻击型移动、光标优先与走砍](./skills/games/league-of-legends/zh-CN/attack-move/SKILL.md)** — 区分 A 加左键与快捷攻击型移动，抓住普攻出手后的移动间隙。
+- **[虚空巢虫、峡谷先锋与纳什男爵](./skills/games/league-of-legends/zh-CN/baron-pit/SKILL.md)** — 识别上河道龙坑各阶段的史诗野怪，用对应奖励推进拆塔。
+- **[助攻判定、防御塔处决与终结赏金](./skills/games/league-of-legends/zh-CN/bounties/SKILL.md)** — 掌握参团判定时限，分辨击杀赏金与助攻收益。
+- **[战争迷雾、草丛与隐身](./skills/games/league-of-legends/zh-CN/brush/SKILL.md)** — 区分普通视野丢失、伪装与隐形，判断草内能看到什么。
+- **[镜头锁定、队友视角与小地图拖动](./skills/games/league-of-legends/zh-CN/camera/SKILL.md)** — 查看其他分路并快速回到自己身上，避免误发移动指令。
+- **[营地耐心值与红蓝增益转移](./skills/games/league-of-legends/zh-CN/camps/SKILL.md)** — 识别野怪拉脱边界、红蓝增益和可分享的增益光球。
+- **[常规施法、快捷施法与范围指示器](./skills/games/league-of-legends/zh-CN/casting/SKILL.md)** — 设置指向性技能在点击、按下或松开按键时施放。
+- **[生命值、资源条、经验环与技能状态](./skills/games/league-of-legends/zh-CN/champion-hud/SKILL.md)** — 从底部英雄头像读到技能栏，判断升级进度和可施放状态。
+- **[仅针对目标英雄与直接点选](./skills/games/league-of-legends/zh-CN/champion-targeting/SKILL.md)** — 在兵堆或塔后直接点选英雄，并恢复对小兵和防御塔的选择。
+- **[聊天频道、消息记录与静音指令](./skills/games/league-of-legends/zh-CN/chat/SKILL.md)** — 切换小队、队伍和所有人频道，回看消息或设置静音。
+- **[净化与水银饰带解控](./skills/games/league-of-legends/zh-CN/cleanse/SKILL.md)** — 根据常规控制、压制和击飞判断哪个解控键有效。
+- **[鼠标移动与 WASD 键位](./skills/games/league-of-legends/zh-CN/control-layout/SKILL.md)** — 根据当前移动方式识别普攻、英雄技能和召唤师技能键位。
+- **[控制类型与韧性](./skills/games/league-of-legends/zh-CN/crowd-control/SKILL.md)** — 区分禁锢、沉默、晕眩和击飞期间仍可执行的指令。
+- **[伤害类型、双抗与穿透顺序](./skills/games/league-of-legends/zh-CN/damage/SKILL.md)** — 根据物理、魔法和真实伤害类型，判断目标实际生效的防御属性。
+- **[死亡回放与复活倒计时](./skills/games/league-of-legends/zh-CN/death/SKILL.md)** — 展开伤害明细，对照双方复活时间判断资源争夺人数。
+- **[英雄列表、预选、禁用与锁定](./skills/games/league-of-legends/zh-CN/draft/SKILL.md)** — 根据征召阶段和倒计时判断点击英雄头像的作用。
+- **[元素亚龙、龙魂与远古巨龙](./skills/games/league-of-legends/zh-CN/dragons/SKILL.md)** — 分队统计元素亚龙，判断何时转入远古巨龙争夺。
+- **[补刀、共享经验与自然金币](./skills/games/league-of-legends/zh-CN/farm/SKILL.md)** — 分清击杀小兵的金币、附近经验以及系统自然发钱。
+- **[塔前控线与回推线](./skills/games/league-of-legends/zh-CN/freeze/SKILL.md)** — 在己方塔外保留敌方小兵优势，或解除控线让兵线重置。
+- **[界面缩放、技能消耗与聊天时间戳](./skills/games/league-of-legends/zh-CN/interface/SKILL.md)** — 单独调整小地图大小，显示技能消耗、攻击距离和消息时间。
+- **[小地图头像、营地图标与计时](./skills/games/league-of-legends/zh-CN/minimap/SKILL.md)** — 分辨可见敌人、临时信号和战争迷雾中的营地记录。
+- **[移动、停止、原地待命与自动攻击](./skills/games/league-of-legends/zh-CN/movement/SKILL.md)** — 区分点地移动和点人攻击，防止自动普攻打乱补刀。
+- **[召唤水晶、超级兵与推掉基地](./skills/games/league-of-legends/zh-CN/nexus/SKILL.md)** — 沿一路判断可攻击的建筑，以及水晶枢纽何时解除或恢复保护。
+- **[防御塔镀层、局部金币与临时双抗](./skills/games/league-of-legends/zh-CN/plates/SKILL.md)** — 读懂塔血分段和当前 14 分钟后的镀层收益规则。
+- **[训练模式指令与假人](./skills/games/league-of-legends/zh-CN/practice/SKILL.md)** — 用训练面板调等级、冷却、出兵和假人双抗。
+- **[慢推、快推与兵线进塔](./skills/games/league-of-legends/zh-CN/push/SKILL.md)** — 调整己方小兵数量优势，积攒兵线或快速送进敌塔。
+- **[首选位置、次选位置与自动补位](./skills/games/league-of-legends/zh-CN/queue/SKILL.md)** — 选择征召队列，分清预选位置和系统实际分配的位置。
+- **[回城引导、打断与兵线时机](./skills/games/league-of-legends/zh-CN/recall/SKILL.md)** — 看引导条和兵线位置，判断是否有八秒安全回城时间。
+- **[合成路线与剩余购买价格](./skills/games/league-of-legends/zh-CN/recipe/SKILL.md)** — 沿合成树核对已购组件，计算合成大件还需支付的金币。
+- **[赛后数据、回放与精彩集锦](./skills/games/league-of-legends/zh-CN/replays/SKILL.md)** — 从赛后结算进入回放，定位团战并录制片段。
+- **[河道迅捷蟹祭坛与野区植物方向](./skills/games/league-of-legends/zh-CN/river/SKILL.md)** — 通过站位控制弹射和探照方向，识别河道视野区域。
+- **[五个位置的开局分路与职责](./skills/games/league-of-legends/zh-CN/roles/SKILL.md)** — 按分路和位置任务分配兵线、野怪与河道支援。
+- **[符文推荐与手动编辑](./skills/games/league-of-legends/zh-CN/runes/SKILL.md)** — 在选人结束前配置基石符文、副系、属性碎片及 D、F 技能。
+- **[计分板数据、野怪计时与屏蔽](./skills/games/league-of-legends/zh-CN/scoreboard/SKILL.md)** — 对照双方数据，区分发给队友的计时消息和仅自己可见的标记。
+- **[护盾类型、治疗与重伤](./skills/games/league-of-legends/zh-CN/shields/SKILL.md)** — 团战中区分临时护盾吸收和实际生命回复。
+- **[商店分页、职业筛选与搜索](./skills/games/league-of-legends/zh-CN/shop/SKILL.md)** — 找出推荐栏未列出或被多重筛选隐藏的装备。
+- **[信号轮盘的八个方向](./skills/games/league-of-legends/zh-CN/smart-pings/SKILL.md)** — 以要标记的位置为起点拖动，提示移动、危险或团队行动。
+- **[惩戒升级与史诗野怪斩杀线](./skills/games/league-of-legends/zh-CN/smite/SKILL.md)** — 把当前惩戒对野怪的伤害与目标剩余血量对应起来。
+- **[出门装与分路专属装备](./skills/games/league-of-legends/zh-CN/starters/SKILL.md)** — 区分线上出门装、辅助装层数、打野伙伴和消耗品占格。
+- **[扩展属性、符文与单位信息](./skills/games/league-of-legends/zh-CN/stats/SKILL.md)** — 用 C 面板和目标信息栏分别查看自身及选中单位的属性。
+- **[召唤师技能键位与闪现过墙](./skills/games/league-of-legends/zh-CN/summoner-spells/SKILL.md)** — 确认闪现所在按键，选择可穿越的薄墙与落点。
+- **[投降表决与重开条件](./skills/games/league-of-legends/zh-CN/surrender/SKILL.md)** — 识别投票面板，区分投降判负和符合条件的重开。
+- **[交换选人顺序、位置与英雄](./skills/games/league-of-legends/zh-CN/swaps/SKILL.md)** — 在队友头像旁发起对应交换，核对交换后保留的配置。
+- **[神谕透镜、远见改造与视野得分](./skills/games/league-of-legends/zh-CN/sweep/SKILL.md)** — 切换移动扫描或远程探查饰品，理解视野得分来源。
+- **[团战站位、开团与保护](./skills/games/league-of-legends/zh-CN/teamfights/SKILL.md)** — 结合射程圈、队友状态和敌方突进方向判断开团与保护时机。
+- **[塔下补刀与垫刀顺序](./skills/games/league-of-legends/zh-CN/tower-farm/SKILL.md)** — 按塔的命中节奏给近战兵和远程兵垫刀，考虑友军弹道。
+- **[防御塔索敌优先级与仇恨转移](./skills/games/league-of-legends/zh-CN/turret-aggro/SKILL.md)** — 区分防御塔常规索敌和保护己方英雄时的转火。
+- **[撤销交易与出售返还](./skills/games/league-of-legends/zh-CN/undo/SKILL.md)** — 趁商店交易记录有效时全额撤销误购，核对出售折价。
+- **[敌方视野信号、眼位计时与视野请求](./skills/games/league-of-legends/zh-CN/ward-pings/SKILL.md)** — 标记刚放下的敌方守卫，区分眼位计时与插眼请求。
+- **[侦查守卫、控制守卫与布眼上限](./skills/games/league-of-legends/zh-CN/wards/SKILL.md)** — 分别管理可用充能、背包数量和场上眼位上限。
+- **[兵线刷新与炮车波次](./skills/games/league-of-legends/zh-CN/wave-clock/SKILL.md)** — 结合出兵时钟和兵种判断下一波支援。
+
 ### [Slay the Spire](./skills/games/slay-the-spire/zh-CN/INDEX.md)
 
 - **[第一幕精英触发与首领阈值](./skills/games/slay-the-spire/zh-CN/act-one/SKILL.md)** — 识别激怒、睡眠、晕眩分布、分裂、六连击和形态转换。
