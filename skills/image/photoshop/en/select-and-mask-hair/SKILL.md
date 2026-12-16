@@ -1,6 +1,6 @@
 ---
 name: photoshop-select-and-mask-hair
-title: "Mask fine hair with Select and Mask and a channel patch"
+title: "Select and Mask for hair refinement and local channel repair"
 description: "Refine the main silhouette, then replace a difficult fringe with grayscale detail from a single channel."
 app: photoshop
 app_name: "Adobe Photoshop"
@@ -22,7 +22,7 @@ sources:
     url: "https://www.16xx8.com/photoshop/jiaocheng/108109.html"
 ---
 
-# Mask fine hair with Select and Mask and a channel patch
+# Select and Mask for hair refinement and local channel repair
 
 Use the selection tools for solid shapes. A high-contrast channel can recover the partial coverage of backlit strands or a sheer veil.
 

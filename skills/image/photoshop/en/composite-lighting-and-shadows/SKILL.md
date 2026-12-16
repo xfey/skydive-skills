@@ -22,10 +22,10 @@ sources:
 
 # Match composite lighting and build contact shadows
 
-Use a nearby object under the same light as a reference for shadow direction, edge softness and color. The example assumes light from upper left and a 3000 px frame.
+Use a nearby object under the same light as a reference for shadow direction, edge softness and color. Scale the pixel ranges below in proportion to the long edge, using 3000 px as the baseline.
 
 1. Add a temporary `Layer > New Adjustment Layer > Black & White` at the top. Directly above the cutout add `Layer > New Adjustment Layer > Curves`. Choose `Layer > Create Clipping Mask` with **Option+Cmd+G** (Windows **Alt+Ctrl+G**). Set the curve to **Luminosity**.
-2. Compare similar materials in `Window > Info`. If the cutout reads 18 in shadow and 230 in light while the reference reads 32 and 212, place RGB **Input → Output** points **18→32** and **230→212**. Hide the check layer.
+2. Compare similar materials in `Window > Info`. Sample shadows and highlights separately. For each pair, use the cutout reading as RGB **Input** and the reference reading as **Output**. Hide the check layer.
 3. Insert a second clipped Curves layer above the first. Set **Color** mode. For a cool cutout in warm light, try **Red 128→136** and **Blue 128→120**. Match a neutral patch in the scene.
 
 ![Two clipped curves above the subject and three shadows below](./assets/stack.svg)
@@ -34,7 +34,7 @@ Use a nearby object under the same light as a reference for shadow direction, ed
    - **Contact, 60–80%**. Draw a tight 2–5 px seam only where the object touches the ground.
    - **Ambient, 20–35%**. Paint a broader 20–50 px cushion around the base.
    - **Cast, 30–50%**. **Cmd-click** (Windows **Ctrl-click**) the cutout mask to load its silhouette. Fill on the cast layer with the sampled foreground color using **Option+Delete** (Windows **Alt+Backspace**). Deselect with **Cmd+D** (Windows **Ctrl+D**).
-5. Use **Cmd+T** (Windows **Ctrl+T**), right-click **Distort** and project the cast shadow down-right, keeping the contact edge fixed. Apply `Filter > Blur > Gaussian Blur` at **6–15 px**. Fade the far end with black on a white layer mask.
+5. Use **Cmd+T** (Windows **Ctrl+T**), right-click **Distort** and project the cast shadow away from the light source, keeping the contact edge fixed. Apply `Filter > Blur > Gaussian Blur` at **6–15 px**. Fade the far end with black on a white layer mask.
 
 ![Overhead diagram of the narrow seam, wider ambient shade and projected shadow](./assets/shadows.svg)
 

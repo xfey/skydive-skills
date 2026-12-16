@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 303" font-family="Inter, Arial, PingFang SC, Noto Sans CJK SC, sans-serif" role="img" aria-labelledby="title">
+<title id="title">Depth map</title>
+<rect x="0" y="0" width="960" height="303" rx="18" fill="#101b2b"/>
+<rect x="32" y="28" width="6" height="30" rx="3" fill="#55e6c3"/>
+<text x="54" y="52" text-anchor="start" fill="#f2f7ff" font-size="29" font-weight="700" data-width="607">Depth map</text>
+<text x="924" y="51" text-anchor="end" fill="#55e6c3" font-size="20" font-weight="600" data-width="242">Schematic</text>
+<path d="M32 79L928 79" fill="none" stroke="#33465c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<defs><filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter></defs>
+<rect x="32" y="98" width="288" height="183" rx="10" fill="#1d2c40"/>
+<defs><clipPath id="panel0"><rect width="240" height="120" rx="6"/></clipPath></defs>
+<g transform="translate(56 111)" clip-path="url(#panel0)"><defs><linearGradient id="paint0" x2="0" y2="1"><stop offset="0%" stop-color="#f2f7ff"/><stop offset="61%" stop-color="#808080"/><stop offset="100%" stop-color="#090e14"/></linearGradient></defs><rect x="0" y="0" width="240" height="120" rx="0" fill="url(#paint0)"/></g>
+<text x="176" y="264" text-anchor="middle" fill="#bccee4" font-size="22" font-weight="600" data-width="260">Ground gradient</text>
+<rect x="336" y="98" width="288" height="183" rx="10" fill="#1d2c40"/>
+<defs><clipPath id="panel1"><rect width="240" height="120" rx="6"/></clipPath></defs>
+<g transform="translate(360 111)" clip-path="url(#panel1)"><defs><linearGradient id="paint1" x2="0" y2="1"><stop offset="0%" stop-color="#f2f7ff"/><stop offset="61%" stop-color="#808080"/><stop offset="100%" stop-color="#090e14"/></linearGradient></defs><rect x="0" y="0" width="240" height="120" rx="0" fill="url(#paint1)"/><circle cx="124" cy="25" r="8" fill="#808080"/><path d="M124 39v18m-12 16l12 -16 11 16m-24 -22l13 -12 13 13" fill="none" stroke="#808080" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/></g>
+<text x="480" y="264" text-anchor="middle" fill="#ffb574" font-size="22" font-weight="600" data-width="260">Subject at 128</text>
+<rect x="640" y="98" width="288" height="183" rx="10" fill="#1d2c40"/>
+<defs><clipPath id="panel2"><rect width="240" height="120" rx="6"/></clipPath></defs>
+<g transform="translate(664 111)" clip-path="url(#panel2)"><defs><linearGradient id="paint2" x2="0" y2="1"><stop offset="0%" stop-color="#f2f7ff"/><stop offset="61%" stop-color="#808080"/><stop offset="100%" stop-color="#090e14"/></linearGradient></defs><rect x="0" y="0" width="240" height="120" rx="0" fill="url(#paint2)"/><circle cx="124" cy="25" r="8" fill="#101b2b"/><path d="M124 39v18m-12 16l12 -16 11 16m-24 -22l13 -12 13 13" fill="none" stroke="#101b2b" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/><path d="M0 75H240" fill="none" stroke="#55e6c3" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><path d="M107 12h-8v14M145 12h8v14" fill="none" stroke="#55e6c3" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></g>
+<text x="784" y="264" text-anchor="middle" fill="#55e6c3" font-size="22" font-weight="600" data-width="260">Focal plane</text>
+</svg>

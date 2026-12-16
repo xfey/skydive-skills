@@ -1,6 +1,6 @@
 ---
 name: photoshop-cinematic-film-look
-title: "Film curve, red halation and fine grain"
+title: "Cinematic film look with Curves, red halation and fine grain"
 description: "Lift the black point, roll off whites and build a red fringe from a blurred copy of the brightest pixels."
 app: photoshop
 app_name: "Adobe Photoshop"
@@ -22,13 +22,13 @@ sources:
     url: "https://www.dehancer.com/learn/article/halation"
 ---
 
-# Film curve, red halation and fine grain
+# Cinematic film look with Curves, red halation and fine grain
 
-Use a night scene with small lamps against dark shapes. Extract the lights before flattening the contrast so only bright edges glow.
+Isolate highlights before compressing the tonal range. Blurring the red channel contribution creates a warm halo around high-contrast edges.
 
 1. Select the top visible layer. Stamp visible layers with **Shift+Option+Cmd+E** (Windows **Shift+Alt+Ctrl+E**). Name the new pixel layer **Halation**.
-2. On this copy use **Cmd+L** (Windows **Ctrl+L**) for `Image > Adjustments > Levels`. Set RGB **Input Levels** to **210 / 1.00 / 250**. Raise 210 until only light sources remain against black.
-3. Apply `Filter > Blur > Gaussian Blur`, **8–20 px** for a 4000 px long edge. Set **Screen**, **25–45% Opacity**. In `Layer > Layer Style > Blending Options > Advanced Blending`, leave **R** checked and clear **G** and **B**. Black contributes nothing in Screen and only red spills beyond the lamp.
+2. On this copy use **Cmd+L** (Windows **Ctrl+L**) for `Image > Adjustments > Levels`. Set RGB **Input Levels** to **210 / 1.00 / 250**. Adjust the black input until only the brightest edges and highlights remain.
+3. Apply `Filter > Blur > Gaussian Blur`, **8–20 px** for a 4000 px long edge. Set **Screen**, **25–45% Opacity**. In `Layer > Layer Style > Blending Options > Advanced Blending`, leave **R** checked and clear **G** and **B**. Black contributes nothing in Screen and only red spills beyond the highlight edges.
 
 ![Screen layer with only the red channel active below the film curve and grain](./assets/stack.svg)
 

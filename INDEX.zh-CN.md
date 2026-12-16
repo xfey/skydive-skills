@@ -6,16 +6,72 @@
 
 ### [Adobe Photoshop](./skills/image/photoshop/zh-CN/INDEX.md)
 
-- **[混合颜色带分离滑块合成纹理](./skills/image/photoshop/zh-CN/blend-if-compositing/SKILL.md)** — 拆分黑白滑块，让印花避开深色褶皱，并透出底材上的反光。
+- **[动作录制与图像处理器批量转换](./skills/image/photoshop/zh-CN/actions-image-processor/SKILL.md)** — 将动作中的编辑步骤与尺寸调整、配置文件转换及 JPEG、PSD、TIFF 输出分开设置。
+- **[透视变形的平面布局、边缘吸附与锁定](./skills/image/photoshop/zh-CN/architecture-perspective-warp/SKILL.md)** — 在版面模式拼接四边形，在变形模式锁定指定边线或自动校正透视。
+- **[画板、链接的智能对象与多倍率导出](./skills/image/photoshop/zh-CN/artboard-asset-export/SKILL.md)** — 在画板间共用外部源稿，设置导出倍率、文件后缀和颜色配置文件。
+- **[位图模式的半调网屏频率、角度与网点形状](./skills/image/photoshop/zh-CN/bitmap-halftone/SKILL.md)** — 设定网线、角度和输出分辨率，制作一位网点版并转回可编辑预览。
+- **[黑白调整的分色灰阶与渐变映射着色](./skills/image/photoshop/zh-CN/black-white-toning/SKILL.md)** — 按原始色相调节灰阶亮度，再按明度映射阴影色与高光色。
+- **[混合颜色带的通道阈值与滑块拆分](./skills/image/photoshop/zh-CN/blend-if-compositing/SKILL.md)** — 用本图层和下一图层两组滑块，按亮度或单通道数值控制图层可见范围。
+- **[Camera Raw 细节面板的降噪与超级分辨率](./skills/image/photoshop/zh-CN/camera-raw-detail/SKILL.md)** — 区分原尺寸降噪与宽高各放大两倍的增强方式，核对输出像素尺寸。
+- **[Camera Raw 蒙版的添加、减去与相交](./skills/image/photoshop/zh-CN/camera-raw-mask-intersections/SKILL.md)** — 组合空间蒙版与范围蒙版，控制明亮度过渡并检查部分覆盖区域。
+- **[Camera Raw 设置同步与智能对象独立副本](./skills/image/photoshop/zh-CN/camera-raw-series/SKILL.md)** — 给同组照片同步公共校正，再对一张原片做两套独立显影。
+- **[局部动态图的时间轴关键帧、静帧蒙版与循环衔接](./skills/image/photoshop/zh-CN/cinemagraph-timeline/SKILL.md)** — 错开两条视频轨并交叉淡化，用静帧蒙版限定运动范围，按工作区域渲染循环。
 - **[胶片电影感与红色光晕](./skills/image/photoshop/zh-CN/cinematic-film-look/SKILL.md)** — 用曲线抬黑压白，从亮部提取红色光晕，再叠加细颗粒。
-- **[合成光色匹配与三层接触阴影](./skills/image/photoshop/zh-CN/composite-lighting-and-shadows/SKILL.md)** — 用剪贴曲线统一主体和环境的明暗与色温，再分层绘制接触阴影、环境暗部和投影。
+- **[路径文字的内外弧排版与基线偏移](./skills/image/photoshop/zh-CN/circular-badge-type/SKILL.md)** — 沿闭合路径排字，移动起止标记、翻转路径内外侧并校正基线。
+- **[色彩范围的取样、颜色容差与本地化颜色簇](./skills/image/photoshop/zh-CN/color-range-cutout/SKILL.md)** — 分别控制颜色相似度和空间范围，将灰度预览转为保留半透明边缘的蒙版。
+- **[合成光色匹配与阴影分层](./skills/image/photoshop/zh-CN/composite-lighting-and-shadows/SKILL.md)** — 用剪贴曲线统一主体和环境的明暗与色温，再分层绘制接触阴影、环境暗部和投影。
+- **[条件动作的分支设置与批处理输出覆盖](./skills/image/photoshop/zh-CN/conditional-batch-actions/SKILL.md)** — 按文档属性选择动作分支，可跳过其中一个分支，并用批处理重定向录制的存储为命令。
+- **[内容识别填充、仿制图章与修复画笔的取样控制](./skills/image/photoshop/zh-CN/content-aware-cleanup/SKILL.md)** — 限定填充取样区，控制仿制源对齐方式，按纹理细度调整修复扩散。
+- **[曲线灰场、RGB 取样与分通道校色](./skills/image/photoshop/zh-CN/curves-neutral-balance/SKILL.md)** — 在两档亮度的中性区域读数，用分通道曲线修掉暗部残余色偏，稳定亮部。
 - **[双曲线磨皮与黑白观察层](./skills/image/photoshop/zh-CN/dodge-and-burn-curves/SKILL.md)** — 用两条曲线和黑色蒙版分开提亮、压暗，借助黑白观察层修匀皮肤明暗过渡。
+- **[双重曝光的滤色混合与剪贴蒙版控制](./skills/image/photoshop/zh-CN/double-exposure-portrait/SKILL.md)** — 用底层透明度限制第二幅影像的范围，以色阶和蒙版控制亮部叠加。
+- **[颜色查找表与 CUBE LUT 导出](./skills/image/photoshop/zh-CN/export-color-lut/SKILL.md)** — 将全局调色导出为 3D LUT，用差值模式比较查找表与原调整层的效果。
+- **[通道反相提取线稿与纯色填充着色](./skills/image/photoshop/zh-CN/extract-ink-channels/SKILL.md)** — 把纸面亮度反相成墨迹蒙版，用纯色填充层给线条换色。
+- **[置换滤镜与灰度置换贴图](./skills/image/photoshop/zh-CN/fabric-displacement-map/SKILL.md)** — 用灰度 PSD 控制水平与垂直位移，设置贴图适配方式与边界取样。
+- **[景深合成的自动对齐与自动混合图层](./skills/image/photoshop/zh-CN/focus-stacking/SKILL.md)** — 对齐焦点包围照片，用堆叠图像合并清晰区并修补自动生成的蒙版。
+- **[时间轴帧动画、过渡补帧与 GIF 循环时长](./skills/image/photoshop/zh-CN/frame-animation-gif/SKILL.md)** — 插值图层属性，设定帧延迟，避免重复端点并计算循环时长。
 - **[高低频磨皮的 8 位与 16 位算法](./skills/image/photoshop/zh-CN/frequency-separation/SKILL.md)** — 用应用图像与线性光重建人像，分开处理肤色斑块和毛孔纹理。
+- **[生成式扩展与生成式填充的范围控制](./skills/image/photoshop/zh-CN/generative-expand-fill/SKILL.md)** — 用裁剪手柄或选区指定生成范围，比较变体并修整生成图层蒙版。
+- **[生成器图像资源的命名与导出语法](./skills/image/photoshop/zh-CN/generator-image-assets/SKILL.md)** — 把缩放、透明度和 JPEG 品质写进图层名，改稿时自动更新网页切图。
+- **[玻璃抠图的正片叠底、滤色与不透明细节蒙版](./skills/image/photoshop/zh-CN/glass-product-retouch/SKILL.md)** — 将吸光暗部、镜面反射与不透明细节分层，保留换底后的透光关系。
+- **[自动对齐图层与差值配准修补连拍局部](./skills/image/photoshop/zh-CN/group-portrait-blink/SKILL.md)** — 对齐相邻帧，用差值检查局部重合度，再用蒙版替换细节，适用于合影闭眼修复。
+- **[合并到 HDR Pro、消除重影与色调映射](./skills/image/photoshop/zh-CN/hdr-pro-brackets/SKILL.md)** — 合并包围曝光生成 32 位母版，降低位深时分别控制高光与阴影压缩。
+- **[输出锐化的高反差保留与智能锐化](./skills/image/photoshop/zh-CN/high-pass-output-sharpening/SKILL.md)** — 按最终像素尺寸确定锐化半径，调节边缘反差，用蒙版保护平滑区域。
 - **[日系小清新人像调色](./skills/image/photoshop/zh-CN/japanese-airy-tone/SKILL.md)** — 用 Camera Raw 提亮暗部和橙色肤色，配合曲线把黄绿色背景调成清透的薄荷绿。
+- **[挖空深度、填充不透明度与图层组边界](./skills/image/photoshop/zh-CN/knockout-type/SKILL.md)** — 比较浅挖空与深挖空的穿透范围，单独保留图层效果。
+- **[图层复合的状态记录、更新与文件导出](./skills/image/photoshop/zh-CN/layer-comps-variants/SKILL.md)** — 在 PSD 中记录图层可见性、位置与外观，将各图层复合导出为独立文件。
+- **[镜头模糊的深度图、模糊焦距与光圈设置](./skills/image/photoshop/zh-CN/lens-blur-depth-map/SKILL.md)** — 用 Alpha 通道记录深度，指定合焦灰度并控制虚化、高光和杂色。
+- **[液化的人脸识别、冻结蒙版与局部重建](./skills/image/photoshop/zh-CN/liquify-face-contours/SKILL.md)** — 独立调整识别到的五官，用压力控制轮廓变形，以冻结蒙版保护邻近区域。
 - **[用通道建立亮部、暗部和中间调亮度蒙版](./skills/image/photoshop/zh-CN/luminosity-masks/SKILL.md)** — 交叉载入选区收窄亮部与暗部，再从全选范围减去两端得到中间调。
+- **[匹配颜色的源图、目标图与选区统计](./skills/image/photoshop/zh-CN/match-color-reference/SKILL.md)** — 用两张照片中的对应区域计算匹配颜色，再把结果应用到整张目标图。
+- **[堆栈模式的中间值去重影与平均值降噪](./skills/image/photoshop/zh-CN/median-stack-cleanup/SKILL.md)** — 把连拍对齐后转为智能对象，按通道计算中间值去人或平均值降噪。
+- **[金属字图层样式的渐变叠加与斜面和浮雕](./skills/image/photoshop/zh-CN/metallic-type-styles/SKILL.md)** — 用色标间距控制反光带宽度，独立调整斜面深度和图层效果比例。
+- **[混合器画笔的取样、载入与混合控制](./skills/image/photoshop/zh-CN/mixer-brush-painting/SKILL.md)** — 分别设置湿度、载入、混合与流量，控制笔尖清理和重新载入的时机。
+- **[模糊画廊的路径模糊与旋转模糊](./skills/image/photoshop/zh-CN/motion-path-spin-blur/SKILL.md)** — 编辑运动路径、端点速度、旋转中心、椭圆羽化范围与频闪参数。
 - **[奥顿效果与风光柔光](./skills/image/photoshop/zh-CN/orton-effect-glow/SKILL.md)** — 用高斯模糊和剪贴色阶制作柔焦副本，以低不透明度叠回清晰原片并局部保留细节。
+- **[钢笔工具的贝塞尔手柄、复合路径与矢量蒙版](./skills/image/photoshop/zh-CN/pen-tool-product-mask/SKILL.md)** — 用闭合路径合并轮廓、减去内孔，通过锚点编辑矢量蒙版。
+- **[老照片修复的蒙尘与划痕、局部修补与神经滤镜上色](./skills/image/photoshop/zh-CN/photo-restoration-colorize/SKILL.md)** — 用蒙版局部去尘，单独修补折痕，再用颜色点引导老照片上色。
+- **[Photomerge 全景投影、对齐与接缝蒙版](./skills/image/photoshop/zh-CN/photomerge-panorama/SKILL.md)** — 选择全景投影方式，校正边角失光，用图层蒙版控制重叠区过渡。
+- **[人像分区蒙版的色相/饱和度与曲线调整](./skills/image/photoshop/zh-CN/portrait-eyes-teeth/SKILL.md)** — 用色相/饱和度减弱牙齿偏黄，用曲线提亮虹膜，保留瞳孔和眼神光。
+- **[CMYK 软打样、色域警告与配置文件转换](./skills/image/photoshop/zh-CN/print-soft-proof/SKILL.md)** — 用印厂配置文件预览，局部修正溢色，再以相同转换方式制作交付副本。
+- **[色相/饱和度的色段、蒙版与中性色换色](./skills/image/photoshop/zh-CN/product-color-replacement/SKILL.md)** — 限定色相区间与过渡范围，按原有饱和度和明度选择换色方法。
+- **[垂直翻转与渐变蒙版制作镜面倒影](./skills/image/photoshop/zh-CN/product-reflection/SKILL.md)** — 沿接触边对齐翻转副本，独立控制倒影的衰减距离、不透明度和模糊量。
+- **[内容识别比例的保护通道与缩放控制](./skills/image/photoshop/zh-CN/protected-content-aware-scale/SKILL.md)** — 指定缩放基点，调节常规缩放与内容识别缩放的比例，用 Alpha 通道保护指定区域。
+- **[操控变形的网格密度、图钉旋转与深度](./skills/image/photoshop/zh-CN/puppet-warp-pins/SKILL.md)** — 设置网格弹性，用图钉固定局部区域，控制旋转角度与交叠顺序。
+- **[自由变换的参考点偏移与等角重复复制](./skills/image/photoshop/zh-CN/radial-repeat-transform/SKILL.md)** — 设置旋转中心，计算等分角度，区分重复变换与重复变换并复制。
+- **[移除工具的处理模式与查找干扰物](./skills/image/photoshop/zh-CN/remove-distractions/SKILL.md)** — 选择移除工具的填补方式，修正自动检测范围，用蒙版独立控制各次修补。
+- **[自定义画笔预设的笔尖定义、形状动态与散布控制](./skills/image/photoshop/zh-CN/scattered-brush-preset/SKILL.md)** — 从灰度图定义笔尖，控制间距、抖动与散布，将画笔设置导出为 ABR。
+- **[图案预览、无缝拼接与图案填充](./skills/image/photoshop/zh-CN/seamless-pattern/SKILL.md)** — 跨画布边界编辑重复单元，在填充图层上控制图案的缩放比例。
 - **[选择并遮住与通道抠发丝](./skills/image/photoshop/zh-CN/select-and-mask-hair/SKILL.md)** — 先细化主体轮廓，再用单色通道的灰度局部补回发丝和半透明边缘。
-- **[Camera Raw 青橙电影调色](./skills/image/photoshop/zh-CN/teal-orange-grading/SKILL.md)** — 用三个色轮分开青色暗部与暖色肤色，再用平衡控制冷暖交界。
+- **[可选颜色的颜色范围与相对、绝对调整](./skills/image/photoshop/zh-CN/selective-color-skin/SKILL.md)** — 针对指定颜色组增减青、洋红、黄、黑分量，并用图层蒙版限制作用区域。
+- **[天空替换的边缘细化与前景光色匹配](./skills/image/photoshop/zh-CN/sky-replacement-edges/SKILL.md)** — 在天空替换对话框中分别控制边界位置、边缘照明和前景色彩适应。
+- **[智能对象样机的共享副本、独立换稿与变形](./skills/image/photoshop/zh-CN/smart-object-mockups/SKILL.md)** — 控制副本是否同步更新，替换内容时保留扭曲或圆柱体变形。
+- **[专色通道、油墨覆盖率与预览密度](./skills/image/photoshop/zh-CN/spot-varnish-channel/SKILL.md)** — 建立独立印版，区分控制实际印量的通道灰度与预览密度。
+- **[星轨合成的变亮混合与最大值堆栈](./skills/image/photoshop/zh-CN/star-trails-lighten/SKILL.md)** — 用变亮模式叠加连续曝光，局部遮去杂光，地景保留干净单帧。
+- **[Camera Raw 青橙电影调色](./skills/image/photoshop/zh-CN/teal-orange-grading/SKILL.md)** — 用三个色轮分开青色暗部与橙色高光，调节冷暖交界并修正局部偏色。
+- **[消失点的透视平面、网格与浮动选区](./skills/image/photoshop/zh-CN/vanishing-point-wrap/SKILL.md)** — 创建关联平面，根据网格颜色判断透视，在平面间变换粘贴的像素。
+- **[变量定义、CSV 数据组导入与分组导出](./skills/image/photoshop/zh-CN/variables-data-sets/SKILL.md)** — 把文字、像素内容与可见性绑定到具名列，预览记录并逐组导出分层文件。
+- **[Camera Raw 移除反射的强度与品质](./skills/image/photoshop/zh-CN/window-reflection-removal/SKILL.md)** — 对比移除反射滑块两端，用独立原片显影保留误删的真实细节。
 
 ## 矢量与 UI 设计 (`design`)
 
