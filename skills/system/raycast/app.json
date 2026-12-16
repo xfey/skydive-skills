@@ -1,0 +1,129 @@
+{
+  "id": "raycast",
+  "name": "Raycast",
+  "shortName": "Raycast",
+  "category": "system",
+  "aliases": [
+    "Raycast for Mac",
+    "Raycast macOS",
+    "Raycast.app",
+    "Raycast Launcher",
+    "Raycast 启动器"
+  ],
+  "description": {
+    "en": "Launch commands, reuse text, arrange windows and automate Mac workflows with Raycast and its extensions.",
+    "zh-CN": "用 Raycast 和扩展在 Mac 上快速调用命令、复用文本、排列窗口并自动执行操作。"
+  },
+  "website": "https://manual.raycast.com/",
+  "os": [
+    "macos"
+  ],
+  "brandColor": "#FF6363",
+  "sections": [
+    {
+      "id": "launcher",
+      "title": {
+        "en": "Launcher",
+        "zh-CN": "启动器"
+      },
+      "skills": [
+        "spotlight-key",
+        "action-panel",
+        "aliases-hotkeys",
+        "hyper-key",
+        "root-search",
+        "fallback-commands"
+      ]
+    },
+    {
+      "id": "search",
+      "title": {
+        "en": "Search",
+        "zh-CN": "搜索计算"
+      },
+      "skills": [
+        "menu-items",
+        "switch-windows",
+        "file-actions",
+        "file-filters",
+        "unit-currency",
+        "dates-timezones"
+      ]
+    },
+    {
+      "id": "text",
+      "title": {
+        "en": "Text",
+        "zh-CN": "剪贴与片段"
+      },
+      "skills": [
+        "clipboard-history",
+        "paste-formats",
+        "history-privacy",
+        "snippet-keywords",
+        "snippet-placeholders",
+        "snippet-json"
+      ]
+    },
+    {
+      "id": "windows",
+      "title": {
+        "en": "Windows",
+        "zh-CN": "窗口管理"
+      },
+      "skills": [
+        "half-cycle",
+        "window-fractions",
+        "resize-restore",
+        "displays-spaces",
+        "custom-window",
+        "window-layouts"
+      ]
+    },
+    {
+      "id": "utilities",
+      "title": {
+        "en": "Utilities",
+        "zh-CN": "常用工具"
+      },
+      "skills": [
+        "quicklink-targets",
+        "quicklink-arguments",
+        "floating-notes",
+        "notes-markdown",
+        "emoji-symbols",
+        "my-schedule"
+      ]
+    },
+    {
+      "id": "commands",
+      "title": {
+        "en": "Commands",
+        "zh-CN": "系统与扩展"
+      },
+      "skills": [
+        "system-actions",
+        "quit-apps",
+        "store-extensions",
+        "script-directory",
+        "script-output",
+        "deeplinks"
+      ]
+    },
+    {
+      "id": "ai-data",
+      "title": {
+        "en": "AI & Data",
+        "zh-CN": "AI与数据"
+      },
+      "skills": [
+        "quick-ai",
+        "ai-chat",
+        "ai-commands",
+        "ai-presets",
+        "settings-backup",
+        "cloud-sync"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Raycast">
+  <defs>
+    <linearGradient id="base" x2="0" y2="1">
+      <stop stop-color="#322631"/><stop offset="1" stop-color="#14141c"/>
+    </linearGradient>
+    <linearGradient id="ray" x2=".85" y2="1">
+      <stop stop-color="#ff976e"/><stop offset=".55" stop-color="#ff605d"/><stop offset="1" stop-color="#ff315d"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="122" height="122" rx="29" fill="url(#base)" stroke="#49323e" stroke-width="2"/>
+  <path fill="url(#ray)" d="M64 14 114 64 107 71 89 53V65L102 78 95 85 89 79V89H49V49H59L43 33 50 26 63 39H75L57 21Z M20 59 40 79V93L13 66Z M35 44 43 52 36 59 28 51Z M49 97H63L71 105 64 112Z M75 97H89L92 100 85 107Z"/>
+</svg>

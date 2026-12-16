@@ -1,0 +1,149 @@
+{
+  "id": "youtube-studio",
+  "name": "YouTube Studio",
+  "shortName": "YT Studio",
+  "category": "web",
+  "aliases": [
+    "YT Studio",
+    "YouTube 工作室",
+    "YouTube 创作者工作室",
+    "YouTube Creator Studio",
+    "studio.youtube.com"
+  ],
+  "description": {
+    "en": "Publish and edit videos, manage rights and languages, analyze audiences, moderate live events and earn on YouTube.",
+    "zh-CN": "在 YouTube 工作室发布和编辑视频、管理版权与多语言内容、分析观众、管理直播并设置创收。"
+  },
+  "website": "https://studio.youtube.com/",
+  "os": [
+    "macos",
+    "windows",
+    "linux"
+  ],
+  "brandColor": "#FF0033",
+  "sections": [
+    {
+      "id": "publish",
+      "title": {
+        "en": "Publishing",
+        "zh-CN": "发布设置"
+      },
+      "skills": [
+        "upload-defaults",
+        "video-details",
+        "thumbnail-testing",
+        "video-chapters",
+        "visibility",
+        "premieres",
+        "bulk-edit",
+        "disclosures"
+      ]
+    },
+    {
+      "id": "editor",
+      "title": {
+        "en": "Video editor",
+        "zh-CN": "视频编辑"
+      },
+      "skills": [
+        "end-screens",
+        "info-cards",
+        "trim-cut",
+        "blur",
+        "audio-editor",
+        "audio-library"
+      ]
+    },
+    {
+      "id": "languages",
+      "title": {
+        "en": "Languages",
+        "zh-CN": "多语言"
+      },
+      "skills": [
+        "caption-files",
+        "caption-sync",
+        "caption-review",
+        "translated-metadata",
+        "dubbed-audio",
+        "auto-dubbing"
+      ]
+    },
+    {
+      "id": "analytics",
+      "title": {
+        "en": "Analytics",
+        "zh-CN": "数据分析"
+      },
+      "skills": [
+        "retention",
+        "reach-funnel",
+        "traffic-sources",
+        "advanced-mode",
+        "analytics-export",
+        "realtime-audience",
+        "trends-inspiration"
+      ]
+    },
+    {
+      "id": "rights",
+      "title": {
+        "en": "Copyright",
+        "zh-CN": "版权管理"
+      },
+      "skills": [
+        "upload-checks",
+        "claim-status",
+        "claim-edits",
+        "dispute-claim",
+        "copyright-match"
+      ]
+    },
+    {
+      "id": "community",
+      "title": {
+        "en": "Community & Live",
+        "zh-CN": "社区直播"
+      },
+      "skills": [
+        "comment-inbox",
+        "moderation-rules",
+        "community-posts",
+        "live-chat",
+        "scheduled-live",
+        "live-latency"
+      ]
+    },
+    {
+      "id": "channel",
+      "title": {
+        "en": "Channel",
+        "zh-CN": "频道管理"
+      },
+      "skills": [
+        "playlists",
+        "podcast-playlists",
+        "podcast-rss",
+        "home-layout",
+        "branding",
+        "channel-profile",
+        "permissions"
+      ]
+    },
+    {
+      "id": "earn",
+      "title": {
+        "en": "Earn",
+        "zh-CN": "创收"
+      },
+      "skills": [
+        "mid-rolls",
+        "ad-review",
+        "memberships",
+        "super-thanks",
+        "shopping-tags",
+        "revenue-metrics"
+      ]
+    }
+  ]
+}

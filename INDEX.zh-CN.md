@@ -3283,6 +3283,51 @@
 - **[等待、等待返回与不中断的反馈](./skills/system/macos-shortcuts/zh-CN/wait-comment/SKILL.md)** — 按固定时间、切回快捷指令或确认对话框控制暂停方式。
 - **[跨显示器查找、移动和调整窗口大小](./skills/system/macos-shortcuts/zh-CN/window-layout/SKILL.md)** — 先定位目标窗口，再设定显示器、位置和大小。
 
+### [Raycast](./skills/system/raycast/zh-CN/INDEX.md)
+
+- **[读懂操作面板并执行次要操作](./skills/system/raycast/zh-CN/action-panel/SKILL.md)** — 先看选中结果对应的操作，再决定用回车键还是组合键。
+- **[检索、分支与整理 AI 对话](./skills/system/raycast/zh-CN/ai-chat/SKILL.md)** — 在当前对话或整个历史中检索内容，另开分支尝试不同方向。
+- **[用选中文字创建可复用的 AI 命令](./skills/system/raycast/zh-CN/ai-commands/SKILL.md)** — 在提示词里引用运行时输入，决定结果是否直接覆盖选区。
+- **[用预设复用模型、指令与工具](./skills/system/raycast/zh-CN/ai-presets/SKILL.md)** — 在保留对话内容的同时，为整段对话切换模型、指令和可用工具。
+- **[设置别名和全局快捷键](./skills/system/raycast/zh-CN/aliases-hotkeys/SKILL.md)** — 偶尔使用的命令可设简短别名，常用命令则可从任意 App 直接唤起。
+- **[筛选、固定与粘贴剪贴板记录](./skills/system/raycast/zh-CN/clipboard-history/SKILL.md)** — 按类型找回复制过的内容，选择直接插入或重新放回剪贴板。
+- **[选择云同步类别与查看同步进度](./skills/system/raycast/zh-CN/cloud-sync/SKILL.md)** — 指定随账户同步的数据、仅留在本机的项目，以及同步停滞时的处理方式。
+- **[自定义留边最大化命令](./skills/system/raycast/zh-CN/custom-window/SKILL.md)** — 用百分比居中留边，或锚定固定尺寸并微调偏移。
+- **[计算日期间隔与跨时区时间](./skills/system/raycast/zh-CN/dates-timezones/SKILL.md)** — 用城市时间、工作日计数和明确的时区来解释相对日期。
+- **[从外部深层链接调用命令](./skills/system/raycast/zh-CN/deeplinks/SKILL.md)** — 复制命令网址供快捷指令、Obsidian 或浏览器调用，并按需预填搜索词。
+- **[在显示器和空间之间移动窗口](./skills/system/raycast/zh-CN/displays-spaces/SKILL.md)** — 分清物理显示器和 macOS 桌面空间，让移动命令作用于正确的窗口。
+- **[检索符号与连续插入表情](./skills/system/raycast/zh-CN/emoji-symbols/SKILL.md)** — 为符号设置自定义关键词，按肤色插入表情并保持选择器打开。
+- **[用后备命令接收未匹配的搜索词](./skills/system/raycast/zh-CN/fallback-commands/SKILL.md)** — 把原搜索词传给搜索引擎、脚本或 Quick AI，省去二次输入。
+- **[预览文件、定位原件与复制路径](./skills/system/raycast/zh-CN/file-actions/SKILL.md)** — 从文件名匹配结果查看元数据、快速查看内容或定位到访达中的原件。
+- **[筛选文件与调整索引范围](./skills/system/raycast/zh-CN/file-filters/SKILL.md)** — 区分目录、文件名、文稿正文与截屏识别文字的搜索方式。
+- **[切换悬浮笔记并固定常用页](./skills/system/raycast/zh-CN/floating-notes/SKILL.md)** — 让速记窗口悬浮在其他 App 上方，用键盘快速找回常用页。
+- **[半屏平铺与循环切换宽度](./skills/system/raycast/zh-CN/half-cycle/SKILL.md)** — 用 Hyper 快捷键左右分屏，并设置连续按键时的行为。
+- **[排除敏感 App 并设置历史保留期](./skills/system/raycast/zh-CN/history-privacy/SKILL.md)** — 让指定 App 的新复制内容不再入库，并单独清理已有记录。
+- **[把大写锁定键改成 Hyper Key](./skills/system/raycast/zh-CN/hyper-key/SKILL.md)** — 设定组合键包含哪些修饰键、单击行为以及各组合键触发的命令。
+- **[搜索前台 App 的菜单命令](./skills/system/raycast/zh-CN/menu-items/SKILL.md)** — 保留文稿选区，直接按名称执行深层菜单中的操作。
+- **[从日程和菜单栏加入会议](./skills/system/raycast/zh-CN/my-schedule/SKILL.md)** — 选择日历来源、提前显示会议，分清打开日程与加入通话的操作。
+- **[用 Markdown 排版笔记和勾选任务](./skills/system/raycast/zh-CN/notes-markdown/SKILL.md)** — 在悬浮编辑器里结合行首标记、行内快捷键与格式菜单排版。
+- **[粘贴前编辑内容与识别图片文字](./skills/system/raycast/zh-CN/paste-formats/SKILL.md)** — 从原始格式中选择粘贴方式，临时去除样式，或从截屏提取文字。
+- **[从主搜索向 Quick AI 提问](./skills/system/raycast/zh-CN/quick-ai/SKILL.md)** — 用 Tab 快速提问，对比不同模型的回答，再按需转入 AI Chat。
+- **[编写 Quicklink 查询模板与控制网址编码](./skills/system/raycast/zh-CN/quicklink-arguments/SKILL.md)** — 把输入的参数或选中文字传入网址，避免特殊字符改变查询结构。
+- **[指定 Quicklink 的打开方式](./skills/system/raycast/zh-CN/quicklink-targets/SKILL.md)** — 保存网页、本地目录或 App 链接，为单条快捷链接指定打开它的 App。
+- **[隐藏应用、批量退出与结束单个进程](./skills/system/raycast/zh-CN/quit-apps/SKILL.md)** — 保留指定 App 的运行状态，分清正常退出和强制结束。
+- **[居中、最大化与还原窗口](./skills/system/raycast/zh-CN/resize-restore/SKILL.md)** — 决定调整宽度、高度还是两者，并在缩放后恢复原位置。
+- **[调整主搜索范围与收藏顺序](./skills/system/raycast/zh-CN/root-search/SKILL.md)** — 分别控制搜索来源、匹配宽松程度以及空搜索框下的收藏顺序。
+- **[注册脚本命令并声明输入参数](./skills/system/raycast/zh-CN/script-directory/SKILL.md)** — 让本机脚本出现在主搜索中，设置标题和最多三个有类型的参数。
+- **[选择脚本输出模式与刷新间隔](./skills/system/raycast/zh-CN/script-output/SKILL.md)** — 用脚本头部设置将标准输出显示在命令列表、提示条、浮层或完整结果页。
+- **[加密导出设置与按类别恢复数据](./skills/system/raycast/zh-CN/settings-backup/SKILL.md)** — 创建可迁移的备份，按计划自动导出，或只恢复所需类别。
+- **[用 JSON 迁移片段库](./skills/system/raycast/zh-CN/snippet-json/SKILL.md)** — 用可编辑文件保留名称、正文和触发词，处理导入时的关键词冲突。
+- **[控制片段关键词和展开时机](./skills/system/raycast/zh-CN/snippet-keywords/SKILL.md)** — 在输入框自动展开缩写，针对特定 App 停用自动展开。
+- **[在片段中插入动态值与输入参数](./skills/system/raycast/zh-CN/snippet-placeholders/SKILL.md)** — 把日期、剪贴板、命名参数和插入点组合在同一个模板中。
+- **[用 Spotlight 快捷键唤出 Raycast](./skills/system/raycast/zh-CN/spotlight-key/SKILL.md)** — 把 ⌘Space 交给启动器，同时保留 Spotlight 的文件内容索引。
+- **[安装扩展与精简子命令](./skills/system/raycast/zh-CN/store-extensions/SKILL.md)** — 配置服务访问方式，主搜索中只保留需要的扩展命令。
+- **[按标题切换窗口或显隐整个 App](./skills/system/raycast/zh-CN/switch-windows/SKILL.md)** — 用文稿标题定位同一 App 的不同窗口，或用快捷键显隐整个 App。
+- **[锁屏、睡眠与切换 Mac 系统状态](./skills/system/raycast/zh-CN/system-actions/SKILL.md)** — 按作用范围选择系统操作，例如只让显示器休眠，或直接指定输出音量。
+- **[换算单位、汇率和百分比](./skills/system/raycast/zh-CN/unit-currency/SKILL.md)** — 直接在主搜索输入自然语言算式，按需取得带格式的结果或纯数值。
+- **[选择三分栏、四分栏、四角与六宫格](./skills/system/raycast/zh-CN/window-fractions/SKILL.md)** — 通过命令名称区分全高竖栏与上下两行的网格区域。
+- **[按显示器组合保存多 App 布局](./skills/system/raycast/zh-CN/window-layouts/SKILL.md)** — 捕获可见窗口，或在 Pro 布局中指定各 App 的屏幕、位置和启动参数。
+
 ## 网页与云服务 (`web`)
 
 ### [Cloudflare Dashboard](./skills/web/cloudflare/zh-CN/INDEX.md)
@@ -3500,6 +3545,60 @@
 - **[语音输入与语音编辑指令](./skills/web/google-workspace/zh-CN/voice-typing/SKILL.md)** — 选择识别语言、修正听写文字，并区分听写与语音编辑指令。
 - **[工作时间与外出自动拒绝](./skills/web/google-workspace/zh-CN/working-hours/SKILL.md)** — 标示每周工作时段，通过外出活动自动拒绝缺席期间的邀请。
 - **[XLOOKUP 精确、近似与逆向匹配](./skills/web/google-workspace/zh-CN/xlookup/SKILL.md)** — 指定查找方向、缺失值和匹配方式，一次返回多列。
+
+### [YouTube Studio](./skills/web/youtube-studio/zh-CN/INDEX.md)
+
+- **[广告适投性自我认证与人工审核](./skills/web/youtube-studio/zh-CN/ad-review/SKILL.md)** — 提交分级，解读广告受限状态，并对误判申请复核。
+- **[高级模式维度、筛选与比较](./skills/web/youtube-studio/zh-CN/advanced-mode/SKILL.md)** — 分清分组和筛选，绘制视频、时段或观众群的对比图。
+- **[内容分组与报告导出](./skills/web/youtube-studio/zh-CN/analytics-export/SKILL.md)** — 复用一组上传内容，将当前细分报告导出为 CSV 或 Google 表格。
+- **[配乐位置与音轨时长](./skills/web/youtube-studio/zh-CN/audio-editor/SKILL.md)** — 把授权音乐对齐到片段，区分普通配乐和版权主张中的歌曲替换。
+- **[音频库筛选与署名要求](./skills/web/youtube-studio/zh-CN/audio-library/SKILL.md)** — 筛选可用曲目，把许可要求的署名写入视频说明。
+- **[多语种自动配音与发布前检查](./skills/web/youtube-studio/zh-CN/auto-dubbing/SKILL.md)** — 控制自动生成的语言音轨，逐条审核后再发布。
+- **[脸部模糊处理与自定义跟踪区域](./skills/web/youtube-studio/zh-CN/blur/SKILL.md)** — 选择检测到的脸部，或控制矩形、椭圆形模糊区域的显示时段和运动。
+- **[横幅安全区域与视频水印时段](./skills/web/youtube-studio/zh-CN/branding/SKILL.md)** — 让文字留在跨设备安全区内，并设置频道水印的显示时间。
+- **[批量修改元数据、公开范围和播放列表](./skills/web/youtube-studio/zh-CN/bulk-edit/SKILL.md)** — 按筛选范围统一更改字段，保留各视频独有的文字。
+- **[带时间码的字幕上传与文件格式](./skills/web/youtube-studio/zh-CN/caption-files/SKILL.md)** — 保留 SRT 或 WebVTT 已有时间码，避免重新对齐原语音。
+- **[自动字幕校订与外部审校](./skills/web/youtube-studio/zh-CN/caption-review/SKILL.md)** — 纠正识别错误，交换带时间码的字幕文件并发布审校版本。
+- **[自动同步转写稿与手动输入字幕](./skills/web/youtube-studio/zh-CN/caption-sync/SKILL.md)** — 把无时间码的转写文字对齐语音，或用快捷键逐段录入。
+- **[频道标识名、个人资料链接与联系邮箱](./skills/web/youtube-studio/zh-CN/channel-profile/SKILL.md)** — 管理唯一的 @标识名，排列频道页面展示的外部链接。
+- **[剪除版权片段、替换或消除歌曲](./skills/web/youtube-studio/zh-CN/claim-edits/SKILL.md)** — 在原视频内移除被主张的内容，保留网址、观看次数和评论。
+- **[Content ID 政策与版权警示](./skills/web/youtube-studio/zh-CN/claim-status/SKILL.md)** — 识别主张方及对应片段，并判断视频能否继续播放。
+- **[评论筛选、提及与待审核队列](./skills/web/youtube-studio/zh-CN/comment-inbox/SKILL.md)** — 定位尚未回复的讨论，区分公开评论、待审核内容与提及。
+- **[图片帖、投票、测验与定时发布](./skills/web/youtube-studio/zh-CN/community-posts/SKILL.md)** — 选择帖子类型和观众范围，安排社区帖发布时间。
+- **[版权匹配工具与重复上传审核](./skills/web/youtube-studio/zh-CN/copyright-match/SKILL.md)** — 比对疑似重复上传的视频，按频道选择后续处理方式。
+- **[改动或合成内容与付费宣传声明](./skills/web/youtube-studio/zh-CN/disclosures/SKILL.md)** — 逐条视频分别声明逼真的合成内容和商业合作关系。
+- **[Content ID 异议与升级结果](./skills/web/youtube-studio/zh-CN/dispute-claim/SKILL.md)** — 按权利证明、错误识别或版权例外选择异议理由。
+- **[多语言音轨上传与替换](./skills/web/youtube-studio/zh-CN/dubbed-audio/SKILL.md)** — 在同一视频或短视频下发布录制好的配音，集中各语言版本的观看数据。
+- **[片尾画面布局与推荐逻辑](./skills/web/youtube-studio/zh-CN/end-screens/SKILL.md)** — 在最后 5 至 20 秒内安排推荐内容和订阅入口。
+- **[频道预告片、精选视频与首页版块](./skills/web/youtube-studio/zh-CN/home-layout/SKILL.md)** — 为尚未订阅的访客和回访订阅者分别设置主推视频。
+- **[信息卡片时间点与宣传语](./skills/web/youtube-studio/zh-CN/info-cards/SKILL.md)** — 让最多五张互动卡片在对应内容出现时显示。
+- **[实时聊天参与限制与管理员](./skills/web/youtube-studio/zh-CN/live-chat/SKILL.md)** — 限制聊天参与资格和发言频率，为直播安排管理员。
+- **[直播延迟、DVR 与自动启停](./skills/web/youtube-studio/zh-CN/live-latency/SKILL.md)** — 启动编码器前权衡互动延迟、缓冲和回看能力。
+- **[频道会员级别与福利](./skills/web/youtube-studio/zh-CN/memberships/SKILL.md)** — 配置按月付费的会员级别，并按级别提供内容。
+- **[手动和自动插播广告时段](./skills/web/youtube-studio/zh-CN/mid-rolls/SKILL.md)** — 在时长至少八分钟的创收视频中按自然停顿设置广告机会。
+- **[评论审核级别、屏蔽字词与用户列表](./skills/web/youtube-studio/zh-CN/moderation-rules/SKILL.md)** — 配置频道默认审核规则，区分可审核留言与隐藏用户的发言。
+- **[频道权限与委派角色](./skills/web/youtube-studio/zh-CN/permissions/SKILL.md)** — 委派发布、字幕或报表任务，控制收入数据和团队设置的访问权。
+- **[播放列表归属、顺序与公开范围](./skills/web/youtube-studio/zh-CN/playlists/SKILL.md)** — 整理已有上传，分别控制列表与单条视频的访问权限。
+- **[播客播放列表与分集排序](./skills/web/youtube-studio/zh-CN/podcast-playlists/SKILL.md)** — 指定播客节目、添加完整分集并设置收听顺序。
+- **[RSS 播客导入与分集替换](./skills/web/youtube-studio/zh-CN/podcast-rss/SKILL.md)** — 验证 Feed，避免重复导入，并重新导入修正后的录音。
+- **[即时首映与预定首映](./skills/web/youtube-studio/zh-CN/premieres/SKILL.md)** — 为预录视频安排公开观看页、倒计时和实时聊天。
+- **[展示次数、点击率与观看时长漏斗](./skills/web/youtube-studio/zh-CN/reach-funnel/SKILL.md)** — 从有效缩略图展示追踪到观看次数和平均观看时长。
+- **[实时观看次数与回访观众](./skills/web/youtube-studio/zh-CN/realtime-audience/SKILL.md)** — 分别解读短期估算流量和报告周期内的观众回访情况。
+- **[观众黏度的重要时刻与相对表现](./skills/web/youtube-studio/zh-CN/retention/SKILL.md)** — 对照播放画面和相似时长视频，解读留存曲线。
+- **[收入、RPM 与基于播放次数的 CPM](./skills/web/youtube-studio/zh-CN/revenue-metrics/SKILL.md)** — 按各指标的分母区分创作者收入和广告客户支出。
+- **[预定编码器直播与摄像头直播](./skills/web/youtube-studio/zh-CN/scheduled-live/SKILL.md)** — 选择采集方式，并将视频信号接入已预定的观看页。
+- **[购物商品标记与展示顺序](./skills/web/youtube-studio/zh-CN/shopping-tags/SKILL.md)** — 给上传视频关联相关目录商品，并控制优先展示顺序。
+- **[超级感谢开通与付费评论](./skills/web/youtube-studio/zh-CN/super-thanks/SKILL.md)** — 开启观众单次付费支持，查找醒目评论及对应收入。
+- **[缩略图对比测试与获胜版本切换](./skills/web/youtube-studio/zh-CN/thumbnail-testing/SKILL.md)** — 在桌面端同时测试两到三个版本，结合观看时长占比和结果标签选图。
+- **[浏览、推荐、搜索与外部流量](./skills/web/youtube-studio/zh-CN/traffic-sources/SKILL.md)** — 从流量来源深入到搜索词、引荐视频和外部网站。
+- **[多语言标题、说明与缩略图](./skills/web/youtube-studio/zh-CN/translated-metadata/SKILL.md)** — 为同一视频添加本地化搜索信息并保留原语言。
+- **[趋势搜索、内容空白与灵感](./skills/web/youtube-studio/zh-CN/trends-inspiration/SKILL.md)** — 研究观众需求，并用工作室的灵感工具进一步构思选题。
+- **[裁剪首尾与剪除中间片段](./skills/web/youtube-studio/zh-CN/trim-cut/SKILL.md)** — 原位缩短已发布的视频，保留网址、观看次数和评论。
+- **[发布前的版权与广告适投性检查](./skills/web/youtube-studio/zh-CN/upload-checks/SKILL.md)** — 确定发布时间前，分别查看版权和广告适投性结果。
+- **[浏览器上传默认值与单条覆盖](./skills/web/youtube-studio/zh-CN/upload-defaults/SKILL.md)** — 为今后从网页上传的视频预填元数据和公开范围。
+- **[手动时间戳与自动划分章节](./skills/web/youtube-studio/zh-CN/video-chapters/SKILL.md)** — 按时间规则划分章节，控制单条视频或整个频道的自动章节设置。
+- **[复用视频详细信息与添加时间点更正](./skills/web/youtube-studio/zh-CN/video-details/SKILL.md)** — 复制指定字段、设置源语言，保留原视频并添加内容更正。
+- **[私享邀请、不公开列出与定时发布](./skills/web/youtube-studio/zh-CN/visibility/SKILL.md)** — 控制谁能观看视频以及何时公开。
 
 ## 游戏 (`games`)
 

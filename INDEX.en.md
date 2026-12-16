@@ -3283,6 +3283,51 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 - **[Wait, Wait to Return and nonblocking feedback](./skills/system/macos-shortcuts/en/wait-comment/SKILL.md)** — Choose a timed delay, a return to Shortcuts or a confirmation dialog.
 - **[Find, move and resize windows across displays](./skills/system/macos-shortcuts/en/window-layout/SKILL.md)** — Target the intended window before applying display, position and size controls.
 
+### [Raycast](./skills/system/raycast/en/INDEX.md)
+
+- **[Read the Action Panel and run secondary actions](./skills/system/raycast/en/action-panel/SKILL.md)** — Check what Return will do to the selected result before using a shortcut.
+- **[Find, branch and organize AI chats](./skills/system/raycast/en/ai-chat/SKILL.md)** — Search messages within one thread or across the sidebar and explore a separate continuation.
+- **[Turn selected text into a reusable AI Command](./skills/system/raycast/en/ai-commands/SKILL.md)** — Build a prompt with runtime inputs and decide whether the result replaces the selection.
+- **[Reuse a model, instructions and tools with Presets](./skills/system/raycast/en/ai-presets/SKILL.md)** — Switch roles and tools mid-conversation or launch a new chat with a saved configuration.
+- **[Assign aliases and global hotkeys](./skills/system/raycast/en/aliases-hotkeys/SKILL.md)** — Use a short search prefix for occasional commands and a direct shortcut for frequent ones.
+- **[Filter, pin and paste clipboard entries](./skills/system/raycast/en/clipboard-history/SKILL.md)** — Find a previous copy by type and choose whether to insert it or restore it to the clipboard.
+- **[Choose Cloud Sync categories and check progress](./skills/system/raycast/en/cloud-sync/SKILL.md)** — Control what follows your account, what stays on each Mac and how to handle a stalled sync.
+- **[Build a custom Almost Maximize command](./skills/system/raycast/en/custom-window/SKILL.md)** — Use a centered percentage frame for equal margins or pin a fixed size with offsets.
+- **[Calculate date intervals and time zones](./skills/system/raycast/en/dates-timezones/SKILL.md)** — Count weekdays, add a duration to a date and convert a meeting time between cities.
+- **[Launch commands from external deeplinks](./skills/system/raycast/en/deeplinks/SKILL.md)** — Copy a command URL for Shortcuts, Obsidian or a browser and pass optional search text.
+- **[Move windows across displays and Spaces](./skills/system/raycast/en/displays-spaces/SKILL.md)** — Target a physical screen or a macOS desktop while controlling which window has focus.
+- **[Search symbols and paste multiple emoji](./skills/system/raycast/en/emoji-symbols/SKILL.md)** — Add personal keywords, paste variants and keep the picker open for another insertion.
+- **[Route unmatched searches to fallback commands](./skills/system/raycast/en/fallback-commands/SKILL.md)** — Pass the original query to a search engine, a script or Quick AI without typing it twice.
+- **[Preview files, reveal them and copy paths](./skills/system/raycast/en/file-actions/SKILL.md)** — Move from a filename match to metadata, Quick Look or the enclosing Finder folder.
+- **[Filter File Search and control indexing](./skills/system/raycast/en/file-filters/SKILL.md)** — Separate folder queries, name matches, document content and text recognized in screenshots.
+- **[Toggle floating Raycast Notes and pin a note](./skills/system/raycast/en/floating-notes/SKILL.md)** — Keep a scratchpad above other apps and return to the right page from the keyboard.
+- **[Tile halves and cycle window widths](./skills/system/raycast/en/half-cycle/SKILL.md)** — Bind left and right placement to Hyper shortcuts and decide what repeated presses do.
+- **[Exclude apps and set clipboard retention](./skills/system/raycast/en/history-privacy/SKILL.md)** — Stop future recording from selected apps and remove previously captured data separately.
+- **[Turn Caps Lock into a Hyper Key](./skills/system/raycast/en/hyper-key/SKILL.md)** — Choose the modifier combination, single-tap behavior and command that each chord runs.
+- **[Search the frontmost app’s menu bar](./skills/system/raycast/en/menu-items/SKILL.md)** — Run nested macOS menu actions by name while keeping the document selection intact.
+- **[Join meetings from My Schedule and the menu bar](./skills/system/raycast/en/my-schedule/SKILL.md)** — Choose calendars, surface upcoming calls and distinguish opening an event from joining it.
+- **[Format Markdown and toggle tasks in Notes](./skills/system/raycast/en/notes-markdown/SKILL.md)** — Combine line prefixes, inline shortcuts and the Format menu in the floating editor.
+- **[Edit copied text and extract words from images](./skills/system/raycast/en/paste-formats/SKILL.md)** — Choose a stored format, strip styling once or extract searchable text from a screenshot.
+- **[Send a Root Search question to Quick AI](./skills/system/raycast/en/quick-ai/SKILL.md)** — Use Tab for a one-off question, compare models and move the conversation into AI Chat.
+- **[Build Quicklink queries and control URL encoding](./skills/system/raycast/en/quicklink-arguments/SKILL.md)** — Pass typed arguments or selected text into a URL without breaking its query string.
+- **[Open a Quicklink in a specific app](./skills/system/raycast/en/quicklink-targets/SKILL.md)** — Save a web page, local folder or app URL and override its default handler on Mac.
+- **[Hide apps, quit in bulk or end one process](./skills/system/raycast/en/quit-apps/SKILL.md)** — Keep chosen apps running and distinguish a normal quit from forced termination.
+- **[Center, maximize and restore window bounds](./skills/system/raycast/en/resize-restore/SKILL.md)** — Choose which dimensions change and recover the previous position after resizing.
+- **[Tune Root Search sources and Favorites](./skills/system/raycast/en/root-search/SKILL.md)** — Separate which items can appear, how closely they must match and what shows before typing.
+- **[Register a Script Command and its input fields](./skills/system/raycast/en/script-directory/SKILL.md)** — Expose a local script in Root Search with a title and up to three typed arguments.
+- **[Select a script output mode and refresh interval](./skills/system/raycast/en/script-output/SKILL.md)** — Show script output in the command list, a notification, a floating message or a full results view.
+- **[Export encrypted settings and restore selected data](./skills/system/raycast/en/settings-backup/SKILL.md)** — Choose a portable backup, schedule recurring exports or recover only selected categories.
+- **[Move snippet libraries with JSON](./skills/system/raycast/en/snippet-json/SKILL.md)** — Preserve names, text and triggers in an editable file and handle duplicate keywords.
+- **[Control snippet keywords and delimiters](./skills/system/raycast/en/snippet-keywords/SKILL.md)** — Expand abbreviations in text fields and keep specific apps out of automatic expansion.
+- **[Fill snippets with live values and arguments](./skills/system/raycast/en/snippet-placeholders/SKILL.md)** — Combine a date stamp, clipboard text, named inputs and a single caret position.
+- **[Give Raycast the Spotlight shortcut](./skills/system/raycast/en/spotlight-key/SKILL.md)** — Open Raycast with ⌘Space while keeping Spotlight indexing available for file contents.
+- **[Install extensions and trim their command lists](./skills/system/raycast/en/store-extensions/SKILL.md)** — Configure service access and keep only the commands you want in Root Search.
+- **[Switch by window title or toggle an app](./skills/system/raycast/en/switch-windows/SKILL.md)** — Find one document among several open windows or bring an entire app forward.
+- **[Lock, sleep and toggle Mac settings](./skills/system/raycast/en/system-actions/SKILL.md)** — Pick the scope of a system action, from sleeping only the displays to changing audio output levels.
+- **[Convert units, currencies and percentages](./skills/system/raycast/en/unit-currency/SKILL.md)** — Enter natural-language expressions in Root Search and choose formatted or numeric output.
+- **[Choose thirds, fourths, quarters and sixths](./skills/system/raycast/en/window-fractions/SKILL.md)** — Match command names to full-height columns or two-row grid positions.
+- **[Save multi-app layouts for each display setup](./skills/system/raycast/en/window-layouts/SKILL.md)** — Capture visible windows or build a Pro layout with app targets, positions and launch arguments.
+
 ## Web & Cloud (`web`)
 
 ### [Cloudflare Dashboard](./skills/web/cloudflare/en/INDEX.md)
@@ -3500,6 +3545,60 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 - **[Voice typing and spoken editing commands](./skills/web/google-workspace/en/voice-typing/SKILL.md)** — Select a recognition language, correct dictated text and distinguish dictation from voice commands.
 - **[Working hours and out-of-office declines](./skills/web/google-workspace/en/working-hours/SKILL.md)** — Signal recurring availability and use an absence event to decline invitations during time away.
 - **[XLOOKUP exact, approximate and reverse matches](./skills/web/google-workspace/en/xlookup/SKILL.md)** — Choose a lookup direction, supply a missing value and return several columns from one match.
+
+### [YouTube Studio](./skills/web/youtube-studio/en/INDEX.md)
+
+- **[Ad suitability self-certification and human review](./skills/web/youtube-studio/en/ad-review/SKILL.md)** — Submit ratings, interpret limited ads and request review of an incorrect decision.
+- **[Advanced Mode dimensions, filters and comparisons](./skills/web/youtube-studio/en/advanced-mode/SKILL.md)** — Separate grouping from filtering and chart comparable videos, periods or audiences.
+- **[Content groups and report exports](./skills/web/youtube-studio/en/analytics-export/SKILL.md)** — Reuse a defined set of uploads and export its current breakdown to CSV or Google Sheets.
+- **[Music placement and track duration](./skills/web/youtube-studio/en/audio-editor/SKILL.md)** — Fit licensed music to a section and distinguish ordinary mixing from a claim replacement.
+- **[Audio Library filters and attribution](./skills/web/youtube-studio/en/audio-library/SKILL.md)** — Find reusable tracks and carry license credits into the video description.
+- **[Automatic dubbing and review before release](./skills/web/youtube-studio/en/auto-dubbing/SKILL.md)** — Control generated language tracks and withhold individual dubs pending review.
+- **[Face blur and tracked custom masks](./skills/web/youtube-studio/en/blur/SKILL.md)** — Select detected faces or control a rectangular or oval blur region over time.
+- **[Banner cropping and video watermark timing](./skills/web/youtube-studio/en/branding/SKILL.md)** — Keep text inside the cross-device crop and set when the channel watermark appears.
+- **[Bulk metadata, visibility and playlist actions](./skills/web/youtube-studio/en/bulk-edit/SKILL.md)** — Apply one field change to a filtered set while preserving video-specific text.
+- **[Timed subtitle uploads and file formats](./skills/web/youtube-studio/en/caption-files/SKILL.md)** — Import timed SRT or WebVTT cues without realigning them to the spoken language.
+- **[Automatic caption corrections and external review](./skills/web/youtube-studio/en/caption-review/SKILL.md)** — Revise recognition errors, exchange timed files and publish a reviewed caption track.
+- **[Auto-sync transcripts and manual caption entry](./skills/web/youtube-studio/en/caption-sync/SKILL.md)** — Align untimed transcripts to speech or step through the recording with keyboard controls.
+- **[Channel handle, profile links and contact address](./skills/web/youtube-studio/en/channel-profile/SKILL.md)** — Manage the unique @name and order the external links shown on the channel page.
+- **[Trim claimed material, replace or erase a song](./skills/web/youtube-studio/en/claim-edits/SKILL.md)** — Remove a claimed interval in place while preserving the existing URL, views and comments.
+- **[Content ID policies and copyright strikes](./skills/web/youtube-studio/en/claim-status/SKILL.md)** — Identify who claimed which segment and whether the video remains available.
+- **[Comment filters, mentions and held replies](./skills/web/youtube-studio/en/comment-inbox/SKILL.md)** — Locate unanswered threads and distinguish public conversations from held comments or mentions.
+- **[Image posts, polls, quizzes and scheduling](./skills/web/youtube-studio/en/community-posts/SKILL.md)** — Select a post format and schedule a community update with the correct audience.
+- **[Copyright Match Tool and re-upload review](./skills/web/youtube-studio/en/copyright-match/SKILL.md)** — Compare potential copies of your uploads and choose an action for each channel.
+- **[Altered content and paid promotion disclosures](./skills/web/youtube-studio/en/disclosures/SKILL.md)** — Record realistic synthetic media and commercial relationships independently on each upload.
+- **[Content ID disputes and escalation outcomes](./skills/web/youtube-studio/en/dispute-claim/SKILL.md)** — Match the dispute reason to documented rights, misidentification or a copyright exception.
+- **[Multi-language audio uploads and replacement](./skills/web/youtube-studio/en/dubbed-audio/SKILL.md)** — Publish a recorded dub for an existing video or Short without splitting its audience across uploads.
+- **[End screen layouts and recommendations](./skills/web/youtube-studio/en/end-screens/SKILL.md)** — Place timed recommendations and subscription targets in the last 5–20 seconds.
+- **[Channel trailer, featured video and Home sections](./skills/web/youtube-studio/en/home-layout/SKILL.md)** — Present different video spotlights to prospective and returning subscribers.
+- **[Info card timing and teaser text](./skills/web/youtube-studio/en/info-cards/SKILL.md)** — Align up to five interactive cards with relevant moments in a video.
+- **[Live chat participation and moderators](./skills/web/youtube-studio/en/live-chat/SKILL.md)** — Limit participation, pace messages and assign moderators for a live event.
+- **[Stream latency, DVR and automatic start or stop](./skills/web/youtube-studio/en/live-latency/SKILL.md)** — Balance interaction delay, buffering and playback controls before starting the encoder.
+- **[Channel membership levels and perks](./skills/web/youtube-studio/en/memberships/SKILL.md)** — Set up recurring memberships and target content to qualifying levels.
+- **[Manual and automatic mid-roll ad slots](./skills/web/youtube-studio/en/mid-rolls/SKILL.md)** — Place ad opportunities at natural breaks in monetized videos at least eight minutes long.
+- **[Moderation levels, blocked terms and user lists](./skills/web/youtube-studio/en/moderation-rules/SKILL.md)** — Set channel defaults and distinguish reviewable messages from hidden users.
+- **[Channel permissions and delegated roles](./skills/web/youtube-studio/en/permissions/SKILL.md)** — Delegate publishing, subtitles or reporting while controlling access to revenue and team settings.
+- **[Playlist membership, order and visibility](./skills/web/youtube-studio/en/playlists/SKILL.md)** — Organize existing uploads while keeping list access separate from video access.
+- **[Podcast playlists and episode ordering](./skills/web/youtube-studio/en/podcast-playlists/SKILL.md)** — Designate a show, add full episodes and choose a listening order.
+- **[RSS podcast ingestion and episode replacement](./skills/web/youtube-studio/en/podcast-rss/SKILL.md)** — Verify a feed, avoid duplicate imports and replace a corrected recording.
+- **[Instant and scheduled Premieres](./skills/web/youtube-studio/en/premieres/SKILL.md)** — Coordinate a prerecorded release with a public watch page, countdown and live chat.
+- **[Impressions, CTR and watch time funnel](./skills/web/youtube-studio/en/reach-funnel/SKILL.md)** — Trace registered thumbnail exposure through views and average view duration.
+- **[Realtime views and returning viewers](./skills/web/youtube-studio/en/realtime-audience/SKILL.md)** — Read short-term estimated activity separately from audience loyalty over a reporting period.
+- **[Key moments and relative audience retention](./skills/web/youtube-studio/en/retention/SKILL.md)** — Read the retention curve against playback and comparable videos of similar length.
+- **[Revenue, RPM and playback-based CPM](./skills/web/youtube-studio/en/revenue-metrics/SKILL.md)** — Reconcile creator earnings with advertiser spending using the right denominators.
+- **[Scheduled encoder streams and webcam events](./skills/web/youtube-studio/en/scheduled-live/SKILL.md)** — Choose a capture method and connect to the scheduled watch page.
+- **[Shopping product tags and display order](./skills/web/youtube-studio/en/shopping-tags/SKILL.md)** — Connect relevant catalog entries to an upload and control which products appear first.
+- **[Super Thanks activation and paid comments](./skills/web/youtube-studio/en/super-thanks/SKILL.md)** — Enable one-time viewer contributions and find their highlighted comments and revenue.
+- **[Test & Compare thumbnails and select a winner](./skills/web/youtube-studio/en/thumbnail-testing/SKILL.md)** — Run a desktop A/B/C experiment and interpret watch time share alongside the result label.
+- **[Browse, suggested, search and external traffic](./skills/web/youtube-studio/en/traffic-sources/SKILL.md)** — Drill from traffic source categories into queries, referring videos and websites.
+- **[Translated titles, descriptions and thumbnails](./skills/web/youtube-studio/en/translated-metadata/SKILL.md)** — Attach local search metadata to a single video while preserving the original language.
+- **[Trends searches, content gaps and Inspiration](./skills/web/youtube-studio/en/trends-inspiration/SKILL.md)** — Explore audience demand and develop a topic using Studio’s separate idea tools.
+- **[Trim edges and cut interior segments](./skills/web/youtube-studio/en/trim-cut/SKILL.md)** — Shorten a published video in place while retaining its URL, views and comments.
+- **[Upload checks before publication](./skills/web/youtube-studio/en/upload-checks/SKILL.md)** — Read copyright and advertiser suitability results before choosing a release time.
+- **[Browser upload defaults and overrides](./skills/web/youtube-studio/en/upload-defaults/SKILL.md)** — Prepare reusable metadata and privacy choices for future web uploads.
+- **[Manual timestamps and automatic chapters](./skills/web/youtube-studio/en/video-chapters/SKILL.md)** — Create valid chapter boundaries and control automatic segmentation per video or channel.
+- **[Reusing video details and adding timed corrections](./skills/web/youtube-studio/en/video-details/SKILL.md)** — Copy selected fields, set the source language and publish corrections without replacing the video.
+- **[Private sharing, unlisted links and scheduled release](./skills/web/youtube-studio/en/visibility/SKILL.md)** — Choose who can open a video and when it becomes public.
 
 ## Games (`games`)
 
