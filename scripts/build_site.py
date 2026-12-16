@@ -10,7 +10,8 @@ from pathlib import Path
 from jinja2 import Environment, FileSystemLoader, StrictUndefined
 from markdown_it import MarkdownIt
 
-from build_index import ROOT, parse_frontmatter
+from build_index import RAW_BASE_URL, ROOT, SITE_BASE_URL, parse_frontmatter
+from export_agent_skills import export_app_zips
 
 SITE = ROOT / "site"
 DIST = ROOT / "dist"
@@ -52,6 +53,80 @@ def publish(directory, template, **context):
     root = "../" * len(Path(directory).parts) or "./"
     page = TEMPLATES.get_template(template).render(root=root, **context)
     (folder / "index.html").write_text(page.lstrip(), encoding="utf-8")
+
+
+def publish_machine_endpoints(catalog, apps):
+    """Publish lightweight per-app JSON/JSONL catalogs, llms-full.txt, and agentskills.io ZIPs."""
+    api_dir = DIST / "api"
+    app_api_dir = api_dir / "apps"
+    app_api_dir.mkdir(parents=True, exist_ok=True)
+
+    skills_by_app_lang = defaultdict(list)
+    for skill in catalog["skills"]:
+        skills_by_app_lang[(skill["app"], skill["lang"])].append(skill)
+
+    registry_apps = []
+    for app in sorted(apps.values(), key=lambda a: (a["category"], a["id"])):
+        app_id = app["id"]
+        endpoints = {}
+        for lang in app["languages"]:
+            lang_skills = sorted(skills_by_app_lang[(app_id, lang)], key=lambda s: s["slug"])
+            payload = {
+                "schemaVersion": catalog.get("schemaVersion", 1),
+                "app": app,
+                "lang": lang,
+                "skillCount": len(lang_skills),
+                "skills": lang_skills,
+            }
+            (app_api_dir / f"{app_id}.{lang}.json").write_text(
+                json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+            )
+            jsonl_lines = [json.dumps(s, ensure_ascii=False) for s in lang_skills]
+            (app_api_dir / f"{app_id}.{lang}.jsonl").write_text(
+                "\n".join(jsonl_lines) + ("\n" if jsonl_lines else ""), encoding="utf-8"
+            )
+            endpoints[lang] = {
+                "indexUrl": f"{SITE_BASE_URL}/skills/{app['category']}/{app_id}/{lang}/INDEX.md",
+                "rawIndexUrl": f"{RAW_BASE_URL}/skills/{app['category']}/{app_id}/{lang}/INDEX.md",
+                "jsonUrl": f"{SITE_BASE_URL}/api/apps/{app_id}.{lang}.json",
+                "jsonlUrl": f"{SITE_BASE_URL}/api/apps/{app_id}.{lang}.jsonl",
+                "agentSkillsZipUrl": f"{SITE_BASE_URL}/downloads/agent-skills/{app_id}-{lang}.zip",
+            }
+        registry_apps.append({**app, "endpoints": endpoints})
+
+    registry = {
+        "schemaVersion": catalog.get("schemaVersion", 1),
+        "repo": catalog.get("repo"),
+        "siteBaseUrl": catalog.get("siteBaseUrl", SITE_BASE_URL),
+        "rawBaseUrl": catalog.get("rawBaseUrl", RAW_BASE_URL),
+        "categories": catalog["categories"],
+        "languages": catalog["languages"],
+        "appCount": len(registry_apps),
+        "totalSkillCount": len(catalog["skills"]),
+        "apps": registry_apps,
+    }
+    (api_dir / "apps.json").write_text(
+        json.dumps(registry, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
+    )
+
+    # Full flat skill listing at /llms-full.txt (keeps /llms.txt compact)
+    full_lines = [
+        "# Skydive Skills — Full Skill Index",
+        "",
+        f"> Complete flat listing of all {len(catalog['skills'])} skills across {len(apps)} applications. For a compact map, read {SITE_BASE_URL}/llms.txt.",
+        "",
+    ]
+    for s in sorted(
+        catalog["skills"],
+        key=lambda item: (item["category"], item["app"], item["lang"], item["slug"]),
+    ):
+        full_lines.append(f"- [{s['appName']} / {s['lang']} / {s['title']}]({s['rawUrl']}): {s['description']}")
+    full_lines.append("")
+    (DIST / "llms-full.txt").write_text("\n".join(full_lines), encoding="utf-8")
+
+    # Strict agentskills.io per-app, per-language ZIP archives
+    zips = export_app_zips(catalog, DIST / "downloads" / "agent-skills")
+    return len(zips)
 
 
 def main():
@@ -101,7 +176,11 @@ def main():
                 if assets.is_dir():
                     shutil.copytree(assets, DIST / skill["webPath"] / "assets")
 
-    print(f"Built home, {len(apps)} app pages and {len(catalog['skills'])} readers in dist/")
+    zip_count = publish_machine_endpoints(catalog, apps)
+    print(
+        f"Built home, {len(apps)} app pages, {len(catalog['skills'])} readers, "
+        f"per-app JSON/JSONL APIs, llms-full.txt and {zip_count} agentskills.io ZIPs in dist/"
+    )
 
 
 if __name__ == "__main__":

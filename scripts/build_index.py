@@ -57,6 +57,7 @@ REQUIRED_SKILL_FIELDS = [
 ]
 
 FRONTMATTER_RE = re.compile(r"^---\s*\n(.*?)\n---\s*\n(.*)$", re.DOTALL)
+VALID_SKILL_NAME_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 MD_IMAGE_RE = re.compile(r"!\[[^\]]*\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)")
 HTML_IMG_RE = re.compile(r'<img[^>]+src=["\']([^"\']+)["\']', re.IGNORECASE)
 
@@ -102,6 +103,7 @@ def collect_data(strict_parity: bool = True) -> tuple[list[dict[str, Any]], list
     errors: list[str] = []
     apps: list[dict[str, Any]] = []
     skills: list[dict[str, Any]] = []
+    seen_skill_names: dict[tuple[str, str], str] = {}
 
     if not SKILLS_DIR.exists():
         return apps, skills, errors
@@ -177,6 +179,22 @@ def collect_data(strict_parity: bool = True) -> tuple[list[dict[str, Any]], list
                         errors.append(
                             f"{skill_file.relative_to(ROOT)}: frontmatter lang `{fm.get('lang')}` != `{lang}`"
                         )
+
+                    skill_name = str(fm.get("name", "")).strip()
+                    if skill_name:
+                        if not VALID_SKILL_NAME_RE.fullmatch(skill_name) or len(skill_name) > 64:
+                            errors.append(
+                                f"{skill_file.relative_to(ROOT)}: invalid skill name `{skill_name}` "
+                                "(must be lowercase alphanumeric + hyphens, <= 64 chars)"
+                            )
+                        name_key = (lang, skill_name)
+                        if name_key in seen_skill_names:
+                            errors.append(
+                                f"{skill_file.relative_to(ROOT)}: duplicate skill name `{skill_name}` for lang `{lang}` "
+                                f"(already used by {seen_skill_names[name_key]})"
+                            )
+                        else:
+                            seen_skill_names[name_key] = skill_file.relative_to(ROOT).as_posix()
 
                     assets, img_errors = validate_skill_images(skill_file, body)
                     errors.extend(img_errors)
@@ -367,14 +385,16 @@ def generate_global_indices(
         if write_if_changed(out_path, "\n".join(lines), check_only):
             changed.append(out_path)
 
-    # llms.txt
+    # Compact llms.txt entrypoint (maps to per-app indices, lightweight JSON APIs, and llms-full.txt)
     llms_lines = [
         "# Skydive Skills",
         "",
-        "> Curated, self-contained GUI tutorials and reference guides for professional desktop applications, built for OpenAI Skydive and computer-use agents.",
+        "> Curated, atomic, self-contained GUI reference guides for professional desktop applications, built for OpenAI Skydive and computer-use agents.",
         "",
-        f"- Web Browser & Search: {SITE_BASE_URL}/",
-        f"- Machine Catalog JSON: {SITE_BASE_URL}/catalog.json",
+        f"- Web Search & Reader: {SITE_BASE_URL}/",
+        f"- Compact App Registry JSON: {SITE_BASE_URL}/api/apps.json",
+        f"- Full Skill Listing (`llms-full.txt`): {SITE_BASE_URL}/llms-full.txt",
+        f"- Full Machine Catalog JSON: {SITE_BASE_URL}/catalog.json",
         f"- Raw Catalog JSON: {RAW_BASE_URL}/catalog.json",
         "",
         "## Language Indices",
@@ -387,12 +407,15 @@ def generate_global_indices(
     for app in sorted(apps, key=lambda a: (a["category"], a["id"])):
         langs_str = ", ".join(app["languages"])
         desc = app["description"].get("en", "")
-        llms_lines.append(
-            f"- [{app['name']}]({RAW_BASE_URL}/{app['indexPath']}) ({app['category']}; langs: {langs_str}; {app['uniqueSkillCount']} skills): {desc}"
+        lang_links = " · ".join(
+            f"[`{l}` index]({RAW_BASE_URL}/skills/{app['category']}/{app['id']}/{l}/INDEX.md) "
+            f"([json]({SITE_BASE_URL}/api/apps/{app['id']}.{l}.json), "
+            f"[zip]({SITE_BASE_URL}/downloads/agent-skills/{app['id']}-{l}.zip))"
+            for l in app["languages"]
         )
-    llms_lines.extend(["", "## All Skills (Raw Markdown)", ""])
-    for s in sorted(skills, key=lambda item: (item["category"], item["app"], item["lang"], item["slug"])):
-        llms_lines.append(f"- [{s['appName']} / {s['lang']} / {s['title']}]({s['rawUrl']}): {s['description']}")
+        llms_lines.append(
+            f"- **[{app['name']}]({RAW_BASE_URL}/{app['indexPath']})** (`{app['category']}`; langs: {langs_str}; {app['uniqueSkillCount']} skills): {desc} — {lang_links}"
+        )
     llms_lines.append("")
 
     llms_path = ROOT / "llms.txt"
