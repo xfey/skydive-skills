@@ -1,0 +1,276 @@
+# KiCad Skills Index (English)
+
+Electronic design suite for hierarchical schematics, circuit simulation, PCB layout, 3D inspection and fabrication outputs.
+
+## Schematic
+
+- **[Project templates, archives and version upgrades](./project-templates/SKILL.md)**
+  - Start with reusable settings and preserve a reopenable copy when moving from 8.0 to 9.0.
+  - `Project Manager` · `Project Templates` · `Archive Project` · `.kicad_pro` · `Standalone Mode`
+- **[Command lookup and editor-specific hotkeys](./hotkey-editor/SKILL.md)**
+  - Look up an action in the active editor, resolve conflicts and import earlier bindings.
+  - `Project Manager` · `List Hotkeys` · `Preferences` · `user.hotkeys` · `Import Hotkeys`
+- **[Symbol placement, units and pin alignment](./symbol-placement/SKILL.md)**
+  - Pick a library symbol and place its connection points on the schematic grid.
+  - `Schematic Editor` · `Place Symbols` · `Units` · `Pin Grid` · `A`
+- **[Wire posture, branches and junctions](./wires-junctions/SKILL.md)**
+  - Distinguish a connected branch from a crossing and reshape wires without losing their endpoints.
+  - `Schematic Editor` · `Draw Wires` · `Junction` · `Wire Posture` · `W`
+- **[Vector buses, group buses and wire entries](./bus-entries/SKILL.md)**
+  - Break named members out of a bus and reuse signal groups through aliases.
+  - `Schematic Editor` · `Bus Entry` · `Unfold from Bus` · `Vector Bus` · `Bus Alias`
+- **[Local, global and hierarchical label scope](./net-labels/SKILL.md)**
+  - Choose which copies of a net name connect across sheets and repeated instances.
+  - `Schematic Editor` · `Local Label` · `Global Label` · `Hierarchical Label` · `Net Name`
+- **[Reusable sheets and sheet pin synchronization](./sheet-pins/SKILL.md)**
+  - Connect child labels to parent pins while keeping file reuse distinct from instance identity.
+  - `Schematic Editor` · `Hierarchical Sheet` · `Sheet Pin` · `Sync Sheet Pins` · `Subsheet`
+- **[Power net names and PWR_FLAG drivers](./power-flags/SKILL.md)**
+  - Separate the global rail name from ERC’s requirement for a power output.
+  - `Schematic Editor` · `Power Symbols` · `PWR_FLAG` · `Power Input` · `ERC`
+- **[Intentional open pins and no-connect flags](./no-connect/SKILL.md)**
+  - Record an intentional open circuit at a specific pin and distinguish it from a forbidden connection.
+  - `Schematic Editor` · `No Connect` · `Unconnected Pin` · `ERC` · `Q`
+- **[Pin helpers, label conversion and swapping](./pin-helpers/SKILL.md)**
+  - Break out selected pins in parallel and rearrange labels without redrawing wires.
+  - `Schematic Editor` · `Pin Helpers` · `Change To` · `Swap` · `Net Label`
+- **[Net class directives and schematic rule areas](./netclass-directives/SKILL.md)**
+  - Apply routing policy to a net, bus or region while preserving signal names.
+  - `Schematic Editor` · `Directive Labels` · `Net Classes` · `Rule Areas` · `Class Priority`
+- **[Schematic design block libraries and insertion](./design-blocks/SKILL.md)**
+  - Save a reusable selection and choose between inline copies and sheet placement in KiCad 9.
+  - `Schematic Editor` · `Design Blocks` · `Block Libraries` · `Place as Sheet` · `Shift+B`
+
+## Integration
+
+- **[Project text variables and field substitution](./project-variables/SKILL.md)**
+  - Reuse revision strings and live field values across schematic and board text.
+  - `Schematic Editor` · `Text Variables` · `Field Substitution` · `PROJECTNAME` · `Schematic Setup`
+- **[Embedded fonts, documents and models](./embedded-files/SKILL.md)**
+  - Choose which design file owns a portable copy of an external resource in KiCad 9.
+  - `Schematic Editor` · `Embedded Files` · `Embed Fonts` · `kicad-embed` · `3D Models`
+- **[Reference annotation scope and numbering](./annotation/SKILL.md)**
+  - Assign unique designators while retaining existing board references.
+  - `Schematic Editor` · `Annotate Schematic` · `Reference Designators` · `Auto-annotation` · `Numbering`
+- **[Bulk symbol fields and grouped edits](./symbol-fields/SKILL.md)**
+  - Edit attributes in a spreadsheet while controlling which symbols share each change.
+  - `Schematic Editor` · `Symbol Fields Table` · `Group By` · `Virtual Fields` · `DNP`
+- **[Footprint assignment filters and equivalence files](./footprint-assignment/SKILL.md)**
+  - Match symbols with library footprints by package, pad count and reusable value mappings.
+  - `Schematic Editor` · `Assign Footprints` · `Footprint Filters` · `Pin Count` · `.equ`
+- **[ERC markers, pin conflicts and exclusions](./erc-exclusions/SKILL.md)**
+  - Trace violations to connection points and choose between a local exception and a project rule change.
+  - `Schematic Editor` · `Electrical Rules Checker` · `ERC` · `Pin Conflicts Map` · `Exclusions`
+- **[Cross-probing, net highlighting and navigation](./cross-probing/SKILL.md)**
+  - Follow a signal between sheets, symbol pins and PCB copper in one project.
+  - `Schematic Editor` · `Cross-probing` · `Highlight Net` · `Net Navigator` · `Search`
+- **[SPICE model selection and pin mapping](./spice-models/SKILL.md)**
+  - Bind a built-in or external simulation model and map the symbol to its terminal order.
+  - `Schematic Editor` · `SPICE` · `Simulation Model` · `Pin Assignments` · `ngspice`
+- **[SPICE analysis tabs, probes and tuning](./spice-analysis/SKILL.md)**
+  - Run an analysis, plot node or branch signals and compare cursor readings while tuning values.
+  - `Schematic Editor` · `Simulator` · `SPICE` · `Probe Schematic` · `Transient Analysis`
+- **[Forward annotation and footprint relinking](./update-pcb/SKILL.md)**
+  - Transfer net and footprint changes while preserving the identity of placed components.
+  - `Schematic Editor` · `Update PCB from Schematic` · `Forward Annotation` · `Relink` · `F8`
+- **[Board-based reannotation and schematic updates](./back-annotation/SKILL.md)**
+  - Renumber footprints by physical location and transfer selected changes back to symbols.
+  - `PCB Editor` · `Geographical Reannotate` · `Update Schematic from PCB` · `Back Annotation`
+
+## Libraries
+
+- **[Global and project library tables](./library-tables/SKILL.md)**
+  - Resolve library nicknames and keep project paths portable between workstations.
+  - `Schematic Editor` · `Global Libraries` · `Project Specific Libraries` · `sym-lib-table` · `fp-lib-table`
+- **[Pin Table grouping and alternate functions](./pin-table/SKILL.md)**
+  - Bulk-edit pin types and names while keeping package numbering stable.
+  - `Symbol Editor` · `Pin Table` · `Electrical Type` · `Alternate Pin Functions` · `Symbol Checker`
+- **[Multi-unit symbols and synchronized pins](./multi-unit-symbols/SKILL.md)**
+  - Separate package sections, shared graphics and alternate representations.
+  - `Symbol Editor` · `Multi-unit Symbol` · `Synchronized Pins Mode` · `De Morgan` · `Units`
+- **[Derived symbols and footprint filters](./derived-symbols/SKILL.md)**
+  - Share graphics and pins across variants while overriding part-specific fields.
+  - `Symbol Editor` · `Derived Symbol` · `Base Symbol` · `Footprint Filters` · `Symbol Fields`
+- **[Comparing and refreshing placed library items](./library-updates/SKILL.md)**
+  - Control which library changes overwrite local symbol and footprint edits.
+  - `Schematic Editor` · `Update Symbols from Library` · `Update Footprints from Library` · `Compare Footprint`
+- **[Footprint creation, anchor and assembly attributes](./footprint-anchor/SKILL.md)**
+  - Set a library origin and fabrication type that carry through to board placement and exports.
+  - `Footprint Editor` · `New Footprint` · `Footprint Wizard` · `Footprint Anchor` · `Mounting Type`
+- **[SMD, plated and non-plated pad stacks](./pad-properties/SKILL.md)**
+  - Match pad type, copper layers, drill geometry and electrical numbering.
+  - `Footprint Editor` · `Pad Properties` · `SMD` · `THT` · `NPTH`
+- **[Mask expansion and stencil aperture offsets](./mask-paste/SKILL.md)**
+  - Calculate opening sizes and distinguish inherited clearance from an explicit zero.
+  - `Footprint Editor` · `Solder Mask` · `Solder Paste` · `Clearance Overrides` · `Stencil`
+- **[Custom pad primitives and anchor placement](./custom-pads/SKILL.md)**
+  - Combine copper shapes into a single pad and control where tracks attach.
+  - `Footprint Editor` · `Custom Pad` · `Pad Edit Mode` · `Anchor` · `Graphic Shapes`
+- **[Footprint arrays, pitch and pad numbering](./pad-arrays/SKILL.md)**
+  - Generate regular pad patterns with sequential or coordinate-based numbering.
+  - `Footprint Editor` · `Create Array` · `Pad Numbering` · `Grid Array` · `Circular Array`
+- **[Courtyard, fabrication and silkscreen graphics](./footprint-layers/SKILL.md)**
+  - Separate placement clearance, body dimensions and printed markings in a footprint.
+  - `Footprint Editor` · `Courtyard` · `F.Fab` · `Silkscreen` · `Footprint Checker`
+- **[STEP and WRL model alignment](./model-alignment/SKILL.md)**
+  - Register a 3D model to the footprint anchor, board plane and pin-one direction.
+  - `Footprint Editor` · `3D Models` · `STEP` · `WRL` · `Offset`
+
+## Layout
+
+- **[Physical stackup and routing layer pairs](./physical-stackup/SKILL.md)**
+  - Set copper order and dielectric thickness, then choose which routing layers alternate.
+  - `PCB Editor` · `Board Setup` · `Physical Stackup` · `Dielectric` · `Set Layer Pair`
+- **[Board constraints, net classes and routing sizes](./net-classes/SKILL.md)**
+  - Separate hard manufacturing limits from default routing dimensions and toolbar choices.
+  - `PCB Editor` · `Net Classes` · `Constraints` · `Pre-defined Sizes` · `Track Width`
+- **[Custom rule syntax and evaluation order](./custom-rules/SKILL.md)**
+  - Write scoped .kicad_dru constraints and test which rule wins.
+  - `PCB Editor` · `Custom Rules` · `.kicad_dru` · `track_width` · `Check Rule Syntax`
+- **[Selection filters, layer visibility and presets](./selection-appearance/SKILL.md)**
+  - Pick specific object types on dense boards and recall useful display combinations.
+  - `PCB Editor` · `Selection Filter` · `Appearance` · `Layer Presets` · `Viewports`
+- **[Ratsnest visibility and net colors](./ratsnest/SKILL.md)**
+  - Isolate unrouted connections by net, layer or footprint without losing their connectivity.
+  - `PCB Editor` · `Ratsnest` · `Net Colors` · `Local Ratsnest` · `Highlight Net`
+- **[Grid snapping and coordinate origins](./grid-origins/SKILL.md)**
+  - Set placement increments and distinguish grid, relative and manufacturing coordinates.
+  - `PCB Editor` · `Grid Origin` · `Snapping` · `Drill Origin` · `Relative Coordinates`
+- **[Closed Edge.Cuts outlines and imported cutouts](./board-outline/SKILL.md)**
+  - Build a valid board contour from native shapes or mechanical DXF and SVG data.
+  - `PCB Editor` · `Edge.Cuts` · `Board Outline` · `DXF` · `Cutouts`
+- **[Footprint move, drag, rotate and flip](./footprint-placement/SKILL.md)**
+  - Choose a placement pivot and reposition routed footprints with predictable track behavior.
+  - `PCB Editor` · `Move` · `Drag` · `Rotate` · `Flip`
+- **[Bulk silkscreen and fabrication text edits](./layer-graphics/SKILL.md)**
+  - Change footprint fields and line weights by layer, reference pattern or selection.
+  - `PCB Editor` · `Edit Text & Graphics Properties` · `Silkscreen` · `Layer Defaults` · `Reference`
+- **[Placement alignment, grouping and locks](./align-lock-group/SKILL.md)**
+  - Space objects relative to a fixed reference and preserve their arrangement.
+  - `PCB Editor` · `Align` · `Distribute` · `Grouping` · `Lock`
+- **[Repeating multichannel placement and routing](./repeat-layout/SKILL.md)**
+  - Map a routed reference channel to equivalent repeated circuits in KiCad 9.
+  - `PCB Editor` · `Multi-Channel` · `Placement Rule Areas` · `Repeat Layout` · `Component Classes`
+
+## Routing
+
+- **[Interactive router modes and track posture](./interactive-router/SKILL.md)**
+  - Choose how the router treats obstacles and steer the first leg of a bend.
+  - `PCB Editor` · `Interactive Router` · `Highlight Collisions` · `Shove` · `Walk Around`
+- **[Track dragging and bulk width changes](./track-editing/SKILL.md)**
+  - Reshape a connected route or edit a filtered set of track and via properties.
+  - `PCB Editor` · `Track & Via Properties` · `Drag Free Angle` · `Break Track` · `Track Width`
+- **[Through, blind, buried and microvia spans](./via-spans/SKILL.md)**
+  - Select a layer transition and control its drill and annular dimensions.
+  - `PCB Editor` · `Through Via` · `Blind Via` · `Buried Via` · `Microvia`
+- **[Multi-track fanout and sequential routing](./route-selected/SKILL.md)**
+  - Start successive tracks from a pad selection and control which end routes first.
+  - `PCB Editor` · `Route Selected` · `Fanout` · `Multi-track` · `Attempt Finish`
+- **[Differential pair naming, gap and transitions](./differential-pairs/SKILL.md)**
+  - Route paired signals from matched net suffixes and separate coupled gap from clearance.
+  - `PCB Editor` · `Route Differential Pair` · `Pair Gap` · `Via Gap` · `Uncoupled Length`
+- **[Track length targets and meander handles](./length-tuning/SKILL.md)**
+  - Add length to a point-to-point route and adjust the available tuning envelope.
+  - `PCB Editor` · `Length Tuning` · `Meander` · `Amplitude` · `Spacing`
+- **[Differential pair skew compensation](./skew-tuning/SKILL.md)**
+  - Correct the shorter member without extending both sides of a pair.
+  - `PCB Editor` · `Tune Skew` · `Differential Pair` · `Length Matching` · `Phase`
+- **[Track cleanup and unused annular rings](./track-cleanup/SKILL.md)**
+  - Remove dangling segments, redundant vias and unused copper rings under separate controls.
+  - `PCB Editor` · `Cleanup Tracks & Vias` · `Dangling Tracks` · `Remove Unused Pads`
+
+## Copper
+
+- **[Copper zone boundaries, filling and islands](./zone-fill/SKILL.md)**
+  - Control how a zone outline becomes connected copper around pads and tracks.
+  - `PCB Editor` · `Copper Zone` · `Fill All Zones` · `Remove Islands` · `B`
+- **[Zone priority, layer previews and hatch fills](./zone-manager/SKILL.md)**
+  - Resolve intersecting pours and compare actual fill patterns across copper layers.
+  - `PCB Editor` · `Zone Manager` · `Priority` · `Hatched Fill` · `Zone Preview`
+- **[Thermal relief gap, spoke width and overrides](./thermal-relief/SKILL.md)**
+  - Choose how same-net pads join a copper fill and diagnose missing spokes.
+  - `PCB Editor` · `Thermal Relief` · `Spoke Width` · `Relief Gap` · `Pad Connection`
+- **[Layer-specific keepouts and named rule areas](./rule-areas/SKILL.md)**
+  - Block selected object types or scope a custom constraint to a polygon.
+  - `PCB Editor` · `Keepout` · `Rule Area` · `intersectsArea` · `Copper Pours`
+- **[Net tie pad groups and copper bridges](./net-ties/SKILL.md)**
+  - Define a deliberate short inside a footprint while retaining separate net names.
+  - `Footprint Editor` · `Net Ties` · `Pad Groups` · `Copper Bridge` · `Footprint Checker`
+- **[Free vias, stitching arrays and net ownership](./via-stitching/SKILL.md)**
+  - Connect copper fills on several layers and keep stitching vias on the intended net.
+  - `PCB Editor` · `Free Via` · `Via Stitching` · `Via Fence` · `Create Array`
+- **[Teardrop sizing and connection filters](./teardrops/SKILL.md)**
+  - Control tapered copper at pad, via and track-width transitions.
+  - `PCB Editor` · `Teardrops` · `Curved Edges` · `Pad Connections` · `Track Width`
+
+## Inspection
+
+- **[DRC violations, unconnected items and parity](./drc-unconnected/SKILL.md)**
+  - Distinguish layout violations from missing routes and schematic mismatches.
+  - `PCB Editor` · `Design Rules Checker` · `DRC` · `Unconnected Items` · `Schematic Parity`
+- **[Clearance and constraint resolution reports](./rule-inspector/SKILL.md)**
+  - Trace an effective clearance or width back to its design rule.
+  - `PCB Editor` · `Clearance Resolution` · `Constraints Resolution` · `DRC` · `Hole Clearance`
+- **[Net Inspector totals and route lengths](./net-inspector/SKILL.md)**
+  - Compare track, via and branch contributions to reported length.
+  - `PCB Editor` · `Net Inspector` · `Track Length` · `Via Length` · `Net Groups`
+- **[Temporary measurements and persistent dimensions](./measure-dimensions/SKILL.md)**
+  - Read an angle or distance and place a dimension on a documentation layer.
+  - `PCB Editor` · `Measure Tool` · `Aligned Dimensions` · `Orthogonal Dimensions` · `⌘⇧M (Ctrl+Shift+M)`
+- **[Board dimensions, component counts and drill statistics](./board-statistics/SKILL.md)**
+  - Reconcile footprint totals, usable area and drill groups before export.
+  - `PCB Editor` · `Board Statistics` · `Drill Holes` · `Board Area` · `Footprint Count`
+- **[3D navigation, layer toggles and flipped views](./viewer-navigation/SKILL.md)**
+  - Inspect both sides of a board while preserving component placement.
+  - `3D Viewer` · `Flip Board View` · `Orbit` · `Appearance` · `Layer Visibility`
+- **[Raytracing, model visibility and image export](./viewer-raytracing/SKILL.md)**
+  - Render a saved view with physical shading and control which components appear.
+  - `3D Viewer` · `Raytracing` · `3D Models` · `DNP` · `PNG`
+- **[Track width, temperature rise and voltage drop](./track-width-calculator/SKILL.md)**
+  - Estimate copper width for a current and compare internal and external conductors.
+  - `Calculator Tools` · `Track Width` · `IPC-2221` · `Temperature Rise` · `Voltage Drop`
+- **[Via barrel resistance and parasitics](./via-calculator/SKILL.md)**
+  - Relate finished hole diameter, plating and layer span to electrical and thermal estimates.
+  - `Calculator Tools` · `Via Size` · `Plating` · `Resistance` · `Inductance`
+- **[Transmission line analysis and impedance synthesis](./impedance-calculator/SKILL.md)**
+  - Solve impedance from a stackup or derive trace geometry from a target impedance.
+  - `Calculator Tools` · `Transmission Lines` · `Impedance` · `Microstrip` · `Synthesize`
+- **[Regulator feedback resistors and output voltage](./regulator-calculator/SKILL.md)**
+  - Solve for a divider resistor or recompute output after choosing preferred values.
+  - `Calculator Tools` · `Regulators` · `Feedback Divider` · `Vref` · `Iadj`
+
+## Outputs
+
+- **[Interactive hierarchical PDF plots](./schematic-pdf/SKILL.md)**
+  - Publish navigable schematic pages with symbol field popups and sheet links.
+  - `Schematic Editor` · `Plot` · `Interactive PDF` · `Sheet Links` · `Property Popups`
+- **[Grouped BOM export and format presets](./bom-export/SKILL.md)**
+  - Export assembly quantities and purchasing fields from the schematic in CSV or TSV.
+  - `Schematic Editor` · `Bill of Materials` · `BOM` · `CSV` · `Format Presets`
+- **[Interactive HTML BOM and footprint highlighting](./interactive-bom/SKILL.md)**
+  - Generate a browser-based assembly map with the optional InteractiveHtmlBom plugin.
+  - `Project Manager` · `InteractiveHtmlBom` · `Plugin and Content Manager` · `HTML` · `Assembly`
+- **[Gerber layer plots, X2 attributes and job files](./gerber-plot/SKILL.md)**
+  - Generate registered copper, mask, legend and profile artwork for fabrication.
+  - `PCB Editor` · `Gerber X2` · `Plot` · `.gbrjob` · `Fabrication Outputs`
+- **[Excellon drill pairs, slots and maps](./excellon-drills/SKILL.md)**
+  - Align plated and non-plated drill data to the plot datum and preserve slot geometry.
+  - `PCB Editor` · `Excellon` · `.drl` · `Drill Map` · `NPTH`
+- **[GerbView layer registration and aperture inspection](./gerbview/SKILL.md)**
+  - Overlay plotted artwork with drill data and isolate aperture or polarity issues.
+  - `GerbView` · `Gerber Viewer` · `D Codes` · `Excellon` · `Compare Mode`
+- **[Pick-and-place positions, sides and rotation](./placement-files/SKILL.md)**
+  - Export placement data relative to an agreed datum with explicit assembly exclusions.
+  - `PCB Editor` · `Component Placement` · `.pos` · `Pick-and-Place` · `Gerber X3`
+- **[STEP body, components and conductor export](./step-export/SKILL.md)**
+  - Control model content and mechanical origin when handing off a board assembly.
+  - `PCB Editor` · `STEP` · `3D Export` · `Conductor Layers` · `Model Substitution`
+- **[VRML scale and portable model references](./vrml-export/SKILL.md)**
+  - Export board appearance and collect referenced WRL files into a movable folder.
+  - `PCB Editor` · `VRML` · `.wrl` · `Relative Paths` · `3D Export`
+- **[IPC-2581 and ODB++ manufacturing data](./manufacturing-data/SKILL.md)**
+  - Package fabrication and assembly information using structured exchange formats.
+  - `PCB Editor` · `IPC-2581` · `ODB++` · `BOM Mapping` · `Fabrication Outputs`
+- **[Jobsets, destinations and repeatable output](./jobsets/SKILL.md)**
+  - Save manufacturing jobs once and select different subsets for folders or archives.
+  - `Project Manager` · `Jobsets` · `.kicad_jobset` · `Destinations` · `Generate All`

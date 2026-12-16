@@ -1630,6 +1630,92 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 - **[ViewCube, orbit pivots and mouse presets](./skills/3d/fusion/en/viewcube-navigation/SKILL.md)** — Set a pivot, align standard views and change mouse behavior without rotating geometry.
 - **[Workspace shortcuts and the S toolbox](./skills/3d/fusion/en/workspace-shortcuts/SKILL.md)** — Find commands in context and distinguish identical keys across workspaces.
 
+### [KiCad](./skills/3d/kicad/en/INDEX.md)
+
+- **[Placement alignment, grouping and locks](./skills/3d/kicad/en/align-lock-group/SKILL.md)** — Space objects relative to a fixed reference and preserve their arrangement.
+- **[Reference annotation scope and numbering](./skills/3d/kicad/en/annotation/SKILL.md)** — Assign unique designators while retaining existing board references.
+- **[Board-based reannotation and schematic updates](./skills/3d/kicad/en/back-annotation/SKILL.md)** — Renumber footprints by physical location and transfer selected changes back to symbols.
+- **[Closed Edge.Cuts outlines and imported cutouts](./skills/3d/kicad/en/board-outline/SKILL.md)** — Build a valid board contour from native shapes or mechanical DXF and SVG data.
+- **[Board dimensions, component counts and drill statistics](./skills/3d/kicad/en/board-statistics/SKILL.md)** — Reconcile footprint totals, usable area and drill groups before export.
+- **[Grouped BOM export and format presets](./skills/3d/kicad/en/bom-export/SKILL.md)** — Export assembly quantities and purchasing fields from the schematic in CSV or TSV.
+- **[Vector buses, group buses and wire entries](./skills/3d/kicad/en/bus-entries/SKILL.md)** — Break named members out of a bus and reuse signal groups through aliases.
+- **[Cross-probing, net highlighting and navigation](./skills/3d/kicad/en/cross-probing/SKILL.md)** — Follow a signal between sheets, symbol pins and PCB copper in one project.
+- **[Custom pad primitives and anchor placement](./skills/3d/kicad/en/custom-pads/SKILL.md)** — Combine copper shapes into a single pad and control where tracks attach.
+- **[Custom rule syntax and evaluation order](./skills/3d/kicad/en/custom-rules/SKILL.md)** — Write scoped .kicad_dru constraints and test which rule wins.
+- **[Derived symbols and footprint filters](./skills/3d/kicad/en/derived-symbols/SKILL.md)** — Share graphics and pins across variants while overriding part-specific fields.
+- **[Schematic design block libraries and insertion](./skills/3d/kicad/en/design-blocks/SKILL.md)** — Save a reusable selection and choose between inline copies and sheet placement in KiCad 9.
+- **[Differential pair naming, gap and transitions](./skills/3d/kicad/en/differential-pairs/SKILL.md)** — Route paired signals from matched net suffixes and separate coupled gap from clearance.
+- **[DRC violations, unconnected items and parity](./skills/3d/kicad/en/drc-unconnected/SKILL.md)** — Distinguish layout violations from missing routes and schematic mismatches.
+- **[Embedded fonts, documents and models](./skills/3d/kicad/en/embedded-files/SKILL.md)** — Choose which design file owns a portable copy of an external resource in KiCad 9.
+- **[ERC markers, pin conflicts and exclusions](./skills/3d/kicad/en/erc-exclusions/SKILL.md)** — Trace violations to connection points and choose between a local exception and a project rule change.
+- **[Excellon drill pairs, slots and maps](./skills/3d/kicad/en/excellon-drills/SKILL.md)** — Align plated and non-plated drill data to the plot datum and preserve slot geometry.
+- **[Footprint creation, anchor and assembly attributes](./skills/3d/kicad/en/footprint-anchor/SKILL.md)** — Set a library origin and fabrication type that carry through to board placement and exports.
+- **[Footprint assignment filters and equivalence files](./skills/3d/kicad/en/footprint-assignment/SKILL.md)** — Match symbols with library footprints by package, pad count and reusable value mappings.
+- **[Courtyard, fabrication and silkscreen graphics](./skills/3d/kicad/en/footprint-layers/SKILL.md)** — Separate placement clearance, body dimensions and printed markings in a footprint.
+- **[Footprint move, drag, rotate and flip](./skills/3d/kicad/en/footprint-placement/SKILL.md)** — Choose a placement pivot and reposition routed footprints with predictable track behavior.
+- **[Gerber layer plots, X2 attributes and job files](./skills/3d/kicad/en/gerber-plot/SKILL.md)** — Generate registered copper, mask, legend and profile artwork for fabrication.
+- **[GerbView layer registration and aperture inspection](./skills/3d/kicad/en/gerbview/SKILL.md)** — Overlay plotted artwork with drill data and isolate aperture or polarity issues.
+- **[Grid snapping and coordinate origins](./skills/3d/kicad/en/grid-origins/SKILL.md)** — Set placement increments and distinguish grid, relative and manufacturing coordinates.
+- **[Command lookup and editor-specific hotkeys](./skills/3d/kicad/en/hotkey-editor/SKILL.md)** — Look up an action in the active editor, resolve conflicts and import earlier bindings.
+- **[Transmission line analysis and impedance synthesis](./skills/3d/kicad/en/impedance-calculator/SKILL.md)** — Solve impedance from a stackup or derive trace geometry from a target impedance.
+- **[Interactive HTML BOM and footprint highlighting](./skills/3d/kicad/en/interactive-bom/SKILL.md)** — Generate a browser-based assembly map with the optional InteractiveHtmlBom plugin.
+- **[Interactive router modes and track posture](./skills/3d/kicad/en/interactive-router/SKILL.md)** — Choose how the router treats obstacles and steer the first leg of a bend.
+- **[Jobsets, destinations and repeatable output](./skills/3d/kicad/en/jobsets/SKILL.md)** — Save manufacturing jobs once and select different subsets for folders or archives.
+- **[Bulk silkscreen and fabrication text edits](./skills/3d/kicad/en/layer-graphics/SKILL.md)** — Change footprint fields and line weights by layer, reference pattern or selection.
+- **[Track length targets and meander handles](./skills/3d/kicad/en/length-tuning/SKILL.md)** — Add length to a point-to-point route and adjust the available tuning envelope.
+- **[Global and project library tables](./skills/3d/kicad/en/library-tables/SKILL.md)** — Resolve library nicknames and keep project paths portable between workstations.
+- **[Comparing and refreshing placed library items](./skills/3d/kicad/en/library-updates/SKILL.md)** — Control which library changes overwrite local symbol and footprint edits.
+- **[IPC-2581 and ODB++ manufacturing data](./skills/3d/kicad/en/manufacturing-data/SKILL.md)** — Package fabrication and assembly information using structured exchange formats.
+- **[Mask expansion and stencil aperture offsets](./skills/3d/kicad/en/mask-paste/SKILL.md)** — Calculate opening sizes and distinguish inherited clearance from an explicit zero.
+- **[Temporary measurements and persistent dimensions](./skills/3d/kicad/en/measure-dimensions/SKILL.md)** — Read an angle or distance and place a dimension on a documentation layer.
+- **[STEP and WRL model alignment](./skills/3d/kicad/en/model-alignment/SKILL.md)** — Register a 3D model to the footprint anchor, board plane and pin-one direction.
+- **[Multi-unit symbols and synchronized pins](./skills/3d/kicad/en/multi-unit-symbols/SKILL.md)** — Separate package sections, shared graphics and alternate representations.
+- **[Board constraints, net classes and routing sizes](./skills/3d/kicad/en/net-classes/SKILL.md)** — Separate hard manufacturing limits from default routing dimensions and toolbar choices.
+- **[Net Inspector totals and route lengths](./skills/3d/kicad/en/net-inspector/SKILL.md)** — Compare track, via and branch contributions to reported length.
+- **[Local, global and hierarchical label scope](./skills/3d/kicad/en/net-labels/SKILL.md)** — Choose which copies of a net name connect across sheets and repeated instances.
+- **[Net tie pad groups and copper bridges](./skills/3d/kicad/en/net-ties/SKILL.md)** — Define a deliberate short inside a footprint while retaining separate net names.
+- **[Net class directives and schematic rule areas](./skills/3d/kicad/en/netclass-directives/SKILL.md)** — Apply routing policy to a net, bus or region while preserving signal names.
+- **[Intentional open pins and no-connect flags](./skills/3d/kicad/en/no-connect/SKILL.md)** — Record an intentional open circuit at a specific pin and distinguish it from a forbidden connection.
+- **[Footprint arrays, pitch and pad numbering](./skills/3d/kicad/en/pad-arrays/SKILL.md)** — Generate regular pad patterns with sequential or coordinate-based numbering.
+- **[SMD, plated and non-plated pad stacks](./skills/3d/kicad/en/pad-properties/SKILL.md)** — Match pad type, copper layers, drill geometry and electrical numbering.
+- **[Physical stackup and routing layer pairs](./skills/3d/kicad/en/physical-stackup/SKILL.md)** — Set copper order and dielectric thickness, then choose which routing layers alternate.
+- **[Pin helpers, label conversion and swapping](./skills/3d/kicad/en/pin-helpers/SKILL.md)** — Break out selected pins in parallel and rearrange labels without redrawing wires.
+- **[Pin Table grouping and alternate functions](./skills/3d/kicad/en/pin-table/SKILL.md)** — Bulk-edit pin types and names while keeping package numbering stable.
+- **[Pick-and-place positions, sides and rotation](./skills/3d/kicad/en/placement-files/SKILL.md)** — Export placement data relative to an agreed datum with explicit assembly exclusions.
+- **[Power net names and PWR_FLAG drivers](./skills/3d/kicad/en/power-flags/SKILL.md)** — Separate the global rail name from ERC’s requirement for a power output.
+- **[Project templates, archives and version upgrades](./skills/3d/kicad/en/project-templates/SKILL.md)** — Start with reusable settings and preserve a reopenable copy when moving from 8.0 to 9.0.
+- **[Project text variables and field substitution](./skills/3d/kicad/en/project-variables/SKILL.md)** — Reuse revision strings and live field values across schematic and board text.
+- **[Ratsnest visibility and net colors](./skills/3d/kicad/en/ratsnest/SKILL.md)** — Isolate unrouted connections by net, layer or footprint without losing their connectivity.
+- **[Regulator feedback resistors and output voltage](./skills/3d/kicad/en/regulator-calculator/SKILL.md)** — Solve for a divider resistor or recompute output after choosing preferred values.
+- **[Repeating multichannel placement and routing](./skills/3d/kicad/en/repeat-layout/SKILL.md)** — Map a routed reference channel to equivalent repeated circuits in KiCad 9.
+- **[Multi-track fanout and sequential routing](./skills/3d/kicad/en/route-selected/SKILL.md)** — Start successive tracks from a pad selection and control which end routes first.
+- **[Layer-specific keepouts and named rule areas](./skills/3d/kicad/en/rule-areas/SKILL.md)** — Block selected object types or scope a custom constraint to a polygon.
+- **[Clearance and constraint resolution reports](./skills/3d/kicad/en/rule-inspector/SKILL.md)** — Trace an effective clearance or width back to its design rule.
+- **[Interactive hierarchical PDF plots](./skills/3d/kicad/en/schematic-pdf/SKILL.md)** — Publish navigable schematic pages with symbol field popups and sheet links.
+- **[Selection filters, layer visibility and presets](./skills/3d/kicad/en/selection-appearance/SKILL.md)** — Pick specific object types on dense boards and recall useful display combinations.
+- **[Reusable sheets and sheet pin synchronization](./skills/3d/kicad/en/sheet-pins/SKILL.md)** — Connect child labels to parent pins while keeping file reuse distinct from instance identity.
+- **[Differential pair skew compensation](./skills/3d/kicad/en/skew-tuning/SKILL.md)** — Correct the shorter member without extending both sides of a pair.
+- **[SPICE analysis tabs, probes and tuning](./skills/3d/kicad/en/spice-analysis/SKILL.md)** — Run an analysis, plot node or branch signals and compare cursor readings while tuning values.
+- **[SPICE model selection and pin mapping](./skills/3d/kicad/en/spice-models/SKILL.md)** — Bind a built-in or external simulation model and map the symbol to its terminal order.
+- **[STEP body, components and conductor export](./skills/3d/kicad/en/step-export/SKILL.md)** — Control model content and mechanical origin when handing off a board assembly.
+- **[Bulk symbol fields and grouped edits](./skills/3d/kicad/en/symbol-fields/SKILL.md)** — Edit attributes in a spreadsheet while controlling which symbols share each change.
+- **[Symbol placement, units and pin alignment](./skills/3d/kicad/en/symbol-placement/SKILL.md)** — Pick a library symbol and place its connection points on the schematic grid.
+- **[Teardrop sizing and connection filters](./skills/3d/kicad/en/teardrops/SKILL.md)** — Control tapered copper at pad, via and track-width transitions.
+- **[Thermal relief gap, spoke width and overrides](./skills/3d/kicad/en/thermal-relief/SKILL.md)** — Choose how same-net pads join a copper fill and diagnose missing spokes.
+- **[Track cleanup and unused annular rings](./skills/3d/kicad/en/track-cleanup/SKILL.md)** — Remove dangling segments, redundant vias and unused copper rings under separate controls.
+- **[Track dragging and bulk width changes](./skills/3d/kicad/en/track-editing/SKILL.md)** — Reshape a connected route or edit a filtered set of track and via properties.
+- **[Track width, temperature rise and voltage drop](./skills/3d/kicad/en/track-width-calculator/SKILL.md)** — Estimate copper width for a current and compare internal and external conductors.
+- **[Forward annotation and footprint relinking](./skills/3d/kicad/en/update-pcb/SKILL.md)** — Transfer net and footprint changes while preserving the identity of placed components.
+- **[Via barrel resistance and parasitics](./skills/3d/kicad/en/via-calculator/SKILL.md)** — Relate finished hole diameter, plating and layer span to electrical and thermal estimates.
+- **[Through, blind, buried and microvia spans](./skills/3d/kicad/en/via-spans/SKILL.md)** — Select a layer transition and control its drill and annular dimensions.
+- **[Free vias, stitching arrays and net ownership](./skills/3d/kicad/en/via-stitching/SKILL.md)** — Connect copper fills on several layers and keep stitching vias on the intended net.
+- **[3D navigation, layer toggles and flipped views](./skills/3d/kicad/en/viewer-navigation/SKILL.md)** — Inspect both sides of a board while preserving component placement.
+- **[Raytracing, model visibility and image export](./skills/3d/kicad/en/viewer-raytracing/SKILL.md)** — Render a saved view with physical shading and control which components appear.
+- **[VRML scale and portable model references](./skills/3d/kicad/en/vrml-export/SKILL.md)** — Export board appearance and collect referenced WRL files into a movable folder.
+- **[Wire posture, branches and junctions](./skills/3d/kicad/en/wires-junctions/SKILL.md)** — Distinguish a connected branch from a crossing and reshape wires without losing their endpoints.
+- **[Copper zone boundaries, filling and islands](./skills/3d/kicad/en/zone-fill/SKILL.md)** — Control how a zone outline becomes connected copper around pads and tracks.
+- **[Zone priority, layer previews and hatch fills](./skills/3d/kicad/en/zone-manager/SKILL.md)** — Resolve intersecting pours and compare actual fill patterns across copper layers.
+
 ### [Rhino 3D](./skills/3d/rhino/en/INDEX.md)
 
 - **[Annotation scales, dimensions and print weights](./skills/3d/rhino/en/annotation-print/SKILL.md)** — Keep text size consistent across detail scales and preview plotted linework.

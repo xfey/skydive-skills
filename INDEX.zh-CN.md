@@ -1630,6 +1630,92 @@
 - **[ViewCube、动态观察中心与鼠标预设](./skills/3d/fusion/zh-CN/viewcube-navigation/SKILL.md)** — 设置观察中心、对齐标准视图并切换鼠标操作方式，保持模型坐标不变。
 - **[工作空间快捷键与 S 工具箱](./skills/3d/fusion/zh-CN/workspace-shortcuts/SKILL.md)** — 在当前环境中搜索命令，区分同一按键在不同工作空间的作用。
 
+### [KiCad](./skills/3d/kicad/zh-CN/INDEX.md)
+
+- **[布局对齐、分组与锁定](./skills/3d/kicad/zh-CN/align-lock-group/SKILL.md)** — 相对固定基准排列对象并保持布局关系。
+- **[位号批注范围与编号顺序](./skills/3d/kicad/zh-CN/annotation/SKILL.md)** — 为符号分配唯一位号并保留已有电路板位号。
+- **[按位置重新批注与反向更新原理图](./skills/3d/kicad/zh-CN/back-annotation/SKILL.md)** — 按物理位置重排封装位号，将选定修改回写到符号。
+- **[闭合 Edge.Cuts 板框与导入铣槽](./skills/3d/kicad/zh-CN/board-outline/SKILL.md)** — 用原生图形或机械 DXF、SVG 数据构建有效板框。
+- **[电路板尺寸、器件数量与钻孔统计](./skills/3d/kicad/zh-CN/board-statistics/SKILL.md)** — 在导出前核对封装总数、面积和钻孔分组。
+- **[物料清单分组导出与格式预设](./skills/3d/kicad/zh-CN/bom-export/SKILL.md)** — 从原理图导出含装配数量和采购字段的 CSV 或 TSV。
+- **[向量总线、组总线与连线入口](./skills/3d/kicad/zh-CN/bus-entries/SKILL.md)** — 从总线引出指定成员，通过别名复用信号组。
+- **[交叉探测、网络高亮与导航](./skills/3d/kicad/zh-CN/cross-probing/SKILL.md)** — 在同一工程的图纸、符号引脚和 PCB 铜箔间追踪信号。
+- **[自定义焊盘图元与锚点定位](./skills/3d/kicad/zh-CN/custom-pads/SKILL.md)** — 合并铜层图形构成单个焊盘，控制走线接入位置。
+- **[自定义规则语法与求值顺序](./skills/3d/kicad/zh-CN/custom-rules/SKILL.md)** — 编写限定作用范围的 .kicad_dru 约束，判断实际生效的规则。
+- **[派生符号与封装筛选规则](./skills/3d/kicad/zh-CN/derived-symbols/SKILL.md)** — 让多个变体共用图形与引脚，分别设置器件字段。
+- **[原理图设计图块库与插入方式](./skills/3d/kicad/zh-CN/design-blocks/SKILL.md)** — 在 KiCad 9 保存可复用选区，选择直接插入或作为图纸放置。
+- **[差分对命名、间距与换层](./skills/3d/kicad/zh-CN/differential-pairs/SKILL.md)** — 用匹配的网络后缀进行差分布线，区分耦合间距和常规间距。
+- **[设计规则检查、未连接项目与原理图一致性](./skills/3d/kicad/zh-CN/drc-unconnected/SKILL.md)** — 区分布局违规、缺失走线与原理图不一致。
+- **[嵌入字体、文档与模型](./skills/3d/kicad/zh-CN/embedded-files/SKILL.md)** — 在 KiCad 9 中选择存放外部资源副本的设计文件。
+- **[电气规则检查、引脚冲突与排除](./skills/3d/kicad/zh-CN/erc-exclusions/SKILL.md)** — 从违规跳到连接点，区分单项排除和工程规则修改。
+- **[Excellon 镀孔、非镀孔、槽孔与钻孔图](./skills/3d/kicad/zh-CN/excellon-drills/SKILL.md)** — 让镀孔和非镀孔数据与光绘原点一致并保留槽孔形状。
+- **[新建封装、定位锚点与装配属性](./skills/3d/kicad/zh-CN/footprint-anchor/SKILL.md)** — 设置库封装原点与制造类型，使其用于电路板定位和导出。
+- **[封装分配工具的筛选与等效文件](./skills/3d/kicad/zh-CN/footprint-assignment/SKILL.md)** — 按封装规格、焊盘数及可复用的值映射匹配符号与库封装。
+- **[封装外框、制造层与丝印图形](./skills/3d/kicad/zh-CN/footprint-layers/SKILL.md)** — 区分封装的布局间距、器件本体尺寸和实际印刷标记。
+- **[封装移动、拖动、旋转与翻转](./skills/3d/kicad/zh-CN/footprint-placement/SKILL.md)** — 选择定位基准，掌握已布线封装移位时走线的变化。
+- **[Gerber 光绘层、X2 属性与作业文件](./skills/3d/kicad/zh-CN/gerber-plot/SKILL.md)** — 生成坐标对齐的铜层、阻焊、丝印和板框光绘文件。
+- **[Gerber 查看器图层对位与光圈检查](./skills/3d/kicad/zh-CN/gerbview/SKILL.md)** — 叠加光绘与钻孔数据，辨别光圈或极性问题。
+- **[栅格捕获与坐标原点](./skills/3d/kicad/zh-CN/grid-origins/SKILL.md)** — 设置放置步距，区分栅格、相对坐标与制造输出原点。
+- **[命令查找与编辑器快捷键配置](./skills/3d/kicad/zh-CN/hotkey-editor/SKILL.md)** — 在当前编辑器查找操作、解决按键冲突并导入旧版绑定。
+- **[传输线阻抗分析与尺寸合成](./skills/3d/kicad/zh-CN/impedance-calculator/SKILL.md)** — 依据叠层求阻抗，或从目标阻抗反求走线尺寸。
+- **[交互式 HTML 物料清单与封装高亮](./skills/3d/kicad/zh-CN/interactive-bom/SKILL.md)** — 使用可选的 InteractiveHtmlBom 插件生成浏览器可用的交互式装配图。
+- **[交互布线模式与走线走向](./skills/3d/kicad/zh-CN/interactive-router/SKILL.md)** — 指定布线器如何处理障碍物并控制转角首段走向。
+- **[作业集、目标与重复生成输出](./skills/3d/kicad/zh-CN/jobsets/SKILL.md)** — 保存制造作业，为文件夹或归档分别选择输出子集。
+- **[批量编辑丝印与制造层文本](./skills/3d/kicad/zh-CN/layer-graphics/SKILL.md)** — 按层、位号模式或选区修改封装字段与线宽。
+- **[走线目标长度与蛇形线控制点](./skills/3d/kicad/zh-CN/length-tuning/SKILL.md)** — 为点到点走线增加长度，调整蛇形线可用空间。
+- **[全局库表与工程专用库表](./skills/3d/kicad/zh-CN/library-tables/SKILL.md)** — 解析库名称，通过相对路径在不同工作站之间迁移工程。
+- **[比较与同步已放置的库项目](./skills/3d/kicad/zh-CN/library-updates/SKILL.md)** — 控制哪些库更新可以覆盖原理图符号和电路板封装的本地修改。
+- **[IPC-2581 与 ODB++ 制造数据](./skills/3d/kicad/zh-CN/manufacturing-data/SKILL.md)** — 用结构化交换格式打包制板与装配信息。
+- **[阻焊扩展与锡膏钢网开口](./skills/3d/kicad/zh-CN/mask-paste/SKILL.md)** — 计算开窗尺寸，区分继承间距与显式零值。
+- **[临时测量与永久尺寸标注](./skills/3d/kicad/zh-CN/measure-dimensions/SKILL.md)** — 读取角度或距离，在文档层放置尺寸标注。
+- **[STEP 与 WRL 模型对齐](./skills/3d/kicad/zh-CN/model-alignment/SKILL.md)** — 以封装锚点、板面和一脚方向为基准对齐三维模型。
+- **[多单元符号与同步引脚编辑](./skills/3d/kicad/zh-CN/multi-unit-symbols/SKILL.md)** — 区分封装单元、共用图形与替代表示形式。
+- **[电路板约束、网络类与布线尺寸](./skills/3d/kicad/zh-CN/net-classes/SKILL.md)** — 区分制造硬性限制、布线默认尺寸与工具栏可选尺寸。
+- **[网络检查的统计与布线长度](./skills/3d/kicad/zh-CN/net-inspector/SKILL.md)** — 比较走线、过孔和分支对长度统计的影响。
+- **[局部、全局与层次标签的作用域](./skills/3d/kicad/zh-CN/net-labels/SKILL.md)** — 控制同名网络在图纸和重复实例之间的连接范围。
+- **[网络结点焊盘组与跨网铜桥](./skills/3d/kicad/zh-CN/net-ties/SKILL.md)** — 在封装内部定义允许的短接，同时保留不同网络名称。
+- **[网络类指令标签与原理图规则域](./skills/3d/kicad/zh-CN/netclass-directives/SKILL.md)** — 为网络、总线或局部区域指定布线规则并保留信号名称。
+- **[悬空引脚与无连接标志](./skills/3d/kicad/zh-CN/no-connect/SKILL.md)** — 标记特定引脚有意悬空，区分可留空与禁止连接。
+- **[封装阵列、间距与焊盘编号](./skills/3d/kicad/zh-CN/pad-arrays/SKILL.md)** — 生成规则焊盘阵列，设置连续编号或坐标编号。
+- **[贴片、镀通孔与非镀通孔焊盘](./skills/3d/kicad/zh-CN/pad-properties/SKILL.md)** — 匹配焊盘类型、铜层、钻孔形状和电气编号。
+- **[物理叠层与布线层对](./skills/3d/kicad/zh-CN/physical-stackup/SKILL.md)** — 设置铜层顺序和介电层厚度，再选择布线切换的层对。
+- **[引脚助手、标签转换与位置交换](./skills/3d/kicad/zh-CN/pin-helpers/SKILL.md)** — 同时引出多个引脚并调整标签位置，无需重画连线。
+- **[引脚属性表分组与复用功能](./skills/3d/kicad/zh-CN/pin-table/SKILL.md)** — 批量编辑引脚类型和名称，同时保留封装编号。
+- **[贴片坐标、板面与旋转角度](./skills/3d/kicad/zh-CN/placement-files/SKILL.md)** — 按约定基准导出贴装数据，明确排除无需装配的器件。
+- **[电源网络命名与 PWR_FLAG 驱动标记](./skills/3d/kicad/zh-CN/power-flags/SKILL.md)** — 区分电源网络的全局名称与 ERC 对电源输出的要求。
+- **[工程模板、归档与版本升级](./skills/3d/kicad/zh-CN/project-templates/SKILL.md)** — 使用可复用配置新建工程，从 8.0 迁移到 9.0 时保留可重新打开的副本。
+- **[工程文本变量与字段替换](./skills/3d/kicad/zh-CN/project-variables/SKILL.md)** — 在原理图与电路板文本中复用版本信息和实时字段值。
+- **[飞线可见性与网络颜色](./skills/3d/kicad/zh-CN/ratsnest/SKILL.md)** — 按网络、层或封装单独显示未布线连接，保持连接关系不变。
+- **[稳压器反馈电阻与输出电压](./skills/3d/kicad/zh-CN/regulator-calculator/SKILL.md)** — 反求分压电阻，或在选定标准阻值后重新计算输出。
+- **[多通道布局与布线复刻](./skills/3d/kicad/zh-CN/repeat-layout/SKILL.md)** — 在 KiCad 9 将参考通道的布局布线映射到重复电路。
+- **[多走线扇出与顺序布线](./skills/3d/kicad/zh-CN/route-selected/SKILL.md)** — 从选中焊盘连续引出走线，控制布线起点。
+- **[分层禁布与命名规则域](./skills/3d/kicad/zh-CN/rule-areas/SKILL.md)** — 按对象类型禁布，或将自定义约束限定在多边形内。
+- **[间距解析与约束解析报告](./skills/3d/kicad/zh-CN/rule-inspector/SKILL.md)** — 从实际生效的间距或线宽反查设计规则。
+- **[层次原理图交互式 PDF 绘制](./skills/3d/kicad/zh-CN/schematic-pdf/SKILL.md)** — 输出带符号字段弹窗和图纸跳转链接的原理图文档。
+- **[选择筛选器、层可见性与预设](./skills/3d/kicad/zh-CN/selection-appearance/SKILL.md)** — 在密集区域选择指定类型的对象，保存和恢复常用显示组合。
+- **[复用层次图纸与同步图纸引脚](./skills/3d/kicad/zh-CN/sheet-pins/SKILL.md)** — 将子图纸标签接到父图纸引脚，区分共享文件与独立实例。
+- **[差分对走线长度差补偿](./skills/3d/kicad/zh-CN/skew-tuning/SKILL.md)** — 单独补偿较短成员，避免两根差分线同时加长。
+- **[SPICE 分析选项卡、探针与调参](./skills/3d/kicad/zh-CN/spice-analysis/SKILL.md)** — 运行仿真，绘制节点或支路信号，调参时比较游标读数。
+- **[SPICE 模型选择与引脚映射](./skills/3d/kicad/zh-CN/spice-models/SKILL.md)** — 绑定内置或外部仿真模型，将符号引脚映射到模型端口顺序。
+- **[STEP 板体、器件与导体导出](./skills/3d/kicad/zh-CN/step-export/SKILL.md)** — 向机械设计交付电路板组件时控制模型内容和机械原点。
+- **[符号字段表与分组批量编辑](./skills/3d/kicad/zh-CN/symbol-fields/SKILL.md)** — 在表格中修改属性，控制每次编辑影响的符号范围。
+- **[符号放置、单元选择与引脚对齐](./skills/3d/kicad/zh-CN/symbol-placement/SKILL.md)** — 选择库符号，让引脚连接点落在原理图栅格上。
+- **[泪滴尺寸与连接筛选](./skills/3d/kicad/zh-CN/teardrops/SKILL.md)** — 控制焊盘、过孔与变线宽处的渐变铜箔。
+- **[缓释热焊盘间隙、引线宽度与重写](./skills/3d/kicad/zh-CN/thermal-relief/SKILL.md)** — 决定同网络焊盘如何连接覆铜，定位花焊盘引线不足的原因。
+- **[清理冗余走线与无用焊环](./skills/3d/kicad/zh-CN/track-cleanup/SKILL.md)** — 分别清理悬空线段、多余过孔与无用铜环。
+- **[走线拖动与批量修改线宽](./skills/3d/kicad/zh-CN/track-editing/SKILL.md)** — 调整相连走线的形状，或按筛选条件编辑走线与过孔属性。
+- **[走线宽度、温升与压降计算](./skills/3d/kicad/zh-CN/track-width-calculator/SKILL.md)** — 按电流估算铜箔宽度，比较内层与外层导体。
+- **[从原理图更新 PCB 与重建封装关联](./skills/3d/kicad/zh-CN/update-pcb/SKILL.md)** — 传递网络和封装变化，保留已布局器件的关联关系。
+- **[过孔孔壁电阻与寄生参数](./skills/3d/kicad/zh-CN/via-calculator/SKILL.md)** — 根据成品孔径、镀层和跨层长度估算电气与热参数。
+- **[通孔、盲孔、埋孔与微孔跨层](./skills/3d/kicad/zh-CN/via-spans/SKILL.md)** — 选择换层方式并设置孔径和焊环尺寸。
+- **[独立过孔、缝合阵列与网络归属](./skills/3d/kicad/zh-CN/via-stitching/SKILL.md)** — 连接多层覆铜，使缝合过孔保持预期网络。
+- **[三维导航、层显示与翻转视图](./skills/3d/kicad/zh-CN/viewer-navigation/SKILL.md)** — 在不改变器件布局的情况下查看电路板两面。
+- **[光线追踪、模型可见性与图像导出](./skills/3d/kicad/zh-CN/viewer-raytracing/SKILL.md)** — 用真实感着色渲染视图并控制可见器件。
+- **[VRML 比例与模型相对路径](./skills/3d/kicad/zh-CN/vrml-export/SKILL.md)** — 导出电路板外观并收集引用的 WRL 文件，方便整体迁移。
+- **[连线走向、分支与结点](./skills/3d/kicad/zh-CN/wires-junctions/SKILL.md)** — 区分已连接的分支与交叉线，调整走向并保留端点连接。
+- **[覆铜区边界、填充与死铜](./skills/3d/kicad/zh-CN/zone-fill/SKILL.md)** — 控制敷铜区边界如何生成绕开焊盘和走线的连通铜箔。
+- **[填充区优先级、分层预览与网格填充](./skills/3d/kicad/zh-CN/zone-manager/SKILL.md)** — 处理相交的覆铜区并逐层比较实际填充图案。
+
 ### [Rhino 3D](./skills/3d/rhino/zh-CN/INDEX.md)
 
 - **[注解比例、尺寸标注与打印线宽](./skills/3d/rhino/zh-CN/annotation-print/SKILL.md)** — 统一不同比例子视图中的文字大小，预览打印线条。

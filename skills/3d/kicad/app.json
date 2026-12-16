@@ -1,0 +1,185 @@
+{
+  "id": "kicad",
+  "name": "KiCad",
+  "shortName": "KiCad",
+  "category": "3d",
+  "aliases": [
+    "KiCad EDA",
+    "Eeschema",
+    "Pcbnew",
+    "GerbView",
+    "PCB",
+    "电路设计",
+    "原理图编辑器",
+    "PCB 编辑器"
+  ],
+  "description": {
+    "en": "Electronic design suite for hierarchical schematics, circuit simulation, PCB layout, 3D inspection and fabrication outputs.",
+    "zh-CN": "集层次原理图、电路仿真、PCB 布局布线、三维检查和制造输出于一体的电子设计套件。"
+  },
+  "website": "https://www.kicad.org/",
+  "os": [
+    "macos",
+    "windows",
+    "linux"
+  ],
+  "brandColor": "#314CB0",
+  "icon": "icon.svg",
+  "sections": [
+    {
+      "id": "schematic",
+      "title": {
+        "en": "Schematic",
+        "zh-CN": "原理图"
+      },
+      "skills": [
+        "project-templates",
+        "hotkey-editor",
+        "symbol-placement",
+        "wires-junctions",
+        "bus-entries",
+        "net-labels",
+        "sheet-pins",
+        "power-flags",
+        "no-connect",
+        "pin-helpers",
+        "netclass-directives",
+        "design-blocks"
+      ]
+    },
+    {
+      "id": "integration",
+      "title": {
+        "en": "Integration",
+        "zh-CN": "设计联动"
+      },
+      "skills": [
+        "project-variables",
+        "embedded-files",
+        "annotation",
+        "symbol-fields",
+        "footprint-assignment",
+        "erc-exclusions",
+        "cross-probing",
+        "spice-models",
+        "spice-analysis",
+        "update-pcb",
+        "back-annotation"
+      ]
+    },
+    {
+      "id": "libraries",
+      "title": {
+        "en": "Libraries",
+        "zh-CN": "元件库"
+      },
+      "skills": [
+        "library-tables",
+        "pin-table",
+        "multi-unit-symbols",
+        "derived-symbols",
+        "library-updates",
+        "footprint-anchor",
+        "pad-properties",
+        "mask-paste",
+        "custom-pads",
+        "pad-arrays",
+        "footprint-layers",
+        "model-alignment"
+      ]
+    },
+    {
+      "id": "layout",
+      "title": {
+        "en": "Layout",
+        "zh-CN": "布局"
+      },
+      "skills": [
+        "physical-stackup",
+        "net-classes",
+        "custom-rules",
+        "selection-appearance",
+        "ratsnest",
+        "grid-origins",
+        "board-outline",
+        "footprint-placement",
+        "layer-graphics",
+        "align-lock-group",
+        "repeat-layout"
+      ]
+    },
+    {
+      "id": "routing",
+      "title": {
+        "en": "Routing",
+        "zh-CN": "布线"
+      },
+      "skills": [
+        "interactive-router",
+        "track-editing",
+        "via-spans",
+        "route-selected",
+        "differential-pairs",
+        "length-tuning",
+        "skew-tuning",
+        "track-cleanup"
+      ]
+    },
+    {
+      "id": "copper",
+      "title": {
+        "en": "Copper",
+        "zh-CN": "覆铜"
+      },
+      "skills": [
+        "zone-fill",
+        "zone-manager",
+        "thermal-relief",
+        "rule-areas",
+        "net-ties",
+        "via-stitching",
+        "teardrops"
+      ]
+    },
+    {
+      "id": "inspection",
+      "title": {
+        "en": "Inspection",
+        "zh-CN": "检查计算"
+      },
+      "skills": [
+        "drc-unconnected",
+        "rule-inspector",
+        "net-inspector",
+        "measure-dimensions",
+        "board-statistics",
+        "viewer-navigation",
+        "viewer-raytracing",
+        "track-width-calculator",
+        "via-calculator",
+        "impedance-calculator",
+        "regulator-calculator"
+      ]
+    },
+    {
+      "id": "outputs",
+      "title": {
+        "en": "Outputs",
+        "zh-CN": "制造输出"
+      },
+      "skills": [
+        "schematic-pdf",
+        "bom-export",
+        "interactive-bom",
+        "gerber-plot",
+        "excellon-drills",
+        "gerbview",
+        "placement-files",
+        "step-export",
+        "vrml-export",
+        "manufacturing-data",
+        "jobsets"
+      ]
+    }
+  ]
+}

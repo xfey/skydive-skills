@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="KiCad">
+  <defs>
+    <linearGradient id="blue" x2=".8" y2="1">
+      <stop stop-color="#4668cb"/>
+      <stop offset="1" stop-color="#20378e"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="62" height="62" rx="13" fill="url(#blue)"/>
+  <path fill="#fff" d="M11 13h7v16l13-16h9L25 31l16 20h-9L18 33v18h-7zM44 25h7v26h-7z"/>
+  <g fill="none" stroke-linejoin="round">
+    <path stroke="#a6e9ff" stroke-width="2" d="M31 31h6l5-5v-5l6-6M34 38l7 8v9h12l5-5V31"/>
+    <circle cx="48" cy="15" r="4" stroke="#fff" stroke-width="3"/>
+    <circle cx="58" cy="29" r="2" stroke="#a6e9ff" stroke-width="1.5"/>
+  </g>
+</svg>
