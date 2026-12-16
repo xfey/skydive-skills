@@ -327,6 +327,86 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 
 ## Design & UI (`design`)
 
+### [Affinity Designer 2](./skills/design/affinity-designer/en/INDEX.md)
+
+- **[Live adjustments inside vector layers](./skills/design/affinity-designer/en/adjustment-scope/SKILL.md)** — Limit tonal changes to one object, its children or a wider layer stack.
+- **[Key objects, alignment and edge spacing](./skills/design/affinity-designer/en/alignment-spacing/SKILL.md)** — Anchor alignment to one selected object and control edge gaps between unequal widths.
+- **[Multiple strokes, fills and blend modes](./skills/design/affinity-designer/en/appearance-stack/SKILL.md)** — Build a layered appearance on one editable path and target each entry independently.
+- **[Area, holes and selected edge lengths](./skills/design/affinity-designer/en/area-perimeter/SKILL.md)** — Read net areas and sum individual straight segments without creating dimension objects.
+- **[Arrowhead scale, placement and reversal](./skills/design/affinity-designer/en/arrowheads/SKILL.md)** — Control how each end decoration relates to stroke width and the path endpoint.
+- **[Artboard guides, margins and bleed](./skills/design/affinity-designer/en/artboard-guides/SKILL.md)** — Separate internal alignment guides from the extra artwork that extends past trim.
+- **[Artboard bounds and nested content](./skills/design/affinity-designer/en/artboard-nesting/SKILL.md)** — Size a board from a selection, move children between boards and retain a nested frame.
+- **[Asset categories and document embedding](./skills/design/affinity-designer/en/asset-categories/SKILL.md)** — Store grouped artwork as one asset and distribute a library with or without its document.
+- **[Auto-select depth and group isolation](./skills/design/affinity-designer/en/auto-select-isolate/SKILL.md)** — Select nested items directly, locate their layer and edit a group in isolation.
+- **[Custom axonometric axes and Cube mode](./skills/design/affinity-designer/en/axonometric-grid/SKILL.md)** — Set projected axis angles from a cube or define three axes and extra snapping directions.
+- **[Bitmap tiling, extension and scale](./skills/design/affinity-designer/en/bitmap-fills/SKILL.md)** — Position a texture once and decide how tiles and object resizing affect it.
+- **[Tonal blending with layer ranges](./skills/design/affinity-designer/en/blend-ranges/SKILL.md)** — Fade selected tones of a texture or expose highlights from the layers underneath.
+- **[Live compounds and Boolean division](./skills/design/affinity-designer/en/boolean-compounds/SKILL.md)** — Keep Boolean operands editable or split overlaps into independent pieces.
+- **[Radial brush symmetry and mirrored strokes](./skills/design/affinity-designer/en/brush-symmetry/SKILL.md)** — Position a brush axis, set the number of planes and switch between repeated and mirrored marks.
+- **[Layer clipping, masking and Lock Children](./skills/design/affinity-designer/en/clip-mask/SKILL.md)** — Use layer drop targets to choose which object remains visible and which defines the boundary.
+- **[Constraints, edge anchors and proportional fit](./skills/design/affinity-designer/en/constraints/SKILL.md)** — Control a child’s position and scaling as its parent changes proportions.
+- **[Curve snapping and matched tangents](./skills/design/affinity-designer/en/construction-snapping/SKILL.md)** — Snap nodes to paths and balance control handles at reflected or parallel angles.
+- **[Live contour offsets and end caps](./skills/design/affinity-designer/en/contour-offset/SKILL.md)** — Inset or expand an outline independently of its stroke weight.
+- **[Join, close, break and reverse curves](./skills/design/affinity-designer/en/curve-actions/SKILL.md)** — Edit endpoints and path direction while keeping control over curve layers.
+- **[Dash pairs, phase and balanced corners](./skills/design/affinity-designer/en/dash-patterns/SKILL.md)** — Set repeating dash and gap pairs, then fit corners or shift the start manually.
+- **[Power Duplicate and Quick Grids](./skills/design/affinity-designer/en/duplicate-grid/SKILL.md)** — Repeat a transform cumulatively or add rows and columns while drawing.
+- **[Layer effect instances and fill opacity](./skills/design/affinity-designer/en/effect-instances/SKILL.md)** — Stack outlines, shadows or overlays and hide source content independently of effects.
+- **[Expand Stroke and editable boundaries](./skills/design/affinity-designer/en/expand-stroke/SKILL.md)** — Turn a vector stroke into filled geometry for edge editing and SVG output.
+- **[Alternate and winding fill rules](./skills/design/affinity-designer/en/fill-rules/SKILL.md)** — Diagnose solid centers and holes in overlapping subpaths before SVG export.
+- **[Global colors and linked tints](./skills/design/affinity-designer/en/global-swatches/SKILL.md)** — Recolor fills, strokes and gradient stops from one document swatch.
+- **[Gradient fills, stops and midpoints](./skills/design/affinity-designer/en/gradient-stops/SKILL.md)** — Control color placement along a line, around a center or across a stroke.
+- **[Transparency paths and opacity stops](./skills/design/affinity-designer/en/gradient-transparency/SKILL.md)** — Fade a whole object independently of its gradient colors.
+- **[Assigning, converting and embedding ICC profiles](./skills/design/affinity-designer/en/icc-profiles/SKILL.md)** — Choose whether to preserve color values or translate them into a destination space.
+- **[Insertion order and drawing inside objects](./skills/design/affinity-designer/en/insertion-targets/SKILL.md)** — Choose the parent or stacking position of new artwork before drawing or placing it.
+- **[Isometric planes and projected objects](./skills/design/affinity-designer/en/isometric-planes/SKILL.md)** — Draw on a chosen face and transfer existing shapes between planes.
+- **[Knife strokes, scissor cuts and auto closure](./skills/design/affinity-designer/en/knife-cuts/SKILL.md)** — Split selected shapes into fragments or open a path at an exact position.
+- **[Layer queries by name, type, tag and lock](./skills/design/affinity-designer/en/layer-queries/SKILL.md)** — Save a rule that selects, isolates or hides matching layers as the document changes.
+- **[Captured layer states and effect visibility](./skills/design/affinity-designer/en/layer-states/SKILL.md)** — Recall visibility combinations within a document, artboard or selected subset.
+- **[Live corners and Bake Appearance](./skills/design/affinity-designer/en/live-corners/SKILL.md)** — Set local radii and corner profiles before committing them to curve nodes.
+- **[Drawing scale and point measurements](./skills/design/affinity-designer/en/measure-scale/SKILL.md)** — Calibrate a document or a single artboard from a ratio or known distance.
+- **[Mesh warp junctions and patches](./skills/design/affinity-designer/en/mesh-junctions/SKILL.md)** — Add local control points, bend a mesh line or move a four-corner patch.
+- **[Move data entry and radial copies](./skills/design/affinity-designer/en/move-data-entry/SKILL.md)** — Specify copy count, center spacing, rotation and cumulative scale in one preview.
+- **[Node types and handle control](./skills/design/affinity-designer/en/node-handles/SKILL.md)** — Change tangent continuity and remove nodes using two different fitting methods.
+- **[Transform and align selected nodes](./skills/design/affinity-designer/en/node-transform/SKILL.md)** — Resize part of a curve, change its pivot and distribute selected nodes along one axis.
+- **[OpenType features and variable font axes](./skills/design/affinity-designer/en/opentype-axes/SKILL.md)** — Choose alternate glyphs and fine-tune continuous font variations in Designer 2.5 and later.
+- **[Transform origin and selection box orientation](./skills/design/affinity-designer/en/origin-bounds/SKILL.md)** — Set an external pivot and switch resize handles between object, page and grid axes.
+- **[Text path handles, baseline and reversal](./skills/design/affinity-designer/en/path-text/SKILL.md)** — Set the usable path interval and position text on either side of a curve.
+- **[PDF/X-4 color, bleed, marks and fonts](./skills/design/affinity-designer/en/pdfx-print/SKILL.md)** — Prepare a press PDF with specified process inks, spot plates and trim allowance.
+- **[Pen modes, handles and Rubber Band](./skills/design/affinity-designer/en/pen-modes/SKILL.md)** — Choose how each segment is constructed and redirect a tangent while drawing.
+- **[Pencil sculpting, stabilization and closure](./skills/design/affinity-designer/en/pencil-sculpt/SKILL.md)** — Redraw a section of a freehand path or extend it with controlled smoothing.
+- **[Persona switching and Studio presets](./skills/design/affinity-designer/en/personas-studio/SKILL.md)** — Switch toolsets within one document and recall a different panel arrangement for each Persona.
+- **[Pixel alignment and whole-pixel moves](./skills/design/affinity-designer/en/pixel-alignment/SKILL.md)** — Choose between landing on integer coordinates and preserving a fractional offset.
+- **[Pixel masks and editable vector masks](./skills/design/affinity-designer/en/pixel-masks/SKILL.md)** — Choose continuous grayscale coverage or a node-controlled boundary and change mask scope.
+- **[Pixel brush textures inside vector shapes](./skills/design/affinity-designer/en/pixel-textures/SKILL.md)** — Paint on a separate raster layer while a live vector outline limits the texture.
+- **[Placed artboards, page boxes and PDF passthrough](./skills/design/affinity-designer/en/placed-documents/SKILL.md)** — Display a chosen page inside another design and control how a placed PDF reaches output.
+- **[Point transforms about a snapped origin](./skills/design/affinity-designer/en/point-transform/SKILL.md)** — Match a source node to a target by scaling and rotating around a fixed point.
+- **[Stroke pressure curves and saved profiles](./skills/design/affinity-designer/en/pressure-profile/SKILL.md)** — Design tapers on a normalized chart and reuse the same profile on other paths.
+- **[Editable QR data and clear margins](./skills/design/affinity-designer/en/qr-data/SKILL.md)** — Choose a data type, preserve editable modules and control contrast over artwork.
+- **[Linked resources and document packages](./skills/design/affinity-designer/en/resource-package/SKILL.md)** — Repair missing links, update placed files and gather transferable resources with the design.
+- **[Select Same and Select Object across artboards](./skills/design/affinity-designer/en/select-attributes/SKILL.md)** — Match a reference attribute or combine selections by object type and visibility.
+- **[Selection Brush and edge refinement](./skills/design/affinity-designer/en/selection-refine/SKILL.md)** — Separate a pixel region and output a mask with controlled edge softness.
+- **[Shape Builder regions and cleanup](./skills/design/affinity-designer/en/shape-builder/SKILL.md)** — Combine, delete or copy selected regions and control leftover geometry.
+- **[Parametric shapes and reusable presets](./skills/design/affinity-designer/en/shape-presets/SKILL.md)** — Enter exact shape dimensions, reset individual handles and save editable variants.
+- **[Layer slices and drawn export areas](./skills/design/affinity-designer/en/slice-bounds/SKILL.md)** — Choose whether output follows an item’s bounds or includes visible content in a rectangle.
+- **[Slice formats, DPI and size multipliers](./skills/design/affinity-designer/en/slice-formats/SKILL.md)** — Set multiple formats on one slice and predict output dimensions at different document resolutions.
+- **[Path tokens and continuous slice export](./skills/design/affinity-designer/en/slice-paths/SKILL.md)** — Generate unique filenames and reuse automatic export settings across slices.
+- **[Snapping candidates and target priority](./skills/design/affinity-designer/en/snap-candidates/SKILL.md)** — Limit eligible objects, tune screen tolerance and isolate geometry from bounding boxes.
+- **[Soft proofing and gamut warnings](./skills/design/affinity-designer/en/soft-proof/SKILL.md)** — Preview a print profile, compare rendering intents and identify out-of-gamut colors.
+- **[Spot inks, knockout and overprint](./skills/design/affinity-designer/en/spot-overprint/SKILL.md)** — Distinguish a separate ink plate from the choice to print over underlying ink.
+- **[On-curve Stroke Width Tool controls](./skills/design/affinity-designer/en/stroke-width/SKILL.md)** — Place pressure points, enter exact widths and match widths across a curve in Designer 2.5 and later.
+- **[Styles and selective Style Picker transfers](./skills/design/affinity-designer/en/style-picker/SKILL.md)** — Save complete appearances or copy only chosen attributes between objects and text.
+- **[SVG coordinates, transforms, viewBox and IDs](./skills/design/affinity-designer/en/svg-export/SKILL.md)** — Control SVG geometry, text portability and the markup available for downstream use.
+- **[Symbol instances and selective synchronization](./skills/design/affinity-designer/en/symbol-sync/SKILL.md)** — Keep shared geometry linked while overriding a specific attribute on one instance.
+- **[Artistic text and frame scaling](./skills/design/affinity-designer/en/text-frames/SKILL.md)** — Resize letters, reflow paragraphs or scale a frame and its contents together.
+- **[Paragraph, character and group styles](./skills/design/affinity-designer/en/text-style-hierarchy/SKILL.md)** — Build inherited typography and apply a sequence of styles to successive paragraphs.
+- **[Textured intensity and image brushes](./skills/design/affinity-designer/en/textured-brushes/SKILL.md)** — Choose how a raster source supplies a brush and reserve separate head and tail regions.
+- **[Transform expressions and scale overrides](./skills/design/affinity-designer/en/transform-expressions/SKILL.md)** — Compute dimensions from other fields and control which properties follow resizing.
+- **[Vector brush controllers and textured outlines](./skills/design/affinity-designer/en/vector-brush/SKILL.md)** — Draw editable brush paths or apply a chosen brush to an existing outline.
+- **[Vector crops and independent content positioning](./skills/design/affinity-designer/en/vector-crop/SKILL.md)** — Change a crop window without discarding the hidden parts of an object, group or image.
+- **[Vector flood regions and fill stacking](./skills/design/affinity-designer/en/vector-flood-fill/SKILL.md)** — Flood intersecting areas with editable shapes and choose how overlapping fills accumulate.
+- **[Split View, wireframes and pixel previews](./skills/design/affinity-designer/en/view-modes/SKILL.md)** — Compare path structure, rendered pixels and line weights at the same zoom.
+- **[Vector warp groups and shaped presets](./skills/design/affinity-designer/en/warp-groups/SKILL.md)** — Distort multiple objects together while retaining editable type and paths.
+
 ### [Figma](./skills/design/figma/en/INDEX.md)
 
 - **[Mask types, layer order and alpha gradients](./skills/design/figma/en/alpha-mask/SKILL.md)** — Control mask boundaries and opacity falloff while editing the image crop independently.

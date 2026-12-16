@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="224" viewBox="0 0 900 224" role="img" aria-label="多重笔画、填充与混合模式" lang="zh-CN">
+  <title>多重笔画、填充与混合模式 · 添加填充 · 添加笔画 · 混合模式</title>
+  <defs><linearGradient id="ramp"><stop offset="0" stop-color="#58caff" stop-opacity="1"/><stop offset="1" stop-color="#ffb963" stop-opacity="1"/></linearGradient></defs>
+  <rect width="900" height="224" rx="16" fill="#0a1526"/>
+  <g font-family="Inter, Arial, Noto Sans CJK SC, sans-serif" font-weight="600" text-anchor="middle" fill="#eaf5ff" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M26 18V35" stroke="#58caff" stroke-width="5" fill="none"/><text x="43" y="34" text-anchor="start" font-size="22">多重笔画、填充与混合模式</text>
+  <g transform="translate(18 50)">
+    <rect x="0" y="0" width="280" height="156" rx="11" fill="#14243a" stroke="#263b53" stroke-width="1"/>
+    <g class="art" transform="translate(30 5)"><rect x="49" y="21" width="122" height="66" rx="12" fill="#295779" stroke="#58caff" stroke-width="9"/></g>
+    <path d="M16 116H264" stroke="#324960" stroke-width="1" fill="none"/><text x="140" y="143" font-size="17" fill="#eaf5ff">添加填充</text>
+  </g>
+  <g transform="translate(308 50)">
+    <rect x="0" y="0" width="280" height="156" rx="11" fill="#14243a" stroke="#263b53" stroke-width="1"/>
+    <g class="art" transform="translate(30 5)"><rect x="49" y="21" width="122" height="66" rx="12" fill="#295779" stroke="#58caff" stroke-width="9"/><rect x="49" y="21" width="122" height="66" rx="12" fill="none" stroke="#ffb963" stroke-width="4"/></g>
+    <path d="M16 116H264" stroke="#324960" stroke-width="1" fill="none"/><text x="140" y="143" font-size="17" fill="#eaf5ff">添加笔画</text>
+  </g>
+  <g transform="translate(598 50)">
+    <rect x="0" y="0" width="280" height="156" rx="11" fill="#14243a" stroke="#263b53" stroke-width="1"/>
+    <g class="art" transform="translate(30 5)"><rect x="49" y="21" width="122" height="66" rx="12" fill="#295779" stroke="#58caff" stroke-width="9"/><rect x="49" y="21" width="122" height="66" rx="12" fill="url(#ramp)" stroke="#ffb963" stroke-width="4"/></g>
+    <path d="M16 116H264" stroke="#324960" stroke-width="1" fill="none"/><text x="140" y="143" font-size="17" fill="#eaf5ff">混合模式</text>
+  </g>
+  </g>
+</svg>

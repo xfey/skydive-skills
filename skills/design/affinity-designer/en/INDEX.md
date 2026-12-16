@@ -1,0 +1,255 @@
+# Affinity Designer 2 Skills Index (English)
+
+Vector drawing, precision layout, pixel textures, typography and multi-format export in the three desktop Personas.
+
+## Layout
+
+- **[Persona switching and Studio presets](./personas-studio/SKILL.md)**
+  - Switch toolsets within one document and recall a different panel arrangement for each Persona.
+  - `Designer Persona` · `Pixel Persona` · `Export Persona` · `Studio`
+- **[Split View, wireframes and pixel previews](./view-modes/SKILL.md)**
+  - Compare path structure, rendered pixels and line weights at the same zoom.
+  - `Outline` · `Pixel` · `Hairline` · `Split View` · `Wireframe`
+- **[Artboard bounds and nested content](./artboard-nesting/SKILL.md)**
+  - Size a board from a selection, move children between boards and retain a nested frame.
+  - `Selection` · `Insert Artboard` · `Reparenting` · `Artboard Tool`
+- **[Artboard guides, margins and bleed](./artboard-guides/SKILL.md)**
+  - Separate internal alignment guides from the extra artwork that extends past trim.
+  - `Column Guides` · `Margins` · `Bleed` · `Gutter`
+- **[Snapping candidates and target priority](./snap-candidates/SKILL.md)**
+  - Limit eligible objects, tune screen tolerance and isolate geometry from bounding boxes.
+  - `Candidate List` · `Bounding boxes` · `Geometry` · `Snapping`
+- **[Pixel alignment and whole-pixel moves](./pixel-alignment/SKILL.md)**
+  - Choose between landing on integer coordinates and preserving a fractional offset.
+  - `Start` · `Force Pixel Alignment` · `Move By Whole Pixels` · `Snapping`
+- **[Isometric planes and projected objects](./isometric-planes/SKILL.md)**
+  - Draw on a chosen face and transfer existing shapes between planes.
+  - `Front` · `Side` · `Top` · `Edit in plane` · `Fit to plane`
+- **[Custom axonometric axes and Cube mode](./axonometric-grid/SKILL.md)**
+  - Set projected axis angles from a cube or define three axes and extra snapping directions.
+  - `Elevation` · `Orientation` · `Roll` · `Cube Scale` · `Grid and Axis`
+- **[Drawing scale and point measurements](./measure-scale/SKILL.md)**
+  - Calibrate a document or a single artboard from a ratio or known distance.
+  - `Drawing Scale` · `Measure Tool` · `Assign Drawing Scale` · `Readout Units`
+- **[Area, holes and selected edge lengths](./area-perimeter/SKILL.md)**
+  - Read net areas and sum individual straight segments without creating dimension objects.
+  - `Area` · `Full edges` · `Cusped Segments` · `Area Tool`
+- **[Constraints, edge anchors and proportional fit](./constraints/SKILL.md)**
+  - Control a child’s position and scaling as its parent changes proportions.
+  - `Anchor` · `Min Fit` · `Max Fit` · `Constraints` · `Lock Children`
+
+## Curves
+
+- **[Pen modes, handles and Rubber Band](./pen-modes/SKILL.md)**
+  - Choose how each segment is constructed and redirect a tangent while drawing.
+  - `Pen Mode` · `Smart Mode` · `Polygon Mode` · `Line Mode` · `Rubber Band Mode`
+- **[Node types and handle control](./node-handles/SKILL.md)**
+  - Change tangent continuity and remove nodes using two different fitting methods.
+  - `Sharp` · `Smooth` · `Smart` · `Node Tool`
+- **[Transform and align selected nodes](./node-transform/SKILL.md)**
+  - Resize part of a curve, change its pivot and distribute selected nodes along one axis.
+  - `Node selection` · `Transform Mode` · `Alignment` · `Node Tool`
+- **[Curve snapping and matched tangents](./construction-snapping/SKILL.md)**
+  - Snap nodes to paths and balance control handles at reflected or parallel angles.
+  - `Align nodes` · `Reflected angle` · `Parallel handles` · `Perform construction snapping`
+- **[Join, close, break and reverse curves](./curve-actions/SKILL.md)**
+  - Edit endpoints and path direction while keeping control over curve layers.
+  - `Join Curves` · `Close Curve` · `Break Curve` · `Reverse Curve`
+- **[Pencil sculpting, stabilization and closure](./pencil-sculpt/SKILL.md)**
+  - Redraw a section of a freehand path or extend it with controlled smoothing.
+  - `Sculpt` · `Rope mode` · `Auto close` · `Pencil Tool` · `Window mode`
+- **[Live corners and Bake Appearance](./live-corners/SKILL.md)**
+  - Set local radii and corner profiles before committing them to curve nodes.
+  - `Rounded` · `Straight` · `Concave` · `Corner Tool` · `Bake Appearance`
+- **[Live contour offsets and end caps](./contour-offset/SKILL.md)**
+  - Inset or expand an outline independently of its stroke weight.
+  - `Inset` · `Original` · `Outset` · `Contour Tool` · `Bake Appearance`
+- **[Knife strokes, scissor cuts and auto closure](./knife-cuts/SKILL.md)**
+  - Split selected shapes into fragments or open a path at an exact position.
+  - `Freehand` · `Straight Line` · `Scissor cut` · `Knife Tool` · `Auto close`
+- **[Point transforms about a snapped origin](./point-transform/SKILL.md)**
+  - Match a source node to a target by scaling and rotating around a fixed point.
+  - `Transform origin` · `Scale` · `Rotation` · `Point Transform Tool`
+
+## Geometry
+
+- **[Parametric shapes and reusable presets](./shape-presets/SKILL.md)**
+  - Enter exact shape dimensions, reset individual handles and save editable variants.
+  - `Red handles` · `Presets` · `Convert to Curves` · `Spiral Tool`
+- **[Editable QR data and clear margins](./qr-data/SKILL.md)**
+  - Choose a data type, preserve editable modules and control contrast over artwork.
+  - `Data` · `Fill` · `Clear margin` · `QR Code Tool`
+- **[Live compounds and Boolean division](./boolean-compounds/SKILL.md)**
+  - Keep Boolean operands editable or split overlaps into independent pieces.
+  - `Add` · `Subtract` · `Intersect` · `Xor` · `Divide` · `Create Compound`
+- **[Alternate and winding fill rules](./fill-rules/SKILL.md)**
+  - Diagnose solid centers and holes in overlapping subpaths before SVG export.
+  - `Alternate` · `Winding +2` · `Winding 0` · `Fill Mode` · `Reverse Curve`
+- **[Shape Builder regions and cleanup](./shape-builder/SKILL.md)**
+  - Combine, delete or copy selected regions and control leftover geometry.
+  - `Add` · `Delete` · `Create` · `Shape Builder Tool` · `Clean up`
+- **[Vector flood regions and fill stacking](./vector-flood-fill/SKILL.md)**
+  - Flood intersecting areas with editable shapes and choose how overlapping fills accumulate.
+  - `Inside` · `In-between` · `Add on top` · `Vector Flood Fill Tool` · `Smart refill`
+- **[Vector warp groups and shaped presets](./warp-groups/SKILL.md)**
+  - Distort multiple objects together while retaining editable type and paths.
+  - `Arc - Horizontal` · `Fish Eye` · `Twist` · `Warp Group` · `Quad` · `Perspective`
+- **[Mesh warp junctions and patches](./mesh-junctions/SKILL.md)**
+  - Add local control points, bend a mesh line or move a four-corner patch.
+  - `Mesh` · `Junction` · `Patch` · `Node Tool` · `Warp Group`
+- **[Transform origin and selection box orientation](./origin-bounds/SKILL.md)**
+  - Set an external pivot and switch resize handles between object, page and grid axes.
+  - `Transform origin` · `Base box` · `Regular bounds` · `Cycle Selection Box`
+- **[Power Duplicate and Quick Grids](./duplicate-grid/SKILL.md)**
+  - Repeat a transform cumulatively or add rows and columns while drawing.
+  - `Duplicate` · `Repeat transform` · `Quick Grid` · `Power duplicate`
+- **[Move data entry and radial copies](./move-data-entry/SKILL.md)**
+  - Specify copy count, center spacing, rotation and cumulative scale in one preview.
+  - `Distance` · `Rotation` · `Scale` · `Move / Duplicate`
+- **[Key objects, alignment and edge spacing](./alignment-spacing/SKILL.md)**
+  - Anchor alignment to one selected object and control edge gaps between unequal widths.
+  - `Key object` · `Space Horizontally` · `Make Same` · `Auto Distribute`
+- **[Transform expressions and scale overrides](./transform-expressions/SKILL.md)**
+  - Compute dimensions from other fields and control which properties follow resizing.
+  - `Anchor point` · `Transform separately` · `Scale Override` · `Expressions`
+
+## Appearance
+
+- **[Multiple strokes, fills and blend modes](./appearance-stack/SKILL.md)**
+  - Build a layered appearance on one editable path and target each entry independently.
+  - `Add Fill` · `Add Stroke` · `Blend mode` · `Appearance`
+- **[Stroke pressure curves and saved profiles](./pressure-profile/SKILL.md)**
+  - Design tapers on a normalized chart and reuse the same profile on other paths.
+  - `Constant` · `Taper` · `Double taper` · `Pressure` · `Save Profile`
+- **[On-curve Stroke Width Tool controls](./stroke-width/SKILL.md)**
+  - Place pressure points, enter exact widths and match widths across a curve in Designer 2.5 and later.
+  - `Pressure point` · `Lock Line Weight` · `Snap to Curve Nodes` · `Stroke Width Tool`
+- **[Expand Stroke and editable boundaries](./expand-stroke/SKILL.md)**
+  - Turn a vector stroke into filled geometry for edge editing and SVG output.
+  - `Centerline` · `Expand Stroke` · `Edit boundary` · `Convert to Curves`
+- **[Dash pairs, phase and balanced corners](./dash-patterns/SKILL.md)**
+  - Set repeating dash and gap pairs, then fit corners or shift the start manually.
+  - `Dash Pattern` · `Phase` · `Balanced Dash Pattern` · `Round Cap`
+- **[Arrowhead scale, placement and reversal](./arrowheads/SKILL.md)**
+  - Control how each end decoration relates to stroke width and the path endpoint.
+  - `Start` · `End` · `Swap arrowhead with tail` · `Stroke`
+- **[Vector brush controllers and textured outlines](./vector-brush/SKILL.md)**
+  - Draw editable brush paths or apply a chosen brush to an existing outline.
+  - `Vector Brush Tool` · `Pressure` · `Texture Line Style` · `Controller`
+- **[Textured intensity and image brushes](./textured-brushes/SKILL.md)**
+  - Choose how a raster source supplies a brush and reserve separate head and tail regions.
+  - `Intensity` · `Image` · `Head / Body / Tail` · `Brushes`
+- **[Gradient fills, stops and midpoints](./gradient-stops/SKILL.md)**
+  - Control color placement along a line, around a center or across a stroke.
+  - `Linear` · `Radial` · `Conical` · `Gradient Tool` · `Fill`
+- **[Bitmap tiling, extension and scale](./bitmap-fills/SKILL.md)**
+  - Position a texture once and decide how tiles and object resizing affect it.
+  - `Zero` · `Wrap` · `Mirror` · `Bitmap` · `Scale with object`
+- **[Transparency paths and opacity stops](./gradient-transparency/SKILL.md)**
+  - Fade a whole object independently of its gradient colors.
+  - `Linear` · `Elliptical` · `Reverse gradient` · `Transparency Tool`
+
+## Layers
+
+- **[Symbol instances and selective synchronization](./symbol-sync/SKILL.md)**
+  - Keep shared geometry linked while overriding a specific attribute on one instance.
+  - `Sync` · `Local fill` · `Detach` · `Symbols`
+- **[Asset categories and document embedding](./asset-categories/SKILL.md)**
+  - Store grouped artwork as one asset and distribute a library with or without its document.
+  - `Group` · `Add from Selection` · `Embed in document` · `Assets`
+- **[Auto-select depth and group isolation](./auto-select-isolate/SKILL.md)**
+  - Select nested items directly, locate their layer and edit a group in isolation.
+  - `Groups` · `Objects` · `Isolation` · `Auto-select`
+- **[Select Same and Select Object across artboards](./select-attributes/SKILL.md)**
+  - Match a reference attribute or combine selections by object type and visibility.
+  - `Fill Color` · `Stroke Weight` · `Shape` · `Select Same` · `Select Object`
+- **[Insertion order and drawing inside objects](./insertion-targets/SKILL.md)**
+  - Choose the parent or stacking position of new artwork before drawing or placing it.
+  - `Behind` · `Top of layer` · `Inside` · `Insertion`
+- **[Layer clipping, masking and Lock Children](./clip-mask/SKILL.md)**
+  - Use layer drop targets to choose which object remains visible and which defines the boundary.
+  - `Drop on name` · `Drop on thumbnail` · `Lock Children` · `Mask to Below`
+- **[Vector crops and independent content positioning](./vector-crop/SKILL.md)**
+  - Change a crop window without discarding the hidden parts of an object, group or image.
+  - `Edge handle` · `Center crop` · `Move contents` · `Vector Crop Tool`
+- **[Captured layer states and effect visibility](./layer-states/SKILL.md)**
+  - Recall visibility combinations within a document, artboard or selected subset.
+  - `Scope` · `Capture` · `Apply` · `States` · `Effects changes`
+- **[Layer queries by name, type, tag and lock](./layer-queries/SKILL.md)**
+  - Save a rule that selects, isolates or hides matching layers as the document changes.
+  - `Layer tag` · `Layer name` · `Matching layers` · `States` · `Regular expressions`
+- **[Styles and selective Style Picker transfers](./style-picker/SKILL.md)**
+  - Save complete appearances or copy only chosen attributes between objects and text.
+  - `Sample` · `Stroke only` · `Fill only` · `Style Picker Tool` · `Styles`
+- **[Global colors and linked tints](./global-swatches/SKILL.md)**
+  - Recolor fills, strokes and gradient stops from one document swatch.
+  - `Global color` · `Tint` · `Edit Fill` · `Swatches`
+- **[Spot inks, knockout and overprint](./spot-overprint/SKILL.md)**
+  - Distinguish a separate ink plate from the choice to print over underlying ink.
+  - `Spot` · `Knockout` · `Overprint` · `Honor spot colors`
+
+## Type & Pixels
+
+- **[Artistic text and frame scaling](./text-frames/SKILL.md)**
+  - Resize letters, reflow paragraphs or scale a frame and its contents together.
+  - `Artistic Text` · `Frame Text` · `Scale handle` · `Remove Columns`
+- **[Text path handles, baseline and reversal](./path-text/SKILL.md)**
+  - Set the usable path interval and position text on either side of a curve.
+  - `Start / End` · `Baseline` · `Reverse Text Path` · `Artistic Text Tool`
+- **[OpenType features and variable font axes](./opentype-axes/SKILL.md)**
+  - Choose alternate glyphs and fine-tune continuous font variations in Designer 2.5 and later.
+  - `Ligatures` · `Weight` · `Width` · `Typography` · `Font Variations`
+- **[Paragraph, character and group styles](./text-style-hierarchy/SKILL.md)**
+  - Build inherited typography and apply a sequence of styles to successive paragraphs.
+  - `Group` · `Paragraph` · `Character` · `Text Styles` · `Next style`
+- **[Pixel brush textures inside vector shapes](./pixel-textures/SKILL.md)**
+  - Paint on a separate raster layer while a live vector outline limits the texture.
+  - `Vector boundary` · `Pixel layer` · `Clipped texture` · `Paint Brush Tool`
+- **[Pixel masks and editable vector masks](./pixel-masks/SKILL.md)**
+  - Choose continuous grayscale coverage or a node-controlled boundary and change mask scope.
+  - `Pixel mask` · `Vector mask` · `Disabled mask` · `Mask to Below`
+- **[Selection Brush and edge refinement](./selection-refine/SKILL.md)**
+  - Separate a pixel region and output a mask with controlled edge softness.
+  - `Selection Brush` · `Refine Edges` · `Mask` · `Matte`
+- **[Radial brush symmetry and mirrored strokes](./brush-symmetry/SKILL.md)**
+  - Position a brush axis, set the number of planes and switch between repeated and mirrored marks.
+  - `Symmetry` · `Mirror` · `Lock` · `Paint Brush Tool`
+- **[Live adjustments inside vector layers](./adjustment-scope/SKILL.md)**
+  - Limit tonal changes to one object, its children or a wider layer stack.
+  - `All below` · `Nested adjustment` · `Painted mask` · `Adjustments`
+- **[Layer effect instances and fill opacity](./effect-instances/SKILL.md)**
+  - Stack outlines, shadows or overlays and hide source content independently of effects.
+  - `Outline` · `Duplicate effect` · `Fill Opacity` · `Layer Effects`
+- **[Tonal blending with layer ranges](./blend-ranges/SKILL.md)**
+  - Fade selected tones of a texture or expose highlights from the layers underneath.
+  - `Source shadows` · `Underlying highlights` · `Soft transition` · `Blend Options`
+
+## Export
+
+- **[Layer slices and drawn export areas](./slice-bounds/SKILL.md)**
+  - Choose whether output follows an item’s bounds or includes visible content in a rectangle.
+  - `Create Slice` · `Slice Tool` · `Revert to auto sized` · `Export Persona`
+- **[Slice formats, DPI and size multipliers](./slice-formats/SKILL.md)**
+  - Set multiple formats on one slice and predict output dimensions at different document resolutions.
+  - `1x` · `2x` · `3x` · `Export Options` · `Slices`
+- **[Path tokens and continuous slice export](./slice-paths/SKILL.md)**
+  - Generate unique filenames and reuse automatic export settings across slices.
+  - `Document name` · `Slice name` · `Scale suffix` · `Continuous` · `Path`
+- **[Assigning, converting and embedding ICC profiles](./icc-profiles/SKILL.md)**
+  - Choose whether to preserve color values or translate them into a destination space.
+  - `Assign` · `Convert` · `Embed ICC profile` · `Color Profile`
+- **[Soft proofing and gamut warnings](./soft-proof/SKILL.md)**
+  - Preview a print profile, compare rendering intents and identify out-of-gamut colors.
+  - `Proof Profile` · `Gamut check` · `Proof hidden` · `Soft Proof`
+- **[PDF/X-4 color, bleed, marks and fonts](./pdfx-print/SKILL.md)**
+  - Prepare a press PDF with specified process inks, spot plates and trim allowance.
+  - `Bleed` · `Crop marks` · `Spot plates` · `PDF/X-4` · `Embed fonts`
+- **[SVG coordinates, transforms, viewBox and IDs](./svg-export/SKILL.md)**
+  - Control SVG geometry, text portability and the markup available for downstream use.
+  - `Set viewBox` · `Flatten transforms` · `Relative coordinates` · `SVG` · `IDs`
+- **[Placed artboards, page boxes and PDF passthrough](./placed-documents/SKILL.md)**
+  - Display a chosen page inside another design and control how a placed PDF reaches output.
+  - `Artboard` · `Page Box` · `PDF Passthrough` · `Place`
+- **[Linked resources and document packages](./resource-package/SKILL.md)**
+  - Repair missing links, update placed files and gather transferable resources with the design.
+  - `Linked` · `Embedded` · `Save As Package` · `Resource Manager`

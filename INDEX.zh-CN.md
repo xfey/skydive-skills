@@ -327,6 +327,86 @@
 
 ## 矢量与 UI 设计 (`design`)
 
+### [Affinity Designer 2](./skills/design/affinity-designer/zh-CN/INDEX.md)
+
+- **[矢量图层内的实时调整](./skills/design/affinity-designer/zh-CN/adjustment-scope/SKILL.md)** — 把色调调整限定到一个对象及其子项，或扩大到整个图层堆栈。
+- **[关键对象、对齐与边缘间隔](./skills/design/affinity-designer/zh-CN/alignment-spacing/SKILL.md)** — 以所选对象之一为基准对齐，并控制不同宽度对象之间的间隙。
+- **[多重笔画、填充与混合模式](./skills/design/affinity-designer/zh-CN/appearance-stack/SKILL.md)** — 在单条可编辑路径上叠加外观，独立控制各个条目。
+- **[面积、孔洞与选定边长](./skills/design/affinity-designer/zh-CN/area-perimeter/SKILL.md)** — 直接读取净面积并累计指定直线段的长度。
+- **[箭头缩放、位置与互换](./skills/design/affinity-designer/zh-CN/arrowheads/SKILL.md)** — 控制两端装饰相对笔画宽度的比例及其与端点的位置关系。
+- **[画板参考线、边距与出血](./skills/design/affinity-designer/zh-CN/artboard-guides/SKILL.md)** — 区分画板内部定位线与裁切线外需要延伸的图稿。
+- **[画板边界与嵌套内容](./skills/design/affinity-designer/zh-CN/artboard-nesting/SKILL.md)** — 按选取项创建画板、跨画板移动子对象，并保留嵌套框架。
+- **[资产类别与文档嵌入](./skills/design/affinity-designer/zh-CN/asset-categories/SKILL.md)** — 将成组图稿保存为单项资产，随文档或单独分发资产库。
+- **[自动选择层级与组隔离](./skills/design/affinity-designer/zh-CN/auto-select-isolate/SKILL.md)** — 直接选取嵌套项，定位所在图层并隔离编辑组内对象。
+- **[自定义轴测网格与立方体模式](./skills/design/affinity-designer/zh-CN/axonometric-grid/SKILL.md)** — 通过立方体设置投影轴角度，或自定义三个轴及额外吸附方向。
+- **[位图平铺、延伸与缩放](./skills/design/affinity-designer/zh-CN/bitmap-fills/SKILL.md)** — 定位纹理，控制平铺方式及调整对象大小时的纹理缩放。
+- **[按色调范围混合图层](./skills/design/affinity-designer/zh-CN/blend-ranges/SKILL.md)** — 淡化纹理中的指定色调，或透出下方图层的高光。
+- **[实时复合与布尔分割](./skills/design/affinity-designer/zh-CN/boolean-compounds/SKILL.md)** — 让布尔运算对象保持可编辑，或把交叠区域拆成独立片段。
+- **[径向对称与镜像笔画](./skills/design/affinity-designer/zh-CN/brush-symmetry/SKILL.md)** — 定位画笔轴线，设置平面数量并切换重复与镜像笔迹。
+- **[图层剪切、蒙版与锁定子项](./skills/design/affinity-designer/zh-CN/clip-mask/SKILL.md)** — 通过图层拖放位置决定哪个对象显示、哪个对象提供边界。
+- **[约束、边缘锚定与等比适合](./skills/design/affinity-designer/zh-CN/constraints/SKILL.md)** — 父对象改变长宽比时，分别控制子对象的位置和缩放。
+- **[曲线吸附与切线匹配](./skills/design/affinity-designer/zh-CN/construction-snapping/SKILL.md)** — 把节点吸附到路径，在反射角或平行方向匹配手柄长度。
+- **[实时轮廓偏移与端头](./skills/design/affinity-designer/zh-CN/contour-offset/SKILL.md)** — 独立于笔画粗细向内收缩或向外扩展轮廓。
+- **[连接、闭合、断开与逆向曲线](./skills/design/affinity-designer/zh-CN/curve-actions/SKILL.md)** — 调整端点和路径方向，控制多条曲线所在的图层。
+- **[虚线组合、相位与拐角平衡](./skills/design/affinity-designer/zh-CN/dash-patterns/SKILL.md)** — 设置重复的线段和间隔组合，让拐角对称或手动平移图案起点。
+- **[强力复制与快捷网格](./skills/design/affinity-designer/zh-CN/duplicate-grid/SKILL.md)** — 重复累积变换，或在绘制过程中添加行列。
+- **[图层特效实例与填充不透明度](./skills/design/affinity-designer/zh-CN/effect-instances/SKILL.md)** — 叠加外形、阴影或覆盖，并独立隐藏源内容而保留特效。
+- **[展开笔画与可编辑边界](./skills/design/affinity-designer/zh-CN/expand-stroke/SKILL.md)** — 把矢量笔画转换为填充几何，便于编辑边缘与输出 SVG。
+- **[交替与旋绕填充规则](./skills/design/affinity-designer/zh-CN/fill-rules/SKILL.md)** — 在导出 SVG 前判断重叠子路径的中心为何填实或留孔。
+- **[全局颜色与联动着色](./skills/design/affinity-designer/zh-CN/global-swatches/SKILL.md)** — 用同一文档样本条联动更新填充、笔画与渐变止停位。
+- **[渐变填充、止停位与中点](./skills/design/affinity-designer/zh-CN/gradient-stops/SKILL.md)** — 沿直线、围绕中心或在笔画上调整颜色分布。
+- **[透明度路径与不透明度止停位](./skills/design/affinity-designer/zh-CN/gradient-transparency/SKILL.md)** — 独立于渐变颜色为整个对象设置渐隐效果。
+- **[分配、转换与嵌入 ICC 配置文件](./skills/design/affinity-designer/zh-CN/icc-profiles/SKILL.md)** — 选择保留颜色数值，或将其换算到目标色彩空间。
+- **[插入顺序与在对象内部绘制](./skills/design/affinity-designer/zh-CN/insertion-targets/SKILL.md)** — 在绘制或放置前指定新图稿的父级或堆叠位置。
+- **[等轴测平面与对象投影](./skills/design/affinity-designer/zh-CN/isometric-planes/SKILL.md)** — 在指定表面直接绘制，或将已有形状转到另一平面。
+- **[刀具划切、剪刀切割与自动闭合](./skills/design/affinity-designer/zh-CN/knife-cuts/SKILL.md)** — 将所选形状切成片段，或在精确位置断开路径。
+- **[按名称、类型、标记与锁定状态查询图层](./skills/design/affinity-designer/zh-CN/layer-queries/SKILL.md)** — 保存查询规则，随文档变化选取、隔离或隐藏匹配图层。
+- **[捕获图层状态与特效可见性](./skills/design/affinity-designer/zh-CN/layer-states/SKILL.md)** — 在文档、画板或所选范围内调用可见性组合。
+- **[实时拐角与烘焙外观](./skills/design/affinity-designer/zh-CN/live-corners/SKILL.md)** — 分别调整拐角半径与形状，再将结果固定为曲线节点。
+- **[绘图比例与点间测量](./skills/design/affinity-designer/zh-CN/measure-scale/SKILL.md)** — 通过比例或已知距离校准文档或单个画板。
+- **[网格扭曲连接点与图像块](./skills/design/affinity-designer/zh-CN/mesh-junctions/SKILL.md)** — 添加局部控制点，弯曲网格线或整体移动四角图像块。
+- **[移动数据输入与环形复制](./skills/design/affinity-designer/zh-CN/move-data-entry/SKILL.md)** — 在同一预览中指定副本数量、中心间距、旋转角度和累积缩放。
+- **[节点类型与手柄控制](./skills/design/affinity-designer/zh-CN/node-handles/SKILL.md)** — 切换切线连续性，并在删除节点时选择曲线拟合方式。
+- **[变换与对齐所选节点](./skills/design/affinity-designer/zh-CN/node-transform/SKILL.md)** — 缩放局部曲线、改变旋转中心并沿单轴分布节点。
+- **[OpenType 特性与可变字体轴](./skills/design/affinity-designer/zh-CN/opentype-axes/SKILL.md)** — 在 Designer 2.5 及以上版本选择替代字形，连续微调字体变体。
+- **[变换原点与选择框方向](./skills/design/affinity-designer/zh-CN/origin-bounds/SKILL.md)** — 指定外部枢轴，让缩放手柄在对象、页面与网格方向之间切换。
+- **[路径文字手柄、基线与逆向](./skills/design/affinity-designer/zh-CN/path-text/SKILL.md)** — 限定文字沿路径排布的区间，调整文字在曲线两侧的位置。
+- **[PDF/X-4 色彩、出血、标记与字体](./skills/design/affinity-designer/zh-CN/pdfx-print/SKILL.md)** — 按印厂要求设置印刷 PDF 的印刷色、专色版和裁切余量。
+- **[钢笔模式、手柄与橡皮筋预览](./skills/design/affinity-designer/zh-CN/pen-modes/SKILL.md)** — 选择区段的生成方式，并在落笔过程中改变切线方向。
+- **[铅笔雕刻、稳定与自动闭合](./skills/design/affinity-designer/zh-CN/pencil-sculpt/SKILL.md)** — 重绘或延长徒手路径的局部，并控制平滑程度。
+- **[角色切换与 Studio 预设](./skills/design/affinity-designer/zh-CN/personas-studio/SKILL.md)** — 在同一文档中切换工具集，为每个角色调用独立的面板布局。
+- **[像素对齐与按整体像素移动](./skills/design/affinity-designer/zh-CN/pixel-alignment/SKILL.md)** — 在移至整数坐标和保留原有像素小数偏移之间切换。
+- **[像素蒙版与可编辑矢量蒙版](./skills/design/affinity-designer/zh-CN/pixel-masks/SKILL.md)** — 选择连续灰度遮罩或节点控制的边界，并调整蒙版作用范围。
+- **[在矢量形状内绘制像素纹理](./skills/design/affinity-designer/zh-CN/pixel-textures/SKILL.md)** — 在独立栅格图层绘制，用实时矢量轮廓限定纹理范围。
+- **[放置画板、页面框与 PDF 直通](./skills/design/affinity-designer/zh-CN/placed-documents/SKILL.md)** — 在另一设计中显示指定页面，控制放置的 PDF 如何进入输出文件。
+- **[围绕吸附原点进行点变换](./skills/design/affinity-designer/zh-CN/point-transform/SKILL.md)** — 围绕固定点同时缩放和旋转，使源节点与目标点重合。
+- **[笔画压力曲线与轮廓保存](./skills/design/affinity-designer/zh-CN/pressure-profile/SKILL.md)** — 在压力图表中设计渐细笔画，并在其他路径上复用轮廓。
+- **[可编辑二维码数据与空白边距](./skills/design/affinity-designer/zh-CN/qr-data/SKILL.md)** — 选择数据类型，保留可编辑模块并控制二维码与底图的对比度。
+- **[链接资源与文档打包](./skills/design/affinity-designer/zh-CN/resource-package/SKILL.md)** — 修复缺失链接、更新置入文件并随设计收集可移交的资源。
+- **[跨画板使用选择相同与选择对象](./skills/design/affinity-designer/zh-CN/select-attributes/SKILL.md)** — 按参照属性匹配，或按对象类型与可见性组合选取项。
+- **[选取画笔与边缘优化](./skills/design/affinity-designer/zh-CN/selection-refine/SKILL.md)** — 分离像素区域，控制边缘柔和度并输出蒙版。
+- **[形状构建器的区域与清理](./skills/design/affinity-designer/zh-CN/shape-builder/SKILL.md)** — 合并、删除或复制选定区域，并控制残留的几何形状。
+- **[参数形状与可复用预设](./skills/design/affinity-designer/zh-CN/shape-presets/SKILL.md)** — 精确输入形状尺寸，单独复位手柄并保存可编辑的变体。
+- **[图层切片与手绘导出区域](./skills/design/affinity-designer/zh-CN/slice-bounds/SKILL.md)** — 选择按项目边界输出或导出矩形内所有可见内容。
+- **[切片格式、DPI 与尺寸倍率](./skills/design/affinity-designer/zh-CN/slice-formats/SKILL.md)** — 为同一切片设置多种格式，并按文档分辨率预测输出尺寸。
+- **[路径令牌与连续导出切片](./skills/design/affinity-designer/zh-CN/slice-paths/SKILL.md)** — 自动生成不同文件名，在多个切片之间复用连续导出设置。
+- **[吸附候选与目标范围](./skills/design/affinity-designer/zh-CN/snap-candidates/SKILL.md)** — 限定参与吸附的对象，调整屏幕容差，区分几何与边界框目标。
+- **[软打样与色域警告](./skills/design/affinity-designer/zh-CN/soft-proof/SKILL.md)** — 预览印刷配置文件、比较渲染意图并识别色域外颜色。
+- **[斑点颜色、挖空与叠印](./skills/design/affinity-designer/zh-CN/spot-overprint/SKILL.md)** — 区分独立专色版和是否保留下方油墨的叠印设置。
+- **[在曲线上使用笔画宽度工具](./skills/design/affinity-designer/zh-CN/stroke-width/SKILL.md)** — 在 Designer 2.5 及以上版本放置压力点，精确输入并匹配曲线上各处的宽度。
+- **[样式与样式选择器的选择性传递](./skills/design/affinity-designer/zh-CN/style-picker/SKILL.md)** — 保存完整外观，或仅在对象和文字之间传递指定属性。
+- **[SVG 坐标、变换、视图框与 ID](./skills/design/affinity-designer/zh-CN/svg-export/SKILL.md)** — 控制 SVG 几何、文字兼容性和后续使用的标记结构。
+- **[符号实例与选择性同步](./skills/design/affinity-designer/zh-CN/symbol-sync/SKILL.md)** — 保持几何联动，同时让某个实例单独覆盖指定属性。
+- **[艺术字与边框文本缩放](./skills/design/affinity-designer/zh-CN/text-frames/SKILL.md)** — 分别调整字形大小、重排段落或同步缩放文本框与内容。
+- **[段落、字符与组样式](./skills/design/affinity-designer/zh-CN/text-style-hierarchy/SKILL.md)** — 建立继承关系，并为连续段落依次应用预设样式。
+- **[纹理强度与纹理图像画笔](./skills/design/affinity-designer/zh-CN/textured-brushes/SKILL.md)** — 选择栅格源生成画笔的方式，分别保留头尾区域。
+- **[变换表达式与缩放覆盖](./skills/design/affinity-designer/zh-CN/transform-expressions/SKILL.md)** — 从其他字段计算尺寸，并控制哪些属性随对象一起缩放。
+- **[矢量画笔控制器与纹理轮廓](./skills/design/affinity-designer/zh-CN/vector-brush/SKILL.md)** — 绘制可编辑的画笔路径，或将画笔应用到已有轮廓。
+- **[矢量裁切与内容独立定位](./skills/design/affinity-designer/zh-CN/vector-crop/SKILL.md)** — 修改裁切窗口并保留对象、组或图像的隐藏部分。
+- **[矢量整体填充与填充堆叠](./skills/design/affinity-designer/zh-CN/vector-flood-fill/SKILL.md)** — 在相交区域生成可编辑形状，并设置多次填充的叠加方式。
+- **[拆分视图、线框与像素预览](./skills/design/affinity-designer/zh-CN/view-modes/SKILL.md)** — 在同一缩放级别对照路径结构、像素显示和线宽。
+- **[矢量扭曲组与异形预设](./skills/design/affinity-designer/zh-CN/warp-groups/SKILL.md)** — 同步扭曲多个对象，保留可编辑文字与路径。
+
 ### [Figma](./skills/design/figma/zh-CN/INDEX.md)
 
 - **[蒙版类型、图层顺序与透明度渐变](./skills/design/figma/zh-CN/alpha-mask/SKILL.md)** — 控制蒙版作用范围与渐隐位置，独立调整图片裁剪。

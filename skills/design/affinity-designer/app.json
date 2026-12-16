@@ -1,0 +1,165 @@
+{
+  "id": "affinity-designer",
+  "name": "Affinity Designer 2",
+  "shortName": "Affinity Designer",
+  "category": "design",
+  "aliases": [
+    "Affinity Designer",
+    "Affinity Designer 2",
+    "Affinity Designer V2",
+    "Serif Affinity Designer",
+    "afdesign"
+  ],
+  "description": {
+    "en": "Vector drawing, precision layout, pixel textures, typography and multi-format export in the three desktop Personas.",
+    "zh-CN": "桌面版三种角色下的矢量绘制、精密布局、像素纹理、文字排版与多格式导出。"
+  },
+  "website": "https://affinity.help/designer2/en-US.lproj/index.html",
+  "os": [
+    "macos",
+    "windows"
+  ],
+  "brandColor": "#38BDF8",
+  "sections": [
+    {
+      "id": "layout",
+      "title": {
+        "en": "Layout",
+        "zh-CN": "布局"
+      },
+      "skills": [
+        "personas-studio",
+        "view-modes",
+        "artboard-nesting",
+        "artboard-guides",
+        "snap-candidates",
+        "pixel-alignment",
+        "isometric-planes",
+        "axonometric-grid",
+        "measure-scale",
+        "area-perimeter",
+        "constraints"
+      ]
+    },
+    {
+      "id": "curves",
+      "title": {
+        "en": "Curves",
+        "zh-CN": "曲线"
+      },
+      "skills": [
+        "pen-modes",
+        "node-handles",
+        "node-transform",
+        "construction-snapping",
+        "curve-actions",
+        "pencil-sculpt",
+        "live-corners",
+        "contour-offset",
+        "knife-cuts",
+        "point-transform"
+      ]
+    },
+    {
+      "id": "geometry",
+      "title": {
+        "en": "Geometry",
+        "zh-CN": "几何"
+      },
+      "skills": [
+        "shape-presets",
+        "qr-data",
+        "boolean-compounds",
+        "fill-rules",
+        "shape-builder",
+        "vector-flood-fill",
+        "warp-groups",
+        "mesh-junctions",
+        "origin-bounds",
+        "duplicate-grid",
+        "move-data-entry",
+        "alignment-spacing",
+        "transform-expressions"
+      ]
+    },
+    {
+      "id": "appearance",
+      "title": {
+        "en": "Appearance",
+        "zh-CN": "外观"
+      },
+      "skills": [
+        "appearance-stack",
+        "pressure-profile",
+        "stroke-width",
+        "expand-stroke",
+        "dash-patterns",
+        "arrowheads",
+        "vector-brush",
+        "textured-brushes",
+        "gradient-stops",
+        "bitmap-fills",
+        "gradient-transparency"
+      ]
+    },
+    {
+      "id": "layers",
+      "title": {
+        "en": "Layers",
+        "zh-CN": "图层"
+      },
+      "skills": [
+        "symbol-sync",
+        "asset-categories",
+        "auto-select-isolate",
+        "select-attributes",
+        "insertion-targets",
+        "clip-mask",
+        "vector-crop",
+        "layer-states",
+        "layer-queries",
+        "style-picker",
+        "global-swatches",
+        "spot-overprint"
+      ]
+    },
+    {
+      "id": "type-pixels",
+      "title": {
+        "en": "Type & Pixels",
+        "zh-CN": "文字与像素"
+      },
+      "skills": [
+        "text-frames",
+        "path-text",
+        "opentype-axes",
+        "text-style-hierarchy",
+        "pixel-textures",
+        "pixel-masks",
+        "selection-refine",
+        "brush-symmetry",
+        "adjustment-scope",
+        "effect-instances",
+        "blend-ranges"
+      ]
+    },
+    {
+      "id": "export",
+      "title": {
+        "en": "Export",
+        "zh-CN": "交付"
+      },
+      "skills": [
+        "slice-bounds",
+        "slice-formats",
+        "slice-paths",
+        "icc-profiles",
+        "soft-proof",
+        "pdfx-print",
+        "svg-export",
+        "placed-documents",
+        "resource-package"
+      ]
+    }
+  ]
+}
