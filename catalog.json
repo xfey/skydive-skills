@@ -52,6 +52,13 @@
         "en": "Productivity & Notes",
         "zh-CN": "效率与笔记"
       }
+    },
+    {
+      "id": "data",
+      "labels": {
+        "en": "Data & Analytics",
+        "zh-CN": "数据分析与可视化"
+      }
     }
   ],
   "languages": [
@@ -144,6 +151,44 @@
       },
       "uniqueSkillCount": 63,
       "indexPath": "skills/audio/logic-pro/INDEX.md"
+    },
+    {
+      "id": "qgis",
+      "name": "QGIS",
+      "shortName": "QGIS",
+      "category": "data",
+      "aliases": [
+        "QGIS Desktop",
+        "Quantum GIS",
+        "GIS",
+        "Geographic Information System",
+        "GeoPackage",
+        "地理信息系统",
+        "空间分析",
+        "地图制图"
+      ],
+      "description": {
+        "en": "Open-source desktop GIS for editing spatial data, analyzing vector and raster layers and publishing maps.",
+        "zh-CN": "开源桌面地理信息系统，支持空间数据编辑、矢量与栅格分析、地图制图和出版。"
+      },
+      "website": "https://qgis.org/",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "brandColor": "#589632",
+      "icon": "skills/data/qgis/icon.svg",
+      "languages": [
+        "en",
+        "zh-CN"
+      ],
+      "skillCounts": {
+        "en": 68,
+        "zh-CN": 68
+      },
+      "uniqueSkillCount": 68,
+      "indexPath": "skills/data/qgis/INDEX.md"
     },
     {
       "id": "figma",
@@ -12395,6 +12440,5490 @@
       "webUrl": "https://xfey.github.io/skydive-skills/skills/audio/logic-pro/zh-CN/vca-faders/",
       "assets": [
         "skills/audio/logic-pro/zh-CN/vca-faders/assets/diagram.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/advanced-digitizing",
+      "slug": "advanced-digitizing",
+      "name": "qgis-advanced-digitizing",
+      "title": "Advanced Digitizing distance and angle locks",
+      "description": "Constrain a new segment with distance, direction, parallel or perpendicular construction.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Advanced Digitizing",
+        "Distance",
+        "Angle",
+        "Perpendicular",
+        "Parallel"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Editing vector features",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/working_with_vector/editing_geometry_attributes.html#the-advanced-digitizing-panel"
+        }
+      ],
+      "path": "skills/data/qgis/en/advanced-digitizing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/advanced-digitizing/SKILL.md",
+      "webPath": "skills/data/qgis/en/advanced-digitizing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/advanced-digitizing/",
+      "assets": [
+        "skills/data/qgis/en/advanced-digitizing/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/attribute-forms",
+      "slug": "attribute-forms",
+      "name": "qgis-attribute-forms",
+      "title": "Attribute form widgets, defaults and constraints",
+      "description": "Control stored values, initial expressions and validation during feature entry.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Widget",
+        "Value Relation",
+        "Constraints",
+        "Attributes Form",
+        "Drag and Drop Designer"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Vector layer properties",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/working_with_vector/vector_properties.html#attributes-form-properties"
+        },
+        {
+          "title": "QGIS 3.44 · Joins and relations",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/working_with_vector/joins_relations.html"
+        }
+      ],
+      "path": "skills/data/qgis/en/attribute-forms/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/attribute-forms/SKILL.md",
+      "webPath": "skills/data/qgis/en/attribute-forms/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/attribute-forms/",
+      "assets": [
+        "skills/data/qgis/en/attribute-forms/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/attribute-table",
+      "slug": "attribute-table",
+      "name": "qgis-attribute-table",
+      "title": "Attribute table filters, form view and multi-edit",
+      "description": "Switch row scope and update several attributes across selected features in one form.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Table view",
+        "Form view",
+        "Multi-edit",
+        "Advanced Filter (Expression)",
+        "Show All Features"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Attribute table",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/working_with_vector/attribute_table.html"
+        }
+      ],
+      "path": "skills/data/qgis/en/attribute-table/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/attribute-table/SKILL.md",
+      "webPath": "skills/data/qgis/en/attribute-table/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/attribute-table/",
+      "assets": [
+        "skills/data/qgis/en/attribute-table/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/batch-processing",
+      "slug": "batch-processing",
+      "name": "qgis-batch-processing",
+      "title": "Batch processing rows and automatic output names",
+      "description": "Fill parameter columns, derive unique output paths and reload saved batch settings.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Inputs",
+        "Fill Down",
+        "Outputs",
+        "Execute as Batch Process",
+        "Autofill settings"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Batch processing",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/processing/batch.html"
+        },
+        {
+          "title": "QGIS 3.44 · Processing Toolbox",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/processing/toolbox.html"
+        }
+      ],
+      "path": "skills/data/qgis/en/batch-processing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/batch-processing/SKILL.md",
+      "webPath": "skills/data/qgis/en/batch-processing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/batch-processing/",
+      "assets": [
+        "skills/data/qgis/en/batch-processing/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/blending-effects",
+      "slug": "blending-effects",
+      "name": "qgis-blending-effects",
+      "title": "Layer blending, feature blending and draw effects",
+      "description": "Choose where colors combine and control the order of shadows, glows and source drawing.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Feature",
+        "Layer",
+        "Draw Effects",
+        "Layer Rendering",
+        "Multiply"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Vector layer properties",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/working_with_vector/vector_properties.html#layer-rendering"
+        },
+        {
+          "title": "QGIS 3.44 · General tools",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/introduction/general_tools.html"
+        }
+      ],
+      "path": "skills/data/qgis/en/blending-effects/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/blending-effects/SKILL.md",
+      "webPath": "skills/data/qgis/en/blending-effects/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/blending-effects/",
+      "assets": [
+        "skills/data/qgis/en/blending-effects/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/buffer-dissolve",
+      "slug": "buffer-dissolve",
+      "name": "qgis-buffer-dissolve",
+      "title": "Buffer distance, end caps and dissolve groups",
+      "description": "Construct offsets in layer units and remove internal boundaries globally or by key.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Buffer",
+        "Separate outputs",
+        "Dissolve",
+        "Segments",
+        "Join style"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Vector geometry",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/processing_algs/qgis/vectorgeometry.html#buffer"
+        }
+      ],
+      "path": "skills/data/qgis/en/buffer-dissolve/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/buffer-dissolve/SKILL.md",
+      "webPath": "skills/data/qgis/en/buffer-dissolve/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/buffer-dissolve/",
+      "assets": [
+        "skills/data/qgis/en/buffer-dissolve/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/categorized-graduated",
+      "slug": "categorized-graduated",
+      "name": "qgis-categorized-graduated",
+      "title": "Categorized and graduated styles in Layer Styling",
+      "description": "Classify discrete keys or numeric ranges and compare equal interval, quantile and Jenks breaks.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Categorized",
+        "Graduated",
+        "Equal Interval",
+        "Quantile",
+        "Jenks"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Vector layer properties",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/working_with_vector/vector_properties.html#categorized-renderer"
+        },
+        {
+          "title": "QGIS 3.44 · General tools",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/introduction/general_tools.html#layer-styling-panel"
+        }
+      ],
+      "path": "skills/data/qgis/en/categorized-graduated/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/categorized-graduated/SKILL.md",
+      "webPath": "skills/data/qgis/en/categorized-graduated/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/categorized-graduated/",
+      "assets": [
+        "skills/data/qgis/en/categorized-graduated/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/crs-assignment",
+      "slug": "crs-assignment",
+      "name": "qgis-crs-assignment",
+      "title": "Project CRS, layer CRS and reprojection",
+      "description": "Distinguish on-the-fly display, reinterpretation of source coordinates and a transformed output layer.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Project CRS",
+        "Set CRS of Layer(s)",
+        "Reproject layer",
+        "CRS",
+        "Set Project CRS from Layer"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Coordinate reference systems",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/working_with_projections/working_with_projections.html#layer-coordinate-reference-systems"
+        },
+        {
+          "title": "QGIS 3.44 · Vector general algorithms",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/processing_algs/qgis/vectorgeneral.html#reproject-layer"
+        }
+      ],
+      "path": "skills/data/qgis/en/crs-assignment/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/crs-assignment/SKILL.md",
+      "webPath": "skills/data/qgis/en/crs-assignment/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/crs-assignment/",
+      "assets": [
+        "skills/data/qgis/en/crs-assignment/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/data-defined-overrides",
+      "slug": "data-defined-overrides",
+      "name": "qgis-data-defined-overrides",
+      "title": "Data defined overrides for size, color and rotation",
+      "description": "Map a property to a field or expression and scale symbol sizes over a bounded range.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Data defined override",
+        "Assistant",
+        "Size",
+        "scale_linear",
+        "Rotation"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Symbol selector",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/style_library/symbol_selector.html#configuring-a-symbol"
+        },
+        {
+          "title": "QGIS 3.44 · General tools",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/introduction/general_tools.html#data-defined-override-setup"
+        }
+      ],
+      "path": "skills/data/qgis/en/data-defined-overrides/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/data-defined-overrides/SKILL.md",
+      "webPath": "skills/data/qgis/en/data-defined-overrides/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/data-defined-overrides/",
+      "assets": [
+        "skills/data/qgis/en/data-defined-overrides/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/data-source-manager",
+      "slug": "data-source-manager",
+      "name": "qgis-data-source-manager",
+      "title": "Vector, raster and GeoPackage sources in Data Source Manager",
+      "description": "Choose a provider, open file sublayers and reuse database connections in Browser.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Vector",
+        "Raster",
+        "GeoPackage",
+        "Data Source Manager",
+        "File"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Opening data",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/managing_data_source/opening_data.html#provider-based-loading-tools"
+        },
+        {
+          "title": "QGIS 3.44 · Browser panel",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/introduction/browser.html"
+        }
+      ],
+      "path": "skills/data/qgis/en/data-source-manager/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/data-source-manager/SKILL.md",
+      "webPath": "skills/data/qgis/en/data-source-manager/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/data-source-manager/",
+      "assets": [
+        "skills/data/qgis/en/data-source-manager/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/datum-transformations",
+      "slug": "datum-transformations",
+      "name": "qgis-datum-transformations",
+      "title": "Datum transformations and coordinate operation grids",
+      "description": "Choose a transformation by source, destination, coverage, accuracy and local grid availability.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Area of use",
+        "Grid correction",
+        "Coordinate operation",
+        "Transformations",
+        "CRS and Transforms"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Coordinate reference systems",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/working_with_projections/working_with_projections.html#datum-transformations"
+        },
+        {
+          "title": "QGIS 3.44 · QGIS configuration",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/introduction/qgis_configuration.html#transformations-properties"
+        }
+      ],
+      "path": "skills/data/qgis/en/datum-transformations/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/datum-transformations/SKILL.md",
+      "webPath": "skills/data/qgis/en/datum-transformations/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/datum-transformations/",
+      "assets": [
+        "skills/data/qgis/en/datum-transformations/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/delimited-text",
+      "slug": "delimited-text",
+      "name": "qgis-delimited-text",
+      "title": "Delimited text geometry from XY columns or WKT",
+      "description": "Parse CSV fields, set coordinate order and distinguish a live text source from an editable copy.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Point coordinates",
+        "WKT",
+        "Attribute table",
+        "Add Delimited Text Layer",
+        "Detect field types"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Opening data",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/managing_data_source/opening_data.html#importing-a-delimited-text-file"
+        }
+      ],
+      "path": "skills/data/qgis/en/delimited-text/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/delimited-text/SKILL.md",
+      "webPath": "skills/data/qgis/en/delimited-text/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/delimited-text/",
+      "assets": [
+        "skills/data/qgis/en/delimited-text/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/elevation-profile",
+      "slug": "elevation-profile",
+      "name": "qgis-elevation-profile",
+      "title": "Elevation profiles, capture tolerance and exports",
+      "description": "Sample heights along a path and choose map coordinates or profile coordinates for export.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Capture curve",
+        "Profile",
+        "Export",
+        "Elevation",
+        "Elevation Profile"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Elevation profiles",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/map_views/elevation_profile.html"
+        }
+      ],
+      "path": "skills/data/qgis/en/elevation-profile/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/elevation-profile/SKILL.md",
+      "webPath": "skills/data/qgis/en/elevation-profile/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/elevation-profile/",
+      "assets": [
+        "skills/data/qgis/en/elevation-profile/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/expression-context",
+      "slug": "expression-context",
+      "name": "qgis-expression-context",
+      "title": "Expression values, NULL handling and aggregate scope",
+      "description": "Read fields, distinguish strings from variables and evaluate a spatial aggregate in the correct feature context.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Outer feature",
+        "Filter",
+        "Aggregate",
+        "Select Features by Expression",
+        "Fields and Values"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Expression builder",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/expressions/expression.html#the-expression-string-builder"
+        },
+        {
+          "title": "QGIS 3.44 · Expression functions",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/expressions/functions_list.html#aggregate"
+        }
+      ],
+      "path": "skills/data/qgis/en/expression-context/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/expression-context/SKILL.md",
+      "webPath": "skills/data/qgis/en/expression-context/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/expression-context/",
+      "assets": [
+        "skills/data/qgis/en/expression-context/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/expression-spatial-selection",
+      "slug": "expression-spatial-selection",
+      "name": "qgis-expression-spatial-selection",
+      "title": "Select by expression and spatial predicate",
+      "description": "Combine attribute tests with location checks using replacement, addition, removal or intersection of selections.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Select Features by Expression",
+        "Select by location",
+        "Within",
+        "Intersect",
+        "Touch"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Attribute table",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/working_with_vector/attribute_table.html#selecting-features"
+        },
+        {
+          "title": "QGIS 3.44 · Vector selection",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/processing_algs/qgis/vectorselection.html#select-by-location"
+        }
+      ],
+      "path": "skills/data/qgis/en/expression-spatial-selection/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/expression-spatial-selection/SKILL.md",
+      "webPath": "skills/data/qgis/en/expression-spatial-selection/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/expression-spatial-selection/",
+      "assets": [
+        "skills/data/qgis/en/expression-spatial-selection/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/feature-capture",
+      "slug": "feature-capture",
+      "name": "qgis-feature-capture",
+      "title": "Feature capture with straight, streamed and curved segments",
+      "description": "Switch drawing methods within one sketch and distinguish finishing a feature from saving layer edits.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Digitize with Segment",
+        "Stream Digitizing",
+        "Digitize with Curve",
+        "Toggle Editing",
+        "Add Point Feature"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Editing vector features",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/working_with_vector/editing_geometry_attributes.html#adding-features"
+        },
+        {
+          "title": "QGIS 3.44 · Attribute table",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/working_with_vector/attribute_table.html#editing-attribute-values"
+        }
+      ],
+      "path": "skills/data/qgis/en/feature-capture/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/feature-capture/SKILL.md",
+      "webPath": "skills/data/qgis/en/feature-capture/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/feature-capture/",
+      "assets": [
+        "skills/data/qgis/en/feature-capture/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/field-calculator",
+      "slug": "field-calculator",
+      "name": "qgis-field-calculator",
+      "title": "Field Calculator updates and virtual fields",
+      "description": "Choose a stored result or a recalculated expression and control which rows receive values.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Update existing field",
+        "Create a new field",
+        "Virtual field",
+        "Field Calculator",
+        "Only update selected features"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Attribute table",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/working_with_vector/attribute_table.html#using-the-field-calculator"
+        },
+        {
+          "title": "QGIS 3.44 · Expression builder",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/expressions/expression.html#writing-an-expression"
+        }
+      ],
+      "path": "skills/data/qgis/en/field-calculator/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/field-calculator/SKILL.md",
+      "webPath": "skills/data/qgis/en/field-calculator/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/field-calculator/",
+      "assets": [
+        "skills/data/qgis/en/field-calculator/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/filters-selection",
+      "slug": "filters-selection",
+      "name": "qgis-filters-selection",
+      "title": "Provider filters, table filters and temporary selections",
+      "description": "Limit the records exposed by a layer or narrow only the rows shown or selected for an operation.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Provider Feature Filter",
+        "Table filter",
+        "Selection",
+        "Query Builder"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Vector layer properties",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/working_with_vector/vector_properties.html#source-properties"
+        },
+        {
+          "title": "QGIS 3.44 · Attribute table",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/working_with_vector/attribute_table.html#filtering-features"
+        }
+      ],
+      "path": "skills/data/qgis/en/filters-selection/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/filters-selection/SKILL.md",
+      "webPath": "skills/data/qgis/en/filters-selection/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/filters-selection/",
+      "assets": [
+        "skills/data/qgis/en/filters-selection/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/geometry-generator",
+      "slug": "geometry-generator",
+      "name": "qgis-geometry-generator",
+      "title": "Geometry Generator symbol layers",
+      "description": "Draw derived points, boundaries and buffers inside a symbol without creating features.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Point on surface",
+        "Rings",
+        "Buffer polygon",
+        "Geometry Generator",
+        "Point / MultiPoint"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Symbol selector",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/style_library/symbol_selector.html#the-geometry-generator"
+        },
+        {
+          "title": "QGIS 3.44 · Expression functions",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/expressions/functions_list.html#geometry-functions"
+        }
+      ],
+      "path": "skills/data/qgis/en/geometry-generator/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/geometry-generator/SKILL.md",
+      "webPath": "skills/data/qgis/en/geometry-generator/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/geometry-generator/",
+      "assets": [
+        "skills/data/qgis/en/geometry-generator/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/georeferencer",
+      "slug": "georeferencer",
+      "name": "qgis-georeferencer",
+      "title": "Georeferencer control points, transformations and residuals",
+      "description": "Pair image pixels with map coordinates and fit a transformation to scanned map distortion.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Georeferencer",
+        "GCP",
+        "Helmert",
+        "Polynomial",
+        "Thin Plate Spline"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Georeferencer",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/managing_data_source/georeferencer.html"
+        }
+      ],
+      "path": "skills/data/qgis/en/georeferencer/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/georeferencer/SKILL.md",
+      "webPath": "skills/data/qgis/en/georeferencer/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/georeferencer/",
+      "assets": [
+        "skills/data/qgis/en/georeferencer/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/grouped-statistics",
+      "slug": "grouped-statistics",
+      "name": "qgis-grouped-statistics",
+      "title": "Statistics by categories and geometry aggregation",
+      "description": "Produce a grouped statistics table or build features with expressions for every output field.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Input rows",
+        "Statistics by categories",
+        "Aggregate",
+        "Field(s) with categories",
+        "Dissolve"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Vector analysis",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/processing_algs/qgis/vectoranalysis.html#statistics-by-categories"
+        },
+        {
+          "title": "QGIS 3.44 · Vector geometry",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/processing_algs/qgis/vectorgeometry.html#aggregate"
+        }
+      ],
+      "path": "skills/data/qgis/en/grouped-statistics/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/grouped-statistics/SKILL.md",
+      "webPath": "skills/data/qgis/en/grouped-statistics/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/grouped-statistics/",
+      "assets": [
+        "skills/data/qgis/en/grouped-statistics/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/identify-features",
+      "slug": "identify-features",
+      "name": "qgis-identify-features",
+      "title": "Identify Features across overlapping layers",
+      "description": "Choose which layers answer a map click and read derived geometry values alongside stored attributes.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Current Layer",
+        "Stop at first",
+        "Top Down",
+        "Identify Features",
+        "Identify Results"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · General tools",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/introduction/general_tools.html#identify"
+        },
+        {
+          "title": "QGIS 3.44 · Attribute table",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/working_with_vector/attribute_table.html#exploring-features-attributes-through-the-identify-tool"
+        }
+      ],
+      "path": "skills/data/qgis/en/identify-features/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/identify-features/SKILL.md",
+      "webPath": "skills/data/qgis/en/identify-features/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/identify-features/",
+      "assets": [
+        "skills/data/qgis/en/identify-features/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/joins-relations",
+      "slug": "joins-relations",
+      "name": "qgis-joins-relations",
+      "title": "Attribute joins, calculated copies and one-to-many relations",
+      "description": "Expose a single lookup value or show every related child record through a parent form.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Joins",
+        "Field Calculator",
+        "Relations",
+        "Foreign key",
+        "Join field"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Joins and relations",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/working_with_vector/joins_relations.html"
+        },
+        {
+          "title": "QGIS 3.44 · Attribute table",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/working_with_vector/attribute_table.html#using-the-field-calculator"
+        }
+      ],
+      "path": "skills/data/qgis/en/joins-relations/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/joins-relations/SKILL.md",
+      "webPath": "skills/data/qgis/en/joins-relations/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/joins-relations/",
+      "assets": [
+        "skills/data/qgis/en/joins-relations/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/label-masks-callouts",
+      "slug": "label-masks-callouts",
+      "name": "qgis-label-masks-callouts",
+      "title": "Text buffers, selective masks and label callouts",
+      "description": "Separate text from underlying symbols by painting a halo, suppressing chosen strokes or moving the label.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Buffer",
+        "Mask",
+        "Callouts",
+        "Draw text buffer",
+        "Enable mask"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Label settings",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/style_library/label_settings.html#mask-tab"
+        },
+        {
+          "title": "QGIS 3.44 · Vector layer properties",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/working_with_vector/vector_properties.html#masks-properties"
+        }
+      ],
+      "path": "skills/data/qgis/en/label-masks-callouts/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/label-masks-callouts/SKILL.md",
+      "webPath": "skills/data/qgis/en/label-masks-callouts/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/label-masks-callouts/",
+      "assets": [
+        "skills/data/qgis/en/label-masks-callouts/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/label-positioning",
+      "slug": "label-positioning",
+      "name": "qgis-label-positioning",
+      "title": "Move, rotate and pin labels with auxiliary storage",
+      "description": "Store manual label positions per feature, release pinned labels and reset individual overrides.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Move Label",
+        "Rotate Label",
+        "Pin",
+        "Auxiliary Storage"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Vector layer properties",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/working_with_vector/vector_properties.html#the-label-toolbar"
+        },
+        {
+          "title": "QGIS 3.44 · Label settings",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/style_library/label_settings.html#placement-tab"
+        }
+      ],
+      "path": "skills/data/qgis/en/label-positioning/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/label-positioning/SKILL.md",
+      "webPath": "skills/data/qgis/en/label-positioning/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/label-positioning/",
+      "assets": [
+        "skills/data/qgis/en/label-positioning/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/label-rules-placement",
+      "slug": "label-rules-placement",
+      "name": "qgis-label-rules-placement",
+      "title": "Rule-based labeling and placement candidates",
+      "description": "Set distinct text, scale ranges and placement priorities for points, lines and polygons.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Rule-based Labeling",
+        "Placement",
+        "Around Point",
+        "Curved",
+        "Priority"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Vector layer properties",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/working_with_vector/vector_properties.html#rule-based-labeling"
+        },
+        {
+          "title": "QGIS 3.44 · Label settings",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/style_library/label_settings.html#placement-tab"
+        }
+      ],
+      "path": "skills/data/qgis/en/label-rules-placement/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/label-rules-placement/SKILL.md",
+      "webPath": "skills/data/qgis/en/label-rules-placement/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/label-rules-placement/",
+      "assets": [
+        "skills/data/qgis/en/label-rules-placement/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/layer-order-groups",
+      "slug": "layer-order-groups",
+      "name": "qgis-layer-order-groups",
+      "title": "Layer order, visibility and mutually exclusive groups",
+      "description": "Separate legend organization from draw order and restrict a group to one visible child.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Layers",
+        "Mutually Exclusive Group",
+        "Layer Order",
+        "Add Group",
+        "Control rendering order"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · General tools",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/introduction/general_tools.html#layers-panel"
+        }
+      ],
+      "path": "skills/data/qgis/en/layer-order-groups/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/layer-order-groups/SKILL.md",
+      "webPath": "skills/data/qgis/en/layer-order-groups/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/layer-order-groups/",
+      "assets": [
+        "skills/data/qgis/en/layer-order-groups/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/layout-atlas",
+      "slug": "layout-atlas",
+      "name": "qgis-layout-atlas",
+      "title": "Atlas generation, map control and filename expressions",
+      "description": "Iterate coverage features, adjust each map extent and derive page labels and export names.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Coverage layer",
+        "Controlled by Atlas",
+        "Export Atlas",
+        "Atlas",
+        "Generate an atlas"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Layout and atlas output",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/print_layout/create_output.html#generate-an-atlas"
+        },
+        {
+          "title": "QGIS 3.44 · Layout map item",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/print_layout/layout_items/layout_map.html#controlled-by-atlas"
+        }
+      ],
+      "path": "skills/data/qgis/en/layout-atlas/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/layout-atlas/SKILL.md",
+      "webPath": "skills/data/qgis/en/layout-atlas/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/layout-atlas/",
+      "assets": [
+        "skills/data/qgis/en/layout-atlas/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/layout-export",
+      "slug": "layout-export",
+      "name": "qgis-layout-export",
+      "title": "Layout export to GeoPDF, SVG and high-resolution PNG",
+      "description": "Preserve georeferencing, prepare editable vector groups or calculate pixel dimensions from page size.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "GeoPDF",
+        "SVG",
+        "PNG",
+        "Resolution",
+        "World file"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Layout and atlas output",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/print_layout/create_output.html"
+        }
+      ],
+      "path": "skills/data/qgis/en/layout-export/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/layout-export/SKILL.md",
+      "webPath": "skills/data/qgis/en/layout-export/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/layout-export/",
+      "assets": [
+        "skills/data/qgis/en/layout-export/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/layout-legend-grid",
+      "slug": "layout-legend-grid",
+      "name": "qgis-layout-legend-grid",
+      "title": "Layout legend filtering, coordinate grids and frames",
+      "description": "Choose which symbols enter the legend and annotate a map border in a chosen grid CRS.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Legend",
+        "Auto update",
+        "Grids",
+        "Frame",
+        "Draw Coordinates"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Layout legend",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/print_layout/layout_items/layout_legend.html"
+        },
+        {
+          "title": "QGIS 3.44 · Layout map item",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/print_layout/layout_items/layout_map.html#grids"
+        }
+      ],
+      "path": "skills/data/qgis/en/layout-legend-grid/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/layout-legend-grid/SKILL.md",
+      "webPath": "skills/data/qgis/en/layout-legend-grid/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/layout-legend-grid/",
+      "assets": [
+        "skills/data/qgis/en/layout-legend-grid/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/layout-map",
+      "slug": "layout-map",
+      "name": "qgis-layout-map",
+      "title": "Print layout map extents, locked layers and styles",
+      "description": "Set a map item’s extent and control which parts of the project layer state it follows.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Map extent",
+        "Lock layers",
+        "Lock styles for layers",
+        "New Print Layout",
+        "Add Map"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Print layouts",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/print_layout/overview_layout.html"
+        },
+        {
+          "title": "QGIS 3.44 · Layout map item",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/print_layout/layout_items/layout_map.html"
+        }
+      ],
+      "path": "skills/data/qgis/en/layout-map/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/layout-map/SKILL.md",
+      "webPath": "skills/data/qgis/en/layout-map/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/layout-map/",
+      "assets": [
+        "skills/data/qgis/en/layout-map/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/layout-map-furniture",
+      "slug": "layout-map-furniture",
+      "name": "qgis-layout-map-furniture",
+      "title": "Scale bar segments and north arrow alignment",
+      "description": "Link distance and direction indicators to the intended map item and account for rotation.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Map rotation",
+        "Scale Bar",
+        "North Arrow",
+        "Add Scale Bar",
+        "Map"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Scale bar",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/print_layout/layout_items/layout_scale_bar.html"
+        },
+        {
+          "title": "QGIS 3.44 · Images and north arrows",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/print_layout/layout_items/layout_image.html"
+        }
+      ],
+      "path": "skills/data/qgis/en/layout-map-furniture/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/layout-map-furniture/SKILL.md",
+      "webPath": "skills/data/qgis/en/layout-map-furniture/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/layout-map-furniture/",
+      "assets": [
+        "skills/data/qgis/en/layout-map-furniture/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/locator-shortcuts",
+      "slug": "locator-shortcuts",
+      "name": "qgis-locator-shortcuts",
+      "title": "Locator prefixes and custom keyboard shortcuts",
+      "description": "Scope a search to commands, layers or algorithms and bind a shortcut to a recurring action.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Locator",
+        "Keyboard Shortcuts",
+        "Actions",
+        "Processing Algorithms"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · QGIS interface",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/introduction/qgis_gui.html#locator-bar"
+        },
+        {
+          "title": "QGIS 3.44 · QGIS configuration",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/introduction/qgis_configuration.html#keyboard-shortcuts"
+        }
+      ],
+      "path": "skills/data/qgis/en/locator-shortcuts/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/locator-shortcuts/SKILL.md",
+      "webPath": "skills/data/qgis/en/locator-shortcuts/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/locator-shortcuts/",
+      "assets": [
+        "skills/data/qgis/en/locator-shortcuts/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/map-themes",
+      "slug": "map-themes",
+      "name": "qgis-map-themes",
+      "title": "Map themes and synchronized map views",
+      "description": "Reuse named layer styles and compare themes at linked centers or scales.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Map theme",
+        "Main map",
+        "New Map View",
+        "Layers",
+        "Styles"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · General tools",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/introduction/general_tools.html#configuring-map-themes"
+        },
+        {
+          "title": "QGIS 3.44 · Map view",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/map_views/map_view.html"
+        }
+      ],
+      "path": "skills/data/qgis/en/map-themes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/map-themes/SKILL.md",
+      "webPath": "skills/data/qgis/en/map-themes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/map-themes/",
+      "assets": [
+        "skills/data/qgis/en/map-themes/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/measurements",
+      "slug": "measurements",
+      "name": "qgis-measurements",
+      "title": "Ellipsoidal measurements and planar geometry expressions",
+      "description": "Choose the measurement surface and units for interactive tools, areas and lengths.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "$area",
+        "area($geometry)",
+        "length($geometry)",
+        "Measurements",
+        "Ellipsoid"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Map view",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/map_views/map_view.html#measuring"
+        },
+        {
+          "title": "QGIS 3.44 · Expression functions",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/expressions/functions_list.html#geometry-functions"
+        }
+      ],
+      "path": "skills/data/qgis/en/measurements/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/measurements/SKILL.md",
+      "webPath": "skills/data/qgis/en/measurements/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/measurements/",
+      "assets": [
+        "skills/data/qgis/en/measurements/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/mesh-datasets",
+      "slug": "mesh-datasets",
+      "name": "qgis-mesh-datasets",
+      "title": "Mesh scalar groups, vector arrows and time steps",
+      "description": "Select mesh datasets for color and direction and synchronize them to a time window.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Scalar",
+        "Vectors",
+        "Temporal Controller",
+        "Add Mesh Layer",
+        "Datasets"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Mesh datasets",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/working_with_mesh/mesh.html#datasets"
+        },
+        {
+          "title": "QGIS 3.44 · Map view",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/map_views/map_view.html#the-temporal-controller-panel"
+        }
+      ],
+      "path": "skills/data/qgis/en/mesh-datasets/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/mesh-datasets/SKILL.md",
+      "webPath": "skills/data/qgis/en/mesh-datasets/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/mesh-datasets/",
+      "assets": [
+        "skills/data/qgis/en/mesh-datasets/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/model-designer",
+      "slug": "model-designer",
+      "name": "qgis-model-designer",
+      "title": "Model Designer inputs, dependencies and outputs",
+      "description": "Connect Processing algorithms into a reusable graph with exposed parameters and named outputs.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Model Designer",
+        "Model Input",
+        "Dependencies",
+        "Model Output",
+        "model3"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Model Designer",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/processing/modeler.html"
+        }
+      ],
+      "path": "skills/data/qgis/en/model-designer/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/model-designer/SKILL.md",
+      "webPath": "skills/data/qgis/en/model-designer/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/model-designer/",
+      "assets": [
+        "skills/data/qgis/en/model-designer/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/navigation-bookmarks",
+      "slug": "navigation-bookmarks",
+      "name": "qgis-navigation-bookmarks",
+      "title": "Map navigation, selection extents and spatial bookmarks",
+      "description": "Recover a previous map extent and store reusable views in a project or user profile.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Canvas",
+        "Selection",
+        "Spatial bookmark",
+        "Space",
+        "Zoom to Selection"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Map view",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/map_views/map_view.html#bookmarking-extents-on-the-map"
+        },
+        {
+          "title": "QGIS 3.44 · General tools",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/introduction/general_tools.html"
+        }
+      ],
+      "path": "skills/data/qgis/en/navigation-bookmarks/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/navigation-bookmarks/SKILL.md",
+      "webPath": "skills/data/qgis/en/navigation-bookmarks/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/navigation-bookmarks/",
+      "assets": [
+        "skills/data/qgis/en/navigation-bookmarks/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/network-analysis",
+      "slug": "network-analysis",
+      "name": "qgis-network-analysis",
+      "title": "Shortest paths and service areas on line networks",
+      "description": "Route by length or time and limit reachability using directional edges and travel costs.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Shortest path",
+        "Fastest",
+        "Service area",
+        "Topology tolerance",
+        "Direction field"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Network analysis",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/processing_algs/qgis/networkanalysis.html"
+        }
+      ],
+      "path": "skills/data/qgis/en/network-analysis/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/network-analysis/SKILL.md",
+      "webPath": "skills/data/qgis/en/network-analysis/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/network-analysis/",
+      "assets": [
+        "skills/data/qgis/en/network-analysis/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/point-cloud-rendering",
+      "slug": "point-cloud-rendering",
+      "name": "qgis-point-cloud-rendering",
+      "title": "Point cloud classification, density and triangulation",
+      "description": "Render point attributes or a triangulated surface and balance screen error against point density.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Classification",
+        "Maximum error",
+        "Triangulation",
+        "Add Point Cloud Layer",
+        "RGB"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Point clouds",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/working_with_point_clouds/point_clouds.html#symbology-properties"
+        },
+        {
+          "title": "QGIS 3.44 · 3D map view",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/map_views/3d_map_view.html"
+        }
+      ],
+      "path": "skills/data/qgis/en/point-cloud-rendering/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/point-cloud-rendering/SKILL.md",
+      "webPath": "skills/data/qgis/en/point-cloud-rendering/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/point-cloud-rendering/",
+      "assets": [
+        "skills/data/qgis/en/point-cloud-rendering/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/processing-toolbox",
+      "slug": "processing-toolbox",
+      "name": "qgis-processing-toolbox",
+      "title": "Processing Toolbox outputs, in-place edits and history",
+      "description": "Choose a new dataset or an edit to the active layer and recover parameters from history.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "New output",
+        "Edit Features In-Place",
+        "History",
+        "Selected features only"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Processing Toolbox",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/processing/toolbox.html"
+        },
+        {
+          "title": "QGIS 3.44 · Processing history",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/processing/history.html"
+        }
+      ],
+      "path": "skills/data/qgis/en/processing-toolbox/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/processing-toolbox/SKILL.md",
+      "webPath": "skills/data/qgis/en/processing-toolbox/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/processing-toolbox/",
+      "assets": [
+        "skills/data/qgis/en/processing-toolbox/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/project-paths",
+      "slug": "project-paths",
+      "name": "qgis-project-paths",
+      "title": "Browser favorites and relative project paths",
+      "description": "Control how a saved project finds file layers when folders move or a project is saved elsewhere.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Favorites",
+        "Relative",
+        "Absolute",
+        "Browser",
+        "Add to Favorites"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · QGIS configuration",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/introduction/qgis_configuration.html#general-properties"
+        },
+        {
+          "title": "QGIS 3.44 · Browser panel",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/introduction/browser.html#favorites"
+        }
+      ],
+      "path": "skills/data/qgis/en/project-paths/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/project-paths/SKILL.md",
+      "webPath": "skills/data/qgis/en/project-paths/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/project-paths/",
+      "assets": [
+        "skills/data/qgis/en/project-paths/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/raster-calculator",
+      "slug": "raster-calculator",
+      "name": "qgis-raster-calculator",
+      "title": "Raster Calculator bands, masks and output grids",
+      "description": "Evaluate band arithmetic on a defined extent and choose a disk or on-the-fly result.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Raster Calculator",
+        "Raster Bands",
+        "Mask",
+        "Resolution",
+        "NoData"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Raster analysis",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/working_with_raster/raster_analysis.html#raster-calculator"
+        }
+      ],
+      "path": "skills/data/qgis/en/raster-calculator/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/raster-calculator/SKILL.md",
+      "webPath": "skills/data/qgis/en/raster-calculator/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/raster-calculator/",
+      "assets": [
+        "skills/data/qgis/en/raster-calculator/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/raster-clipping",
+      "slug": "raster-clipping",
+      "name": "qgis-raster-clipping",
+      "title": "Clip raster by extent or by polygon mask",
+      "description": "Choose a rectangular pixel window or preserve a polygon outline using NoData or an alpha band.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Input raster",
+        "Clip by extent",
+        "Mask layer",
+        "Clip raster by extent",
+        "Clip raster by mask layer"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · GDAL raster extraction",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/processing_algs/gdal/rasterextraction.html#clip-raster-by-extent"
+        }
+      ],
+      "path": "skills/data/qgis/en/raster-clipping/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/raster-clipping/SKILL.md",
+      "webPath": "skills/data/qgis/en/raster-clipping/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/raster-clipping/",
+      "assets": [
+        "skills/data/qgis/en/raster-clipping/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/raster-mosaics",
+      "slug": "raster-mosaics",
+      "name": "qgis-raster-mosaics",
+      "title": "Virtual raster mosaics, band stacks and Merge",
+      "description": "Combine tiles through a VRT descriptor or write pixel values into a standalone raster.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "VRT",
+        "Build virtual raster",
+        "Merge",
+        "Mosaic",
+        "Band stack"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · GDAL raster utilities",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/processing_algs/gdal/rastermiscellaneous.html#build-virtual-raster"
+        }
+      ],
+      "path": "skills/data/qgis/en/raster-mosaics/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/raster-mosaics/SKILL.md",
+      "webPath": "skills/data/qgis/en/raster-mosaics/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/raster-mosaics/",
+      "assets": [
+        "skills/data/qgis/en/raster-mosaics/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/raster-renderers",
+      "slug": "raster-renderers",
+      "name": "qgis-raster-renderers",
+      "title": "Raster color ramps, RGB bands and contrast limits",
+      "description": "Map one band to colors, assemble an RGB composite or shade a DEM without changing cell values.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Singleband pseudocolor",
+        "Multiband color",
+        "Contrast enhancement",
+        "Hillshade"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Raster layer properties",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/working_with_raster/raster_properties.html#symbology-properties"
+        }
+      ],
+      "path": "skills/data/qgis/en/raster-renderers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/raster-renderers/SKILL.md",
+      "webPath": "skills/data/qgis/en/raster-renderers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/raster-renderers/",
+      "assets": [
+        "skills/data/qgis/en/raster-renderers/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/raster-warp",
+      "slug": "raster-warp",
+      "name": "qgis-raster-warp",
+      "title": "Warp reprojection and resampling kernels",
+      "description": "Set the target grid and choose nearest, bilinear or cubic sampling for the band semantics.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Nearest Neighbour",
+        "Bilinear",
+        "Cubic",
+        "Raster projections",
+        "Warp (reproject)"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · GDAL raster projections",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/processing_algs/gdal/rasterprojections.html#warp-reproject"
+        }
+      ],
+      "path": "skills/data/qgis/en/raster-warp/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/raster-warp/SKILL.md",
+      "webPath": "skills/data/qgis/en/raster-warp/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/raster-warp/",
+      "assets": [
+        "skills/data/qgis/en/raster-warp/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/refactor-fields",
+      "slug": "refactor-fields",
+      "name": "qgis-refactor-fields",
+      "title": "Refactor Fields mapping and type conversion",
+      "description": "Rebuild field order, names and types while converting values into a separate output.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Refactor fields",
+        "Source expression",
+        "Field mapping",
+        "Type conversion"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Vector table",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/processing_algs/qgis/vectortable.html#refactor-fields"
+        },
+        {
+          "title": "QGIS 3.44 · Expression builder",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/expressions/expression.html"
+        }
+      ],
+      "path": "skills/data/qgis/en/refactor-fields/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/refactor-fields/SKILL.md",
+      "webPath": "skills/data/qgis/en/refactor-fields/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/refactor-fields/",
+      "assets": [
+        "skills/data/qgis/en/refactor-fields/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/report-sections",
+      "slug": "report-sections",
+      "name": "qgis-report-sections",
+      "title": "Report Organizer sections and nested field groups",
+      "description": "Combine static layouts with repeated feature layouts and group-level headers and footers.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Static layout",
+        "Field group",
+        "Body layouts",
+        "New Report",
+        "Report Organizer"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Reports",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/print_layout/create_reports.html"
+        }
+      ],
+      "path": "skills/data/qgis/en/report-sections/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/report-sections/SKILL.md",
+      "webPath": "skills/data/qgis/en/report-sections/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/report-sections/",
+      "assets": [
+        "skills/data/qgis/en/report-sections/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/reshape-rings-offset",
+      "slug": "reshape-rings-offset",
+      "name": "qgis-reshape-rings-offset",
+      "title": "Reshape, interior rings and parallel offsets",
+      "description": "Replace part of a boundary, carve a hole or produce a parallel line copy.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Reshape Features",
+        "Add Ring",
+        "Offset Curve",
+        "Fill Ring",
+        "Delete Ring"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Editing vector features",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/working_with_vector/editing_geometry_attributes.html#reshape-features"
+        }
+      ],
+      "path": "skills/data/qgis/en/reshape-rings-offset/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/reshape-rings-offset/SKILL.md",
+      "webPath": "skills/data/qgis/en/reshape-rings-offset/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/reshape-rings-offset/",
+      "assets": [
+        "skills/data/qgis/en/reshape-rings-offset/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/rule-rendering",
+      "slug": "rule-rendering",
+      "name": "qgis-rule-rendering",
+      "title": "Rule-based symbols, nested filters and scale visibility",
+      "description": "Layer multiple symbol rules and distinguish rule scale ranges from layer visibility limits.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Rule-based",
+        "ELSE",
+        "Scale Dependent Visibility",
+        "Filter"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Vector layer properties",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/working_with_vector/vector_properties.html#rule-based-renderer"
+        }
+      ],
+      "path": "skills/data/qgis/en/rule-rendering/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/rule-rendering/SKILL.md",
+      "webPath": "skills/data/qgis/en/rule-rendering/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/rule-rendering/",
+      "assets": [
+        "skills/data/qgis/en/rule-rendering/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/scratch-geopackage",
+      "slug": "scratch-geopackage",
+      "name": "qgis-scratch-geopackage",
+      "title": "GeoPackage tables and temporary scratch layers",
+      "description": "Define a geometry and field schema, then choose disk storage or an in-memory working layer.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Scratch layer",
+        "Fields",
+        "GeoPackage",
+        "New GeoPackage Layer",
+        "Geometry type"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Creating layers",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/managing_data_source/create_layers.html#creating-new-vector-layers"
+        }
+      ],
+      "path": "skills/data/qgis/en/scratch-geopackage/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/scratch-geopackage/SKILL.md",
+      "webPath": "skills/data/qgis/en/scratch-geopackage/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/scratch-geopackage/",
+      "assets": [
+        "skills/data/qgis/en/scratch-geopackage/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/snapping-tracing",
+      "slug": "snapping-tracing",
+      "name": "qgis-snapping-tracing",
+      "title": "Snapping tolerance, tracing and overlap control",
+      "description": "Route a sketch along existing edges and constrain new polygons against neighboring features.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Snapping",
+        "Vertex",
+        "Segment",
+        "Area",
+        "Tracing",
+        "Avoid Overlap"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Editing vector features",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/working_with_vector/editing_geometry_attributes.html#snapping-properties"
+        }
+      ],
+      "path": "skills/data/qgis/en/snapping-tracing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/snapping-tracing/SKILL.md",
+      "webPath": "skills/data/qgis/en/snapping-tracing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/snapping-tracing/",
+      "assets": [
+        "skills/data/qgis/en/snapping-tracing/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/spatial-joins",
+      "slug": "spatial-joins",
+      "name": "qgis-spatial-joins",
+      "title": "Spatial joins, summary rows and spatial indexes",
+      "description": "Control match cardinality, aggregation and unmatched records in Join attributes by location.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "One-to-one",
+        "One-to-many",
+        "Summary",
+        "Create spatial index",
+        "Join attributes by location"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Vector general algorithms",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/processing_algs/qgis/vectorgeneral.html#join-attributes-by-location"
+        }
+      ],
+      "path": "skills/data/qgis/en/spatial-joins/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/spatial-joins/SKILL.md",
+      "webPath": "skills/data/qgis/en/spatial-joins/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/spatial-joins/",
+      "assets": [
+        "skills/data/qgis/en/spatial-joins/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/split-merge",
+      "slug": "split-merge",
+      "name": "qgis-split-merge",
+      "title": "Split Features, Split Parts and merge attributes",
+      "description": "Control whether a cut creates records or multipart geometry and resolve attributes when merging.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Split Features",
+        "Split Parts",
+        "Merge Selected Features",
+        "Toggle Editing",
+        "Edit Geometry"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Editing vector features",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/working_with_vector/editing_geometry_attributes.html#split-features"
+        }
+      ],
+      "path": "skills/data/qgis/en/split-merge/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/split-merge/SKILL.md",
+      "webPath": "skills/data/qgis/en/split-merge/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/split-merge/",
+      "assets": [
+        "skills/data/qgis/en/split-merge/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/style-transfer",
+      "slug": "style-transfer",
+      "name": "qgis-style-transfer",
+      "title": "Named layer styles, QML files and style transfer",
+      "description": "Copy specific style categories and store reusable layer configurations outside the project.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Layer styles",
+        "QML",
+        "Copy Style",
+        "Style Manager"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · General tools",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/introduction/general_tools.html#managing-custom-styles"
+        },
+        {
+          "title": "QGIS 3.44 · Style Manager",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/style_library/style_manager.html"
+        }
+      ],
+      "path": "skills/data/qgis/en/style-transfer/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/style-transfer/SKILL.md",
+      "webPath": "skills/data/qgis/en/style-transfer/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/style-transfer/",
+      "assets": [
+        "skills/data/qgis/en/style-transfer/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/surface-interpolation",
+      "slug": "surface-interpolation",
+      "name": "qgis-surface-interpolation",
+      "title": "IDW and TIN interpolation from elevation samples",
+      "description": "Build a continuous grid with distance weighting or triangle facets and specify cell size.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "IDW",
+        "TIN",
+        "Interpolation",
+        "Pixel size",
+        "Break lines"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Interpolation",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/processing_algs/qgis/interpolation.html"
+        }
+      ],
+      "path": "skills/data/qgis/en/surface-interpolation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/surface-interpolation/SKILL.md",
+      "webPath": "skills/data/qgis/en/surface-interpolation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/surface-interpolation/",
+      "assets": [
+        "skills/data/qgis/en/surface-interpolation/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/symbol-levels",
+      "slug": "symbol-levels",
+      "name": "qgis-symbol-levels",
+      "title": "Symbol levels and feature rendering order",
+      "description": "Draw line casings in passes and sort overlapping features by attribute or expression.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Symbol Levels",
+        "Feature rendering order",
+        "Simple Line",
+        "Layer Rendering"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Vector layer properties",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/working_with_vector/vector_properties.html#symbol-levels"
+        },
+        {
+          "title": "QGIS 3.44 · Symbol selector",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/style_library/symbol_selector.html#line-symbols"
+        }
+      ],
+      "path": "skills/data/qgis/en/symbol-levels/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/symbol-levels/SKILL.md",
+      "webPath": "skills/data/qgis/en/symbol-levels/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/symbol-levels/",
+      "assets": [
+        "skills/data/qgis/en/symbol-levels/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/temporal-controller",
+      "slug": "temporal-controller",
+      "name": "qgis-temporal-controller",
+      "title": "Temporal Controller intervals and animation export",
+      "description": "Map feature timestamps to frame windows and export an ordered image sequence.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Fixed range",
+        "Animated",
+        "Cumulative range",
+        "Temporal",
+        "Dynamic Temporal Control"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Map view",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/map_views/map_view.html#the-temporal-controller-panel"
+        },
+        {
+          "title": "QGIS 3.44 · Vector layer properties",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/working_with_vector/vector_properties.html#temporal-properties"
+        }
+      ],
+      "path": "skills/data/qgis/en/temporal-controller/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/temporal-controller/SKILL.md",
+      "webPath": "skills/data/qgis/en/temporal-controller/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/temporal-controller/",
+      "assets": [
+        "skills/data/qgis/en/temporal-controller/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/terrain-3d",
+      "slug": "terrain-3d",
+      "name": "qgis-terrain-3d",
+      "title": "3D map terrain and vector extrusion",
+      "description": "Render a raster DEM as terrain and control how extruded polygon bases attach to it.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "DEM",
+        "Altitude clamping",
+        "Extrusion",
+        "New 3D Map View",
+        "Terrain"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 3D map view",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/map_views/3d_map_view.html#terrain"
+        },
+        {
+          "title": "QGIS 3.44 · 3D symbols",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/style_library/3d_symbols.html#polygon-layers"
+        }
+      ],
+      "path": "skills/data/qgis/en/terrain-3d/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/terrain-3d/SKILL.md",
+      "webPath": "skills/data/qgis/en/terrain-3d/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/terrain-3d/",
+      "assets": [
+        "skills/data/qgis/en/terrain-3d/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/terrain-derivatives",
+      "slug": "terrain-derivatives",
+      "name": "qgis-terrain-derivatives",
+      "title": "DEM hillshade, slope, aspect and contour intervals",
+      "description": "Select a terrain derivative and reconcile horizontal, vertical and angle units.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Slope",
+        "Aspect",
+        "Contour",
+        "Raster analysis",
+        "Hillshade"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · GDAL raster analysis",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/processing_algs/gdal/rasteranalysis.html#hillshade"
+        },
+        {
+          "title": "QGIS 3.44 · GDAL raster extraction",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/processing_algs/gdal/rasterextraction.html#contour"
+        }
+      ],
+      "path": "skills/data/qgis/en/terrain-derivatives/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/terrain-derivatives/SKILL.md",
+      "webPath": "skills/data/qgis/en/terrain-derivatives/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/terrain-derivatives/",
+      "assets": [
+        "skills/data/qgis/en/terrain-derivatives/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/topology-repair",
+      "slug": "topology-repair",
+      "name": "qgis-topology-repair",
+      "title": "Topology Checker rules and geometry repair",
+      "description": "Distinguish gaps between features from invalid rings and choose a repair method.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Topology Checker",
+        "Check validity",
+        "Fix geometries",
+        "Overlap",
+        "Gaps"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Topology Checker",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/plugins/core_plugins/plugins_topology_checker.html"
+        },
+        {
+          "title": "QGIS 3.44 · Vector geometry",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/processing_algs/qgis/vectorgeometry.html#fix-geometries"
+        }
+      ],
+      "path": "skills/data/qgis/en/topology-repair/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/topology-repair/SKILL.md",
+      "webPath": "skills/data/qgis/en/topology-repair/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/topology-repair/",
+      "assets": [
+        "skills/data/qgis/en/topology-repair/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/vector-export",
+      "slug": "vector-export",
+      "name": "qgis-vector-export",
+      "title": "Save Features As and package GeoPackage layers",
+      "description": "Export a layer subset with a new schema or package several vector layers and styles together.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Selection",
+        "Save Features As",
+        "Package layers",
+        "Layer name",
+        "Save Selected Features As"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Creating layers",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/managing_data_source/create_layers.html#creating-new-layers-from-an-existing-layer"
+        },
+        {
+          "title": "QGIS 3.44 · Database algorithms",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/processing_algs/qgis/database.html#package-layers"
+        }
+      ],
+      "path": "skills/data/qgis/en/vector-export/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/vector-export/SKILL.md",
+      "webPath": "skills/data/qgis/en/vector-export/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/vector-export/",
+      "assets": [
+        "skills/data/qgis/en/vector-export/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/vector-overlay",
+      "slug": "vector-overlay",
+      "name": "qgis-vector-overlay",
+      "title": "Clip, Intersection, Difference and Union",
+      "description": "Choose a vector overlay by retained area, boundary splits and output attribute columns.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Clip",
+        "Intersection",
+        "Difference",
+        "Union",
+        "Dissolve"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Vector overlay",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/processing_algs/qgis/vectoroverlay.html"
+        },
+        {
+          "title": "QGIS 3.44 · Vector geometry",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/processing_algs/qgis/vectorgeometry.html#dissolve"
+        }
+      ],
+      "path": "skills/data/qgis/en/vector-overlay/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/vector-overlay/SKILL.md",
+      "webPath": "skills/data/qgis/en/vector-overlay/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/vector-overlay/",
+      "assets": [
+        "skills/data/qgis/en/vector-overlay/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/vertex-editing",
+      "slug": "vertex-editing",
+      "name": "qgis-vertex-editing",
+      "title": "Vertex Tool scope, shared vertices and edit buffers",
+      "description": "Move, insert or remove vertices while keeping coincident boundaries connected.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Move",
+        "Insert",
+        "Topological Editing",
+        "Toggle Editing",
+        "Vertex Tool"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Editing vector features",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/working_with_vector/editing_geometry_attributes.html#vertex-tool"
+        }
+      ],
+      "path": "skills/data/qgis/en/vertex-editing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/vertex-editing/SKILL.md",
+      "webPath": "skills/data/qgis/en/vertex-editing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/vertex-editing/",
+      "assets": [
+        "skills/data/qgis/en/vertex-editing/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/virtual-layers",
+      "slug": "virtual-layers",
+      "name": "qgis-virtual-layers",
+      "title": "Virtual layers with SQLite and SpatiaLite queries",
+      "description": "Expose a live SQL result with a stable feature ID, geometry column and CRS.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "SQLite",
+        "SpatiaLite",
+        "Virtual Layer",
+        "Query",
+        "Embedded layers"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Creating layers",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/managing_data_source/create_layers.html#creating-virtual-layers"
+        }
+      ],
+      "path": "skills/data/qgis/en/virtual-layers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/virtual-layers/SKILL.md",
+      "webPath": "skills/data/qgis/en/virtual-layers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/virtual-layers/",
+      "assets": [
+        "skills/data/qgis/en/virtual-layers/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/web-map-services",
+      "slug": "web-map-services",
+      "name": "qgis-web-map-services",
+      "title": "XYZ tiles, WMS images and WFS features",
+      "description": "Choose a web layer by request type, available geometry and server limits.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "XYZ",
+        "WMS",
+        "WFS",
+        "Browser",
+        "New Connection"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Opening data",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/managing_data_source/opening_data.html"
+        },
+        {
+          "title": "QGIS 3.44 · OGC clients",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/working_with_ogc/ogc_client_support.html#wms-wmts-client"
+        }
+      ],
+      "path": "skills/data/qgis/en/web-map-services/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/web-map-services/SKILL.md",
+      "webPath": "skills/data/qgis/en/web-map-services/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/web-map-services/",
+      "assets": [
+        "skills/data/qgis/en/web-map-services/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/en/zonal-sampling",
+      "slug": "zonal-sampling",
+      "name": "qgis-zonal-sampling",
+      "title": "Zonal statistics and point sampling of rasters",
+      "description": "Attach band summaries to polygons or extract individual pixel values at point locations.",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Zonal statistics",
+        "Sample raster values",
+        "Zonal histogram"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · Raster analysis algorithms",
+          "url": "https://docs.qgis.org/3.44/en/docs/user_manual/processing_algs/qgis/rasteranalysis.html#zonal-statistics"
+        }
+      ],
+      "path": "skills/data/qgis/en/zonal-sampling/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/en/zonal-sampling/SKILL.md",
+      "webPath": "skills/data/qgis/en/zonal-sampling/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/en/zonal-sampling/",
+      "assets": [
+        "skills/data/qgis/en/zonal-sampling/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/advanced-digitizing",
+      "slug": "advanced-digitizing",
+      "name": "qgis-advanced-digitizing",
+      "title": "高级数字化的距离与角度锁定",
+      "description": "按距离、方向、平行或垂直条件约束新线段。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "高级数字化",
+        "距离",
+        "角度",
+        "垂直",
+        "平行"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 编辑矢量要素",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/working_with_vector/editing_geometry_attributes.html#the-advanced-digitizing-panel"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/advanced-digitizing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/advanced-digitizing/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/advanced-digitizing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/advanced-digitizing/",
+      "assets": [
+        "skills/data/qgis/zh-CN/advanced-digitizing/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/attribute-forms",
+      "slug": "attribute-forms",
+      "name": "qgis-attribute-forms",
+      "title": "属性表单控件、默认值与约束",
+      "description": "配置录入时的存储值、初值表达式与校验方式。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "控件",
+        "值关系",
+        "限制",
+        "属性表单",
+        "拖放式设计器"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 矢量图层属性",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/working_with_vector/vector_properties.html#attributes-form-properties"
+        },
+        {
+          "title": "QGIS 3.44 · 连接与关系",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/working_with_vector/joins_relations.html"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/attribute-forms/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/attribute-forms/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/attribute-forms/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/attribute-forms/",
+      "assets": [
+        "skills/data/qgis/zh-CN/attribute-forms/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/attribute-table",
+      "slug": "attribute-table",
+      "name": "qgis-attribute-table",
+      "title": "属性表过滤、表单视图与多编辑",
+      "description": "切换行范围，用一张表单批量更新所选要素的多个属性。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "表视图",
+        "表单视图",
+        "多编辑",
+        "高级过滤（表达式）",
+        "显示所有要素"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 属性表",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/working_with_vector/attribute_table.html"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/attribute-table/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/attribute-table/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/attribute-table/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/attribute-table/",
+      "assets": [
+        "skills/data/qgis/zh-CN/attribute-table/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/batch-processing",
+      "slug": "batch-processing",
+      "name": "qgis-batch-processing",
+      "title": "批处理行与自动输出命名",
+      "description": "填充参数列，为各行生成独立输出路径并重载批处理设置。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "输入",
+        "向下填充",
+        "输出",
+        "以批处理方式执行",
+        "自动填充设置"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 批处理",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/processing/batch.html"
+        },
+        {
+          "title": "QGIS 3.44 · 数据处理工具箱",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/processing/toolbox.html"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/batch-processing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/batch-processing/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/batch-processing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/batch-processing/",
+      "assets": [
+        "skills/data/qgis/zh-CN/batch-processing/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/blending-effects",
+      "slug": "blending-effects",
+      "name": "qgis-blending-effects",
+      "title": "图层混合、要素混合与绘制效果",
+      "description": "选择颜色合成的位置，控制阴影、发光和原图的绘制次序。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "要素",
+        "图层",
+        "绘制效果",
+        "图层渲染",
+        "正片叠底"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 矢量图层属性",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/working_with_vector/vector_properties.html#layer-rendering"
+        },
+        {
+          "title": "QGIS 3.44 · 通用工具",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/introduction/general_tools.html"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/blending-effects/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/blending-effects/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/blending-effects/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/blending-effects/",
+      "assets": [
+        "skills/data/qgis/zh-CN/blending-effects/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/buffer-dissolve",
+      "slug": "buffer-dissolve",
+      "name": "qgis-buffer-dissolve",
+      "title": "缓冲距离、末端点样式与分组融合",
+      "description": "按图层单位生成缓冲区，整体或按键消除内部边界。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "缓冲区",
+        "独立输出",
+        "融合",
+        "线段",
+        "连接样式"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 矢量几何",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/processing_algs/qgis/vectorgeometry.html#buffer"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/buffer-dissolve/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/buffer-dissolve/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/buffer-dissolve/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/buffer-dissolve/",
+      "assets": [
+        "skills/data/qgis/zh-CN/buffer-dissolve/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/categorized-graduated",
+      "slug": "categorized-graduated",
+      "name": "qgis-categorized-graduated",
+      "title": "图层样式中的分类与渐进渲染",
+      "description": "按离散键或数值区间分类，比较等间距、分位数与自然间断点。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "分类",
+        "渐进",
+        "等间距",
+        "分位数",
+        "自然间断点"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 矢量图层属性",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/working_with_vector/vector_properties.html#categorized-renderer"
+        },
+        {
+          "title": "QGIS 3.44 · 通用工具",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/introduction/general_tools.html#layer-styling-panel"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/categorized-graduated/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/categorized-graduated/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/categorized-graduated/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/categorized-graduated/",
+      "assets": [
+        "skills/data/qgis/zh-CN/categorized-graduated/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/crs-assignment",
+      "slug": "crs-assignment",
+      "name": "qgis-crs-assignment",
+      "title": "工程 CRS、图层 CRS 与重投影",
+      "description": "区分动态投影显示、重新解释源坐标和生成坐标转换后的图层。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "工程 CRS",
+        "设置图层CRS",
+        "重投影图层",
+        "CRS",
+        "根据图层设置工程CRS"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 坐标参照系",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/working_with_projections/working_with_projections.html#layer-coordinate-reference-systems"
+        },
+        {
+          "title": "QGIS 3.44 · 矢量通用算法",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/processing_algs/qgis/vectorgeneral.html#reproject-layer"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/crs-assignment/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/crs-assignment/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/crs-assignment/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/crs-assignment/",
+      "assets": [
+        "skills/data/qgis/zh-CN/crs-assignment/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/data-defined-overrides",
+      "slug": "data-defined-overrides",
+      "name": "qgis-data-defined-overrides",
+      "title": "大小、颜色与旋转的数据定义重设",
+      "description": "用字段或表达式控制属性，并把符号大小映射到限定区间。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "数据定义重设",
+        "助理",
+        "大小",
+        "scale_linear",
+        "旋转"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 符号选择器",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/style_library/symbol_selector.html#configuring-a-symbol"
+        },
+        {
+          "title": "QGIS 3.44 · 通用工具",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/introduction/general_tools.html#data-defined-override-setup"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/data-defined-overrides/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/data-defined-overrides/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/data-defined-overrides/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/data-defined-overrides/",
+      "assets": [
+        "skills/data/qgis/zh-CN/data-defined-overrides/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/data-source-manager",
+      "slug": "data-source-manager",
+      "name": "qgis-data-source-manager",
+      "title": "数据源管理器中的矢量、栅格与地理包",
+      "description": "选择提供程序，加载文件子图层并在浏览器中复用数据库连接。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "矢量",
+        "栅格",
+        "地理包",
+        "数据源管理器",
+        "文件"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 打开数据",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/managing_data_source/opening_data.html#provider-based-loading-tools"
+        },
+        {
+          "title": "QGIS 3.44 · 浏览器面板",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/introduction/browser.html"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/data-source-manager/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/data-source-manager/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/data-source-manager/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/data-source-manager/",
+      "assets": [
+        "skills/data/qgis/zh-CN/data-source-manager/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/datum-transformations",
+      "slug": "datum-transformations",
+      "name": "qgis-datum-transformations",
+      "title": "基准面变换与坐标运算格网",
+      "description": "根据源和目标坐标系、覆盖范围、精度与本地格网选择变换。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "适用区域",
+        "格网改正",
+        "坐标运算",
+        "变换",
+        "CRS和转换"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 坐标参照系",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/working_with_projections/working_with_projections.html#datum-transformations"
+        },
+        {
+          "title": "QGIS 3.44 · QGIS 配置",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/introduction/qgis_configuration.html#transformations-properties"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/datum-transformations/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/datum-transformations/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/datum-transformations/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/datum-transformations/",
+      "assets": [
+        "skills/data/qgis/zh-CN/datum-transformations/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/delimited-text",
+      "slug": "delimited-text",
+      "name": "qgis-delimited-text",
+      "title": "从分隔文本的 XY 列或 WKT 创建几何",
+      "description": "解析 CSV 字段，指定坐标顺序，区分文本源和可编辑副本。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "点坐标",
+        "熟知文本",
+        "属性表",
+        "添加分隔文本图层",
+        "检测字段类型"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 打开数据",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/managing_data_source/opening_data.html#importing-a-delimited-text-file"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/delimited-text/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/delimited-text/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/delimited-text/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/delimited-text/",
+      "assets": [
+        "skills/data/qgis/zh-CN/delimited-text/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/elevation-profile",
+      "slug": "elevation-profile",
+      "name": "qgis-elevation-profile",
+      "title": "高程剖面、捕捉容差与导出",
+      "description": "沿路径提取高度，选择按地图坐标或剖面坐标导出。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "捕捉曲线",
+        "剖面",
+        "导出",
+        "高程",
+        "高程剖面"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 高程剖面",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/map_views/elevation_profile.html"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/elevation-profile/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/elevation-profile/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/elevation-profile/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/elevation-profile/",
+      "assets": [
+        "skills/data/qgis/zh-CN/elevation-profile/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/expression-context",
+      "slug": "expression-context",
+      "name": "qgis-expression-context",
+      "title": "表达式取值、空值处理与聚合范围",
+      "description": "读取字段，区分字符串与变量，在正确的要素上下文中计算空间聚合。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "外层要素",
+        "过滤",
+        "聚合",
+        "按表达式选择要素",
+        "字段和值"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 表达式构建器",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/expressions/expression.html#the-expression-string-builder"
+        },
+        {
+          "title": "QGIS 3.44 · 表达式函数",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/expressions/functions_list.html#aggregate"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/expression-context/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/expression-context/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/expression-context/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/expression-context/",
+      "assets": [
+        "skills/data/qgis/zh-CN/expression-context/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/expression-spatial-selection",
+      "slug": "expression-spatial-selection",
+      "name": "qgis-expression-spatial-selection",
+      "title": "按表达式与空间谓词选择要素",
+      "description": "按属性和位置筛选，通过替换、添加、移除或取交集组合选集。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "按表达式选择要素",
+        "按位置选择",
+        "内含于",
+        "相交",
+        "接触"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 属性表",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/working_with_vector/attribute_table.html#selecting-features"
+        },
+        {
+          "title": "QGIS 3.44 · 矢量选择",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/processing_algs/qgis/vectorselection.html#select-by-location"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/expression-spatial-selection/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/expression-spatial-selection/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/expression-spatial-selection/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/expression-spatial-selection/",
+      "assets": [
+        "skills/data/qgis/zh-CN/expression-spatial-selection/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/feature-capture",
+      "slug": "feature-capture",
+      "name": "qgis-feature-capture",
+      "title": "用直线、流数字化与曲线采集要素",
+      "description": "在同一草图中切换绘制方式，区分完成单个要素和保存图层编辑。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "线段数字化",
+        "流数字化",
+        "曲线数字化",
+        "切换编辑模式",
+        "添加点要素"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 编辑矢量要素",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/working_with_vector/editing_geometry_attributes.html#adding-features"
+        },
+        {
+          "title": "QGIS 3.44 · 属性表",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/working_with_vector/attribute_table.html#editing-attribute-values"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/feature-capture/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/feature-capture/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/feature-capture/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/feature-capture/",
+      "assets": [
+        "skills/data/qgis/zh-CN/feature-capture/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/field-calculator",
+      "slug": "field-calculator",
+      "name": "qgis-field-calculator",
+      "title": "字段计算器更新与虚拟字段",
+      "description": "选择写入固定结果或保留动态表达式，并控制赋值行范围。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "更新现有字段",
+        "新建字段",
+        "虚拟字段",
+        "字段计算器",
+        "仅更新选中的要素"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 属性表",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/working_with_vector/attribute_table.html#using-the-field-calculator"
+        },
+        {
+          "title": "QGIS 3.44 · 表达式构建器",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/expressions/expression.html#writing-an-expression"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/field-calculator/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/field-calculator/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/field-calculator/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/field-calculator/",
+      "assets": [
+        "skills/data/qgis/zh-CN/field-calculator/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/filters-selection",
+      "slug": "filters-selection",
+      "name": "qgis-filters-selection",
+      "title": "提供程序过滤、属性表过滤与临时选择",
+      "description": "限定图层对外提供的记录，或只缩小表中显示和操作的行集。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "提供程序的要素过滤",
+        "表格过滤",
+        "选择集",
+        "查询构建器"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 矢量图层属性",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/working_with_vector/vector_properties.html#source-properties"
+        },
+        {
+          "title": "QGIS 3.44 · 属性表",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/working_with_vector/attribute_table.html#filtering-features"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/filters-selection/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/filters-selection/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/filters-selection/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/filters-selection/",
+      "assets": [
+        "skills/data/qgis/zh-CN/filters-selection/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/geometry-generator",
+      "slug": "geometry-generator",
+      "name": "qgis-geometry-generator",
+      "title": "几何图形生成器符号图层",
+      "description": "在符号内绘制派生点、边界与缓冲区，保留原始要素。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "面内点",
+        "环线",
+        "缓冲面",
+        "符号图层类型",
+        "几何图形生成器"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 符号选择器",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/style_library/symbol_selector.html#the-geometry-generator"
+        },
+        {
+          "title": "QGIS 3.44 · 表达式函数",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/expressions/functions_list.html#geometry-functions"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/geometry-generator/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/geometry-generator/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/geometry-generator/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/geometry-generator/",
+      "assets": [
+        "skills/data/qgis/zh-CN/geometry-generator/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/georeferencer",
+      "slug": "georeferencer",
+      "name": "qgis-georeferencer",
+      "title": "配准工具的地面控制点、变换与残差",
+      "description": "配对影像像素与地图坐标，根据扫描图变形选择拟合方式。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "配准工具",
+        "地面控制点",
+        "赫尔默特",
+        "多项式",
+        "薄板样条法"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 配准工具",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/managing_data_source/georeferencer.html"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/georeferencer/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/georeferencer/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/georeferencer/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/georeferencer/",
+      "assets": [
+        "skills/data/qgis/zh-CN/georeferencer/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/grouped-statistics",
+      "slug": "grouped-statistics",
+      "name": "qgis-grouped-statistics",
+      "title": "按类别统计与几何聚合",
+      "description": "生成分组统计表，或用表达式逐字段构建聚合要素。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "输入行",
+        "按类别统计",
+        "聚合",
+        "类别字段",
+        "融合"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 矢量分析",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/processing_algs/qgis/vectoranalysis.html#statistics-by-categories"
+        },
+        {
+          "title": "QGIS 3.44 · 矢量几何",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/processing_algs/qgis/vectorgeometry.html#aggregate"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/grouped-statistics/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/grouped-statistics/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/grouped-statistics/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/grouped-statistics/",
+      "assets": [
+        "skills/data/qgis/zh-CN/grouped-statistics/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/identify-features",
+      "slug": "identify-features",
+      "name": "qgis-identify-features",
+      "title": "跨重叠图层识别要素",
+      "description": "选择响应地图点击的图层，对照几何派生值与存储属性。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "当前图层",
+        "至第一个停止",
+        "从上往下",
+        "识别要素",
+        "识别结果"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 通用工具",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/introduction/general_tools.html#identify"
+        },
+        {
+          "title": "QGIS 3.44 · 属性表",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/working_with_vector/attribute_table.html#exploring-features-attributes-through-the-identify-tool"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/identify-features/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/identify-features/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/identify-features/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/identify-features/",
+      "assets": [
+        "skills/data/qgis/zh-CN/identify-features/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/joins-relations",
+      "slug": "joins-relations",
+      "name": "qgis-joins-relations",
+      "title": "属性连接、计算副本与一对多关系",
+      "description": "引用单条查找值，或在父表单中显示所有关联的子记录。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "连接",
+        "字段计算器",
+        "关系",
+        "外键",
+        "连接字段"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 连接与关系",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/working_with_vector/joins_relations.html"
+        },
+        {
+          "title": "QGIS 3.44 · 属性表",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/working_with_vector/attribute_table.html#using-the-field-calculator"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/joins-relations/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/joins-relations/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/joins-relations/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/joins-relations/",
+      "assets": [
+        "skills/data/qgis/zh-CN/joins-relations/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/label-masks-callouts",
+      "slug": "label-masks-callouts",
+      "name": "qgis-label-masks-callouts",
+      "title": "文字描边、选择性掩膜与标注牵引线",
+      "description": "用描边、隐藏指定笔画或移动标注的方式分隔文字与底层符号。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "描边",
+        "掩膜",
+        "牵引线",
+        "绘制文本描边",
+        "启用掩膜"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 标注设置",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/style_library/label_settings.html#mask-tab"
+        },
+        {
+          "title": "QGIS 3.44 · 矢量图层属性",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/working_with_vector/vector_properties.html#masks-properties"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/label-masks-callouts/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/label-masks-callouts/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/label-masks-callouts/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/label-masks-callouts/",
+      "assets": [
+        "skills/data/qgis/zh-CN/label-masks-callouts/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/label-positioning",
+      "slug": "label-positioning",
+      "name": "qgis-label-positioning",
+      "title": "用附加存储移动、旋转和固定标注",
+      "description": "按要素存储手动位置，解除固定并清除单项重设。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "移动标注",
+        "旋转标注",
+        "固定标注",
+        "附加存储"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 矢量图层属性",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/working_with_vector/vector_properties.html#the-label-toolbar"
+        },
+        {
+          "title": "QGIS 3.44 · 标注设置",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/style_library/label_settings.html#placement-tab"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/label-positioning/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/label-positioning/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/label-positioning/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/label-positioning/",
+      "assets": [
+        "skills/data/qgis/zh-CN/label-positioning/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/label-rules-placement",
+      "slug": "label-rules-placement",
+      "name": "qgis-label-rules-placement",
+      "title": "基于规则标注与候选位置",
+      "description": "分别控制点、线、面标注的文本、比例范围与位置优先级。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "基于规则标注",
+        "位置",
+        "点周围",
+        "弯曲",
+        "优先级"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 矢量图层属性",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/working_with_vector/vector_properties.html#rule-based-labeling"
+        },
+        {
+          "title": "QGIS 3.44 · 标注设置",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/style_library/label_settings.html#placement-tab"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/label-rules-placement/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/label-rules-placement/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/label-rules-placement/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/label-rules-placement/",
+      "assets": [
+        "skills/data/qgis/zh-CN/label-rules-placement/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/layer-order-groups",
+      "slug": "layer-order-groups",
+      "name": "qgis-layer-order-groups",
+      "title": "图层顺序、可见性与互斥组",
+      "description": "分开管理图例结构与绘制顺序，并限制组内同时可见的子项数。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "图层",
+        "互斥组",
+        "图层顺序",
+        "添加组",
+        "控制渲染顺序"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 通用工具",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/introduction/general_tools.html#layers-panel"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/layer-order-groups/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/layer-order-groups/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/layer-order-groups/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/layer-order-groups/",
+      "assets": [
+        "skills/data/qgis/zh-CN/layer-order-groups/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/layout-atlas",
+      "slug": "layout-atlas",
+      "name": "qgis-layout-atlas",
+      "title": "生成地图集、地图控制与文件名表达式",
+      "description": "遍历覆盖要素，调整逐页范围，生成页面标注和导出文件名。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Coverage图层",
+        "受控于地图集",
+        "导出地图集",
+        "地图集",
+        "生成地图集"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 布局与地图集输出",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/print_layout/create_output.html#generate-an-atlas"
+        },
+        {
+          "title": "QGIS 3.44 · 布局地图项",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/print_layout/layout_items/layout_map.html#controlled-by-atlas"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/layout-atlas/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/layout-atlas/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/layout-atlas/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/layout-atlas/",
+      "assets": [
+        "skills/data/qgis/zh-CN/layout-atlas/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/layout-export",
+      "slug": "layout-export",
+      "name": "qgis-layout-export",
+      "title": "布局导出为 GeoPDF、SVG 与高分辨率 PNG",
+      "description": "保留配准信息，生成可编辑矢量群组，或按页面大小计算像素尺寸。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "地理空间PDF",
+        "SVG",
+        "PNG",
+        "分辨率",
+        "坐标信息文件"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 布局与地图集输出",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/print_layout/create_output.html"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/layout-export/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/layout-export/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/layout-export/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/layout-export/",
+      "assets": [
+        "skills/data/qgis/zh-CN/layout-export/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/layout-legend-grid",
+      "slug": "layout-legend-grid",
+      "name": "qgis-layout-legend-grid",
+      "title": "布局图例过滤、坐标网格与框架",
+      "description": "控制图例符号范围，按指定网格 CRS 在图框旁标记坐标。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "图例",
+        "自动更新",
+        "网格",
+        "框架",
+        "绘制坐标"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 布局图例",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/print_layout/layout_items/layout_legend.html"
+        },
+        {
+          "title": "QGIS 3.44 · 布局地图项",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/print_layout/layout_items/layout_map.html#grids"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/layout-legend-grid/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/layout-legend-grid/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/layout-legend-grid/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/layout-legend-grid/",
+      "assets": [
+        "skills/data/qgis/zh-CN/layout-legend-grid/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/layout-map",
+      "slug": "layout-map",
+      "name": "qgis-layout-map",
+      "title": "打印布局地图范围、锁定图层与样式",
+      "description": "设定地图项范围，控制它跟随工程图层状态的方式。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "地图范围",
+        "锁定图层",
+        "锁定图层样式",
+        "新建打印布局",
+        "添加地图"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 打印布局",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/print_layout/overview_layout.html"
+        },
+        {
+          "title": "QGIS 3.44 · 布局地图项",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/print_layout/layout_items/layout_map.html"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/layout-map/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/layout-map/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/layout-map/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/layout-map/",
+      "assets": [
+        "skills/data/qgis/zh-CN/layout-map/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/layout-map-furniture",
+      "slug": "layout-map-furniture",
+      "name": "qgis-layout-map-furniture",
+      "title": "比例尺分段与指北针对齐",
+      "description": "将距离与方向指示项链接到指定地图项，处理地图旋转。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "地图旋转",
+        "比例尺",
+        "指北针",
+        "添加比例尺",
+        "地图"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 比例尺",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/print_layout/layout_items/layout_scale_bar.html"
+        },
+        {
+          "title": "QGIS 3.44 · 图片与指北针",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/print_layout/layout_items/layout_image.html"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/layout-map-furniture/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/layout-map-furniture/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/layout-map-furniture/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/layout-map-furniture/",
+      "assets": [
+        "skills/data/qgis/zh-CN/layout-map-furniture/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/locator-shortcuts",
+      "slug": "locator-shortcuts",
+      "name": "qgis-locator-shortcuts",
+      "title": "搜索栏前缀与自定义键盘快捷键",
+      "description": "用前缀限定命令、图层或算法搜索范围，给常用操作分配快捷键。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "搜索",
+        "键盘快捷键",
+        "操作",
+        "处理算法"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · QGIS 界面",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/introduction/qgis_gui.html#locator-bar"
+        },
+        {
+          "title": "QGIS 3.44 · QGIS 配置",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/introduction/qgis_configuration.html#keyboard-shortcuts"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/locator-shortcuts/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/locator-shortcuts/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/locator-shortcuts/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/locator-shortcuts/",
+      "assets": [
+        "skills/data/qgis/zh-CN/locator-shortcuts/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/map-themes",
+      "slug": "map-themes",
+      "name": "qgis-map-themes",
+      "title": "地图主题与同步地图视图",
+      "description": "复用命名样式，在中心或比例尺联动的地图视图中比较主题。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "地图主题",
+        "主地图",
+        "新建地图视图",
+        "图层",
+        "样式"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 通用工具",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/introduction/general_tools.html#configuring-map-themes"
+        },
+        {
+          "title": "QGIS 3.44 · 地图视图",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/map_views/map_view.html"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/map-themes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/map-themes/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/map-themes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/map-themes/",
+      "assets": [
+        "skills/data/qgis/zh-CN/map-themes/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/measurements",
+      "slug": "measurements",
+      "name": "qgis-measurements",
+      "title": "椭球测量与平面几何表达式",
+      "description": "为交互测量、面积和长度计算选择测量面及单位。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "$area",
+        "area($geometry)",
+        "length($geometry)",
+        "测量",
+        "椭球"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 地图视图",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/map_views/map_view.html#measuring"
+        },
+        {
+          "title": "QGIS 3.44 · 表达式函数",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/expressions/functions_list.html#geometry-functions"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/measurements/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/measurements/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/measurements/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/measurements/",
+      "assets": [
+        "skills/data/qgis/zh-CN/measurements/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/mesh-datasets",
+      "slug": "mesh-datasets",
+      "name": "qgis-mesh-datasets",
+      "title": "网孔标量组、矢量箭头与时间步长",
+      "description": "选择网孔数据集控制颜色与方向，并与时间窗同步。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "标量",
+        "矢量",
+        "时态控制器",
+        "添加网孔图层",
+        "数据集"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 网孔数据集",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/working_with_mesh/mesh.html#datasets"
+        },
+        {
+          "title": "QGIS 3.44 · 地图视图",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/map_views/map_view.html#the-temporal-controller-panel"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/mesh-datasets/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/mesh-datasets/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/mesh-datasets/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/mesh-datasets/",
+      "assets": [
+        "skills/data/qgis/zh-CN/mesh-datasets/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/model-designer",
+      "slug": "model-designer",
+      "name": "qgis-model-designer",
+      "title": "模型构建器的输入、依赖与输出",
+      "description": "用参数和命名输出把数据处理算法连接成可复用模型。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "模型构建器",
+        "模型输入",
+        "依赖",
+        "模型输出",
+        "model3"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 模型构建器",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/processing/modeler.html"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/model-designer/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/model-designer/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/model-designer/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/model-designer/",
+      "assets": [
+        "skills/data/qgis/zh-CN/model-designer/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/navigation-bookmarks",
+      "slug": "navigation-bookmarks",
+      "name": "qgis-navigation-bookmarks",
+      "title": "地图导航、选中范围与空间书签",
+      "description": "恢复先前的地图范围，将常用范围存进工程或用户配置。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "画布",
+        "选中要素",
+        "空间书签",
+        "空格",
+        "缩放到选中要素的范围"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 地图视图",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/map_views/map_view.html#bookmarking-extents-on-the-map"
+        },
+        {
+          "title": "QGIS 3.44 · 通用工具",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/introduction/general_tools.html"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/navigation-bookmarks/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/navigation-bookmarks/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/navigation-bookmarks/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/navigation-bookmarks/",
+      "assets": [
+        "skills/data/qgis/zh-CN/navigation-bookmarks/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/network-analysis",
+      "slug": "network-analysis",
+      "name": "qgis-network-analysis",
+      "title": "线网最短路径与服务区",
+      "description": "按长度或时间寻路，用有向边与出行成本限定可达范围。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "最短路径",
+        "最快",
+        "服务区",
+        "拓扑容差",
+        "方向字段"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 网络分析",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/processing_algs/qgis/networkanalysis.html"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/network-analysis/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/network-analysis/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/network-analysis/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/network-analysis/",
+      "assets": [
+        "skills/data/qgis/zh-CN/network-analysis/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/point-cloud-rendering",
+      "slug": "point-cloud-rendering",
+      "name": "qgis-point-cloud-rendering",
+      "title": "点云分类、显示密度与三角化",
+      "description": "按点属性或三角化表面渲染，协调屏幕误差与显示密度。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "分类",
+        "最大误差",
+        "三角化",
+        "添加点云图层",
+        "RGB"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 点云",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/working_with_point_clouds/point_clouds.html#symbology-properties"
+        },
+        {
+          "title": "QGIS 3.44 · 3D 地图视图",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/map_views/3d_map_view.html"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/point-cloud-rendering/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/point-cloud-rendering/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/point-cloud-rendering/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/point-cloud-rendering/",
+      "assets": [
+        "skills/data/qgis/zh-CN/point-cloud-rendering/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/processing-toolbox",
+      "slug": "processing-toolbox",
+      "name": "qgis-processing-toolbox",
+      "title": "工具箱输出、原位编辑与历史记录",
+      "description": "选择创建数据集或直接修改活动图层，并从历史记录找回参数。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "新输出",
+        "原位编辑要素",
+        "历史记录",
+        "仅选中的要素"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 数据处理工具箱",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/processing/toolbox.html"
+        },
+        {
+          "title": "QGIS 3.44 · 处理历史记录",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/processing/history.html"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/processing-toolbox/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/processing-toolbox/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/processing-toolbox/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/processing-toolbox/",
+      "assets": [
+        "skills/data/qgis/zh-CN/processing-toolbox/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/project-paths",
+      "slug": "project-paths",
+      "name": "qgis-project-paths",
+      "title": "浏览器收藏夹与工程相对路径",
+      "description": "控制移动文件夹或另存工程后定位文件图层的方式。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "收藏夹",
+        "相对",
+        "绝对",
+        "浏览器",
+        "添加到收藏夹"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · QGIS 配置",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/introduction/qgis_configuration.html#general-properties"
+        },
+        {
+          "title": "QGIS 3.44 · 浏览器面板",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/introduction/browser.html#favorites"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/project-paths/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/project-paths/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/project-paths/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/project-paths/",
+      "assets": [
+        "skills/data/qgis/zh-CN/project-paths/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/raster-calculator",
+      "slug": "raster-calculator",
+      "name": "qgis-raster-calculator",
+      "title": "栅格计算器的波段、掩膜与输出格网",
+      "description": "在指定范围进行波段运算，选择写入磁盘或生成动态结果。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "栅格计算器",
+        "栅格波段",
+        "掩膜",
+        "分辨率",
+        "无数据值"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 栅格分析",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/working_with_raster/raster_analysis.html#raster-calculator"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/raster-calculator/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/raster-calculator/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/raster-calculator/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/raster-calculator/",
+      "assets": [
+        "skills/data/qgis/zh-CN/raster-calculator/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/raster-clipping",
+      "slug": "raster-clipping",
+      "name": "qgis-raster-clipping",
+      "title": "按矩形范围或面掩膜裁剪栅格",
+      "description": "选择矩形像元窗口，或用无数据值或透明度波段保留多边形轮廓。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "输入栅格",
+        "按范围裁剪",
+        "掩膜图层",
+        "按范围裁剪栅格",
+        "按掩膜图层裁剪栅格"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · GDAL 栅格提取",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/processing_algs/gdal/rasterextraction.html#clip-raster-by-extent"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/raster-clipping/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/raster-clipping/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/raster-clipping/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/raster-clipping/",
+      "assets": [
+        "skills/data/qgis/zh-CN/raster-clipping/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/raster-mosaics",
+      "slug": "raster-mosaics",
+      "name": "qgis-raster-mosaics",
+      "title": "虚拟栅格镶嵌、波段堆叠与合并",
+      "description": "通过 VRT 描述文件组合切片，或将像元写入独立栅格。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "VRT",
+        "构建虚拟栅格",
+        "合并",
+        "镶嵌",
+        "波段堆叠"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · GDAL 栅格工具",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/processing_algs/gdal/rastermiscellaneous.html#build-virtual-raster"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/raster-mosaics/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/raster-mosaics/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/raster-mosaics/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/raster-mosaics/",
+      "assets": [
+        "skills/data/qgis/zh-CN/raster-mosaics/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/raster-renderers",
+      "slug": "raster-renderers",
+      "name": "qgis-raster-renderers",
+      "title": "栅格色带、RGB 波段与对比度范围",
+      "description": "把单波段映射到颜色，组合 RGB 或渲染高程阴影，保留原像元值。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "单波段伪彩色",
+        "多波段彩色",
+        "对比度增强",
+        "山体阴影"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 栅格图层属性",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/working_with_raster/raster_properties.html#symbology-properties"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/raster-renderers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/raster-renderers/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/raster-renderers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/raster-renderers/",
+      "assets": [
+        "skills/data/qgis/zh-CN/raster-renderers/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/raster-warp",
+      "slug": "raster-warp",
+      "name": "qgis-raster-warp",
+      "title": "栅格变形重投影与重采样核",
+      "description": "设置目标格网，根据波段含义选最近邻、双线性或三次方重采样。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "最近邻采样",
+        "双线性",
+        "三次方",
+        "栅格投影",
+        "变形 (重投影)"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · GDAL 栅格投影",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/processing_algs/gdal/rasterprojections.html#warp-reproject"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/raster-warp/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/raster-warp/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/raster-warp/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/raster-warp/",
+      "assets": [
+        "skills/data/qgis/zh-CN/raster-warp/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/refactor-fields",
+      "slug": "refactor-fields",
+      "name": "qgis-refactor-fields",
+      "title": "重构字段的映射与类型转换",
+      "description": "在独立输出中重排、重命名字段，转换类型与数值。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "重构字段",
+        "源表达式",
+        "字段映射",
+        "类型转换"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 矢量表",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/processing_algs/qgis/vectortable.html#refactor-fields"
+        },
+        {
+          "title": "QGIS 3.44 · 表达式构建器",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/expressions/expression.html"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/refactor-fields/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/refactor-fields/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/refactor-fields/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/refactor-fields/",
+      "assets": [
+        "skills/data/qgis/zh-CN/refactor-fields/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/report-sections",
+      "slug": "report-sections",
+      "name": "qgis-report-sections",
+      "title": "报告文柜的段落与嵌套字段组",
+      "description": "组合静态布局、逐要素重复的布局和组级页眉页脚。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "静态布局",
+        "字段组",
+        "主体布局",
+        "新建报告",
+        "报告文柜"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 报告",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/print_layout/create_reports.html"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/report-sections/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/report-sections/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/report-sections/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/report-sections/",
+      "assets": [
+        "skills/data/qgis/zh-CN/report-sections/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/reshape-rings-offset",
+      "slug": "reshape-rings-offset",
+      "name": "qgis-reshape-rings-offset",
+      "title": "重塑要素、内环与平行偏移",
+      "description": "替换部分边界，挖出内孔，或生成平行线副本。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "重塑要素",
+        "添加环",
+        "偏移曲线",
+        "填充环",
+        "删除环"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 编辑矢量要素",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/working_with_vector/editing_geometry_attributes.html#reshape-features"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/reshape-rings-offset/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/reshape-rings-offset/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/reshape-rings-offset/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/reshape-rings-offset/",
+      "assets": [
+        "skills/data/qgis/zh-CN/reshape-rings-offset/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/rule-rendering",
+      "slug": "rule-rendering",
+      "name": "qgis-rule-rendering",
+      "title": "基于规则的符号、嵌套过滤与比例可见性",
+      "description": "叠加多条符号规则，区分规则比例范围和整个图层的可见范围。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "基于规则",
+        "ELSE",
+        "依赖可见比例",
+        "过滤"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 矢量图层属性",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/working_with_vector/vector_properties.html#rule-based-renderer"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/rule-rendering/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/rule-rendering/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/rule-rendering/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/rule-rendering/",
+      "assets": [
+        "skills/data/qgis/zh-CN/rule-rendering/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/scratch-geopackage",
+      "slug": "scratch-geopackage",
+      "name": "qgis-scratch-geopackage",
+      "title": "地理包表与临时图层",
+      "description": "定义几何与字段结构，选择磁盘存储或内存临时图层。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "临时图层",
+        "字段",
+        "地理包",
+        "新建地理包图层",
+        "几何图形类型"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 创建图层",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/managing_data_source/create_layers.html#creating-new-vector-layers"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/scratch-geopackage/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/scratch-geopackage/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/scratch-geopackage/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/scratch-geopackage/",
+      "assets": [
+        "skills/data/qgis/zh-CN/scratch-geopackage/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/snapping-tracing",
+      "slug": "snapping-tracing",
+      "name": "qgis-snapping-tracing",
+      "title": "捕捉容差、追踪与重叠控制",
+      "description": "沿现有边线追踪草图，并用相邻要素限制新多边形范围。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "捕捉",
+        "顶点",
+        "线段",
+        "多边形",
+        "追踪",
+        "避免重叠"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 编辑矢量要素",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/working_with_vector/editing_geometry_attributes.html#snapping-properties"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/snapping-tracing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/snapping-tracing/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/snapping-tracing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/snapping-tracing/",
+      "assets": [
+        "skills/data/qgis/zh-CN/snapping-tracing/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/spatial-joins",
+      "slug": "spatial-joins",
+      "name": "qgis-spatial-joins",
+      "title": "空间连接、汇总行与空间索引",
+      "description": "设置按位置连接属性的匹配数量、汇总方式和未匹配记录处理。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "一对一",
+        "一对多",
+        "汇总",
+        "创建空间索引",
+        "按位置连接属性"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 矢量通用算法",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/processing_algs/qgis/vectorgeneral.html#join-attributes-by-location"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/spatial-joins/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/spatial-joins/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/spatial-joins/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/spatial-joins/",
+      "assets": [
+        "skills/data/qgis/zh-CN/spatial-joins/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/split-merge",
+      "slug": "split-merge",
+      "name": "qgis-split-merge",
+      "title": "分割要素、分割部件与合并属性",
+      "description": "控制切割后生成记录还是多部件几何，并在合并时处理属性。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "分割要素",
+        "分割部件",
+        "合并所选要素",
+        "切换编辑模式",
+        "编辑几何图形"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 编辑矢量要素",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/working_with_vector/editing_geometry_attributes.html#split-features"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/split-merge/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/split-merge/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/split-merge/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/split-merge/",
+      "assets": [
+        "skills/data/qgis/zh-CN/split-merge/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/style-transfer",
+      "slug": "style-transfer",
+      "name": "qgis-style-transfer",
+      "title": "命名图层样式、QML 文件与样式传递",
+      "description": "复制指定样式类别，将可复用图层配置保存到工程外。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "图层样式",
+        "QML",
+        "复制样式",
+        "样式管理器"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 通用工具",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/introduction/general_tools.html#managing-custom-styles"
+        },
+        {
+          "title": "QGIS 3.44 · 样式管理器",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/style_library/style_manager.html"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/style-transfer/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/style-transfer/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/style-transfer/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/style-transfer/",
+      "assets": [
+        "skills/data/qgis/zh-CN/style-transfer/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/surface-interpolation",
+      "slug": "surface-interpolation",
+      "name": "qgis-surface-interpolation",
+      "title": "高程样点的 IDW 与 TIN 插值",
+      "description": "用距离加权或三角面生成连续格网并指定像元尺寸。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "IDW",
+        "TIN",
+        "插值",
+        "像素大小",
+        "断裂线"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 插值",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/processing_algs/qgis/interpolation.html"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/surface-interpolation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/surface-interpolation/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/surface-interpolation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/surface-interpolation/",
+      "assets": [
+        "skills/data/qgis/zh-CN/surface-interpolation/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/symbol-levels",
+      "slug": "symbol-levels",
+      "name": "qgis-symbol-levels",
+      "title": "符号层级与要素渲染顺序",
+      "description": "分轮绘制线条外框，并按属性或表达式控制重叠要素的先后次序。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "符号层级",
+        "要素渲染顺序",
+        "简单线",
+        "图层渲染"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 矢量图层属性",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/working_with_vector/vector_properties.html#symbol-levels"
+        },
+        {
+          "title": "QGIS 3.44 · 符号选择器",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/style_library/symbol_selector.html#line-symbols"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/symbol-levels/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/symbol-levels/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/symbol-levels/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/symbol-levels/",
+      "assets": [
+        "skills/data/qgis/zh-CN/symbol-levels/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/temporal-controller",
+      "slug": "temporal-controller",
+      "name": "qgis-temporal-controller",
+      "title": "时态控制器的时间间隔与动画导出",
+      "description": "将要素时间映射到各帧时间窗并导出有序图像序列。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "固定范围",
+        "动画时态导航",
+        "累计范围",
+        "时态",
+        "动态时态控制"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 地图视图",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/map_views/map_view.html#the-temporal-controller-panel"
+        },
+        {
+          "title": "QGIS 3.44 · 矢量图层属性",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/working_with_vector/vector_properties.html#temporal-properties"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/temporal-controller/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/temporal-controller/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/temporal-controller/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/temporal-controller/",
+      "assets": [
+        "skills/data/qgis/zh-CN/temporal-controller/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/terrain-3d",
+      "slug": "terrain-3d",
+      "name": "qgis-terrain-3d",
+      "title": "3D 地图地形与矢量拉伸",
+      "description": "用栅格 DEM 渲染地形，控制拉伸多边形底部与地面的关系。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "DEM",
+        "海拔限制",
+        "拉伸",
+        "新建3D地图视图",
+        "地形"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 3D 地图视图",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/map_views/3d_map_view.html#terrain"
+        },
+        {
+          "title": "QGIS 3.44 · 3D 符号",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/style_library/3d_symbols.html#polygon-layers"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/terrain-3d/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/terrain-3d/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/terrain-3d/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/terrain-3d/",
+      "assets": [
+        "skills/data/qgis/zh-CN/terrain-3d/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/terrain-derivatives",
+      "slug": "terrain-derivatives",
+      "name": "qgis-terrain-derivatives",
+      "title": "高程模型的山体阴影、坡度、坡向与等值距",
+      "description": "选取地形派生量，协调水平、垂直与角度单位。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "坡度",
+        "坡向",
+        "等值线",
+        "栅格分析",
+        "山体阴影"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · GDAL 栅格分析",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/processing_algs/gdal/rasteranalysis.html#hillshade"
+        },
+        {
+          "title": "QGIS 3.44 · GDAL 栅格提取",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/processing_algs/gdal/rasterextraction.html#contour"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/terrain-derivatives/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/terrain-derivatives/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/terrain-derivatives/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/terrain-derivatives/",
+      "assets": [
+        "skills/data/qgis/zh-CN/terrain-derivatives/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/topology-repair",
+      "slug": "topology-repair",
+      "name": "qgis-topology-repair",
+      "title": "拓扑检查器规则与几何修正",
+      "description": "区分要素间空隙与无效环，并选择几何修正方式。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "拓扑检查器",
+        "检查有效性",
+        "修正几何图形",
+        "重叠",
+        "空隙"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 拓扑检查器",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/plugins/core_plugins/plugins_topology_checker.html"
+        },
+        {
+          "title": "QGIS 3.44 · 矢量几何",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/processing_algs/qgis/vectorgeometry.html#fix-geometries"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/topology-repair/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/topology-repair/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/topology-repair/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/topology-repair/",
+      "assets": [
+        "skills/data/qgis/zh-CN/topology-repair/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/vector-export",
+      "slug": "vector-export",
+      "name": "qgis-vector-export",
+      "title": "要素另存为与地理包图层打包",
+      "description": "导出单层子集并调整结构，或把多个矢量层及样式打包保存。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "选择集",
+        "要素另存为",
+        "打包图层",
+        "图层名",
+        "选中的要素另存为"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 创建图层",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/managing_data_source/create_layers.html#creating-new-layers-from-an-existing-layer"
+        },
+        {
+          "title": "QGIS 3.44 · 数据库算法",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/processing_algs/qgis/database.html#package-layers"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/vector-export/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/vector-export/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/vector-export/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/vector-export/",
+      "assets": [
+        "skills/data/qgis/zh-CN/vector-export/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/vector-overlay",
+      "slug": "vector-overlay",
+      "name": "qgis-vector-overlay",
+      "title": "裁剪、相交、差集与联合",
+      "description": "根据保留区域、边界切分和输出字段选择矢量叠加算法。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "裁剪",
+        "相交",
+        "差集",
+        "联合",
+        "融合"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 矢量叠加",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/processing_algs/qgis/vectoroverlay.html"
+        },
+        {
+          "title": "QGIS 3.44 · 矢量几何",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/processing_algs/qgis/vectorgeometry.html#dissolve"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/vector-overlay/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/vector-overlay/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/vector-overlay/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/vector-overlay/",
+      "assets": [
+        "skills/data/qgis/zh-CN/vector-overlay/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/vertex-editing",
+      "slug": "vertex-editing",
+      "name": "qgis-vertex-editing",
+      "title": "顶点工具范围、共享顶点与编辑缓冲区",
+      "description": "移动、插入或删除顶点，并保持重合边界相连。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "移动",
+        "插入",
+        "拓扑编辑",
+        "切换编辑模式",
+        "顶点工具 (当前图层)"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 编辑矢量要素",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/working_with_vector/editing_geometry_attributes.html#vertex-tool"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/vertex-editing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/vertex-editing/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/vertex-editing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/vertex-editing/",
+      "assets": [
+        "skills/data/qgis/zh-CN/vertex-editing/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/virtual-layers",
+      "slug": "virtual-layers",
+      "name": "qgis-virtual-layers",
+      "title": "使用 SQLite 与 SpatiaLite 查询虚拟图层",
+      "description": "通过 SQL 构建动态查询层，指定稳定要素 ID、几何列与 CRS。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "SQLite",
+        "SpatiaLite",
+        "虚拟图层",
+        "查询",
+        "嵌入式图层"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 创建图层",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/managing_data_source/create_layers.html#creating-virtual-layers"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/virtual-layers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/virtual-layers/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/virtual-layers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/virtual-layers/",
+      "assets": [
+        "skills/data/qgis/zh-CN/virtual-layers/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/web-map-services",
+      "slug": "web-map-services",
+      "name": "qgis-web-map-services",
+      "title": "XYZ 切片、WMS 图像与 WFS 要素",
+      "description": "根据请求方式、几何需求和服务限制选择网络图层。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "XYZ 切片",
+        "WMS",
+        "WFS",
+        "浏览器",
+        "新建连接"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 打开数据",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/managing_data_source/opening_data.html"
+        },
+        {
+          "title": "QGIS 3.44 · OGC 客户端",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/working_with_ogc/ogc_client_support.html#wms-wmts-client"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/web-map-services/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/web-map-services/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/web-map-services/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/web-map-services/",
+      "assets": [
+        "skills/data/qgis/zh-CN/web-map-services/assets/controls.svg"
+      ],
+      "imageCount": 1
+    },
+    {
+      "id": "qgis/zh-CN/zonal-sampling",
+      "slug": "zonal-sampling",
+      "name": "qgis-zonal-sampling",
+      "title": "栅格分区统计与点位取样",
+      "description": "把波段统计量附到多边形，或在点位提取像元值。",
+      "app": "qgis",
+      "appName": "QGIS",
+      "appVersion": "3.44",
+      "category": "data",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "分区统计",
+        "对栅格值取样",
+        "区域直方图"
+      ],
+      "sources": [
+        {
+          "title": "QGIS 3.44 · 栅格分析算法",
+          "url": "https://docs.qgis.org/3.44/zh-Hans/docs/user_manual/processing_algs/qgis/rasteranalysis.html#zonal-statistics"
+        }
+      ],
+      "path": "skills/data/qgis/zh-CN/zonal-sampling/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/data/qgis/zh-CN/zonal-sampling/SKILL.md",
+      "webPath": "skills/data/qgis/zh-CN/zonal-sampling/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/data/qgis/zh-CN/zonal-sampling/",
+      "assets": [
+        "skills/data/qgis/zh-CN/zonal-sampling/assets/controls.svg"
       ],
       "imageCount": 1
     },

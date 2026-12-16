@@ -1098,3 +1098,76 @@
 - **[Web Clipper 网页剪藏、模板字段与仓库选择](./skills/productivity/obsidian/zh-CN/web-clipper/SKILL.md)** — 剪藏选区或文章，将网页元数据映射到笔记，下载外链图片供离线使用。
 - **[网页浏览器标签页、阅读与本地保存](./skills/productivity/obsidian/zh-CN/web-viewer/SKILL.md)** — 在桌面分屏中打开外部链接，简化网页显示，并将页面内容保存到仓库。
 - **[保存与切换工作区布局](./skills/productivity/obsidian/zh-CN/workspace-layouts/SKILL.md)** — 保存打开的文件、标签页组和侧边栏尺寸，按名称更新或加载布局。
+
+## 数据分析与可视化 (`data`)
+
+### [QGIS](./skills/data/qgis/zh-CN/INDEX.md)
+
+- **[高级数字化的距离与角度锁定](./skills/data/qgis/zh-CN/advanced-digitizing/SKILL.md)** — 按距离、方向、平行或垂直条件约束新线段。
+- **[属性表单控件、默认值与约束](./skills/data/qgis/zh-CN/attribute-forms/SKILL.md)** — 配置录入时的存储值、初值表达式与校验方式。
+- **[属性表过滤、表单视图与多编辑](./skills/data/qgis/zh-CN/attribute-table/SKILL.md)** — 切换行范围，用一张表单批量更新所选要素的多个属性。
+- **[批处理行与自动输出命名](./skills/data/qgis/zh-CN/batch-processing/SKILL.md)** — 填充参数列，为各行生成独立输出路径并重载批处理设置。
+- **[图层混合、要素混合与绘制效果](./skills/data/qgis/zh-CN/blending-effects/SKILL.md)** — 选择颜色合成的位置，控制阴影、发光和原图的绘制次序。
+- **[缓冲距离、末端点样式与分组融合](./skills/data/qgis/zh-CN/buffer-dissolve/SKILL.md)** — 按图层单位生成缓冲区，整体或按键消除内部边界。
+- **[图层样式中的分类与渐进渲染](./skills/data/qgis/zh-CN/categorized-graduated/SKILL.md)** — 按离散键或数值区间分类，比较等间距、分位数与自然间断点。
+- **[工程 CRS、图层 CRS 与重投影](./skills/data/qgis/zh-CN/crs-assignment/SKILL.md)** — 区分动态投影显示、重新解释源坐标和生成坐标转换后的图层。
+- **[大小、颜色与旋转的数据定义重设](./skills/data/qgis/zh-CN/data-defined-overrides/SKILL.md)** — 用字段或表达式控制属性，并把符号大小映射到限定区间。
+- **[数据源管理器中的矢量、栅格与地理包](./skills/data/qgis/zh-CN/data-source-manager/SKILL.md)** — 选择提供程序，加载文件子图层并在浏览器中复用数据库连接。
+- **[基准面变换与坐标运算格网](./skills/data/qgis/zh-CN/datum-transformations/SKILL.md)** — 根据源和目标坐标系、覆盖范围、精度与本地格网选择变换。
+- **[从分隔文本的 XY 列或 WKT 创建几何](./skills/data/qgis/zh-CN/delimited-text/SKILL.md)** — 解析 CSV 字段，指定坐标顺序，区分文本源和可编辑副本。
+- **[高程剖面、捕捉容差与导出](./skills/data/qgis/zh-CN/elevation-profile/SKILL.md)** — 沿路径提取高度，选择按地图坐标或剖面坐标导出。
+- **[表达式取值、空值处理与聚合范围](./skills/data/qgis/zh-CN/expression-context/SKILL.md)** — 读取字段，区分字符串与变量，在正确的要素上下文中计算空间聚合。
+- **[按表达式与空间谓词选择要素](./skills/data/qgis/zh-CN/expression-spatial-selection/SKILL.md)** — 按属性和位置筛选，通过替换、添加、移除或取交集组合选集。
+- **[用直线、流数字化与曲线采集要素](./skills/data/qgis/zh-CN/feature-capture/SKILL.md)** — 在同一草图中切换绘制方式，区分完成单个要素和保存图层编辑。
+- **[字段计算器更新与虚拟字段](./skills/data/qgis/zh-CN/field-calculator/SKILL.md)** — 选择写入固定结果或保留动态表达式，并控制赋值行范围。
+- **[提供程序过滤、属性表过滤与临时选择](./skills/data/qgis/zh-CN/filters-selection/SKILL.md)** — 限定图层对外提供的记录，或只缩小表中显示和操作的行集。
+- **[几何图形生成器符号图层](./skills/data/qgis/zh-CN/geometry-generator/SKILL.md)** — 在符号内绘制派生点、边界与缓冲区，保留原始要素。
+- **[配准工具的地面控制点、变换与残差](./skills/data/qgis/zh-CN/georeferencer/SKILL.md)** — 配对影像像素与地图坐标，根据扫描图变形选择拟合方式。
+- **[按类别统计与几何聚合](./skills/data/qgis/zh-CN/grouped-statistics/SKILL.md)** — 生成分组统计表，或用表达式逐字段构建聚合要素。
+- **[跨重叠图层识别要素](./skills/data/qgis/zh-CN/identify-features/SKILL.md)** — 选择响应地图点击的图层，对照几何派生值与存储属性。
+- **[属性连接、计算副本与一对多关系](./skills/data/qgis/zh-CN/joins-relations/SKILL.md)** — 引用单条查找值，或在父表单中显示所有关联的子记录。
+- **[文字描边、选择性掩膜与标注牵引线](./skills/data/qgis/zh-CN/label-masks-callouts/SKILL.md)** — 用描边、隐藏指定笔画或移动标注的方式分隔文字与底层符号。
+- **[用附加存储移动、旋转和固定标注](./skills/data/qgis/zh-CN/label-positioning/SKILL.md)** — 按要素存储手动位置，解除固定并清除单项重设。
+- **[基于规则标注与候选位置](./skills/data/qgis/zh-CN/label-rules-placement/SKILL.md)** — 分别控制点、线、面标注的文本、比例范围与位置优先级。
+- **[图层顺序、可见性与互斥组](./skills/data/qgis/zh-CN/layer-order-groups/SKILL.md)** — 分开管理图例结构与绘制顺序，并限制组内同时可见的子项数。
+- **[生成地图集、地图控制与文件名表达式](./skills/data/qgis/zh-CN/layout-atlas/SKILL.md)** — 遍历覆盖要素，调整逐页范围，生成页面标注和导出文件名。
+- **[布局导出为 GeoPDF、SVG 与高分辨率 PNG](./skills/data/qgis/zh-CN/layout-export/SKILL.md)** — 保留配准信息，生成可编辑矢量群组，或按页面大小计算像素尺寸。
+- **[布局图例过滤、坐标网格与框架](./skills/data/qgis/zh-CN/layout-legend-grid/SKILL.md)** — 控制图例符号范围，按指定网格 CRS 在图框旁标记坐标。
+- **[打印布局地图范围、锁定图层与样式](./skills/data/qgis/zh-CN/layout-map/SKILL.md)** — 设定地图项范围，控制它跟随工程图层状态的方式。
+- **[比例尺分段与指北针对齐](./skills/data/qgis/zh-CN/layout-map-furniture/SKILL.md)** — 将距离与方向指示项链接到指定地图项，处理地图旋转。
+- **[搜索栏前缀与自定义键盘快捷键](./skills/data/qgis/zh-CN/locator-shortcuts/SKILL.md)** — 用前缀限定命令、图层或算法搜索范围，给常用操作分配快捷键。
+- **[地图主题与同步地图视图](./skills/data/qgis/zh-CN/map-themes/SKILL.md)** — 复用命名样式，在中心或比例尺联动的地图视图中比较主题。
+- **[椭球测量与平面几何表达式](./skills/data/qgis/zh-CN/measurements/SKILL.md)** — 为交互测量、面积和长度计算选择测量面及单位。
+- **[网孔标量组、矢量箭头与时间步长](./skills/data/qgis/zh-CN/mesh-datasets/SKILL.md)** — 选择网孔数据集控制颜色与方向，并与时间窗同步。
+- **[模型构建器的输入、依赖与输出](./skills/data/qgis/zh-CN/model-designer/SKILL.md)** — 用参数和命名输出把数据处理算法连接成可复用模型。
+- **[地图导航、选中范围与空间书签](./skills/data/qgis/zh-CN/navigation-bookmarks/SKILL.md)** — 恢复先前的地图范围，将常用范围存进工程或用户配置。
+- **[线网最短路径与服务区](./skills/data/qgis/zh-CN/network-analysis/SKILL.md)** — 按长度或时间寻路，用有向边与出行成本限定可达范围。
+- **[点云分类、显示密度与三角化](./skills/data/qgis/zh-CN/point-cloud-rendering/SKILL.md)** — 按点属性或三角化表面渲染，协调屏幕误差与显示密度。
+- **[工具箱输出、原位编辑与历史记录](./skills/data/qgis/zh-CN/processing-toolbox/SKILL.md)** — 选择创建数据集或直接修改活动图层，并从历史记录找回参数。
+- **[浏览器收藏夹与工程相对路径](./skills/data/qgis/zh-CN/project-paths/SKILL.md)** — 控制移动文件夹或另存工程后定位文件图层的方式。
+- **[栅格计算器的波段、掩膜与输出格网](./skills/data/qgis/zh-CN/raster-calculator/SKILL.md)** — 在指定范围进行波段运算，选择写入磁盘或生成动态结果。
+- **[按矩形范围或面掩膜裁剪栅格](./skills/data/qgis/zh-CN/raster-clipping/SKILL.md)** — 选择矩形像元窗口，或用无数据值或透明度波段保留多边形轮廓。
+- **[虚拟栅格镶嵌、波段堆叠与合并](./skills/data/qgis/zh-CN/raster-mosaics/SKILL.md)** — 通过 VRT 描述文件组合切片，或将像元写入独立栅格。
+- **[栅格色带、RGB 波段与对比度范围](./skills/data/qgis/zh-CN/raster-renderers/SKILL.md)** — 把单波段映射到颜色，组合 RGB 或渲染高程阴影，保留原像元值。
+- **[栅格变形重投影与重采样核](./skills/data/qgis/zh-CN/raster-warp/SKILL.md)** — 设置目标格网，根据波段含义选最近邻、双线性或三次方重采样。
+- **[重构字段的映射与类型转换](./skills/data/qgis/zh-CN/refactor-fields/SKILL.md)** — 在独立输出中重排、重命名字段，转换类型与数值。
+- **[报告文柜的段落与嵌套字段组](./skills/data/qgis/zh-CN/report-sections/SKILL.md)** — 组合静态布局、逐要素重复的布局和组级页眉页脚。
+- **[重塑要素、内环与平行偏移](./skills/data/qgis/zh-CN/reshape-rings-offset/SKILL.md)** — 替换部分边界，挖出内孔，或生成平行线副本。
+- **[基于规则的符号、嵌套过滤与比例可见性](./skills/data/qgis/zh-CN/rule-rendering/SKILL.md)** — 叠加多条符号规则，区分规则比例范围和整个图层的可见范围。
+- **[地理包表与临时图层](./skills/data/qgis/zh-CN/scratch-geopackage/SKILL.md)** — 定义几何与字段结构，选择磁盘存储或内存临时图层。
+- **[捕捉容差、追踪与重叠控制](./skills/data/qgis/zh-CN/snapping-tracing/SKILL.md)** — 沿现有边线追踪草图，并用相邻要素限制新多边形范围。
+- **[空间连接、汇总行与空间索引](./skills/data/qgis/zh-CN/spatial-joins/SKILL.md)** — 设置按位置连接属性的匹配数量、汇总方式和未匹配记录处理。
+- **[分割要素、分割部件与合并属性](./skills/data/qgis/zh-CN/split-merge/SKILL.md)** — 控制切割后生成记录还是多部件几何，并在合并时处理属性。
+- **[命名图层样式、QML 文件与样式传递](./skills/data/qgis/zh-CN/style-transfer/SKILL.md)** — 复制指定样式类别，将可复用图层配置保存到工程外。
+- **[高程样点的 IDW 与 TIN 插值](./skills/data/qgis/zh-CN/surface-interpolation/SKILL.md)** — 用距离加权或三角面生成连续格网并指定像元尺寸。
+- **[符号层级与要素渲染顺序](./skills/data/qgis/zh-CN/symbol-levels/SKILL.md)** — 分轮绘制线条外框，并按属性或表达式控制重叠要素的先后次序。
+- **[时态控制器的时间间隔与动画导出](./skills/data/qgis/zh-CN/temporal-controller/SKILL.md)** — 将要素时间映射到各帧时间窗并导出有序图像序列。
+- **[3D 地图地形与矢量拉伸](./skills/data/qgis/zh-CN/terrain-3d/SKILL.md)** — 用栅格 DEM 渲染地形，控制拉伸多边形底部与地面的关系。
+- **[高程模型的山体阴影、坡度、坡向与等值距](./skills/data/qgis/zh-CN/terrain-derivatives/SKILL.md)** — 选取地形派生量，协调水平、垂直与角度单位。
+- **[拓扑检查器规则与几何修正](./skills/data/qgis/zh-CN/topology-repair/SKILL.md)** — 区分要素间空隙与无效环，并选择几何修正方式。
+- **[要素另存为与地理包图层打包](./skills/data/qgis/zh-CN/vector-export/SKILL.md)** — 导出单层子集并调整结构，或把多个矢量层及样式打包保存。
+- **[裁剪、相交、差集与联合](./skills/data/qgis/zh-CN/vector-overlay/SKILL.md)** — 根据保留区域、边界切分和输出字段选择矢量叠加算法。
+- **[顶点工具范围、共享顶点与编辑缓冲区](./skills/data/qgis/zh-CN/vertex-editing/SKILL.md)** — 移动、插入或删除顶点，并保持重合边界相连。
+- **[使用 SQLite 与 SpatiaLite 查询虚拟图层](./skills/data/qgis/zh-CN/virtual-layers/SKILL.md)** — 通过 SQL 构建动态查询层，指定稳定要素 ID、几何列与 CRS。
+- **[XYZ 切片、WMS 图像与 WFS 要素](./skills/data/qgis/zh-CN/web-map-services/SKILL.md)** — 根据请求方式、几何需求和服务限制选择网络图层。
+- **[栅格分区统计与点位取样](./skills/data/qgis/zh-CN/zonal-sampling/SKILL.md)** — 把波段统计量附到多边形，或在点位提取像元值。

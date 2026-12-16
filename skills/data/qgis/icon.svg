@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">QGIS</title>
+  <defs>
+    <linearGradient id="leaf" x1="0.12" y1="0" x2="0.85" y2="1">
+      <stop stop-color="#BCD93D"/>
+      <stop offset="1" stop-color="#589632"/>
+    </linearGradient>
+    <linearGradient id="tail" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#FFCE40"/>
+      <stop offset="0.58" stop-color="#F69325"/>
+      <stop offset="1" stop-color="#E36C24"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="#14291F"/>
+  <circle cx="61" cy="61" r="38" fill="none" stroke="url(#leaf)" stroke-width="19"/>
+  <path fill="url(#tail)" d="M50 50H69L112 93V112H93L50 69Z"/>
+  <path fill="#FFE180" d="M50 50H69L112 93V112Z" opacity=".38"/>
+  <path fill="#9FC638" d="M67 67H86L112 93V112H93L67 86Z"/>
+  <path fill="#68A639" d="M67 67 112 112H93L67 86Z"/>
+</svg>

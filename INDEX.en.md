@@ -1098,3 +1098,76 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 - **[Web Clipper capture, template fields and vault routing](./skills/productivity/obsidian/en/web-clipper/SKILL.md)** — Capture a selection or article, map site metadata into notes and download linked images for offline use.
 - **[Web viewer tabs, reading and saved pages](./skills/productivity/obsidian/en/web-viewer/SKILL.md)** — Route web links to desktop panes, simplify a page and save its content into a vault folder.
 - **[Saving and switching workspace layouts](./skills/productivity/obsidian/en/workspace-layouts/SKILL.md)** — Capture open files, tab groups and sidebar dimensions, then update or load named arrangements.
+
+## Data & Analytics (`data`)
+
+### [QGIS](./skills/data/qgis/en/INDEX.md)
+
+- **[Advanced Digitizing distance and angle locks](./skills/data/qgis/en/advanced-digitizing/SKILL.md)** — Constrain a new segment with distance, direction, parallel or perpendicular construction.
+- **[Attribute form widgets, defaults and constraints](./skills/data/qgis/en/attribute-forms/SKILL.md)** — Control stored values, initial expressions and validation during feature entry.
+- **[Attribute table filters, form view and multi-edit](./skills/data/qgis/en/attribute-table/SKILL.md)** — Switch row scope and update several attributes across selected features in one form.
+- **[Batch processing rows and automatic output names](./skills/data/qgis/en/batch-processing/SKILL.md)** — Fill parameter columns, derive unique output paths and reload saved batch settings.
+- **[Layer blending, feature blending and draw effects](./skills/data/qgis/en/blending-effects/SKILL.md)** — Choose where colors combine and control the order of shadows, glows and source drawing.
+- **[Buffer distance, end caps and dissolve groups](./skills/data/qgis/en/buffer-dissolve/SKILL.md)** — Construct offsets in layer units and remove internal boundaries globally or by key.
+- **[Categorized and graduated styles in Layer Styling](./skills/data/qgis/en/categorized-graduated/SKILL.md)** — Classify discrete keys or numeric ranges and compare equal interval, quantile and Jenks breaks.
+- **[Project CRS, layer CRS and reprojection](./skills/data/qgis/en/crs-assignment/SKILL.md)** — Distinguish on-the-fly display, reinterpretation of source coordinates and a transformed output layer.
+- **[Data defined overrides for size, color and rotation](./skills/data/qgis/en/data-defined-overrides/SKILL.md)** — Map a property to a field or expression and scale symbol sizes over a bounded range.
+- **[Vector, raster and GeoPackage sources in Data Source Manager](./skills/data/qgis/en/data-source-manager/SKILL.md)** — Choose a provider, open file sublayers and reuse database connections in Browser.
+- **[Datum transformations and coordinate operation grids](./skills/data/qgis/en/datum-transformations/SKILL.md)** — Choose a transformation by source, destination, coverage, accuracy and local grid availability.
+- **[Delimited text geometry from XY columns or WKT](./skills/data/qgis/en/delimited-text/SKILL.md)** — Parse CSV fields, set coordinate order and distinguish a live text source from an editable copy.
+- **[Elevation profiles, capture tolerance and exports](./skills/data/qgis/en/elevation-profile/SKILL.md)** — Sample heights along a path and choose map coordinates or profile coordinates for export.
+- **[Expression values, NULL handling and aggregate scope](./skills/data/qgis/en/expression-context/SKILL.md)** — Read fields, distinguish strings from variables and evaluate a spatial aggregate in the correct feature context.
+- **[Select by expression and spatial predicate](./skills/data/qgis/en/expression-spatial-selection/SKILL.md)** — Combine attribute tests with location checks using replacement, addition, removal or intersection of selections.
+- **[Feature capture with straight, streamed and curved segments](./skills/data/qgis/en/feature-capture/SKILL.md)** — Switch drawing methods within one sketch and distinguish finishing a feature from saving layer edits.
+- **[Field Calculator updates and virtual fields](./skills/data/qgis/en/field-calculator/SKILL.md)** — Choose a stored result or a recalculated expression and control which rows receive values.
+- **[Provider filters, table filters and temporary selections](./skills/data/qgis/en/filters-selection/SKILL.md)** — Limit the records exposed by a layer or narrow only the rows shown or selected for an operation.
+- **[Geometry Generator symbol layers](./skills/data/qgis/en/geometry-generator/SKILL.md)** — Draw derived points, boundaries and buffers inside a symbol without creating features.
+- **[Georeferencer control points, transformations and residuals](./skills/data/qgis/en/georeferencer/SKILL.md)** — Pair image pixels with map coordinates and fit a transformation to scanned map distortion.
+- **[Statistics by categories and geometry aggregation](./skills/data/qgis/en/grouped-statistics/SKILL.md)** — Produce a grouped statistics table or build features with expressions for every output field.
+- **[Identify Features across overlapping layers](./skills/data/qgis/en/identify-features/SKILL.md)** — Choose which layers answer a map click and read derived geometry values alongside stored attributes.
+- **[Attribute joins, calculated copies and one-to-many relations](./skills/data/qgis/en/joins-relations/SKILL.md)** — Expose a single lookup value or show every related child record through a parent form.
+- **[Text buffers, selective masks and label callouts](./skills/data/qgis/en/label-masks-callouts/SKILL.md)** — Separate text from underlying symbols by painting a halo, suppressing chosen strokes or moving the label.
+- **[Move, rotate and pin labels with auxiliary storage](./skills/data/qgis/en/label-positioning/SKILL.md)** — Store manual label positions per feature, release pinned labels and reset individual overrides.
+- **[Rule-based labeling and placement candidates](./skills/data/qgis/en/label-rules-placement/SKILL.md)** — Set distinct text, scale ranges and placement priorities for points, lines and polygons.
+- **[Layer order, visibility and mutually exclusive groups](./skills/data/qgis/en/layer-order-groups/SKILL.md)** — Separate legend organization from draw order and restrict a group to one visible child.
+- **[Atlas generation, map control and filename expressions](./skills/data/qgis/en/layout-atlas/SKILL.md)** — Iterate coverage features, adjust each map extent and derive page labels and export names.
+- **[Layout export to GeoPDF, SVG and high-resolution PNG](./skills/data/qgis/en/layout-export/SKILL.md)** — Preserve georeferencing, prepare editable vector groups or calculate pixel dimensions from page size.
+- **[Layout legend filtering, coordinate grids and frames](./skills/data/qgis/en/layout-legend-grid/SKILL.md)** — Choose which symbols enter the legend and annotate a map border in a chosen grid CRS.
+- **[Print layout map extents, locked layers and styles](./skills/data/qgis/en/layout-map/SKILL.md)** — Set a map item’s extent and control which parts of the project layer state it follows.
+- **[Scale bar segments and north arrow alignment](./skills/data/qgis/en/layout-map-furniture/SKILL.md)** — Link distance and direction indicators to the intended map item and account for rotation.
+- **[Locator prefixes and custom keyboard shortcuts](./skills/data/qgis/en/locator-shortcuts/SKILL.md)** — Scope a search to commands, layers or algorithms and bind a shortcut to a recurring action.
+- **[Map themes and synchronized map views](./skills/data/qgis/en/map-themes/SKILL.md)** — Reuse named layer styles and compare themes at linked centers or scales.
+- **[Ellipsoidal measurements and planar geometry expressions](./skills/data/qgis/en/measurements/SKILL.md)** — Choose the measurement surface and units for interactive tools, areas and lengths.
+- **[Mesh scalar groups, vector arrows and time steps](./skills/data/qgis/en/mesh-datasets/SKILL.md)** — Select mesh datasets for color and direction and synchronize them to a time window.
+- **[Model Designer inputs, dependencies and outputs](./skills/data/qgis/en/model-designer/SKILL.md)** — Connect Processing algorithms into a reusable graph with exposed parameters and named outputs.
+- **[Map navigation, selection extents and spatial bookmarks](./skills/data/qgis/en/navigation-bookmarks/SKILL.md)** — Recover a previous map extent and store reusable views in a project or user profile.
+- **[Shortest paths and service areas on line networks](./skills/data/qgis/en/network-analysis/SKILL.md)** — Route by length or time and limit reachability using directional edges and travel costs.
+- **[Point cloud classification, density and triangulation](./skills/data/qgis/en/point-cloud-rendering/SKILL.md)** — Render point attributes or a triangulated surface and balance screen error against point density.
+- **[Processing Toolbox outputs, in-place edits and history](./skills/data/qgis/en/processing-toolbox/SKILL.md)** — Choose a new dataset or an edit to the active layer and recover parameters from history.
+- **[Browser favorites and relative project paths](./skills/data/qgis/en/project-paths/SKILL.md)** — Control how a saved project finds file layers when folders move or a project is saved elsewhere.
+- **[Raster Calculator bands, masks and output grids](./skills/data/qgis/en/raster-calculator/SKILL.md)** — Evaluate band arithmetic on a defined extent and choose a disk or on-the-fly result.
+- **[Clip raster by extent or by polygon mask](./skills/data/qgis/en/raster-clipping/SKILL.md)** — Choose a rectangular pixel window or preserve a polygon outline using NoData or an alpha band.
+- **[Virtual raster mosaics, band stacks and Merge](./skills/data/qgis/en/raster-mosaics/SKILL.md)** — Combine tiles through a VRT descriptor or write pixel values into a standalone raster.
+- **[Raster color ramps, RGB bands and contrast limits](./skills/data/qgis/en/raster-renderers/SKILL.md)** — Map one band to colors, assemble an RGB composite or shade a DEM without changing cell values.
+- **[Warp reprojection and resampling kernels](./skills/data/qgis/en/raster-warp/SKILL.md)** — Set the target grid and choose nearest, bilinear or cubic sampling for the band semantics.
+- **[Refactor Fields mapping and type conversion](./skills/data/qgis/en/refactor-fields/SKILL.md)** — Rebuild field order, names and types while converting values into a separate output.
+- **[Report Organizer sections and nested field groups](./skills/data/qgis/en/report-sections/SKILL.md)** — Combine static layouts with repeated feature layouts and group-level headers and footers.
+- **[Reshape, interior rings and parallel offsets](./skills/data/qgis/en/reshape-rings-offset/SKILL.md)** — Replace part of a boundary, carve a hole or produce a parallel line copy.
+- **[Rule-based symbols, nested filters and scale visibility](./skills/data/qgis/en/rule-rendering/SKILL.md)** — Layer multiple symbol rules and distinguish rule scale ranges from layer visibility limits.
+- **[GeoPackage tables and temporary scratch layers](./skills/data/qgis/en/scratch-geopackage/SKILL.md)** — Define a geometry and field schema, then choose disk storage or an in-memory working layer.
+- **[Snapping tolerance, tracing and overlap control](./skills/data/qgis/en/snapping-tracing/SKILL.md)** — Route a sketch along existing edges and constrain new polygons against neighboring features.
+- **[Spatial joins, summary rows and spatial indexes](./skills/data/qgis/en/spatial-joins/SKILL.md)** — Control match cardinality, aggregation and unmatched records in Join attributes by location.
+- **[Split Features, Split Parts and merge attributes](./skills/data/qgis/en/split-merge/SKILL.md)** — Control whether a cut creates records or multipart geometry and resolve attributes when merging.
+- **[Named layer styles, QML files and style transfer](./skills/data/qgis/en/style-transfer/SKILL.md)** — Copy specific style categories and store reusable layer configurations outside the project.
+- **[IDW and TIN interpolation from elevation samples](./skills/data/qgis/en/surface-interpolation/SKILL.md)** — Build a continuous grid with distance weighting or triangle facets and specify cell size.
+- **[Symbol levels and feature rendering order](./skills/data/qgis/en/symbol-levels/SKILL.md)** — Draw line casings in passes and sort overlapping features by attribute or expression.
+- **[Temporal Controller intervals and animation export](./skills/data/qgis/en/temporal-controller/SKILL.md)** — Map feature timestamps to frame windows and export an ordered image sequence.
+- **[3D map terrain and vector extrusion](./skills/data/qgis/en/terrain-3d/SKILL.md)** — Render a raster DEM as terrain and control how extruded polygon bases attach to it.
+- **[DEM hillshade, slope, aspect and contour intervals](./skills/data/qgis/en/terrain-derivatives/SKILL.md)** — Select a terrain derivative and reconcile horizontal, vertical and angle units.
+- **[Topology Checker rules and geometry repair](./skills/data/qgis/en/topology-repair/SKILL.md)** — Distinguish gaps between features from invalid rings and choose a repair method.
+- **[Save Features As and package GeoPackage layers](./skills/data/qgis/en/vector-export/SKILL.md)** — Export a layer subset with a new schema or package several vector layers and styles together.
+- **[Clip, Intersection, Difference and Union](./skills/data/qgis/en/vector-overlay/SKILL.md)** — Choose a vector overlay by retained area, boundary splits and output attribute columns.
+- **[Vertex Tool scope, shared vertices and edit buffers](./skills/data/qgis/en/vertex-editing/SKILL.md)** — Move, insert or remove vertices while keeping coincident boundaries connected.
+- **[Virtual layers with SQLite and SpatiaLite queries](./skills/data/qgis/en/virtual-layers/SKILL.md)** — Expose a live SQL result with a stable feature ID, geometry column and CRS.
+- **[XYZ tiles, WMS images and WFS features](./skills/data/qgis/en/web-map-services/SKILL.md)** — Choose a web layer by request type, available geometry and server limits.
+- **[Zonal statistics and point sampling of rasters](./skills/data/qgis/en/zonal-sampling/SKILL.md)** — Attach band summaries to polygons or extract individual pixel values at point locations.
