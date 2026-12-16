@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 326" width="960" height="326" lang="zh-CN" role="img" aria-labelledby="title desc" font-family="Arial, PingFang SC, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">画笔流量、线性渐变与径向羽化</title><desc id="desc">画笔 · 线性渐变 · 径向渐变</desc>
+<defs><radialGradient id="fade"><stop stop-color="#eeeeee"/><stop offset="1" stop-color="#eee" stop-opacity="0"/></radialGradient></defs>
+<rect x="0" y="0" width="960" height="326" rx="20" fill="#0e1928" stroke="none" stroke-width="2"/>
+<rect x="28" y="23" width="6" height="28" rx="3" fill="#55beff" stroke="none" stroke-width="2"/>
+<text x="49" y="46" font-size="25" fill="#f2f6fc" font-weight="700" text-anchor="start">画笔流量、线性渐变与径向羽化</text>
+<text x="927" y="46" font-size="23" fill="#55beff" font-weight="700" text-anchor="end">LrC</text>
+<path d="M28 69L932 69" stroke="#405873" stroke-width="1.5" fill="none" />
+<rect x="29" y="88" width="290" height="215" rx="14" fill="#192a40" stroke="none" stroke-width="2"/>
+<path d="M50 247L298 247" stroke="#405873" stroke-width="1" fill="none" />
+<text x="174" y="282" font-size="20" fill="#55beff" font-weight="600" text-anchor="middle">画笔</text>
+<rect x="335" y="88" width="290" height="215" rx="14" fill="#192a40" stroke="none" stroke-width="2"/>
+<path d="M356 247L604 247" stroke="#405873" stroke-width="1" fill="none" />
+<text x="480" y="282" font-size="20" fill="#ffc17b" font-weight="600" text-anchor="middle">线性渐变</text>
+<rect x="641" y="88" width="290" height="215" rx="14" fill="#192a40" stroke="none" stroke-width="2"/>
+<path d="M662 247L910 247" stroke="#405873" stroke-width="1" fill="none" />
+<text x="786" y="282" font-size="20" fill="#65e1c7" font-weight="600" text-anchor="middle">径向渐变</text>
+<g transform="translate(174 167)">
+<radialGradient id="b"><stop offset="0.000" stop-color="#55beff"/><stop offset="0.500" stop-color="#55beff"/><stop offset="1.000" stop-color="#192a40"/></radialGradient>
+<circle cx="0" cy="0" r="58" fill="url(#b)" stroke="none" stroke-width="2"/>
+<circle cx="0" cy="0" r="58" fill="none" stroke="#f2f6fc" stroke-width="2"/>
+<circle cx="0" cy="0" r="28" fill="none" stroke="#f2f6fc" stroke-width="2"/>
+<circle cx="0" cy="0" r="7" fill="#0e1928" stroke="#f2f6fc" stroke-width="3"/>
+</g>
+<g transform="translate(480 167)">
+<linearGradient id="a"><stop offset="0.000" stop-color="#ffc17b"/><stop offset="1.000" stop-color="#192a40"/></linearGradient>
+<rect x="-105" y="-52" width="210" height="104" rx="0" fill="url(#a)" stroke="none" stroke-width="2"/>
+<path d="M-105 -61L-105 61" stroke="#f2f6fc" stroke-width="1.5" fill="none" />
+<path d="M0 -61L0 61" stroke="#f2f6fc" stroke-width="1.5" fill="none" />
+<path d="M105 -61L105 61" stroke="#f2f6fc" stroke-width="1.5" fill="none" />
+<circle cx="0" cy="0" r="7" fill="#0e1928" stroke="#f2f6fc" stroke-width="3"/>
+</g>
+<g transform="translate(786 167)">
+<g transform="scale(1.75 1)">
+<radialGradient id="rr"><stop offset="0.000" stop-color="#65e1c7"/><stop offset="0.500" stop-color="#65e1c7"/><stop offset="1.000" stop-color="#192a40"/></radialGradient>
+<circle cx="0" cy="0" r="56" fill="url(#rr)" stroke="none" stroke-width="2"/>
+<circle cx="0" cy="0" r="56" fill="none" stroke="#f2f6fc" stroke-width="2"/>
+<circle cx="0" cy="0" r="32" fill="none" stroke="#f2f6fc" stroke-width="1"/>
+</g>
+<circle cx="56" cy="0" r="7" fill="#0e1928" stroke="#f2f6fc" stroke-width="3"/>
+<circle cx="0" cy="0" r="7" fill="#0e1928" stroke="#f2f6fc" stroke-width="3"/>
+</g>
+</svg>

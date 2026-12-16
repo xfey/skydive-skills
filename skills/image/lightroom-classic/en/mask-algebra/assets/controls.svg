@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 326" width="960" height="326" lang="en" role="img" aria-labelledby="title desc" font-family="Arial, PingFang SC, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">Masking with Add, Subtract, Intersect and Invert</title><desc id="desc">Add · A ∪ B · Subtract · A − B · Intersect · A ∩ B</desc>
+<defs><radialGradient id="fade"><stop stop-color="#eeeeee"/><stop offset="1" stop-color="#eee" stop-opacity="0"/></radialGradient></defs>
+<rect x="0" y="0" width="960" height="326" rx="20" fill="#0e1928" stroke="none" stroke-width="2"/>
+<rect x="28" y="23" width="6" height="28" rx="3" fill="#55beff" stroke="none" stroke-width="2"/>
+<text x="49" y="46" font-size="25" fill="#f2f6fc" font-weight="700" text-anchor="start">Masking with Add, Subtract, Intersect and Invert</text>
+<text x="927" y="46" font-size="23" fill="#55beff" font-weight="700" text-anchor="end">LrC</text>
+<path d="M28 69L932 69" stroke="#405873" stroke-width="1.5" fill="none" />
+<rect x="29" y="88" width="290" height="215" rx="14" fill="#192a40" stroke="none" stroke-width="2"/>
+<path d="M50 247L298 247" stroke="#405873" stroke-width="1" fill="none" />
+<text x="174" y="282" font-size="20" fill="#55beff" font-weight="600" text-anchor="middle">Add · A ∪ B</text>
+<rect x="335" y="88" width="290" height="215" rx="14" fill="#192a40" stroke="none" stroke-width="2"/>
+<path d="M356 247L604 247" stroke="#405873" stroke-width="1" fill="none" />
+<text x="480" y="282" font-size="20" fill="#ffc17b" font-weight="600" text-anchor="middle">Subtract · A − B</text>
+<rect x="641" y="88" width="290" height="215" rx="14" fill="#192a40" stroke="none" stroke-width="2"/>
+<path d="M662 247L910 247" stroke="#405873" stroke-width="1" fill="none" />
+<text x="786" y="282" font-size="20" fill="#65e1c7" font-weight="600" text-anchor="middle">Intersect · A ∩ B</text>
+<g transform="translate(174 167)">
+<clipPath id="a0"><circle cx="-28" cy="0" r="51"/></clipPath>
+<circle cx="-28" cy="0" r="51" fill="#55beff" stroke="none" stroke-width="2"/>
+<circle cx="28" cy="0" r="51" fill="#55beff" stroke="none" stroke-width="2"/>
+<circle cx="-28" cy="0" r="51" fill="none" stroke="#f2f6fc" stroke-width="1.6"/>
+<circle cx="28" cy="0" r="51" fill="none" stroke="#f2f6fc" stroke-width="1.6"/>
+</g>
+<g transform="translate(480 167)">
+<clipPath id="a1"><circle cx="-28" cy="0" r="51"/></clipPath>
+<circle cx="-28" cy="0" r="51" fill="#ffc17b" stroke="none" stroke-width="2"/>
+<circle cx="28" cy="0" r="51" fill="#0e1928" stroke="none" stroke-width="2"/>
+<circle cx="-28" cy="0" r="51" fill="none" stroke="#f2f6fc" stroke-width="1.6"/>
+<circle cx="28" cy="0" r="51" fill="none" stroke="#f2f6fc" stroke-width="1.6"/>
+</g>
+<g transform="translate(786 167)">
+<clipPath id="a2"><circle cx="-28" cy="0" r="51"/></clipPath>
+<circle cx="-28" cy="0" r="51" fill="#0e1928" stroke="none" stroke-width="2"/>
+<circle cx="28" cy="0" r="51" fill="#0e1928" stroke="none" stroke-width="2"/>
+<circle cx="28" cy="0" r="51" fill="#65e1c7" clip-path="url(#a2)"/>
+<circle cx="-28" cy="0" r="51" fill="none" stroke="#f2f6fc" stroke-width="1.6"/>
+<circle cx="28" cy="0" r="51" fill="none" stroke="#f2f6fc" stroke-width="1.6"/>
+</g>
+</svg>

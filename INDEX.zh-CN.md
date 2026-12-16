@@ -4,6 +4,75 @@
 
 ## 图像处理 (`image`)
 
+### [Adobe Lightroom Classic](./skills/image/lightroom-classic/zh-CN/INDEX.md)
+
+- **[降噪、原始细节与超分辨率](./skills/image/lightroom-classic/zh-CN/ai-denoise/SKILL.md)** — 细节面板可按源文件类型选择 AI 降噪、优化 Raw 解码或将宽高分别放大两倍。
+- **[人物、对象与风景的 AI 选区](./skills/image/lightroom-classic/zh-CN/ai-selections/SKILL.md)** — AI 蒙版可把识别出的特征分成独立组，并对整批照片逐张重新计算。
+- **[辅助筛选阈值与自动堆叠](./skills/image/lightroom-classic/zh-CN/assisted-culling/SKILL.md)** — 辅助筛选可分别设置焦点、睁眼与排除条件，再批量应用标记。
+- **[自动导入与监视的文件夹](./skills/image/lightroom-classic/zh-CN/auto-import/SKILL.md)** — 自动导入把相机软件传入的文件移到目标位置，并应用命名和修改照片设置。
+- **[画册自动布局、单元格与 PDF 校样](./skills/image/lightroom-classic/zh-CN/book-layout/SKILL.md)** — 画册用自动布局预设排页，再逐格调整位置、出血与元数据说明。
+- **[画笔流量、线性渐变与径向羽化](./skills/image/lightroom-classic/zh-CN/brush-gradients/SKILL.md)** — 画笔和渐变蒙版以笔触或几何手柄控制局部调整的覆盖与过渡。
+- **[校准的三原色、阴影色调与处理版本](./skills/image/lightroom-classic/zh-CN/calibration-primaries/SKILL.md)** — 校准改变 RGB 三原色的混色基础，影响范围会延伸到其他色系。
+- **[拍摄时间校正与 GPX 自动标记](./skills/image/lightroom-classic/zh-CN/capture-time-gpx/SKILL.md)** — 编辑拍摄时间为整批照片加上同一偏移量，让地图按时间匹配轨迹坐标。
+- **[目录备份、完整性测试与还原](./skills/image/lightroom-classic/zh-CN/catalog-backup/SKILL.md)** — 目录备份保存数据库记录和编辑信息，原片与导出文件需单独备份。
+- **[颜色分级三向色轮、混合与平衡](./skills/image/lightroom-classic/zh-CN/color-grading/SKILL.md)** — 颜色分级分别为阴影、中间调与高光着色，用混合与平衡控制交叠和比重。
+- **[色标集与按元数据筛选](./skills/image/lightroom-classic/zh-CN/color-label-sets/SKILL.md)** — 色标集将五种显示颜色映射为文本值，可供过滤器与智能收藏夹匹配。
+- **[混色器目标调整与黑白混合](./skills/image/lightroom-classic/zh-CN/color-mixer-bw/SKILL.md)** — 混色器按色系调整颜色，黑白混合则按原始颜色分配灰度。
+- **[比较视图与筛选视图选片](./skills/image/lightroom-classic/zh-CN/compare-survey/SKILL.md)** — 比较视图可同步放大两张照片，筛选视图则逐张排除候选照片。
+- **[裁剪叠加的比例、参考线与拉直](./skills/image/lightroom-classic/zh-CN/crop-overlays/SKILL.md)** — 裁剪叠加组合比例锁定、旋转与构图参考线，保留原始像素。
+- **[锐化蒙版与手动减少杂色](./skills/image/lightroom-classic/zh-CN/detail-sharpening/SKILL.md)** — 细节面板分别处理边缘锐化、明度颗粒与彩色杂点，支持修饰键预览。
+- **[去除瑕疵中的倒影、人物、灰尘与皮肤瑕疵](./skills/image/lightroom-classic/zh-CN/distraction-removal/SKILL.md)** — 去除瑕疵按玻璃倒影、背景人物和斑点类型提供不同的检测与细化控件。
+- **[转换为 DNG 与渲染为 DNG](./skills/image/lightroom-classic/zh-CN/dng-conversion/SKILL.md)** — 转换为 DNG 可保留原始传感器数据，渲染为 DNG 则将当前外观固定到新文件中。
+- **[导出预设与多批量目标位置](./skills/image/lightroom-classic/zh-CN/export-presets/SKILL.md)** — 导出预设保存输出参数，可从同一组选片一次生成多个尺寸的文件。
+- **[导出尺寸、色彩空间与输出锐化](./skills/image/lightroom-classic/zh-CN/export-sizing/SKILL.md)** — 导出将格式、像素限制、重采样与介质锐化应用到输出文件。
+- **[在 Photoshop 中编辑、智能对象与回传文件](./skills/image/lightroom-classic/zh-CN/external-editing/SKILL.md)** — 外部编辑指定送入 Photoshop 并返回目录的文件格式、色彩空间和位深度。
+- **[平场校正与校准帧](./skills/image/lightroom-classic/zh-CN/flat-field-correction/SKILL.md)** — 平场校正从匹配的校准帧测量光照不均与偏色，输出校正后的 DNG。
+- **[效果面板的辉光、颗粒与裁剪后晕影](./skills/image/lightroom-classic/zh-CN/glow-grain-vignette/SKILL.md)** — 效果面板控制亮部辉光、颗粒结构与跟随裁剪边界的晕影。
+- **[引导式 Upright、投影与锁定裁剪](./skills/image/lightroom-classic/zh-CN/guided-upright/SKILL.md)** — 变换通过自动分析或两到四条参考线校正透视。
+- **[HDR 照片合并、对齐与消除伪影](./skills/image/lightroom-classic/zh-CN/hdr-merge/SKILL.md)** — HDR 合并把包围曝光合成可编辑的 DNG，分别控制移动伪影与色调调整。
+- **[HDR 编辑、SDR 预览与增益图 JPEG 导出](./skills/image/lightroom-classic/zh-CN/hdr-output/SKILL.md)** — HDR 输出保留标准白以上的亮度，并为 SDR 显示设备提供单独的呈现方式。
+- **[直方图分区与白色色阶、黑色色阶剪切预览](./skills/image/lightroom-classic/zh-CN/histogram-clipping/SKILL.md)** — 直方图五个分区对应五个色调滑块，可分别查看通道剪切与黑白端点。
+- **[历史记录步骤清理与目录优化](./skills/image/lightroom-classic/zh-CN/history-cleanup/SKILL.md)** — 历史记录清理可精简编辑步骤、保留当前外观，并按需保留导入和导出等里程碑。
+- **[导入方式与按日期归档](./skills/image/lightroom-classic/zh-CN/import-destination/SKILL.md)** — 导入时可指定磁盘位置、文件名和初始元数据，并在目录中建立记录。
+- **[关键词层级、人物识别与导出范围](./skills/image/lightroom-classic/zh-CN/keywords-people/SKILL.md)** — 关键词列表管理嵌套标签、同义词和人物视图中指定的姓名。
+- **[镜头模糊的焦点范围、深度图与焦外成像](./skills/image/lightroom-classic/zh-CN/lens-blur/SKILL.md)** — 镜头模糊在估算深度上保留一段清晰范围，虚化更近或更远的区域。
+- **[镜头配置文件、移除色差与去边](./skills/image/lightroom-classic/zh-CN/lens-corrections/SKILL.md)** — 镜头校正分别处理光学扭曲、暗角与高反差边缘的色边。
+- **[图库过滤器的分栏筛选与搜索预设](./skills/image/lightroom-classic/zh-CN/library-filter/SKILL.md)** — 图库过滤器在当前来源中组合文本、属性和元数据条件。
+- **[蒙版的添加、减去、相交与反转](./skills/image/lightroom-classic/zh-CN/mask-algebra/SKILL.md)** — 蒙版把多个选区组件组合起来，共用一组局部调整。
+- **[统一为选定照片曝光度与相对调整](./skills/image/lightroom-classic/zh-CN/match-total-exposures/SKILL.md)** — 统一为选定照片曝光度以一张已调照片为基准，补偿快门、光圈与 ISO 的差异。
+- **[元数据预设与 XMP、ACR 附属文件](./skills/image/lightroom-classic/zh-CN/metadata-sidecars/SKILL.md)** — 元数据预设批量写入所选字段，文件读写命令在目录和磁盘间传递设置。
+- **[全景图与 HDR 全景图的投影控制](./skills/image/lightroom-classic/zh-CN/panorama-merge/SKILL.md)** — 全景合并将重叠画面投影到同一画布，提供三种不规则边界处理方式。
+- **[点颜色取样、范围限制与偏移](./skills/image/lightroom-classic/zh-CN/point-color/SKILL.md)** — 点颜色以取样的色相、饱和度和亮度界定选区，再单独调整目标颜色。
+- **[纹理、清晰度与去除薄雾的作用尺度](./skills/image/lightroom-classic/zh-CN/presence-controls/SKILL.md)** — 基本面板的纹理、清晰度与去除薄雾分别处理纹理尺度、局部反差与雾感，可全局或局部调整。
+- **[图库预览、Camera Raw 高速缓存与磁盘占用](./skills/image/lightroom-classic/zh-CN/previews-performance/SKILL.md)** — 图库预览大小决定浏览开销，Camera Raw 高速缓存容量影响修改照片时的重复渲染。
+- **[打印作业的分辨率、锐化与 ICC 色彩管理](./skills/image/lightroom-classic/zh-CN/print-color/SKILL.md)** — 打印作业决定重采样、介质锐化和由哪一端进行打印色彩转换。
+- **[打印照片小样、图片包与可复用模板](./skills/image/lightroom-classic/zh-CN/print-layouts/SKILL.md)** — 打印布局支持等大网格、单图多尺寸和独立放置的单元格。
+- **[配置文件、预设强度与自适应蒙版](./skills/image/lightroom-classic/zh-CN/profiles-presets/SKILL.md)** — 配置文件改变渲染起点，预设写入保存的设置，也可逐张重新识别蒙版。
+- **[硬盘发布服务与重新发布队列](./skills/image/lightroom-classic/zh-CN/publish-hard-drive/SKILL.md)** — 发布服务追踪固定输出文件夹中需要新增、更新或移去的照片。
+- **[快速修改照片的相对调整与隐藏控件](./skills/image/lightroom-classic/zh-CN/quick-develop/SKILL.md)** — 快速修改照片可给所选照片增减相同数值，保留各张原有的参数差异。
+- **[颜色范围、明亮度范围与深度范围蒙版](./skills/image/lightroom-classic/zh-CN/range-masks/SKILL.md)** — 范围蒙版按颜色、明亮度或距离筛选像素，可与空间选区相交。
+- **[Raw 默认值与 ISO 自适应预设](./skills/image/lightroom-classic/zh-CN/raw-defaults-iso/SKILL.md)** — Raw 默认值按相机选择起点，ISO 自适应预设在不同感光度样本之间计算校正强度。
+- **[参考视图与双图 RGB 读数](./skills/image/lightroom-classic/zh-CN/reference-view/SKILL.md)** — 参考视图把固定参考图放在可编辑照片旁，用双图读数统一一组照片的色调。
+- **[丢失的文件夹、照片重连与文件夹同步](./skills/image/lightroom-classic/zh-CN/relink-folders/SKILL.md)** — 查找丢失的文件夹可批量修复整支路径，保留原有目录编辑。
+- **[移除、修复、仿制与生成式变体](./skills/image/lightroom-classic/zh-CN/remove-heal-clone/SKILL.md)** — 移除用图像内容或 Firefly 填补选区，修复与仿制可拖动取样源。
+- **[副显示窗口的放大模式与锁定比较](./skills/image/lightroom-classic/zh-CN/secondary-display/SKILL.md)** — 副显示窗口可跟随当前选择、预览指针下的照片，或在主窗口切图时锁定一张照片。
+- **[幻灯片放映的叠加、时长与配乐导出](./skills/image/lightroom-classic/zh-CN/slideshow-timing/SKILL.md)** — 幻灯片放映组合逐张元数据、转场与音乐，支持 PDF 和视频两种输出。
+- **[智能收藏夹的规则与嵌套匹配](./skills/image/lightroom-classic/zh-CN/smart-collections/SKILL.md)** — 智能收藏夹随元数据变化更新成员，可嵌套全部、任一和排除条件。
+- **[智能预览与离线修改照片](./skills/image/lightroom-classic/zh-CN/smart-previews/SKILL.md)** — 智能预览是缩小的 DNG 代理，原片离线时仍可在同一目录中修改照片。
+- **[软打样、色域警告与打样副本](./skills/image/lightroom-classic/zh-CN/soft-proofing/SKILL.md)** — 软打样预览输出配置文件的效果，并用虚拟副本保存针对打印的校正。
+- **[照片堆叠与按文件内容查重](./skills/image/lightroom-classic/zh-CN/stacks-duplicates/SKILL.md)** — 照片堆叠在同一来源中归组相近照片，重复项视图则跨所选来源查找内容相同的文件。
+- **[同步收藏夹与云端原片](./skills/image/lightroom-classic/zh-CN/sync-collections/SKILL.md)** — 同步收藏夹从 Classic 上传智能预览，并将云端原片下载到一个本地目录。
+- **[同步设置、自动同步与上一张](./skills/image/lightroom-classic/zh-CN/sync-develop-settings/SKILL.md)** — 同步设置从当前照片复制指定参数，自动同步将后续调整传给全部所选照片。
+- **[联机拍摄的阶段设置与实时视图](./skills/image/lightroom-classic/zh-CN/tethered-capture/SKILL.md)** — 联机拍摄可按拍摄批次建立子文件夹，并在传入照片时应用修改照片预设。
+- **[色调曲线的参数区域、点曲线与 RGB 通道](./skills/image/lightroom-classic/zh-CN/tone-curve/SKILL.md)** — 色调曲线用四个参数区域或复合与分通道控制点建立输入到输出的映射。
+- **[导出为目录与合并已更改的照片](./skills/image/lightroom-classic/zh-CN/transfer-catalog/SKILL.md)** — 导出为目录可把选定记录带到另一台电脑，再将新增照片与修改合回主目录。
+- **[矢量示波器的色相、饱和度与肤色指示](./skills/image/lightroom-classic/zh-CN/vectorscope/SKILL.md)** — 矢量示波器在指定预览色彩空间中以角度表示色相，以半径表示饱和度。
+- **[图库视频裁切、海报帧与静帧提取](./skills/image/lightroom-classic/zh-CN/video-trim-frames/SKILL.md)** — 图库视频控件可设置播放范围、指定缩览图并提取可独立修改的静帧。
+- **[虚拟副本、快照与历史记录状态](./skills/image/lightroom-classic/zh-CN/virtual-copies-snapshots/SKILL.md)** — 虚拟副本可独立导出，快照则在当前照片上恢复保存的设置。
+- **[水印编辑器的尺寸、定位与图形预设](./skills/image/lightroom-classic/zh-CN/watermark-editor/SKILL.md)** — 水印编辑器根据输出照片边界定位和缩放文字或图形。
+- **[Web 画廊元数据、模板与本地导出](./skills/image/lightroom-classic/zh-CN/web-gallery/SKILL.md)** — Web 模块用收藏夹生成 HTML 画廊，可复用样式并动态显示说明文字。
+- **[白平衡取样与跨相机匹配](./skills/image/lightroom-classic/zh-CN/white-balance/SKILL.md)** — 白平衡选择器以取样区为中性基准，分别校正色温和色调。
+
 ### [Adobe Photoshop](./skills/image/photoshop/zh-CN/INDEX.md)
 
 - **[动作录制与图像处理器批量转换](./skills/image/photoshop/zh-CN/actions-image-processor/SKILL.md)** — 将动作中的编辑步骤与尺寸调整、配置文件转换及 JPEG、PSD、TIFF 输出分开设置。
