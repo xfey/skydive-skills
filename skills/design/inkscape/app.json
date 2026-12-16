@@ -1,0 +1,203 @@
+{
+  "id": "inkscape",
+  "name": "Inkscape",
+  "shortName": "Inkscape",
+  "category": "design",
+  "aliases": [
+    "Inkscape 1.4",
+    "Inkscape SVG"
+  ],
+  "description": {
+    "en": "Draw and edit SVG paths, style artwork, lay out pages and export vector or raster files in Inkscape 1.4+.",
+    "zh-CN": "在 Inkscape 1.4+ 中绘制与编辑 SVG 路径，设置外观、编排页面并导出矢量图或位图。"
+  },
+  "website": "https://inkscape.org/",
+  "os": [
+    "macos",
+    "windows",
+    "linux"
+  ],
+  "brandColor": "#111318",
+  "sections": [
+    {
+      "id": "workspace",
+      "title": {
+        "en": "Workspace",
+        "zh-CN": "工作区"
+      },
+      "skills": [
+        "command-palette",
+        "undo-history",
+        "extension-gallery",
+        "canvas-views",
+        "document-scale",
+        "document-templates",
+        "page-tool",
+        "page-bleed",
+        "grids-guides",
+        "snap-targets",
+        "measure-tool"
+      ]
+    },
+    {
+      "id": "objects",
+      "title": {
+        "en": "Objects",
+        "zh-CN": "对象"
+      },
+      "skills": [
+        "deep-selection",
+        "select-same",
+        "selector-handles",
+        "nudge-steps",
+        "transform-dialog",
+        "layers-stack",
+        "object-properties",
+        "group-editing",
+        "align-distribute",
+        "grid-polar",
+        "duplicate-paste"
+      ]
+    },
+    {
+      "id": "drawing",
+      "title": {
+        "en": "Drawing",
+        "zh-CN": "绘制"
+      },
+      "skills": [
+        "rectangle-radii",
+        "ellipse-arcs",
+        "star-polygon",
+        "spiral-controls",
+        "box-perspective",
+        "bezier-pen",
+        "spiro-bspline",
+        "pencil-smoothing",
+        "calligraphy",
+        "paint-bucket",
+        "tweak-brush",
+        "spray-instances",
+        "eraser-modes"
+      ]
+    },
+    {
+      "id": "paths",
+      "title": {
+        "en": "Paths",
+        "zh-CN": "路径"
+      },
+      "skills": [
+        "path-conversion",
+        "node-types",
+        "node-handles",
+        "insert-delete",
+        "join-break",
+        "node-transform",
+        "simplify-path",
+        "compound-paths",
+        "boolean-areas",
+        "divide-cut",
+        "fracture-flatten",
+        "shape-builder",
+        "path-offsets"
+      ]
+    },
+    {
+      "id": "effects",
+      "title": {
+        "en": "Live Effects",
+        "zh-CN": "路径效果"
+      },
+      "skills": [
+        "effect-stack",
+        "mirror-symmetry",
+        "fillet-chamfer",
+        "live-offset",
+        "taper-stroke",
+        "power-stroke",
+        "pattern-along-path",
+        "bend-path",
+        "perspective-envelope",
+        "envelope-deformation",
+        "clone-original",
+        "live-boolean",
+        "live-slice",
+        "rotate-copies",
+        "live-tiling"
+      ]
+    },
+    {
+      "id": "paint",
+      "title": {
+        "en": "Paint",
+        "zh-CN": "外观"
+      },
+      "skills": [
+        "fill-opacity",
+        "fill-rule",
+        "palette-swatches",
+        "dropper-sampling",
+        "stroke-joins",
+        "dash-patterns",
+        "markers",
+        "paint-order",
+        "linear-gradient",
+        "radial-gradient",
+        "mesh-gradient",
+        "pattern-fill",
+        "blend-blur",
+        "filter-editor",
+        "color-proofing"
+      ]
+    },
+    {
+      "id": "composition",
+      "title": {
+        "en": "Layout",
+        "zh-CN": "编排"
+      },
+      "skills": [
+        "clip-inverse",
+        "clip-group",
+        "luminance-mask",
+        "clones",
+        "tiled-clones",
+        "symbol-libraries",
+        "connector-routing",
+        "flowed-text",
+        "text-on-path",
+        "type-spacing",
+        "variable-fonts",
+        "vertical-text",
+        "text-outlines",
+        "svg-font-editor"
+      ]
+    },
+    {
+      "id": "files",
+      "title": {
+        "en": "Files",
+        "zh-CN": "文件"
+      },
+      "skills": [
+        "bitmap-import",
+        "svg-import",
+        "pdf-import",
+        "trace-single",
+        "trace-centerline",
+        "trace-multicolor",
+        "trace-pixel-art",
+        "xml-editor",
+        "selectors-css",
+        "export-area",
+        "png-resolution",
+        "batch-export",
+        "svg-formats",
+        "pdf-export",
+        "eps-export",
+        "document-resources"
+      ]
+    }
+  ]
+}

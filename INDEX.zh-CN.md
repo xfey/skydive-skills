@@ -669,6 +669,117 @@
 - **[框架串接、溢流文本与文章编辑器](./skills/design/indesign/zh-CN/text-threading/SKILL.md)** — 追踪文本流向，在已有串接中插入框架并编辑未显示的溢流内容。
 - **[文本环绕轮廓、偏移量与例外](./skills/design/indesign/zh-CN/text-wrap/SKILL.md)** — 指定矩形或主体轮廓作为绕排范围，让个别文本框架忽略环绕。
 
+### [Inkscape](./skills/design/inkscape/zh-CN/INDEX.md)
+
+- **[对齐基准与等距分布](./skills/design/inkscape/zh-CN/align-distribute/SKILL.md)** — 固定对齐基准，分布不同宽度的对象并设置最小间距。
+- **[批量导出目标与文件命名](./skills/design/inkscape/zh-CN/batch-export/SKILL.md)** — 将对象、图层或页面分别按多种格式与分辨率导出。
+- **[弯折路径与宽度映射](./skills/design/inkscape/zh-CN/bend-path/SKILL.md)** — 沿一条可编辑的骨架弯曲整个轮廓。
+- **[贝塞尔切线与钢笔约束](./skills/design/inkscape/zh-CN/bezier-pen/SKILL.md)** — 交替绘制直线与曲线，并控制出射切线。
+- **[嵌入与链接位图](./skills/design/inkscape/zh-CN/bitmap-import/SKILL.md)** — 控制位图存储方式、初始物理尺寸与像素插值。
+- **[混合模式、群组不透明度与模糊](./skills/design/inkscape/zh-CN/blend-blur/SKILL.md)** — 控制重叠区域合成与柔边范围。
+- **[并集、差集、交集与互斥](./skills/design/inkscape/zh-CN/boolean-areas/SKILL.md)** — 根据运算对象的堆叠次序处理重叠填充区域。
+- **[透视长方体与共用消失点](./skills/design/inkscape/zh-CN/box-perspective/SKILL.md)** — 控制平行轴、纵深与多个长方体的透视关系。
+- **[书法笔尖与笔画动态](./skills/design/inkscape/zh-CN/calligraphy/SKILL.md)** — 通过角度、速度与输入压力调整有填充的书法轮廓。
+- **[画布检查与分割显示](./skills/design/inkscape/zh-CN/canvas-views/SKILL.md)** — 在同一文档和缩放级别下对比几何轮廓与渲染外观。
+- **[自裁剪群组](./skills/design/inkscape/zh-CN/clip-group/SKILL.md)** — 让边界对象在组内保持可见，并裁剪后加入的内容。
+- **[裁剪与反向裁剪](./skills/design/inkscape/zh-CN/clip-inverse/SKILL.md)** — 沿可编辑矢量边界隐藏外部或内部内容。
+- **[克隆原始路径与属性](./skills/design/inkscape/zh-CN/clone-original/SKILL.md)** — 复用指定的源对象数据，同时保留独立的后续效果堆叠。
+- **[关联克隆与断开克隆](./skills/design/inkscape/zh-CN/clones/SKILL.md)** — 共用源对象几何并分别变换各个实例。
+- **[ICC 显示配置与屏幕打样](./skills/design/inkscape/zh-CN/color-proofing/SKILL.md)** — 模拟输出设备，并标识超出其色域的颜色。
+- **[命令面板与快捷键映射](./skills/design/inkscape/zh-CN/command-palette/SKILL.md)** — 按名称查找命令，区分菜单快捷键与画布操作修饰键。
+- **[合并、分离与有限分解](./skills/design/inkscape/zh-CN/compound-paths/SKILL.md)** — 分开独立区域，并控制内部孔洞是否随外轮廓保留。
+- **[正交连接线与避障布线](./skills/design/inkscape/zh-CN/connector-routing/SKILL.md)** — 让端点跟随移动对象，并控制绕行间距。
+- **[虚线序列、相位与缩放](./skills/design/inkscape/zh-CN/dash-patterns/SKILL.md)** — 控制虚线的重复长度和起始位置。
+- **[深层选择与重叠对象](./skills/design/inkscape/zh-CN/deep-selection/SKILL.md)** — 深入群组、轮选遮挡对象，或选择手势经过的对象。
+- **[分割与剪切路径](./skills/design/inkscape/zh-CN/divide-cut/SKILL.md)** — 使用上层切割线生成填充块或开放轮廓段。
+- **[文档元信息与链接媒体](./skills/design/inkscape/zh-CN/document-resources/SKILL.md)** — 定位依赖项，并在打包 SVG 前移除不用的定义。
+- **[文档单位与 SVG 比例](./skills/design/inkscape/zh-CN/document-scale/SKILL.md)** — 区分页面物理尺寸、标尺单位与 viewBox 坐标范围。
+- **[文档模板与默认设置](./skills/design/inkscape/zh-CN/document-templates/SKILL.md)** — 在新文档中复用页面规格、网格、参考线与命名图层。
+- **[吸管取样与透明度传递](./skills/design/inkscape/zh-CN/dropper-sampling/SKILL.md)** — 采样单个像素、区域均值，或向其他对象传递选中颜色。
+- **[创建副本、原地粘贴与传递样式](./skills/design/inkscape/zh-CN/duplicate-paste/SKILL.md)** — 复用坐标、尺寸或外观，保持几何形状相互独立。
+- **[实时路径效果堆叠与固化](./skills/design/inkscape/zh-CN/effect-stack/SKILL.md)** — 管理输入几何、效果顺序与最终路径转换。
+- **[椭圆、弧与弦](./skills/design/inkscape/zh-CN/ellipse-arcs/SKILL.md)** — 保留椭圆参数并改变局部椭圆的闭合方式。
+- **[曲线封套边界](./skills/design/inkscape/zh-CN/envelope-deformation/SKILL.md)** — 使用四条独立的边界曲线控制形变。
+- **[EPS 级别与透明度限制](./skills/design/inkscape/zh-CN/eps-export/SKILL.md)** — 准备单页 PostScript 图形并控制位图替代输出。
+- **[擦除工具的删除、切割与裁剪](./skills/design/inkscape/zh-CN/eraser-modes/SKILL.md)** — 选择整项移除、减去几何区域或隐藏局部。
+- **[页面、绘图、选区与自定义导出](./skills/design/inkscape/zh-CN/export-area/SKILL.md)** — 分别设定文件边界与参与渲染的重叠对象。
+- **[扩展效果库与重复设置](./skills/design/inkscape/zh-CN/extension-gallery/SKILL.md)** — 查找已安装的扩展，并沿用或修改上次参数。
+- **[填充、描边与透明通道](./skills/design/inkscape/zh-CN/fill-opacity/SKILL.md)** — 区分颜料透明度、对象不透明度与未设置的样式。
+- **[奇偶与非零填充规则](./skills/design/inkscape/zh-CN/fill-rule/SKILL.md)** — 通过填充规则控制内嵌或自交子路径的孔洞，无需切割。
+- **[角、圆角与倒角](./skills/design/inkscape/zh-CN/fillet-chamfer/SKILL.md)** — 用可调整的局部半径处理选定顶点的圆角或倒角。
+- **[滤镜编辑器的输入与区域](./skills/design/inkscape/zh-CN/filter-editor/SKILL.md)** — 连接滤镜基元的输出，为偏移或模糊像素留出范围。
+- **[文字填充图形与回避区域](./skills/design/inkscape/zh-CN/flowed-text/SKILL.md)** — 让段落在可编辑边界中重排，或保留当前分行。
+- **[庖丁拆解与投影切割](./skills/design/inkscape/zh-CN/fracture-flatten/SKILL.md)** — 按全部交点分块，或仅移除被上层对象遮住的几何部分。
+- **[网格与圆周排列](./skills/design/inkscape/zh-CN/grid-polar/SKILL.md)** — 按单元格对齐方式或椭圆上的角度排列独立对象。
+- **[网格几何与精确参考线](./skills/design/inkscape/zh-CN/grids-guides/SKILL.md)** — 建立重复坐标系统，或单独定位带角度的辅助线。
+- **[群组内编辑与分离](./skills/design/inkscape/zh-CN/group-editing/SKILL.md)** — 单独编辑同组成员，或在保留群组的情况下分离子对象。
+- **[插入节点与删除拟合](./skills/design/inkscape/zh-CN/insert-delete/SKILL.md)** — 细分区段，或删除细节并控制相邻节点的重连方式。
+- **[合并端点、跨接缺口与断开节点](./skills/design/inkscape/zh-CN/join-break/SKILL.md)** — 区分把两点并为一点与在两点间添加线段。
+- **[图层层级与堆叠顺序](./skills/design/inkscape/zh-CN/layers-stack/SKILL.md)** — 在父级之间移动对象，并控制可见性、锁定与局部堆叠。
+- **[线性渐变与共用色标](./skills/design/inkscape/zh-CN/linear-gradient/SKILL.md)** — 为填充或描边设置渐变方向、色标偏移与重复方式。
+- **[链接运算路径的布尔运算](./skills/design/inkscape/zh-CN/live-boolean/SKILL.md)** — 在可编辑路径之间维持实时并集、交集或差集。
+- **[实时偏移的交点与斜切限制](./skills/design/inkscape/zh-CN/live-offset/SKILL.md)** — 按指定距离偏移轮廓并控制锐角连接。
+- **[实时切片线与分离部件](./skills/design/inkscape/zh-CN/live-slice/SKILL.md)** — 保留原轮廓，随时调整直线分割位置。
+- **[平铺间隙与变换插值](./skills/design/inkscape/zh-CN/live-tiling/SKILL.md)** — 用偏移、旋转和缩放的渐变构造实时矩形重复。
+- **[亮度蒙版与反向蒙版](./skills/design/inkscape/zh-CN/luminance-mask/SKILL.md)** — 用亮度与透明度控制局部可见程度。
+- **[箭头位置与缩放](./skills/design/inkscape/zh-CN/markers/SKILL.md)** — 在路径起点、中间节点与终点附加可复用图形。
+- **[测量交点与标注尺寸](./skills/design/inkscape/zh-CN/measure-tool/SKILL.md)** — 读取交点间距，将测量结果保留为可编辑图形。
+- **[网格渐变片区与角点颜色](./skills/design/inkscape/zh-CN/mesh-gradient/SKILL.md)** — 用曲线网格控制局部颜色过渡。
+- **[对称镜像与接缝融合](./skills/design/inkscape/zh-CN/mirror-symmetry/SKILL.md)** — 编辑一侧并让镜像几何实时跟随。
+- **[控制柄锁定与区段曲率](./skills/design/inkscape/zh-CN/node-handles/SKILL.md)** — 锁定柄长、约束方向或联动旋转两柄。
+- **[节点变换与对齐](./skills/design/inkscape/zh-CN/node-transform/SKILL.md)** — 缩放或对齐部分节点，同时固定路径其余部分。
+- **[尖端、平滑、对称与自动平滑节点](./skills/design/inkscape/zh-CN/node-types/SKILL.md)** — 设置切线连续性与相邻区段的联动方式。
+- **[微移步长与屏幕像素](./skills/design/inkscape/zh-CN/nudge-steps/SKILL.md)** — 切换固定绘图步长与随缩放变化的精细定位。
+- **[对象 ID、标签与描述](./skills/design/inkscape/zh-CN/object-properties/SKILL.md)** — 分别设置 SVG 引用标识、图层导航名称与描述信息。
+- **[页边距与出血](./skills/design/inkscape/zh-CN/page-bleed/SKILL.md)** — 分别设置裁切线内的对齐范围与线外的出血区域。
+- **[多页面与内容移动](./skills/design/inkscape/zh-CN/page-tool/SKILL.md)** — 在共用 SVG 画布上分别设置页面尺寸、名称和位置。
+- **[可见区域填色与闭合缺口](./skills/design/inkscape/zh-CN/paint-bucket/SKILL.md)** — 把屏幕上的封闭区域转换成独立填充路径。
+- **[填充、描边与箭头的绘制次序](./skills/design/inkscape/zh-CN/paint-order/SKILL.md)** — 改变单个对象内部各绘制成分的遮盖关系。
+- **[调色板与文档色卡](./skills/design/inkscape/zh-CN/palette-swatches/SKILL.md)** — 使用固定调色板颜色，或将多个对象链接到可编辑色卡。
+- **[对象转路径与描边转路径](./skills/design/inkscape/zh-CN/path-conversion/SKILL.md)** — 区分可编辑的中心线节点与包含描边宽度的外轮廓。
+- **[向内偏移、向外偏移与链接偏移](./skills/design/inkscape/zh-CN/path-offsets/SKILL.md)** — 沿轮廓改变距离，无须围绕中心缩放几何图形。
+- **[沿路径分布的图案与间隔](./skills/design/inkscape/zh-CN/pattern-along-path/SKILL.md)** — 用重复、拉伸和偏移控制一条路径沿另一条路径的分布。
+- **[图案编辑器与平铺变换](./skills/design/inkscape/zh-CN/pattern-fill/SKILL.md)** — 独立于填充图形调整图案间隔、起始位置与尺寸。
+- **[PDF 页面、字体与滤镜栅格化](./skills/design/inkscape/zh-CN/pdf-export/SKILL.md)** — 在保留可搜索文字与固定字形之间选择，并控制滤镜分辨率。
+- **[PDF 页面、字体替换与导入模式](./skills/design/inkscape/zh-CN/pdf-import/SKILL.md)** — 为导入的 PDF 指定页面框、文字处理方式与可编辑程度。
+- **[徒手平滑与草图平均](./skills/design/inkscape/zh-CN/pencil-smoothing/SKILL.md)** — 通过拟合、重复落笔与压力控制徒手线条细节。
+- **[透视与四角变形](./skills/design/inkscape/zh-CN/perspective-envelope/SKILL.md)** — 把矩形边界映射到透视或拉伸的四边形。
+- **[PNG 尺寸、DPI 与透明度](./skills/design/inkscape/zh-CN/png-resolution/SKILL.md)** — 计算位图尺寸并在导出时保留透明通道。
+- **[神奇描边宽度控制点](./skills/design/inkscape/zh-CN/power-stroke/SKILL.md)** — 沿可编辑中心线塑造可变宽度轮廓。
+- **[径向渐变焦点与椭圆半径](./skills/design/inkscape/zh-CN/radial-gradient/SKILL.md)** — 让亮部偏离几何中心并控制颜色衰减。
+- **[矩形圆角与缩放](./skills/design/inkscape/zh-CN/rectangle-radii/SKILL.md)** — 独立控制矩形尺寸与横纵圆角半径。
+- **[绕原点旋转副本](./skills/design/inkscape/zh-CN/rotate-copies/SKILL.md)** — 创建可调节的放射重复并选择是否镜像扇区。
+- **[选取相同对象与属性搜索](./skills/design/inkscape/zh-CN/select-same/SKILL.md)** — 按样本外观扩展选择，或按指定对象属性查找。
+- **[缩放、错切与旋转中心](./skills/design/inkscape/zh-CN/selector-handles/SKILL.md)** — 切换控制柄组，独立于对象几何形状移动旋转中心。
+- **[CSS 选择器与样式优先级](./skills/design/inkscape/zh-CN/selectors-css/SKILL.md)** — 用可复用规则匹配元素并诊断行内样式覆盖。
+- **[图形生成工具的区域编辑](./skills/design/inkscape/zh-CN/shape-builder/SKILL.md)** — 在提交结果前预览区域合并或擦除。
+- **[简化阈值与实时拟合](./skills/design/inkscape/zh-CN/simplify-path/SKILL.md)** — 减少密集节点并控制轮廓偏差。
+- **[吸附来源与目标](./skills/design/inkscape/zh-CN/snap-targets/SKILL.md)** — 选择参与吸附的几何点，排除相互干扰的候选目标。
+- **[螺旋转数与发散度](./skills/design/inkscape/zh-CN/spiral-controls/SKILL.md)** — 控制相邻圈距并从内端截短螺旋。
+- **[螺线与 B 样条构造](./skills/design/inkscape/zh-CN/spiro-bspline/SKILL.md)** — 选择穿过控制点的曲线或由控制多边形拟合的曲线。
+- **[喷绘副本、克隆与合并路径](./skills/design/inkscape/zh-CN/spray-instances/SKILL.md)** — 控制散布实例与源对象及邻近对象的关系。
+- **[星形辐条与多边形圆角](./skills/design/inkscape/zh-CN/star-polygon/SKILL.md)** — 用参数调整径向深度、扭转角与角部曲率。
+- **[描边线端、交点与斜切限制](./skills/design/inkscape/zh-CN/stroke-joins/SKILL.md)** — 在描边宽度之外独立控制端点延伸与角部突出。
+- **[SVG 字体编辑器的字形与字距对](./skills/design/inkscape/zh-CN/svg-font-editor/SKILL.md)** — 将轮廓映射到 Unicode，调整字形步进宽度与字偶间距。
+- **[Inkscape SVG、纯 SVG 与优化的 SVG](./skills/design/inkscape/zh-CN/svg-formats/SKILL.md)** — 保留可编辑主文件，并控制交付 SVG 所含的元数据。
+- **[SVG 放置与新增页面](./skills/design/inkscape/zh-CN/svg-import/SKILL.md)** — 选择导入可编辑节点、新页面或封装的 SVG 图像。
+- **[符号库与实例](./skills/design/inkscape/zh-CN/symbol-libraries/SKILL.md)** — 查找库符号，将本地图形转为可复用的 SVG 定义。
+- **[描边锥化的端点控制](./skills/design/inkscape/zh-CN/taper-stroke/SKILL.md)** — 在主体宽度之外，分别控制开放路径两端的收尖形状。
+- **[沿路径排列与基线方向](./skills/design/inkscape/zh-CN/text-on-path/SKILL.md)** — 保持文字可编辑，同时调整起点、所在侧与朝向。
+- **[文本串打散与文字转路径](./skills/design/inkscape/zh-CN/text-outlines/SKILL.md)** — 在独立可编辑字符与不依赖字体的轮廓间选择。
+- **[平铺克隆的对称与偏移](./skills/design/inkscape/zh-CN/tiled-clones/SKILL.md)** — 按行列变换生成关联阵列。
+- **[中心线白描与路径清理](./skills/design/inkscape/zh-CN/trace-centerline/SKILL.md)** — 把线稿转为描边路径，比较开放端点与轮廓白描。
+- **[多次扫描与路径堆叠](./skills/design/inkscape/zh-CN/trace-multicolor/SKILL.md)** — 控制位图白描的颜色量化、重叠方式与背景移除。
+- **[像素画白描与对角连接](./skills/design/inkscape/zh-CN/trace-pixel-art/SKILL.md)** — 在生成平滑或直线边界前确定对角像素的连接方式。
+- **[单次扫描的阈值与边缘检测](./skills/design/inkscape/zh-CN/trace-single/SKILL.md)** — 从选中位图提取剪影或边缘带。
+- **[数值变换与矩阵](./skills/design/inkscape/zh-CN/transform-dialog/SKILL.md)** — 按指定距离移动、分别缩放各对象或编辑仿射变换系数。
+- **[调整笔刷的范围与保真度](./skills/design/inkscape/zh-CN/tweak-brush/SKILL.md)** — 在选中对象上局部变换或塑造轮廓。
+- **[字距、字母间距与基线偏移](./skills/design/inkscape/zh-CN/type-spacing/SKILL.md)** — 分别调整字偶、选区间距和单个字符的旋转。
+- **[撤销历史与连续编辑](./skills/design/inkscape/zh-CN/undo-history/SKILL.md)** — 浏览文档的编辑序列并查看重复操作。
+- **[可变字体与 OpenType 特征](./skills/design/inkscape/zh-CN/variable-fonts/SKILL.md)** — 调整连续字体轴，选择字体支持的替代字形。
+- **[书写方向与基线间距](./skills/design/inkscape/zh-CN/vertical-text/SKILL.md)** — 分别设置竖排列序、字形方向与基线间距。
+- **[XML 编辑器节点与引用](./skills/design/inkscape/zh-CN/xml-editor/SKILL.md)** — 查看 SVG 元素树，区分标签、ID 和被引用的定义。
+
 ### [Sketch](./skills/design/sketch/zh-CN/INDEX.md)
 
 - **[资源视图与组件分组](./skills/design/sketch/zh-CN/assets-view/SKILL.md)** — 在画布源组件与原组件视图间跳转，按类型筛选并整理可复用资源。

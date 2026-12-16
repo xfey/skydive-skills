@@ -669,6 +669,117 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 - **[Threaded frames, overset text and Story Editor](./skills/design/indesign/en/text-threading/SKILL.md)** — Trace text direction, insert frames into an existing thread and edit hidden overflow.
 - **[Text wrap contours, offsets and exceptions](./skills/design/indesign/en/text-wrap/SKILL.md)** — Choose rectangular or subject-based exclusion areas and exempt individual text frames.
 
+### [Inkscape](./skills/design/inkscape/en/INDEX.md)
+
+- **[Alignment anchors and equal gaps](./skills/design/inkscape/en/align-distribute/SKILL.md)** — Anchor a layout, distribute unequal widths and enforce minimum gaps.
+- **[Batch export targets and filename rules](./skills/design/inkscape/en/batch-export/SKILL.md)** — Export separate objects, layers or pages with multiple formats and resolutions.
+- **[Bend path and width mapping](./skills/design/inkscape/en/bend-path/SKILL.md)** — Warp an entire outline along a single editable spine.
+- **[Bézier tangents and pen constraints](./skills/design/inkscape/en/bezier-pen/SKILL.md)** — Alternate straight and curved segments and control the outgoing tangent.
+- **[Embedded and linked bitmap images](./skills/design/inkscape/en/bitmap-import/SKILL.md)** — Control image storage, initial physical size and pixel interpolation.
+- **[Blend modes, group opacity and blur](./skills/design/inkscape/en/blend-blur/SKILL.md)** — Control overlap compositing and the extent of soft edges.
+- **[Union, Difference, Intersection and Exclusion](./skills/design/inkscape/en/boolean-areas/SKILL.md)** — Resolve overlapping filled areas with control over operand order.
+- **[3D boxes and shared vanishing points](./skills/design/inkscape/en/box-perspective/SKILL.md)** — Control parallel axes, depth and perspective across multiple boxes.
+- **[Calligraphic nib and stroke dynamics](./skills/design/inkscape/en/calligraphy/SKILL.md)** — Tune a filled nib trace through angle, speed and input pressure.
+- **[Canvas inspection and split views](./skills/design/inkscape/en/canvas-views/SKILL.md)** — Compare geometry with rendered paint while retaining the same zoom and document.
+- **[Self-clipping groups](./skills/design/inkscape/en/clip-group/SKILL.md)** — Keep a visible boundary object inside a group that clips later additions.
+- **[Clipping and inverse clipping](./skills/design/inkscape/en/clip-inverse/SKILL.md)** — Hide geometry inside or outside an editable vector boundary.
+- **[Clone original geometry and properties](./skills/design/inkscape/en/clone-original/SKILL.md)** — Reuse selected source data while keeping a separate downstream effect stack.
+- **[Linked clones and unlinking](./skills/design/inkscape/en/clones/SKILL.md)** — Share source geometry while retaining independent instance transforms.
+- **[ICC display profiles and soft proofing](./skills/design/inkscape/en/color-proofing/SKILL.md)** — Simulate an output device and identify colors outside its gamut.
+- **[Command Palette and shortcut maps](./skills/design/inkscape/en/command-palette/SKILL.md)** — Find a command by name and distinguish menu shortcuts from canvas modifiers.
+- **[Combine, Break Apart and Split Path](./skills/design/inkscape/en/compound-paths/SKILL.md)** — Separate islands while deciding whether enclosed holes should stay attached.
+- **[Orthogonal connectors and obstacle routing](./skills/design/inkscape/en/connector-routing/SKILL.md)** — Attach endpoints to moving objects and control routing clearance.
+- **[Dash sequences, phase and scaling](./skills/design/inkscape/en/dash-patterns/SKILL.md)** — Control the repeating lengths and starting position of a dashed stroke.
+- **[Deep selection and overlapping objects](./skills/design/inkscape/en/deep-selection/SKILL.md)** — Target a child, cycle through a stack or select objects crossed by a gesture.
+- **[Division and Cut Path](./skills/design/inkscape/en/divide-cut/SKILL.md)** — Use an upper cutter to produce filled pieces or open contour segments.
+- **[Document resources and linked media](./skills/design/inkscape/en/document-resources/SKILL.md)** — Locate dependencies and remove unused definitions before packaging SVG files.
+- **[Document units and SVG scale](./skills/design/inkscape/en/document-scale/SKILL.md)** — Separate the physical page size, ruler units and coordinate range of the viewBox.
+- **[Document templates and defaults](./skills/design/inkscape/en/document-templates/SKILL.md)** — Reuse page formats, grids, guides and named layers in new documents.
+- **[Dropper sampling and alpha transfer](./skills/design/inkscape/en/dropper-sampling/SKILL.md)** — Sample one pixel, average a region or apply the selected paint outward.
+- **[Duplicate, paste in place and transfer style](./skills/design/inkscape/en/duplicate-paste/SKILL.md)** — Reuse coordinates, dimensions or paint without linking object geometry.
+- **[Live Path Effects stack and flattening](./skills/design/inkscape/en/effect-stack/SKILL.md)** — Manage input geometry, effect order and conversion to final paths.
+- **[Ellipses, arcs and chords](./skills/design/inkscape/en/ellipse-arcs/SKILL.md)** — Switch the closure of a partial ellipse without converting it to a path.
+- **[Curved envelope boundaries](./skills/design/inkscape/en/envelope-deformation/SKILL.md)** — Deform a shape with four independent boundary curves.
+- **[EPS levels and transparency limits](./skills/design/inkscape/en/eps-export/SKILL.md)** — Prepare single-page PostScript artwork and control bitmap fallback.
+- **[Eraser deletion, cutting and clipping](./skills/design/inkscape/en/eraser-modes/SKILL.md)** — Choose between removing whole items, subtracting geometry and hiding areas.
+- **[Page, drawing, selection and custom export](./skills/design/inkscape/en/export-area/SKILL.md)** — Set file bounds independently of which overlapping objects are rendered.
+- **[Extension Gallery and repeat settings](./skills/design/inkscape/en/extension-gallery/SKILL.md)** — Find an installed extension and reuse or revise its last parameters.
+- **[Fill, stroke and alpha channels](./skills/design/inkscape/en/fill-opacity/SKILL.md)** — Separate paint transparency from whole-object opacity and unset paint.
+- **[Even-odd and nonzero fill rules](./skills/design/inkscape/en/fill-rule/SKILL.md)** — Control holes in nested or self-intersecting subpaths without cutting them.
+- **[Corners, fillets and chamfers](./skills/design/inkscape/en/fillet-chamfer/SKILL.md)** — Round or bevel selected vertices with reversible local radii.
+- **[Filter Editor inputs and regions](./skills/design/inkscape/en/filter-editor/SKILL.md)** — Route primitive outputs and leave room for displaced or blurred pixels.
+- **[Text frames and subtraction shapes](./skills/design/inkscape/en/flowed-text/SKILL.md)** — Reflow paragraphs within editable boundaries or preserve their current line breaks.
+- **[Fracture and Flatten visible regions](./skills/design/inkscape/en/fracture-flatten/SKILL.md)** — Partition every crossing or remove only geometry hidden by objects above.
+- **[Grid and circular arrangements](./skills/design/inkscape/en/grid-polar/SKILL.md)** — Arrange independent objects by cell alignment or angular position on an ellipse.
+- **[Grid geometry and precision guides](./skills/design/inkscape/en/grids-guides/SKILL.md)** — Build a repeating coordinate system or position individual angled construction lines.
+- **[Group editing and extraction](./skills/design/inkscape/en/group-editing/SKILL.md)** — Edit several siblings in isolation or extract a member without dissolving the group.
+- **[Insert nodes and control deletion fitting](./skills/design/inkscape/en/insert-delete/SKILL.md)** — Subdivide segments or remove detail while choosing how neighbors reconnect.
+- **[Join endpoints, bridge gaps and break nodes](./skills/design/inkscape/en/join-break/SKILL.md)** — Distinguish merging two nodes from adding a segment between them.
+- **[Layer hierarchy and stacking order](./skills/design/inkscape/en/layers-stack/SKILL.md)** — Move items between parents while controlling visibility, locking and local stacking.
+- **[Linear gradients and shared stops](./skills/design/inkscape/en/linear-gradient/SKILL.md)** — Set gradient direction, stop offsets and repeat behavior for a fill or stroke.
+- **[Boolean operation with linked operands](./skills/design/inkscape/en/live-boolean/SKILL.md)** — Maintain a live union, intersection or subtraction between editable paths.
+- **[Live Offset joins and miter limits](./skills/design/inkscape/en/live-offset/SKILL.md)** — Set a measured outline distance and resolve acute corners.
+- **[Live Slice lines and separated parts](./skills/design/inkscape/en/live-slice/SKILL.md)** — Change the position of a straight division while retaining the source outline.
+- **[Tiling gaps and interpolated transforms](./skills/design/inkscape/en/live-tiling/SKILL.md)** — Build a live rectangular repeat with varying offsets, rotation and scale.
+- **[Luminance masks and inverse masks](./skills/design/inkscape/en/luminance-mask/SKILL.md)** — Use brightness and transparency to control partial visibility.
+- **[Marker placement and scaling](./skills/design/inkscape/en/markers/SKILL.md)** — Attach reusable shapes to path starts, intermediate nodes and ends.
+- **[Measure intersections and dimensions](./skills/design/inkscape/en/measure-tool/SKILL.md)** — Read distances between crossings and keep measurements as editable drawing elements.
+- **[Mesh patches and corner color](./skills/design/inkscape/en/mesh-gradient/SKILL.md)** — Shape local color transitions with a lattice of curved patches.
+- **[Mirror symmetry and fused seams](./skills/design/inkscape/en/mirror-symmetry/SKILL.md)** — Edit one side while keeping the reflected geometry live.
+- **[Handle locks and segment curvature](./skills/design/inkscape/en/node-handles/SKILL.md)** — Lock handle length, constrain direction or rotate a pair together.
+- **[Node transforms and alignment](./skills/design/inkscape/en/node-transform/SKILL.md)** — Scale or align a subset of nodes while keeping the rest of a path anchored.
+- **[Cusp, smooth, symmetric and auto-smooth nodes](./skills/design/inkscape/en/node-types/SKILL.md)** — Set tangent continuity and control how adjacent segments react to edits.
+- **[Nudge steps and screen pixels](./skills/design/inkscape/en/nudge-steps/SKILL.md)** — Switch between fixed drawing increments and zoom-dependent positioning.
+- **[Object IDs, labels and descriptions](./skills/design/inkscape/en/object-properties/SKILL.md)** — Name an object for SVG references, layer navigation and descriptive metadata.
+- **[Page margins and bleed](./skills/design/inkscape/en/page-bleed/SKILL.md)** — Set interior alignment limits and extra artwork beyond the trim edge independently.
+- **[Multiple pages and content movement](./skills/design/inkscape/en/page-tool/SKILL.md)** — Size, name and move independent page rectangles on a shared SVG canvas.
+- **[Visible-region filling and gap closure](./skills/design/inkscape/en/paint-bucket/SKILL.md)** — Trace a bounded screen region into a separate filled path.
+- **[Paint order for fill, stroke and markers](./skills/design/inkscape/en/paint-order/SKILL.md)** — Change which components cover one another inside one object.
+- **[Palettes and document swatches](./skills/design/inkscape/en/palette-swatches/SKILL.md)** — Apply fixed palette colors or link objects to one editable swatch.
+- **[Object to Path and Stroke to Path](./skills/design/inkscape/en/path-conversion/SKILL.md)** — Choose editable centerline nodes or an outline that includes stroke thickness.
+- **[Inset, Outset and linked offsets](./skills/design/inkscape/en/path-offsets/SKILL.md)** — Change contour distance without scaling the original geometry about a center.
+- **[Pattern Along Path copy spacing](./skills/design/inkscape/en/pattern-along-path/SKILL.md)** — Map one path onto another with repeat, stretch and offset controls.
+- **[Pattern fill editor and tile transforms](./skills/design/inkscape/en/pattern-fill/SKILL.md)** — Control tile spacing, phase and size independently of the painted shape.
+- **[PDF pages, fonts and rasterized effects](./skills/design/inkscape/en/pdf-export/SKILL.md)** — Preserve searchable text or freeze glyph shapes while controlling filter resolution.
+- **[PDF pages, font substitution and import modes](./skills/design/inkscape/en/pdf-import/SKILL.md)** — Choose the page box, text strategy and level of editability for imported PDFs.
+- **[Freehand smoothing and sketch averaging](./skills/design/inkscape/en/pencil-smoothing/SKILL.md)** — Control freehand detail through fitting, repeated strokes and pressure.
+- **[Perspective and four-corner deformation](./skills/design/inkscape/en/perspective-envelope/SKILL.md)** — Map a rectangular boundary into a projective or stretched quadrilateral.
+- **[PNG dimensions, DPI and transparency](./skills/design/inkscape/en/png-resolution/SKILL.md)** — Calculate raster dimensions and preserve an alpha channel at export.
+- **[Power stroke width points](./skills/design/inkscape/en/power-stroke/SKILL.md)** — Shape a variable-width outline on an editable centerline.
+- **[Radial gradient focus and elliptical radii](./skills/design/inkscape/en/radial-gradient/SKILL.md)** — Move the highlight away from the geometric center and control falloff.
+- **[Rectangle radii and scaling](./skills/design/inkscape/en/rectangle-radii/SKILL.md)** — Control horizontal and vertical corner radii independently of the rectangle size.
+- **[Rotate copies around an origin](./skills/design/inkscape/en/rotate-copies/SKILL.md)** — Create an adjustable radial repeat with optional mirrored sectors.
+- **[Select Same and attribute searches](./skills/design/inkscape/en/select-same/SKILL.md)** — Expand a sample selection by paint or search across named object attributes.
+- **[Scale, skew and rotation centers](./skills/design/inkscape/en/selector-handles/SKILL.md)** — Switch handle sets and move the pivot independently of object geometry.
+- **[CSS selectors and style precedence](./skills/design/inkscape/en/selectors-css/SKILL.md)** — Match elements with reusable rules and diagnose inline overrides.
+- **[Shape Builder region editing](./skills/design/inkscape/en/shape-builder/SKILL.md)** — Preview merged or erased regions before committing the result.
+- **[Simplification threshold and live fitting](./skills/design/inkscape/en/simplify-path/SKILL.md)** — Reduce dense nodes while retaining control over contour error.
+- **[Snap sources and targets](./skills/design/inkscape/en/snap-targets/SKILL.md)** — Choose which geometric points can meet and isolate competing snap candidates.
+- **[Spiral turns and divergence](./skills/design/inkscape/en/spiral-controls/SKILL.md)** — Change spacing between coils and trim the spiral from its inner end.
+- **[Spiro and B-spline construction](./skills/design/inkscape/en/spiro-bspline/SKILL.md)** — Choose between a curve through control points and a smoothed control polygon.
+- **[Spray copies, clones and merged paths](./skills/design/inkscape/en/spray-instances/SKILL.md)** — Control how scattered instances relate to their source and neighbors.
+- **[Star spokes and polygon rounding](./skills/design/inkscape/en/star-polygon/SKILL.md)** — Adjust radial depth, angular twist and corner curvature parametrically.
+- **[Stroke caps, joins and miter limits](./skills/design/inkscape/en/stroke-joins/SKILL.md)** — Control endpoint extension and corner projection independently of stroke width.
+- **[SVG Font Editor glyphs and kerning pairs](./skills/design/inkscape/en/svg-font-editor/SKILL.md)** — Map outlines to Unicode and adjust advance widths and pair spacing.
+- **[Inkscape, Plain and Optimized SVG](./skills/design/inkscape/en/svg-formats/SKILL.md)** — Preserve an editable master and select how much SVG metadata to retain for delivery.
+- **[SVG placement and new pages](./skills/design/inkscape/en/svg-import/SKILL.md)** — Import editable nodes, a separate page or an encapsulated SVG image.
+- **[Symbol libraries and instances](./skills/design/inkscape/en/symbol-libraries/SKILL.md)** — Find library symbols and turn local artwork into reusable SVG definitions.
+- **[Taper stroke endpoints](./skills/design/inkscape/en/taper-stroke/SKILL.md)** — Shape the two ends of an open path independently of its main width.
+- **[Text on a path and baseline direction](./skills/design/inkscape/en/text-on-path/SKILL.md)** — Control text start position, side and orientation while retaining editable text.
+- **[Text to glyphs and path outlines](./skills/design/inkscape/en/text-outlines/SKILL.md)** — Choose between separate editable characters and font-independent outlines.
+- **[Tiled clone symmetry and shifts](./skills/design/inkscape/en/tiled-clones/SKILL.md)** — Generate linked arrays with per-row and per-column transformations.
+- **[Centerline tracing and path cleanup](./skills/design/inkscape/en/trace-centerline/SKILL.md)** — Convert line art into stroked paths and compare open ends with outline traces.
+- **[Multicolor scans and stacked paths](./skills/design/inkscape/en/trace-multicolor/SKILL.md)** — Control quantized colors, overlap and background removal in bitmap tracing.
+- **[Pixel art tracing and diagonal connections](./skills/design/inkscape/en/trace-pixel-art/SKILL.md)** — Resolve ambiguous diagonal pixels before generating smooth or straight boundaries.
+- **[Single scan threshold and edge detection](./skills/design/inkscape/en/trace-single/SKILL.md)** — Extract a silhouette or edge bands from a selected bitmap.
+- **[Numeric transforms and matrices](./skills/design/inkscape/en/transform-dialog/SKILL.md)** — Apply a measured displacement, scale each item or edit affine transform coefficients.
+- **[Tweak brush influence and fidelity](./skills/design/inkscape/en/tweak-brush/SKILL.md)** — Apply local transformations or sculpt contours across selected objects.
+- **[Kerning, tracking and baseline shifts](./skills/design/inkscape/en/type-spacing/SKILL.md)** — Separate pair adjustments, range spacing and per-character rotation.
+- **[Undo history and grouped edits](./skills/design/inkscape/en/undo-history/SKILL.md)** — Navigate a document’s edit sequence and inspect repeated operations.
+- **[Variable fonts and OpenType features](./skills/design/inkscape/en/variable-fonts/SKILL.md)** — Set continuous font axes and choose alternate glyph forms supported by the font.
+- **[Writing direction and line spacing](./skills/design/inkscape/en/vertical-text/SKILL.md)** — Set vertical columns, glyph orientation and baseline spacing independently.
+- **[XML Editor nodes and references](./skills/design/inkscape/en/xml-editor/SKILL.md)** — Inspect the SVG element tree and distinguish labels, IDs and referenced definitions.
+
 ### [Sketch](./skills/design/sketch/en/INDEX.md)
 
 - **[Assets view and component groups](./skills/design/sketch/en/assets-view/SKILL.md)** — Jump between canvas sources and the former Components View, filter by type and group reusable assets.

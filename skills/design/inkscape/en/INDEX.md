@@ -1,0 +1,351 @@
+# Inkscape Skills Index (English)
+
+Draw and edit SVG paths, style artwork, lay out pages and export vector or raster files in Inkscape 1.4+.
+
+## Workspace
+
+- **[Command Palette and shortcut maps](./command-palette/SKILL.md)**
+  - Find a command by name and distinguish menu shortcuts from canvas modifiers.
+  - `Command Palette` · `?` · `Keyboard` · `Modifiers`
+- **[Undo history and grouped edits](./undo-history/SKILL.md)**
+  - Navigate a document’s edit sequence and inspect repeated operations.
+  - `Undo History` · `Undo` · `Redo` · `Grouped actions`
+- **[Extension Gallery and repeat settings](./extension-gallery/SKILL.md)**
+  - Find an installed extension and reuse or revise its last parameters.
+  - `Extension Gallery` · `Live preview` · `Previous Extension` · `Settings`
+- **[Canvas inspection and split views](./canvas-views/SKILL.md)**
+  - Compare geometry with rendered paint while retaining the same zoom and document.
+  - `Zoom` · `Outline Overlay` · `Split Mode` · `X-Ray`
+- **[Document units and SVG scale](./document-scale/SKILL.md)**
+  - Separate the physical page size, ruler units and coordinate range of the viewBox.
+  - `Document Properties` · `Display units` · `viewBox` · `Page scale`
+- **[Document templates and defaults](./document-templates/SKILL.md)**
+  - Reuse page formats, grids, guides and named layers in new documents.
+  - `Save Template` · `Default template` · `New from Template` · `Page setup`
+- **[Multiple pages and content movement](./page-tool/SKILL.md)**
+  - Size, name and move independent page rectangles on a shared SVG canvas.
+  - `Pages Tool` · `Multiple pages` · `Page label` · `Move Objects with Page`
+- **[Page margins and bleed](./page-bleed/SKILL.md)**
+  - Set interior alignment limits and extra artwork beyond the trim edge independently.
+  - `Pages Tool` · `Page Margins` · `Page Bleed` · `Trim`
+- **[Grid geometry and precision guides](./grids-guides/SKILL.md)**
+  - Build a repeating coordinate system or position individual angled construction lines.
+  - `Guides` · `Rectangular Grid` · `Axonometric Grid` · `Modular Grid`
+- **[Snap sources and targets](./snap-targets/SKILL.md)**
+  - Choose which geometric points can meet and isolate competing snap candidates.
+  - `Snapping` · `Bounding Box` · `Cusp nodes` · `Smooth nodes` · `Alignment`
+- **[Measure intersections and dimensions](./measure-tool/SKILL.md)**
+  - Read distances between crossings and keep measurements as editable drawing elements.
+  - `Measure Tool` · `Scale` · `Intersections` · `Dimensions`
+
+## Objects
+
+- **[Deep selection and overlapping objects](./deep-selection/SKILL.md)**
+  - Target a child, cycle through a stack or select objects crossed by a gesture.
+  - `Selector Tool` · `Ctrl+Click` · `Alt+Click` · `Touch selection`
+- **[Select Same and attribute searches](./select-same/SKILL.md)**
+  - Expand a sample selection by paint or search across named object attributes.
+  - `Select Same` · `Fill Color` · `Stroke Style` · `Find/Replace`
+- **[Scale, skew and rotation centers](./selector-handles/SKILL.md)**
+  - Switch handle sets and move the pivot independently of object geometry.
+  - `Selector Tool` · `Scale` · `Skew` · `Rotation center`
+- **[Nudge steps and screen pixels](./nudge-steps/SKILL.md)**
+  - Switch between fixed drawing increments and zoom-dependent positioning.
+  - `Selector Tool` · `Steps` · `Nudge` · `Screen pixels`
+- **[Numeric transforms and matrices](./transform-dialog/SKILL.md)**
+  - Apply a measured displacement, scale each item or edit affine transform coefficients.
+  - `Transform` · `Relative move` · `Scale` · `Matrix`
+- **[Layer hierarchy and stacking order](./layers-stack/SKILL.md)**
+  - Move items between parents while controlling visibility, locking and local stacking.
+  - `Layers and Objects` · `Stacking order` · `Visibility` · `Lock`
+- **[Object IDs, labels and descriptions](./object-properties/SKILL.md)**
+  - Name an object for SVG references, layer navigation and descriptive metadata.
+  - `Object Properties` · `ID` · `Label` · `Title` · `Description`
+- **[Group editing and extraction](./group-editing/SKILL.md)**
+  - Edit several siblings in isolation or extract a member without dissolving the group.
+  - `Group` · `Ungroup` · `Enter Group` · `Pop Selected Objects out of Group`
+- **[Alignment anchors and equal gaps](./align-distribute/SKILL.md)**
+  - Anchor a layout, distribute unequal widths and enforce minimum gaps.
+  - `Align and Distribute` · `Relative to` · `Equal gaps` · `Remove overlaps`
+- **[Grid and circular arrangements](./grid-polar/SKILL.md)**
+  - Arrange independent objects by cell alignment or angular position on an ellipse.
+  - `Align and Distribute` · `Arrange` · `Grid` · `Circular` · `Polar`
+- **[Duplicate, paste in place and transfer style](./duplicate-paste/SKILL.md)**
+  - Reuse coordinates, dimensions or paint without linking object geometry.
+  - `Duplicate` · `Paste in Place` · `Paste Style` · `Paste Size`
+
+## Drawing
+
+- **[Rectangle radii and scaling](./rectangle-radii/SKILL.md)**
+  - Control horizontal and vertical corner radii independently of the rectangle size.
+  - `Rectangle Tool` · `Rx` · `Ry` · `Rounded corners`
+- **[Ellipses, arcs and chords](./ellipse-arcs/SKILL.md)**
+  - Switch the closure of a partial ellipse without converting it to a path.
+  - `Ellipse/Arc Tool` · `Arc` · `Chord` · `Sector`
+- **[Star spokes and polygon rounding](./star-polygon/SKILL.md)**
+  - Adjust radial depth, angular twist and corner curvature parametrically.
+  - `Star/Polygon Tool` · `Spoke Ratio` · `Rounded` · `Randomized`
+- **[Spiral turns and divergence](./spiral-controls/SKILL.md)**
+  - Change spacing between coils and trim the spiral from its inner end.
+  - `Spiral Tool` · `Turns` · `Divergence` · `Inner Radius`
+- **[3D boxes and shared vanishing points](./box-perspective/SKILL.md)**
+  - Control parallel axes, depth and perspective across multiple boxes.
+  - `3D Box Tool` · `Perspective` · `Vanishing point` · `Depth`
+- **[Bézier tangents and pen constraints](./bezier-pen/SKILL.md)**
+  - Alternate straight and curved segments and control the outgoing tangent.
+  - `Pen Tool` · `Bézier` · `Tangents` · `Orthogonal lines`
+- **[Spiro and B-spline construction](./spiro-bspline/SKILL.md)**
+  - Choose between a curve through control points and a smoothed control polygon.
+  - `Pen Tool` · `Spiro` · `BSpline` · `Control polygon`
+- **[Freehand smoothing and sketch averaging](./pencil-smoothing/SKILL.md)**
+  - Control freehand detail through fitting, repeated strokes and pressure.
+  - `Pencil Tool` · `Smoothing` · `Sketch mode` · `Pressure`
+- **[Calligraphic nib and stroke dynamics](./calligraphy/SKILL.md)**
+  - Tune a filled nib trace through angle, speed and input pressure.
+  - `Calligraphy Tool` · `Fixation` · `Thinning` · `Mass`
+- **[Visible-region filling and gap closure](./paint-bucket/SKILL.md)**
+  - Trace a bounded screen region into a separate filled path.
+  - `Paint Bucket Tool` · `Threshold` · `Close gaps` · `Grow/shrink`
+- **[Tweak brush influence and fidelity](./tweak-brush/SKILL.md)**
+  - Apply local transformations or sculpt contours across selected objects.
+  - `Tweak Tool` · `Width` · `Force` · `Fidelity`
+- **[Spray copies, clones and merged paths](./spray-instances/SKILL.md)**
+  - Control how scattered instances relate to their source and neighbors.
+  - `Spray Tool` · `Copies` · `Clones` · `Scatter`
+- **[Eraser deletion, cutting and clipping](./eraser-modes/SKILL.md)**
+  - Choose between removing whole items, subtracting geometry and hiding areas.
+  - `Eraser Tool` · `Delete` · `Cut` · `Clip`
+
+## Paths
+
+- **[Object to Path and Stroke to Path](./path-conversion/SKILL.md)**
+  - Choose editable centerline nodes or an outline that includes stroke thickness.
+  - `Object to Path` · `Stroke to Path` · `Node Tool` · `Outline`
+- **[Cusp, smooth, symmetric and auto-smooth nodes](./node-types/SKILL.md)**
+  - Set tangent continuity and control how adjacent segments react to edits.
+  - `Node Tool` · `Cusp` · `Smooth` · `Symmetric` · `Auto-smooth`
+- **[Handle locks and segment curvature](./node-handles/SKILL.md)**
+  - Lock handle length, constrain direction or rotate a pair together.
+  - `Node Tool` · `Handle length` · `Angle constraint` · `Bézier`
+- **[Insert nodes and control deletion fitting](./insert-delete/SKILL.md)**
+  - Subdivide segments or remove detail while choosing how neighbors reconnect.
+  - `Node Tool` · `Insert nodes` · `Delete nodes` · `Curve fitting`
+- **[Join endpoints, bridge gaps and break nodes](./join-break/SKILL.md)**
+  - Distinguish merging two nodes from adding a segment between them.
+  - `Node Tool` · `Join nodes` · `Break nodes` · `New segment`
+- **[Node transforms and alignment](./node-transform/SKILL.md)**
+  - Scale or align a subset of nodes while keeping the rest of a path anchored.
+  - `Node Tool` · `Transform handles` · `Align Nodes` · `Distribute Nodes`
+- **[Simplification threshold and live fitting](./simplify-path/SKILL.md)**
+  - Reduce dense nodes while retaining control over contour error.
+  - `Simplify` · `Simplification threshold` · `Node reduction` · `LPE`
+- **[Combine, Break Apart and Split Path](./compound-paths/SKILL.md)**
+  - Separate islands while deciding whether enclosed holes should stay attached.
+  - `Combine` · `Break Apart` · `Split Path` · `Subpaths`
+- **[Union, Difference, Intersection and Exclusion](./boolean-areas/SKILL.md)**
+  - Resolve overlapping filled areas with control over operand order.
+  - `Union` · `Difference` · `Intersection` · `Exclusion`
+- **[Division and Cut Path](./divide-cut/SKILL.md)**
+  - Use an upper cutter to produce filled pieces or open contour segments.
+  - `Division` · `Cut Path` · `Intersections` · `Open paths`
+- **[Fracture and Flatten visible regions](./fracture-flatten/SKILL.md)**
+  - Partition every crossing or remove only geometry hidden by objects above.
+  - `Fracture` · `Flatten` · `Visible regions` · `Boolean operations`
+- **[Shape Builder region editing](./shape-builder/SKILL.md)**
+  - Preview merged or erased regions before committing the result.
+  - `Shape Builder Tool` · `X` · `Add to the Shape` · `Remove from Shape`
+- **[Inset, Outset and linked offsets](./path-offsets/SKILL.md)**
+  - Change contour distance without scaling the original geometry about a center.
+  - `Inset` · `Outset` · `Dynamic Offset` · `Linked Offset`
+
+## Live Effects
+
+- **[Live Path Effects stack and flattening](./effect-stack/SKILL.md)**
+  - Manage input geometry, effect order and conversion to final paths.
+  - `Path Effects` · `LPE` · `Effect order` · `Flatten`
+- **[Mirror symmetry and fused seams](./mirror-symmetry/SKILL.md)**
+  - Edit one side while keeping the reflected geometry live.
+  - `Mirror symmetry` · `Mirror line` · `Fuse paths` · `Split elements`
+- **[Corners, fillets and chamfers](./fillet-chamfer/SKILL.md)**
+  - Round or bevel selected vertices with reversible local radii.
+  - `Corners` · `Fillet` · `Chamfer` · `Radius`
+- **[Live Offset joins and miter limits](./live-offset/SKILL.md)**
+  - Set a measured outline distance and resolve acute corners.
+  - `Offset` · `LPE` · `Join` · `Miter limit`
+- **[Taper stroke endpoints](./taper-stroke/SKILL.md)**
+  - Shape the two ends of an open path independently of its main width.
+  - `Taper stroke` · `Start offset` · `End offset` · `Smoothing`
+- **[Power stroke width points](./power-stroke/SKILL.md)**
+  - Shape a variable-width outline on an editable centerline.
+  - `Power stroke` · `Variable width` · `Offset points` · `Interpolation`
+- **[Pattern Along Path copy spacing](./pattern-along-path/SKILL.md)**
+  - Map one path onto another with repeat, stretch and offset controls.
+  - `Pattern Along Path` · `Spacing` · `Normal offset` · `Tangential offset`
+- **[Bend path and width mapping](./bend-path/SKILL.md)**
+  - Warp an entire outline along a single editable spine.
+  - `Bend` · `Bend path` · `Width` · `Linked path`
+- **[Perspective and four-corner deformation](./perspective-envelope/SKILL.md)**
+  - Map a rectangular boundary into a projective or stretched quadrilateral.
+  - `Perspective/Envelope` · `LPE` · `Corner handles` · `Projection`
+- **[Curved envelope boundaries](./envelope-deformation/SKILL.md)**
+  - Deform a shape with four independent boundary curves.
+  - `Envelope Deformation` · `Bend path` · `LPE` · `Boundary curves`
+- **[Clone original geometry and properties](./clone-original/SKILL.md)**
+  - Reuse selected source data while keeping a separate downstream effect stack.
+  - `Clone original` · `Linked Item` · `CSS Properties` · `Attributes`
+- **[Boolean operation with linked operands](./live-boolean/SKILL.md)**
+  - Maintain a live union, intersection or subtraction between editable paths.
+  - `Boolean operation` · `BoolOps` · `Operand path` · `Swap operands`
+- **[Live Slice lines and separated parts](./live-slice/SKILL.md)**
+  - Change the position of a straight division while retaining the source outline.
+  - `Slice` · `LPE` · `Slice line` · `Allow Transforms`
+- **[Rotate copies around an origin](./rotate-copies/SKILL.md)**
+  - Create an adjustable radial repeat with optional mirrored sectors.
+  - `Rotate copies` · `Origin` · `Distribute evenly` · `Kaleidoscope`
+- **[Tiling gaps and interpolated transforms](./live-tiling/SKILL.md)**
+  - Build a live rectangular repeat with varying offsets, rotation and scale.
+  - `Tiling` · `LPE` · `Gap X` · `Gap Y` · `Offset`
+
+## Paint
+
+- **[Fill, stroke and alpha channels](./fill-opacity/SKILL.md)**
+  - Separate paint transparency from whole-object opacity and unset paint.
+  - `Fill and Stroke` · `RGBA` · `Alpha` · `Opacity`
+- **[Even-odd and nonzero fill rules](./fill-rule/SKILL.md)**
+  - Control holes in nested or self-intersecting subpaths without cutting them.
+  - `Fill rule` · `Even-odd` · `Nonzero` · `Reverse`
+- **[Palettes and document swatches](./palette-swatches/SKILL.md)**
+  - Apply fixed palette colors or link objects to one editable swatch.
+  - `Palette` · `Swatches` · `Document swatches` · `Pin swatch`
+- **[Dropper sampling and alpha transfer](./dropper-sampling/SKILL.md)**
+  - Sample one pixel, average a region or apply the selected paint outward.
+  - `Dropper Tool` · `Pick` · `Assign` · `Alpha`
+- **[Stroke caps, joins and miter limits](./stroke-joins/SKILL.md)**
+  - Control endpoint extension and corner projection independently of stroke width.
+  - `Stroke style` · `Cap` · `Join` · `Miter limit`
+- **[Dash sequences, phase and scaling](./dash-patterns/SKILL.md)**
+  - Control the repeating lengths and starting position of a dashed stroke.
+  - `Dashes` · `Dash offset` · `Custom` · `Round cap`
+- **[Marker placement and scaling](./markers/SKILL.md)**
+  - Attach reusable shapes to path starts, intermediate nodes and ends.
+  - `Markers` · `Arrowheads` · `Objects to Marker` · `Orientation`
+- **[Paint order for fill, stroke and markers](./paint-order/SKILL.md)**
+  - Change which components cover one another inside one object.
+  - `Paint order` · `Fill` · `Stroke` · `Markers`
+- **[Linear gradients and shared stops](./linear-gradient/SKILL.md)**
+  - Set gradient direction, stop offsets and repeat behavior for a fill or stroke.
+  - `Gradient Tool` · `Linear gradient` · `Stops` · `Repeat`
+- **[Radial gradient focus and elliptical radii](./radial-gradient/SKILL.md)**
+  - Move the highlight away from the geometric center and control falloff.
+  - `Gradient Tool` · `Radial gradient` · `Focus` · `Radius`
+- **[Mesh patches and corner color](./mesh-gradient/SKILL.md)**
+  - Shape local color transitions with a lattice of curved patches.
+  - `Mesh Tool` · `Mesh gradient` · `Coons` · `Bicubic`
+- **[Pattern fill editor and tile transforms](./pattern-fill/SKILL.md)**
+  - Control tile spacing, phase and size independently of the painted shape.
+  - `Pattern editor` · `Objects to Pattern` · `Gap` · `Tile offset`
+- **[Blend modes, group opacity and blur](./blend-blur/SKILL.md)**
+  - Control overlap compositing and the extent of soft edges.
+  - `Blend mode` · `Multiply` · `Screen` · `Blur` · `Opacity`
+- **[Filter Editor inputs and regions](./filter-editor/SKILL.md)**
+  - Route primitive outputs and leave room for displaced or blurred pixels.
+  - `Filter Editor` · `Source Alpha` · `Gaussian Blur` · `Merge`
+- **[ICC display profiles and soft proofing](./color-proofing/SKILL.md)**
+  - Simulate an output device and identify colors outside its gamut.
+  - `Color Management` · `ICC` · `Soft proofing` · `Gamut warning`
+
+## Layout
+
+- **[Clipping and inverse clipping](./clip-inverse/SKILL.md)**
+  - Hide geometry inside or outside an editable vector boundary.
+  - `Set Clip` · `Set Inverse Clip` · `Power clip` · `Release Clip`
+- **[Self-clipping groups](./clip-group/SKILL.md)**
+  - Keep a visible boundary object inside a group that clips later additions.
+  - `Set Clip Group` · `Layers and Objects` · `Clip path` · `Group`
+- **[Luminance masks and inverse masks](./luminance-mask/SKILL.md)**
+  - Use brightness and transparency to control partial visibility.
+  - `Set Mask` · `Set Inverse Mask` · `Power mask` · `Luminance`
+- **[Linked clones and unlinking](./clones/SKILL.md)**
+  - Share source geometry while retaining independent instance transforms.
+  - `Create Clone` · `Select Original` · `Unlink Clone` · `Inheritance`
+- **[Tiled clone symmetry and shifts](./tiled-clones/SKILL.md)**
+  - Generate linked arrays with per-row and per-column transformations.
+  - `Create Tiled Clones` · `Symmetry` · `Shift` · `Trace`
+- **[Symbol libraries and instances](./symbol-libraries/SKILL.md)**
+  - Find library symbols and turn local artwork into reusable SVG definitions.
+  - `Symbols` · `Symbol set` · `Current document` · `Instances`
+- **[Orthogonal connectors and obstacle routing](./connector-routing/SKILL.md)**
+  - Attach endpoints to moving objects and control routing clearance.
+  - `Connector Tool` · `Orthogonal` · `Curvature` · `Spacing`
+- **[Text frames and subtraction shapes](./flowed-text/SKILL.md)**
+  - Reflow paragraphs within editable boundaries or preserve their current line breaks.
+  - `Flowed text` · `Flow into Frame` · `Set Subtraction Frames` · `Unflow`
+- **[Text on a path and baseline direction](./text-on-path/SKILL.md)**
+  - Control text start position, side and orientation while retaining editable text.
+  - `Put on Path` · `Reverse` · `startOffset` · `Remove from Path`
+- **[Kerning, tracking and baseline shifts](./type-spacing/SKILL.md)**
+  - Separate pair adjustments, range spacing and per-character rotation.
+  - `Kerning` · `Letter spacing` · `Subscript` · `Superscript` · `Character rotation`
+- **[Variable fonts and OpenType features](./variable-fonts/SKILL.md)**
+  - Set continuous font axes and choose alternate glyph forms supported by the font.
+  - `Text and Font` · `Variable fonts` · `OpenType` · `Unicode Characters`
+- **[Writing direction and line spacing](./vertical-text/SKILL.md)**
+  - Set vertical columns, glyph orientation and baseline spacing independently.
+  - `Text Tool` · `Vertical text` · `Glyph orientation` · `Baseline spacing`
+- **[Text to glyphs and path outlines](./text-outlines/SKILL.md)**
+  - Choose between separate editable characters and font-independent outlines.
+  - `Text to Glyphs` · `Text to Path` · `Object to Path` · `Counters`
+- **[SVG Font Editor glyphs and kerning pairs](./svg-font-editor/SKILL.md)**
+  - Map outlines to Unicode and adjust advance widths and pair spacing.
+  - `SVG Font Editor` · `Glyphs` · `Kerning` · `Unicode`
+
+## Files
+
+- **[Embedded and linked bitmap images](./bitmap-import/SKILL.md)**
+  - Control image storage, initial physical size and pixel interpolation.
+  - `Import` · `Embed` · `Link` · `Image DPI`
+- **[SVG placement and new pages](./svg-import/SKILL.md)**
+  - Import editable nodes, a separate page or an encapsulated SVG image.
+  - `SVG import` · `Editable objects` · `Pages` · `Image element`
+- **[PDF pages, font substitution and import modes](./pdf-import/SKILL.md)**
+  - Choose the page box, text strategy and level of editability for imported PDFs.
+  - `PDF Import Settings` · `Internal import` · `Cairo` · `Font substitution`
+- **[Single scan threshold and edge detection](./trace-single/SKILL.md)**
+  - Extract a silhouette or edge bands from a selected bitmap.
+  - `Trace Bitmap` · `Single scan` · `Brightness cutoff` · `Edge detection` · `Color quantization`
+- **[Centerline tracing and path cleanup](./trace-centerline/SKILL.md)**
+  - Convert line art into stroked paths and compare open ends with outline traces.
+  - `Trace Bitmap` · `Centerline tracing` · `Autotrace` · `Error threshold`
+- **[Multicolor scans and stacked paths](./trace-multicolor/SKILL.md)**
+  - Control quantized colors, overlap and background removal in bitmap tracing.
+  - `Trace Bitmap` · `Multicolor` · `Colors` · `Stack` · `Remove background`
+- **[Pixel art tracing and diagonal connections](./trace-pixel-art/SKILL.md)**
+  - Resolve ambiguous diagonal pixels before generating smooth or straight boundaries.
+  - `Trace Bitmap` · `Pixel art` · `Voronoi` · `B-splines`
+- **[XML Editor nodes and references](./xml-editor/SKILL.md)**
+  - Inspect the SVG element tree and distinguish labels, IDs and referenced definitions.
+  - `XML Editor` · `Attributes` · `ID` · `defs`
+- **[CSS selectors and style precedence](./selectors-css/SKILL.md)**
+  - Match elements with reusable rules and diagnose inline overrides.
+  - `Selectors and CSS` · `Class selector` · `ID selector` · `Inline style`
+- **[Page, drawing, selection and custom export](./export-area/SKILL.md)**
+  - Set file bounds independently of which overlapping objects are rendered.
+  - `Export` · `Page` · `Document` · `Selection` · `Custom`
+- **[PNG dimensions, DPI and transparency](./png-resolution/SKILL.md)**
+  - Calculate raster dimensions and preserve an alpha channel at export.
+  - `PNG` · `DPI` · `Image Size` · `RGBA`
+- **[Batch export targets and filename rules](./batch-export/SKILL.md)**
+  - Export separate objects, layers or pages with multiple formats and resolutions.
+  - `Batch Export` · `Layers` · `Pages` · `Suffix`
+- **[Inkscape, Plain and Optimized SVG](./svg-formats/SKILL.md)**
+  - Preserve an editable master and select how much SVG metadata to retain for delivery.
+  - `Inkscape SVG` · `Plain SVG` · `Optimized SVG` · `Scour`
+- **[PDF pages, fonts and rasterized effects](./pdf-export/SKILL.md)**
+  - Preserve searchable text or freeze glyph shapes while controlling filter resolution.
+  - `PDF` · `Embed fonts` · `Convert text to paths` · `Rasterize filter effects`
+- **[EPS levels and transparency limits](./eps-export/SKILL.md)**
+  - Prepare single-page PostScript artwork and control bitmap fallback.
+  - `EPS` · `PostScript` · `Transparency` · `Rasterization DPI`
+- **[Document resources and linked media](./document-resources/SKILL.md)**
+  - Locate dependencies and remove unused definitions before packaging SVG files.
+  - `Document Resources` · `Clean Up Document` · `Linked images` · `Media ZIP`
