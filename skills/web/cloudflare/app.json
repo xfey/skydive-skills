@@ -1,0 +1,181 @@
+{
+  "id": "cloudflare",
+  "name": "Cloudflare Dashboard",
+  "shortName": "Cloudflare",
+  "category": "web",
+  "aliases": [
+    "Cloudflare",
+    "Cloudflare 仪表板",
+    "Cloudflare 控制台",
+    "Cloudflare Workers",
+    "Cloudflare Pages",
+    "Cloudflare Zero Trust",
+    "Cloudflare One",
+    "Cloudflare CDN",
+    "Cloudflare DNS",
+    "Cloudflare R2"
+  ],
+  "description": {
+    "en": "Manage DNS, TLS, rules, caching, WAF, Workers, Pages, storage and Zero Trust in the Cloudflare Dashboard.",
+    "zh-CN": "在 Cloudflare 仪表板中管理 DNS、TLS、规则、缓存、WAF、Workers、Pages、存储及零信任访问。"
+  },
+  "website": "https://dash.cloudflare.com/",
+  "os": [
+    "macos",
+    "windows",
+    "linux"
+  ],
+  "brandColor": "#F48120",
+  "sections": [
+    {
+      "id": "dns",
+      "title": {
+        "en": "DNS & Mail",
+        "zh-CN": "域名邮件"
+      },
+      "skills": [
+        "nameserver-cutover",
+        "address-records",
+        "service-records",
+        "proxy-status",
+        "cname-flattening",
+        "zone-files",
+        "dnssec",
+        "pages-domains",
+        "email-routing",
+        "email-authentication"
+      ]
+    },
+    {
+      "id": "tls",
+      "title": {
+        "en": "TLS",
+        "zh-CN": "证书"
+      },
+      "skills": [
+        "encryption-modes",
+        "edge-certificates",
+        "https-upgrades",
+        "hsts",
+        "origin-ca",
+        "origin-pulls",
+        "client-mtls",
+        "custom-hostnames"
+      ]
+    },
+    {
+      "id": "rules",
+      "title": {
+        "en": "Rules",
+        "zh-CN": "规则"
+      },
+      "skills": [
+        "rule-expressions",
+        "rule-order",
+        "rules-simulator",
+        "single-redirects",
+        "bulk-redirects",
+        "pages-static-rules",
+        "cache-rules",
+        "url-rewrites",
+        "header-transforms",
+        "origin-rules",
+        "configuration-rules"
+      ]
+    },
+    {
+      "id": "performance",
+      "title": {
+        "en": "Cache & Speed",
+        "zh-CN": "缓存加速"
+      },
+      "skills": [
+        "purge-cache",
+        "cache-defaults",
+        "cache-keys",
+        "development-mode",
+        "tiered-cache",
+        "compression",
+        "protocols",
+        "rocket-loader",
+        "images"
+      ]
+    },
+    {
+      "id": "security",
+      "title": {
+        "en": "Security",
+        "zh-CN": "安全性"
+      },
+      "skills": [
+        "waf-custom-rules",
+        "managed-waf",
+        "rate-limiting",
+        "ddos",
+        "bots",
+        "ip-access",
+        "security-events",
+        "turnstile",
+        "page-shield"
+      ]
+    },
+    {
+      "id": "compute",
+      "title": {
+        "en": "Platform",
+        "zh-CN": "开发存储"
+      },
+      "skills": [
+        "pages-git",
+        "pages-previews",
+        "worker-deployments",
+        "worker-routing",
+        "worker-secrets",
+        "worker-bindings",
+        "cron-triggers",
+        "r2-buckets",
+        "r2-cors",
+        "r2-s3-tokens",
+        "kv-browser",
+        "d1-console"
+      ]
+    },
+    {
+      "id": "access",
+      "title": {
+        "en": "Zero Trust",
+        "zh-CN": "零信任"
+      },
+      "skills": [
+        "tunnel-connectors",
+        "tunnel-routes",
+        "private-routes",
+        "access-apps",
+        "access-policies",
+        "service-tokens",
+        "access-passkeys",
+        "gateway-dns"
+      ]
+    },
+    {
+      "id": "operations",
+      "title": {
+        "en": "Ops",
+        "zh-CN": "运维"
+      },
+      "skills": [
+        "http-traffic",
+        "worker-logs",
+        "origin-dns-errors",
+        "origin-connectivity",
+        "origin-responses",
+        "origin-tls-errors",
+        "redirect-loops",
+        "api-tokens",
+        "members",
+        "audit-logs",
+        "account-2fa"
+      ]
+    }
+  ]
+}

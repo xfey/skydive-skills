@@ -3058,6 +3058,89 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 - **[Wait, Wait to Return and nonblocking feedback](./skills/system/macos-shortcuts/en/wait-comment/SKILL.md)** — Choose a timed delay, a return to Shortcuts or a confirmation dialog.
 - **[Find, move and resize windows across displays](./skills/system/macos-shortcuts/en/window-layout/SKILL.md)** — Target the intended window before applying display, position and size controls.
 
+## Web & Cloud (`web`)
+
+### [Cloudflare Dashboard](./skills/web/cloudflare/en/INDEX.md)
+
+- **[Self-hosted Access applications and sign-in](./skills/web/cloudflare/en/access-apps/SKILL.md)** — Protect an exact public hostname with identity checks and a defined session lifetime.
+- **[Passkeys for Access login](./skills/web/cloudflare/en/access-passkeys/SKILL.md)** — Enable passkey sign-in for Access applications and enroll a device authenticator.
+- **[Access policy logic and precedence](./skills/web/cloudflare/en/access-policies/SKILL.md)** — Combine Include, Require and Exclude rules and predict the first applicable action.
+- **[Dashboard two-factor authentication and recovery](./skills/web/cloudflare/en/account-2fa/SKILL.md)** — Enroll TOTP or WebAuthn and preserve a way back into the account.
+- **[A, AAAA and CNAME targets and TTL](./skills/web/cloudflare/en/address-records/SKILL.md)** — Map names to addresses or aliases and plan around resolver caches.
+- **[Scoped user and account API tokens](./skills/web/cloudflare/en/api-tokens/SKILL.md)** — Constrain a token by permission, resource, source IP and expiry.
+- **[Audit log filters and resource history](./skills/web/cloudflare/en/audit-logs/SKILL.md)** — Identify who changed an account resource and separate direct edits from automated follow-up actions.
+- **[Bot Fight Mode and Super Bot Fight Mode](./skills/web/cloudflare/en/bots/SKILL.md)** — Choose zone-wide bot checks or category actions with targeted exceptions.
+- **[Bulk redirect lists and subpath matching](./skills/web/cloudflare/en/bulk-redirects/SKILL.md)** — Activate account-level URL mappings and control how suffixes propagate.
+- **[Caching Level and Browser Cache TTL](./skills/web/cloudflare/en/cache-defaults/SKILL.md)** — Control query-string variants separately from how long visitors reuse a response.
+- **[Custom cache keys and variant isolation](./skills/web/cloudflare/en/cache-keys/SKILL.md)** — Share identical responses without collapsing meaningful language or version variants.
+- **[Cache eligibility and TTL overrides](./skills/web/cloudflare/en/cache-rules/SKILL.md)** — Set public cache eligibility and exclude personalized responses before tuning lifetimes.
+- **[Client certificate issuance and mTLS enforcement](./skills/web/cloudflare/en/client-mtls/SKILL.md)** — Bind mutual TLS to selected hostnames and reject unverified clients with a WAF rule.
+- **[Apex CNAME flattening and verification](./skills/web/cloudflare/en/cname-flattening/SKILL.md)** — Predict when an alias returns IP addresses and when clients can see the CNAME.
+- **[Brotli and compression negotiation](./skills/web/cloudflare/en/compression/SKILL.md)** — Set response compression by content type and inspect the encoding actually negotiated.
+- **[Per-path configuration overrides](./skills/web/cloudflare/en/configuration-rules/SKILL.md)** — Apply selected SSL, security and script settings only to matching requests.
+- **[Cron Triggers and scheduled events](./skills/web/cloudflare/en/cron-triggers/SKILL.md)** — Schedule a deployed handler in UTC and inspect its execution history.
+- **[Custom hostnames and SaaS fallback origin](./skills/web/cloudflare/en/custom-hostnames/SKILL.md)** — Track hostname ownership and edge certificate issuance independently for customer domains.
+- **[D1 table inspection and SQL Console](./skills/web/cloudflare/en/d1-console/SKILL.md)** — Find tables and preview bounded query results in a deployed SQLite database.
+- **[Under Attack Mode and HTTP DDoS overrides](./skills/web/cloudflare/en/ddos/SKILL.md)** — Distinguish temporary browser checks from automatic DDoS mitigation.
+- **[Development Mode and stale asset isolation](./skills/web/cloudflare/en/development-mode/SKILL.md)** — Separate temporary edge bypass from invalidation and browser caching.
+- **[DNSSEC signing and registrar DS records](./skills/web/cloudflare/en/dnssec/SKILL.md)** — Connect the signed zone to the parent and retire delegation data in the correct order.
+- **[Universal SSL coverage and TLS versions](./skills/web/cloudflare/en/edge-certificates/SKILL.md)** — Match a proxied hostname to an active certificate and negotiate compatible TLS versions.
+- **[SPF, DKIM and DMARC record checks](./skills/web/cloudflare/en/email-authentication/SKILL.md)** — Use the email security wizard and DNS editor to align sending domains and authentication.
+- **[Custom email addresses and catch-all routing](./skills/web/cloudflare/en/email-routing/SKILL.md)** — Forward matching recipients to verified inboxes and define the fallback for unmatched mail.
+- **[Encryption modes across both TLS hops](./skills/web/cloudflare/en/encryption-modes/SKILL.md)** — Choose the origin protocol and certificate checks for proxied traffic.
+- **[Gateway DNS filtering and resolver logs](./skills/web/cloudflare/en/gateway-dns/SKILL.md)** — Apply allow or block decisions to DNS queries routed through Gateway.
+- **[Request and response header transforms](./skills/web/cloudflare/en/header-transforms/SKILL.md)** — Set, remove or append headers on the correct side of the cache.
+- **[HSTS lifetime, subdomains and preload](./skills/web/cloudflare/en/hsts/SKILL.md)** — Stage browser-enforced HTTPS without locking out subdomains during rollback.
+- **[Traffic analytics and origin comparisons](./skills/web/cloudflare/en/http-traffic/SKILL.md)** — Compare requests, bandwidth, cache behavior and response codes across a shared interval.
+- **[HTTPS redirects and mixed content rewrites](./skills/web/cloudflare/en/https-upgrades/SKILL.md)** — Distinguish a visitor redirect from resource URL rewriting and opportunistic transport.
+- **[Polish and URL image transformations](./skills/web/cloudflare/en/images/SKILL.md)** — Choose transparent optimization or explicit resizing, cropping and format variants.
+- **[IP Access Rules and account scope](./skills/web/cloudflare/en/ip-access/SKILL.md)** — Apply an address or ASN action to one site or all sites in an account.
+- **[KV namespaces and key-value browsing](./skills/web/cloudflare/en/kv-browser/SKILL.md)** — Browse stored values, edit a key and account for delayed regional visibility.
+- **[Managed rulesets and narrow WAF exceptions](./skills/web/cloudflare/en/managed-waf/SKILL.md)** — Deploy managed protection and adjust a confirmed false positive by rule ID.
+- **[Member invitations and permission policies](./skills/web/cloudflare/en/members/SKILL.md)** — Grant roles at the appropriate scope and audit overlapping memberships.
+- **[Add a site and move nameservers](./skills/web/cloudflare/en/nameserver-cutover/SKILL.md)** — Move authoritative DNS to Cloudflare while keeping mail and web records intact.
+- **[Issue and install an Origin CA certificate](./skills/web/cloudflare/en/origin-ca/SKILL.md)** — Pair an origin certificate with its private key for verified HTTPS from Cloudflare.
+- **[521 refusal, 522 timeout and 523 unreachable origin](./skills/web/cloudflare/en/origin-connectivity/SKILL.md)** — Find where the connection failed before changing DNS or SSL settings.
+- **[1000 prohibited IP and 1016 origin DNS errors](./skills/web/cloudflare/en/origin-dns-errors/SKILL.md)** — Distinguish a forbidden origin endpoint from an unresolvable upstream hostname.
+- **[Authenticated Origin Pulls and server trust](./skills/web/cloudflare/en/origin-pulls/SKILL.md)** — Require Cloudflare to present a client certificate on the origin connection.
+- **[520 unexpected responses and 524 timeouts](./skills/web/cloudflare/en/origin-responses/SKILL.md)** — Separate malformed HTTP from a connected origin that is too slow to respond.
+- **[Origin DNS, Host, SNI and destination port](./skills/web/cloudflare/en/origin-rules/SKILL.md)** — Separate the upstream network endpoint from the virtual host and TLS name.
+- **[525 handshake and 526 certificate failures](./skills/web/cloudflare/en/origin-tls-errors/SKILL.md)** — Isolate origin TLS negotiation from strict validation of the presented certificate.
+- **[Page Shield script inventory and CSP rules](./skills/web/cloudflare/en/page-shield/SKILL.md)** — Monitor browser-loaded resources and stage Content Security Policy enforcement.
+- **[Pages apex domains and external subdomains](./skills/web/cloudflare/en/pages-domains/SKILL.md)** — Register the hostname with Pages before pointing DNS at the deployment.
+- **[Pages Git integration and build output](./skills/web/cloudflare/en/pages-git/SKILL.md)** — Connect a repository and align the build root, command and publish directory.
+- **[Preview branches and production rollback](./skills/web/cloudflare/en/pages-previews/SKILL.md)** — Select branches for previews, protect preview URLs and restore a production deployment.
+- **[Pages static redirects and headers](./skills/web/cloudflare/en/pages-static-rules/SKILL.md)** — Check which uploaded static files control redirects, internal rewrites and response headers.
+- **[Private tunnel routes and split tunneling](./skills/web/cloudflare/en/private-routes/SKILL.md)** — Route enrolled devices to a private network without publishing a public application.
+- **[HTTP/2, HTTP/3 and 103 Early Hints](./skills/web/cloudflare/en/protocols/SKILL.md)** — Negotiate visitor protocols and start loading critical assets before the final response.
+- **[Orange cloud and DNS-only routing](./skills/web/cloudflare/en/proxy-status/SKILL.md)** — Select the web proxy or direct resolution for each hostname and verification method.
+- **[Targeted cache purge and Purge Everything](./skills/web/cloudflare/en/purge-cache/SKILL.md)** — Invalidate the smallest set of stale edge objects, including URL variants.
+- **[R2 bucket objects and public domains](./skills/web/cloudflare/en/r2-buckets/SKILL.md)** — Upload an object and control public access through a custom domain or development URL.
+- **[R2 CORS policies and browser preflight](./skills/web/cloudflare/en/r2-cors/SKILL.md)** — Match a browser origin, request method and headers without changing object permissions.
+- **[R2 S3 credentials and bucket scope](./skills/web/cloudflare/en/r2-s3-tokens/SKILL.md)** — Issue bucket-scoped S3 keys and select the correct endpoint.
+- **[Rate counters, periods and mitigation timeout](./skills/web/cloudflare/en/rate-limiting/SKILL.md)** — Separate requests that increment a counter from those subject to the action.
+- **[ERR_TOO_MANY_REDIRECTS and conflicting policies](./skills/web/cloudflare/en/redirect-loops/SKILL.md)** — Identify repeated scheme or hostname changes in a redirect chain.
+- **[Rocket Loader timing and script exclusions](./skills/web/cloudflare/en/rocket-loader/SKILL.md)** — Defer JavaScript and isolate dependencies that require the original timing.
+- **[Expression Builder, sets and grouped conditions](./skills/web/cloudflare/en/rule-expressions/SKILL.md)** — Combine hostname, path and request fields without broadening the match accidentally.
+- **[Rules phases and Page Rules migration](./skills/web/cloudflare/en/rule-order/SKILL.md)** — Split legacy Page Rules by action and predict which match can still execute.
+- **[Rules simulator and request evaluation](./skills/web/cloudflare/en/rules-simulator/SKILL.md)** — Reproduce a request’s matching conditions and read the ordered evaluation steps.
+- **[Ray ID lookup and rule-match debugging](./skills/web/cloudflare/en/security-events/SKILL.md)** — Trace a denial to the security service and rule that produced it.
+- **[MX, TXT, SRV and CAA fields](./skills/web/cloudflare/en/service-records/SKILL.md)** — Publish mail exchangers, verification strings, service ports and CA restrictions.
+- **[Access service tokens and credential rotation](./skills/web/cloudflare/en/service-tokens/SKILL.md)** — Authorize non-browser clients with a named credential pair and Service Auth policy.
+- **[Canonical www and apex redirects](./skills/web/cloudflare/en/single-redirects/SKILL.md)** — Move a hostname while retaining paths, query strings and the intended HTTP method.
+- **[Tiered Cache and Cache Reserve eligibility](./skills/web/cloudflare/en/tiered-cache/SKILL.md)** — Consolidate edge misses and retain eligible objects beyond ordinary edge eviction.
+- **[Dashboard-managed tunnels and connector tokens](./skills/web/cloudflare/en/tunnel-connectors/SKILL.md)** — Connect cloudflared to Cloudflare and distinguish connector health from service reachability.
+- **[Published applications and tunnel origin TLS](./skills/web/cloudflare/en/tunnel-routes/SKILL.md)** — Map a public hostname to a local service and verify the last TLS hop.
+- **[Turnstile widget modes, hostnames and keys](./skills/web/cloudflare/en/turnstile/SKILL.md)** — Bind a widget to permitted domains and separate public rendering from server validation.
+- **[URL path rewrites and query replacement](./skills/web/cloudflare/en/url-rewrites/SKILL.md)** — Translate an incoming URL internally while keeping the browser address stable.
+- **[WAF custom expressions and actions](./skills/web/cloudflare/en/waf-custom-rules/SKILL.md)** — Combine request signals and choose blocking, browser challenges or limited exceptions.
+- **[KV, R2, D1 and service bindings](./skills/web/cloudflare/en/worker-bindings/SKILL.md)** — Map runtime names to specific storage resources or another Worker.
+- **[Worker deployments and version rollback](./skills/web/cloudflare/en/worker-deployments/SKILL.md)** — Distinguish saved Worker versions, deployed traffic and persistent data.
+- **[Live log tail and stored Worker invocations](./skills/web/cloudflare/en/worker-logs/SKILL.md)** — Follow new invocations and distinguish streamed events from retained logs.
+- **[Worker Routes versus Custom Domains](./skills/web/cloudflare/en/worker-routing/SKILL.md)** — Intercept selected paths on an existing origin or make a Worker the origin.
+- **[Worker environment variables and secrets](./skills/web/cloudflare/en/worker-secrets/SKILL.md)** — Choose visible runtime configuration or a write-only secret and rotate it across versions.
+- **[BIND zone file import and export](./skills/web/cloudflare/en/zone-files/SKILL.md)** — Preserve absolute targets and Cloudflare proxy attributes across a bulk DNS edit.
+
 ## Games (`games`)
 
 ### [League of Legends](./skills/games/league-of-legends/en/INDEX.md)

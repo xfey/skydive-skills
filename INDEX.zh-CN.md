@@ -3058,6 +3058,89 @@
 - **[等待、等待返回与不中断的反馈](./skills/system/macos-shortcuts/zh-CN/wait-comment/SKILL.md)** — 按固定时间、切回快捷指令或确认对话框控制暂停方式。
 - **[跨显示器查找、移动和调整窗口大小](./skills/system/macos-shortcuts/zh-CN/window-layout/SKILL.md)** — 先定位目标窗口，再设定显示器、位置和大小。
 
+## 网页与云服务 (`web`)
+
+### [Cloudflare Dashboard](./skills/web/cloudflare/zh-CN/INDEX.md)
+
+- **[自托管 Access 应用与登录方式](./skills/web/cloudflare/zh-CN/access-apps/SKILL.md)** — 按准确的公共主机名配置身份检查和会话时长。
+- **[Access 登录通行密钥](./skills/web/cloudflare/zh-CN/access-passkeys/SKILL.md)** — 为 Access 应用启用通行密钥登录并注册设备验证器。
+- **[Access 策略逻辑与优先级](./skills/web/cloudflare/zh-CN/access-policies/SKILL.md)** — 组合包含、要求和排除规则，判断优先执行的操作。
+- **[仪表板双重身份验证与恢复](./skills/web/cloudflare/zh-CN/account-2fa/SKILL.md)** — 注册 TOTP 或 WebAuthn 并保留帐户恢复方式。
+- **[A、AAAA、CNAME 目标与 TTL](./skills/web/cloudflare/zh-CN/address-records/SKILL.md)** — 选择地址或别名解析，按递归解析器缓存时间安排变更。
+- **[用户与帐户 API 令牌权限范围](./skills/web/cloudflare/zh-CN/api-tokens/SKILL.md)** — 按权限、资源、来源 IP 和有效期限制令牌。
+- **[审核日志筛选与资源历史](./skills/web/cloudflare/zh-CN/audit-logs/SKILL.md)** — 查明帐户资源的修改者，区分直接编辑与后续自动操作。
+- **[机器人攻击模式与超级机器人攻击模式](./skills/web/cloudflare/zh-CN/bots/SKILL.md)** — 选择全域机器人检查或按类别设置操作与例外。
+- **[批量重定向列表与子路径匹配](./skills/web/cloudflare/zh-CN/bulk-redirects/SKILL.md)** — 激活帐户级 URL 映射并控制后缀传递。
+- **[缓存级别与浏览器缓存 TTL](./skills/web/cloudflare/zh-CN/cache-defaults/SKILL.md)** — 分别设置查询参数变体及访客复用响应的时长。
+- **[自定义缓存键与变体隔离](./skills/web/cloudflare/zh-CN/cache-keys/SKILL.md)** — 复用相同响应，同时区分语言或版本差异。
+- **[缓存资格与 TTL 覆盖](./skills/web/cloudflare/zh-CN/cache-rules/SKILL.md)** — 限定公共缓存范围，排除个性化响应并设置有效期。
+- **[客户端证书签发与 mTLS 强制验证](./skills/web/cloudflare/zh-CN/client-mtls/SKILL.md)** — 为指定主机启用双向 TLS，用 WAF 规则拒绝未验证客户端。
+- **[根域 CNAME 扁平化与验证](./skills/web/cloudflare/zh-CN/cname-flattening/SKILL.md)** — 判断别名何时返回 IP 地址，何时能查到 CNAME 本身。
+- **[Brotli 与压缩算法协商](./skills/web/cloudflare/zh-CN/compression/SKILL.md)** — 按内容类型设置响应压缩并检查实际协商出的编码。
+- **[按路径覆盖区域配置](./skills/web/cloudflare/zh-CN/configuration-rules/SKILL.md)** — 仅对命中的请求调整 SSL、安全性及脚本设置。
+- **[Cron 触发器与定时事件](./skills/web/cloudflare/zh-CN/cron-triggers/SKILL.md)** — 按 UTC 调度已部署的处理程序并查看执行记录。
+- **[自定义主机名与 SaaS 回退源](./skills/web/cloudflare/zh-CN/custom-hostnames/SKILL.md)** — 分别跟踪客户域名的所有权验证与边缘证书签发。
+- **[D1 表浏览与 SQL 控制台](./skills/web/cloudflare/zh-CN/d1-console/SKILL.md)** — 在已部署的 SQLite 数据库中查看表和限定行数的查询结果。
+- **[受到攻击模式与 HTTP DDoS 覆盖](./skills/web/cloudflare/zh-CN/ddos/SKILL.md)** — 区分临时浏览器检查与自动 DDoS 缓解。
+- **[开发模式与静态资源旧版本排查](./skills/web/cloudflare/zh-CN/development-mode/SKILL.md)** — 区分临时绕过边缘缓存、缓存失效与浏览器缓存。
+- **[DNSSEC 签名与注册商 DS 记录](./skills/web/cloudflare/zh-CN/dnssec/SKILL.md)** — 将已签名区域接入父区信任链，并按顺序撤销委派数据。
+- **[通用 SSL 覆盖范围与 TLS 版本](./skills/web/cloudflare/zh-CN/edge-certificates/SKILL.md)** — 检查代理主机的证书覆盖范围及可协商的 TLS 版本。
+- **[SPF、DKIM 与 DMARC 记录检查](./skills/web/cloudflare/zh-CN/email-authentication/SKILL.md)** — 用电子邮件安全向导和 DNS 编辑器核对发件域及身份验证。
+- **[自定义邮件地址与全收件路由](./skills/web/cloudflare/zh-CN/email-routing/SKILL.md)** — 转发至已验证邮箱，并指定未匹配收件人的处理方式。
+- **[两段连接的 SSL/TLS 加密模式](./skills/web/cloudflare/zh-CN/encryption-modes/SKILL.md)** — 选择代理流量回源协议及源站证书验证方式。
+- **[Gateway DNS 筛选与解析日志](./skills/web/cloudflare/zh-CN/gateway-dns/SKILL.md)** — 对经过 Gateway 的 DNS 查询执行允许或阻止操作。
+- **[请求头与响应头转换](./skills/web/cloudflare/zh-CN/header-transforms/SKILL.md)** — 根据缓存处理顺序选择修改、移除或追加标头的位置。
+- **[HSTS 有效期、子域与预加载](./skills/web/cloudflare/zh-CN/hsts/SKILL.md)** — 分阶段启用浏览器强制 HTTPS，避免回退时子域无法访问。
+- **[流量分析与源站对照](./skills/web/cloudflare/zh-CN/http-traffic/SKILL.md)** — 在同一时间范围比较请求、带宽、缓存行为和响应码。
+- **[HTTPS 重定向与混合内容重写](./skills/web/cloudflare/zh-CN/https-upgrades/SKILL.md)** — 区分访客跳转、资源地址改写与机会性传输加密。
+- **[Polish 与 URL 图片转换](./skills/web/cloudflare/zh-CN/images/SKILL.md)** — 选择自动优化或显式设置缩放、裁切和格式变体。
+- **[IP 访问规则与帐户范围](./skills/web/cloudflare/zh-CN/ip-access/SKILL.md)** — 将地址或自治系统操作应用于单个站点或整个帐户。
+- **[KV 命名空间与键值浏览](./skills/web/cloudflare/zh-CN/kv-browser/SKILL.md)** — 浏览已存储值、编辑键并判断跨区域可见性延迟。
+- **[托管规则集与 WAF 精细例外](./skills/web/cloudflare/zh-CN/managed-waf/SKILL.md)** — 部署托管防护，按规则 ID 处理已确认的误报。
+- **[成员邀请与权限策略](./skills/web/cloudflare/zh-CN/members/SKILL.md)** — 在适当范围授予角色，检查重叠授权。
+- **[添加站点与切换名称服务器](./skills/web/cloudflare/zh-CN/nameserver-cutover/SKILL.md)** — 将权威 DNS 迁至 Cloudflare，保留网站和邮件解析。
+- **[签发与安装 Origin CA 源站证书](./skills/web/cloudflare/zh-CN/origin-ca/SKILL.md)** — 配对源站证书和私钥，供 Cloudflare 验证 HTTPS 回源。
+- **[521 拒绝、522 超时与 523 源站不可达](./skills/web/cloudflare/zh-CN/origin-connectivity/SKILL.md)** — 在更改 DNS 或 SSL 前定位连接失败阶段。
+- **[1000 禁止的 IP 与 1016 源站 DNS 错误](./skills/web/cloudflare/zh-CN/origin-dns-errors/SKILL.md)** — 区分禁止使用的源站端点与无法解析的上游主机名。
+- **[经过身份验证的源服务器拉取与信任方向](./skills/web/cloudflare/zh-CN/origin-pulls/SKILL.md)** — 要求 Cloudflare 在回源连接上出示客户端证书。
+- **[520 异常响应与 524 超时](./skills/web/cloudflare/zh-CN/origin-responses/SKILL.md)** — 区分无效 HTTP 响应与已连接但响应过慢的源站。
+- **[回源 DNS、Host、SNI 与目标端口](./skills/web/cloudflare/zh-CN/origin-rules/SKILL.md)** — 分别指定回源网络端点、虚拟主机与 TLS 名称。
+- **[525 握手失败与 526 证书无效](./skills/web/cloudflare/zh-CN/origin-tls-errors/SKILL.md)** — 区分回源 TLS 协商与严格模式下的证书验证。
+- **[Page Shield 脚本清单与 CSP 规则](./skills/web/cloudflare/zh-CN/page-shield/SKILL.md)** — 监控浏览器加载的资源，分阶段实施内容安全策略。
+- **[Pages 根域与外部子域接入](./skills/web/cloudflare/zh-CN/pages-domains/SKILL.md)** — 先在 Pages 关联主机名，再调整部署的 DNS 指向。
+- **[Pages Git 集成与构建输出](./skills/web/cloudflare/zh-CN/pages-git/SKILL.md)** — 关联仓库并对齐构建根目录、命令与发布目录。
+- **[预览分支与生产回退](./skills/web/cloudflare/zh-CN/pages-previews/SKILL.md)** — 筛选预览分支、保护预览地址并恢复生产部署。
+- **[Pages 静态重定向与标头](./skills/web/cloudflare/zh-CN/pages-static-rules/SKILL.md)** — 检查构建产物中决定重定向、内部重写与响应头的文件。
+- **[隧道私有路由与拆分隧道](./skills/web/cloudflare/zh-CN/private-routes/SKILL.md)** — 让已注册设备访问私网，无需发布公共应用。
+- **[HTTP/2、HTTP/3 与 103 Early Hints](./skills/web/cloudflare/zh-CN/protocols/SKILL.md)** — 协商访客协议，在最终响应到达前加载关键资源。
+- **[橙云代理与灰云仅 DNS](./skills/web/cloudflare/zh-CN/proxy-status/SKILL.md)** — 按主机协议和验证方式选择代理或直接解析。
+- **[按范围清除缓存与清除所有内容](./skills/web/cloudflare/zh-CN/purge-cache/SKILL.md)** — 选择最小清除范围，覆盖过期的边缘对象及 URL 变体。
+- **[R2 存储桶对象与公开域名](./skills/web/cloudflare/zh-CN/r2-buckets/SKILL.md)** — 上传对象，通过自定义域或开发 URL 控制公共访问。
+- **[R2 CORS 策略与浏览器预检](./skills/web/cloudflare/zh-CN/r2-cors/SKILL.md)** — 匹配浏览器来源、方法和标头，保持对象权限独立。
+- **[R2 S3 凭据与存储桶范围](./skills/web/cloudflare/zh-CN/r2-s3-tokens/SKILL.md)** — 签发限定存储桶的 S3 密钥并选择正确端点。
+- **[速率计数、周期与缓解时长](./skills/web/cloudflare/zh-CN/rate-limiting/SKILL.md)** — 区分计入阈值的请求和触发限制操作的请求。
+- **[ERR_TOO_MANY_REDIRECTS 与策略冲突](./skills/web/cloudflare/zh-CN/redirect-loops/SKILL.md)** — 沿重定向链定位反复切换的协议或主机名。
+- **[Rocket Loader 执行时机与脚本排除](./skills/web/cloudflare/zh-CN/rocket-loader/SKILL.md)** — 推迟 JavaScript 执行，识别依赖原始时序的脚本。
+- **[表达式生成器、集合与条件分组](./skills/web/cloudflare/zh-CN/rule-expressions/SKILL.md)** — 组合主机名、路径及请求字段，避免误扩大匹配范围。
+- **[规则阶段与页面规则迁移](./skills/web/cloudflare/zh-CN/rule-order/SKILL.md)** — 按动作拆分旧页面规则，判断后续条件是否仍有机会执行。
+- **[规则模拟器与请求评估](./skills/web/cloudflare/zh-CN/rules-simulator/SKILL.md)** — 复现请求匹配条件，按顺序查看评估步骤。
+- **[Ray ID 查询与规则命中排查](./skills/web/cloudflare/zh-CN/security-events/SKILL.md)** — 从拒绝响应定位实际执行操作的安全服务与规则。
+- **[MX、TXT、SRV 与 CAA 字段](./skills/web/cloudflare/zh-CN/service-records/SKILL.md)** — 发布邮件交换器、验证文本、服务端口和证书颁发限制。
+- **[Access 服务令牌与凭据轮换](./skills/web/cloudflare/zh-CN/service-tokens/SKILL.md)** — 使用具名凭据对和服务身份验证策略授权非浏览器客户端。
+- **[www 与根域规范重定向](./skills/web/cloudflare/zh-CN/single-redirects/SKILL.md)** — 切换主机名时保留路径、查询字符串和预期 HTTP 方法。
+- **[分层缓存与 Cache Reserve 准入条件](./skills/web/cloudflare/zh-CN/tiered-cache/SKILL.md)** — 汇聚边缘未命中请求，延长合格对象在边缘被淘汰后的保留时间。
+- **[面板托管的隧道与连接器令牌](./skills/web/cloudflare/zh-CN/tunnel-connectors/SKILL.md)** — 连接 cloudflared 与 Cloudflare，区分连接器健康状态和服务可达性。
+- **[发布应用与隧道回源 TLS](./skills/web/cloudflare/zh-CN/tunnel-routes/SKILL.md)** — 将公共主机映射到本地服务并验证最后一段 TLS。
+- **[Turnstile 小组件模式、主机名与密钥](./skills/web/cloudflare/zh-CN/turnstile/SKILL.md)** — 将小组件限定到允许的域名，区分公开呈现和服务端校验。
+- **[URL 路径重写与查询替换](./skills/web/cloudflare/zh-CN/url-rewrites/SKILL.md)** — 在内部改写传入 URL，保持浏览器地址不变。
+- **[WAF 自定义表达式与操作](./skills/web/cloudflare/zh-CN/waf-custom-rules/SKILL.md)** — 组合请求特征，选择阻止、浏览器质询或限定范围的跳过操作。
+- **[KV、R2、D1 与服务绑定](./skills/web/cloudflare/zh-CN/worker-bindings/SKILL.md)** — 将运行时名称关联到指定存储资源或另一个 Worker。
+- **[Worker 部署与版本回退](./skills/web/cloudflare/zh-CN/worker-deployments/SKILL.md)** — 区分已保存的 Worker 版本、线上流量及持久化数据。
+- **[实时日志跟踪与 Worker 调用记录](./skills/web/cloudflare/zh-CN/worker-logs/SKILL.md)** — 跟踪新调用，区分实时事件与持久日志。
+- **[Worker 路由与自定义域](./skills/web/cloudflare/zh-CN/worker-routing/SKILL.md)** — 拦截现有源站的指定路径，或直接以 Worker 作为源站。
+- **[Worker 环境变量与机密](./skills/web/cloudflare/zh-CN/worker-secrets/SKILL.md)** — 选择可见运行配置或只写机密，并跨版本轮换。
+- **[BIND 区域文件导入与导出](./skills/web/cloudflare/zh-CN/zone-files/SKILL.md)** — 批量编辑 DNS 时保留完整目标域名和 Cloudflare 代理属性。
+
 ## 游戏 (`games`)
 
 ### [League of Legends](./skills/games/league-of-legends/zh-CN/INDEX.md)
