@@ -1,0 +1,462 @@
+#!/usr/bin/env python3
+"""Validate skills and generate INDEX.md files, llms.txt, and catalog.json."""
+
+from __future__ import annotations
+
+import argparse
+import json
+import re
+import sys
+from collections import defaultdict
+from pathlib import Path
+from typing import Any
+
+try:
+    import yaml  # type: ignore
+except ImportError:
+    yaml = None
+
+ROOT = Path(__file__).resolve().parent.parent
+SKILLS_DIR = ROOT / "skills"
+
+REPO_OWNER = "xfey"
+REPO_NAME = "skydive-skills"
+SITE_BASE_URL = f"https://{REPO_OWNER}.github.io/{REPO_NAME}"
+RAW_BASE_URL = f"https://raw.githubusercontent.com/{REPO_OWNER}/{REPO_NAME}/main"
+
+CATEGORIES: dict[str, dict[str, str]] = {
+    "image": {"en": "Image Editing", "zh-CN": "图像处理"},
+    "design": {"en": "Design & UI", "zh-CN": "矢量与 UI 设计"},
+    "video": {"en": "Video & VFX", "zh-CN": "视频剪辑与后期"},
+    "3d": {"en": "3D & CAD", "zh-CN": "3D 建模与渲染"},
+    "audio": {"en": "Audio & Music", "zh-CN": "音频与音乐制作"},
+    "office": {"en": "Office & Docs", "zh-CN": "办公与演示"},
+    "productivity": {"en": "Productivity & Notes", "zh-CN": "效率与笔记"},
+    "data": {"en": "Data & Analytics", "zh-CN": "数据分析与可视化"},
+    "dev": {"en": "Developer GUI Tools", "zh-CN": "开发与调试工具"},
+    "system": {"en": "OS & Utilities", "zh-CN": "系统与效率工具"},
+}
+
+LANG_LABELS: dict[str, str] = {
+    "en": "English",
+    "zh-CN": "简体中文",
+    "ja": "日本語",
+    "ko": "한국어",
+}
+
+REQUIRED_SKILL_FIELDS = [
+    "name",
+    "title",
+    "description",
+    "app",
+    "app_name",
+    "category",
+    "lang",
+    "os",
+    "tags",
+]
+
+FRONTMATTER_RE = re.compile(r"^---\s*\n(.*?)\n---\s*\n(.*)$", re.DOTALL)
+MD_IMAGE_RE = re.compile(r"!\[[^\]]*\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)")
+HTML_IMG_RE = re.compile(r'<img[^>]+src=["\']([^"\']+)["\']', re.IGNORECASE)
+
+
+def parse_frontmatter(text: str, path: Path) -> tuple[dict[str, Any], str]:
+    match = FRONTMATTER_RE.match(text)
+    if not match:
+        raise ValueError(f"{path}: missing YAML frontmatter delimited by ---")
+    raw_yaml, body = match.group(1), match.group(2)
+    if yaml is not None:
+        data = yaml.safe_load(raw_yaml)
+    else:
+        raise RuntimeError("PyYAML is required: pip install pyyaml")
+    if not isinstance(data, dict):
+        raise ValueError(f"{path}: YAML frontmatter must parse to a mapping")
+    return data, body
+
+
+def validate_skill_images(skill_path: Path, body: str) -> tuple[list[str], list[str]]:
+    errors: list[str] = []
+    assets: list[str] = []
+    seen: set[str] = set()
+    urls = MD_IMAGE_RE.findall(body) + HTML_IMG_RE.findall(body)
+    for raw_url in urls:
+        if raw_url.startswith(("http://", "https://", "data:")):
+            continue
+        clean_url = raw_url.split("#", 1)[0].split("?", 1)[0]
+        target = (skill_path.parent / clean_url).resolve()
+        if not target.exists():
+            errors.append(f"{skill_path.relative_to(ROOT)}: broken image link `{raw_url}`")
+            continue
+        if target.stat().st_size == 0:
+            errors.append(f"{skill_path.relative_to(ROOT)}: empty image file `{raw_url}`")
+            continue
+        rel_asset = target.relative_to(ROOT).as_posix()
+        if rel_asset not in seen:
+            seen.add(rel_asset)
+            assets.append(rel_asset)
+    return assets, errors
+
+
+def collect_data(strict_parity: bool = True) -> tuple[list[dict[str, Any]], list[dict[str, Any]], list[str]]:
+    errors: list[str] = []
+    apps: list[dict[str, Any]] = []
+    skills: list[dict[str, Any]] = []
+
+    if not SKILLS_DIR.exists():
+        return apps, skills, errors
+
+    for category_dir in sorted(p for p in SKILLS_DIR.iterdir() if p.is_dir()):
+        category_id = category_dir.name
+        if category_id not in CATEGORIES:
+            errors.append(f"Unknown category directory: {category_dir.relative_to(ROOT)}")
+
+        for app_dir in sorted(p for p in category_dir.iterdir() if p.is_dir()):
+            app_id = app_dir.name
+            app_json_path = app_dir / "app.json"
+            icon_path = app_dir / "icon.svg"
+
+            if not app_json_path.exists():
+                errors.append(f"Missing {app_json_path.relative_to(ROOT)}")
+                continue
+            if not icon_path.exists():
+                errors.append(f"Missing {icon_path.relative_to(ROOT)}")
+
+            try:
+                app_meta = json.loads(app_json_path.read_text(encoding="utf-8"))
+            except Exception as exc:
+                errors.append(f"Invalid JSON in {app_json_path.relative_to(ROOT)}: {exc}")
+                continue
+
+            if app_meta.get("id") != app_id:
+                errors.append(
+                    f"{app_json_path.relative_to(ROOT)}: id `{app_meta.get('id')}` != dir `{app_id}`"
+                )
+            if app_meta.get("category") != category_id:
+                errors.append(
+                    f"{app_json_path.relative_to(ROOT)}: category `{app_meta.get('category')}` != dir `{category_id}`"
+                )
+
+            lang_dirs = sorted(
+                p for p in app_dir.iterdir() if p.is_dir() and not p.name.startswith(".") and p.name != "assets"
+            )
+            slugs_by_lang: dict[str, set[str]] = {}
+            app_languages: list[str] = []
+
+            for lang_dir in lang_dirs:
+                lang = lang_dir.name
+                app_languages.append(lang)
+                slugs_by_lang[lang] = set()
+
+                for skill_dir in sorted(p for p in lang_dir.iterdir() if p.is_dir()):
+                    skill_slug = skill_dir.name
+                    skill_file = skill_dir / "SKILL.md"
+                    if not skill_file.exists():
+                        errors.append(f"Missing {skill_file.relative_to(ROOT)}")
+                        continue
+
+                    try:
+                        fm, body = parse_frontmatter(skill_file.read_text(encoding="utf-8"), skill_file)
+                    except Exception as exc:
+                        errors.append(str(exc))
+                        continue
+
+                    for field in REQUIRED_SKILL_FIELDS:
+                        if field not in fm or fm[field] in (None, "", []):
+                            errors.append(f"{skill_file.relative_to(ROOT)}: missing required field `{field}`")
+
+                    if fm.get("category") != category_id:
+                        errors.append(
+                            f"{skill_file.relative_to(ROOT)}: frontmatter category `{fm.get('category')}` != `{category_id}`"
+                        )
+                    if fm.get("app") != app_id:
+                        errors.append(
+                            f"{skill_file.relative_to(ROOT)}: frontmatter app `{fm.get('app')}` != `{app_id}`"
+                        )
+                    if fm.get("lang") != lang:
+                        errors.append(
+                            f"{skill_file.relative_to(ROOT)}: frontmatter lang `{fm.get('lang')}` != `{lang}`"
+                        )
+
+                    assets, img_errors = validate_skill_images(skill_file, body)
+                    errors.extend(img_errors)
+
+                    rel_path = skill_file.relative_to(ROOT).as_posix()
+                    slugs_by_lang[lang].add(skill_slug)
+                    skills.append(
+                        {
+                            "id": f"{app_id}/{lang}/{skill_slug}",
+                            "slug": skill_slug,
+                            "name": str(fm.get("name", "")),
+                            "title": str(fm.get("title", skill_slug)),
+                            "description": str(fm.get("description", "")),
+                            "app": app_id,
+                            "appName": str(fm.get("app_name", app_meta.get("name", app_id))),
+                            "appVersion": str(fm.get("app_version", "")),
+                            "category": category_id,
+                            "lang": lang,
+                            "os": fm.get("os", []),
+                            "tags": fm.get("tags", []),
+                            "sources": fm.get("sources", []),
+                            "path": rel_path,
+                            "rawUrl": f"{RAW_BASE_URL}/{rel_path}",
+                            "webPath": f"#/skill/{category_id}/{app_id}/{lang}/{skill_slug}",
+                            "webUrl": f"{SITE_BASE_URL}/#/skill/{category_id}/{app_id}/{lang}/{skill_slug}",
+                            "assets": assets,
+                            "imageCount": len(assets),
+                        }
+                    )
+
+            if strict_parity and len(slugs_by_lang) > 1:
+                union_slugs = set().union(*slugs_by_lang.values())
+                for lang, lang_slugs in slugs_by_lang.items():
+                    missing = sorted(union_slugs - lang_slugs)
+                    if missing:
+                        errors.append(
+                            f"Multilingual parity mismatch in {category_id}/{app_id}/{lang}: missing {missing}"
+                        )
+
+            app_skill_counts = {lang: len(slugs_by_lang.get(lang, set())) for lang in app_languages}
+            apps.append(
+                {
+                    "id": app_id,
+                    "name": app_meta.get("name", app_id),
+                    "shortName": app_meta.get("shortName", app_meta.get("name", app_id)),
+                    "category": category_id,
+                    "aliases": app_meta.get("aliases", []),
+                    "description": app_meta.get("description", {}),
+                    "website": app_meta.get("website", ""),
+                    "os": app_meta.get("os", ["macos"]),
+                    "brandColor": app_meta.get("brandColor", "#111827"),
+                    "icon": icon_path.relative_to(ROOT).as_posix() if icon_path.exists() else "",
+                    "languages": app_languages,
+                    "skillCounts": app_skill_counts,
+                    "uniqueSkillCount": len(set().union(*slugs_by_lang.values())) if slugs_by_lang else 0,
+                    "indexPath": f"skills/{category_id}/{app_id}/INDEX.md",
+                }
+            )
+
+    return apps, skills, errors
+
+
+def write_if_changed(path: Path, content: str, check_only: bool) -> bool:
+    existing = path.read_text(encoding="utf-8") if path.exists() else None
+    if existing == content:
+        return False
+    if not check_only:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(content, encoding="utf-8")
+    return True
+
+
+def generate_per_app_indices(
+    apps: list[dict[str, Any]], skills: list[dict[str, Any]], check_only: bool
+) -> list[Path]:
+    changed: list[Path] = []
+    skills_by_app_lang: dict[tuple[str, str], list[dict[str, Any]]] = defaultdict(list)
+    for skill in skills:
+        skills_by_app_lang[(skill["app"], skill["lang"])].append(skill)
+
+    for app in apps:
+        app_dir = SKILLS_DIR / app["category"] / app["id"]
+        lines = [
+            f"# {app['name']} — Skills Index",
+            "",
+        ]
+        desc_en = app["description"].get("en", "")
+        desc_zh = app["description"].get("zh-CN", "")
+        if desc_en:
+            lines.append(desc_en)
+        if desc_zh and desc_zh != desc_en:
+            lines.append("")
+            lines.append(desc_zh)
+        lines.extend(
+            [
+                "",
+                f"- **Category**: `{app['category']}`",
+                f"- **Languages**: {', '.join(f'`{l}`' for l in app['languages'])}",
+                f"- **Skills**: {app['uniqueSkillCount']}",
+                "",
+            ]
+        )
+
+        for lang in app["languages"]:
+            lang_label = LANG_LABELS.get(lang, lang)
+            lang_skills = sorted(skills_by_app_lang[(app["id"], lang)], key=lambda s: s["slug"])
+            lines.append(f"## {lang_label} (`{lang}`)")
+            lines.append("")
+            lines.append(f"Direct index: [`./{lang}/INDEX.md`](./{lang}/INDEX.md)")
+            lines.append("")
+            for s in lang_skills:
+                tags_str = ", ".join(f"`{t}`" for t in s["tags"][:5])
+                lines.append(f"- **[{s['title']}](./{lang}/{s['slug']}/SKILL.md)** — {s['description']} {tags_str}")
+            lines.append("")
+
+            # Per-app, per-language INDEX.md
+            lang_title = (
+                f"# {app['name']} 技能索引（{lang_label}）"
+                if lang.startswith("zh")
+                else f"# {app['name']} Skills Index ({lang_label})"
+            )
+            lang_desc = app["description"].get(lang) or desc_en
+            lang_lines = [lang_title, ""]
+            if lang_desc:
+                lang_lines.extend([lang_desc, ""])
+            for s in lang_skills:
+                tags_str = " · ".join(f"`{t}`" for t in s["tags"][:6])
+                lang_lines.append(f"- **[{s['title']}](./{s['slug']}/SKILL.md)**")
+                lang_lines.append(f"  - {s['description']}")
+                if tags_str:
+                    lang_lines.append(f"  - {tags_str}")
+            lang_lines.append("")
+
+            lang_index_path = app_dir / lang / "INDEX.md"
+            if write_if_changed(lang_index_path, "\n".join(lang_lines), check_only):
+                changed.append(lang_index_path)
+
+        app_index_path = app_dir / "INDEX.md"
+        if write_if_changed(app_index_path, "\n".join(lines), check_only):
+            changed.append(app_index_path)
+
+    return changed
+
+
+def generate_global_indices(
+    apps: list[dict[str, Any]], skills: list[dict[str, Any]], check_only: bool
+) -> list[Path]:
+    changed: list[Path] = []
+    all_langs = sorted({s["lang"] for s in skills})
+
+    apps_by_id = {a["id"]: a for a in apps}
+    for lang in all_langs:
+        lang_skills = [s for s in skills if s["lang"] == lang]
+        by_cat_app: dict[str, dict[str, list[dict[str, Any]]]] = defaultdict(lambda: defaultdict(list))
+        for s in lang_skills:
+            by_cat_app[s["category"]][s["app"]].append(s)
+
+        is_zh = lang.startswith("zh")
+        header = (
+            f"# Skydive Skills 索引（{LANG_LABELS.get(lang, lang)}）"
+            if is_zh
+            else f"# Skydive Skills Index ({LANG_LABELS.get(lang, lang)})"
+        )
+        subtitle = (
+            "面向 OpenAI Skydive 与 GUI Agent 的专业软件操作教程参考索引。按软件分类与软件名称组织。"
+            if is_zh
+            else "Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, organized by category and application."
+        )
+        lines = [header, "", subtitle, ""]
+
+        for cat_id in CATEGORIES:
+            if cat_id not in by_cat_app:
+                continue
+            cat_name = CATEGORIES[cat_id].get(lang, CATEGORIES[cat_id]["en"])
+            lines.append(f"## {cat_name} (`{cat_id}`)")
+            lines.append("")
+            for app_id in sorted(by_cat_app[cat_id]):
+                app = apps_by_id[app_id]
+                app_index = f"./skills/{cat_id}/{app_id}/{lang}/INDEX.md"
+                lines.append(f"### [{app['name']}]({app_index})")
+                lines.append("")
+                for s in sorted(by_cat_app[cat_id][app_id], key=lambda item: item["slug"]):
+                    lines.append(f"- **[{s['title']}](./{s['path']})** — {s['description']}")
+                lines.append("")
+
+        out_path = ROOT / f"INDEX.{lang}.md"
+        if write_if_changed(out_path, "\n".join(lines), check_only):
+            changed.append(out_path)
+
+    # llms.txt
+    llms_lines = [
+        "# Skydive Skills",
+        "",
+        "> Curated, self-contained GUI tutorials and reference guides for professional desktop applications, built for OpenAI Skydive and computer-use agents.",
+        "",
+        f"- Web Browser & Search: {SITE_BASE_URL}/",
+        f"- Machine Catalog JSON: {SITE_BASE_URL}/catalog.json",
+        f"- Raw Catalog JSON: {RAW_BASE_URL}/catalog.json",
+        "",
+        "## Language Indices",
+        "",
+    ]
+    for lang in all_langs:
+        label = LANG_LABELS.get(lang, lang)
+        llms_lines.append(f"- [{label} Index (`{lang}`)]({RAW_BASE_URL}/INDEX.{lang}.md)")
+    llms_lines.extend(["", "## Applications", ""])
+    for app in sorted(apps, key=lambda a: (a["category"], a["id"])):
+        langs_str = ", ".join(app["languages"])
+        desc = app["description"].get("en", "")
+        llms_lines.append(
+            f"- [{app['name']}]({RAW_BASE_URL}/{app['indexPath']}) ({app['category']}; langs: {langs_str}; {app['uniqueSkillCount']} skills): {desc}"
+        )
+    llms_lines.extend(["", "## All Skills (Raw Markdown)", ""])
+    for s in sorted(skills, key=lambda item: (item["category"], item["app"], item["lang"], item["slug"])):
+        llms_lines.append(f"- [{s['appName']} / {s['lang']} / {s['title']}]({s['rawUrl']}): {s['description']}")
+    llms_lines.append("")
+
+    llms_path = ROOT / "llms.txt"
+    if write_if_changed(llms_path, "\n".join(llms_lines), check_only):
+        changed.append(llms_path)
+
+    # catalog.json
+    catalog = {
+        "schemaVersion": 1,
+        "repo": f"{REPO_OWNER}/{REPO_NAME}",
+        "siteBaseUrl": SITE_BASE_URL,
+        "rawBaseUrl": RAW_BASE_URL,
+        "categories": [
+            {"id": cid, "labels": labels}
+            for cid, labels in CATEGORIES.items()
+            if any(a["category"] == cid for a in apps)
+        ],
+        "languages": [
+            {"id": lang, "label": LANG_LABELS.get(lang, lang)} for lang in all_langs
+        ],
+        "apps": apps,
+        "skills": skills,
+    }
+    catalog_text = json.dumps(catalog, ensure_ascii=False, indent=2) + "\n"
+    catalog_path = ROOT / "catalog.json"
+    if write_if_changed(catalog_path, catalog_text, check_only):
+        changed.append(catalog_path)
+
+    return changed
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description="Validate and index skydive-skills.")
+    parser.add_argument(
+        "--check",
+        action="store_true",
+        help="Validate without writing files; fail if generated indices are out of date.",
+    )
+    parser.add_argument(
+        "--no-strict-parity",
+        action="store_true",
+        help="Allow multilingual apps to have temporarily mismatched skill sets.",
+    )
+    args = parser.parse_args()
+
+    apps, skills, errors = collect_data(strict_parity=not args.no_strict_parity)
+    if errors:
+        print("Validation errors found:", file=sys.stderr)
+        for err in errors:
+            print(f"  - {err}", file=sys.stderr)
+        return 1
+
+    changed = []
+    changed.extend(generate_per_app_indices(apps, skills, check_only=args.check))
+    changed.extend(generate_global_indices(apps, skills, check_only=args.check))
+
+    if args.check and changed:
+        print("Generated index files are out of date. Run `python3 scripts/build_index.py`:", file=sys.stderr)
+        for path in changed:
+            print(f"  - {path.relative_to(ROOT)}", file=sys.stderr)
+        return 1
+
+    print(f"Indexed {len(apps)} apps and {len(skills)} skills ({len(changed)} files updated).")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
