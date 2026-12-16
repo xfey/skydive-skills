@@ -1,0 +1,129 @@
+{
+  "id": "slay-the-spire",
+  "name": "Slay the Spire",
+  "shortName": "Slay the Spire",
+  "category": "games",
+  "aliases": [
+    "杀戮尖塔",
+    "StS",
+    "STS1",
+    "Slay the Spire 1",
+    "尖塔"
+  ],
+  "description": {
+    "en": "Read combat intents, calculate damage, plan routes and manage cards, relics and potions across all four characters.",
+    "zh-CN": "判读战斗意图、计算攻防、规划路线，掌握四名角色的卡牌、遗物与药水机制。"
+  },
+  "website": "https://www.megacrit.com/",
+  "os": [
+    "macos",
+    "windows",
+    "linux"
+  ],
+  "brandColor": "#E9B35B",
+  "sections": [
+    {
+      "id": "interface",
+      "title": {
+        "en": "Controls",
+        "zh-CN": "操作"
+      },
+      "skills": [
+        "hud",
+        "card-controls",
+        "pile-inspection",
+        "settings-save"
+      ]
+    },
+    {
+      "id": "combat",
+      "title": {
+        "en": "Combat",
+        "zh-CN": "战斗"
+      },
+      "skills": [
+        "turn-cycle",
+        "intent-icons",
+        "attack-math",
+        "block-decay",
+        "artifact",
+        "defensive-powers"
+      ]
+    },
+    {
+      "id": "cards",
+      "title": {
+        "en": "Cards",
+        "zh-CN": "卡牌"
+      },
+      "skills": [
+        "hand-cycle",
+        "keywords",
+        "statuses",
+        "card-rewards",
+        "deck-editing"
+      ]
+    },
+    {
+      "id": "route",
+      "title": {
+        "en": "Map",
+        "zh-CN": "路线"
+      },
+      "skills": [
+        "neow",
+        "map-nodes",
+        "unknown-rooms",
+        "rest-sites",
+        "chests",
+        "heart-keys"
+      ]
+    },
+    {
+      "id": "items",
+      "title": {
+        "en": "Items",
+        "zh-CN": "物品"
+      },
+      "skills": [
+        "merchant",
+        "relic-types",
+        "relic-counters",
+        "boss-relics",
+        "potions"
+      ]
+    },
+    {
+      "id": "characters",
+      "title": {
+        "en": "Characters",
+        "zh-CN": "角色"
+      },
+      "skills": [
+        "ironclad-exhaust",
+        "ironclad-strength",
+        "silent-discard",
+        "silent-poison",
+        "defect-queue",
+        "defect-focus",
+        "watcher-stances",
+        "watcher-scry"
+      ]
+    },
+    {
+      "id": "encounters",
+      "title": {
+        "en": "Enemies",
+        "zh-CN": "强敌"
+      },
+      "skills": [
+        "ascension",
+        "act-one",
+        "act-two",
+        "act-three",
+        "spire-pair",
+        "corrupt-heart"
+      ]
+    }
+  ]
+}

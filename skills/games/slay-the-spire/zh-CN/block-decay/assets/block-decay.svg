@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="413" viewBox="0 0 960 413" role="img" aria-labelledby="title" font-family="Arial, 'Noto Sans CJK SC', sans-serif">
+  <title id="title">格挡获取、保留与衰减</title>
+  <rect width="960" height="413" rx="20" fill="#101c30"/>
+  <path d="M35 39 45 22 55 39 45 56Z" stroke="#ffcf82" fill="#705334" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="74" y="49" data-width="850" text-anchor="start" fill="#f3f5fa" font-weight="600" font-size="30">格挡获取、保留与衰减</text>
+  <path d="M32 76H928" stroke="#33435b" fill="2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="32" y="94" width="896" height="52" rx="8" fill="#1e304a" stroke="none"/>
+  <text x="53" y="128" data-width="334" text-anchor="start" fill="#ffcf82" font-weight="600" font-size="23">回合开始前</text>
+  <text x="423" y="128" data-width="480" text-anchor="start" fill="#f3f5fa" font-weight="500" font-size="23">28 格挡</text>
+  <rect x="32" y="152" width="896" height="52" rx="8" fill="#19273d" stroke="none"/>
+  <text x="53" y="186" data-width="334" text-anchor="start" fill="#82cdf7" font-weight="600" font-size="23">默认</text>
+  <text x="423" y="186" data-width="480" text-anchor="start" fill="#f3f5fa" font-weight="500" font-size="23">0</text>
+  <rect x="32" y="210" width="896" height="52" rx="8" fill="#1e304a" stroke="none"/>
+  <text x="53" y="244" data-width="334" text-anchor="start" fill="#82cdf7" font-weight="600" font-size="23">外卡钳</text>
+  <text x="423" y="244" data-width="480" text-anchor="start" fill="#f3f5fa" font-weight="500" font-size="23">28 − 15 = 13</text>
+  <rect x="32" y="268" width="896" height="52" rx="8" fill="#19273d" stroke="none"/>
+  <text x="53" y="302" data-width="334" text-anchor="start" fill="#82cdf7" font-weight="600" font-size="23">残影</text>
+  <text x="423" y="302" data-width="480" text-anchor="start" fill="#f3f5fa" font-weight="500" font-size="23">这次保留 28</text>
+  <rect x="32" y="326" width="896" height="52" rx="8" fill="#1e304a" stroke="none"/>
+  <text x="53" y="360" data-width="334" text-anchor="start" fill="#82cdf7" font-weight="600" font-size="23">壁垒</text>
+  <text x="423" y="360" data-width="480" text-anchor="start" fill="#f3f5fa" font-weight="500" font-size="23">每次保留剩余值</text>
+  <path d="M395 101V373" stroke="#415671" fill="2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

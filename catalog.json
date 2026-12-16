@@ -66,6 +66,13 @@
         "en": "OS & Utilities",
         "zh-CN": "系统与效率工具"
       }
+    },
+    {
+      "id": "games",
+      "labels": {
+        "en": "Games",
+        "zh-CN": "游戏"
+      }
     }
   ],
   "languages": [
@@ -3650,6 +3657,146 @@
             "tagged-pdf",
             "epub-layout",
             "idml-exchange"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "slay-the-spire",
+      "name": "Slay the Spire",
+      "shortName": "Slay the Spire",
+      "category": "games",
+      "aliases": [
+        "杀戮尖塔",
+        "StS",
+        "STS1",
+        "Slay the Spire 1",
+        "尖塔"
+      ],
+      "description": {
+        "en": "Read combat intents, calculate damage, plan routes and manage cards, relics and potions across all four characters.",
+        "zh-CN": "判读战斗意图、计算攻防、规划路线，掌握四名角色的卡牌、遗物与药水机制。"
+      },
+      "website": "https://www.megacrit.com/",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "brandColor": "#E9B35B",
+      "icon": "skills/games/slay-the-spire/icon.svg",
+      "languages": [
+        "en",
+        "zh-CN"
+      ],
+      "skillCounts": {
+        "en": 40,
+        "zh-CN": 40
+      },
+      "uniqueSkillCount": 40,
+      "indexPath": "skills/games/slay-the-spire/INDEX.md",
+      "sections": [
+        {
+          "id": "interface",
+          "title": {
+            "en": "Controls",
+            "zh-CN": "操作"
+          },
+          "skills": [
+            "hud",
+            "card-controls",
+            "pile-inspection",
+            "settings-save"
+          ]
+        },
+        {
+          "id": "combat",
+          "title": {
+            "en": "Combat",
+            "zh-CN": "战斗"
+          },
+          "skills": [
+            "turn-cycle",
+            "intent-icons",
+            "attack-math",
+            "block-decay",
+            "artifact",
+            "defensive-powers"
+          ]
+        },
+        {
+          "id": "cards",
+          "title": {
+            "en": "Cards",
+            "zh-CN": "卡牌"
+          },
+          "skills": [
+            "hand-cycle",
+            "keywords",
+            "statuses",
+            "card-rewards",
+            "deck-editing"
+          ]
+        },
+        {
+          "id": "route",
+          "title": {
+            "en": "Map",
+            "zh-CN": "路线"
+          },
+          "skills": [
+            "neow",
+            "map-nodes",
+            "unknown-rooms",
+            "rest-sites",
+            "chests",
+            "heart-keys"
+          ]
+        },
+        {
+          "id": "items",
+          "title": {
+            "en": "Items",
+            "zh-CN": "物品"
+          },
+          "skills": [
+            "merchant",
+            "relic-types",
+            "relic-counters",
+            "boss-relics",
+            "potions"
+          ]
+        },
+        {
+          "id": "characters",
+          "title": {
+            "en": "Characters",
+            "zh-CN": "角色"
+          },
+          "skills": [
+            "ironclad-exhaust",
+            "ironclad-strength",
+            "silent-discard",
+            "silent-poison",
+            "defect-queue",
+            "defect-focus",
+            "watcher-stances",
+            "watcher-scry"
+          ]
+        },
+        {
+          "id": "encounters",
+          "title": {
+            "en": "Enemies",
+            "zh-CN": "强敌"
+          },
+          "skills": [
+            "ascension",
+            "act-one",
+            "act-two",
+            "act-three",
+            "spire-pair",
+            "corrupt-heart"
           ]
         }
       ]
@@ -127746,6 +127893,3888 @@
       ],
       "imageCount": 1,
       "section": "text-flow"
+    },
+    {
+      "id": "slay-the-spire/en/act-one",
+      "slug": "act-one",
+      "name": "slay-the-spire-act-one",
+      "title": "Act 1 elite triggers and boss thresholds",
+      "description": "Read Enrage, sleep, Dazed lanes, Split, Divider and Mode Shift.",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Gremlin Nob",
+        "Lagavulin",
+        "Sentries",
+        "Hexaghost",
+        "Guardian"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Gremlin Nob",
+          "url": "https://slay-the-spire.fandom.com/wiki/Gremlin_Nob"
+        },
+        {
+          "title": "Slay the Spire Wiki · Lagavulin",
+          "url": "https://slay-the-spire.fandom.com/wiki/Lagavulin"
+        },
+        {
+          "title": "Slay the Spire Wiki · Sentry",
+          "url": "https://slay-the-spire.fandom.com/wiki/Sentry"
+        },
+        {
+          "title": "Slay the Spire Wiki · Slime Boss",
+          "url": "https://slay-the-spire.fandom.com/wiki/Slime_Boss"
+        },
+        {
+          "title": "Slay the Spire Wiki · Hexaghost",
+          "url": "https://slay-the-spire.fandom.com/wiki/Hexaghost"
+        },
+        {
+          "title": "Slay the Spire Wiki · The Guardian",
+          "url": "https://slay-the-spire.fandom.com/wiki/The_Guardian"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/en/act-one/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/en/act-one/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/en/act-one/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/en/act-one/",
+      "assets": [
+        "skills/games/slay-the-spire/en/act-one/assets/act-one.svg"
+      ],
+      "imageCount": 1,
+      "section": "encounters"
+    },
+    {
+      "id": "slay-the-spire/en/act-three",
+      "slug": "act-three",
+      "name": "slay-the-spire-act-three",
+      "title": "Act 3 counters, summons and boss phases",
+      "description": "Manage Slow, Intangible, daggers, Time Warp, Curiosity and alternating shapes.",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Time Eater",
+        "Awakened One",
+        "Donu",
+        "Deca",
+        "Reptomancer"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Giant Head",
+          "url": "https://slay-the-spire.fandom.com/wiki/Giant_Head"
+        },
+        {
+          "title": "Slay the Spire Wiki · Nemesis",
+          "url": "https://slay-the-spire.fandom.com/wiki/Nemesis"
+        },
+        {
+          "title": "Slay the Spire Wiki · Reptomancer",
+          "url": "https://slay-the-spire.fandom.com/wiki/Reptomancer"
+        },
+        {
+          "title": "Slay the Spire Wiki · Time Eater",
+          "url": "https://slay-the-spire.fandom.com/wiki/Time_Eater"
+        },
+        {
+          "title": "Slay the Spire Wiki · Awakened One",
+          "url": "https://slay-the-spire.fandom.com/wiki/Awakened_One"
+        },
+        {
+          "title": "Slay the Spire Wiki · Donu and Deca",
+          "url": "https://slay-the-spire.fandom.com/wiki/Donu_and_Deca"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/en/act-three/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/en/act-three/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/en/act-three/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/en/act-three/",
+      "assets": [
+        "skills/games/slay-the-spire/en/act-three/assets/act-three.svg"
+      ],
+      "imageCount": 1,
+      "section": "encounters"
+    },
+    {
+      "id": "slay-the-spire/en/act-two",
+      "slug": "act-two",
+      "name": "slay-the-spire-act-two",
+      "title": "Act 2 target priority and boss cycles",
+      "description": "Identify summons, Entangle, scaling stabs, cleanses and scheduled burst turns.",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Slavers",
+        "Gremlin Leader",
+        "Book of Stabbing",
+        "Collector",
+        "Champ"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Book of Stabbing",
+          "url": "https://slay-the-spire.fandom.com/wiki/Book_of_Stabbing"
+        },
+        {
+          "title": "Slay the Spire Wiki · Slavers",
+          "url": "https://slay-the-spire.fandom.com/wiki/Slavers"
+        },
+        {
+          "title": "Slay the Spire Wiki · Gremlin Leader",
+          "url": "https://slay-the-spire.fandom.com/wiki/Gremlin_Leader"
+        },
+        {
+          "title": "Slay the Spire Wiki · The Champ",
+          "url": "https://slay-the-spire.fandom.com/wiki/The_Champ"
+        },
+        {
+          "title": "Slay the Spire Wiki · The Collector",
+          "url": "https://slay-the-spire.fandom.com/wiki/The_Collector"
+        },
+        {
+          "title": "Slay the Spire Wiki · Bronze Automaton",
+          "url": "https://slay-the-spire.fandom.com/wiki/Bronze_Automaton"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/en/act-two/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/en/act-two/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/en/act-two/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/en/act-two/",
+      "assets": [
+        "skills/games/slay-the-spire/en/act-two/assets/act-two.svg"
+      ],
+      "imageCount": 1,
+      "section": "encounters"
+    },
+    {
+      "id": "slay-the-spire/en/artifact",
+      "slug": "artifact",
+      "name": "slay-the-spire-artifact",
+      "title": "Debuff stacks and Artifact timing",
+      "description": "Separate stat changes, turn counters and delayed losses when protecting a temporary buff.",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Artifact",
+        "Flex Potion",
+        "Speed Potion"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Artifact",
+          "url": "https://slay-the-spire.fandom.com/wiki/Artifact"
+        },
+        {
+          "title": "Slay the Spire Wiki · Strength",
+          "url": "https://slay-the-spire.fandom.com/wiki/Strength"
+        },
+        {
+          "title": "Slay the Spire Wiki · Dexterity",
+          "url": "https://slay-the-spire.fandom.com/wiki/Dexterity"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/en/artifact/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/en/artifact/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/en/artifact/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/en/artifact/",
+      "assets": [
+        "skills/games/slay-the-spire/en/artifact/assets/artifact.svg"
+      ],
+      "imageCount": 1,
+      "section": "combat"
+    },
+    {
+      "id": "slay-the-spire/en/ascension",
+      "slug": "ascension",
+      "name": "slay-the-spire-ascension",
+      "title": "Ascension levels and cumulative modifiers",
+      "description": "Read the selected level and adjust for healing, item limits, harder moves and double bosses.",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Ascension",
+        "Ascender’s Bane",
+        "A20"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Ascension",
+          "url": "https://slay-the-spire.fandom.com/wiki/Ascension"
+        },
+        {
+          "title": "Slay the Spire Wiki · Act 3",
+          "url": "https://slay-the-spire.fandom.com/wiki/Act_3"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/en/ascension/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/en/ascension/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/en/ascension/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/en/ascension/",
+      "assets": [
+        "skills/games/slay-the-spire/en/ascension/assets/ascension.svg"
+      ],
+      "imageCount": 1,
+      "section": "encounters"
+    },
+    {
+      "id": "slay-the-spire/en/attack-math",
+      "slug": "attack-math",
+      "name": "slay-the-spire-attack-math",
+      "title": "Attack multipliers and rounding",
+      "description": "Calculate each hit from base damage, Strength, attacker penalties and target modifiers.",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Strength",
+        "Weak",
+        "Vulnerable",
+        "Wrath"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Strength",
+          "url": "https://slay-the-spire.fandom.com/wiki/Strength"
+        },
+        {
+          "title": "Slay the Spire Wiki · Weak",
+          "url": "https://slay-the-spire.fandom.com/wiki/Weak"
+        },
+        {
+          "title": "Slay the Spire Wiki · Vulnerable",
+          "url": "https://slay-the-spire.fandom.com/wiki/Vulnerable"
+        },
+        {
+          "title": "Slay the Spire Wiki · Wrath",
+          "url": "https://slay-the-spire.fandom.com/wiki/Wrath"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/en/attack-math/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/en/attack-math/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/en/attack-math/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/en/attack-math/",
+      "assets": [
+        "skills/games/slay-the-spire/en/attack-math/assets/attack-math.svg"
+      ],
+      "imageCount": 1,
+      "section": "combat"
+    },
+    {
+      "id": "slay-the-spire/en/block-decay",
+      "slug": "block-decay",
+      "name": "slay-the-spire-block-decay",
+      "title": "Block gain, retention and decay",
+      "description": "Calculate card Block under Frail and compare three ways to carry a shield across turns.",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Block",
+        "Dexterity",
+        "Frail",
+        "Barricade"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Block",
+          "url": "https://slay-the-spire.fandom.com/wiki/Block"
+        },
+        {
+          "title": "Slay the Spire Wiki · Frail",
+          "url": "https://slay-the-spire.fandom.com/wiki/Frail"
+        },
+        {
+          "title": "Slay the Spire Wiki · Calipers",
+          "url": "https://slay-the-spire.fandom.com/wiki/Calipers"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/en/block-decay/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/en/block-decay/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/en/block-decay/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/en/block-decay/",
+      "assets": [
+        "skills/games/slay-the-spire/en/block-decay/assets/block-decay.svg"
+      ],
+      "imageCount": 1,
+      "section": "combat"
+    },
+    {
+      "id": "slay-the-spire/en/boss-relics",
+      "slug": "boss-relics",
+      "name": "slay-the-spire-boss-relics",
+      "title": "Boss relic Energy and hand tradeoffs",
+      "description": "Compare resource locks and card limits with two relics that change hand quality.",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Coffee Dripper",
+        "Fusion Hammer",
+        "Sozu",
+        "Ectoplasm",
+        "Snecko Eye"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Relics",
+          "url": "https://slay-the-spire.fandom.com/wiki/Relics"
+        },
+        {
+          "title": "Slay the Spire Wiki · Runic Pyramid",
+          "url": "https://slay-the-spire.fandom.com/wiki/Runic_Pyramid"
+        },
+        {
+          "title": "Slay the Spire Wiki · Snecko Eye",
+          "url": "https://slay-the-spire.fandom.com/wiki/Snecko_Eye"
+        },
+        {
+          "title": "Slay the Spire Wiki · Velvet Choker",
+          "url": "https://slay-the-spire.fandom.com/wiki/Velvet_Choker"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/en/boss-relics/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/en/boss-relics/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/en/boss-relics/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/en/boss-relics/",
+      "assets": [
+        "skills/games/slay-the-spire/en/boss-relics/assets/boss-relics.svg"
+      ],
+      "imageCount": 1,
+      "section": "items"
+    },
+    {
+      "id": "slay-the-spire/en/card-controls",
+      "slug": "card-controls",
+      "name": "slay-the-spire-card-controls",
+      "title": "Card selection, aiming and End Turn",
+      "description": "Use hand positions, targeting arrows and cancellation before committing Energy.",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Quick Select",
+        "End Turn",
+        "Hotkeys"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Cards",
+          "url": "https://slay-the-spire.fandom.com/wiki/Cards"
+        },
+        {
+          "title": "Slay the Spire Wiki · Intent",
+          "url": "https://slay-the-spire.fandom.com/wiki/Intent"
+        },
+        {
+          "title": "Mega Crit · Weekly Patch 20 · Card Quick Select",
+          "url": "https://steamcommunity.com/games/646570/announcements/detail/1667896941894635355"
+        },
+        {
+          "title": "Mega Crit · Weekly Patch 21 · Channel Lightning",
+          "url": "https://steamcommunity.com/games/646570/announcements/detail/3399531179217665612"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/en/card-controls/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/en/card-controls/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/en/card-controls/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/en/card-controls/",
+      "assets": [
+        "skills/games/slay-the-spire/en/card-controls/assets/card-controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "interface"
+    },
+    {
+      "id": "slay-the-spire/en/card-rewards",
+      "slug": "card-rewards",
+      "name": "slay-the-spire-card-rewards",
+      "title": "Reward selection and rare-card odds",
+      "description": "Compare normal, elite and boss offers and track the hidden rare-card adjustment.",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Skip",
+        "Rarity",
+        "Card Rewards"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Card Rewards",
+          "url": "https://slay-the-spire.fandom.com/wiki/Card_Rewards"
+        },
+        {
+          "title": "Slay the Spire Wiki · Cards",
+          "url": "https://slay-the-spire.fandom.com/wiki/Cards"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/en/card-rewards/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/en/card-rewards/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/en/card-rewards/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/en/card-rewards/",
+      "assets": [
+        "skills/games/slay-the-spire/en/card-rewards/assets/card-rewards.svg"
+      ],
+      "imageCount": 1,
+      "section": "cards"
+    },
+    {
+      "id": "slay-the-spire/en/chests",
+      "slug": "chests",
+      "name": "slay-the-spire-chests",
+      "title": "Chest sizes and linked rewards",
+      "description": "Read relic rarity pools, Gold rolls and the Sapphire Key link before opening a chest.",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Chest",
+        "Sapphire Key",
+        "Cursed Key"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Chest",
+          "url": "https://slay-the-spire.fandom.com/wiki/Chest"
+        },
+        {
+          "title": "Slay the Spire Wiki · Keys",
+          "url": "https://slay-the-spire.fandom.com/wiki/Keys"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/en/chests/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/en/chests/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/en/chests/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/en/chests/",
+      "assets": [
+        "skills/games/slay-the-spire/en/chests/assets/chests.svg"
+      ],
+      "imageCount": 1,
+      "section": "route"
+    },
+    {
+      "id": "slay-the-spire/en/corrupt-heart",
+      "slug": "corrupt-heart",
+      "name": "slay-the-spire-corrupt-heart",
+      "title": "Corrupt Heart damage cap and Beat of Death",
+      "description": "Track per-card damage, Invincible capacity and the recurring two-attack cycle.",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Corrupt Heart",
+        "Beat of Death",
+        "Invincible"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Corrupt Heart",
+          "url": "https://slay-the-spire.fandom.com/wiki/Corrupt_Heart"
+        },
+        {
+          "title": "Slay the Spire Wiki · Piercing Wail",
+          "url": "https://slay-the-spire.fandom.com/wiki/Piercing_Wail"
+        },
+        {
+          "title": "Slay the Spire Wiki · Act 4",
+          "url": "https://slay-the-spire.fandom.com/wiki/Act_4"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/en/corrupt-heart/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/en/corrupt-heart/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/en/corrupt-heart/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/en/corrupt-heart/",
+      "assets": [
+        "skills/games/slay-the-spire/en/corrupt-heart/assets/corrupt-heart.svg"
+      ],
+      "imageCount": 1,
+      "section": "encounters"
+    },
+    {
+      "id": "slay-the-spire/en/deck-editing",
+      "slug": "deck-editing",
+      "name": "slay-the-spire-deck-editing",
+      "title": "Adding, upgrading and removing cards",
+      "description": "Compare draw consistency, Energy cost and immediate combat value before changing the deck.",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Deck",
+        "Remove",
+        "Smith",
+        "Skip"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Card Rewards",
+          "url": "https://slay-the-spire.fandom.com/wiki/Card_Rewards"
+        },
+        {
+          "title": "Slay the Spire Wiki · Rest Site",
+          "url": "https://slay-the-spire.fandom.com/wiki/Rest_Site"
+        },
+        {
+          "title": "Slay the Spire Wiki · Merchant",
+          "url": "https://slay-the-spire.fandom.com/wiki/Merchant"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/en/deck-editing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/en/deck-editing/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/en/deck-editing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/en/deck-editing/",
+      "assets": [
+        "skills/games/slay-the-spire/en/deck-editing/assets/deck-editing.svg"
+      ],
+      "imageCount": 1,
+      "section": "cards"
+    },
+    {
+      "id": "slay-the-spire/en/defect-focus",
+      "slug": "defect-focus",
+      "name": "slay-the-spire-defect-focus",
+      "title": "Defect passive values, Focus and burst output",
+      "description": "Calculate Lightning, Frost, Dark and Plasma output at each trigger.",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Defect",
+        "Focus",
+        "Lightning",
+        "Frost",
+        "Dark",
+        "Plasma"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Orbs",
+          "url": "https://slay-the-spire.fandom.com/wiki/Orbs"
+        },
+        {
+          "title": "Slay the Spire Wiki · Focus",
+          "url": "https://slay-the-spire.fandom.com/wiki/Focus"
+        },
+        {
+          "title": "Slay the Spire Wiki · Loop",
+          "url": "https://slay-the-spire.fandom.com/wiki/Loop"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/en/defect-focus/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/en/defect-focus/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/en/defect-focus/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/en/defect-focus/",
+      "assets": [
+        "skills/games/slay-the-spire/en/defect-focus/assets/defect-focus.svg"
+      ],
+      "imageCount": 1,
+      "section": "characters"
+    },
+    {
+      "id": "slay-the-spire/en/defect-queue",
+      "slug": "defect-queue",
+      "name": "slay-the-spire-defect-queue",
+      "title": "Defect orb slots and rightmost Evoke",
+      "description": "Predict which orb leaves a full queue and distinguish Loop, Dualcast and Recursion.",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Defect",
+        "Channel",
+        "Evoke",
+        "Loop",
+        "Recursion"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Orbs",
+          "url": "https://slay-the-spire.fandom.com/wiki/Orbs"
+        },
+        {
+          "title": "Slay the Spire Wiki · Orb Slots",
+          "url": "https://slay-the-spire.fandom.com/wiki/Orb_Slots"
+        },
+        {
+          "title": "Slay the Spire Wiki · Dualcast",
+          "url": "https://slay-the-spire.fandom.com/wiki/Dualcast"
+        },
+        {
+          "title": "Slay the Spire Wiki · Recursion",
+          "url": "https://slay-the-spire.fandom.com/wiki/Recursion"
+        },
+        {
+          "title": "Slay the Spire Wiki · Loop",
+          "url": "https://slay-the-spire.fandom.com/wiki/Loop"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/en/defect-queue/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/en/defect-queue/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/en/defect-queue/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/en/defect-queue/",
+      "assets": [
+        "skills/games/slay-the-spire/en/defect-queue/assets/defect-queue.svg"
+      ],
+      "imageCount": 1,
+      "section": "characters"
+    },
+    {
+      "id": "slay-the-spire/en/defensive-powers",
+      "slug": "defensive-powers",
+      "name": "slay-the-spire-defensive-powers",
+      "title": "Intangible, Buffer and retaliation",
+      "description": "Resolve repeated hits, reactive damage and end-turn armor without treating them as a single attack.",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Intangible",
+        "Buffer",
+        "Thorns",
+        "Metallicize"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Intangible",
+          "url": "https://slay-the-spire.fandom.com/wiki/Intangible"
+        },
+        {
+          "title": "Slay the Spire Wiki · Buffer",
+          "url": "https://slay-the-spire.fandom.com/wiki/Buffer"
+        },
+        {
+          "title": "Slay the Spire Wiki · Plated Armor",
+          "url": "https://slay-the-spire.fandom.com/wiki/Plated_Armor"
+        },
+        {
+          "title": "Slay the Spire Wiki · Thorns",
+          "url": "https://slay-the-spire.fandom.com/wiki/Thorns"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/en/defensive-powers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/en/defensive-powers/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/en/defensive-powers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/en/defensive-powers/",
+      "assets": [
+        "skills/games/slay-the-spire/en/defensive-powers/assets/defensive-powers.svg"
+      ],
+      "imageCount": 1,
+      "section": "combat"
+    },
+    {
+      "id": "slay-the-spire/en/hand-cycle",
+      "slug": "hand-cycle",
+      "name": "slay-the-spire-hand-cycle",
+      "title": "Hand limit and reshuffle timing",
+      "description": "Predict the next draw, overflow and the cards eligible for a shuffle.",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Hand limit",
+        "Shuffle",
+        "Retain"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Draw Pile",
+          "url": "https://slay-the-spire.fandom.com/wiki/Draw_Pile"
+        },
+        {
+          "title": "Slay the Spire Wiki · Discard Pile",
+          "url": "https://slay-the-spire.fandom.com/wiki/Discard_Pile"
+        },
+        {
+          "title": "Slay the Spire Wiki · Retain",
+          "url": "https://slay-the-spire.fandom.com/wiki/Retain"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/en/hand-cycle/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/en/hand-cycle/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/en/hand-cycle/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/en/hand-cycle/",
+      "assets": [
+        "skills/games/slay-the-spire/en/hand-cycle/assets/hand-cycle.svg"
+      ],
+      "imageCount": 1,
+      "section": "cards"
+    },
+    {
+      "id": "slay-the-spire/en/heart-keys",
+      "slug": "heart-keys",
+      "name": "slay-the-spire-heart-keys",
+      "title": "Three keys and Act 4 access",
+      "description": "Track each key’s opportunity cost and the last chance to open the final act.",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Ruby Key",
+        "Emerald Key",
+        "Sapphire Key",
+        "Act 4"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Keys",
+          "url": "https://slay-the-spire.fandom.com/wiki/Keys"
+        },
+        {
+          "title": "Slay the Spire Wiki · Elites",
+          "url": "https://slay-the-spire.fandom.com/wiki/Elites"
+        },
+        {
+          "title": "Slay the Spire Wiki · Act 4",
+          "url": "https://slay-the-spire.fandom.com/wiki/Act_4"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/en/heart-keys/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/en/heart-keys/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/en/heart-keys/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/en/heart-keys/",
+      "assets": [
+        "skills/games/slay-the-spire/en/heart-keys/assets/heart-keys.svg"
+      ],
+      "imageCount": 1,
+      "section": "route"
+    },
+    {
+      "id": "slay-the-spire/en/hud",
+      "slug": "hud",
+      "name": "slay-the-spire-hud",
+      "title": "Top bar and combat HUD",
+      "description": "Distinguish run resources from combat values and locate the boss preview.",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "HUD",
+        "HP",
+        "Gold",
+        "Floor"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Map locations",
+          "url": "https://slay-the-spire.fandom.com/wiki/Map_locations"
+        },
+        {
+          "title": "Slay the Spire Wiki · Relics",
+          "url": "https://slay-the-spire.fandom.com/wiki/Relics"
+        },
+        {
+          "title": "Slay the Spire Wiki · Potions",
+          "url": "https://slay-the-spire.fandom.com/wiki/Potions"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/en/hud/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/en/hud/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/en/hud/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/en/hud/",
+      "assets": [
+        "skills/games/slay-the-spire/en/hud/assets/hud.svg"
+      ],
+      "imageCount": 1,
+      "section": "interface"
+    },
+    {
+      "id": "slay-the-spire/en/intent-icons",
+      "slug": "intent-icons",
+      "name": "slay-the-spire-intent-icons",
+      "title": "Intent symbols and incoming damage",
+      "description": "Decode mixed actions and total the visible hits before spending Block cards.",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Intent",
+        "Multi-hit",
+        "Runic Dome"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Intent",
+          "url": "https://slay-the-spire.fandom.com/wiki/Intent"
+        },
+        {
+          "title": "Slay the Spire Wiki · Weak",
+          "url": "https://slay-the-spire.fandom.com/wiki/Weak"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/en/intent-icons/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/en/intent-icons/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/en/intent-icons/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/en/intent-icons/",
+      "assets": [
+        "skills/games/slay-the-spire/en/intent-icons/assets/intent-icons.svg"
+      ],
+      "imageCount": 1,
+      "section": "combat"
+    },
+    {
+      "id": "slay-the-spire/en/ironclad-exhaust",
+      "slug": "ironclad-exhaust",
+      "name": "slay-the-spire-ironclad-exhaust",
+      "title": "Ironclad exhaust triggers and Corruption",
+      "description": "Convert exhausted cards into Block and draw while tracking the remaining Skills.",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Ironclad",
+        "Corruption",
+        "Feel No Pain",
+        "Dark Embrace"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Corruption",
+          "url": "https://slay-the-spire.fandom.com/wiki/Corruption"
+        },
+        {
+          "title": "Slay the Spire Wiki · Feel No Pain",
+          "url": "https://slay-the-spire.fandom.com/wiki/Feel_No_Pain"
+        },
+        {
+          "title": "Slay the Spire Wiki · Dark Embrace",
+          "url": "https://slay-the-spire.fandom.com/wiki/Dark_Embrace"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/en/ironclad-exhaust/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/en/ironclad-exhaust/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/en/ironclad-exhaust/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/en/ironclad-exhaust/",
+      "assets": [
+        "skills/games/slay-the-spire/en/ironclad-exhaust/assets/ironclad-exhaust.svg"
+      ],
+      "imageCount": 1,
+      "section": "characters"
+    },
+    {
+      "id": "slay-the-spire/en/ironclad-strength",
+      "slug": "ironclad-strength",
+      "name": "slay-the-spire-ironclad-strength",
+      "title": "Ironclad Strength and HP spending",
+      "description": "Measure Strength per hit and separate immediate HP costs from later recovery.",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Ironclad",
+        "Strength",
+        "Burning Blood",
+        "Offering"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Ironclad",
+          "url": "https://slay-the-spire.fandom.com/wiki/Ironclad"
+        },
+        {
+          "title": "Slay the Spire Wiki · Heavy Blade",
+          "url": "https://slay-the-spire.fandom.com/wiki/Heavy_Blade"
+        },
+        {
+          "title": "Slay the Spire Wiki · Offering",
+          "url": "https://slay-the-spire.fandom.com/wiki/Offering"
+        },
+        {
+          "title": "Slay the Spire Wiki · Burning Blood",
+          "url": "https://slay-the-spire.fandom.com/wiki/Burning_Blood"
+        },
+        {
+          "title": "Slay the Spire Wiki · Reaper",
+          "url": "https://slay-the-spire.fandom.com/wiki/Reaper"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/en/ironclad-strength/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/en/ironclad-strength/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/en/ironclad-strength/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/en/ironclad-strength/",
+      "assets": [
+        "skills/games/slay-the-spire/en/ironclad-strength/assets/ironclad-strength.svg"
+      ],
+      "imageCount": 1,
+      "section": "characters"
+    },
+    {
+      "id": "slay-the-spire/en/keywords",
+      "slug": "keywords",
+      "name": "slay-the-spire-keywords",
+      "title": "Card keywords and cost symbols",
+      "description": "Read opening placement, end-turn behavior, X costs and kill conditions.",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Innate",
+        "Ethereal",
+        "Exhaust",
+        "X-cost",
+        "Fatal"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Innate",
+          "url": "https://slay-the-spire.fandom.com/wiki/Innate"
+        },
+        {
+          "title": "Slay the Spire Wiki · Ethereal",
+          "url": "https://slay-the-spire.fandom.com/wiki/Ethereal"
+        },
+        {
+          "title": "Slay the Spire Wiki · Fatal",
+          "url": "https://slay-the-spire.fandom.com/wiki/Fatal"
+        },
+        {
+          "title": "Slay the Spire Wiki · Scry",
+          "url": "https://slay-the-spire.fandom.com/wiki/Scry"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/en/keywords/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/en/keywords/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/en/keywords/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/en/keywords/",
+      "assets": [
+        "skills/games/slay-the-spire/en/keywords/assets/keywords.svg"
+      ],
+      "imageCount": 1,
+      "section": "cards"
+    },
+    {
+      "id": "slay-the-spire/en/map-nodes",
+      "slug": "map-nodes",
+      "name": "slay-the-spire-map-nodes",
+      "title": "Map symbols, branches and encounter pools",
+      "description": "Trace connected rooms and count the easier hallway fights in each act.",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Map",
+        "Elite",
+        "Boss",
+        "Act"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Map locations",
+          "url": "https://slay-the-spire.fandom.com/wiki/Map_locations"
+        },
+        {
+          "title": "Slay the Spire Wiki · Monsters",
+          "url": "https://slay-the-spire.fandom.com/wiki/Monsters"
+        },
+        {
+          "title": "Slay the Spire Wiki · Elites",
+          "url": "https://slay-the-spire.fandom.com/wiki/Elites"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/en/map-nodes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/en/map-nodes/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/en/map-nodes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/en/map-nodes/",
+      "assets": [
+        "skills/games/slay-the-spire/en/map-nodes/assets/map-nodes.svg"
+      ],
+      "imageCount": 1,
+      "section": "route"
+    },
+    {
+      "id": "slay-the-spire/en/merchant",
+      "slug": "merchant",
+      "name": "slay-the-spire-merchant",
+      "title": "Merchant inventory, sales and removal",
+      "description": "Budget for each shelf, one removal and Courier replacements before buying.",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Merchant",
+        "On Sale",
+        "The Courier",
+        "Removal"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Merchant",
+          "url": "https://slay-the-spire.fandom.com/wiki/Merchant"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/en/merchant/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/en/merchant/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/en/merchant/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/en/merchant/",
+      "assets": [
+        "skills/games/slay-the-spire/en/merchant/assets/merchant.svg"
+      ],
+      "imageCount": 1,
+      "section": "items"
+    },
+    {
+      "id": "slay-the-spire/en/neow",
+      "slug": "neow",
+      "name": "slay-the-spire-neow",
+      "title": "Neow’s opening blessings",
+      "description": "Compare the short offer, paid trades and starter relic exchange against the first map.",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Neow",
+        "Neow’s Lament",
+        "Boss swap"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Neow",
+          "url": "https://slay-the-spire.fandom.com/wiki/Neow"
+        },
+        {
+          "title": "Slay the Spire Wiki · Neow's Lament",
+          "url": "https://slay-the-spire.fandom.com/wiki/Neow's_Lament"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/en/neow/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/en/neow/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/en/neow/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/en/neow/",
+      "assets": [
+        "skills/games/slay-the-spire/en/neow/assets/neow.svg"
+      ],
+      "imageCount": 1,
+      "section": "route"
+    },
+    {
+      "id": "slay-the-spire/en/pile-inspection",
+      "slug": "pile-inspection",
+      "name": "slay-the-spire-pile-inspection",
+      "title": "Deck, combat piles and Peek",
+      "description": "Locate a missing card and inspect the battlefield during a pending choice.",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Draw Pile",
+        "Discard Pile",
+        "Exhaust Pile",
+        "Peek"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Draw Pile",
+          "url": "https://slay-the-spire.fandom.com/wiki/Draw_Pile"
+        },
+        {
+          "title": "Slay the Spire Wiki · Discard Pile",
+          "url": "https://slay-the-spire.fandom.com/wiki/Discard_Pile"
+        },
+        {
+          "title": "Slay the Spire Wiki · Exhaust",
+          "url": "https://slay-the-spire.fandom.com/wiki/Exhaust"
+        },
+        {
+          "title": "Mega Crit · Weekly Patch 6 · Pile hotkeys",
+          "url": "https://steamcommunity.com/games/646570/announcements/detail/1593577406798399668"
+        },
+        {
+          "title": "Mega Crit · Character 4 Progress Report #7 · Peek",
+          "url": "https://steamcommunity.com/games/646570/announcements/detail/1579000950146700987"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/en/pile-inspection/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/en/pile-inspection/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/en/pile-inspection/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/en/pile-inspection/",
+      "assets": [
+        "skills/games/slay-the-spire/en/pile-inspection/assets/pile-inspection.svg"
+      ],
+      "imageCount": 1,
+      "section": "interface"
+    },
+    {
+      "id": "slay-the-spire/en/potions",
+      "slug": "potions",
+      "name": "slay-the-spire-potions",
+      "title": "Potion slots, targeting and revival order",
+      "description": "Manage a full belt and resolve Fairy in a Bottle, Lizard Tail and blocked healing.",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Drink",
+        "Throw",
+        "Discard",
+        "Fairy in a Bottle",
+        "Lizard Tail"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Potions",
+          "url": "https://slay-the-spire.fandom.com/wiki/Potions"
+        },
+        {
+          "title": "Slay the Spire Wiki · Sacred Bark",
+          "url": "https://slay-the-spire.fandom.com/wiki/Sacred_Bark"
+        },
+        {
+          "title": "Slay the Spire Wiki · Lizard Tail",
+          "url": "https://slay-the-spire.fandom.com/wiki/Lizard_Tail"
+        },
+        {
+          "title": "Slay the Spire Wiki · Mark of the Bloom",
+          "url": "https://slay-the-spire.fandom.com/wiki/Mark_of_the_Bloom"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/en/potions/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/en/potions/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/en/potions/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/en/potions/",
+      "assets": [
+        "skills/games/slay-the-spire/en/potions/assets/potions.svg"
+      ],
+      "imageCount": 1,
+      "section": "items"
+    },
+    {
+      "id": "slay-the-spire/en/relic-counters",
+      "slug": "relic-counters",
+      "name": "slay-the-spire-relic-counters",
+      "title": "Carryover counters and trigger thresholds",
+      "description": "Prepare attack, card, turn and shuffle counters for the next combat.",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Pen Nib",
+        "Ink Bottle",
+        "Nunchaku",
+        "Happy Flower",
+        "Sundial"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Pen Nib",
+          "url": "https://slay-the-spire.fandom.com/wiki/Pen_Nib"
+        },
+        {
+          "title": "Slay the Spire Wiki · Ink Bottle",
+          "url": "https://slay-the-spire.fandom.com/wiki/Ink_Bottle"
+        },
+        {
+          "title": "Slay the Spire Wiki · Happy Flower",
+          "url": "https://slay-the-spire.fandom.com/wiki/Happy_Flower"
+        },
+        {
+          "title": "Slay the Spire Wiki · Sundial",
+          "url": "https://slay-the-spire.fandom.com/wiki/Sundial"
+        },
+        {
+          "title": "Slay the Spire Wiki · Nunchaku",
+          "url": "https://slay-the-spire.fandom.com/wiki/Nunchaku"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/en/relic-counters/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/en/relic-counters/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/en/relic-counters/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/en/relic-counters/",
+      "assets": [
+        "skills/games/slay-the-spire/en/relic-counters/assets/relic-counters.svg"
+      ],
+      "imageCount": 1,
+      "section": "items"
+    },
+    {
+      "id": "slay-the-spire/en/relic-types",
+      "slug": "relic-types",
+      "name": "slay-the-spire-relic-types",
+      "title": "Relic tiers, triggers and charges",
+      "description": "Read the relic strip and distinguish permanent effects from limited charges.",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Relic",
+        "Starter",
+        "Shop",
+        "Boss"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Relics",
+          "url": "https://slay-the-spire.fandom.com/wiki/Relics"
+        },
+        {
+          "title": "Slay the Spire Wiki · Chest",
+          "url": "https://slay-the-spire.fandom.com/wiki/Chest"
+        },
+        {
+          "title": "Slay the Spire Wiki · Merchant",
+          "url": "https://slay-the-spire.fandom.com/wiki/Merchant"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/en/relic-types/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/en/relic-types/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/en/relic-types/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/en/relic-types/",
+      "assets": [
+        "skills/games/slay-the-spire/en/relic-types/assets/relic-types.svg"
+      ],
+      "imageCount": 1,
+      "section": "items"
+    },
+    {
+      "id": "slay-the-spire/en/rest-sites",
+      "slug": "rest-sites",
+      "name": "slay-the-spire-rest-sites",
+      "title": "Rest Site actions and locked options",
+      "description": "Compare healing, card upgrades, Recall and relic-specific actions at a campfire.",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Rest",
+        "Smith",
+        "Recall",
+        "Lift",
+        "Toke",
+        "Dig"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Rest Site",
+          "url": "https://slay-the-spire.fandom.com/wiki/Rest_Site"
+        },
+        {
+          "title": "Slay the Spire Wiki · Coffee Dripper",
+          "url": "https://slay-the-spire.fandom.com/wiki/Coffee_Dripper"
+        },
+        {
+          "title": "Slay the Spire Wiki · Fusion Hammer",
+          "url": "https://slay-the-spire.fandom.com/wiki/Fusion_Hammer"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/en/rest-sites/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/en/rest-sites/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/en/rest-sites/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/en/rest-sites/",
+      "assets": [
+        "skills/games/slay-the-spire/en/rest-sites/assets/rest-sites.svg"
+      ],
+      "imageCount": 1,
+      "section": "route"
+    },
+    {
+      "id": "slay-the-spire/en/settings-save",
+      "slug": "settings-save",
+      "name": "slay-the-spire-settings-save",
+      "title": "Settings, Save & Quit and Abandon Run",
+      "description": "Adjust animation speed and confirmation behavior and identify what Continue restores.",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Fast Mode",
+        "Screen Shake",
+        "Save",
+        "Abandon Run"
+      ],
+      "sources": [
+        {
+          "title": "Mega Crit · Weekly Patch 11 · Fast Mode",
+          "url": "https://steamcommunity.com/games/646570/announcements/detail/1672394834662690107"
+        },
+        {
+          "title": "Mega Crit · Weekly Patch 17 · Abandon Run and Save & Quit",
+          "url": "https://steamcommunity.com/games/646570/announcements/detail/1670146840103360228"
+        },
+        {
+          "title": "Mega Crit · Weekly Patch 20 · Card Quick Select",
+          "url": "https://steamcommunity.com/games/646570/announcements/detail/1667896941894635355"
+        },
+        {
+          "title": "Mega Crit · Weekly Patch 22 · Input Settings",
+          "url": "https://steamcommunity.com/games/646570/announcements/detail/1667898210977004105"
+        },
+        {
+          "title": "Slay the Spire Wiki · Technical Issues and Troubleshooting",
+          "url": "https://slay-the-spire.fandom.com/wiki/Technical_Issues_and_Troubleshooting"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/en/settings-save/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/en/settings-save/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/en/settings-save/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/en/settings-save/",
+      "assets": [
+        "skills/games/slay-the-spire/en/settings-save/assets/settings-save.svg"
+      ],
+      "imageCount": 1,
+      "section": "interface"
+    },
+    {
+      "id": "slay-the-spire/en/silent-discard",
+      "slug": "silent-discard",
+      "name": "slay-the-spire-silent-discard",
+      "title": "Silent discard choices and draw capacity",
+      "description": "Time Acrobatics, Reflex and Tactician around hand size and Energy.",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Silent",
+        "Acrobatics",
+        "Tactician",
+        "Reflex"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Silent",
+          "url": "https://slay-the-spire.fandom.com/wiki/Silent"
+        },
+        {
+          "title": "Slay the Spire Wiki · Acrobatics",
+          "url": "https://slay-the-spire.fandom.com/wiki/Acrobatics"
+        },
+        {
+          "title": "Slay the Spire Wiki · Tactician",
+          "url": "https://slay-the-spire.fandom.com/wiki/Tactician"
+        },
+        {
+          "title": "Slay the Spire Wiki · Reflex",
+          "url": "https://slay-the-spire.fandom.com/wiki/Reflex"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/en/silent-discard/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/en/silent-discard/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/en/silent-discard/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/en/silent-discard/",
+      "assets": [
+        "skills/games/slay-the-spire/en/silent-discard/assets/silent-discard.svg"
+      ],
+      "imageCount": 1,
+      "section": "characters"
+    },
+    {
+      "id": "slay-the-spire/en/silent-poison",
+      "slug": "silent-poison",
+      "name": "slay-the-spire-silent-poison",
+      "title": "Silent Poison, Shivs and attack suppression",
+      "description": "Compare delayed Poison lethal with per-card costs and one-turn Strength loss.",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Silent",
+        "Poison",
+        "Catalyst",
+        "Shiv",
+        "Piercing Wail"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Poison",
+          "url": "https://slay-the-spire.fandom.com/wiki/Poison"
+        },
+        {
+          "title": "Slay the Spire Wiki · Catalyst",
+          "url": "https://slay-the-spire.fandom.com/wiki/Catalyst"
+        },
+        {
+          "title": "Slay the Spire Wiki · Shiv",
+          "url": "https://slay-the-spire.fandom.com/wiki/Shiv"
+        },
+        {
+          "title": "Slay the Spire Wiki · Piercing Wail",
+          "url": "https://slay-the-spire.fandom.com/wiki/Piercing_Wail"
+        },
+        {
+          "title": "Slay the Spire Wiki · Time Eater",
+          "url": "https://slay-the-spire.fandom.com/wiki/Time_Eater"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/en/silent-poison/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/en/silent-poison/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/en/silent-poison/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/en/silent-poison/",
+      "assets": [
+        "skills/games/slay-the-spire/en/silent-poison/assets/silent-poison.svg"
+      ],
+      "imageCount": 1,
+      "section": "characters"
+    },
+    {
+      "id": "slay-the-spire/en/spire-pair",
+      "slug": "spire-pair",
+      "name": "slay-the-spire-spire-pair",
+      "title": "Spire Shield and Spear facing rules",
+      "description": "Control Back Attack with the last targeted play and plan around top-deck Burns.",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Surrounded",
+        "Back Attack",
+        "Spire Shield",
+        "Spire Spear"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Spire Shield and Spire Spear",
+          "url": "https://slay-the-spire.fandom.com/wiki/Spire_Shield_and_Spire_Spear"
+        },
+        {
+          "title": "Slay the Spire Wiki · Act 4",
+          "url": "https://slay-the-spire.fandom.com/wiki/Act_4"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/en/spire-pair/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/en/spire-pair/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/en/spire-pair/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/en/spire-pair/",
+      "assets": [
+        "skills/games/slay-the-spire/en/spire-pair/assets/spire-pair.svg"
+      ],
+      "imageCount": 1,
+      "section": "encounters"
+    },
+    {
+      "id": "slay-the-spire/en/statuses",
+      "slug": "statuses",
+      "name": "slay-the-spire-statuses",
+      "title": "Status cards and persistent curses",
+      "description": "Identify when a dead draw costs Energy, deals damage or leaves the deck.",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Wound",
+        "Dazed",
+        "Burn",
+        "Slimed",
+        "Void",
+        "Curse"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Status",
+          "url": "https://slay-the-spire.fandom.com/wiki/Status"
+        },
+        {
+          "title": "Slay the Spire Wiki · Curse",
+          "url": "https://slay-the-spire.fandom.com/wiki/Curse"
+        },
+        {
+          "title": "Slay the Spire Wiki · Burn",
+          "url": "https://slay-the-spire.fandom.com/wiki/Burn"
+        },
+        {
+          "title": "Slay the Spire Wiki · Void",
+          "url": "https://slay-the-spire.fandom.com/wiki/Void"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/en/statuses/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/en/statuses/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/en/statuses/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/en/statuses/",
+      "assets": [
+        "skills/games/slay-the-spire/en/statuses/assets/statuses.svg"
+      ],
+      "imageCount": 1,
+      "section": "cards"
+    },
+    {
+      "id": "slay-the-spire/en/turn-cycle",
+      "slug": "turn-cycle",
+      "name": "slay-the-spire-turn-cycle",
+      "title": "Turn cycle and automatic effects",
+      "description": "Track the Energy refill, draw, hand cleanup and enemy actions around End Turn.",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Energy",
+        "Draw",
+        "End Turn"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Energy",
+          "url": "https://slay-the-spire.fandom.com/wiki/Energy"
+        },
+        {
+          "title": "Slay the Spire Wiki · Retain",
+          "url": "https://slay-the-spire.fandom.com/wiki/Retain"
+        },
+        {
+          "title": "Slay the Spire Wiki · Orbs",
+          "url": "https://slay-the-spire.fandom.com/wiki/Orbs"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/en/turn-cycle/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/en/turn-cycle/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/en/turn-cycle/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/en/turn-cycle/",
+      "assets": [
+        "skills/games/slay-the-spire/en/turn-cycle/assets/turn-cycle.svg"
+      ],
+      "imageCount": 1,
+      "section": "combat"
+    },
+    {
+      "id": "slay-the-spire/en/unknown-rooms",
+      "slug": "unknown-rooms",
+      "name": "slay-the-spire-unknown-rooms",
+      "title": "Unknown rooms and event costs",
+      "description": "Estimate changing question-mark odds and read irreversible event branches.",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Events",
+        "Unknown Location",
+        "Juzu Bracelet"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Unknown Location",
+          "url": "https://slay-the-spire.fandom.com/wiki/Unknown_Location"
+        },
+        {
+          "title": "Slay the Spire Wiki · Events",
+          "url": "https://slay-the-spire.fandom.com/wiki/Events"
+        },
+        {
+          "title": "Slay the Spire Wiki · Golden Idol",
+          "url": "https://slay-the-spire.fandom.com/wiki/Golden_Idol"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/en/unknown-rooms/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/en/unknown-rooms/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/en/unknown-rooms/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/en/unknown-rooms/",
+      "assets": [
+        "skills/games/slay-the-spire/en/unknown-rooms/assets/unknown-rooms.svg"
+      ],
+      "imageCount": 1,
+      "section": "route"
+    },
+    {
+      "id": "slay-the-spire/en/watcher-scry",
+      "slug": "watcher-scry",
+      "name": "slay-the-spire-watcher-scry",
+      "title": "Watcher Scry, Retain and stance returns",
+      "description": "Choose which cards to discard from the top and preserve a stance exit across turns.",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Watcher",
+        "Scry",
+        "Retain",
+        "Establishment"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Scry",
+          "url": "https://slay-the-spire.fandom.com/wiki/Scry"
+        },
+        {
+          "title": "Slay the Spire Wiki · Retain",
+          "url": "https://slay-the-spire.fandom.com/wiki/Retain"
+        },
+        {
+          "title": "Slay the Spire Wiki · Establishment",
+          "url": "https://slay-the-spire.fandom.com/wiki/Establishment"
+        },
+        {
+          "title": "Slay the Spire Wiki · Watcher",
+          "url": "https://slay-the-spire.fandom.com/wiki/Watcher"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/en/watcher-scry/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/en/watcher-scry/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/en/watcher-scry/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/en/watcher-scry/",
+      "assets": [
+        "skills/games/slay-the-spire/en/watcher-scry/assets/watcher-scry.svg"
+      ],
+      "imageCount": 1,
+      "section": "characters"
+    },
+    {
+      "id": "slay-the-spire/en/watcher-stances",
+      "slug": "watcher-stances",
+      "name": "slay-the-spire-watcher-stances",
+      "title": "Watcher stance changes and Energy timing",
+      "description": "Calculate Calm exits, Wrath exposure and ten-Mantra Divinity turns.",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "Watcher",
+        "Calm",
+        "Wrath",
+        "Divinity",
+        "Mantra"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Calm",
+          "url": "https://slay-the-spire.fandom.com/wiki/Calm"
+        },
+        {
+          "title": "Slay the Spire Wiki · Wrath",
+          "url": "https://slay-the-spire.fandom.com/wiki/Wrath"
+        },
+        {
+          "title": "Slay the Spire Wiki · Divinity",
+          "url": "https://slay-the-spire.fandom.com/wiki/Divinity"
+        },
+        {
+          "title": "Slay the Spire Wiki · Mantra",
+          "url": "https://slay-the-spire.fandom.com/wiki/Mantra"
+        },
+        {
+          "title": "Slay the Spire Wiki · Eruption",
+          "url": "https://slay-the-spire.fandom.com/wiki/Eruption"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/en/watcher-stances/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/en/watcher-stances/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/en/watcher-stances/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/en/watcher-stances/",
+      "assets": [
+        "skills/games/slay-the-spire/en/watcher-stances/assets/watcher-stances.svg"
+      ],
+      "imageCount": 1,
+      "section": "characters"
+    },
+    {
+      "id": "slay-the-spire/zh-CN/act-one",
+      "slug": "act-one",
+      "name": "slay-the-spire-act-one",
+      "title": "第一幕精英触发与首领阈值",
+      "description": "识别激怒、睡眠、晕眩分布、分裂、六连击和形态转换。",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "地精大块头",
+        "乐加维林",
+        "哨卫",
+        "六火亡魂",
+        "守护者"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Gremlin Nob",
+          "url": "https://slay-the-spire.fandom.com/wiki/Gremlin_Nob"
+        },
+        {
+          "title": "Slay the Spire Wiki · Lagavulin",
+          "url": "https://slay-the-spire.fandom.com/wiki/Lagavulin"
+        },
+        {
+          "title": "Slay the Spire Wiki · Sentry",
+          "url": "https://slay-the-spire.fandom.com/wiki/Sentry"
+        },
+        {
+          "title": "Slay the Spire Wiki · Slime Boss",
+          "url": "https://slay-the-spire.fandom.com/wiki/Slime_Boss"
+        },
+        {
+          "title": "Slay the Spire Wiki · Hexaghost",
+          "url": "https://slay-the-spire.fandom.com/wiki/Hexaghost"
+        },
+        {
+          "title": "Slay the Spire Wiki · The Guardian",
+          "url": "https://slay-the-spire.fandom.com/wiki/The_Guardian"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/zh-CN/act-one/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/zh-CN/act-one/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/zh-CN/act-one/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/zh-CN/act-one/",
+      "assets": [
+        "skills/games/slay-the-spire/zh-CN/act-one/assets/act-one.svg"
+      ],
+      "imageCount": 1,
+      "section": "encounters"
+    },
+    {
+      "id": "slay-the-spire/zh-CN/act-three",
+      "slug": "act-three",
+      "name": "slay-the-spire-act-three",
+      "title": "第三幕计数、召唤与首领阶段",
+      "description": "处理缓慢、无实体、匕首、时间扭曲、好奇与双首领交替行动。",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "时间吞噬者",
+        "觉醒者",
+        "甜圈",
+        "八体",
+        "拜蛇术士"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Giant Head",
+          "url": "https://slay-the-spire.fandom.com/wiki/Giant_Head"
+        },
+        {
+          "title": "Slay the Spire Wiki · Nemesis",
+          "url": "https://slay-the-spire.fandom.com/wiki/Nemesis"
+        },
+        {
+          "title": "Slay the Spire Wiki · Reptomancer",
+          "url": "https://slay-the-spire.fandom.com/wiki/Reptomancer"
+        },
+        {
+          "title": "Slay the Spire Wiki · Time Eater",
+          "url": "https://slay-the-spire.fandom.com/wiki/Time_Eater"
+        },
+        {
+          "title": "Slay the Spire Wiki · Awakened One",
+          "url": "https://slay-the-spire.fandom.com/wiki/Awakened_One"
+        },
+        {
+          "title": "Slay the Spire Wiki · Donu and Deca",
+          "url": "https://slay-the-spire.fandom.com/wiki/Donu_and_Deca"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/zh-CN/act-three/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/zh-CN/act-three/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/zh-CN/act-three/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/zh-CN/act-three/",
+      "assets": [
+        "skills/games/slay-the-spire/zh-CN/act-three/assets/act-three.svg"
+      ],
+      "imageCount": 1,
+      "section": "encounters"
+    },
+    {
+      "id": "slay-the-spire/zh-CN/act-two",
+      "slug": "act-two",
+      "name": "slay-the-spire-act-two",
+      "title": "第二幕集火目标与首领循环",
+      "description": "识别召唤、缠绕、递增连刺、清除减益与固定爆发回合。",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "奴隶贩子",
+        "地精首领",
+        "扎人的书",
+        "收藏家",
+        "第一勇士"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Book of Stabbing",
+          "url": "https://slay-the-spire.fandom.com/wiki/Book_of_Stabbing"
+        },
+        {
+          "title": "Slay the Spire Wiki · Slavers",
+          "url": "https://slay-the-spire.fandom.com/wiki/Slavers"
+        },
+        {
+          "title": "Slay the Spire Wiki · Gremlin Leader",
+          "url": "https://slay-the-spire.fandom.com/wiki/Gremlin_Leader"
+        },
+        {
+          "title": "Slay the Spire Wiki · The Champ",
+          "url": "https://slay-the-spire.fandom.com/wiki/The_Champ"
+        },
+        {
+          "title": "Slay the Spire Wiki · The Collector",
+          "url": "https://slay-the-spire.fandom.com/wiki/The_Collector"
+        },
+        {
+          "title": "Slay the Spire Wiki · Bronze Automaton",
+          "url": "https://slay-the-spire.fandom.com/wiki/Bronze_Automaton"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/zh-CN/act-two/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/zh-CN/act-two/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/zh-CN/act-two/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/zh-CN/act-two/",
+      "assets": [
+        "skills/games/slay-the-spire/zh-CN/act-two/assets/act-two.svg"
+      ],
+      "imageCount": 1,
+      "section": "encounters"
+    },
+    {
+      "id": "slay-the-spire/zh-CN/artifact",
+      "slug": "artifact",
+      "name": "slay-the-spire-artifact",
+      "title": "负面效果层数与人工制品时机",
+      "description": "辨别属性变化、持续回合与延迟扣减，保住临时强化。",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "人工制品",
+        "类固醇药水",
+        "速度药水"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Artifact",
+          "url": "https://slay-the-spire.fandom.com/wiki/Artifact"
+        },
+        {
+          "title": "Slay the Spire Wiki · Strength",
+          "url": "https://slay-the-spire.fandom.com/wiki/Strength"
+        },
+        {
+          "title": "Slay the Spire Wiki · Dexterity",
+          "url": "https://slay-the-spire.fandom.com/wiki/Dexterity"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/zh-CN/artifact/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/zh-CN/artifact/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/zh-CN/artifact/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/zh-CN/artifact/",
+      "assets": [
+        "skills/games/slay-the-spire/zh-CN/artifact/assets/artifact.svg"
+      ],
+      "imageCount": 1,
+      "section": "combat"
+    },
+    {
+      "id": "slay-the-spire/zh-CN/ascension",
+      "slug": "ascension",
+      "name": "slay-the-spire-ascension",
+      "title": "进阶等级与累积修正",
+      "description": "根据所选进阶修正回血、物品限制、敌人招式和双首领预期。",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "进阶",
+        "进阶之灾",
+        "进阶20"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Ascension",
+          "url": "https://slay-the-spire.fandom.com/wiki/Ascension"
+        },
+        {
+          "title": "Slay the Spire Wiki · Act 3",
+          "url": "https://slay-the-spire.fandom.com/wiki/Act_3"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/zh-CN/ascension/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/zh-CN/ascension/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/zh-CN/ascension/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/zh-CN/ascension/",
+      "assets": [
+        "skills/games/slay-the-spire/zh-CN/ascension/assets/ascension.svg"
+      ],
+      "imageCount": 1,
+      "section": "encounters"
+    },
+    {
+      "id": "slay-the-spire/zh-CN/attack-math",
+      "slug": "attack-math",
+      "name": "slay-the-spire-attack-math",
+      "title": "攻击倍率与取整",
+      "description": "从基础伤害、力量、攻击方减益和目标状态推算每段伤害。",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "力量",
+        "虚弱",
+        "易伤",
+        "愤怒"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Strength",
+          "url": "https://slay-the-spire.fandom.com/wiki/Strength"
+        },
+        {
+          "title": "Slay the Spire Wiki · Weak",
+          "url": "https://slay-the-spire.fandom.com/wiki/Weak"
+        },
+        {
+          "title": "Slay the Spire Wiki · Vulnerable",
+          "url": "https://slay-the-spire.fandom.com/wiki/Vulnerable"
+        },
+        {
+          "title": "Slay the Spire Wiki · Wrath",
+          "url": "https://slay-the-spire.fandom.com/wiki/Wrath"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/zh-CN/attack-math/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/zh-CN/attack-math/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/zh-CN/attack-math/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/zh-CN/attack-math/",
+      "assets": [
+        "skills/games/slay-the-spire/zh-CN/attack-math/assets/attack-math.svg"
+      ],
+      "imageCount": 1,
+      "section": "combat"
+    },
+    {
+      "id": "slay-the-spire/zh-CN/block-decay",
+      "slug": "block-decay",
+      "name": "slay-the-spire-block-decay",
+      "title": "格挡获取、保留与衰减",
+      "description": "计算脆弱下的卡牌格挡，比较三种跨回合保留方式。",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "格挡",
+        "敏捷",
+        "脆弱",
+        "壁垒"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Block",
+          "url": "https://slay-the-spire.fandom.com/wiki/Block"
+        },
+        {
+          "title": "Slay the Spire Wiki · Frail",
+          "url": "https://slay-the-spire.fandom.com/wiki/Frail"
+        },
+        {
+          "title": "Slay the Spire Wiki · Calipers",
+          "url": "https://slay-the-spire.fandom.com/wiki/Calipers"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/zh-CN/block-decay/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/zh-CN/block-decay/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/zh-CN/block-decay/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/zh-CN/block-decay/",
+      "assets": [
+        "skills/games/slay-the-spire/zh-CN/block-decay/assets/block-decay.svg"
+      ],
+      "imageCount": 1,
+      "section": "combat"
+    },
+    {
+      "id": "slay-the-spire/zh-CN/boss-relics",
+      "slug": "boss-relics",
+      "name": "slay-the-spire-boss-relics",
+      "title": "首领遗物的能量与手牌取舍",
+      "description": "比较资源限制、出牌上限和两种改变手牌结构的遗物。",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "咖啡滤杯",
+        "融合之锤",
+        "添水",
+        "灵体外质",
+        "异蛇之眼"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Relics",
+          "url": "https://slay-the-spire.fandom.com/wiki/Relics"
+        },
+        {
+          "title": "Slay the Spire Wiki · Runic Pyramid",
+          "url": "https://slay-the-spire.fandom.com/wiki/Runic_Pyramid"
+        },
+        {
+          "title": "Slay the Spire Wiki · Snecko Eye",
+          "url": "https://slay-the-spire.fandom.com/wiki/Snecko_Eye"
+        },
+        {
+          "title": "Slay the Spire Wiki · Velvet Choker",
+          "url": "https://slay-the-spire.fandom.com/wiki/Velvet_Choker"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/zh-CN/boss-relics/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/zh-CN/boss-relics/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/zh-CN/boss-relics/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/zh-CN/boss-relics/",
+      "assets": [
+        "skills/games/slay-the-spire/zh-CN/boss-relics/assets/boss-relics.svg"
+      ],
+      "imageCount": 1,
+      "section": "items"
+    },
+    {
+      "id": "slay-the-spire/zh-CN/card-controls",
+      "slug": "card-controls",
+      "name": "slay-the-spire-card-controls",
+      "title": "选牌、指定目标与结束回合",
+      "description": "按手牌位置选牌，通过箭头瞄准目标，在消耗能量前取消选择。",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "快速选牌",
+        "结束回合",
+        "快捷键"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Cards",
+          "url": "https://slay-the-spire.fandom.com/wiki/Cards"
+        },
+        {
+          "title": "Slay the Spire Wiki · Intent",
+          "url": "https://slay-the-spire.fandom.com/wiki/Intent"
+        },
+        {
+          "title": "Mega Crit · Weekly Patch 20 · Card Quick Select",
+          "url": "https://steamcommunity.com/games/646570/announcements/detail/1667896941894635355"
+        },
+        {
+          "title": "Mega Crit · Weekly Patch 21 · Channel Lightning",
+          "url": "https://steamcommunity.com/games/646570/announcements/detail/3399531179217665612"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/zh-CN/card-controls/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/zh-CN/card-controls/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/zh-CN/card-controls/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/zh-CN/card-controls/",
+      "assets": [
+        "skills/games/slay-the-spire/zh-CN/card-controls/assets/card-controls.svg"
+      ],
+      "imageCount": 1,
+      "section": "interface"
+    },
+    {
+      "id": "slay-the-spire/zh-CN/card-rewards",
+      "slug": "card-rewards",
+      "name": "slay-the-spire-card-rewards",
+      "title": "选牌奖励与稀有牌概率",
+      "description": "比较普通、精英和首领奖励，估算隐藏的稀有牌概率修正。",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "跳过",
+        "稀有度",
+        "卡牌奖励"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Card Rewards",
+          "url": "https://slay-the-spire.fandom.com/wiki/Card_Rewards"
+        },
+        {
+          "title": "Slay the Spire Wiki · Cards",
+          "url": "https://slay-the-spire.fandom.com/wiki/Cards"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/zh-CN/card-rewards/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/zh-CN/card-rewards/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/zh-CN/card-rewards/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/zh-CN/card-rewards/",
+      "assets": [
+        "skills/games/slay-the-spire/zh-CN/card-rewards/assets/card-rewards.svg"
+      ],
+      "imageCount": 1,
+      "section": "cards"
+    },
+    {
+      "id": "slay-the-spire/zh-CN/chests",
+      "slug": "chests",
+      "name": "slay-the-spire-chests",
+      "title": "宝箱大小与关联奖励",
+      "description": "开箱时区分遗物稀有度、额外金币与蓝宝石钥匙的关联。",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "宝箱",
+        "蓝宝石钥匙",
+        "诅咒钥匙"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Chest",
+          "url": "https://slay-the-spire.fandom.com/wiki/Chest"
+        },
+        {
+          "title": "Slay the Spire Wiki · Keys",
+          "url": "https://slay-the-spire.fandom.com/wiki/Keys"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/zh-CN/chests/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/zh-CN/chests/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/zh-CN/chests/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/zh-CN/chests/",
+      "assets": [
+        "skills/games/slay-the-spire/zh-CN/chests/assets/chests.svg"
+      ],
+      "imageCount": 1,
+      "section": "route"
+    },
+    {
+      "id": "slay-the-spire/zh-CN/corrupt-heart",
+      "slug": "corrupt-heart",
+      "name": "slay-the-spire-corrupt-heart",
+      "title": "腐化之心的伤害上限与死亡律动",
+      "description": "追踪每张牌的伤害、坚不可摧余量和反复出现的双攻击周期。",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "腐化之心",
+        "死亡律动",
+        "坚不可摧"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Corrupt Heart",
+          "url": "https://slay-the-spire.fandom.com/wiki/Corrupt_Heart"
+        },
+        {
+          "title": "Slay the Spire Wiki · Piercing Wail",
+          "url": "https://slay-the-spire.fandom.com/wiki/Piercing_Wail"
+        },
+        {
+          "title": "Slay the Spire Wiki · Act 4",
+          "url": "https://slay-the-spire.fandom.com/wiki/Act_4"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/zh-CN/corrupt-heart/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/zh-CN/corrupt-heart/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/zh-CN/corrupt-heart/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/zh-CN/corrupt-heart/",
+      "assets": [
+        "skills/games/slay-the-spire/zh-CN/corrupt-heart/assets/corrupt-heart.svg"
+      ],
+      "imageCount": 1,
+      "section": "encounters"
+    },
+    {
+      "id": "slay-the-spire/zh-CN/deck-editing",
+      "slug": "deck-editing",
+      "name": "slay-the-spire-deck-editing",
+      "title": "加牌、升级与删牌",
+      "description": "调整牌组前比较抽取稳定性、能量负担和眼前战力。",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "牌组",
+        "移除",
+        "锻造",
+        "跳过"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Card Rewards",
+          "url": "https://slay-the-spire.fandom.com/wiki/Card_Rewards"
+        },
+        {
+          "title": "Slay the Spire Wiki · Rest Site",
+          "url": "https://slay-the-spire.fandom.com/wiki/Rest_Site"
+        },
+        {
+          "title": "Slay the Spire Wiki · Merchant",
+          "url": "https://slay-the-spire.fandom.com/wiki/Merchant"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/zh-CN/deck-editing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/zh-CN/deck-editing/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/zh-CN/deck-editing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/zh-CN/deck-editing/",
+      "assets": [
+        "skills/games/slay-the-spire/zh-CN/deck-editing/assets/deck-editing.svg"
+      ],
+      "imageCount": 1,
+      "section": "cards"
+    },
+    {
+      "id": "slay-the-spire/zh-CN/defect-focus",
+      "slug": "defect-focus",
+      "name": "slay-the-spire-defect-focus",
+      "title": "故障机器人的被动数值、集中与激发收益",
+      "description": "计算闪电、冰霜、黑暗和等离子在各触发时点的收益。",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "故障机器人",
+        "集中",
+        "闪电",
+        "冰霜",
+        "黑暗",
+        "等离子"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Orbs",
+          "url": "https://slay-the-spire.fandom.com/wiki/Orbs"
+        },
+        {
+          "title": "Slay the Spire Wiki · Focus",
+          "url": "https://slay-the-spire.fandom.com/wiki/Focus"
+        },
+        {
+          "title": "Slay the Spire Wiki · Loop",
+          "url": "https://slay-the-spire.fandom.com/wiki/Loop"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/zh-CN/defect-focus/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/zh-CN/defect-focus/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/zh-CN/defect-focus/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/zh-CN/defect-focus/",
+      "assets": [
+        "skills/games/slay-the-spire/zh-CN/defect-focus/assets/defect-focus.svg"
+      ],
+      "imageCount": 1,
+      "section": "characters"
+    },
+    {
+      "id": "slay-the-spire/zh-CN/defect-queue",
+      "slug": "defect-queue",
+      "name": "slay-the-spire-defect-queue",
+      "title": "故障机器人的球位与最右侧激发",
+      "description": "预测满栏时移出的球，区分循环、双重释放与递归。",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "故障机器人",
+        "生成",
+        "激发",
+        "循环",
+        "递归"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Orbs",
+          "url": "https://slay-the-spire.fandom.com/wiki/Orbs"
+        },
+        {
+          "title": "Slay the Spire Wiki · Orb Slots",
+          "url": "https://slay-the-spire.fandom.com/wiki/Orb_Slots"
+        },
+        {
+          "title": "Slay the Spire Wiki · Dualcast",
+          "url": "https://slay-the-spire.fandom.com/wiki/Dualcast"
+        },
+        {
+          "title": "Slay the Spire Wiki · Recursion",
+          "url": "https://slay-the-spire.fandom.com/wiki/Recursion"
+        },
+        {
+          "title": "Slay the Spire Wiki · Loop",
+          "url": "https://slay-the-spire.fandom.com/wiki/Loop"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/zh-CN/defect-queue/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/zh-CN/defect-queue/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/zh-CN/defect-queue/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/zh-CN/defect-queue/",
+      "assets": [
+        "skills/games/slay-the-spire/zh-CN/defect-queue/assets/defect-queue.svg"
+      ],
+      "imageCount": 1,
+      "section": "characters"
+    },
+    {
+      "id": "slay-the-spire/zh-CN/defensive-powers",
+      "slug": "defensive-powers",
+      "name": "slay-the-spire-defensive-powers",
+      "title": "无实体、缓冲与反伤",
+      "description": "逐段处理多次攻击、反伤与回合结束时的护甲。",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "无实体",
+        "缓冲",
+        "荆棘",
+        "金属化"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Intangible",
+          "url": "https://slay-the-spire.fandom.com/wiki/Intangible"
+        },
+        {
+          "title": "Slay the Spire Wiki · Buffer",
+          "url": "https://slay-the-spire.fandom.com/wiki/Buffer"
+        },
+        {
+          "title": "Slay the Spire Wiki · Plated Armor",
+          "url": "https://slay-the-spire.fandom.com/wiki/Plated_Armor"
+        },
+        {
+          "title": "Slay the Spire Wiki · Thorns",
+          "url": "https://slay-the-spire.fandom.com/wiki/Thorns"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/zh-CN/defensive-powers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/zh-CN/defensive-powers/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/zh-CN/defensive-powers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/zh-CN/defensive-powers/",
+      "assets": [
+        "skills/games/slay-the-spire/zh-CN/defensive-powers/assets/defensive-powers.svg"
+      ],
+      "imageCount": 1,
+      "section": "combat"
+    },
+    {
+      "id": "slay-the-spire/zh-CN/hand-cycle",
+      "slug": "hand-cycle",
+      "name": "slay-the-spire-hand-cycle",
+      "title": "手牌上限与洗牌时机",
+      "description": "判断下一次抽牌、手牌溢出和洗牌范围。",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "手牌上限",
+        "洗牌",
+        "保留"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Draw Pile",
+          "url": "https://slay-the-spire.fandom.com/wiki/Draw_Pile"
+        },
+        {
+          "title": "Slay the Spire Wiki · Discard Pile",
+          "url": "https://slay-the-spire.fandom.com/wiki/Discard_Pile"
+        },
+        {
+          "title": "Slay the Spire Wiki · Retain",
+          "url": "https://slay-the-spire.fandom.com/wiki/Retain"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/zh-CN/hand-cycle/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/zh-CN/hand-cycle/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/zh-CN/hand-cycle/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/zh-CN/hand-cycle/",
+      "assets": [
+        "skills/games/slay-the-spire/zh-CN/hand-cycle/assets/hand-cycle.svg"
+      ],
+      "imageCount": 1,
+      "section": "cards"
+    },
+    {
+      "id": "slay-the-spire/zh-CN/heart-keys",
+      "slug": "heart-keys",
+      "name": "slay-the-spire-heart-keys",
+      "title": "三把钥匙与第四幕入口",
+      "description": "核对三把钥匙各自的代价和进入终幕前的最后机会。",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "红宝石钥匙",
+        "绿宝石钥匙",
+        "蓝宝石钥匙",
+        "第四幕"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Keys",
+          "url": "https://slay-the-spire.fandom.com/wiki/Keys"
+        },
+        {
+          "title": "Slay the Spire Wiki · Elites",
+          "url": "https://slay-the-spire.fandom.com/wiki/Elites"
+        },
+        {
+          "title": "Slay the Spire Wiki · Act 4",
+          "url": "https://slay-the-spire.fandom.com/wiki/Act_4"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/zh-CN/heart-keys/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/zh-CN/heart-keys/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/zh-CN/heart-keys/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/zh-CN/heart-keys/",
+      "assets": [
+        "skills/games/slay-the-spire/zh-CN/heart-keys/assets/heart-keys.svg"
+      ],
+      "imageCount": 1,
+      "section": "route"
+    },
+    {
+      "id": "slay-the-spire/zh-CN/hud",
+      "slug": "hud",
+      "name": "slay-the-spire-hud",
+      "title": "顶栏与战斗界面",
+      "description": "区分本局资源和战斗数值，在地图上确认首领。",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "界面",
+        "生命",
+        "金币",
+        "层数"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Map locations",
+          "url": "https://slay-the-spire.fandom.com/wiki/Map_locations"
+        },
+        {
+          "title": "Slay the Spire Wiki · Relics",
+          "url": "https://slay-the-spire.fandom.com/wiki/Relics"
+        },
+        {
+          "title": "Slay the Spire Wiki · Potions",
+          "url": "https://slay-the-spire.fandom.com/wiki/Potions"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/zh-CN/hud/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/zh-CN/hud/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/zh-CN/hud/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/zh-CN/hud/",
+      "assets": [
+        "skills/games/slay-the-spire/zh-CN/hud/assets/hud.svg"
+      ],
+      "imageCount": 1,
+      "section": "interface"
+    },
+    {
+      "id": "slay-the-spire/zh-CN/intent-icons",
+      "slug": "intent-icons",
+      "name": "slay-the-spire-intent-icons",
+      "title": "意图图标与来袭伤害",
+      "description": "辨认复合意图，在使用格挡牌前算清攻击总量。",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "意图",
+        "多段攻击",
+        "符文圆顶"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Intent",
+          "url": "https://slay-the-spire.fandom.com/wiki/Intent"
+        },
+        {
+          "title": "Slay the Spire Wiki · Weak",
+          "url": "https://slay-the-spire.fandom.com/wiki/Weak"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/zh-CN/intent-icons/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/zh-CN/intent-icons/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/zh-CN/intent-icons/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/zh-CN/intent-icons/",
+      "assets": [
+        "skills/games/slay-the-spire/zh-CN/intent-icons/assets/intent-icons.svg"
+      ],
+      "imageCount": 1,
+      "section": "combat"
+    },
+    {
+      "id": "slay-the-spire/zh-CN/ironclad-exhaust",
+      "slug": "ironclad-exhaust",
+      "name": "slay-the-spire-ironclad-exhaust",
+      "title": "铁甲战士的消耗联动与腐化",
+      "description": "用消耗换取格挡和抽牌，追踪还能使用的技能牌。",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "铁甲战士",
+        "腐化",
+        "无惧疼痛",
+        "黑暗之拥"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Corruption",
+          "url": "https://slay-the-spire.fandom.com/wiki/Corruption"
+        },
+        {
+          "title": "Slay the Spire Wiki · Feel No Pain",
+          "url": "https://slay-the-spire.fandom.com/wiki/Feel_No_Pain"
+        },
+        {
+          "title": "Slay the Spire Wiki · Dark Embrace",
+          "url": "https://slay-the-spire.fandom.com/wiki/Dark_Embrace"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/zh-CN/ironclad-exhaust/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/zh-CN/ironclad-exhaust/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/zh-CN/ironclad-exhaust/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/zh-CN/ironclad-exhaust/",
+      "assets": [
+        "skills/games/slay-the-spire/zh-CN/ironclad-exhaust/assets/ironclad-exhaust.svg"
+      ],
+      "imageCount": 1,
+      "section": "characters"
+    },
+    {
+      "id": "slay-the-spire/zh-CN/ironclad-strength",
+      "slug": "ironclad-strength",
+      "name": "slay-the-spire-ironclad-strength",
+      "title": "铁甲战士的力量与生命支出",
+      "description": "按攻击段数衡量力量收益，分开计算即时失血和后续回复。",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "铁甲战士",
+        "力量",
+        "燃烧之血",
+        "祭品"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Ironclad",
+          "url": "https://slay-the-spire.fandom.com/wiki/Ironclad"
+        },
+        {
+          "title": "Slay the Spire Wiki · Heavy Blade",
+          "url": "https://slay-the-spire.fandom.com/wiki/Heavy_Blade"
+        },
+        {
+          "title": "Slay the Spire Wiki · Offering",
+          "url": "https://slay-the-spire.fandom.com/wiki/Offering"
+        },
+        {
+          "title": "Slay the Spire Wiki · Burning Blood",
+          "url": "https://slay-the-spire.fandom.com/wiki/Burning_Blood"
+        },
+        {
+          "title": "Slay the Spire Wiki · Reaper",
+          "url": "https://slay-the-spire.fandom.com/wiki/Reaper"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/zh-CN/ironclad-strength/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/zh-CN/ironclad-strength/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/zh-CN/ironclad-strength/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/zh-CN/ironclad-strength/",
+      "assets": [
+        "skills/games/slay-the-spire/zh-CN/ironclad-strength/assets/ironclad-strength.svg"
+      ],
+      "imageCount": 1,
+      "section": "characters"
+    },
+    {
+      "id": "slay-the-spire/zh-CN/keywords",
+      "slug": "keywords",
+      "name": "slay-the-spire-keywords",
+      "title": "卡牌关键词与费用符号",
+      "description": "辨认起手位置、回合末去向、X 费与斩杀条件。",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "固有",
+        "虚无",
+        "消耗",
+        "X费",
+        "斩杀"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Innate",
+          "url": "https://slay-the-spire.fandom.com/wiki/Innate"
+        },
+        {
+          "title": "Slay the Spire Wiki · Ethereal",
+          "url": "https://slay-the-spire.fandom.com/wiki/Ethereal"
+        },
+        {
+          "title": "Slay the Spire Wiki · Fatal",
+          "url": "https://slay-the-spire.fandom.com/wiki/Fatal"
+        },
+        {
+          "title": "Slay the Spire Wiki · Scry",
+          "url": "https://slay-the-spire.fandom.com/wiki/Scry"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/zh-CN/keywords/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/zh-CN/keywords/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/zh-CN/keywords/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/zh-CN/keywords/",
+      "assets": [
+        "skills/games/slay-the-spire/zh-CN/keywords/assets/keywords.svg"
+      ],
+      "imageCount": 1,
+      "section": "cards"
+    },
+    {
+      "id": "slay-the-spire/zh-CN/map-nodes",
+      "slug": "map-nodes",
+      "name": "slay-the-spire-map-nodes",
+      "title": "地图图标、岔路与遭遇池",
+      "description": "沿连线辨认房间，计算每幕剩余的简单普通战斗次数。",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "地图",
+        "精英",
+        "首领",
+        "幕"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Map locations",
+          "url": "https://slay-the-spire.fandom.com/wiki/Map_locations"
+        },
+        {
+          "title": "Slay the Spire Wiki · Monsters",
+          "url": "https://slay-the-spire.fandom.com/wiki/Monsters"
+        },
+        {
+          "title": "Slay the Spire Wiki · Elites",
+          "url": "https://slay-the-spire.fandom.com/wiki/Elites"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/zh-CN/map-nodes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/zh-CN/map-nodes/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/zh-CN/map-nodes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/zh-CN/map-nodes/",
+      "assets": [
+        "skills/games/slay-the-spire/zh-CN/map-nodes/assets/map-nodes.svg"
+      ],
+      "imageCount": 1,
+      "section": "route"
+    },
+    {
+      "id": "slay-the-spire/zh-CN/merchant",
+      "slug": "merchant",
+      "name": "slay-the-spire-merchant",
+      "title": "商店货架、特价与移除服务",
+      "description": "根据货架价格、单次删牌费用和送货员补货机制安排金币。",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "商人",
+        "特价",
+        "送货员",
+        "移除卡牌"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Merchant",
+          "url": "https://slay-the-spire.fandom.com/wiki/Merchant"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/zh-CN/merchant/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/zh-CN/merchant/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/zh-CN/merchant/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/zh-CN/merchant/",
+      "assets": [
+        "skills/games/slay-the-spire/zh-CN/merchant/assets/merchant.svg"
+      ],
+      "imageCount": 1,
+      "section": "items"
+    },
+    {
+      "id": "slay-the-spire/zh-CN/neow",
+      "slug": "neow",
+      "name": "slay-the-spire-neow",
+      "title": "涅奥的开局祝福",
+      "description": "对照首幕路线，比较基础祝福、代价交换与初始遗物置换。",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "涅奥",
+        "涅奥的悲恸",
+        "换首领遗物"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Neow",
+          "url": "https://slay-the-spire.fandom.com/wiki/Neow"
+        },
+        {
+          "title": "Slay the Spire Wiki · Neow's Lament",
+          "url": "https://slay-the-spire.fandom.com/wiki/Neow's_Lament"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/zh-CN/neow/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/zh-CN/neow/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/zh-CN/neow/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/zh-CN/neow/",
+      "assets": [
+        "skills/games/slay-the-spire/zh-CN/neow/assets/neow.svg"
+      ],
+      "imageCount": 1,
+      "section": "route"
+    },
+    {
+      "id": "slay-the-spire/zh-CN/pile-inspection",
+      "slug": "pile-inspection",
+      "name": "slay-the-spire-pile-inspection",
+      "title": "牌组、战斗牌堆与查看战场",
+      "description": "追踪卡牌去向，在选牌时暂时查看战场。",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "抽牌堆",
+        "弃牌堆",
+        "消耗堆",
+        "查看战场"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Draw Pile",
+          "url": "https://slay-the-spire.fandom.com/wiki/Draw_Pile"
+        },
+        {
+          "title": "Slay the Spire Wiki · Discard Pile",
+          "url": "https://slay-the-spire.fandom.com/wiki/Discard_Pile"
+        },
+        {
+          "title": "Slay the Spire Wiki · Exhaust",
+          "url": "https://slay-the-spire.fandom.com/wiki/Exhaust"
+        },
+        {
+          "title": "Mega Crit · Weekly Patch 6 · Pile hotkeys",
+          "url": "https://steamcommunity.com/games/646570/announcements/detail/1593577406798399668"
+        },
+        {
+          "title": "Mega Crit · Character 4 Progress Report #7 · Peek",
+          "url": "https://steamcommunity.com/games/646570/announcements/detail/1579000950146700987"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/zh-CN/pile-inspection/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/zh-CN/pile-inspection/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/zh-CN/pile-inspection/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/zh-CN/pile-inspection/",
+      "assets": [
+        "skills/games/slay-the-spire/zh-CN/pile-inspection/assets/pile-inspection.svg"
+      ],
+      "imageCount": 1,
+      "section": "interface"
+    },
+    {
+      "id": "slay-the-spire/zh-CN/potions",
+      "slug": "potions",
+      "name": "slay-the-spire-potions",
+      "title": "药水栏、投掷与复活顺序",
+      "description": "处理满栏药水，判断瓶中精灵、蜥蜴尾巴和禁疗的优先级。",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "饮用",
+        "投掷",
+        "丢弃",
+        "瓶中精灵",
+        "蜥蜴尾巴"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Potions",
+          "url": "https://slay-the-spire.fandom.com/wiki/Potions"
+        },
+        {
+          "title": "Slay the Spire Wiki · Sacred Bark",
+          "url": "https://slay-the-spire.fandom.com/wiki/Sacred_Bark"
+        },
+        {
+          "title": "Slay the Spire Wiki · Lizard Tail",
+          "url": "https://slay-the-spire.fandom.com/wiki/Lizard_Tail"
+        },
+        {
+          "title": "Slay the Spire Wiki · Mark of the Bloom",
+          "url": "https://slay-the-spire.fandom.com/wiki/Mark_of_the_Bloom"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/zh-CN/potions/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/zh-CN/potions/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/zh-CN/potions/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/zh-CN/potions/",
+      "assets": [
+        "skills/games/slay-the-spire/zh-CN/potions/assets/potions.svg"
+      ],
+      "imageCount": 1,
+      "section": "items"
+    },
+    {
+      "id": "slay-the-spire/zh-CN/relic-counters",
+      "slug": "relic-counters",
+      "name": "slay-the-spire-relic-counters",
+      "title": "跨战斗计数与触发阈值",
+      "description": "在战斗结束前安排攻击、出牌、回合和洗牌计数。",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "钢笔尖",
+        "墨水瓶",
+        "双节棍",
+        "开心小花",
+        "日晷"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Pen Nib",
+          "url": "https://slay-the-spire.fandom.com/wiki/Pen_Nib"
+        },
+        {
+          "title": "Slay the Spire Wiki · Ink Bottle",
+          "url": "https://slay-the-spire.fandom.com/wiki/Ink_Bottle"
+        },
+        {
+          "title": "Slay the Spire Wiki · Happy Flower",
+          "url": "https://slay-the-spire.fandom.com/wiki/Happy_Flower"
+        },
+        {
+          "title": "Slay the Spire Wiki · Sundial",
+          "url": "https://slay-the-spire.fandom.com/wiki/Sundial"
+        },
+        {
+          "title": "Slay the Spire Wiki · Nunchaku",
+          "url": "https://slay-the-spire.fandom.com/wiki/Nunchaku"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/zh-CN/relic-counters/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/zh-CN/relic-counters/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/zh-CN/relic-counters/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/zh-CN/relic-counters/",
+      "assets": [
+        "skills/games/slay-the-spire/zh-CN/relic-counters/assets/relic-counters.svg"
+      ],
+      "imageCount": 1,
+      "section": "items"
+    },
+    {
+      "id": "slay-the-spire/zh-CN/relic-types",
+      "slug": "relic-types",
+      "name": "slay-the-spire-relic-types",
+      "title": "遗物类别、触发条件与次数",
+      "description": "查看遗物栏，区分持续效果、有限次数和一次性收益。",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "遗物",
+        "初始",
+        "商店",
+        "首领"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Relics",
+          "url": "https://slay-the-spire.fandom.com/wiki/Relics"
+        },
+        {
+          "title": "Slay the Spire Wiki · Chest",
+          "url": "https://slay-the-spire.fandom.com/wiki/Chest"
+        },
+        {
+          "title": "Slay the Spire Wiki · Merchant",
+          "url": "https://slay-the-spire.fandom.com/wiki/Merchant"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/zh-CN/relic-types/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/zh-CN/relic-types/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/zh-CN/relic-types/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/zh-CN/relic-types/",
+      "assets": [
+        "skills/games/slay-the-spire/zh-CN/relic-types/assets/relic-types.svg"
+      ],
+      "imageCount": 1,
+      "section": "items"
+    },
+    {
+      "id": "slay-the-spire/zh-CN/rest-sites",
+      "slug": "rest-sites",
+      "name": "slay-the-spire-rest-sites",
+      "title": "休息处行动与禁用选项",
+      "description": "在篝火处比较治疗、升级、回忆和遗物新增的行动。",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "休息",
+        "锻造",
+        "回忆",
+        "举重",
+        "吸烟",
+        "挖掘"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Rest Site",
+          "url": "https://slay-the-spire.fandom.com/wiki/Rest_Site"
+        },
+        {
+          "title": "Slay the Spire Wiki · Coffee Dripper",
+          "url": "https://slay-the-spire.fandom.com/wiki/Coffee_Dripper"
+        },
+        {
+          "title": "Slay the Spire Wiki · Fusion Hammer",
+          "url": "https://slay-the-spire.fandom.com/wiki/Fusion_Hammer"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/zh-CN/rest-sites/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/zh-CN/rest-sites/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/zh-CN/rest-sites/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/zh-CN/rest-sites/",
+      "assets": [
+        "skills/games/slay-the-spire/zh-CN/rest-sites/assets/rest-sites.svg"
+      ],
+      "imageCount": 1,
+      "section": "route"
+    },
+    {
+      "id": "slay-the-spire/zh-CN/settings-save",
+      "slug": "settings-save",
+      "name": "slay-the-spire-settings-save",
+      "title": "设置、保存退出与放弃本局",
+      "description": "调整动画速度和选牌确认方式，分清继续游戏时恢复的进度。",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "快速模式",
+        "屏幕震动",
+        "保存",
+        "放弃游戏"
+      ],
+      "sources": [
+        {
+          "title": "Mega Crit · Weekly Patch 11 · Fast Mode",
+          "url": "https://steamcommunity.com/games/646570/announcements/detail/1672394834662690107"
+        },
+        {
+          "title": "Mega Crit · Weekly Patch 17 · Abandon Run and Save & Quit",
+          "url": "https://steamcommunity.com/games/646570/announcements/detail/1670146840103360228"
+        },
+        {
+          "title": "Mega Crit · Weekly Patch 20 · Card Quick Select",
+          "url": "https://steamcommunity.com/games/646570/announcements/detail/1667896941894635355"
+        },
+        {
+          "title": "Mega Crit · Weekly Patch 22 · Input Settings",
+          "url": "https://steamcommunity.com/games/646570/announcements/detail/1667898210977004105"
+        },
+        {
+          "title": "Slay the Spire Wiki · Technical Issues and Troubleshooting",
+          "url": "https://slay-the-spire.fandom.com/wiki/Technical_Issues_and_Troubleshooting"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/zh-CN/settings-save/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/zh-CN/settings-save/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/zh-CN/settings-save/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/zh-CN/settings-save/",
+      "assets": [
+        "skills/games/slay-the-spire/zh-CN/settings-save/assets/settings-save.svg"
+      ],
+      "imageCount": 1,
+      "section": "interface"
+    },
+    {
+      "id": "slay-the-spire/zh-CN/silent-discard",
+      "slug": "silent-discard",
+      "name": "slay-the-spire-silent-discard",
+      "title": "静默猎手的弃牌选择与抽牌空间",
+      "description": "按手牌空位与能量安排杂技、本能反应和战术大师。",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "静默猎手",
+        "杂技",
+        "战术大师",
+        "本能反应"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Silent",
+          "url": "https://slay-the-spire.fandom.com/wiki/Silent"
+        },
+        {
+          "title": "Slay the Spire Wiki · Acrobatics",
+          "url": "https://slay-the-spire.fandom.com/wiki/Acrobatics"
+        },
+        {
+          "title": "Slay the Spire Wiki · Tactician",
+          "url": "https://slay-the-spire.fandom.com/wiki/Tactician"
+        },
+        {
+          "title": "Slay the Spire Wiki · Reflex",
+          "url": "https://slay-the-spire.fandom.com/wiki/Reflex"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/zh-CN/silent-discard/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/zh-CN/silent-discard/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/zh-CN/silent-discard/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/zh-CN/silent-discard/",
+      "assets": [
+        "skills/games/slay-the-spire/zh-CN/silent-discard/assets/silent-discard.svg"
+      ],
+      "imageCount": 1,
+      "section": "characters"
+    },
+    {
+      "id": "slay-the-spire/zh-CN/silent-poison",
+      "slug": "silent-poison",
+      "name": "slay-the-spire-silent-poison",
+      "title": "静默猎手的中毒、小刀与减攻",
+      "description": "比较中毒斩杀、逐张出牌的代价和单回合降力量收益。",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "静默猎手",
+        "中毒",
+        "催化剂",
+        "小刀",
+        "尖啸"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Poison",
+          "url": "https://slay-the-spire.fandom.com/wiki/Poison"
+        },
+        {
+          "title": "Slay the Spire Wiki · Catalyst",
+          "url": "https://slay-the-spire.fandom.com/wiki/Catalyst"
+        },
+        {
+          "title": "Slay the Spire Wiki · Shiv",
+          "url": "https://slay-the-spire.fandom.com/wiki/Shiv"
+        },
+        {
+          "title": "Slay the Spire Wiki · Piercing Wail",
+          "url": "https://slay-the-spire.fandom.com/wiki/Piercing_Wail"
+        },
+        {
+          "title": "Slay the Spire Wiki · Time Eater",
+          "url": "https://slay-the-spire.fandom.com/wiki/Time_Eater"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/zh-CN/silent-poison/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/zh-CN/silent-poison/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/zh-CN/silent-poison/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/zh-CN/silent-poison/",
+      "assets": [
+        "skills/games/slay-the-spire/zh-CN/silent-poison/assets/silent-poison.svg"
+      ],
+      "imageCount": 1,
+      "section": "characters"
+    },
+    {
+      "id": "slay-the-spire/zh-CN/spire-pair",
+      "slug": "spire-pair",
+      "name": "slay-the-spire-spire-pair",
+      "title": "高塔之盾与高塔之矛的朝向规则",
+      "description": "用最后一次指定目标控制后方攻击，预判牌堆顶的灼伤。",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "夹击",
+        "后方攻击",
+        "高塔之盾",
+        "高塔之矛"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Spire Shield and Spire Spear",
+          "url": "https://slay-the-spire.fandom.com/wiki/Spire_Shield_and_Spire_Spear"
+        },
+        {
+          "title": "Slay the Spire Wiki · Act 4",
+          "url": "https://slay-the-spire.fandom.com/wiki/Act_4"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/zh-CN/spire-pair/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/zh-CN/spire-pair/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/zh-CN/spire-pair/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/zh-CN/spire-pair/",
+      "assets": [
+        "skills/games/slay-the-spire/zh-CN/spire-pair/assets/spire-pair.svg"
+      ],
+      "imageCount": 1,
+      "section": "encounters"
+    },
+    {
+      "id": "slay-the-spire/zh-CN/statuses",
+      "slug": "statuses",
+      "name": "slay-the-spire-statuses",
+      "title": "状态牌与永久诅咒",
+      "description": "辨别卡手牌何时扣能量、造成伤害或移出牌组。",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "伤口",
+        "晕眩",
+        "灼伤",
+        "黏液",
+        "虚空",
+        "诅咒"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Status",
+          "url": "https://slay-the-spire.fandom.com/wiki/Status"
+        },
+        {
+          "title": "Slay the Spire Wiki · Curse",
+          "url": "https://slay-the-spire.fandom.com/wiki/Curse"
+        },
+        {
+          "title": "Slay the Spire Wiki · Burn",
+          "url": "https://slay-the-spire.fandom.com/wiki/Burn"
+        },
+        {
+          "title": "Slay the Spire Wiki · Void",
+          "url": "https://slay-the-spire.fandom.com/wiki/Void"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/zh-CN/statuses/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/zh-CN/statuses/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/zh-CN/statuses/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/zh-CN/statuses/",
+      "assets": [
+        "skills/games/slay-the-spire/zh-CN/statuses/assets/statuses.svg"
+      ],
+      "imageCount": 1,
+      "section": "cards"
+    },
+    {
+      "id": "slay-the-spire/zh-CN/turn-cycle",
+      "slug": "turn-cycle",
+      "name": "slay-the-spire-turn-cycle",
+      "title": "回合流程与自动结算",
+      "description": "围绕结束回合，追踪能量回复、抽牌、手牌结算和敌方行动。",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "能量",
+        "抽牌",
+        "结束回合"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Energy",
+          "url": "https://slay-the-spire.fandom.com/wiki/Energy"
+        },
+        {
+          "title": "Slay the Spire Wiki · Retain",
+          "url": "https://slay-the-spire.fandom.com/wiki/Retain"
+        },
+        {
+          "title": "Slay the Spire Wiki · Orbs",
+          "url": "https://slay-the-spire.fandom.com/wiki/Orbs"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/zh-CN/turn-cycle/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/zh-CN/turn-cycle/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/zh-CN/turn-cycle/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/zh-CN/turn-cycle/",
+      "assets": [
+        "skills/games/slay-the-spire/zh-CN/turn-cycle/assets/turn-cycle.svg"
+      ],
+      "imageCount": 1,
+      "section": "combat"
+    },
+    {
+      "id": "slay-the-spire/zh-CN/unknown-rooms",
+      "slug": "unknown-rooms",
+      "name": "slay-the-spire-unknown-rooms",
+      "title": "未知房间概率与事件代价",
+      "description": "估算问号房概率变化，分辨事件选项的永久代价。",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "事件",
+        "未知房间",
+        "佛珠手链"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Unknown Location",
+          "url": "https://slay-the-spire.fandom.com/wiki/Unknown_Location"
+        },
+        {
+          "title": "Slay the Spire Wiki · Events",
+          "url": "https://slay-the-spire.fandom.com/wiki/Events"
+        },
+        {
+          "title": "Slay the Spire Wiki · Golden Idol",
+          "url": "https://slay-the-spire.fandom.com/wiki/Golden_Idol"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/zh-CN/unknown-rooms/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/zh-CN/unknown-rooms/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/zh-CN/unknown-rooms/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/zh-CN/unknown-rooms/",
+      "assets": [
+        "skills/games/slay-the-spire/zh-CN/unknown-rooms/assets/unknown-rooms.svg"
+      ],
+      "imageCount": 1,
+      "section": "route"
+    },
+    {
+      "id": "slay-the-spire/zh-CN/watcher-scry",
+      "slug": "watcher-scry",
+      "name": "slay-the-spire-watcher-scry",
+      "title": "观者的预见、保留与切姿态回手",
+      "description": "从牌堆顶挑选弃牌，并跨回合保留退出姿态的手段。",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "观者",
+        "预见",
+        "保留",
+        "确立基础"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Scry",
+          "url": "https://slay-the-spire.fandom.com/wiki/Scry"
+        },
+        {
+          "title": "Slay the Spire Wiki · Retain",
+          "url": "https://slay-the-spire.fandom.com/wiki/Retain"
+        },
+        {
+          "title": "Slay the Spire Wiki · Establishment",
+          "url": "https://slay-the-spire.fandom.com/wiki/Establishment"
+        },
+        {
+          "title": "Slay the Spire Wiki · Watcher",
+          "url": "https://slay-the-spire.fandom.com/wiki/Watcher"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/zh-CN/watcher-scry/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/zh-CN/watcher-scry/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/zh-CN/watcher-scry/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/zh-CN/watcher-scry/",
+      "assets": [
+        "skills/games/slay-the-spire/zh-CN/watcher-scry/assets/watcher-scry.svg"
+      ],
+      "imageCount": 1,
+      "section": "characters"
+    },
+    {
+      "id": "slay-the-spire/zh-CN/watcher-stances",
+      "slug": "watcher-stances",
+      "name": "slay-the-spire-watcher-stances",
+      "title": "观者的姿态切换与能量时机",
+      "description": "计算离开平静的能量、愤怒下的来袭伤害和十层真言的神格回合。",
+      "app": "slay-the-spire",
+      "appName": "Slay the Spire",
+      "appVersion": "2.3",
+      "category": "games",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows",
+        "linux"
+      ],
+      "tags": [
+        "观者",
+        "平静",
+        "愤怒",
+        "神格",
+        "真言"
+      ],
+      "sources": [
+        {
+          "title": "Slay the Spire Wiki · Calm",
+          "url": "https://slay-the-spire.fandom.com/wiki/Calm"
+        },
+        {
+          "title": "Slay the Spire Wiki · Wrath",
+          "url": "https://slay-the-spire.fandom.com/wiki/Wrath"
+        },
+        {
+          "title": "Slay the Spire Wiki · Divinity",
+          "url": "https://slay-the-spire.fandom.com/wiki/Divinity"
+        },
+        {
+          "title": "Slay the Spire Wiki · Mantra",
+          "url": "https://slay-the-spire.fandom.com/wiki/Mantra"
+        },
+        {
+          "title": "Slay the Spire Wiki · Eruption",
+          "url": "https://slay-the-spire.fandom.com/wiki/Eruption"
+        }
+      ],
+      "path": "skills/games/slay-the-spire/zh-CN/watcher-stances/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/games/slay-the-spire/zh-CN/watcher-stances/SKILL.md",
+      "webPath": "skills/games/slay-the-spire/zh-CN/watcher-stances/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/games/slay-the-spire/zh-CN/watcher-stances/",
+      "assets": [
+        "skills/games/slay-the-spire/zh-CN/watcher-stances/assets/watcher-stances.svg"
+      ],
+      "imageCount": 1,
+      "section": "characters"
     },
     {
       "id": "affinity-photo/en/adjustment-masks-presets",

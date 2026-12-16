@@ -3057,3 +3057,48 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 - **[Use Model input, Follow Up and typed output](./skills/system/macos-shortcuts/en/use-model/SKILL.md)** — Feed an earlier result to Apple Intelligence and choose how its response enters the workflow.
 - **[Wait, Wait to Return and nonblocking feedback](./skills/system/macos-shortcuts/en/wait-comment/SKILL.md)** — Choose a timed delay, a return to Shortcuts or a confirmation dialog.
 - **[Find, move and resize windows across displays](./skills/system/macos-shortcuts/en/window-layout/SKILL.md)** — Target the intended window before applying display, position and size controls.
+
+## Games (`games`)
+
+### [Slay the Spire](./skills/games/slay-the-spire/en/INDEX.md)
+
+- **[Act 1 elite triggers and boss thresholds](./skills/games/slay-the-spire/en/act-one/SKILL.md)** — Read Enrage, sleep, Dazed lanes, Split, Divider and Mode Shift.
+- **[Act 3 counters, summons and boss phases](./skills/games/slay-the-spire/en/act-three/SKILL.md)** — Manage Slow, Intangible, daggers, Time Warp, Curiosity and alternating shapes.
+- **[Act 2 target priority and boss cycles](./skills/games/slay-the-spire/en/act-two/SKILL.md)** — Identify summons, Entangle, scaling stabs, cleanses and scheduled burst turns.
+- **[Debuff stacks and Artifact timing](./skills/games/slay-the-spire/en/artifact/SKILL.md)** — Separate stat changes, turn counters and delayed losses when protecting a temporary buff.
+- **[Ascension levels and cumulative modifiers](./skills/games/slay-the-spire/en/ascension/SKILL.md)** — Read the selected level and adjust for healing, item limits, harder moves and double bosses.
+- **[Attack multipliers and rounding](./skills/games/slay-the-spire/en/attack-math/SKILL.md)** — Calculate each hit from base damage, Strength, attacker penalties and target modifiers.
+- **[Block gain, retention and decay](./skills/games/slay-the-spire/en/block-decay/SKILL.md)** — Calculate card Block under Frail and compare three ways to carry a shield across turns.
+- **[Boss relic Energy and hand tradeoffs](./skills/games/slay-the-spire/en/boss-relics/SKILL.md)** — Compare resource locks and card limits with two relics that change hand quality.
+- **[Card selection, aiming and End Turn](./skills/games/slay-the-spire/en/card-controls/SKILL.md)** — Use hand positions, targeting arrows and cancellation before committing Energy.
+- **[Reward selection and rare-card odds](./skills/games/slay-the-spire/en/card-rewards/SKILL.md)** — Compare normal, elite and boss offers and track the hidden rare-card adjustment.
+- **[Chest sizes and linked rewards](./skills/games/slay-the-spire/en/chests/SKILL.md)** — Read relic rarity pools, Gold rolls and the Sapphire Key link before opening a chest.
+- **[Corrupt Heart damage cap and Beat of Death](./skills/games/slay-the-spire/en/corrupt-heart/SKILL.md)** — Track per-card damage, Invincible capacity and the recurring two-attack cycle.
+- **[Adding, upgrading and removing cards](./skills/games/slay-the-spire/en/deck-editing/SKILL.md)** — Compare draw consistency, Energy cost and immediate combat value before changing the deck.
+- **[Defect passive values, Focus and burst output](./skills/games/slay-the-spire/en/defect-focus/SKILL.md)** — Calculate Lightning, Frost, Dark and Plasma output at each trigger.
+- **[Defect orb slots and rightmost Evoke](./skills/games/slay-the-spire/en/defect-queue/SKILL.md)** — Predict which orb leaves a full queue and distinguish Loop, Dualcast and Recursion.
+- **[Intangible, Buffer and retaliation](./skills/games/slay-the-spire/en/defensive-powers/SKILL.md)** — Resolve repeated hits, reactive damage and end-turn armor without treating them as a single attack.
+- **[Hand limit and reshuffle timing](./skills/games/slay-the-spire/en/hand-cycle/SKILL.md)** — Predict the next draw, overflow and the cards eligible for a shuffle.
+- **[Three keys and Act 4 access](./skills/games/slay-the-spire/en/heart-keys/SKILL.md)** — Track each key’s opportunity cost and the last chance to open the final act.
+- **[Top bar and combat HUD](./skills/games/slay-the-spire/en/hud/SKILL.md)** — Distinguish run resources from combat values and locate the boss preview.
+- **[Intent symbols and incoming damage](./skills/games/slay-the-spire/en/intent-icons/SKILL.md)** — Decode mixed actions and total the visible hits before spending Block cards.
+- **[Ironclad exhaust triggers and Corruption](./skills/games/slay-the-spire/en/ironclad-exhaust/SKILL.md)** — Convert exhausted cards into Block and draw while tracking the remaining Skills.
+- **[Ironclad Strength and HP spending](./skills/games/slay-the-spire/en/ironclad-strength/SKILL.md)** — Measure Strength per hit and separate immediate HP costs from later recovery.
+- **[Card keywords and cost symbols](./skills/games/slay-the-spire/en/keywords/SKILL.md)** — Read opening placement, end-turn behavior, X costs and kill conditions.
+- **[Map symbols, branches and encounter pools](./skills/games/slay-the-spire/en/map-nodes/SKILL.md)** — Trace connected rooms and count the easier hallway fights in each act.
+- **[Merchant inventory, sales and removal](./skills/games/slay-the-spire/en/merchant/SKILL.md)** — Budget for each shelf, one removal and Courier replacements before buying.
+- **[Neow’s opening blessings](./skills/games/slay-the-spire/en/neow/SKILL.md)** — Compare the short offer, paid trades and starter relic exchange against the first map.
+- **[Deck, combat piles and Peek](./skills/games/slay-the-spire/en/pile-inspection/SKILL.md)** — Locate a missing card and inspect the battlefield during a pending choice.
+- **[Potion slots, targeting and revival order](./skills/games/slay-the-spire/en/potions/SKILL.md)** — Manage a full belt and resolve Fairy in a Bottle, Lizard Tail and blocked healing.
+- **[Carryover counters and trigger thresholds](./skills/games/slay-the-spire/en/relic-counters/SKILL.md)** — Prepare attack, card, turn and shuffle counters for the next combat.
+- **[Relic tiers, triggers and charges](./skills/games/slay-the-spire/en/relic-types/SKILL.md)** — Read the relic strip and distinguish permanent effects from limited charges.
+- **[Rest Site actions and locked options](./skills/games/slay-the-spire/en/rest-sites/SKILL.md)** — Compare healing, card upgrades, Recall and relic-specific actions at a campfire.
+- **[Settings, Save & Quit and Abandon Run](./skills/games/slay-the-spire/en/settings-save/SKILL.md)** — Adjust animation speed and confirmation behavior and identify what Continue restores.
+- **[Silent discard choices and draw capacity](./skills/games/slay-the-spire/en/silent-discard/SKILL.md)** — Time Acrobatics, Reflex and Tactician around hand size and Energy.
+- **[Silent Poison, Shivs and attack suppression](./skills/games/slay-the-spire/en/silent-poison/SKILL.md)** — Compare delayed Poison lethal with per-card costs and one-turn Strength loss.
+- **[Spire Shield and Spear facing rules](./skills/games/slay-the-spire/en/spire-pair/SKILL.md)** — Control Back Attack with the last targeted play and plan around top-deck Burns.
+- **[Status cards and persistent curses](./skills/games/slay-the-spire/en/statuses/SKILL.md)** — Identify when a dead draw costs Energy, deals damage or leaves the deck.
+- **[Turn cycle and automatic effects](./skills/games/slay-the-spire/en/turn-cycle/SKILL.md)** — Track the Energy refill, draw, hand cleanup and enemy actions around End Turn.
+- **[Unknown rooms and event costs](./skills/games/slay-the-spire/en/unknown-rooms/SKILL.md)** — Estimate changing question-mark odds and read irreversible event branches.
+- **[Watcher Scry, Retain and stance returns](./skills/games/slay-the-spire/en/watcher-scry/SKILL.md)** — Choose which cards to discard from the top and preserve a stance exit across turns.
+- **[Watcher stance changes and Energy timing](./skills/games/slay-the-spire/en/watcher-stances/SKILL.md)** — Calculate Calm exits, Wrath exposure and ten-Mantra Divinity turns.

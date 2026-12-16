@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-labelledby="label">
+  <title id="label">Slay the Spire</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#243454"/>
+      <stop offset="1" stop-color="#0d1529"/>
+    </linearGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#ffdd89"/>
+      <stop offset="1" stop-color="#f17551"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="26" fill="url(#sky)"/>
+  <circle cx="64" cy="63" r="44" fill="url(#sun)"/>
+  <path fill="#14213b" d="m7 104 17-25 10 9 10-19 8-1L64 8l11 48 6-6 7 37 9-14 24 32-20 10H27Z"/>
+  <path fill="#61c6c7" d="M64 8 52 68l-8 1-10 19 16-12 8-1ZM64 49l-3 29-10 3-10 24 16-16 9-1Z"/>
+  <path fill="none" stroke="#ffcb74" stroke-width="4" stroke-linecap="round" d="M52 117c3-17 44-12 33-24-6-7-24-4-12-19"/>
+  <path fill="#fff1bd" d="m73 56 6 9-6 9-6-9ZM25 20l2 6 6 2-6 2-2 6-2-6-6-2 6-2Zm78 17 2 5 5 2-5 2-2 5-2-5-5-2 5-2Z"/>
+</svg>

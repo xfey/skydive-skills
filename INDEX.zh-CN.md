@@ -3057,3 +3057,48 @@
 - **[使用模型的输入、跟进与输出类型](./skills/system/macos-shortcuts/zh-CN/use-model/SKILL.md)** — 将先前的结果传给 Apple 智能，指定回答如何进入后续流程。
 - **[等待、等待返回与不中断的反馈](./skills/system/macos-shortcuts/zh-CN/wait-comment/SKILL.md)** — 按固定时间、切回快捷指令或确认对话框控制暂停方式。
 - **[跨显示器查找、移动和调整窗口大小](./skills/system/macos-shortcuts/zh-CN/window-layout/SKILL.md)** — 先定位目标窗口，再设定显示器、位置和大小。
+
+## 游戏 (`games`)
+
+### [Slay the Spire](./skills/games/slay-the-spire/zh-CN/INDEX.md)
+
+- **[第一幕精英触发与首领阈值](./skills/games/slay-the-spire/zh-CN/act-one/SKILL.md)** — 识别激怒、睡眠、晕眩分布、分裂、六连击和形态转换。
+- **[第三幕计数、召唤与首领阶段](./skills/games/slay-the-spire/zh-CN/act-three/SKILL.md)** — 处理缓慢、无实体、匕首、时间扭曲、好奇与双首领交替行动。
+- **[第二幕集火目标与首领循环](./skills/games/slay-the-spire/zh-CN/act-two/SKILL.md)** — 识别召唤、缠绕、递增连刺、清除减益与固定爆发回合。
+- **[负面效果层数与人工制品时机](./skills/games/slay-the-spire/zh-CN/artifact/SKILL.md)** — 辨别属性变化、持续回合与延迟扣减，保住临时强化。
+- **[进阶等级与累积修正](./skills/games/slay-the-spire/zh-CN/ascension/SKILL.md)** — 根据所选进阶修正回血、物品限制、敌人招式和双首领预期。
+- **[攻击倍率与取整](./skills/games/slay-the-spire/zh-CN/attack-math/SKILL.md)** — 从基础伤害、力量、攻击方减益和目标状态推算每段伤害。
+- **[格挡获取、保留与衰减](./skills/games/slay-the-spire/zh-CN/block-decay/SKILL.md)** — 计算脆弱下的卡牌格挡，比较三种跨回合保留方式。
+- **[首领遗物的能量与手牌取舍](./skills/games/slay-the-spire/zh-CN/boss-relics/SKILL.md)** — 比较资源限制、出牌上限和两种改变手牌结构的遗物。
+- **[选牌、指定目标与结束回合](./skills/games/slay-the-spire/zh-CN/card-controls/SKILL.md)** — 按手牌位置选牌，通过箭头瞄准目标，在消耗能量前取消选择。
+- **[选牌奖励与稀有牌概率](./skills/games/slay-the-spire/zh-CN/card-rewards/SKILL.md)** — 比较普通、精英和首领奖励，估算隐藏的稀有牌概率修正。
+- **[宝箱大小与关联奖励](./skills/games/slay-the-spire/zh-CN/chests/SKILL.md)** — 开箱时区分遗物稀有度、额外金币与蓝宝石钥匙的关联。
+- **[腐化之心的伤害上限与死亡律动](./skills/games/slay-the-spire/zh-CN/corrupt-heart/SKILL.md)** — 追踪每张牌的伤害、坚不可摧余量和反复出现的双攻击周期。
+- **[加牌、升级与删牌](./skills/games/slay-the-spire/zh-CN/deck-editing/SKILL.md)** — 调整牌组前比较抽取稳定性、能量负担和眼前战力。
+- **[故障机器人的被动数值、集中与激发收益](./skills/games/slay-the-spire/zh-CN/defect-focus/SKILL.md)** — 计算闪电、冰霜、黑暗和等离子在各触发时点的收益。
+- **[故障机器人的球位与最右侧激发](./skills/games/slay-the-spire/zh-CN/defect-queue/SKILL.md)** — 预测满栏时移出的球，区分循环、双重释放与递归。
+- **[无实体、缓冲与反伤](./skills/games/slay-the-spire/zh-CN/defensive-powers/SKILL.md)** — 逐段处理多次攻击、反伤与回合结束时的护甲。
+- **[手牌上限与洗牌时机](./skills/games/slay-the-spire/zh-CN/hand-cycle/SKILL.md)** — 判断下一次抽牌、手牌溢出和洗牌范围。
+- **[三把钥匙与第四幕入口](./skills/games/slay-the-spire/zh-CN/heart-keys/SKILL.md)** — 核对三把钥匙各自的代价和进入终幕前的最后机会。
+- **[顶栏与战斗界面](./skills/games/slay-the-spire/zh-CN/hud/SKILL.md)** — 区分本局资源和战斗数值，在地图上确认首领。
+- **[意图图标与来袭伤害](./skills/games/slay-the-spire/zh-CN/intent-icons/SKILL.md)** — 辨认复合意图，在使用格挡牌前算清攻击总量。
+- **[铁甲战士的消耗联动与腐化](./skills/games/slay-the-spire/zh-CN/ironclad-exhaust/SKILL.md)** — 用消耗换取格挡和抽牌，追踪还能使用的技能牌。
+- **[铁甲战士的力量与生命支出](./skills/games/slay-the-spire/zh-CN/ironclad-strength/SKILL.md)** — 按攻击段数衡量力量收益，分开计算即时失血和后续回复。
+- **[卡牌关键词与费用符号](./skills/games/slay-the-spire/zh-CN/keywords/SKILL.md)** — 辨认起手位置、回合末去向、X 费与斩杀条件。
+- **[地图图标、岔路与遭遇池](./skills/games/slay-the-spire/zh-CN/map-nodes/SKILL.md)** — 沿连线辨认房间，计算每幕剩余的简单普通战斗次数。
+- **[商店货架、特价与移除服务](./skills/games/slay-the-spire/zh-CN/merchant/SKILL.md)** — 根据货架价格、单次删牌费用和送货员补货机制安排金币。
+- **[涅奥的开局祝福](./skills/games/slay-the-spire/zh-CN/neow/SKILL.md)** — 对照首幕路线，比较基础祝福、代价交换与初始遗物置换。
+- **[牌组、战斗牌堆与查看战场](./skills/games/slay-the-spire/zh-CN/pile-inspection/SKILL.md)** — 追踪卡牌去向，在选牌时暂时查看战场。
+- **[药水栏、投掷与复活顺序](./skills/games/slay-the-spire/zh-CN/potions/SKILL.md)** — 处理满栏药水，判断瓶中精灵、蜥蜴尾巴和禁疗的优先级。
+- **[跨战斗计数与触发阈值](./skills/games/slay-the-spire/zh-CN/relic-counters/SKILL.md)** — 在战斗结束前安排攻击、出牌、回合和洗牌计数。
+- **[遗物类别、触发条件与次数](./skills/games/slay-the-spire/zh-CN/relic-types/SKILL.md)** — 查看遗物栏，区分持续效果、有限次数和一次性收益。
+- **[休息处行动与禁用选项](./skills/games/slay-the-spire/zh-CN/rest-sites/SKILL.md)** — 在篝火处比较治疗、升级、回忆和遗物新增的行动。
+- **[设置、保存退出与放弃本局](./skills/games/slay-the-spire/zh-CN/settings-save/SKILL.md)** — 调整动画速度和选牌确认方式，分清继续游戏时恢复的进度。
+- **[静默猎手的弃牌选择与抽牌空间](./skills/games/slay-the-spire/zh-CN/silent-discard/SKILL.md)** — 按手牌空位与能量安排杂技、本能反应和战术大师。
+- **[静默猎手的中毒、小刀与减攻](./skills/games/slay-the-spire/zh-CN/silent-poison/SKILL.md)** — 比较中毒斩杀、逐张出牌的代价和单回合降力量收益。
+- **[高塔之盾与高塔之矛的朝向规则](./skills/games/slay-the-spire/zh-CN/spire-pair/SKILL.md)** — 用最后一次指定目标控制后方攻击，预判牌堆顶的灼伤。
+- **[状态牌与永久诅咒](./skills/games/slay-the-spire/zh-CN/statuses/SKILL.md)** — 辨别卡手牌何时扣能量、造成伤害或移出牌组。
+- **[回合流程与自动结算](./skills/games/slay-the-spire/zh-CN/turn-cycle/SKILL.md)** — 围绕结束回合，追踪能量回复、抽牌、手牌结算和敌方行动。
+- **[未知房间概率与事件代价](./skills/games/slay-the-spire/zh-CN/unknown-rooms/SKILL.md)** — 估算问号房概率变化，分辨事件选项的永久代价。
+- **[观者的预见、保留与切姿态回手](./skills/games/slay-the-spire/zh-CN/watcher-scry/SKILL.md)** — 从牌堆顶挑选弃牌，并跨回合保留退出姿态的手段。
+- **[观者的姿态切换与能量时机](./skills/games/slay-the-spire/zh-CN/watcher-stances/SKILL.md)** — 计算离开平静的能量、愤怒下的来袭伤害和十层真言的神格回合。
