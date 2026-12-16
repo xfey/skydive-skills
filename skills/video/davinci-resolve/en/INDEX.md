@@ -1,0 +1,76 @@
+# DaVinci Resolve Skills Index (English)
+
+Edit and grade video, composite effects in Fusion and mix sound in Fairlight.
+
+- **[Render a reusable title with a clean alpha channel](./alpha-graphics-master/SKILL.md)**
+  - Preserve translucent edges in a single-clip export and diagnose straight versus premultiplied alpha fringes.
+  - `alpha` · `DNxHR 444` · `ProRes 4444` · `transparency` · `Deliver`
+- **[Deliver two SRT sidecars and a subtitled review copy](./bilingual-subtitle-delivery/SKILL.md)**
+  - Export separate subtitle tracks with a clean master and burn only the chosen language into a review file.
+  - `subtitles` · `SRT` · `bilingual` · `burn-in` · `render queue`
+- **[Keep fine hair with Delta Keyer and two mattes](./delta-keyer-hair/SKILL.md)**
+  - Clean uneven green screen edges with separate garbage and solid mattes while keeping soft alpha detail.
+  - `Fusion` · `Delta Keyer` · `green screen` · `garbage matte` · `hair`
+- **[Remove dialogue rumble, boxiness and sibilance](./dialogue-eq-de-ess/SKILL.md)**
+  - Sweep a narrow EQ band for room resonance and target sharp S sounds with Fairlight FX De-Esser.
+  - `Fairlight` · `dialogue EQ` · `De-Esser` · `resonance`
+- **[Sync recorder WAVs and isolate the lavalier channel](./dual-system-sync/SKILL.md)**
+  - Keep reference audio through waveform synchronization and map only the desired mono channel into the edit.
+  - `dual system` · `waveform sync` · `channel mapping` · `lavalier`
+- **[Smooth a mid-shot exposure change with dynamic keyframes](./dynamic-exposure-trim/SKILL.md)**
+  - Animate only one corrector and use a waveform reference to hold exposure through a light change.
+  - `dynamic keyframes` · `exposure` · `waveform` · `Color`
+- **[Light and composite an extruded 3D title](./extruded-title-lighting/SKILL.md)**
+  - Build a camera and light rig around Text 3D and render it over live video in Fusion.
+  - `Fusion` · `Text 3D` · `lighting` · `Renderer 3D`
+- **[Deliver a stereo mix and a dialogue-free M&E track](./fairlight-mix-minus/SKILL.md)**
+  - Route dialogue around a music-and-effects bus and map both stereo versions into one master.
+  - `Fairlight` · `FlexBus` · `M&E` · `mix minus` · `multitrack export`
+- **[Grade a scene in Group Pre-Clip and Post-Clip](./group-scene-grade/SKILL.md)**
+  - Split a camera correction, per-shot trims and a scene look across three processing stages.
+  - `Group Pre-Clip` · `Group Post-Clip` · `scene grading` · `stills`
+- **[Export graded selects with handles and unique names](./individual-clip-handles/SKILL.md)**
+  - Render repeated uses of one source as distinct files with extra frames for editorial revisions.
+  - `Individual Clips` · `frame handles` · `dailies` · `DNxHR` · `filenames`
+- **[Build a Kodak 2383 print look with halation](./kodak-2383-halation/SKILL.md)**
+  - Feed the D65 print LUT a Cineon signal and tune warm highlight fringes separately in Resolve Studio.
+  - `Kodak 2383` · `film looks` · `Cineon` · `halation` · `LUT` · `Studio`
+- **[Grade Sony S-Log3 with two CST nodes](./log-cst-node-tree/SKILL.md)**
+  - Transform camera Log into DaVinci Wide Gamut, grade there and map the result to Rec.709 Gamma 2.4.
+  - `CST` · `S-Log3` · `DaVinci Wide Gamut` · `color management` · `Rec.709`
+- **[Place a title behind a moving subject with Magic Mask 2](./magic-mask-title/SKILL.md)**
+  - Stack a masked duplicate over Text+ and route its blue key to Alpha Output in Resolve Studio 20.
+  - `Magic Mask 2` · `Alpha Output` · `Text+` · `occlusion` · `Studio`
+- **[Cut synced multicam angles over one continuous mix](./multicam-audio-lock/SKILL.md)**
+  - Sync angles by sound, hold the best audio and replace camera cuts without splitting the mix.
+  - `multicam` · `Angle Sync` · `live cutting` · `sound`
+- **[Replace a moving screen with Planar Tracker](./planar-screen-replacement/SKILL.md)**
+  - Track a rigid bezel, corner-pin new footage and exclude fingers from the motion analysis in Fusion.
+  - `Fusion` · `Planar Tracker` · `Corner Pin` · `screen replacement`
+- **[Combine Proxy Media with Smart Render Cache](./proxy-smart-cache/SKILL.md)**
+  - Decode lighter media while editing, cache heavy grades and return to camera originals for finishing.
+  - `Proxy Media` · `Smart Cache` · `DNxHR` · `playback`
+- **[Ease a speed ramp with Bézier handles and Optical Flow](./retime-speed-ramp/SKILL.md)**
+  - Time a slow beat between two speed points and smooth the speed changes in Resolve 20’s Keyframes panel.
+  - `Retime Speed` · `Bézier` · `Optical Flow` · `speed ramp`
+- **[Match reverse angles with RGB Parade and Shared Nodes](./shot-match-shared-nodes/SKILL.md)**
+  - Compare a still against a reverse shot, balance each angle and link one scene-wide look.
+  - `shot matching` · `Parade` · `stills` · `Shared Nodes`
+- **[Separate skin from the background with an Outside Node](./skin-tone-outside-node/SKILL.md)**
+  - Refine a skin matte, judge hue on the vectorscope and cool the surroundings with the inverse key.
+  - `skin tone` · `HSL` · `vectorscope` · `Outside Node` · `qualifier`
+- **[Shape J and L cuts with rolls, slips and slides](./split-slip-slide-trims/SKILL.md)**
+  - Offset a dialogue cut and retime a reaction shot without changing the scene duration.
+  - `J-cut` · `L-cut` · `roll` · `slip` · `slide`
+- **[Paint out a tracking marker on a moving surface](./steady-clone-paint/SKILL.md)**
+  - Steady a textured plane, clone neighboring pixels and invert the tracked transform to restore motion.
+  - `Fusion` · `Paint` · `Clone` · `Planar Tracker` · `cleanup`
+- **[Clean low-light footage with temporal and spatial NR](./temporal-spatial-denoise/SKILL.md)**
+  - Separate color speckles from luma grain and inspect removed detail with Highlight Difference in Studio.
+  - `temporal NR` · `spatial NR` · `chroma noise` · `Studio`
+- **[Relight a moving face with a tracked Power Window](./tracked-window-relight/SKILL.md)**
+  - Follow a face with a feathered ellipse and repair drift through a brief occlusion in Frame mode.
+  - `Power Window` · `Tracker` · `relighting` · `keyframes`
+- **[Clean dialogue and duck music for a −14 LUFS mix](./voice-sidechain-ducking/SKILL.md)**
+  - Learn room noise, drive music compression from dialogue and measure the complete mix in Fairlight.
+  - `Fairlight` · `sidechain` · `noise reduction` · `LUFS` · `ducking`

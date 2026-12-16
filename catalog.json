@@ -250,6 +250,46 @@
       },
       "uniqueSkillCount": 10,
       "indexPath": "skills/video/capcut/INDEX.md"
+    },
+    {
+      "id": "davinci-resolve",
+      "name": "DaVinci Resolve",
+      "shortName": "DaVinci Resolve",
+      "category": "video",
+      "aliases": [
+        "davinci",
+        "resolve",
+        "DaVinci Resolve",
+        "DaVinci Resolve Studio",
+        "Blackmagic Resolve",
+        "达芬奇",
+        "达芬奇调色",
+        "视频调色",
+        "非编",
+        "Fusion",
+        "Fairlight"
+      ],
+      "description": {
+        "en": "Edit and grade video, composite effects in Fusion and mix sound in Fairlight.",
+        "zh-CN": "集非线性剪辑、专业调色、Fusion 视效合成和 Fairlight 音频后期于一体。"
+      },
+      "website": "https://www.blackmagicdesign.com/products/davinciresolve",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "brandColor": "#137FA8",
+      "icon": "skills/video/davinci-resolve/icon.svg",
+      "languages": [
+        "en",
+        "zh-CN"
+      ],
+      "skillCounts": {
+        "en": 24,
+        "zh-CN": 24
+      },
+      "uniqueSkillCount": 24,
+      "indexPath": "skills/video/davinci-resolve/INDEX.md"
     }
   ],
   "skills": [
@@ -5153,6 +5193,2157 @@
       "assets": [
         "skills/video/capcut/zh-CN/tracked-callout/assets/target.svg",
         "skills/video/capcut/zh-CN/tracked-callout/assets/passes.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "davinci-resolve/en/alpha-graphics-master",
+      "slug": "alpha-graphics-master",
+      "name": "davinci-resolve-alpha-graphics-master",
+      "title": "Render a reusable title with a clean alpha channel",
+      "description": "Preserve translucent edges in a single-clip export and diagnose straight versus premultiplied alpha fringes.",
+      "app": "davinci-resolve",
+      "appName": "DaVinci Resolve",
+      "appVersion": "20",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "alpha",
+        "DNxHR 444",
+        "ProRes 4444",
+        "transparency",
+        "Deliver"
+      ],
+      "sources": [
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 20 Editor’s Guide",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci-Resolve-20-Editors-Guide.pdf"
+        },
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 20 Visual Effects Guide",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci-Resolve-20-Fusion-Visual-Effects.pdf"
+        },
+        {
+          "title": "DaVinci Resolve 20 Reference Manual · 187 · Export Alpha Channels, p. 4023",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
+        }
+      ],
+      "path": "skills/video/davinci-resolve/en/alpha-graphics-master/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/davinci-resolve/en/alpha-graphics-master/SKILL.md",
+      "webPath": "skills/video/davinci-resolve/en/alpha-graphics-master/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/davinci-resolve/en/alpha-graphics-master/",
+      "assets": [
+        "skills/video/davinci-resolve/en/alpha-graphics-master/assets/alpha.svg",
+        "skills/video/davinci-resolve/en/alpha-graphics-master/assets/math.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "davinci-resolve/en/bilingual-subtitle-delivery",
+      "slug": "bilingual-subtitle-delivery",
+      "name": "davinci-resolve-bilingual-subtitle-delivery",
+      "title": "Deliver two SRT sidecars and a subtitled review copy",
+      "description": "Export separate subtitle tracks with a clean master and burn only the chosen language into a review file.",
+      "app": "davinci-resolve",
+      "appName": "DaVinci Resolve",
+      "appVersion": "20",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "subtitles",
+        "SRT",
+        "bilingual",
+        "burn-in",
+        "render queue"
+      ],
+      "sources": [
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 20 Editor’s Guide",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci-Resolve-20-Editors-Guide.pdf"
+        },
+        {
+          "title": "DaVinci Resolve 20 Reference Manual · 187 · Subtitle Controls, p. 4054",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
+        }
+      ],
+      "path": "skills/video/davinci-resolve/en/bilingual-subtitle-delivery/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/davinci-resolve/en/bilingual-subtitle-delivery/SKILL.md",
+      "webPath": "skills/video/davinci-resolve/en/bilingual-subtitle-delivery/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/davinci-resolve/en/bilingual-subtitle-delivery/",
+      "assets": [
+        "skills/video/davinci-resolve/en/bilingual-subtitle-delivery/assets/cues.svg",
+        "skills/video/davinci-resolve/en/bilingual-subtitle-delivery/assets/jobs.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "davinci-resolve/en/delta-keyer-hair",
+      "slug": "delta-keyer-hair",
+      "name": "davinci-resolve-delta-keyer-hair",
+      "title": "Keep fine hair with Delta Keyer and two mattes",
+      "description": "Clean uneven green screen edges with separate garbage and solid mattes while keeping soft alpha detail.",
+      "app": "davinci-resolve",
+      "appName": "DaVinci Resolve",
+      "appVersion": "20",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Fusion",
+        "Delta Keyer",
+        "green screen",
+        "garbage matte",
+        "hair"
+      ],
+      "sources": [
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 20 Visual Effects Guide",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci-Resolve-20-Fusion-Visual-Effects.pdf"
+        },
+        {
+          "title": "DaVinci Resolve 20 Reference Manual · 109 · Matte Nodes",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
+        }
+      ],
+      "path": "skills/video/davinci-resolve/en/delta-keyer-hair/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/davinci-resolve/en/delta-keyer-hair/SKILL.md",
+      "webPath": "skills/video/davinci-resolve/en/delta-keyer-hair/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/davinci-resolve/en/delta-keyer-hair/",
+      "assets": [
+        "skills/video/davinci-resolve/en/delta-keyer-hair/assets/matte.svg",
+        "skills/video/davinci-resolve/en/delta-keyer-hair/assets/masks.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "davinci-resolve/en/dialogue-eq-de-ess",
+      "slug": "dialogue-eq-de-ess",
+      "name": "davinci-resolve-dialogue-eq-de-ess",
+      "title": "Remove dialogue rumble, boxiness and sibilance",
+      "description": "Sweep a narrow EQ band for room resonance and target sharp S sounds with Fairlight FX De-Esser.",
+      "app": "davinci-resolve",
+      "appName": "DaVinci Resolve",
+      "appVersion": "20",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Fairlight",
+        "dialogue EQ",
+        "De-Esser",
+        "resonance"
+      ],
+      "sources": [
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 20 Fairlight Audio Post",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci-Resolve-20-Fairlight-Audio-Post.pdf"
+        },
+        {
+          "title": "DaVinci Resolve 20 Reference Manual · 181 · Fairlight FX",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
+        },
+        {
+          "title": "影视飓风 · 达芬奇音频教程，均衡器",
+          "url": "https://www.youtube.com/watch?v=ABMOxmjreGI"
+        }
+      ],
+      "path": "skills/video/davinci-resolve/en/dialogue-eq-de-ess/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/davinci-resolve/en/dialogue-eq-de-ess/SKILL.md",
+      "webPath": "skills/video/davinci-resolve/en/dialogue-eq-de-ess/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/davinci-resolve/en/dialogue-eq-de-ess/",
+      "assets": [
+        "skills/video/davinci-resolve/en/dialogue-eq-de-ess/assets/eq.svg",
+        "skills/video/davinci-resolve/en/dialogue-eq-de-ess/assets/ess.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "davinci-resolve/en/dual-system-sync",
+      "slug": "dual-system-sync",
+      "name": "davinci-resolve-dual-system-sync",
+      "title": "Sync recorder WAVs and isolate the lavalier channel",
+      "description": "Keep reference audio through waveform synchronization and map only the desired mono channel into the edit.",
+      "app": "davinci-resolve",
+      "appName": "DaVinci Resolve",
+      "appVersion": "20",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "dual system",
+        "waveform sync",
+        "channel mapping",
+        "lavalier"
+      ],
+      "sources": [
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 20 Editor’s Guide",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci-Resolve-20-Editors-Guide.pdf"
+        },
+        {
+          "title": "DaVinci Resolve 20 Reference Manual · Syncing Audio and Video",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
+        }
+      ],
+      "path": "skills/video/davinci-resolve/en/dual-system-sync/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/davinci-resolve/en/dual-system-sync/SKILL.md",
+      "webPath": "skills/video/davinci-resolve/en/dual-system-sync/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/davinci-resolve/en/dual-system-sync/",
+      "assets": [
+        "skills/video/davinci-resolve/en/dual-system-sync/assets/wav.svg",
+        "skills/video/davinci-resolve/en/dual-system-sync/assets/channels.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "davinci-resolve/en/dynamic-exposure-trim",
+      "slug": "dynamic-exposure-trim",
+      "name": "davinci-resolve-dynamic-exposure-trim",
+      "title": "Smooth a mid-shot exposure change with dynamic keyframes",
+      "description": "Animate only one corrector and use a waveform reference to hold exposure through a light change.",
+      "app": "davinci-resolve",
+      "appName": "DaVinci Resolve",
+      "appVersion": "20",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "dynamic keyframes",
+        "exposure",
+        "waveform",
+        "Color"
+      ],
+      "sources": [
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 20 Colorist Guide",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci-Resolve-20-Colorist-Guide.pdf"
+        },
+        {
+          "title": "DaVinci Resolve 20 Reference Manual · 148 · Keyframing in the Color Page",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
+        }
+      ],
+      "path": "skills/video/davinci-resolve/en/dynamic-exposure-trim/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/davinci-resolve/en/dynamic-exposure-trim/SKILL.md",
+      "webPath": "skills/video/davinci-resolve/en/dynamic-exposure-trim/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/davinci-resolve/en/dynamic-exposure-trim/",
+      "assets": [
+        "skills/video/davinci-resolve/en/dynamic-exposure-trim/assets/ramp.svg",
+        "skills/video/davinci-resolve/en/dynamic-exposure-trim/assets/levels.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "davinci-resolve/en/extruded-title-lighting",
+      "slug": "extruded-title-lighting",
+      "name": "davinci-resolve-extruded-title-lighting",
+      "title": "Light and composite an extruded 3D title",
+      "description": "Build a camera and light rig around Text 3D and render it over live video in Fusion.",
+      "app": "davinci-resolve",
+      "appName": "DaVinci Resolve",
+      "appVersion": "20",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Fusion",
+        "Text 3D",
+        "lighting",
+        "Renderer 3D"
+      ],
+      "sources": [
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 20 Visual Effects Guide",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci-Resolve-20-Fusion-Visual-Effects.pdf"
+        },
+        {
+          "title": "DaVinci Resolve 20 Reference Manual · 85 · 3D Compositing Basics",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
+        }
+      ],
+      "path": "skills/video/davinci-resolve/en/extruded-title-lighting/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/davinci-resolve/en/extruded-title-lighting/SKILL.md",
+      "webPath": "skills/video/davinci-resolve/en/extruded-title-lighting/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/davinci-resolve/en/extruded-title-lighting/",
+      "assets": [
+        "skills/video/davinci-resolve/en/extruded-title-lighting/assets/rig.svg",
+        "skills/video/davinci-resolve/en/extruded-title-lighting/assets/render.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "davinci-resolve/en/fairlight-mix-minus",
+      "slug": "fairlight-mix-minus",
+      "name": "davinci-resolve-fairlight-mix-minus",
+      "title": "Deliver a stereo mix and a dialogue-free M&E track",
+      "description": "Route dialogue around a music-and-effects bus and map both stereo versions into one master.",
+      "app": "davinci-resolve",
+      "appName": "DaVinci Resolve",
+      "appVersion": "20",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Fairlight",
+        "FlexBus",
+        "M&E",
+        "mix minus",
+        "multitrack export"
+      ],
+      "sources": [
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 20 Fairlight Audio Post",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci-Resolve-20-Fairlight-Audio-Post.pdf"
+        },
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 20 Editor’s Guide",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci-Resolve-20-Editors-Guide.pdf"
+        },
+        {
+          "title": "DaVinci Resolve 20 Reference Manual · 171 · Busses and Patching",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
+        }
+      ],
+      "path": "skills/video/davinci-resolve/en/fairlight-mix-minus/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/davinci-resolve/en/fairlight-mix-minus/SKILL.md",
+      "webPath": "skills/video/davinci-resolve/en/fairlight-mix-minus/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/davinci-resolve/en/fairlight-mix-minus/",
+      "assets": [
+        "skills/video/davinci-resolve/en/fairlight-mix-minus/assets/bus.svg",
+        "skills/video/davinci-resolve/en/fairlight-mix-minus/assets/tracks.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "davinci-resolve/en/group-scene-grade",
+      "slug": "group-scene-grade",
+      "name": "davinci-resolve-group-scene-grade",
+      "title": "Grade a scene in Group Pre-Clip and Post-Clip",
+      "description": "Split a camera correction, per-shot trims and a scene look across three processing stages.",
+      "app": "davinci-resolve",
+      "appName": "DaVinci Resolve",
+      "appVersion": "20",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Group Pre-Clip",
+        "Group Post-Clip",
+        "scene grading",
+        "stills"
+      ],
+      "sources": [
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 20 Colorist Guide",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci-Resolve-20-Colorist-Guide.pdf"
+        },
+        {
+          "title": "DaVinci Resolve 20 Reference Manual · Grouping Clips",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
+        }
+      ],
+      "path": "skills/video/davinci-resolve/en/group-scene-grade/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/davinci-resolve/en/group-scene-grade/SKILL.md",
+      "webPath": "skills/video/davinci-resolve/en/group-scene-grade/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/davinci-resolve/en/group-scene-grade/",
+      "assets": [
+        "skills/video/davinci-resolve/en/group-scene-grade/assets/stages.svg",
+        "skills/video/davinci-resolve/en/group-scene-grade/assets/copy.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "davinci-resolve/en/individual-clip-handles",
+      "slug": "individual-clip-handles",
+      "name": "davinci-resolve-individual-clip-handles",
+      "title": "Export graded selects with handles and unique names",
+      "description": "Render repeated uses of one source as distinct files with extra frames for editorial revisions.",
+      "app": "davinci-resolve",
+      "appName": "DaVinci Resolve",
+      "appVersion": "20",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Individual Clips",
+        "frame handles",
+        "dailies",
+        "DNxHR",
+        "filenames"
+      ],
+      "sources": [
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 20 Colorist Guide",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci-Resolve-20-Colorist-Guide.pdf"
+        },
+        {
+          "title": "DaVinci Resolve 20 Reference Manual · 187 · Rendering Media",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
+        }
+      ],
+      "path": "skills/video/davinci-resolve/en/individual-clip-handles/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/davinci-resolve/en/individual-clip-handles/SKILL.md",
+      "webPath": "skills/video/davinci-resolve/en/individual-clip-handles/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/davinci-resolve/en/individual-clip-handles/",
+      "assets": [
+        "skills/video/davinci-resolve/en/individual-clip-handles/assets/handles.svg",
+        "skills/video/davinci-resolve/en/individual-clip-handles/assets/names.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "davinci-resolve/en/kodak-2383-halation",
+      "slug": "kodak-2383-halation",
+      "name": "davinci-resolve-kodak-2383-halation",
+      "title": "Build a Kodak 2383 print look with halation",
+      "description": "Feed the D65 print LUT a Cineon signal and tune warm highlight fringes separately in Resolve Studio.",
+      "app": "davinci-resolve",
+      "appName": "DaVinci Resolve",
+      "appVersion": "20",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Kodak 2383",
+        "film looks",
+        "Cineon",
+        "halation",
+        "LUT",
+        "Studio"
+      ],
+      "sources": [
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 20 Colorist Guide",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci-Resolve-20-Colorist-Guide.pdf"
+        },
+        {
+          "title": "DaVinci Resolve 20 Reference Manual · 9 · Color Management",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
+        },
+        {
+          "title": "Cullen Kelly · Resolve Film LUTs",
+          "url": "https://www.youtube.com/watch?v=O6InkdLC1-g"
+        }
+      ],
+      "path": "skills/video/davinci-resolve/en/kodak-2383-halation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/davinci-resolve/en/kodak-2383-halation/SKILL.md",
+      "webPath": "skills/video/davinci-resolve/en/kodak-2383-halation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/davinci-resolve/en/kodak-2383-halation/",
+      "assets": [
+        "skills/video/davinci-resolve/en/kodak-2383-halation/assets/print.svg",
+        "skills/video/davinci-resolve/en/kodak-2383-halation/assets/fringe.svg",
+        "skills/video/davinci-resolve/en/kodak-2383-halation/assets/night.png"
+      ],
+      "imageCount": 3
+    },
+    {
+      "id": "davinci-resolve/en/log-cst-node-tree",
+      "slug": "log-cst-node-tree",
+      "name": "davinci-resolve-log-cst-node-tree",
+      "title": "Grade Sony S-Log3 with two CST nodes",
+      "description": "Transform camera Log into DaVinci Wide Gamut, grade there and map the result to Rec.709 Gamma 2.4.",
+      "app": "davinci-resolve",
+      "appName": "DaVinci Resolve",
+      "appVersion": "20",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "CST",
+        "S-Log3",
+        "DaVinci Wide Gamut",
+        "color management",
+        "Rec.709"
+      ],
+      "sources": [
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 20 Colorist Guide",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci-Resolve-20-Colorist-Guide.pdf"
+        },
+        {
+          "title": "DaVinci Resolve 20 Reference Manual · 9 · Color Management",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
+        },
+        {
+          "title": "Darren Mostyn · Color Space Transform",
+          "url": "https://www.youtube.com/watch?v=CtSBVKmHkjU"
+        }
+      ],
+      "path": "skills/video/davinci-resolve/en/log-cst-node-tree/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/davinci-resolve/en/log-cst-node-tree/SKILL.md",
+      "webPath": "skills/video/davinci-resolve/en/log-cst-node-tree/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/davinci-resolve/en/log-cst-node-tree/",
+      "assets": [
+        "skills/video/davinci-resolve/en/log-cst-node-tree/assets/tree.svg",
+        "skills/video/davinci-resolve/en/log-cst-node-tree/assets/pairs.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "davinci-resolve/en/magic-mask-title",
+      "slug": "magic-mask-title",
+      "name": "davinci-resolve-magic-mask-title",
+      "title": "Place a title behind a moving subject with Magic Mask 2",
+      "description": "Stack a masked duplicate over Text+ and route its blue key to Alpha Output in Resolve Studio 20.",
+      "app": "davinci-resolve",
+      "appName": "DaVinci Resolve",
+      "appVersion": "20",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Magic Mask 2",
+        "Alpha Output",
+        "Text+",
+        "occlusion",
+        "Studio"
+      ],
+      "sources": [
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 20 Colorist Guide",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci-Resolve-20-Colorist-Guide.pdf"
+        },
+        {
+          "title": "DaVinci Resolve 20 Reference Manual · 139 · Magic Mask",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
+        },
+        {
+          "title": "Darren Mostyn · AI Magic Mask in Resolve 20",
+          "url": "https://www.youtube.com/watch?v=DmQKedj3r2E"
+        }
+      ],
+      "path": "skills/video/davinci-resolve/en/magic-mask-title/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/davinci-resolve/en/magic-mask-title/SKILL.md",
+      "webPath": "skills/video/davinci-resolve/en/magic-mask-title/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/davinci-resolve/en/magic-mask-title/",
+      "assets": [
+        "skills/video/davinci-resolve/en/magic-mask-title/assets/stack.svg",
+        "skills/video/davinci-resolve/en/magic-mask-title/assets/alpha.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "davinci-resolve/en/multicam-audio-lock",
+      "slug": "multicam-audio-lock",
+      "name": "davinci-resolve-multicam-audio-lock",
+      "title": "Cut synced multicam angles over one continuous mix",
+      "description": "Sync angles by sound, hold the best audio and replace camera cuts without splitting the mix.",
+      "app": "davinci-resolve",
+      "appName": "DaVinci Resolve",
+      "appVersion": "20",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "multicam",
+        "Angle Sync",
+        "live cutting",
+        "sound"
+      ],
+      "sources": [
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 20 Editor’s Guide",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci-Resolve-20-Editors-Guide.pdf"
+        },
+        {
+          "title": "DaVinci Resolve 20 Reference Manual · 42 · Multicam Editing",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
+        }
+      ],
+      "path": "skills/video/davinci-resolve/en/multicam-audio-lock/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/davinci-resolve/en/multicam-audio-lock/SKILL.md",
+      "webPath": "skills/video/davinci-resolve/en/multicam-audio-lock/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/davinci-resolve/en/multicam-audio-lock/",
+      "assets": [
+        "skills/video/davinci-resolve/en/multicam-audio-lock/assets/sync.svg",
+        "skills/video/davinci-resolve/en/multicam-audio-lock/assets/angles.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "davinci-resolve/en/planar-screen-replacement",
+      "slug": "planar-screen-replacement",
+      "name": "davinci-resolve-planar-screen-replacement",
+      "title": "Replace a moving screen with Planar Tracker",
+      "description": "Track a rigid bezel, corner-pin new footage and exclude fingers from the motion analysis in Fusion.",
+      "app": "davinci-resolve",
+      "appName": "DaVinci Resolve",
+      "appVersion": "20",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Fusion",
+        "Planar Tracker",
+        "Corner Pin",
+        "screen replacement"
+      ],
+      "sources": [
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 20 Visual Effects Guide",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci-Resolve-20-Fusion-Visual-Effects.pdf"
+        },
+        {
+          "title": "DaVinci Resolve 20 Reference Manual · 119 · Tracking Nodes",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
+        },
+        {
+          "title": "Casey Faris · Dead Simple Guide to the Planar Tracker in Fusion",
+          "url": "https://www.youtube.com/watch?v=F-Pr1GGmyVU"
+        }
+      ],
+      "path": "skills/video/davinci-resolve/en/planar-screen-replacement/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/davinci-resolve/en/planar-screen-replacement/SKILL.md",
+      "webPath": "skills/video/davinci-resolve/en/planar-screen-replacement/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/davinci-resolve/en/planar-screen-replacement/",
+      "assets": [
+        "skills/video/davinci-resolve/en/planar-screen-replacement/assets/plane.svg",
+        "skills/video/davinci-resolve/en/planar-screen-replacement/assets/pin.svg",
+        "skills/video/davinci-resolve/en/planar-screen-replacement/assets/insert.png"
+      ],
+      "imageCount": 3
+    },
+    {
+      "id": "davinci-resolve/en/proxy-smart-cache",
+      "slug": "proxy-smart-cache",
+      "name": "davinci-resolve-proxy-smart-cache",
+      "title": "Combine Proxy Media with Smart Render Cache",
+      "description": "Decode lighter media while editing, cache heavy grades and return to camera originals for finishing.",
+      "app": "davinci-resolve",
+      "appName": "DaVinci Resolve",
+      "appVersion": "20",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Proxy Media",
+        "Smart Cache",
+        "DNxHR",
+        "playback"
+      ],
+      "sources": [
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 20 Editor’s Guide",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci-Resolve-20-Editors-Guide.pdf"
+        },
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 20 Colorist Guide",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci-Resolve-20-Colorist-Guide.pdf"
+        },
+        {
+          "title": "DaVinci Resolve 20 Reference Manual · 8 · Proxies and Render Cache",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
+        },
+        {
+          "title": "Casey Faris · Editing with proxies",
+          "url": "https://www.youtube.com/watch?v=WjVmiGEmD14"
+        }
+      ],
+      "path": "skills/video/davinci-resolve/en/proxy-smart-cache/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/davinci-resolve/en/proxy-smart-cache/SKILL.md",
+      "webPath": "skills/video/davinci-resolve/en/proxy-smart-cache/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/davinci-resolve/en/proxy-smart-cache/",
+      "assets": [
+        "skills/video/davinci-resolve/en/proxy-smart-cache/assets/decode.svg",
+        "skills/video/davinci-resolve/en/proxy-smart-cache/assets/cache.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "davinci-resolve/en/retime-speed-ramp",
+      "slug": "retime-speed-ramp",
+      "name": "davinci-resolve-retime-speed-ramp",
+      "title": "Ease a speed ramp with Bézier handles and Optical Flow",
+      "description": "Time a slow beat between two speed points and smooth the speed changes in Resolve 20’s Keyframes panel.",
+      "app": "davinci-resolve",
+      "appName": "DaVinci Resolve",
+      "appVersion": "20",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Retime Speed",
+        "Bézier",
+        "Optical Flow",
+        "speed ramp"
+      ],
+      "sources": [
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 20 Editor’s Guide",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci-Resolve-20-Editors-Guide.pdf"
+        },
+        {
+          "title": "DaVinci Resolve 20 Reference Manual · 51 · Speed Effects",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
+        },
+        {
+          "title": "Casey Faris · Speed changes and slow motion",
+          "url": "https://www.youtube.com/watch?v=RTeA2Zr0IuE"
+        }
+      ],
+      "path": "skills/video/davinci-resolve/en/retime-speed-ramp/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/davinci-resolve/en/retime-speed-ramp/SKILL.md",
+      "webPath": "skills/video/davinci-resolve/en/retime-speed-ramp/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/davinci-resolve/en/retime-speed-ramp/",
+      "assets": [
+        "skills/video/davinci-resolve/en/retime-speed-ramp/assets/points.svg",
+        "skills/video/davinci-resolve/en/retime-speed-ramp/assets/curve.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "davinci-resolve/en/shot-match-shared-nodes",
+      "slug": "shot-match-shared-nodes",
+      "name": "davinci-resolve-shot-match-shared-nodes",
+      "title": "Match reverse angles with RGB Parade and Shared Nodes",
+      "description": "Compare a still against a reverse shot, balance each angle and link one scene-wide look.",
+      "app": "davinci-resolve",
+      "appName": "DaVinci Resolve",
+      "appVersion": "20",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "shot matching",
+        "Parade",
+        "stills",
+        "Shared Nodes"
+      ],
+      "sources": [
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 20 Colorist Guide",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci-Resolve-20-Colorist-Guide.pdf"
+        },
+        {
+          "title": "DaVinci Resolve 20 Reference Manual · Using Shared Nodes · pp. 3297–3299",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
+        },
+        {
+          "title": "Cullen Kelly · Shot balance",
+          "url": "https://www.youtube.com/watch?v=zudyhWzuwVE"
+        }
+      ],
+      "path": "skills/video/davinci-resolve/en/shot-match-shared-nodes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/davinci-resolve/en/shot-match-shared-nodes/SKILL.md",
+      "webPath": "skills/video/davinci-resolve/en/shot-match-shared-nodes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/davinci-resolve/en/shot-match-shared-nodes/",
+      "assets": [
+        "skills/video/davinci-resolve/en/shot-match-shared-nodes/assets/parade.svg",
+        "skills/video/davinci-resolve/en/shot-match-shared-nodes/assets/link.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "davinci-resolve/en/skin-tone-outside-node",
+      "slug": "skin-tone-outside-node",
+      "name": "davinci-resolve-skin-tone-outside-node",
+      "title": "Separate skin from the background with an Outside Node",
+      "description": "Refine a skin matte, judge hue on the vectorscope and cool the surroundings with the inverse key.",
+      "app": "davinci-resolve",
+      "appName": "DaVinci Resolve",
+      "appVersion": "20",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "skin tone",
+        "HSL",
+        "vectorscope",
+        "Outside Node",
+        "qualifier"
+      ],
+      "sources": [
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 20 Colorist Guide",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci-Resolve-20-Colorist-Guide.pdf"
+        },
+        {
+          "title": "DaVinci Resolve 20 Reference Manual · 127, 137 · Scopes and Qualifiers",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
+        },
+        {
+          "title": "Darren Mostyn · Reading scopes",
+          "url": "https://www.youtube.com/watch?v=6m3AR-hNsSw"
+        }
+      ],
+      "path": "skills/video/davinci-resolve/en/skin-tone-outside-node/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/davinci-resolve/en/skin-tone-outside-node/SKILL.md",
+      "webPath": "skills/video/davinci-resolve/en/skin-tone-outside-node/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/davinci-resolve/en/skin-tone-outside-node/",
+      "assets": [
+        "skills/video/davinci-resolve/en/skin-tone-outside-node/assets/scope.svg",
+        "skills/video/davinci-resolve/en/skin-tone-outside-node/assets/outside.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "davinci-resolve/en/split-slip-slide-trims",
+      "slug": "split-slip-slide-trims",
+      "name": "davinci-resolve-split-slip-slide-trims",
+      "title": "Shape J and L cuts with rolls, slips and slides",
+      "description": "Offset a dialogue cut and retime a reaction shot without changing the scene duration.",
+      "app": "davinci-resolve",
+      "appName": "DaVinci Resolve",
+      "appVersion": "20",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "J-cut",
+        "L-cut",
+        "roll",
+        "slip",
+        "slide"
+      ],
+      "sources": [
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 20 Editor’s Guide",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci-Resolve-20-Editors-Guide.pdf"
+        },
+        {
+          "title": "DaVinci Resolve 20 Reference Manual · Trimming",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
+        }
+      ],
+      "path": "skills/video/davinci-resolve/en/split-slip-slide-trims/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/davinci-resolve/en/split-slip-slide-trims/SKILL.md",
+      "webPath": "skills/video/davinci-resolve/en/split-slip-slide-trims/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/davinci-resolve/en/split-slip-slide-trims/",
+      "assets": [
+        "skills/video/davinci-resolve/en/split-slip-slide-trims/assets/split.svg",
+        "skills/video/davinci-resolve/en/split-slip-slide-trims/assets/trim.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "davinci-resolve/en/steady-clone-paint",
+      "slug": "steady-clone-paint",
+      "name": "davinci-resolve-steady-clone-paint",
+      "title": "Paint out a tracking marker on a moving surface",
+      "description": "Steady a textured plane, clone neighboring pixels and invert the tracked transform to restore motion.",
+      "app": "davinci-resolve",
+      "appName": "DaVinci Resolve",
+      "appVersion": "20",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Fusion",
+        "Paint",
+        "Clone",
+        "Planar Tracker",
+        "cleanup"
+      ],
+      "sources": [
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 20 Visual Effects Guide",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci-Resolve-20-Fusion-Visual-Effects.pdf"
+        },
+        {
+          "title": "DaVinci Resolve 20 Reference Manual · 81 · Paint, pp. 1713–1718",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
+        }
+      ],
+      "path": "skills/video/davinci-resolve/en/steady-clone-paint/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/davinci-resolve/en/steady-clone-paint/SKILL.md",
+      "webPath": "skills/video/davinci-resolve/en/steady-clone-paint/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/davinci-resolve/en/steady-clone-paint/",
+      "assets": [
+        "skills/video/davinci-resolve/en/steady-clone-paint/assets/sample.svg",
+        "skills/video/davinci-resolve/en/steady-clone-paint/assets/steady.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "davinci-resolve/en/temporal-spatial-denoise",
+      "slug": "temporal-spatial-denoise",
+      "name": "davinci-resolve-temporal-spatial-denoise",
+      "title": "Clean low-light footage with temporal and spatial NR",
+      "description": "Separate color speckles from luma grain and inspect removed detail with Highlight Difference in Studio.",
+      "app": "davinci-resolve",
+      "appName": "DaVinci Resolve",
+      "appVersion": "20",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "temporal NR",
+        "spatial NR",
+        "chroma noise",
+        "Studio"
+      ],
+      "sources": [
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 20 Colorist Guide",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci-Resolve-20-Colorist-Guide.pdf"
+        },
+        {
+          "title": "DaVinci Resolve 20 Reference Manual · 153 · Motion Effects",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
+        }
+      ],
+      "path": "skills/video/davinci-resolve/en/temporal-spatial-denoise/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/davinci-resolve/en/temporal-spatial-denoise/SKILL.md",
+      "webPath": "skills/video/davinci-resolve/en/temporal-spatial-denoise/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/davinci-resolve/en/temporal-spatial-denoise/",
+      "assets": [
+        "skills/video/davinci-resolve/en/temporal-spatial-denoise/assets/temporal.svg",
+        "skills/video/davinci-resolve/en/temporal-spatial-denoise/assets/difference.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "davinci-resolve/en/tracked-window-relight",
+      "slug": "tracked-window-relight",
+      "name": "davinci-resolve-tracked-window-relight",
+      "title": "Relight a moving face with a tracked Power Window",
+      "description": "Follow a face with a feathered ellipse and repair drift through a brief occlusion in Frame mode.",
+      "app": "davinci-resolve",
+      "appName": "DaVinci Resolve",
+      "appVersion": "20",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Power Window",
+        "Tracker",
+        "relighting",
+        "keyframes"
+      ],
+      "sources": [
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 20 Colorist Guide",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci-Resolve-20-Colorist-Guide.pdf"
+        },
+        {
+          "title": "DaVinci Resolve 20 Reference Manual · 138 · Secondary Windows",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
+        },
+        {
+          "title": "Darren Mostyn · Power Windows",
+          "url": "https://www.youtube.com/watch?v=GYQXqrYOVl8"
+        }
+      ],
+      "path": "skills/video/davinci-resolve/en/tracked-window-relight/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/davinci-resolve/en/tracked-window-relight/SKILL.md",
+      "webPath": "skills/video/davinci-resolve/en/tracked-window-relight/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/davinci-resolve/en/tracked-window-relight/",
+      "assets": [
+        "skills/video/davinci-resolve/en/tracked-window-relight/assets/window.svg",
+        "skills/video/davinci-resolve/en/tracked-window-relight/assets/repair.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "davinci-resolve/en/voice-sidechain-ducking",
+      "slug": "voice-sidechain-ducking",
+      "name": "davinci-resolve-voice-sidechain-ducking",
+      "title": "Clean dialogue and duck music for a −14 LUFS mix",
+      "description": "Learn room noise, drive music compression from dialogue and measure the complete mix in Fairlight.",
+      "app": "davinci-resolve",
+      "appName": "DaVinci Resolve",
+      "appVersion": "20",
+      "category": "video",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Fairlight",
+        "sidechain",
+        "noise reduction",
+        "LUFS",
+        "ducking"
+      ],
+      "sources": [
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 20 Fairlight Audio Post",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci-Resolve-20-Fairlight-Audio-Post.pdf"
+        },
+        {
+          "title": "DaVinci Resolve 20 Reference Manual · 177, 182 · Dynamics and Audio Meters",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
+        },
+        {
+          "title": "Casey Faris · Background music levels",
+          "url": "https://www.youtube.com/watch?v=49olrme1dcc"
+        }
+      ],
+      "path": "skills/video/davinci-resolve/en/voice-sidechain-ducking/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/davinci-resolve/en/voice-sidechain-ducking/SKILL.md",
+      "webPath": "skills/video/davinci-resolve/en/voice-sidechain-ducking/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/davinci-resolve/en/voice-sidechain-ducking/",
+      "assets": [
+        "skills/video/davinci-resolve/en/voice-sidechain-ducking/assets/route.svg",
+        "skills/video/davinci-resolve/en/voice-sidechain-ducking/assets/duck.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "davinci-resolve/zh-CN/alpha-graphics-master",
+      "slug": "alpha-graphics-master",
+      "name": "davinci-resolve-alpha-graphics-master",
+      "title": "导出带透明通道的可复用标题母版",
+      "description": "单个片段导出时保留半透明边缘，排查直接与预乘 Alpha 解读不一致造成的黑白边。",
+      "app": "davinci-resolve",
+      "appName": "DaVinci Resolve",
+      "appVersion": "20",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "透明通道",
+        "DNxHR 444",
+        "ProRes 4444",
+        "预乘",
+        "交付"
+      ],
+      "sources": [
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 18 剪辑师指南",
+          "url": "https://documents.blackmagicdesign.com/cn/UserManuals/DaVinci-Resolve-18-Editors-Guide.pdf"
+        },
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 18 视觉特效指南",
+          "url": "https://documents.blackmagicdesign.com/cn/UserManuals/DaVinci-Resolve-18-Fusion-Visual-Effects.pdf"
+        },
+        {
+          "title": "DaVinci Resolve 20 Reference Manual · 187 · Export Alpha Channels, p. 4023",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
+        }
+      ],
+      "path": "skills/video/davinci-resolve/zh-CN/alpha-graphics-master/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/davinci-resolve/zh-CN/alpha-graphics-master/SKILL.md",
+      "webPath": "skills/video/davinci-resolve/zh-CN/alpha-graphics-master/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/davinci-resolve/zh-CN/alpha-graphics-master/",
+      "assets": [
+        "skills/video/davinci-resolve/zh-CN/alpha-graphics-master/assets/alpha.svg",
+        "skills/video/davinci-resolve/zh-CN/alpha-graphics-master/assets/math.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "davinci-resolve/zh-CN/bilingual-subtitle-delivery",
+      "slug": "bilingual-subtitle-delivery",
+      "name": "davinci-resolve-bilingual-subtitle-delivery",
+      "title": "交付双语外挂 SRT 和单语烧录审片版",
+      "description": "无字母版配套导出两条独立字幕文件，审片版只烧录指定语言。",
+      "app": "davinci-resolve",
+      "appName": "DaVinci Resolve",
+      "appVersion": "20",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "字幕",
+        "SRT",
+        "双语交付",
+        "烧录",
+        "渲染队列"
+      ],
+      "sources": [
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 18 剪辑师指南",
+          "url": "https://documents.blackmagicdesign.com/cn/UserManuals/DaVinci-Resolve-18-Editors-Guide.pdf"
+        },
+        {
+          "title": "DaVinci Resolve 20 Reference Manual · 187 · Subtitle Controls, p. 4054",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
+        }
+      ],
+      "path": "skills/video/davinci-resolve/zh-CN/bilingual-subtitle-delivery/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/davinci-resolve/zh-CN/bilingual-subtitle-delivery/SKILL.md",
+      "webPath": "skills/video/davinci-resolve/zh-CN/bilingual-subtitle-delivery/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/davinci-resolve/zh-CN/bilingual-subtitle-delivery/",
+      "assets": [
+        "skills/video/davinci-resolve/zh-CN/bilingual-subtitle-delivery/assets/cues.svg",
+        "skills/video/davinci-resolve/zh-CN/bilingual-subtitle-delivery/assets/jobs.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "davinci-resolve/zh-CN/delta-keyer-hair",
+      "slug": "delta-keyer-hair",
+      "name": "davinci-resolve-delta-keyer-hair",
+      "title": "用 Delta 键控器与双蒙版保留发丝",
+      "description": "分别用垃圾蒙版和实色蒙版清理绿幕杂物与主体破洞，保留半透明发丝。",
+      "app": "davinci-resolve",
+      "appName": "DaVinci Resolve",
+      "appVersion": "20",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Fusion",
+        "Delta 键控器",
+        "绿幕",
+        "垃圾蒙版",
+        "发丝"
+      ],
+      "sources": [
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 18 视觉特效指南",
+          "url": "https://documents.blackmagicdesign.com/cn/UserManuals/DaVinci-Resolve-18-Fusion-Visual-Effects.pdf"
+        },
+        {
+          "title": "DaVinci Resolve 20 Reference Manual · 109 · Matte Nodes",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
+        }
+      ],
+      "path": "skills/video/davinci-resolve/zh-CN/delta-keyer-hair/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/davinci-resolve/zh-CN/delta-keyer-hair/SKILL.md",
+      "webPath": "skills/video/davinci-resolve/zh-CN/delta-keyer-hair/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/davinci-resolve/zh-CN/delta-keyer-hair/",
+      "assets": [
+        "skills/video/davinci-resolve/zh-CN/delta-keyer-hair/assets/matte.svg",
+        "skills/video/davinci-resolve/zh-CN/delta-keyer-hair/assets/masks.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "davinci-resolve/zh-CN/dialogue-eq-de-ess",
+      "slug": "dialogue-eq-de-ess",
+      "name": "davinci-resolve-dialogue-eq-de-ess",
+      "title": "用均衡器和去齿音修整对白",
+      "description": "用窄带扫频找到房间共振，再用 Fairlight FX 去齿音插件处理刺耳的嘶声。",
+      "app": "davinci-resolve",
+      "appName": "DaVinci Resolve",
+      "appVersion": "20",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Fairlight",
+        "对白均衡",
+        "去齿音",
+        "共振"
+      ],
+      "sources": [
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 17 Fairlight 音频指南",
+          "url": "https://documents.blackmagicdesign.com/cn/UserManuals/DaVinci-Resolve-17-Fairlight-Audio-Post.pdf"
+        },
+        {
+          "title": "DaVinci Resolve 20 Reference Manual · 181 · Fairlight FX",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
+        },
+        {
+          "title": "影视飓风 · 达芬奇音频教程，均衡器",
+          "url": "https://www.youtube.com/watch?v=ABMOxmjreGI"
+        }
+      ],
+      "path": "skills/video/davinci-resolve/zh-CN/dialogue-eq-de-ess/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/davinci-resolve/zh-CN/dialogue-eq-de-ess/SKILL.md",
+      "webPath": "skills/video/davinci-resolve/zh-CN/dialogue-eq-de-ess/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/davinci-resolve/zh-CN/dialogue-eq-de-ess/",
+      "assets": [
+        "skills/video/davinci-resolve/zh-CN/dialogue-eq-de-ess/assets/eq.svg",
+        "skills/video/davinci-resolve/zh-CN/dialogue-eq-de-ess/assets/ess.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "davinci-resolve/zh-CN/dual-system-sync",
+      "slug": "dual-system-sync",
+      "name": "davinci-resolve-dual-system-sync",
+      "title": "同步外录 WAV 并单独提取领夹麦",
+      "description": "波形同步时保留机内参考声，再从链接的多通道录音中选出需要的单声道。",
+      "app": "davinci-resolve",
+      "appName": "DaVinci Resolve",
+      "appVersion": "20",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "双系统录音",
+        "波形同步",
+        "声道映射",
+        "领夹麦"
+      ],
+      "sources": [
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 18 剪辑师指南",
+          "url": "https://documents.blackmagicdesign.com/cn/UserManuals/DaVinci-Resolve-18-Editors-Guide.pdf"
+        },
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 20 Editors Guide（英文版）",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci-Resolve-20-Editors-Guide.pdf"
+        },
+        {
+          "title": "DaVinci Resolve 20 Reference Manual · Syncing Audio and Video",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
+        }
+      ],
+      "path": "skills/video/davinci-resolve/zh-CN/dual-system-sync/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/davinci-resolve/zh-CN/dual-system-sync/SKILL.md",
+      "webPath": "skills/video/davinci-resolve/zh-CN/dual-system-sync/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/davinci-resolve/zh-CN/dual-system-sync/",
+      "assets": [
+        "skills/video/davinci-resolve/zh-CN/dual-system-sync/assets/wav.svg",
+        "skills/video/davinci-resolve/zh-CN/dual-system-sync/assets/channels.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "davinci-resolve/zh-CN/dynamic-exposure-trim",
+      "slug": "dynamic-exposure-trim",
+      "name": "davinci-resolve-dynamic-exposure-trim",
+      "title": "用动态关键帧补偿镜头内的曝光变化",
+      "description": "只给一个校正器打关键帧，参照波形图稳定光线变化过程中的曝光。",
+      "app": "davinci-resolve",
+      "appName": "DaVinci Resolve",
+      "appVersion": "20",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "动态关键帧",
+        "曝光补偿",
+        "波形图",
+        "调色"
+      ],
+      "sources": [
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 18 调色师指南",
+          "url": "https://documents.blackmagicdesign.com/cn/UserManuals/DaVinci-Resolve-18-Colorist-Guide.pdf"
+        },
+        {
+          "title": "DaVinci Resolve 20 Reference Manual · 148 · Keyframing in the Color Page",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
+        }
+      ],
+      "path": "skills/video/davinci-resolve/zh-CN/dynamic-exposure-trim/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/davinci-resolve/zh-CN/dynamic-exposure-trim/SKILL.md",
+      "webPath": "skills/video/davinci-resolve/zh-CN/dynamic-exposure-trim/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/davinci-resolve/zh-CN/dynamic-exposure-trim/",
+      "assets": [
+        "skills/video/davinci-resolve/zh-CN/dynamic-exposure-trim/assets/ramp.svg",
+        "skills/video/davinci-resolve/zh-CN/dynamic-exposure-trim/assets/levels.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "davinci-resolve/zh-CN/extruded-title-lighting",
+      "slug": "extruded-title-lighting",
+      "name": "davinci-resolve-extruded-title-lighting",
+      "title": "制作带挤出厚度与灯光的三维标题",
+      "description": "用 Text 3D、摄像机与平行光创建立体文字，渲染为二维图像后叠加到实拍画面。",
+      "app": "davinci-resolve",
+      "appName": "DaVinci Resolve",
+      "appVersion": "20",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Fusion",
+        "三维文字",
+        "灯光",
+        "渲染器3D"
+      ],
+      "sources": [
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 18 视觉特效指南",
+          "url": "https://documents.blackmagicdesign.com/cn/UserManuals/DaVinci-Resolve-18-Fusion-Visual-Effects.pdf"
+        },
+        {
+          "title": "DaVinci Resolve 20 Reference Manual · 85 · 3D Compositing Basics",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
+        }
+      ],
+      "path": "skills/video/davinci-resolve/zh-CN/extruded-title-lighting/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/davinci-resolve/zh-CN/extruded-title-lighting/SKILL.md",
+      "webPath": "skills/video/davinci-resolve/zh-CN/extruded-title-lighting/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/davinci-resolve/zh-CN/extruded-title-lighting/",
+      "assets": [
+        "skills/video/davinci-resolve/zh-CN/extruded-title-lighting/assets/rig.svg",
+        "skills/video/davinci-resolve/zh-CN/extruded-title-lighting/assets/render.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "davinci-resolve/zh-CN/fairlight-mix-minus",
+      "slug": "fairlight-mix-minus",
+      "name": "davinci-resolve-fairlight-mix-minus",
+      "title": "用 FlexBus 交付立体声全混与无对白 M&E",
+      "description": "让对白绕过音乐音效总线，将全混和无对白版本映射到同一母版的两条立体声音轨。",
+      "app": "davinci-resolve",
+      "appName": "DaVinci Resolve",
+      "appVersion": "20",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Fairlight",
+        "灵活总线",
+        "M&E",
+        "国际声",
+        "多音轨交付"
+      ],
+      "sources": [
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 17 Fairlight 音频指南",
+          "url": "https://documents.blackmagicdesign.com/cn/UserManuals/DaVinci-Resolve-17-Fairlight-Audio-Post.pdf"
+        },
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 18 剪辑师指南",
+          "url": "https://documents.blackmagicdesign.com/cn/UserManuals/DaVinci-Resolve-18-Editors-Guide.pdf"
+        },
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 20 Fairlight Audio Post（英文版）",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci-Resolve-20-Fairlight-Audio-Post.pdf"
+        },
+        {
+          "title": "DaVinci Resolve 20 Reference Manual · 171 · Busses and Patching",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
+        }
+      ],
+      "path": "skills/video/davinci-resolve/zh-CN/fairlight-mix-minus/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/davinci-resolve/zh-CN/fairlight-mix-minus/SKILL.md",
+      "webPath": "skills/video/davinci-resolve/zh-CN/fairlight-mix-minus/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/davinci-resolve/zh-CN/fairlight-mix-minus/",
+      "assets": [
+        "skills/video/davinci-resolve/zh-CN/fairlight-mix-minus/assets/bus.svg",
+        "skills/video/davinci-resolve/zh-CN/fairlight-mix-minus/assets/tracks.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "davinci-resolve/zh-CN/group-scene-grade",
+      "slug": "group-scene-grade",
+      "name": "davinci-resolve-group-scene-grade",
+      "title": "用片段前群组和片段后群组统一场景调色",
+      "description": "用三个处理阶段分别管理相机校正、单镜头微调和场景风格。",
+      "app": "davinci-resolve",
+      "appName": "DaVinci Resolve",
+      "appVersion": "20",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "片段前群组",
+        "片段后群组",
+        "场景调色",
+        "静帧"
+      ],
+      "sources": [
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 18 调色师指南",
+          "url": "https://documents.blackmagicdesign.com/cn/UserManuals/DaVinci-Resolve-18-Colorist-Guide.pdf"
+        },
+        {
+          "title": "DaVinci Resolve 20 Reference Manual · Grouping Clips",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
+        }
+      ],
+      "path": "skills/video/davinci-resolve/zh-CN/group-scene-grade/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/davinci-resolve/zh-CN/group-scene-grade/SKILL.md",
+      "webPath": "skills/video/davinci-resolve/zh-CN/group-scene-grade/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/davinci-resolve/zh-CN/group-scene-grade/",
+      "assets": [
+        "skills/video/davinci-resolve/zh-CN/group-scene-grade/assets/stages.svg",
+        "skills/video/davinci-resolve/zh-CN/group-scene-grade/assets/copy.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "davinci-resolve/zh-CN/individual-clip-handles",
+      "slug": "individual-clip-handles",
+      "name": "davinci-resolve-individual-clip-handles",
+      "title": "批量导出带前后余量和独立文件名的调色片段",
+      "description": "把同一素材多次使用的区间分别输出，保留额外帧供后续修改切点。",
+      "app": "davinci-resolve",
+      "appName": "DaVinci Resolve",
+      "appVersion": "20",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "多个单独片段",
+        "头尾余量",
+        "样片",
+        "批量导出",
+        "文件名"
+      ],
+      "sources": [
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 18 调色师指南",
+          "url": "https://documents.blackmagicdesign.com/cn/UserManuals/DaVinci-Resolve-18-Colorist-Guide.pdf"
+        },
+        {
+          "title": "DaVinci Resolve 20 Reference Manual · 187 · Rendering Media",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
+        }
+      ],
+      "path": "skills/video/davinci-resolve/zh-CN/individual-clip-handles/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/davinci-resolve/zh-CN/individual-clip-handles/SKILL.md",
+      "webPath": "skills/video/davinci-resolve/zh-CN/individual-clip-handles/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/davinci-resolve/zh-CN/individual-clip-handles/",
+      "assets": [
+        "skills/video/davinci-resolve/zh-CN/individual-clip-handles/assets/handles.svg",
+        "skills/video/davinci-resolve/zh-CN/individual-clip-handles/assets/names.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "davinci-resolve/zh-CN/kodak-2383-halation",
+      "slug": "kodak-2383-halation",
+      "name": "davinci-resolve-kodak-2383-halation",
+      "title": "用柯达 2383 印片 LUT 和光晕做胶片质感",
+      "description": "用 Cineon 信号驱动 D65 印片 LUT，再用 Studio 的光晕特效单独调整高光暖边。",
+      "app": "davinci-resolve",
+      "appName": "DaVinci Resolve",
+      "appVersion": "20",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "柯达 2383",
+        "胶片模拟",
+        "Cineon",
+        "光晕",
+        "LUT",
+        "Studio"
+      ],
+      "sources": [
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 18 调色师指南",
+          "url": "https://documents.blackmagicdesign.com/cn/UserManuals/DaVinci-Resolve-18-Colorist-Guide.pdf"
+        },
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 20 Colorist Guide（英文版）",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci-Resolve-20-Colorist-Guide.pdf"
+        },
+        {
+          "title": "DaVinci Resolve 20 Reference Manual · 9 · Color Management",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
+        },
+        {
+          "title": "不加冰Course · 柯达 2383 胶片 LUT 调色思路",
+          "url": "https://www.youtube.com/watch?v=g5Vb9Lu1XBU"
+        }
+      ],
+      "path": "skills/video/davinci-resolve/zh-CN/kodak-2383-halation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/davinci-resolve/zh-CN/kodak-2383-halation/SKILL.md",
+      "webPath": "skills/video/davinci-resolve/zh-CN/kodak-2383-halation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/davinci-resolve/zh-CN/kodak-2383-halation/",
+      "assets": [
+        "skills/video/davinci-resolve/zh-CN/kodak-2383-halation/assets/print.svg",
+        "skills/video/davinci-resolve/zh-CN/kodak-2383-halation/assets/fringe.svg",
+        "skills/video/davinci-resolve/zh-CN/kodak-2383-halation/assets/night.png"
+      ],
+      "imageCount": 3
+    },
+    {
+      "id": "davinci-resolve/zh-CN/log-cst-node-tree",
+      "slug": "log-cst-node-tree",
+      "name": "davinci-resolve-log-cst-node-tree",
+      "title": "用双 CST 节点为索尼 S-Log3 素材调色",
+      "description": "把相机 Log 转入 DaVinci 宽色域，在两个色彩空间转换节点之间调色，再映射到 Rec.709 Gamma 2.4。",
+      "app": "davinci-resolve",
+      "appName": "DaVinci Resolve",
+      "appVersion": "20",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "色彩空间转换",
+        "S-Log3",
+        "DaVinci 宽色域",
+        "色彩管理",
+        "Rec.709"
+      ],
+      "sources": [
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 18 调色师指南",
+          "url": "https://documents.blackmagicdesign.com/cn/UserManuals/DaVinci-Resolve-18-Colorist-Guide.pdf"
+        },
+        {
+          "title": "DaVinci Resolve 20 Reference Manual · 9 · Color Management",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
+        },
+        {
+          "title": "影视飓风 · 一小时上手达芬奇，第十集 调色节点",
+          "url": "https://www.youtube.com/watch?v=oKFVEz-hsvY"
+        },
+        {
+          "title": "Darren Mostyn · Color Space Transform",
+          "url": "https://www.youtube.com/watch?v=CtSBVKmHkjU"
+        }
+      ],
+      "path": "skills/video/davinci-resolve/zh-CN/log-cst-node-tree/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/davinci-resolve/zh-CN/log-cst-node-tree/SKILL.md",
+      "webPath": "skills/video/davinci-resolve/zh-CN/log-cst-node-tree/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/davinci-resolve/zh-CN/log-cst-node-tree/",
+      "assets": [
+        "skills/video/davinci-resolve/zh-CN/log-cst-node-tree/assets/tree.svg",
+        "skills/video/davinci-resolve/zh-CN/log-cst-node-tree/assets/pairs.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "davinci-resolve/zh-CN/magic-mask-title",
+      "slug": "magic-mask-title",
+      "name": "davinci-resolve-magic-mask-title",
+      "title": "用神奇遮罩 2 制作人物遮挡文字",
+      "description": "在 Studio 20 中把抠出的人物叠在 Text+ 上方，将蓝色键信号连接到 Alpha 输出。",
+      "app": "davinci-resolve",
+      "appName": "DaVinci Resolve",
+      "appVersion": "20",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "神奇遮罩",
+        "Alpha 输出",
+        "Text+",
+        "文字遮挡",
+        "Studio"
+      ],
+      "sources": [
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 18 调色师指南",
+          "url": "https://documents.blackmagicdesign.com/cn/UserManuals/DaVinci-Resolve-18-Colorist-Guide.pdf"
+        },
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 20 Colorist Guide（英文版）",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci-Resolve-20-Colorist-Guide.pdf"
+        },
+        {
+          "title": "DaVinci Resolve 20 Reference Manual · 139 · Magic Mask",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
+        },
+        {
+          "title": "Darren Mostyn · AI Magic Mask in Resolve 20",
+          "url": "https://www.youtube.com/watch?v=DmQKedj3r2E"
+        }
+      ],
+      "path": "skills/video/davinci-resolve/zh-CN/magic-mask-title/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/davinci-resolve/zh-CN/magic-mask-title/SKILL.md",
+      "webPath": "skills/video/davinci-resolve/zh-CN/magic-mask-title/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/davinci-resolve/zh-CN/magic-mask-title/",
+      "assets": [
+        "skills/video/davinci-resolve/zh-CN/magic-mask-title/assets/stack.svg",
+        "skills/video/davinci-resolve/zh-CN/magic-mask-title/assets/alpha.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "davinci-resolve/zh-CN/multicam-audio-lock",
+      "slug": "multicam-audio-lock",
+      "name": "davinci-resolve-multicam-audio-lock",
+      "title": "多机位按声音同步并保持主音轨连续",
+      "description": "按声音同步各机位，保留最佳录音，在不切断混音的情况下更换角度。",
+      "app": "davinci-resolve",
+      "appName": "DaVinci Resolve",
+      "appVersion": "20",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "多机位",
+        "角度同步",
+        "实时切换",
+        "音频同步"
+      ],
+      "sources": [
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 18 剪辑师指南",
+          "url": "https://documents.blackmagicdesign.com/cn/UserManuals/DaVinci-Resolve-18-Editors-Guide.pdf"
+        },
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 20 Editors Guide（英文版）",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci-Resolve-20-Editors-Guide.pdf"
+        },
+        {
+          "title": "DaVinci Resolve 20 Reference Manual · 42 · Multicam Editing",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
+        }
+      ],
+      "path": "skills/video/davinci-resolve/zh-CN/multicam-audio-lock/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/davinci-resolve/zh-CN/multicam-audio-lock/SKILL.md",
+      "webPath": "skills/video/davinci-resolve/zh-CN/multicam-audio-lock/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/davinci-resolve/zh-CN/multicam-audio-lock/",
+      "assets": [
+        "skills/video/davinci-resolve/zh-CN/multicam-audio-lock/assets/sync.svg",
+        "skills/video/davinci-resolve/zh-CN/multicam-audio-lock/assets/angles.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "davinci-resolve/zh-CN/planar-screen-replacement",
+      "slug": "planar-screen-replacement",
+      "name": "davinci-resolve-planar-screen-replacement",
+      "title": "用平面跟踪器替换运动屏幕",
+      "description": "用 Fusion 跟踪屏幕边框，四角定位新画面，并排除手指对运动分析的干扰。",
+      "app": "davinci-resolve",
+      "appName": "DaVinci Resolve",
+      "appVersion": "20",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Fusion",
+        "平面跟踪器",
+        "四角定位",
+        "屏幕替换"
+      ],
+      "sources": [
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 18 视觉特效指南",
+          "url": "https://documents.blackmagicdesign.com/cn/UserManuals/DaVinci-Resolve-18-Fusion-Visual-Effects.pdf"
+        },
+        {
+          "title": "DaVinci Resolve 20 Reference Manual · 119 · Tracking Nodes",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
+        },
+        {
+          "title": "Kei Yeung · 达芬奇 Fusion 平面跟踪贴图抠像",
+          "url": "https://www.youtube.com/watch?v=KFJX7utmt_Y"
+        }
+      ],
+      "path": "skills/video/davinci-resolve/zh-CN/planar-screen-replacement/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/davinci-resolve/zh-CN/planar-screen-replacement/SKILL.md",
+      "webPath": "skills/video/davinci-resolve/zh-CN/planar-screen-replacement/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/davinci-resolve/zh-CN/planar-screen-replacement/",
+      "assets": [
+        "skills/video/davinci-resolve/zh-CN/planar-screen-replacement/assets/plane.svg",
+        "skills/video/davinci-resolve/zh-CN/planar-screen-replacement/assets/pin.svg",
+        "skills/video/davinci-resolve/zh-CN/planar-screen-replacement/assets/insert.png"
+      ],
+      "imageCount": 3
+    },
+    {
+      "id": "davinci-resolve/zh-CN/proxy-smart-cache",
+      "slug": "proxy-smart-cache",
+      "name": "davinci-resolve-proxy-smart-cache",
+      "title": "组合代理媒体与智能渲染缓存",
+      "description": "剪辑时用轻量代理，调色时缓存高负载效果，精修交付前切回摄影机原片。",
+      "app": "davinci-resolve",
+      "appName": "DaVinci Resolve",
+      "appVersion": "20",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "代理媒体",
+        "智能缓存",
+        "DNxHR",
+        "播放优化"
+      ],
+      "sources": [
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 18 剪辑师指南",
+          "url": "https://documents.blackmagicdesign.com/cn/UserManuals/DaVinci-Resolve-18-Editors-Guide.pdf"
+        },
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 18 调色师指南",
+          "url": "https://documents.blackmagicdesign.com/cn/UserManuals/DaVinci-Resolve-18-Colorist-Guide.pdf"
+        },
+        {
+          "title": "DaVinci Resolve 20 Reference Manual · 8 · Proxies and Render Cache",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
+        },
+        {
+          "title": "马泽法尔 · 用户定义与智能缓存",
+          "url": "https://www.youtube.com/watch?v=lAGsT8sBMgk"
+        },
+        {
+          "title": "影视飓风 · 代理文件的生成",
+          "url": "https://www.youtube.com/watch?v=XZoXtVC7S1I"
+        }
+      ],
+      "path": "skills/video/davinci-resolve/zh-CN/proxy-smart-cache/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/davinci-resolve/zh-CN/proxy-smart-cache/SKILL.md",
+      "webPath": "skills/video/davinci-resolve/zh-CN/proxy-smart-cache/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/davinci-resolve/zh-CN/proxy-smart-cache/",
+      "assets": [
+        "skills/video/davinci-resolve/zh-CN/proxy-smart-cache/assets/decode.svg",
+        "skills/video/davinci-resolve/zh-CN/proxy-smart-cache/assets/cache.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "davinci-resolve/zh-CN/retime-speed-ramp",
+      "slug": "retime-speed-ramp",
+      "name": "davinci-resolve-retime-speed-ramp",
+      "title": "用重定时曲线与光流制作平滑变速",
+      "description": "用两个速度点框住慢动作，在 Resolve 20 关键帧面板中调整变速曲线和插帧。",
+      "app": "davinci-resolve",
+      "appName": "DaVinci Resolve",
+      "appVersion": "20",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "重定时曲线",
+        "变速曲线",
+        "贝塞尔",
+        "光流",
+        "速度点"
+      ],
+      "sources": [
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 18 剪辑师指南",
+          "url": "https://documents.blackmagicdesign.com/cn/UserManuals/DaVinci-Resolve-18-Editors-Guide.pdf"
+        },
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 20 Editors Guide（英文版）",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci-Resolve-20-Editors-Guide.pdf"
+        },
+        {
+          "title": "DaVinci Resolve 20 Reference Manual · 51 · Speed Effects",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
+        },
+        {
+          "title": "影视飓风 · 关于变速的一切",
+          "url": "https://www.youtube.com/watch?v=OCLXaPupYpI"
+        },
+        {
+          "title": "马泽法尔 · 达芬奇 20 变速逻辑",
+          "url": "https://www.youtube.com/watch?v=Amqwxb-938c"
+        }
+      ],
+      "path": "skills/video/davinci-resolve/zh-CN/retime-speed-ramp/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/davinci-resolve/zh-CN/retime-speed-ramp/SKILL.md",
+      "webPath": "skills/video/davinci-resolve/zh-CN/retime-speed-ramp/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/davinci-resolve/zh-CN/retime-speed-ramp/",
+      "assets": [
+        "skills/video/davinci-resolve/zh-CN/retime-speed-ramp/assets/points.svg",
+        "skills/video/davinci-resolve/zh-CN/retime-speed-ramp/assets/curve.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "davinci-resolve/zh-CN/shot-match-shared-nodes",
+      "slug": "shot-match-shared-nodes",
+      "name": "davinci-resolve-shot-match-shared-nodes",
+      "title": "用 RGB 分量图和共享节点匹配正反打",
+      "description": "用静帧划像比较正反打，独立校正各机位，再同步整场戏的风格。",
+      "app": "davinci-resolve",
+      "appName": "DaVinci Resolve",
+      "appVersion": "20",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "镜头匹配",
+        "分量图",
+        "静帧",
+        "共享节点"
+      ],
+      "sources": [
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 18 调色师指南",
+          "url": "https://documents.blackmagicdesign.com/cn/UserManuals/DaVinci-Resolve-18-Colorist-Guide.pdf"
+        },
+        {
+          "title": "DaVinci Resolve 20 Reference Manual · Using Shared Nodes · pp. 3297–3299",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
+        },
+        {
+          "title": "Cullen Kelly · Shot balance",
+          "url": "https://www.youtube.com/watch?v=zudyhWzuwVE"
+        }
+      ],
+      "path": "skills/video/davinci-resolve/zh-CN/shot-match-shared-nodes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/davinci-resolve/zh-CN/shot-match-shared-nodes/SKILL.md",
+      "webPath": "skills/video/davinci-resolve/zh-CN/shot-match-shared-nodes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/davinci-resolve/zh-CN/shot-match-shared-nodes/",
+      "assets": [
+        "skills/video/davinci-resolve/zh-CN/shot-match-shared-nodes/assets/parade.svg",
+        "skills/video/davinci-resolve/zh-CN/shot-match-shared-nodes/assets/link.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "davinci-resolve/zh-CN/skin-tone-outside-node",
+      "slug": "skin-tone-outside-node",
+      "name": "davinci-resolve-skin-tone-outside-node",
+      "title": "用 HSL 限定器和外部节点分离肤色与背景",
+      "description": "细化肤色蒙版，用矢量示波器判断偏色，再用反向键信号单独压冷背景。",
+      "app": "davinci-resolve",
+      "appName": "DaVinci Resolve",
+      "appVersion": "20",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "肤色",
+        "HSL",
+        "矢量示波器",
+        "外部节点",
+        "限定器"
+      ],
+      "sources": [
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 18 调色师指南",
+          "url": "https://documents.blackmagicdesign.com/cn/UserManuals/DaVinci-Resolve-18-Colorist-Guide.pdf"
+        },
+        {
+          "title": "DaVinci Resolve 20 Reference Manual · 127, 137 · Scopes and Qualifiers",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
+        },
+        {
+          "title": "影视飓风 · 一小时上手达芬奇，第九集 调色界面",
+          "url": "https://www.youtube.com/watch?v=ChcyPE8m_SQ"
+        }
+      ],
+      "path": "skills/video/davinci-resolve/zh-CN/skin-tone-outside-node/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/davinci-resolve/zh-CN/skin-tone-outside-node/SKILL.md",
+      "webPath": "skills/video/davinci-resolve/zh-CN/skin-tone-outside-node/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/davinci-resolve/zh-CN/skin-tone-outside-node/",
+      "assets": [
+        "skills/video/davinci-resolve/zh-CN/skin-tone-outside-node/assets/scope.svg",
+        "skills/video/davinci-resolve/zh-CN/skin-tone-outside-node/assets/outside.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "davinci-resolve/zh-CN/split-slip-slide-trims",
+      "slug": "split-slip-slide-trims",
+      "name": "davinci-resolve-split-slip-slide-trims",
+      "title": "用卷动、滑移和滑动修剪 J 切与 L 切",
+      "description": "错开对白声画切点，调整反应镜头的内容和落点，同时保持场景总时长。",
+      "app": "davinci-resolve",
+      "appName": "DaVinci Resolve",
+      "appVersion": "20",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "J 切",
+        "L 切",
+        "卷动",
+        "滑移",
+        "滑动"
+      ],
+      "sources": [
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 18 剪辑师指南",
+          "url": "https://documents.blackmagicdesign.com/cn/UserManuals/DaVinci-Resolve-18-Editors-Guide.pdf"
+        },
+        {
+          "title": "DaVinci Resolve 20 Reference Manual · Trimming",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
+        }
+      ],
+      "path": "skills/video/davinci-resolve/zh-CN/split-slip-slide-trims/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/davinci-resolve/zh-CN/split-slip-slide-trims/SKILL.md",
+      "webPath": "skills/video/davinci-resolve/zh-CN/split-slip-slide-trims/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/davinci-resolve/zh-CN/split-slip-slide-trims/",
+      "assets": [
+        "skills/video/davinci-resolve/zh-CN/split-slip-slide-trims/assets/split.svg",
+        "skills/video/davinci-resolve/zh-CN/split-slip-slide-trims/assets/trim.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "davinci-resolve/zh-CN/steady-clone-paint",
+      "slug": "steady-clone-paint",
+      "name": "davinci-resolve-steady-clone-paint",
+      "title": "稳定后克隆修掉移动平面上的跟踪标记",
+      "description": "先稳定纹理平面，克隆相邻像素，再反转稳定变换恢复运动。",
+      "app": "davinci-resolve",
+      "appName": "DaVinci Resolve",
+      "appVersion": "20",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Fusion",
+        "绘制",
+        "克隆",
+        "平面跟踪",
+        "擦除"
+      ],
+      "sources": [
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 18 视觉特效指南",
+          "url": "https://documents.blackmagicdesign.com/cn/UserManuals/DaVinci-Resolve-18-Fusion-Visual-Effects.pdf"
+        },
+        {
+          "title": "DaVinci Resolve 20 Reference Manual · 81 · Paint, pp. 1713–1718",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
+        }
+      ],
+      "path": "skills/video/davinci-resolve/zh-CN/steady-clone-paint/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/davinci-resolve/zh-CN/steady-clone-paint/SKILL.md",
+      "webPath": "skills/video/davinci-resolve/zh-CN/steady-clone-paint/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/davinci-resolve/zh-CN/steady-clone-paint/",
+      "assets": [
+        "skills/video/davinci-resolve/zh-CN/steady-clone-paint/assets/sample.svg",
+        "skills/video/davinci-resolve/zh-CN/steady-clone-paint/assets/steady.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "davinci-resolve/zh-CN/temporal-spatial-denoise",
+      "slug": "temporal-spatial-denoise",
+      "name": "davinci-resolve-temporal-spatial-denoise",
+      "title": "用时域和空域降噪清理低照度素材",
+      "description": "在 Studio 中分开处理彩噪与亮度噪点，用突出显示差异检查误删的纹理。",
+      "app": "davinci-resolve",
+      "appName": "DaVinci Resolve",
+      "appVersion": "20",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "时域降噪",
+        "空域降噪",
+        "彩噪",
+        "Studio"
+      ],
+      "sources": [
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 18 调色师指南",
+          "url": "https://documents.blackmagicdesign.com/cn/UserManuals/DaVinci-Resolve-18-Colorist-Guide.pdf"
+        },
+        {
+          "title": "DaVinci Resolve 20 Reference Manual · 153 · Motion Effects",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
+        }
+      ],
+      "path": "skills/video/davinci-resolve/zh-CN/temporal-spatial-denoise/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/davinci-resolve/zh-CN/temporal-spatial-denoise/SKILL.md",
+      "webPath": "skills/video/davinci-resolve/zh-CN/temporal-spatial-denoise/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/davinci-resolve/zh-CN/temporal-spatial-denoise/",
+      "assets": [
+        "skills/video/davinci-resolve/zh-CN/temporal-spatial-denoise/assets/temporal.svg",
+        "skills/video/davinci-resolve/zh-CN/temporal-spatial-denoise/assets/difference.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "davinci-resolve/zh-CN/tracked-window-relight",
+      "slug": "tracked-window-relight",
+      "name": "davinci-resolve-tracked-window-relight",
+      "title": "用跟踪窗口为移动的人脸局部补光",
+      "description": "用柔边椭圆跟随人脸，在帧模式下手动修正遮挡造成的漂移。",
+      "app": "davinci-resolve",
+      "appName": "DaVinci Resolve",
+      "appVersion": "20",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "窗口",
+        "跟踪器",
+        "局部补光",
+        "关键帧"
+      ],
+      "sources": [
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 18 调色师指南",
+          "url": "https://documents.blackmagicdesign.com/cn/UserManuals/DaVinci-Resolve-18-Colorist-Guide.pdf"
+        },
+        {
+          "title": "DaVinci Resolve 20 Reference Manual · 138 · Secondary Windows",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
+        },
+        {
+          "title": "Darren Mostyn · Power Windows",
+          "url": "https://www.youtube.com/watch?v=GYQXqrYOVl8"
+        }
+      ],
+      "path": "skills/video/davinci-resolve/zh-CN/tracked-window-relight/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/davinci-resolve/zh-CN/tracked-window-relight/SKILL.md",
+      "webPath": "skills/video/davinci-resolve/zh-CN/tracked-window-relight/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/davinci-resolve/zh-CN/tracked-window-relight/",
+      "assets": [
+        "skills/video/davinci-resolve/zh-CN/tracked-window-relight/assets/window.svg",
+        "skills/video/davinci-resolve/zh-CN/tracked-window-relight/assets/repair.svg"
+      ],
+      "imageCount": 2
+    },
+    {
+      "id": "davinci-resolve/zh-CN/voice-sidechain-ducking",
+      "slug": "voice-sidechain-ducking",
+      "name": "davinci-resolve-voice-sidechain-ducking",
+      "title": "对白降噪、背景音乐侧链闪避与 −14 LUFS 混音",
+      "description": "采集底噪，用对白触发音乐压缩，再用 Fairlight 响度计测量整段节目。",
+      "app": "davinci-resolve",
+      "appName": "DaVinci Resolve",
+      "appVersion": "20",
+      "category": "video",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Fairlight",
+        "侧链压缩",
+        "降噪",
+        "响度",
+        "音乐闪避"
+      ],
+      "sources": [
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 17 Fairlight 音频指南",
+          "url": "https://documents.blackmagicdesign.com/cn/UserManuals/DaVinci-Resolve-17-Fairlight-Audio-Post.pdf"
+        },
+        {
+          "title": "Blackmagic Design · DaVinci Resolve 20 Fairlight Audio Post（英文版）",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci-Resolve-20-Fairlight-Audio-Post.pdf"
+        },
+        {
+          "title": "DaVinci Resolve 20 Reference Manual · 177, 182 · Dynamics and Audio Meters",
+          "url": "https://documents.blackmagicdesign.com/UserManuals/DaVinci_Resolve_20_Reference_Manual.pdf"
+        },
+        {
+          "title": "Jason Yadlovski · 新版侧链压缩",
+          "url": "https://www.youtube.com/watch?v=y2Vnp_XyRI4"
+        }
+      ],
+      "path": "skills/video/davinci-resolve/zh-CN/voice-sidechain-ducking/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/video/davinci-resolve/zh-CN/voice-sidechain-ducking/SKILL.md",
+      "webPath": "skills/video/davinci-resolve/zh-CN/voice-sidechain-ducking/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/video/davinci-resolve/zh-CN/voice-sidechain-ducking/",
+      "assets": [
+        "skills/video/davinci-resolve/zh-CN/voice-sidechain-ducking/assets/route.svg",
+        "skills/video/davinci-resolve/zh-CN/voice-sidechain-ducking/assets/duck.svg"
       ],
       "imageCount": 2
     }
