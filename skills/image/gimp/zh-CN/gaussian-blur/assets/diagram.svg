@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="252" viewBox="0 0 900 252" xml:lang="zh-CN" role="img" aria-labelledby="title" font-family="DejaVu Sans, Noto Sans CJK SC, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<title id="title">高斯模糊的轴向与边缘取样 · 硬边 · 均匀扩散 · 仅 X 轴</title>
+<defs><linearGradient id="blur"><stop offset="0.00" stop-color="#2c4260"/><stop offset="0.33" stop-color="#2c4260"/><stop offset="0.67" stop-color="#eef5ff"/><stop offset="1.00" stop-color="#eef5ff"/></linearGradient></defs>
+<rect x="0" y="0" width="900" height="252" rx="17" fill="#0b1424" stroke="none" stroke-width="2"/>
+<rect x="24" y="21" width="5" height="24" rx="2" fill="#5ae2ce" stroke="none" stroke-width="2"/>
+<text x="44" y="41" font-size="23" font-weight="700" fill="#eef5ff">高斯模糊的轴向与边缘取样</text>
+<rect x="27" y="63" width="270" height="170" rx="11" fill="#152338" stroke="#2b3a50" stroke-width="1"/>
+<g transform="translate(62 68)"><rect x="20" y="14" width="80" height="92" rx="0" fill="#2c4260" stroke="none" stroke-width="2"/><rect x="100" y="14" width="80" height="92" rx="0" fill="#eef5ff" stroke="none" stroke-width="2"/></g>
+<text x="162" y="216" text-anchor="middle" font-size="19" font-weight="600" fill="#eef5ff">硬边</text>
+<rect x="315" y="63" width="270" height="170" rx="11" fill="#152338" stroke="#2b3a50" stroke-width="1"/>
+<g transform="translate(350 68)"><rect x="20" y="14" width="160" height="92" rx="5" fill="url(#blur)" stroke="none" stroke-width="2"/></g>
+<text x="450" y="216" text-anchor="middle" font-size="19" font-weight="600" fill="#eef5ff">均匀扩散</text>
+<rect x="603" y="63" width="270" height="170" rx="11" fill="#152338" stroke="#2b3a50" stroke-width="1"/>
+<g transform="translate(638 68)"><rect x="19" y="13" width="162" height="94" rx="4" fill="url(#blur)" stroke="none" stroke-width="2"/><path d="M39 60H161M49 50 39 60 49 70M151 50 161 60 151 70" fill="none" stroke="#ffbf6a" stroke-width="4" /></g>
+<text x="738" y="216" text-anchor="middle" font-size="19" font-weight="600" fill="#eef5ff">仅 X 轴</text>
+</svg>

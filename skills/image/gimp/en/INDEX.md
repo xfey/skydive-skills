@@ -1,0 +1,324 @@
+# GIMP Skills Index (English)
+
+Edit and composite images with layer masks, Bézier paths, color-managed workflows and non-destructive GEGL effects.
+
+## Workspace
+
+- **[Action search and shortcut assignment](./action-search/SKILL.md)**
+  - Find hidden GEGL operations and bind frequently used commands.
+  - `Search and Run a Command` · `Search Actions` · `GEGL` · `Keyboard Shortcuts` · `Workspace`
+- **[Dock tabs and recover tool options](./dock-layout/SKILL.md)**
+  - Rebuild a missing panel or divide a dock into persistent groups.
+  - `Tool Options` · `Docks` · `Single-Window Mode` · `Recently Closed Docks` · `Workspace`
+- **[Independent views and navigation](./navigation-views/SKILL.md)**
+  - Keep a full composition visible while working on individual pixels.
+  - `New View` · `Zoom` · `Navigation` · `Dot for Dot` · `Workspace`
+- **[Undo history and alternate versions](./undo-history/SKILL.md)**
+  - Return to an intermediate state without discarding a later variation.
+  - `Undo History` · `Redo` · `Duplicate` · `XCF` · `Workspace`
+- **[Grid spacing, guides and snapping](./grid-guides/SKILL.md)**
+  - Combine regular intervals with one-off alignment lines and independent snap targets.
+  - `Configure Grid` · `Snap to Grid` · `Guides` · `Spacing` · `Workspace`
+- **[Color picker and live sample points](./sample-points/SKILL.md)**
+  - Compare one-layer and composite readings at fixed image coordinates.
+  - `Sample Points` · `Color Picker` · `Sample merged` · `RGB` · `Workspace`
+- **[Histogram channels and range statistics](./histogram-range/SKILL.md)**
+  - Measure clipping and compare distributions inside a selection.
+  - `Histogram` · `Distribution` · `Range count` · `Log scale` · `Workspace`
+- **[Tool preset storage and recall](./tool-presets/SKILL.md)**
+  - Choose which colors, brushes and dynamics return with a saved tool configuration.
+  - `Tool Presets` · `Tool values` · `Resources` · `Recall` · `Workspace`
+- **[View-only clipping and color vision filters](./display-filters/SKILL.md)**
+  - Spot out-of-range float values and compare colors under simulated vision conditions.
+  - `Display Filters` · `Original view` · `Clip warning` · `Color simulation` · `Workspace`
+- **[Dashboard cache, swap and performance logs](./performance-dashboard/SKILL.md)**
+  - Relate rendering delays to tile cache pressure and disk-backed swap activity.
+  - `Dashboard` · `Tile cache` · `Swap` · `Performance log` · `Workspace`
+
+## Selections
+
+- **[Selection arithmetic and fixed geometry](./selection-modes/SKILL.md)**
+  - Combine rectangles and ellipses while controlling size, origin and proportions.
+  - `Rectangle Select` · `Ellipse Select` · `Fixed ratio` · `Intersection` · `Selections`
+- **[Free Select and magnetic scissors](./free-scissors/SKILL.md)**
+  - Mix freehand and polygonal outlines or snap segments to high-contrast edges.
+  - `Free Select` · `Scissors Select` · `Edge detection` · `Polygon` · `Selections`
+- **[Contiguous and global color selection](./fuzzy-by-color/SKILL.md)**
+  - Control color tolerance, connectivity and the source of sampled pixels.
+  - `Fuzzy Select` · `By Color Select` · `Threshold` · `Sample merged` · `Selections`
+- **[Foreground extraction and matting refinement](./foreground-matting/SKILL.md)**
+  - Classify uncertain edge pixels with foreground and background strokes.
+  - `Foreground Select` · `Matting Levin` · `Matting Global` · `Preview mask` · `Selections`
+- **[Quick Mask painting and overlay polarity](./quick-mask/SKILL.md)**
+  - Edit partial selection coverage with paint, gradients and grayscale values.
+  - `Toggle Quick Mask` · `Shift+Q` · `Overlay` · `Feathering` · `Selections`
+- **[Grow, shrink, border and feather](./selection-edges/SKILL.md)**
+  - Move a selection edge independently of transition softness.
+  - `Grow` · `Shrink` · `Border` · `Feather` · `Remove Holes`
+- **[Saved selections and channel arithmetic](./selection-channels/SKILL.md)**
+  - Store soft selections and combine them without repainting their edges.
+  - `Save to Channel` · `Channels` · `Selection mask` · `Intersection` · `Selections`
+- **[Bézier anchors, handles and subpaths](./bezier-paths/SKILL.md)**
+  - Control curvature and join components without rasterizing an outline.
+  - `Paths` · `Bézier` · `Anchors` · `Handles` · `Subpaths`
+- **[Path strokes, fills and SVG exchange](./path-strokes/SKILL.md)**
+  - Render an editable path with line styles or a paint tool and exchange its geometry.
+  - `Stroke Paths` · `Fill Paths` · `SVG` · `Line styles` · `Selections`
+- **[Selection tracing and conversion back to a mask](./selection-path-conversion/SKILL.md)**
+  - Trace a pixel boundary, simplify its nodes and return it to selection coverage.
+  - `To Path` · `Selection from Paths` · `Tracing` · `Nodes` · `Selections`
+
+## Layers
+
+- **[Multi-layer selection, movement and locks](./layer-selection/SKILL.md)**
+  - Move scattered layers together and protect position, pixels or transparency independently.
+  - `Layers` · `Multi-selection` · `Layer sets` · `Locks` · `Move`
+- **[Layer groups, pass through and shared masks](./layer-groups/SKILL.md)**
+  - Control whether child blend modes interact with layers outside a folder.
+  - `New Layer Group` · `Pass through` · `Group mask` · `Opacity` · `Layers`
+- **[Paste in place and floating data](./paste-floating/SKILL.md)**
+  - Keep copied coordinates, collapse clipboard layers or anchor pixels into a mask.
+  - `Paste` · `Paste In Place` · `Floating selection` · `Anchor` · `Layers`
+- **[Alpha channel, lock and selection](./layer-alpha/SKILL.md)**
+  - Erase to transparency, preserve coverage when recoloring and load an existing silhouette.
+  - `Add Alpha Channel` · `Lock alpha channel` · `Alpha to Selection` · `Transparency` · `Layers`
+- **[Layer mask initialization, editing and application](./layer-masks/SKILL.md)**
+  - Choose a mask source, identify the active thumbnail and separate applying from deleting.
+  - `Add Layer Masks` · `Edit Layer Mask` · `Apply Layer Masks` · `Alpha` · `Layers`
+- **[Color to Alpha and fringe thresholds](./color-to-alpha/SKILL.md)**
+  - Remove a background contribution while retaining intermediate edge transparency.
+  - `Color to Alpha` · `Key color` · `Transition` · `Transparent` · `Layers`
+- **[Default and Legacy blend modes](./blend-spaces/SKILL.md)**
+  - Choose a blending formula, its calculation space and how overlapping alpha is combined.
+  - `Layers` · `Default` · `Legacy` · `Blend Space` · `Composite Mode`
+- **[Non-destructive GEGL layer effects and order](./gegl-layer-effects/SKILL.md)**
+  - Reopen filters from the fx list, change their order and distinguish merging from hiding.
+  - `Gaussian Blur` · `GEGL` · `Layer Effects` · `fx` · `Merge filter`
+- **[Visible snapshots, merging and flattening](./visible-composite/SKILL.md)**
+  - Choose between a rendered copy, a partial merge and an opaque background.
+  - `New from Visible` · `Merge Visible Layers` · `Flatten Image` · `Transparency` · `Layers`
+- **[Import files into an existing layer stack](./import-layer-stack/SKILL.md)**
+  - Bring multiple files into one image and reconcile unequal layer extents.
+  - `Open as Layers` · `Source files` · `Layer order` · `Canvas bounds` · `Layers`
+- **[Layer boundaries and automatic paint expansion](./layer-bounds/SKILL.md)**
+  - Add room around existing pixels or let a paint tool enlarge the layer on contact.
+  - `Layer Boundary Size` · `Expand Layers` · `Layers to Image Size` · `Offsets` · `Layers`
+
+## Transform
+
+- **[Crop boundaries and recoverable canvas](./canvas-crop/SKILL.md)**
+  - Trim the visible frame while retaining source pixels outside it.
+  - `Crop` · `Delete cropped pixels` · `Show All` · `Canvas Size` · `Transform`
+- **[Image scaling and interpolation](./scale-interpolation/SKILL.md)**
+  - Choose a resampling method and limit resizing to one layer or the whole document.
+  - `Scale Image` · `NoHalo` · `LoHalo` · `Interpolation` · `Scale Layer`
+- **[Alignment anchors and equal gaps](./align-distribute/SKILL.md)**
+  - Align selected layers or paths to a reference and distribute unequal bounds.
+  - `Align and Distribute` · `Targets` · `Center line` · `Equal gaps` · `Transform`
+- **[Measure angles and straighten with clipping](./measure-straighten/SKILL.md)**
+  - Level a reference line while controlling the resulting layer boundary.
+  - `Measure` · `Sloped edge` · `Correction` · `Crop result` · `Transform`
+- **[Unified Transform handles and pivot](./unified-transform/SKILL.md)**
+  - Combine scale, rotation, shear and perspective in one resampling pass.
+  - `Unified Transform` · `Pivot` · `Shear` · `Perspective` · `Scale`
+- **[Forward and corrective perspective grids](./perspective-correction/SKILL.md)**
+  - Map a rectangle into a quadrilateral or rectify converging lines.
+  - `Perspective` · `Source plane` · `Guide grid` · `Rectified` · `Transform`
+- **[Handle Transform and fixed landmarks](./handle-transform/SKILL.md)**
+  - Use one to four handles to register a layer against stationary points.
+  - `Handle Transform` · `One translates` · `Two rotate` · `Four project` · `Transform`
+- **[3D Transform camera, depth and axes](./transform-3d/SKILL.md)**
+  - Rotate a flat layer in perspective using a vanishing point and local axes.
+  - `3D Transform` · `Vanishing point` · `Rotation center` · `Projected plane` · `Transform`
+- **[Cage Transform boundary and deformation](./cage-transform/SKILL.md)**
+  - Redistribute pixels inside a closed polygon with movable control points.
+  - `Cage Transform` · `Outline` · `Vertices` · `Deformed cage` · `Transform`
+- **[Warp Transform and liquid deformation](./warp-liquify/SKILL.md)**
+  - Push, inflate and smooth local pixels with reversible strokes before applying.
+  - `Warp Transform` · `Liquify` · `Liquid Rescale` · `Move pixels` · `Smooth warping`
+
+## Color
+
+- **[Bit depth, floating point and channel encoding](./precision-encoding/SKILL.md)**
+  - Choose storage precision separately from linear or perceptual tone spacing.
+  - `Encoding` · `Bit depth` · `Floating point` · `Linear light` · `Perceptual`
+- **[ICC assignment and profile conversion](./icc-profiles/SKILL.md)**
+  - Correct an incorrectly tagged image or convert to a destination RGB space.
+  - `Assign Color Profile` · `ICC` · `Convert to Color Profile` · `sRGB` · `Color Management`
+- **[CMYK soft proofing and gamut warnings](./cmyk-proof/SKILL.md)**
+  - Simulate an ink and paper profile while keeping the editing document in RGB.
+  - `Soft-Proof Profile` · `CMYK` · `Proof Colors` · `ICC` · `Rendering intent`
+- **[Exposure stops and black level](./exposure/SKILL.md)**
+  - Adjust scene brightness in stops while retaining high-precision highlight data.
+  - `Exposure` · `−1 stop` · `Reference` · `+1 stop` · `Color`
+- **[Levels input, gamma and output limits](./levels/SKILL.md)**
+  - Remap black and white points without confusing input clipping with output compression.
+  - `Levels` · `Input levels` · `Output levels` · `Gamma` · `Histogram`
+- **[Curves anchors, slope and channel sampling](./curves/SKILL.md)**
+  - Place points from image tones and isolate corrections with fixed anchors.
+  - `Curves` · `S curve` · `RGB` · `Control points` · `Contrast`
+- **[Shadows-Highlights radius and tonal reach](./shadows-highlights/SKILL.md)**
+  - Open dark regions and restrain bright areas without flattening midtone contrast.
+  - `Shadows-Highlights` · `Radius` · `Compress` · `Local contrast` · `Color`
+- **[Color Balance and temperature correction](./color-balance/SKILL.md)**
+  - Separate a global illuminant shift from color casts tied to brightness.
+  - `Color Balance` · `Color Temperature` · `Preserve luminosity` · `Cast` · `Color`
+- **[Hue-Chroma and selective saturation](./hue-chroma/SKILL.md)**
+  - Choose between global LCh adjustments and editing a single hue family.
+  - `Hue-Chroma` · `Hue-Saturation` · `LCh` · `Overlap` · `Color`
+- **[Color Exchange and RGB tolerances](./color-exchange/SKILL.md)**
+  - Replace a sampled color while controlling variation independently in each channel.
+  - `Color Exchange` · `Source` · `RGB tolerance` · `Destination` · `Color`
+- **[Rotate Colors source and destination arcs](./rotate-colors/SKILL.md)**
+  - Map one hue interval into another and control near-neutral colors.
+  - `Rotate Colors` · `Source arc` · `Hue wheel` · `Output arc` · `Color`
+- **[Channel Mixer coefficient matrix](./channel-mixer/SKILL.md)**
+  - Build each output color from three input contributions and preserve neutral values.
+  - `Channel Mixer` · `RGB inputs` · `Matrix` · `Output color` · `Color`
+- **[Mono Mixer grayscale weights](./mono-mixer/SKILL.md)**
+  - Separate equally bright colors in monochrome using custom RGB contributions.
+  - `Mono Mixer` · `Grayscale` · `Desaturate` · `RGB` · `Color`
+- **[Decompose, edit and recompose components](./component-edit/SKILL.md)**
+  - Isolate a color-model component for filtering and return it to the original image.
+  - `Decompose` · `Compose` · `Recompose` · `LAB` · `HSV`
+- **[Threshold intervals and Posterize levels](./threshold-posterize/SKILL.md)**
+  - Choose a binary mask or a reduced set of tonal steps per channel.
+  - `Threshold` · `Posterize` · `Binary mask` · `Quantization` · `Color`
+
+## Paint & Type
+
+- **[Clone source alignment and merged sampling](./clone-alignment/SKILL.md)**
+  - Choose whether successive strokes share a source offset or restart at the same point.
+  - `Clone` · `Sample merged` · `Aligned` · `Registered` · `Fixed`
+- **[Heal texture transfer and boundary control](./heal-sampling/SKILL.md)**
+  - Transfer local texture while adapting it to the destination surroundings.
+  - `Heal` · `Sample` · `Texture` · `Blended edge` · `Paint & Type`
+- **[Perspective Clone plane registration](./perspective-clone/SKILL.md)**
+  - Adjust sampling scale along a receding plane before cloning.
+  - `Perspective Clone` · `Plane lines` · `Sample point` · `Projected scale` · `Paint & Type`
+- **[Dodge and Burn by tonal range](./dodge-burn/SKILL.md)**
+  - Build local brightness changes gradually and target a specific tonal band.
+  - `Dodge / Burn` · `Burn` · `Soft brush` · `Dodge` · `Paint & Type`
+- **[Smudge flow and local blur](./smudge-flow/SKILL.md)**
+  - Mix nearby colors, introduce foreground pigment or soften detail locally.
+  - `Smudge` · `Starting color` · `Dragged color` · `Local blur` · `Paint & Type`
+- **[Brush tips, spacing and reusable stamps](./brush-spacing/SKILL.md)**
+  - Set the interval between brush impressions and save a custom tip.
+  - `Brushes` · `Brush tip` · `25% spacing` · `Joined stroke` · `Paint & Type`
+- **[Dynamics mapping and pressure response](./brush-dynamics/SKILL.md)**
+  - Connect stylus pressure, speed or fade distance to brush outputs.
+  - `Paint Dynamics` · `Pressure` · `Velocity` · `Fade` · `Input Devices`
+- **[Mirror, Mandala and Tiling symmetry](./symmetry-painting/SKILL.md)**
+  - Reflect, rotate or repeat live brush strokes around image-specific axes.
+  - `Symmetry Painting` · `Mirror` · `Mandala` · `Tiling` · `Paint & Type`
+- **[MyPaint brush radius and pigment response](./mypaint-brush/SKILL.md)**
+  - Tune a MyPaint preset without confusing its controls with standard brush dynamics.
+  - `MyPaint Brush` · `Footprint` · `Pressure` · `Erase` · `Paint & Type`
+- **[Bucket Fill line detection and gap closure](./bucket-line-art/SKILL.md)**
+  - Fill bounded regions on a layer separate from the line source.
+  - `Bucket Fill` · `Boundary` · `Close gap` · `Underfill` · `Paint & Type`
+- **[Gradient stops, midpoints and blend space](./gradient-stops/SKILL.md)**
+  - Edit color transitions directly on the canvas before committing the fill.
+  - `Gradient` · `Stops` · `Midpoints` · `RGB` · `CIE Lab`
+- **[Gradient Map tonal colorization](./gradient-map/SKILL.md)**
+  - Assign a gradient to brightness values independently of image coordinates.
+  - `Gradient Map` · `Intensity` · `Color ramp` · `Mapped tones` · `Paint & Type`
+- **[Editable text boxes, spacing and overrides](./text-layout/SKILL.md)**
+  - Control wrapping, paragraph spacing and local formatting without losing the text layer.
+  - `Text` · `Fonts` · `Kerning` · `Line spacing` · `Text box`
+- **[Text outlines and independent strokes](./text-outlines/SKILL.md)**
+  - Convert glyph contours into a reusable path and paint an outline on its own layer.
+  - `Text to Path` · `Stroke Paths` · `Text layer` · `Outline` · `Paint & Type`
+- **[Text along a path and rendered lettering](./text-along-path/SKILL.md)**
+  - Bend glyph outlines along a selected Bézier guide and fill the generated path.
+  - `Text along Path` · `Bézier` · `Fill Paths` · `Typography` · `Paint & Type`
+
+## Filters
+
+- **[Gaussian Blur axes and edge sampling](./gaussian-blur/SKILL.md)**
+  - Control horizontal and vertical spread, edge handling and contrast protection.
+  - `Gaussian Blur` · `Hard edge` · `Even spread` · `X only` · `Filters`
+- **[Lens Blur radius, highlights and auxiliary input](./lens-blur/SKILL.md)**
+  - Shape out-of-focus highlights and control blur with an auxiliary layer.
+  - `Lens Blur` · `Light points` · `Blur discs` · `Highlight band` · `Filters`
+- **[Linear, circular and zoom motion blur](./motion-blurs/SKILL.md)**
+  - Choose a straight trajectory, angular rotation or radial streaks.
+  - `Linear Motion Blur` · `Circular Motion Blur` · `Zoom Motion Blur` · `Angle` · `Filters`
+- **[Noise reduction and median filtering](./noise-reduction/SKILL.md)**
+  - Suppress fine noise without losing thin contours or repeated detail.
+  - `Noise Reduction` · `Median Blur` · `Strength` · `Noise` · `Filters`
+- **[Despeckle neighborhoods and periodic FFT noise](./despeckle-fft/SKILL.md)**
+  - Distinguish local outliers from periodic patterns that require frequency-domain tools.
+  - `Despeckle` · `Median` · `Adaptive` · `FFT` · `Periodic noise`
+- **[Unsharp Mask radius, amount and threshold](./unsharp-mask/SKILL.md)**
+  - Set the width, contrast and minimum strength of edges to sharpen.
+  - `Sharpen (Unsharp Mask)` · `Edge` · `Contrast rims` · `Threshold` · `Filters`
+- **[High Pass detail layer and contrast blending](./high-pass/SKILL.md)**
+  - Separate edge contrast onto a gray layer with independent opacity and masking.
+  - `High Pass` · `Texture` · `Soft light` · `Filters`
+- **[Wavelet decomposition scales and residual](./wavelet-scales/SKILL.md)**
+  - Separate fine texture, larger structures and overall color for selective retouching.
+  - `Wavelet-decompose` · `Frequency separation` · `Residual` · `Grain merge` · `Filters`
+- **[Bump Map height, lighting and relief](./bump-map/SKILL.md)**
+  - Shade one layer from a grayscale height field without moving its pixels.
+  - `Bump Map` · `Height field` · `Light angle` · `Relief` · `Filters`
+- **[Displace maps and coordinate modes](./displace-map/SKILL.md)**
+  - Translate grayscale variation into horizontal, vertical or polar distortion.
+  - `Displace` · `Signed map` · `Regular grid` · `Displaced grid` · `Filters`
+- **[Drop Shadow offsets and expandable bounds](./shadow-effects/SKILL.md)**
+  - Position a soft shadow from alpha and prevent clipping at layer edges.
+  - `Drop Shadow` · `Silhouette` · `Offset` · `Soft shadow` · `Filters`
+- **[Seamless tiles and wrapped offsets](./tile-seamless/SKILL.md)**
+  - Expose edge seams, repair both axes and register a reusable pattern.
+  - `Tile Seamless` · `Repeat` · `Center seam` · `Paired edges` · `Filters`
+- **[Convolution coefficients and edge detection](./convolution/SKILL.md)**
+  - Design a local sharpening or averaging kernel and handle boundaries explicitly.
+  - `Convolution Matrix` · `Sobel` · `Edge-Detect` · `Kernel` · `Filters`
+- **[GEGL operation browser and filter presets](./gegl-operation/SKILL.md)**
+  - Access installed operations outside the Filters menu and reuse parameters.
+  - `GEGL Operation` · `Find operation` · `Parameters` · `Layer effect` · `Filters`
+
+## Output
+
+- **[XCF masters and repeat exports](./xcf-export/SKILL.md)**
+  - Keep layers, paths and effects editable while updating separate delivery files.
+  - `Save As` · `XCF` · `Save a Copy` · `Export As` · `Overwrite`
+- **[PNG alpha, bit depth and compression](./png-alpha/SKILL.md)**
+  - Export transparent edges without confusing compression level with color precision.
+  - `PNG` · `Alpha` · `RGB channels` · `Bit depth` · `Output`
+- **[JPEG quality, subsampling and preview](./jpeg-quality/SKILL.md)**
+  - Trade file size against edge detail and color resolution in a lossy export.
+  - `JPEG` · `Opaque base` · `Subsampling` · `Detail preview` · `Output`
+- **[WebP lossless mode and alpha quality](./webp-quality/SKILL.md)**
+  - Control color and transparency compression independently in still WebP output.
+  - `WebP` · `Image detail` · `Alpha edge` · `Quality controls` · `Output`
+- **[Indexed palettes and dithering](./indexed-dither/SKILL.md)**
+  - Limit a copy to a fixed palette and distribute quantization error across gradients.
+  - `Indexed` · `Colormap` · `Floyd–Steinberg` · `GIF` · `Dithering`
+- **[TIFF pages, compression and CMYK output](./tiff-pages/SKILL.md)**
+  - Choose a merged raster or multipage TIFF and select a print profile.
+  - `TIFF` · `Layer stack` · `TIFF pages` · `CMYK profile` · `Output`
+- **[PDF page order and text rasterization](./pdf-pages/SKILL.md)**
+  - Export a composite or turn layers into ordered pages while controlling font rendering.
+  - `PDF` · `Layers` · `Ordered pages` · `Text choice` · `Output`
+- **[PSD layer handoff and clipping paths](./psd-handoff/SKILL.md)**
+  - Prepare a layered exchange copy and choose which features to render before export.
+  - `PSD` · `Named layers` · `Clipping path` · `Composite` · `Output`
+- **[GIF and WebP animation frames and timing](./animation-layers/SKILL.md)**
+  - Control frame order, per-layer delays, disposal and looping.
+  - `Playback` · `GIF` · `WebP` · `Frame delay` · `Disposal`
+- **[GIF frame optimization and reconstruction](./animation-optimize/SKILL.md)**
+  - Reduce repeated pixel data and recover complete layers for editing.
+  - `Optimize (for GIF)` · `Unoptimize` · `Playback` · `Frames` · `Output`
+- **[Print size, resolution and page placement](./print-resolution/SKILL.md)**
+  - Set real-world dimensions without resampling and avoid a second scale in the printer driver.
+  - `Print Size` · `PPI` · `Print` · `Page setup` · `Output`
+- **[Script-Fu Console and procedure arguments](./script-fu-console/SKILL.md)**
+  - Test Scheme expressions and insert procedure signatures from the browser.
+  - `Script-Fu Console` · `Scheme` · `Procedure Browser` · `PDB` · `Output`
+- **[Python-Fu Console and open image objects](./python-fu-console/SKILL.md)**
+  - Inspect images and procedure calls using GIMP 3’s Python bindings.
+  - `Python Console` · `Python-Fu` · `Python 3` · `Gimp.get_images` · `PDB`
+- **[Batch interpreter discovery and dry runs](./batch-interpreter/SKILL.md)**
+  - Verify a batch expression interactively and select its interpreter explicitly.
+  - `Procedure Browser` · `Script-Fu` · `Batch mode` · `plug-in-script-fu-eval` · `Output`

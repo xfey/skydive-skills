@@ -129,6 +129,108 @@
 - **[白平衡与固定颜色读数](./skills/image/capture-one/zh-CN/white-balance-readouts/SKILL.md)** — 先用中性色块校正，再分别固定肤色与中性区的读数，观察调整影响。
 - **[自定义工具选项卡、工作区与快捷键集](./skills/image/capture-one/zh-CN/workspace-shortcuts/SKILL.md)** — 窗口布局与键盘映射独立切换，分别在各自菜单保存。
 
+### [GIMP](./skills/image/gimp/zh-CN/INDEX.md)
+
+- **[搜索操作与设置键盘快捷键](./skills/image/gimp/zh-CN/action-search/SKILL.md)** — 查找隐藏的 GEGL 操作，为常用命令分配快捷键。
+- **[对齐锚点与等间距分布](./skills/image/gimp/zh-CN/align-distribute/SKILL.md)** — 相对参考对象对齐所选图层或路径，为大小不同的对象分配间隔。
+- **[GIF 与 WebP 动画的帧顺序和延时](./skills/image/gimp/zh-CN/animation-layers/SKILL.md)** — 控制逐层时长、帧处置方式与循环播放。
+- **[GIF 动画优化与完整帧重建](./skills/image/gimp/zh-CN/animation-optimize/SKILL.md)** — 减少重复像素，恢复适合编辑的完整帧。
+- **[批处理解释器查询与试运行](./skills/image/gimp/zh-CN/batch-interpreter/SKILL.md)** — 交互验证批处理表达式，明确指定执行它的解释器。
+- **[贝塞尔路径的锚点、控制柄与分段](./skills/image/gimp/zh-CN/bezier-paths/SKILL.md)** — 精调曲率并连接多个分段，保留可编辑轮廓。
+- **[默认与过时混合模式及计算空间](./skills/image/gimp/zh-CN/blend-spaces/SKILL.md)** — 选择颜色混合公式、计算空间与透明区域的合成方法。
+- **[动态绘画的映射与压感曲线](./skills/image/gimp/zh-CN/brush-dynamics/SKILL.md)** — 把笔压、速度或淡出距离连接到笔刷输出。
+- **[笔刷尖端、间距与自定义印章](./skills/image/gimp/zh-CN/brush-spacing/SKILL.md)** — 控制笔刷印迹间隔，保存可重复使用的笔尖。
+- **[油漆桶填充的线条检测与闭合](./skills/image/gimp/zh-CN/bucket-line-art/SKILL.md)** — 以独立线稿层为边界，向另一图层填色。
+- **[凹凸映射的高度、照明与浮雕](./skills/image/gimp/zh-CN/bump-map/SKILL.md)** — 用灰度高度场给另一层着光，保持像素位置。
+- **[框架变换的边界与形变](./skills/image/gimp/zh-CN/cage-transform/SKILL.md)** — 移动封闭多边形的控制点，重新分配内部像素。
+- **[剪裁边界与可恢复画布](./skills/image/gimp/zh-CN/canvas-crop/SKILL.md)** — 缩小可见范围，在画布之外保留原始像素。
+- **[通道混合器的系数矩阵](./skills/image/gimp/zh-CN/channel-mixer/SKILL.md)** — 用三个输入分量构造每个输出通道，控制中性灰。
+- **[克隆源的对齐与合并取样](./skills/image/gimp/zh-CN/clone-alignment/SKILL.md)** — 让连续笔触保持来源偏移，或每一笔回到原采样点。
+- **[CMYK 软打样与超色域警告](./skills/image/gimp/zh-CN/cmyk-proof/SKILL.md)** — 在 RGB 编辑文档中模拟特定油墨和纸张的印刷色彩。
+- **[色彩平衡与色温校正](./skills/image/gimp/zh-CN/color-balance/SKILL.md)** — 分开处理全局光源偏移与不同亮度范围内的偏色。
+- **[颜色交换与 RGB 容差](./skills/image/gimp/zh-CN/color-exchange/SKILL.md)** — 替换采样颜色，分别控制各通道允许的偏差。
+- **[颜色到透明与杂边阈值](./skills/image/gimp/zh-CN/color-to-alpha/SKILL.md)** — 去除背景色成分，保留边缘的中间透明度。
+- **[颜色分量的分解、编辑与重组](./skills/image/gimp/zh-CN/component-edit/SKILL.md)** — 单独过滤颜色模型的某个分量，再还原到原图。
+- **[卷积矩阵的系数与边缘检测](./skills/image/gimp/zh-CN/convolution/SKILL.md)** — 设计局部锐化或平均卷积核，明确边界处理。
+- **[曲线锚点、斜率与通道取样](./skills/image/gimp/zh-CN/curves/SKILL.md)** — 从图像色调放置控制点，用固定锚点限制调整范围。
+- **[去除斑点与周期噪声的 FFT 处理](./skills/image/gimp/zh-CN/despeckle-fft/SKILL.md)** — 区分孤立异常像素和需要频域处理的周期图案。
+- **[置换贴图与坐标模式](./skills/image/gimp/zh-CN/displace-map/SKILL.md)** — 把灰度变化转换成水平、竖直或极坐标扭曲。
+- **[显示滤镜的剪切警告与色觉模拟](./skills/image/gimp/zh-CN/display-filters/SKILL.md)** — 标出浮点越界值，比较不同色觉条件下的颜色。
+- **[停靠标签与恢复工具选项](./skills/image/gimp/zh-CN/dock-layout/SKILL.md)** — 找回消失的面板，在同一停靠区并排显示多组对话框。
+- **[变亮/变暗的色调范围](./skills/image/gimp/zh-CN/dodge-burn/SKILL.md)** — 逐次累积局部明暗变化，限定响应的色调区间。
+- **[曝光档位与黑电平](./skills/image/gimp/zh-CN/exposure/SKILL.md)** — 按档位调整亮度，保留高精度高光数据。
+- **[前景选择与抠图边缘细化](./skills/image/gimp/zh-CN/foreground-matting/SKILL.md)** — 用前景和背景笔触标记不确定的边缘像素。
+- **[自由选择与剪刀吸边](./skills/image/gimp/zh-CN/free-scissors/SKILL.md)** — 混用手绘和折线轮廓，或让线段吸附高反差边缘。
+- **[模糊选择与按颜色选择](./skills/image/gimp/zh-CN/fuzzy-by-color/SKILL.md)** — 控制颜色容差、连通性和取样来源。
+- **[高斯模糊的轴向与边缘取样](./skills/image/gimp/zh-CN/gaussian-blur/SKILL.md)** — 控制横纵扩散、边界处理与反差保护。
+- **[非破坏性 GEGL 图层效果与顺序](./skills/image/gimp/zh-CN/gegl-layer-effects/SKILL.md)** — 从 fx 列表重新打开滤镜，调整顺序，区分合并和隐藏。
+- **[GEGL 操作浏览与滤镜预设](./skills/image/gimp/zh-CN/gegl-operation/SKILL.md)** — 访问滤镜菜单以外的已安装操作，保存并复用参数。
+- **[渐变映射的明暗着色](./skills/image/gimp/zh-CN/gradient-map/SKILL.md)** — 按像素亮度分配渐变颜色，不受画面坐标影响。
+- **[渐变色标、中点与混合空间](./skills/image/gimp/zh-CN/gradient-stops/SKILL.md)** — 在提交填充前直接在画布上编辑颜色过渡。
+- **[网格间距、参考线与吸附目标](./skills/image/gimp/zh-CN/grid-guides/SKILL.md)** — 把等距网格与单条定位线结合，单独控制各类吸附。
+- **[控制柄变换与固定定位点](./skills/image/gimp/zh-CN/handle-transform/SKILL.md)** — 用一至四个控制柄把图层配准到固定点。
+- **[修复工具的纹理取样与边界控制](./skills/image/gimp/zh-CN/heal-sampling/SKILL.md)** — 迁移局部纹理，让修复区域适应目标周围的色调。
+- **[高通滤波细节层与反差混合](./skills/image/gimp/zh-CN/high-pass/SKILL.md)** — 把边缘反差分离到灰色层，独立控制不透明度和蒙版。
+- **[直方图通道与区间统计](./skills/image/gimp/zh-CN/histogram-range/SKILL.md)** — 量化两端剪切，并比较局部选区的色调分布。
+- **[色相-浓度与分色饱和度](./skills/image/gimp/zh-CN/hue-chroma/SKILL.md)** — 选择全局 LCh 调整或只编辑一个色相范围。
+- **[ICC 特性文件的指定与转换](./skills/image/gimp/zh-CN/icc-profiles/SKILL.md)** — 修正错误标记，或把图像转换到目标 RGB 空间。
+- **[作为图层打开与多文件堆叠](./skills/image/gimp/zh-CN/import-layer-stack/SKILL.md)** — 把多个文件导入同一图像，处理大小不同的图层边界。
+- **[索引色板与抖动](./skills/image/gimp/zh-CN/indexed-dither/SKILL.md)** — 将副本限制在固定色板内，在渐变中分散量化误差。
+- **[JPEG 质量、色度抽样与预览](./skills/image/gimp/zh-CN/jpeg-quality/SKILL.md)** — 在有损导出中权衡文件大小、边缘细节与颜色分辨率。
+- **[透明通道、锁定与载入选区](./skills/image/gimp/zh-CN/layer-alpha/SKILL.md)** — 擦出透明区域，重着色时保留覆盖度，并载入现有轮廓。
+- **[图层边界与绘画时自动扩展](./skills/image/gimp/zh-CN/layer-bounds/SKILL.md)** — 给现有像素留出空间，或让绘画工具在触边时扩展图层。
+- **[图层组、通过模式与共用蒙版](./skills/image/gimp/zh-CN/layer-groups/SKILL.md)** — 控制子图层混合是否影响组外的下方图层。
+- **[图层蒙版的初始化、编辑与应用](./skills/image/gimp/zh-CN/layer-masks/SKILL.md)** — 选择蒙版来源，识别当前缩略图，区分应用和删除。
+- **[多图层选择、移动与锁定](./skills/image/gimp/zh-CN/layer-selection/SKILL.md)** — 同时移动不相邻的图层，分别保护位置、像素或透明度。
+- **[镜头模糊的半径、高光与辅助输入](./skills/image/gimp/zh-CN/lens-blur/SKILL.md)** — 控制失焦光斑，用辅助图层调节模糊。
+- **[色阶的输入、伽马与输出限制](./skills/image/gimp/zh-CN/levels/SKILL.md)** — 重映射黑白点，区分输入剪切和输出压缩。
+- **[测量角度与校正裁切](./skills/image/gimp/zh-CN/measure-straighten/SKILL.md)** — 按参考线校平，控制旋转后的图层边界。
+- **[单色混合器的灰度权重](./skills/image/gimp/zh-CN/mono-mixer/SKILL.md)** — 通过 RGB 自定义比例在黑白结果中分离相近亮度的颜色。
+- **[线性、圆周与缩放运动模糊](./skills/image/gimp/zh-CN/motion-blurs/SKILL.md)** — 在直线轨迹、角向旋转和放射拖影之间选择。
+- **[MyPaint 笔刷的半径与颜料响应](./skills/image/gimp/zh-CN/mypaint-brush/SKILL.md)** — 调整 MyPaint 预设，区分它与普通笔刷动态的控制方式。
+- **[独立视图与导览定位](./skills/image/gimp/zh-CN/navigation-views/SKILL.md)** — 保留全图视图，同时放大另一视图处理像素细节。
+- **[降噪与中值模糊](./skills/image/gimp/zh-CN/noise-reduction/SKILL.md)** — 抑制细噪点，同时保留窄轮廓和重复纹理。
+- **[原位粘贴与浮动数据](./skills/image/gimp/zh-CN/paste-floating/SKILL.md)** — 保留复制坐标、合并剪贴板图层或把像素固定到蒙版。
+- **[勾画路径、填充与 SVG 交换](./skills/image/gimp/zh-CN/path-strokes/SKILL.md)** — 用线条样式或绘画工具渲染路径，交换可编辑的几何轮廓。
+- **[PDF 页面顺序与文字栅格化](./skills/image/gimp/zh-CN/pdf-pages/SKILL.md)** — 导出合成页面或把图层依次变成页面，控制字体渲染方式。
+- **[仪表盘的缓存、交换与性能日志](./skills/image/gimp/zh-CN/performance-dashboard/SKILL.md)** — 对照平铺缓存压力和磁盘交换活动定位渲染延迟。
+- **[透视克隆的平面对位](./skills/image/gimp/zh-CN/perspective-clone/SKILL.md)** — 先定义纵深平面，再按透视变化复制纹理。
+- **[正向透视与反向校正网格](./skills/image/gimp/zh-CN/perspective-correction/SKILL.md)** — 把矩形投到四边形，或校直汇聚的线条。
+- **[PNG 透明通道、位深与压缩](./skills/image/gimp/zh-CN/png-alpha/SKILL.md)** — 导出透明边缘，区分压缩级别与颜色精度。
+- **[位深、浮点与通道编码](./skills/image/gimp/zh-CN/precision-encoding/SKILL.md)** — 分别选择存储精度与线性或感知色调间距。
+- **[打印大小、分辨率与页面定位](./skills/image/gimp/zh-CN/print-resolution/SKILL.md)** — 不重采样设定实际尺寸，避免打印驱动再次缩放。
+- **[PSD 图层交接与剪切路径](./skills/image/gimp/zh-CN/psd-handoff/SKILL.md)** — 准备分层交换副本，选择需在导出前渲染的特性。
+- **[Python-Fu 控制台与已打开图像对象](./skills/image/gimp/zh-CN/python-fu-console/SKILL.md)** — 用 GIMP 3 的 Python 绑定检查图像和过程调用。
+- **[快速蒙版绘制与叠色方向](./skills/image/gimp/zh-CN/quick-mask/SKILL.md)** — 用笔刷、渐变和灰度值编辑部分选中的像素。
+- **[旋转颜色的来源与目标弧段](./skills/image/gimp/zh-CN/rotate-colors/SKILL.md)** — 将一段色相映射到另一段，单独处理近中性色。
+- **[颜色拾取与实时采样点](./skills/image/gimp/zh-CN/sample-points/SKILL.md)** — 固定图像坐标，对比单层颜色与可见合成色。
+- **[缩放图像与插值选择](./skills/image/gimp/zh-CN/scale-interpolation/SKILL.md)** — 选择重采样方式，限定只缩放单层或整个文档。
+- **[Script-Fu 控制台与过程参数](./skills/image/gimp/zh-CN/script-fu-console/SKILL.md)** — 测试 Scheme 表达式，从浏览器插入过程签名。
+- **[保存选区与通道运算](./skills/image/gimp/zh-CN/selection-channels/SKILL.md)** — 储存柔边选区，组合选区时保留原有灰度。
+- **[扩大、收缩、边界与羽化](./skills/image/gimp/zh-CN/selection-edges/SKILL.md)** — 分别调整选区边缘位置和过渡柔和度。
+- **[选区运算与固定几何尺寸](./skills/image/gimp/zh-CN/selection-modes/SKILL.md)** — 组合矩形和椭圆，控制尺寸、起点与比例。
+- **[选区描摹与路径回转选区](./skills/image/gimp/zh-CN/selection-path-conversion/SKILL.md)** — 描摹像素边界，简化节点并转回选区。
+- **[投影偏移与边界扩展](./skills/image/gimp/zh-CN/shadow-effects/SKILL.md)** — 按透明轮廓定位柔和阴影，避免在图层边缘被截断。
+- **[阴影-高光的半径与色调范围](./skills/image/gimp/zh-CN/shadows-highlights/SKILL.md)** — 打开暗部并压低亮区，同时保留中间调反差。
+- **[涂抹流量与局部模糊](./skills/image/gimp/zh-CN/smudge-flow/SKILL.md)** — 混合邻近色、带入前景色或局部柔化细节。
+- **[镜面、曼陀罗与贴片对称绘画](./skills/image/gimp/zh-CN/symmetry-painting/SKILL.md)** — 围绕图像中的轴线反射、旋转或重复实时笔触。
+- **[文字对齐路径与弯曲字形填充](./skills/image/gimp/zh-CN/text-along-path/SKILL.md)** — 沿贝塞尔引导线弯曲字形轮廓，填充新生成的路径。
+- **[可编辑文字框、间距与局部格式](./skills/image/gimp/zh-CN/text-layout/SKILL.md)** — 控制换行、段落间距和局部格式，保留文字图层。
+- **[文字轮廓与独立描边](./skills/image/gimp/zh-CN/text-outlines/SKILL.md)** — 将字形轮廓转为可复用路径，在独立图层绘制描边。
+- **[阈值区间与色相分离级别](./skills/image/gimp/zh-CN/threshold-posterize/SKILL.md)** — 选择二值蒙版，或分别减少每个通道的色阶数量。
+- **[TIFF 页面、压缩与 CMYK 输出](./skills/image/gimp/zh-CN/tiff-pages/SKILL.md)** — 选择合成位图或多页 TIFF，指定印刷特性文件。
+- **[无缝平铺与环绕位移](./skills/image/gimp/zh-CN/tile-seamless/SKILL.md)** — 显露边缘接缝，修复两个方向并保存可复用图案。
+- **[工具预设的保存与调用](./skills/image/gimp/zh-CN/tool-presets/SKILL.md)** — 指定恢复工具配置时要一起载入的颜色、笔刷和动态。
+- **[3D 变换的相机、深度与轴向](./skills/image/gimp/zh-CN/transform-3d/SKILL.md)** — 通过灭点和局部坐标轴让平面图层产生透视旋转。
+- **[撤消历史与保留不同版本](./skills/image/gimp/zh-CN/undo-history/SKILL.md)** — 回到中间状态，保留仍需使用的后续修改。
+- **[统一变换的控制柄与轴心](./skills/image/gimp/zh-CN/unified-transform/SKILL.md)** — 在一次重采样中组合缩放、旋转、切变和透视。
+- **[锐化（虚光蒙版）的半径、数量与阈值](./skills/image/gimp/zh-CN/unsharp-mask/SKILL.md)** — 设定要锐化的边缘宽度、反差和最小差异。
+- **[从可见项新建、合并与平整](./skills/image/gimp/zh-CN/visible-composite/SKILL.md)** — 区分保留来源的副本、局部合并和不透明底图。
+- **[扭曲变换与液化笔触](./skills/image/gimp/zh-CN/warp-liquify/SKILL.md)** — 应用前用可回退的笔触推移、膨胀和平滑局部像素。
+- **[小波分解的尺度层与残差](./skills/image/gimp/zh-CN/wavelet-scales/SKILL.md)** — 分开处理细纹理、较大结构和整体颜色。
+- **[WebP 无损模式与透明质量](./skills/image/gimp/zh-CN/webp-quality/SKILL.md)** — 在静态 WebP 中独立控制颜色与透明度压缩。
+- **[XCF 母版与重复导出](./skills/image/gimp/zh-CN/xcf-export/SKILL.md)** — 保留可编辑的图层、路径和效果，单独更新交付文件。
+
 ### [Adobe Lightroom Classic](./skills/image/lightroom-classic/zh-CN/INDEX.md)
 
 - **[降噪、原始细节与超分辨率](./skills/image/lightroom-classic/zh-CN/ai-denoise/SKILL.md)** — 细节面板可按源文件类型选择 AI 降噪、优化 Raw 解码或将宽高分别放大两倍。

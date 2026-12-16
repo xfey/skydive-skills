@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="GIMP">
+  <defs>
+    <linearGradient id="fur" x2=".55" y2="1">
+      <stop stop-color="#c4b9a4"/><stop offset="1" stop-color="#716b63"/>
+    </linearGradient>
+    <linearGradient id="brush" x2=".35" y2="1">
+      <stop stop-color="#ffcf71"/><stop offset="1" stop-color="#c25821"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="#252831"/>
+  <path fill="url(#fur)" stroke="#13161d" stroke-width="1.6" stroke-linejoin="round" d="M9 13Q25 24 39 17Q49 14 54 6Q58 26 48 42Q39 54 19 46Q5 41 6 33L12 29Z"/>
+  <path d="M13 35Q31 42 44 30Q39 48 23 44Z" fill="#eee4d3" opacity=".62"/>
+  <g fill="white" stroke="#363334" stroke-width="1.5">
+    <circle cx="17" cy="25" r="6.7"/><circle cx="29" cy="24" r="8.5"/>
+  </g>
+  <g fill="#191c24">
+    <circle cx="16" cy="26" r="3.4"/><circle cx="27" cy="25" r="4.4"/>
+    <ellipse cx="10.8" cy="34" rx="7" ry="6"/><path d="M19 38Q32 45 41 33Q37 48 19 38Z"/>
+  </g>
+  <g fill="white"><circle cx="15" cy="24" r="1.2"/><circle cx="26" cy="23" r="1.6"/><ellipse cx="9" cy="32" rx="3" ry="1.7" opacity=".75"/></g>
+  <g transform="translate(44 47) rotate(19) scale(.72 .85) translate(-39 -42)" stroke="#241b19" stroke-linejoin="round">
+    <path fill="url(#brush)" d="M28 39Q56 39 64 42Q56 45 28 45Z"/>
+    <path fill="#dce6ea" d="M22 38H32V46H22Z"/>
+    <path fill="#353138" d="M23 38C16 32 14 42 6 36Q12 52 23 46Z"/>
+    <path stroke="none" fill="#58c6eb" d="M6 36Q10 46 16 47Q12 44 17 39Q11 41 6 36Z"/>
+  </g>
+</svg>

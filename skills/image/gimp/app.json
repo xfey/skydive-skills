@@ -1,0 +1,200 @@
+{
+  "id": "gimp",
+  "name": "GIMP",
+  "shortName": "GIMP",
+  "category": "image",
+  "aliases": [
+    "GIMP",
+    "gimp",
+    "GNU Image Manipulation Program",
+    "GNU 图像处理程序",
+    "GEGL",
+    "XCF",
+    "修图",
+    "抠图"
+  ],
+  "description": {
+    "en": "Edit and composite images with layer masks, Bézier paths, color-managed workflows and non-destructive GEGL effects.",
+    "zh-CN": "用图层蒙版、贝塞尔路径、色彩管理和非破坏性 GEGL 效果修饰与合成图像。"
+  },
+  "website": "https://www.gimp.org/",
+  "os": [
+    "macos",
+    "windows",
+    "linux"
+  ],
+  "brandColor": "#635B52",
+  "sections": [
+    {
+      "id": "workspace",
+      "title": {
+        "en": "Workspace",
+        "zh-CN": "工作区"
+      },
+      "skills": [
+        "action-search",
+        "dock-layout",
+        "navigation-views",
+        "undo-history",
+        "grid-guides",
+        "sample-points",
+        "histogram-range",
+        "tool-presets",
+        "display-filters",
+        "performance-dashboard"
+      ]
+    },
+    {
+      "id": "selection",
+      "title": {
+        "en": "Selections",
+        "zh-CN": "选区路径"
+      },
+      "skills": [
+        "selection-modes",
+        "free-scissors",
+        "fuzzy-by-color",
+        "foreground-matting",
+        "quick-mask",
+        "selection-edges",
+        "selection-channels",
+        "bezier-paths",
+        "path-strokes",
+        "selection-path-conversion"
+      ]
+    },
+    {
+      "id": "layers",
+      "title": {
+        "en": "Layers",
+        "zh-CN": "图层合成"
+      },
+      "skills": [
+        "layer-selection",
+        "layer-groups",
+        "paste-floating",
+        "layer-alpha",
+        "layer-masks",
+        "color-to-alpha",
+        "blend-spaces",
+        "gegl-layer-effects",
+        "visible-composite",
+        "import-layer-stack",
+        "layer-bounds"
+      ]
+    },
+    {
+      "id": "geometry",
+      "title": {
+        "en": "Transform",
+        "zh-CN": "几何变换"
+      },
+      "skills": [
+        "canvas-crop",
+        "scale-interpolation",
+        "align-distribute",
+        "measure-straighten",
+        "unified-transform",
+        "perspective-correction",
+        "handle-transform",
+        "transform-3d",
+        "cage-transform",
+        "warp-liquify"
+      ]
+    },
+    {
+      "id": "color",
+      "title": {
+        "en": "Color",
+        "zh-CN": "色彩调整"
+      },
+      "skills": [
+        "precision-encoding",
+        "icc-profiles",
+        "cmyk-proof",
+        "exposure",
+        "levels",
+        "curves",
+        "shadows-highlights",
+        "color-balance",
+        "hue-chroma",
+        "color-exchange",
+        "rotate-colors",
+        "channel-mixer",
+        "mono-mixer",
+        "component-edit",
+        "threshold-posterize"
+      ]
+    },
+    {
+      "id": "paint",
+      "title": {
+        "en": "Paint & Type",
+        "zh-CN": "绘画文字"
+      },
+      "skills": [
+        "clone-alignment",
+        "heal-sampling",
+        "perspective-clone",
+        "dodge-burn",
+        "smudge-flow",
+        "brush-spacing",
+        "brush-dynamics",
+        "symmetry-painting",
+        "mypaint-brush",
+        "bucket-line-art",
+        "gradient-stops",
+        "gradient-map",
+        "text-layout",
+        "text-outlines",
+        "text-along-path"
+      ]
+    },
+    {
+      "id": "filters",
+      "title": {
+        "en": "Filters",
+        "zh-CN": "滤镜"
+      },
+      "skills": [
+        "gaussian-blur",
+        "lens-blur",
+        "motion-blurs",
+        "noise-reduction",
+        "despeckle-fft",
+        "unsharp-mask",
+        "high-pass",
+        "wavelet-scales",
+        "bump-map",
+        "displace-map",
+        "shadow-effects",
+        "tile-seamless",
+        "convolution",
+        "gegl-operation"
+      ]
+    },
+    {
+      "id": "output",
+      "title": {
+        "en": "Output",
+        "zh-CN": "输出自动化"
+      },
+      "skills": [
+        "xcf-export",
+        "png-alpha",
+        "jpeg-quality",
+        "webp-quality",
+        "indexed-dither",
+        "tiff-pages",
+        "pdf-pages",
+        "psd-handoff",
+        "animation-layers",
+        "animation-optimize",
+        "print-resolution",
+        "script-fu-console",
+        "python-fu-console",
+        "batch-interpreter"
+      ]
+    }
+  ]
+}

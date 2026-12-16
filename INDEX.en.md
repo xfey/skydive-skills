@@ -129,6 +129,108 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 - **[White balance and anchored color readouts](./skills/image/capture-one/en/white-balance-readouts/SKILL.md)** — Balance from a neutral patch, then pin separate skin and neutral readouts to track how a correction propagates.
 - **[Custom tool tabs, workspaces and shortcut sets](./skills/image/capture-one/en/workspace-shortcuts/SKILL.md)** — Window layout and keyboard assignments switch independently. Save each through its own menu.
 
+### [GIMP](./skills/image/gimp/en/INDEX.md)
+
+- **[Action search and shortcut assignment](./skills/image/gimp/en/action-search/SKILL.md)** — Find hidden GEGL operations and bind frequently used commands.
+- **[Alignment anchors and equal gaps](./skills/image/gimp/en/align-distribute/SKILL.md)** — Align selected layers or paths to a reference and distribute unequal bounds.
+- **[GIF and WebP animation frames and timing](./skills/image/gimp/en/animation-layers/SKILL.md)** — Control frame order, per-layer delays, disposal and looping.
+- **[GIF frame optimization and reconstruction](./skills/image/gimp/en/animation-optimize/SKILL.md)** — Reduce repeated pixel data and recover complete layers for editing.
+- **[Batch interpreter discovery and dry runs](./skills/image/gimp/en/batch-interpreter/SKILL.md)** — Verify a batch expression interactively and select its interpreter explicitly.
+- **[Bézier anchors, handles and subpaths](./skills/image/gimp/en/bezier-paths/SKILL.md)** — Control curvature and join components without rasterizing an outline.
+- **[Default and Legacy blend modes](./skills/image/gimp/en/blend-spaces/SKILL.md)** — Choose a blending formula, its calculation space and how overlapping alpha is combined.
+- **[Dynamics mapping and pressure response](./skills/image/gimp/en/brush-dynamics/SKILL.md)** — Connect stylus pressure, speed or fade distance to brush outputs.
+- **[Brush tips, spacing and reusable stamps](./skills/image/gimp/en/brush-spacing/SKILL.md)** — Set the interval between brush impressions and save a custom tip.
+- **[Bucket Fill line detection and gap closure](./skills/image/gimp/en/bucket-line-art/SKILL.md)** — Fill bounded regions on a layer separate from the line source.
+- **[Bump Map height, lighting and relief](./skills/image/gimp/en/bump-map/SKILL.md)** — Shade one layer from a grayscale height field without moving its pixels.
+- **[Cage Transform boundary and deformation](./skills/image/gimp/en/cage-transform/SKILL.md)** — Redistribute pixels inside a closed polygon with movable control points.
+- **[Crop boundaries and recoverable canvas](./skills/image/gimp/en/canvas-crop/SKILL.md)** — Trim the visible frame while retaining source pixels outside it.
+- **[Channel Mixer coefficient matrix](./skills/image/gimp/en/channel-mixer/SKILL.md)** — Build each output color from three input contributions and preserve neutral values.
+- **[Clone source alignment and merged sampling](./skills/image/gimp/en/clone-alignment/SKILL.md)** — Choose whether successive strokes share a source offset or restart at the same point.
+- **[CMYK soft proofing and gamut warnings](./skills/image/gimp/en/cmyk-proof/SKILL.md)** — Simulate an ink and paper profile while keeping the editing document in RGB.
+- **[Color Balance and temperature correction](./skills/image/gimp/en/color-balance/SKILL.md)** — Separate a global illuminant shift from color casts tied to brightness.
+- **[Color Exchange and RGB tolerances](./skills/image/gimp/en/color-exchange/SKILL.md)** — Replace a sampled color while controlling variation independently in each channel.
+- **[Color to Alpha and fringe thresholds](./skills/image/gimp/en/color-to-alpha/SKILL.md)** — Remove a background contribution while retaining intermediate edge transparency.
+- **[Decompose, edit and recompose components](./skills/image/gimp/en/component-edit/SKILL.md)** — Isolate a color-model component for filtering and return it to the original image.
+- **[Convolution coefficients and edge detection](./skills/image/gimp/en/convolution/SKILL.md)** — Design a local sharpening or averaging kernel and handle boundaries explicitly.
+- **[Curves anchors, slope and channel sampling](./skills/image/gimp/en/curves/SKILL.md)** — Place points from image tones and isolate corrections with fixed anchors.
+- **[Despeckle neighborhoods and periodic FFT noise](./skills/image/gimp/en/despeckle-fft/SKILL.md)** — Distinguish local outliers from periodic patterns that require frequency-domain tools.
+- **[Displace maps and coordinate modes](./skills/image/gimp/en/displace-map/SKILL.md)** — Translate grayscale variation into horizontal, vertical or polar distortion.
+- **[View-only clipping and color vision filters](./skills/image/gimp/en/display-filters/SKILL.md)** — Spot out-of-range float values and compare colors under simulated vision conditions.
+- **[Dock tabs and recover tool options](./skills/image/gimp/en/dock-layout/SKILL.md)** — Rebuild a missing panel or divide a dock into persistent groups.
+- **[Dodge and Burn by tonal range](./skills/image/gimp/en/dodge-burn/SKILL.md)** — Build local brightness changes gradually and target a specific tonal band.
+- **[Exposure stops and black level](./skills/image/gimp/en/exposure/SKILL.md)** — Adjust scene brightness in stops while retaining high-precision highlight data.
+- **[Foreground extraction and matting refinement](./skills/image/gimp/en/foreground-matting/SKILL.md)** — Classify uncertain edge pixels with foreground and background strokes.
+- **[Free Select and magnetic scissors](./skills/image/gimp/en/free-scissors/SKILL.md)** — Mix freehand and polygonal outlines or snap segments to high-contrast edges.
+- **[Contiguous and global color selection](./skills/image/gimp/en/fuzzy-by-color/SKILL.md)** — Control color tolerance, connectivity and the source of sampled pixels.
+- **[Gaussian Blur axes and edge sampling](./skills/image/gimp/en/gaussian-blur/SKILL.md)** — Control horizontal and vertical spread, edge handling and contrast protection.
+- **[Non-destructive GEGL layer effects and order](./skills/image/gimp/en/gegl-layer-effects/SKILL.md)** — Reopen filters from the fx list, change their order and distinguish merging from hiding.
+- **[GEGL operation browser and filter presets](./skills/image/gimp/en/gegl-operation/SKILL.md)** — Access installed operations outside the Filters menu and reuse parameters.
+- **[Gradient Map tonal colorization](./skills/image/gimp/en/gradient-map/SKILL.md)** — Assign a gradient to brightness values independently of image coordinates.
+- **[Gradient stops, midpoints and blend space](./skills/image/gimp/en/gradient-stops/SKILL.md)** — Edit color transitions directly on the canvas before committing the fill.
+- **[Grid spacing, guides and snapping](./skills/image/gimp/en/grid-guides/SKILL.md)** — Combine regular intervals with one-off alignment lines and independent snap targets.
+- **[Handle Transform and fixed landmarks](./skills/image/gimp/en/handle-transform/SKILL.md)** — Use one to four handles to register a layer against stationary points.
+- **[Heal texture transfer and boundary control](./skills/image/gimp/en/heal-sampling/SKILL.md)** — Transfer local texture while adapting it to the destination surroundings.
+- **[High Pass detail layer and contrast blending](./skills/image/gimp/en/high-pass/SKILL.md)** — Separate edge contrast onto a gray layer with independent opacity and masking.
+- **[Histogram channels and range statistics](./skills/image/gimp/en/histogram-range/SKILL.md)** — Measure clipping and compare distributions inside a selection.
+- **[Hue-Chroma and selective saturation](./skills/image/gimp/en/hue-chroma/SKILL.md)** — Choose between global LCh adjustments and editing a single hue family.
+- **[ICC assignment and profile conversion](./skills/image/gimp/en/icc-profiles/SKILL.md)** — Correct an incorrectly tagged image or convert to a destination RGB space.
+- **[Import files into an existing layer stack](./skills/image/gimp/en/import-layer-stack/SKILL.md)** — Bring multiple files into one image and reconcile unequal layer extents.
+- **[Indexed palettes and dithering](./skills/image/gimp/en/indexed-dither/SKILL.md)** — Limit a copy to a fixed palette and distribute quantization error across gradients.
+- **[JPEG quality, subsampling and preview](./skills/image/gimp/en/jpeg-quality/SKILL.md)** — Trade file size against edge detail and color resolution in a lossy export.
+- **[Alpha channel, lock and selection](./skills/image/gimp/en/layer-alpha/SKILL.md)** — Erase to transparency, preserve coverage when recoloring and load an existing silhouette.
+- **[Layer boundaries and automatic paint expansion](./skills/image/gimp/en/layer-bounds/SKILL.md)** — Add room around existing pixels or let a paint tool enlarge the layer on contact.
+- **[Layer groups, pass through and shared masks](./skills/image/gimp/en/layer-groups/SKILL.md)** — Control whether child blend modes interact with layers outside a folder.
+- **[Layer mask initialization, editing and application](./skills/image/gimp/en/layer-masks/SKILL.md)** — Choose a mask source, identify the active thumbnail and separate applying from deleting.
+- **[Multi-layer selection, movement and locks](./skills/image/gimp/en/layer-selection/SKILL.md)** — Move scattered layers together and protect position, pixels or transparency independently.
+- **[Lens Blur radius, highlights and auxiliary input](./skills/image/gimp/en/lens-blur/SKILL.md)** — Shape out-of-focus highlights and control blur with an auxiliary layer.
+- **[Levels input, gamma and output limits](./skills/image/gimp/en/levels/SKILL.md)** — Remap black and white points without confusing input clipping with output compression.
+- **[Measure angles and straighten with clipping](./skills/image/gimp/en/measure-straighten/SKILL.md)** — Level a reference line while controlling the resulting layer boundary.
+- **[Mono Mixer grayscale weights](./skills/image/gimp/en/mono-mixer/SKILL.md)** — Separate equally bright colors in monochrome using custom RGB contributions.
+- **[Linear, circular and zoom motion blur](./skills/image/gimp/en/motion-blurs/SKILL.md)** — Choose a straight trajectory, angular rotation or radial streaks.
+- **[MyPaint brush radius and pigment response](./skills/image/gimp/en/mypaint-brush/SKILL.md)** — Tune a MyPaint preset without confusing its controls with standard brush dynamics.
+- **[Independent views and navigation](./skills/image/gimp/en/navigation-views/SKILL.md)** — Keep a full composition visible while working on individual pixels.
+- **[Noise reduction and median filtering](./skills/image/gimp/en/noise-reduction/SKILL.md)** — Suppress fine noise without losing thin contours or repeated detail.
+- **[Paste in place and floating data](./skills/image/gimp/en/paste-floating/SKILL.md)** — Keep copied coordinates, collapse clipboard layers or anchor pixels into a mask.
+- **[Path strokes, fills and SVG exchange](./skills/image/gimp/en/path-strokes/SKILL.md)** — Render an editable path with line styles or a paint tool and exchange its geometry.
+- **[PDF page order and text rasterization](./skills/image/gimp/en/pdf-pages/SKILL.md)** — Export a composite or turn layers into ordered pages while controlling font rendering.
+- **[Dashboard cache, swap and performance logs](./skills/image/gimp/en/performance-dashboard/SKILL.md)** — Relate rendering delays to tile cache pressure and disk-backed swap activity.
+- **[Perspective Clone plane registration](./skills/image/gimp/en/perspective-clone/SKILL.md)** — Adjust sampling scale along a receding plane before cloning.
+- **[Forward and corrective perspective grids](./skills/image/gimp/en/perspective-correction/SKILL.md)** — Map a rectangle into a quadrilateral or rectify converging lines.
+- **[PNG alpha, bit depth and compression](./skills/image/gimp/en/png-alpha/SKILL.md)** — Export transparent edges without confusing compression level with color precision.
+- **[Bit depth, floating point and channel encoding](./skills/image/gimp/en/precision-encoding/SKILL.md)** — Choose storage precision separately from linear or perceptual tone spacing.
+- **[Print size, resolution and page placement](./skills/image/gimp/en/print-resolution/SKILL.md)** — Set real-world dimensions without resampling and avoid a second scale in the printer driver.
+- **[PSD layer handoff and clipping paths](./skills/image/gimp/en/psd-handoff/SKILL.md)** — Prepare a layered exchange copy and choose which features to render before export.
+- **[Python-Fu Console and open image objects](./skills/image/gimp/en/python-fu-console/SKILL.md)** — Inspect images and procedure calls using GIMP 3’s Python bindings.
+- **[Quick Mask painting and overlay polarity](./skills/image/gimp/en/quick-mask/SKILL.md)** — Edit partial selection coverage with paint, gradients and grayscale values.
+- **[Rotate Colors source and destination arcs](./skills/image/gimp/en/rotate-colors/SKILL.md)** — Map one hue interval into another and control near-neutral colors.
+- **[Color picker and live sample points](./skills/image/gimp/en/sample-points/SKILL.md)** — Compare one-layer and composite readings at fixed image coordinates.
+- **[Image scaling and interpolation](./skills/image/gimp/en/scale-interpolation/SKILL.md)** — Choose a resampling method and limit resizing to one layer or the whole document.
+- **[Script-Fu Console and procedure arguments](./skills/image/gimp/en/script-fu-console/SKILL.md)** — Test Scheme expressions and insert procedure signatures from the browser.
+- **[Saved selections and channel arithmetic](./skills/image/gimp/en/selection-channels/SKILL.md)** — Store soft selections and combine them without repainting their edges.
+- **[Grow, shrink, border and feather](./skills/image/gimp/en/selection-edges/SKILL.md)** — Move a selection edge independently of transition softness.
+- **[Selection arithmetic and fixed geometry](./skills/image/gimp/en/selection-modes/SKILL.md)** — Combine rectangles and ellipses while controlling size, origin and proportions.
+- **[Selection tracing and conversion back to a mask](./skills/image/gimp/en/selection-path-conversion/SKILL.md)** — Trace a pixel boundary, simplify its nodes and return it to selection coverage.
+- **[Drop Shadow offsets and expandable bounds](./skills/image/gimp/en/shadow-effects/SKILL.md)** — Position a soft shadow from alpha and prevent clipping at layer edges.
+- **[Shadows-Highlights radius and tonal reach](./skills/image/gimp/en/shadows-highlights/SKILL.md)** — Open dark regions and restrain bright areas without flattening midtone contrast.
+- **[Smudge flow and local blur](./skills/image/gimp/en/smudge-flow/SKILL.md)** — Mix nearby colors, introduce foreground pigment or soften detail locally.
+- **[Mirror, Mandala and Tiling symmetry](./skills/image/gimp/en/symmetry-painting/SKILL.md)** — Reflect, rotate or repeat live brush strokes around image-specific axes.
+- **[Text along a path and rendered lettering](./skills/image/gimp/en/text-along-path/SKILL.md)** — Bend glyph outlines along a selected Bézier guide and fill the generated path.
+- **[Editable text boxes, spacing and overrides](./skills/image/gimp/en/text-layout/SKILL.md)** — Control wrapping, paragraph spacing and local formatting without losing the text layer.
+- **[Text outlines and independent strokes](./skills/image/gimp/en/text-outlines/SKILL.md)** — Convert glyph contours into a reusable path and paint an outline on its own layer.
+- **[Threshold intervals and Posterize levels](./skills/image/gimp/en/threshold-posterize/SKILL.md)** — Choose a binary mask or a reduced set of tonal steps per channel.
+- **[TIFF pages, compression and CMYK output](./skills/image/gimp/en/tiff-pages/SKILL.md)** — Choose a merged raster or multipage TIFF and select a print profile.
+- **[Seamless tiles and wrapped offsets](./skills/image/gimp/en/tile-seamless/SKILL.md)** — Expose edge seams, repair both axes and register a reusable pattern.
+- **[Tool preset storage and recall](./skills/image/gimp/en/tool-presets/SKILL.md)** — Choose which colors, brushes and dynamics return with a saved tool configuration.
+- **[3D Transform camera, depth and axes](./skills/image/gimp/en/transform-3d/SKILL.md)** — Rotate a flat layer in perspective using a vanishing point and local axes.
+- **[Undo history and alternate versions](./skills/image/gimp/en/undo-history/SKILL.md)** — Return to an intermediate state without discarding a later variation.
+- **[Unified Transform handles and pivot](./skills/image/gimp/en/unified-transform/SKILL.md)** — Combine scale, rotation, shear and perspective in one resampling pass.
+- **[Unsharp Mask radius, amount and threshold](./skills/image/gimp/en/unsharp-mask/SKILL.md)** — Set the width, contrast and minimum strength of edges to sharpen.
+- **[Visible snapshots, merging and flattening](./skills/image/gimp/en/visible-composite/SKILL.md)** — Choose between a rendered copy, a partial merge and an opaque background.
+- **[Warp Transform and liquid deformation](./skills/image/gimp/en/warp-liquify/SKILL.md)** — Push, inflate and smooth local pixels with reversible strokes before applying.
+- **[Wavelet decomposition scales and residual](./skills/image/gimp/en/wavelet-scales/SKILL.md)** — Separate fine texture, larger structures and overall color for selective retouching.
+- **[WebP lossless mode and alpha quality](./skills/image/gimp/en/webp-quality/SKILL.md)** — Control color and transparency compression independently in still WebP output.
+- **[XCF masters and repeat exports](./skills/image/gimp/en/xcf-export/SKILL.md)** — Keep layers, paths and effects editable while updating separate delivery files.
+
 ### [Adobe Lightroom Classic](./skills/image/lightroom-classic/en/INDEX.md)
 
 - **[Denoise, Raw Details and Super Resolution](./skills/image/lightroom-classic/en/ai-denoise/SKILL.md)** — Detail offers AI noise removal, raw demosaicing refinement and twofold linear enlargement for different source types.
