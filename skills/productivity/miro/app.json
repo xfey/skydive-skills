@@ -1,0 +1,155 @@
+{
+  "id": "miro",
+  "name": "Miro",
+  "shortName": "Miro",
+  "category": "productivity",
+  "aliases": [
+    "Miro",
+    "Miro Desktop",
+    "Miro Whiteboard",
+    "RealtimeBoard",
+    "Miro 白板",
+    "Miro 在线协作白板"
+  ],
+  "description": {
+    "en": "Organize an infinite canvas, map processes, facilitate workshops and connect plans with live project data.",
+    "zh-CN": "用无限画布梳理流程、主持工作坊、规划进度并同步项目数据。Miro 暂无简体中文界面，文中保留英文菜单和按钮名。"
+  },
+  "website": "https://miro.com/",
+  "os": [
+    "macos",
+    "windows"
+  ],
+  "brandColor": "#FFD02F",
+  "sections": [
+    {
+      "id": "canvas",
+      "title": {
+        "en": "Canvas Layout",
+        "zh-CN": "画布与排布"
+      },
+      "skills": [
+        "navigation",
+        "grid-guides",
+        "find-replace",
+        "object-links",
+        "selection-filter",
+        "align-distribute",
+        "group-stack",
+        "layers",
+        "protected-lock"
+      ]
+    },
+    {
+      "id": "diagramming",
+      "title": {
+        "en": "Diagramming",
+        "zh-CN": "专业绘图"
+      },
+      "skills": [
+        "diagram-focus",
+        "smart-connectors",
+        "line-routing",
+        "connector-navigation",
+        "uml-swimlanes",
+        "erd-cardinality",
+        "mermaid",
+        "custom-shapes"
+      ]
+    },
+    {
+      "id": "ideation",
+      "title": {
+        "en": "Idea Mapping",
+        "zh-CN": "创意梳理"
+      },
+      "skills": [
+        "mind-map",
+        "bulk-stickies",
+        "sticky-clusters",
+        "stickies-capture",
+        "workshop-widgets"
+      ]
+    },
+    {
+      "id": "present",
+      "title": {
+        "en": "Frames & Presenting",
+        "zh-CN": "画框演示"
+      },
+      "skills": [
+        "frame-geometry",
+        "frame-order",
+        "presentation-mode",
+        "slides-import",
+        "attention"
+      ]
+    },
+    {
+      "id": "facilitation",
+      "title": {
+        "en": "Facilitation",
+        "zh-CN": "工作坊"
+      },
+      "skills": [
+        "action-shortcuts",
+        "voting",
+        "timer",
+        "private-mode",
+        "breakout-frames",
+        "talktrack"
+      ]
+    },
+    {
+      "id": "planning",
+      "title": {
+        "en": "Work Planning",
+        "zh-CN": "工作规划"
+      },
+      "skills": [
+        "cards",
+        "grid-cells",
+        "table-records",
+        "table-analysis",
+        "kanban",
+        "timeline",
+        "dependencies"
+      ]
+    },
+    {
+      "id": "connected",
+      "title": {
+        "en": "Connected Content",
+        "zh-CN": "内容与集成"
+      },
+      "skills": [
+        "docs",
+        "synced-copies",
+        "jira-cards",
+        "jira-fields",
+        "jira-dependencies",
+        "linear",
+        "figma-embed",
+        "custom-templates",
+        "saved-files"
+      ]
+    },
+    {
+      "id": "sharing",
+      "title": {
+        "en": "Sharing & Export",
+        "zh-CN": "共享与导出"
+      },
+      "skills": [
+        "sharing",
+        "embed-start-view",
+        "comment-threads",
+        "board-history",
+        "board-backup",
+        "pdf-export",
+        "image-export",
+        "csv-export"
+      ]
+    }
+  ]
+}

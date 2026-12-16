@@ -1599,6 +1599,66 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 
 ## Productivity & Notes (`productivity`)
 
+### [Miro](./skills/productivity/miro/en/INDEX.md)
+
+- **[Action buttons, feature shortcuts and frame scope](./skills/productivity/miro/en/action-shortcuts/SKILL.md)** — Put commands on the canvas and bind a reusable button’s input and output to specific frames.
+- **[Alignment, distribution and auto layout](./skills/productivity/miro/en/align-distribute/SKILL.md)** — Align a shared edge, redistribute a selection or create repeated copies along one axis.
+- **[Follow, Bring to me and Bring everyone to me](./skills/productivity/miro/en/attention/SKILL.md)** — Choose whose viewport changes and how participants regain independent navigation.
+- **[Download and restore an RTB board backup](./skills/productivity/miro/en/board-backup/SKILL.md)** — Archive an editable board file locally and recreate it as a new board in a destination team.
+- **[Activity recovery and version snapshots](./skills/productivity/miro/en/board-history/SKILL.md)** — Restore a deleted widget in place or open an earlier board state as a separate dated board.
+- **[Breakout frame linking, assignment and navigation limits](./skills/productivity/miro/en/breakout-frames/SKILL.md)** — Reuse a frame across groups and control whether participants can browse beyond their assigned area.
+- **[Bulk mode, rapid entry and spreadsheet paste](./skills/productivity/miro/en/bulk-stickies/SKILL.md)** — Choose one sticky per line, a matching neighbor per Tab or one note per spreadsheet cell.
+- **[Card conversion, fields and assignments](./skills/productivity/miro/en/cards/SKILL.md)** — Turn a selection into task cards and separate visible titles from expanded details.
+- **[Anchored comments, mentions and resolved threads](./skills/productivity/miro/en/comment-threads/SKILL.md)** — Attach discussion to a moving object, address the right audience and recover resolved conversations.
+- **[Keyboard navigation and the connector list](./skills/productivity/miro/en/connector-navigation/SKILL.md)** — Traverse nested groups and trace incoming, outgoing or circular links without picking thin lines by mouse.
+- **[CSV export for stickies, cards and tables](./skills/productivity/miro/en/csv-export/SKILL.md)** — Export selected text and tags as a flat list or retain rows and columns by exporting a table separately.
+- **[Custom SVG shape packs and sharing](./skills/productivity/miro/en/custom-shapes/SKILL.md)** — Control imported dimensions, shape names and access to reusable symbols.
+- **[Custom templates, access levels and content reset](./skills/productivity/miro/en/custom-templates/SKILL.md)** — Save a board or selection for reuse and clear sample values while preserving visual styling.
+- **[Blocking relationships in Tables and Timelines](./skills/productivity/miro/en/dependencies/SKILL.md)** — Trace predecessors and successors in both views without assuming automatic rescheduling.
+- **[Diagramming panel, Diagram format and Focus mode](./skills/productivity/miro/en/diagram-focus/SKILL.md)** — Choose between loose shapes on the canvas and a Diagram that opens in its own workspace.
+- **[Miro Docs blocks, embedded widgets and suggestions](./skills/productivity/miro/en/docs/SKILL.md)** — Convert canvas objects to document content and review edits before applying them.
+- **[Board start view, embed regions and autoplay](./skills/productivity/miro/en/embed-start-view/SKILL.md)** — Set a first-visit viewport and give separate embeds of the same board different starting regions.
+- **[ERD entities, attribute rows and cardinality](./skills/productivity/miro/en/erd-cardinality/SKILL.md)** — Anchor relationships to a whole entity or directly to the attributes that participate in a join.
+- **[Figma embeds, frame extraction and bookmark view](./skills/productivity/miro/en/figma-embed/SKILL.md)** — Display a source design or prototype and narrow the embed to selected frames or sections.
+- **[Command palette and filtered text replacement](./skills/productivity/miro/en/find-replace/SKILL.md)** — Find a command by name or narrow a board search to whole words in a specific object type.
+- **[Frame containment, nesting and positional paste](./skills/productivity/miro/en/frame-geometry/SKILL.md)** — Move related objects as a unit and repeat a layout at the same offset across frames.
+- **[Frame order, automatic sorting and staged reveal](./skills/productivity/miro/en/frame-order/SKILL.md)** — Control the sequence used for presenting and PDF pages without moving the frames on the canvas.
+- **[Grid cell resizing, merging and widget placement](./skills/productivity/miro/en/grid-cells/SKILL.md)** — Use a Grid to contain visual objects and control whether dropping one enlarges its cell.
+- **[Grid snapping, smart guides and pixel dimensions](./skills/productivity/miro/en/grid-guides/SKILL.md)** — Use the grid for fixed increments and blue guides for spacing relative to nearby objects.
+- **[Group members and stacking order](./skills/productivity/miro/en/group-stack/SKILL.md)** — Move a set together, adjust one member and step through overlapping objects.
+- **[Image export areas, high-resolution JPG and SVG](./skills/productivity/miro/en/image-export/SKILL.md)** — Control the crop separately from output resolution and avoid enlarging compressed bitmap sources.
+- **[Jira Cards, JQL search and bulk conversion](./skills/productivity/miro/en/jira-cards/SKILL.md)** — Import existing issues, create new ones from notes and update the Jira workflow in a browser.
+- **[Draft and synced Jira dependencies](./skills/productivity/miro/en/jira-dependencies/SKILL.md)** — Distinguish a proposed relationship on the board from an issue link saved in Jira.
+- **[Jira field mapping in Tables and Timelines](./skills/productivity/miro/en/jira-fields/SKILL.md)** — Identify which fields write back to Jira and edit custom values from the record panel.
+- **[Kanban columns, swimlane groups and field updates](./skills/productivity/miro/en/kanban/SKILL.md)** — Move cards between field values in Kanban or arrange a freestanding Columns widget.
+- **[Active layers, visibility and layer order](./skills/productivity/miro/en/layers/SKILL.md)** — Route new objects to an active layer and hide an entire overlay for everyone.
+- **[Elbow routing, curves, labels and line jumps](./skills/productivity/miro/en/line-routing/SKILL.md)** — Control bend points, clarify crossings and reuse a connector style across a selection.
+- **[Linear issue picker, edits and two-way sync](./skills/productivity/miro/en/linear/SKILL.md)** — Filter issues by project or owner and distinguish visual arrangement from a saved status change.
+- **[Mermaid editing, layout and free-form copies](./skills/productivity/miro/en/mermaid/SKILL.md)** — Keep code and native shapes linked until you need unrestricted manual placement.
+- **[Mind map branches, reassignment and auto layout](./skills/productivity/miro/en/mind-map/SKILL.md)** — Build a hierarchy from the keyboard and move a branch with or without changing its parent.
+- **[Pan, minimap and zoom to selection](./skills/productivity/miro/en/navigation/SKILL.md)** — Switch between the whole canvas, a selected detail and actual size without losing your bearings.
+- **[Object links and canvas navigation targets](./skills/productivity/miro/en/object-links/SKILL.md)** — Give a shape a clickable destination or share a direct link to a specific frame.
+- **[PDF page order, raster size and vector quality](./skills/productivity/miro/en/pdf-export/SKILL.md)** — Choose frame pages or a single sheet and keep embedded links clickable in a vector PDF.
+- **[Interactive presentation, participant tools and handoff](./skills/productivity/miro/en/presentation-mode/SKILL.md)** — Move between guided slides and free canvas work while keeping a single presentation running.
+- **[Private mode, anonymous authors and selective reveal](./skills/productivity/miro/en/private-mode/SKILL.md)** — Hide sticky text temporarily and decide separately whether authorship can ever be recovered.
+- **[Lock, Protected Lock and bulk unlock](./skills/productivity/miro/en/protected-lock/SKILL.md)** — Control who can release a fixed object and which locks survive a board-wide unlock.
+- **[Saved content library and PDF page extraction](./skills/productivity/miro/en/saved-files/SKILL.md)** — Reuse uploads on other boards in the same team or lay out selected document pages for review.
+- **[Marquee, lasso and multi-select filters](./skills/productivity/miro/en/selection-filter/SKILL.md)** — Separate small objects from their background by changing the coverage threshold or filtering the selection.
+- **[Board roles, public links and copy permissions](./skills/productivity/miro/en/sharing/SKILL.md)** — Audit overlapping access paths and separate editing rights from copying, export and version recovery.
+- **[Slides decks, frame conversion and PowerPoint import](./skills/productivity/miro/en/slides-import/SKILL.md)** — Build a separate Slides deck from frames or files and present from a specific slide.
+- **[Smart connectors and fixed or floating endpoints](./skills/productivity/miro/en/smart-connectors/SKILL.md)** — Use blue dots to extend a flow and decide how the line responds when a shape moves.
+- **[Stickies capture, contour repair and text recognition](./skills/productivity/miro/en/stickies-capture/SKILL.md)** — Separate photographed notes in the browser and preserve handwriting that recognition cannot convert.
+- **[Cluster stickies by tag, color, author or keywords](./skills/productivity/miro/en/sticky-clusters/SKILL.md)** — Predict cluster names, duplicated notes and where untagged ideas will land.
+- **[Synced copies, source permissions and local comments](./skills/productivity/miro/en/synced-copies/SKILL.md)** — Distinguish a live read-only widget from an editable synced Table view or an independent paste.
+- **[Table filters, grouped totals and row formulas](./skills/productivity/miro/en/table-analysis/SKILL.md)** — Distinguish a calculation down a visible column from a formula across fields in every row.
+- **[Table import, field mapping and synced views](./skills/productivity/miro/en/table-records/SKILL.md)** — Convert Excel data or canvas objects to records and choose whether pasted Tables share future edits.
+- **[Talktrack capture, waveform edits and playback](./skills/productivity/miro/en/talktrack/SKILL.md)** — Record a tab or screen, cut a segment and place the recording next to its source on the board.
+- **[Timeline roadmap scales, date bars and milestones](./skills/productivity/miro/en/timeline/SKILL.md)** — Change the visible planning horizon separately from a record’s dates or a milestone’s position.
+- **[Shared timer, extensions and music](./skills/productivity/miro/en/timer/SKILL.md)** — Pause without losing remaining time, extend a running countdown or reset it for another round.
+- **[UML shape packs, pools and swimlanes](./skills/productivity/miro/en/uml-swimlanes/SKILL.md)** — Divide a process by responsibility and connect steps across horizontal or vertical lanes.
+- **[Anonymous voting areas, limits and results](./skills/productivity/miro/en/voting/SKILL.md)** — Restrict eligible objects, distribute a vote budget and preserve visible totals after the session.
+- **[Dot voting, polls and draggable estimates](./skills/productivity/miro/en/workshop-widgets/SKILL.md)** — Distinguish visible marks from poll results and widgets that write directly into card fields.
+
 ### [Notion](./skills/productivity/notion/en/INDEX.md)
 
 - **[Slash commands and the block action menu](./skills/productivity/notion/en/block-actions/SKILL.md)** — Insert a block, convert existing content or apply one action to a selection.

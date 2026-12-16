@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 216" lang="zh-CN" role="img" aria-labelledby="title">
+  <title id="title">投票范围 · 可用票数 · 得票排名</title>
+  <g stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5" text-anchor="middle" font-family="Arial, Noto Sans CJK SC, Microsoft YaHei, sans-serif" font-weight="600">
+    <rect x="0" y="0" width="900" height="216" rx="20" fill="#0c1323" stroke="none"/>
+    <g transform="translate(14 14)">
+      <rect x="0" y="0" width="284" height="188" rx="13" fill="#18253c" stroke="none"/>
+      <rect x="118" y="11" width="48" height="4" rx="2" fill="#ffda59" stroke="none"/>
+      <text x="142" y="44" fill="#edf2ff" font-size="19">投票范围</text>
+      <g transform="translate(22 57)">
+        <rect x="14" y="20" width="212" height="78" rx="4" fill="none" stroke="#74b7ff" stroke-dasharray="6 6"/>
+        <rect x="27" y="38" width="43" height="43" rx="3" fill="#ffda59" stroke="none"/>
+        <path d="M34 48h29m-29 7h23" stroke="#10192d" fill="none"/>
+        <rect x="97" y="38" width="43" height="43" rx="3" fill="#74b7ff" stroke="none"/>
+        <path d="M104 48h29m-29 7h23" stroke="#10192d" fill="none"/>
+        <rect x="167" y="38" width="43" height="43" rx="3" fill="#50dec2" stroke="none"/>
+        <path d="M174 48h29m-29 7h23" stroke="#10192d" fill="none"/>
+      </g>
+    </g>
+    <g transform="translate(308 14)">
+      <rect x="0" y="0" width="284" height="188" rx="13" fill="#18253c" stroke="none"/>
+      <rect x="118" y="11" width="48" height="4" rx="2" fill="#74b7ff" stroke="none"/>
+      <text x="142" y="44" fill="#edf2ff" font-size="19">可用票数</text>
+      <g transform="translate(22 57)">
+        <circle cx="43" cy="51" r="8" fill="#ffda59" stroke="none"/>
+        <path d="M29 73q1 -15 14 -15t14 15Z" stroke="#ffda59" fill="#ffda59"/>
+        <circle cx="94" cy="47" r="8" fill="#c3a2ff" stroke="#90a5c3"/>
+        <circle cx="116" cy="47" r="8" fill="#c3a2ff" stroke="#90a5c3"/>
+        <circle cx="138" cy="47" r="8" fill="#c3a2ff" stroke="#90a5c3"/>
+        <circle cx="160" cy="47" r="8" fill="#c3a2ff" stroke="#90a5c3"/>
+        <circle cx="182" cy="47" r="8" fill="#c3a2ff" stroke="#90a5c3"/>
+        <circle cx="94" cy="73" r="8" fill="#c3a2ff" stroke="#90a5c3"/>
+        <circle cx="116" cy="73" r="8" fill="#202f49" stroke="#90a5c3"/>
+        <circle cx="138" cy="73" r="8" fill="#202f49" stroke="#90a5c3"/>
+        <circle cx="160" cy="73" r="8" fill="#202f49" stroke="#90a5c3"/>
+        <circle cx="182" cy="73" r="8" fill="#202f49" stroke="#90a5c3"/>
+      </g>
+    </g>
+    <g transform="translate(602 14)">
+      <rect x="0" y="0" width="284" height="188" rx="13" fill="#18253c" stroke="none"/>
+      <rect x="118" y="11" width="48" height="4" rx="2" fill="#50dec2" stroke="none"/>
+      <text x="142" y="44" fill="#edf2ff" font-size="19">得票排名</text>
+      <g transform="translate(22 57)">
+        <rect x="42" y="18" width="156" height="17" rx="6" fill="#ffda59" stroke="none"/>
+        <rect x="42" y="52" width="106" height="17" rx="6" fill="#74b7ff" stroke="none"/>
+        <rect x="42" y="86" width="56" height="17" rx="6" fill="#50dec2" stroke="none"/>
+      </g>
+    </g>
+  </g>
+</svg>

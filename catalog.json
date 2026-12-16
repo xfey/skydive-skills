@@ -3710,6 +3710,172 @@
       ]
     },
     {
+      "id": "miro",
+      "name": "Miro",
+      "shortName": "Miro",
+      "category": "productivity",
+      "aliases": [
+        "Miro",
+        "Miro Desktop",
+        "Miro Whiteboard",
+        "RealtimeBoard",
+        "Miro 白板",
+        "Miro 在线协作白板"
+      ],
+      "description": {
+        "en": "Organize an infinite canvas, map processes, facilitate workshops and connect plans with live project data.",
+        "zh-CN": "用无限画布梳理流程、主持工作坊、规划进度并同步项目数据。Miro 暂无简体中文界面，文中保留英文菜单和按钮名。"
+      },
+      "website": "https://miro.com/",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "brandColor": "#FFD02F",
+      "icon": "skills/productivity/miro/icon.svg",
+      "languages": [
+        "en",
+        "zh-CN"
+      ],
+      "skillCounts": {
+        "en": 57,
+        "zh-CN": 57
+      },
+      "uniqueSkillCount": 57,
+      "indexPath": "skills/productivity/miro/INDEX.md",
+      "sections": [
+        {
+          "id": "canvas",
+          "title": {
+            "en": "Canvas Layout",
+            "zh-CN": "画布与排布"
+          },
+          "skills": [
+            "navigation",
+            "grid-guides",
+            "find-replace",
+            "object-links",
+            "selection-filter",
+            "align-distribute",
+            "group-stack",
+            "layers",
+            "protected-lock"
+          ]
+        },
+        {
+          "id": "diagramming",
+          "title": {
+            "en": "Diagramming",
+            "zh-CN": "专业绘图"
+          },
+          "skills": [
+            "diagram-focus",
+            "smart-connectors",
+            "line-routing",
+            "connector-navigation",
+            "uml-swimlanes",
+            "erd-cardinality",
+            "mermaid",
+            "custom-shapes"
+          ]
+        },
+        {
+          "id": "ideation",
+          "title": {
+            "en": "Idea Mapping",
+            "zh-CN": "创意梳理"
+          },
+          "skills": [
+            "mind-map",
+            "bulk-stickies",
+            "sticky-clusters",
+            "stickies-capture",
+            "workshop-widgets"
+          ]
+        },
+        {
+          "id": "present",
+          "title": {
+            "en": "Frames & Presenting",
+            "zh-CN": "画框演示"
+          },
+          "skills": [
+            "frame-geometry",
+            "frame-order",
+            "presentation-mode",
+            "slides-import",
+            "attention"
+          ]
+        },
+        {
+          "id": "facilitation",
+          "title": {
+            "en": "Facilitation",
+            "zh-CN": "工作坊"
+          },
+          "skills": [
+            "action-shortcuts",
+            "voting",
+            "timer",
+            "private-mode",
+            "breakout-frames",
+            "talktrack"
+          ]
+        },
+        {
+          "id": "planning",
+          "title": {
+            "en": "Work Planning",
+            "zh-CN": "工作规划"
+          },
+          "skills": [
+            "cards",
+            "grid-cells",
+            "table-records",
+            "table-analysis",
+            "kanban",
+            "timeline",
+            "dependencies"
+          ]
+        },
+        {
+          "id": "connected",
+          "title": {
+            "en": "Connected Content",
+            "zh-CN": "内容与集成"
+          },
+          "skills": [
+            "docs",
+            "synced-copies",
+            "jira-cards",
+            "jira-fields",
+            "jira-dependencies",
+            "linear",
+            "figma-embed",
+            "custom-templates",
+            "saved-files"
+          ]
+        },
+        {
+          "id": "sharing",
+          "title": {
+            "en": "Sharing & Export",
+            "zh-CN": "共享与导出"
+          },
+          "skills": [
+            "sharing",
+            "embed-start-view",
+            "comment-threads",
+            "board-history",
+            "board-backup",
+            "pdf-export",
+            "image-export",
+            "csv-export"
+          ]
+        }
+      ]
+    },
+    {
       "id": "notion",
       "name": "Notion",
       "shortName": "Notion",
@@ -122508,6 +122674,4818 @@
       ],
       "imageCount": 1,
       "section": "illustrations-equations"
+    },
+    {
+      "id": "miro/en/action-shortcuts",
+      "slug": "action-shortcuts",
+      "name": "miro-action-shortcuts",
+      "title": "Action buttons, feature shortcuts and frame scope",
+      "description": "Put commands on the canvas and bind a reusable button’s input and output to specific frames.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Button label",
+        "Feature action",
+        "Frame scope"
+      ],
+      "sources": [
+        {
+          "title": "Action shortcuts",
+          "url": "https://help.miro.com/hc/en-us/articles/25581052586770-Action-shortcuts"
+        },
+        {
+          "title": "Custom templates",
+          "url": "https://help.miro.com/hc/en-us/articles/360019018899-Custom-templates"
+        }
+      ],
+      "path": "skills/productivity/miro/en/action-shortcuts/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/action-shortcuts/SKILL.md",
+      "webPath": "skills/productivity/miro/en/action-shortcuts/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/action-shortcuts/",
+      "assets": [
+        "skills/productivity/miro/en/action-shortcuts/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "facilitation"
+    },
+    {
+      "id": "miro/en/align-distribute",
+      "slug": "align-distribute",
+      "name": "miro-align-distribute",
+      "title": "Alignment, distribution and auto layout",
+      "description": "Align a shared edge, redistribute a selection or create repeated copies along one axis.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Auto layout",
+        "Mixed positions",
+        "Top alignment",
+        "Even spacing"
+      ],
+      "sources": [
+        {
+          "title": "Structuring board content",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730973-Structuring-board-content"
+        },
+        {
+          "title": "Working with objects",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730953-Working-with-objects"
+        },
+        {
+          "title": "Shortcuts and hotkeys",
+          "url": "https://help.miro.com/hc/en-us/articles/360017731033-Shortcuts-and-hotkeys"
+        }
+      ],
+      "path": "skills/productivity/miro/en/align-distribute/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/align-distribute/SKILL.md",
+      "webPath": "skills/productivity/miro/en/align-distribute/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/align-distribute/",
+      "assets": [
+        "skills/productivity/miro/en/align-distribute/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "canvas"
+    },
+    {
+      "id": "miro/en/attention",
+      "slug": "attention",
+      "name": "miro-attention",
+      "title": "Follow, Bring to me and Bring everyone to me",
+      "description": "Choose whose viewport changes and how participants regain independent navigation.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Attention Management",
+        "Follow a peer",
+        "Bring one",
+        "Bring everyone"
+      ],
+      "sources": [
+        {
+          "title": "Attention management",
+          "url": "https://help.miro.com/hc/en-us/articles/360013358479-Attention-management"
+        },
+        {
+          "title": "Toolbars",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730553-Toolbars"
+        }
+      ],
+      "path": "skills/productivity/miro/en/attention/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/attention/SKILL.md",
+      "webPath": "skills/productivity/miro/en/attention/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/attention/",
+      "assets": [
+        "skills/productivity/miro/en/attention/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "present"
+    },
+    {
+      "id": "miro/en/board-backup",
+      "slug": "board-backup",
+      "name": "miro-board-backup",
+      "title": "Download and restore an RTB board backup",
+      "description": "Archive an editable board file locally and recreate it as a new board in a destination team.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Board backup",
+        "Board content",
+        "RTB archive",
+        "Restored board"
+      ],
+      "sources": [
+        {
+          "title": "How to save board backup",
+          "url": "https://help.miro.com/hc/en-us/articles/360017572774-How-to-save-board-backup"
+        },
+        {
+          "title": "Board history: versions",
+          "url": "https://help.miro.com/hc/en-us/articles/360021668819-Board-history-versions"
+        }
+      ],
+      "path": "skills/productivity/miro/en/board-backup/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/board-backup/SKILL.md",
+      "webPath": "skills/productivity/miro/en/board-backup/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/board-backup/",
+      "assets": [
+        "skills/productivity/miro/en/board-backup/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sharing"
+    },
+    {
+      "id": "miro/en/board-history",
+      "slug": "board-history",
+      "name": "miro-board-history",
+      "title": "Activity recovery and version snapshots",
+      "description": "Restore a deleted widget in place or open an earlier board state as a separate dated board.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Versions",
+        "Activity log",
+        "Restore in place",
+        "Separate version"
+      ],
+      "sources": [
+        {
+          "title": "Board history: activity",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730913-Board-history-activity"
+        },
+        {
+          "title": "Board history: versions",
+          "url": "https://help.miro.com/hc/en-us/articles/360021668819-Board-history-versions"
+        }
+      ],
+      "path": "skills/productivity/miro/en/board-history/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/board-history/SKILL.md",
+      "webPath": "skills/productivity/miro/en/board-history/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/board-history/",
+      "assets": [
+        "skills/productivity/miro/en/board-history/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sharing"
+    },
+    {
+      "id": "miro/en/breakout-frames",
+      "slug": "breakout-frames",
+      "name": "miro-breakout-frames",
+      "title": "Breakout frame linking, assignment and navigation limits",
+      "description": "Reuse a frame across groups and control whether participants can browse beyond their assigned area.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Breakout frames",
+        "Frame copies",
+        "Group assignment",
+        "Limit navigation"
+      ],
+      "sources": [
+        {
+          "title": "Breakout frames (BETA)",
+          "url": "https://help.miro.com/hc/en-us/articles/4408994822546-Breakout-frames-BETA"
+        },
+        {
+          "title": "Toolbars",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730553-Toolbars"
+        }
+      ],
+      "path": "skills/productivity/miro/en/breakout-frames/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/breakout-frames/SKILL.md",
+      "webPath": "skills/productivity/miro/en/breakout-frames/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/breakout-frames/",
+      "assets": [
+        "skills/productivity/miro/en/breakout-frames/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "facilitation"
+    },
+    {
+      "id": "miro/en/bulk-stickies",
+      "slug": "bulk-stickies",
+      "name": "miro-bulk-stickies",
+      "title": "Bulk mode, rapid entry and spreadsheet paste",
+      "description": "Choose one sticky per line, a matching neighbor per Tab or one note per spreadsheet cell.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Bulk mode",
+        "One per line",
+        "Tab to continue",
+        "One per cell"
+      ],
+      "sources": [
+        {
+          "title": "Sticky notes",
+          "url": "https://help.miro.com/hc/en-us/articles/360017572054-Sticky-notes"
+        },
+        {
+          "title": "Shortcuts and hotkeys",
+          "url": "https://help.miro.com/hc/en-us/articles/360017731033-Shortcuts-and-hotkeys"
+        },
+        {
+          "title": "7 Sticky Note Tricks Every Miro User Needs To Know (With Gifs)",
+          "url": "https://www.facilitator.school/blog/miro-sticky-notes-tricks"
+        }
+      ],
+      "path": "skills/productivity/miro/en/bulk-stickies/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/bulk-stickies/SKILL.md",
+      "webPath": "skills/productivity/miro/en/bulk-stickies/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/bulk-stickies/",
+      "assets": [
+        "skills/productivity/miro/en/bulk-stickies/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "ideation"
+    },
+    {
+      "id": "miro/en/cards",
+      "slug": "cards",
+      "name": "miro-cards",
+      "title": "Card conversion, fields and assignments",
+      "description": "Turn a selection into task cards and separate visible titles from expanded details.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Source stickies",
+        "Converted cards",
+        "Assignee field"
+      ],
+      "sources": [
+        {
+          "title": "Cards",
+          "url": "https://help.miro.com/hc/en-us/articles/360020911193-Cards"
+        },
+        {
+          "title": "Shortcuts and hotkeys",
+          "url": "https://help.miro.com/hc/en-us/articles/360017731033-Shortcuts-and-hotkeys"
+        },
+        {
+          "title": "Intelligent Widgets",
+          "url": "https://help.miro.com/hc/en-us/articles/20509314090386-Intelligent-Widgets"
+        }
+      ],
+      "path": "skills/productivity/miro/en/cards/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/cards/SKILL.md",
+      "webPath": "skills/productivity/miro/en/cards/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/cards/",
+      "assets": [
+        "skills/productivity/miro/en/cards/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "planning"
+    },
+    {
+      "id": "miro/en/comment-threads",
+      "slug": "comment-threads",
+      "name": "miro-comment-threads",
+      "title": "Anchored comments, mentions and resolved threads",
+      "description": "Attach discussion to a moving object, address the right audience and recover resolved conversations.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "@mentions",
+        "Anchor comment",
+        "Mention audience",
+        "Resolve thread"
+      ],
+      "sources": [
+        {
+          "title": "Comments",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730873-Comments"
+        },
+        {
+          "title": "@Mentioning people on the board",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730893--Mentioning-people-on-the-board"
+        },
+        {
+          "title": "Shortcuts and hotkeys",
+          "url": "https://help.miro.com/hc/en-us/articles/360017731033-Shortcuts-and-hotkeys"
+        }
+      ],
+      "path": "skills/productivity/miro/en/comment-threads/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/comment-threads/SKILL.md",
+      "webPath": "skills/productivity/miro/en/comment-threads/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/comment-threads/",
+      "assets": [
+        "skills/productivity/miro/en/comment-threads/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sharing"
+    },
+    {
+      "id": "miro/en/connector-navigation",
+      "slug": "connector-navigation",
+      "name": "miro-connector-navigation",
+      "title": "Keyboard navigation and the connector list",
+      "description": "Traverse nested groups and trace incoming, outgoing or circular links without picking thin lines by mouse.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Enter container",
+        "Incoming links",
+        "Circular link"
+      ],
+      "sources": [
+        {
+          "title": "Miro for mapping & diagramming",
+          "url": "https://help.miro.com/hc/en-us/articles/4403634496402-Miro-for-mapping-diagramming"
+        },
+        {
+          "title": "Keyboard navigation while working on boards",
+          "url": "https://help.miro.com/hc/en-us/articles/11997028019858-Keyboard-navigation-while-working-on-boards"
+        },
+        {
+          "title": "Single-character shortcuts",
+          "url": "https://help.miro.com/hc/en-us/articles/41413288222354-Single-character-shortcuts"
+        }
+      ],
+      "path": "skills/productivity/miro/en/connector-navigation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/connector-navigation/SKILL.md",
+      "webPath": "skills/productivity/miro/en/connector-navigation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/connector-navigation/",
+      "assets": [
+        "skills/productivity/miro/en/connector-navigation/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "diagramming"
+    },
+    {
+      "id": "miro/en/csv-export",
+      "slug": "csv-export",
+      "name": "miro-csv-export",
+      "title": "CSV export for stickies, cards and tables",
+      "description": "Export selected text and tags as a flat list or retain rows and columns by exporting a table separately.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "CSV",
+        "Filter stickies",
+        "Flat board text",
+        "Table structure"
+      ],
+      "sources": [
+        {
+          "title": "How to export your board",
+          "url": "https://help.miro.com/hc/en-us/articles/360017572754-How-to-export-your-board"
+        },
+        {
+          "title": "Working with objects",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730953-Working-with-objects"
+        },
+        {
+          "title": "Toolbars",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730553-Toolbars"
+        }
+      ],
+      "path": "skills/productivity/miro/en/csv-export/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/csv-export/SKILL.md",
+      "webPath": "skills/productivity/miro/en/csv-export/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/csv-export/",
+      "assets": [
+        "skills/productivity/miro/en/csv-export/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sharing"
+    },
+    {
+      "id": "miro/en/custom-shapes",
+      "slug": "custom-shapes",
+      "name": "miro-custom-shapes",
+      "title": "Custom SVG shape packs and sharing",
+      "description": "Control imported dimensions, shape names and access to reusable symbols.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "SVG dimensions",
+        "My Shapes",
+        "Shared pack"
+      ],
+      "sources": [
+        {
+          "title": "Custom Shapes for Diagramming",
+          "url": "https://help.miro.com/hc/en-us/articles/20352896814866-Custom-Shapes-for-Diagramming"
+        },
+        {
+          "title": "Miro for mapping & diagramming",
+          "url": "https://help.miro.com/hc/en-us/articles/4403634496402-Miro-for-mapping-diagramming"
+        }
+      ],
+      "path": "skills/productivity/miro/en/custom-shapes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/custom-shapes/SKILL.md",
+      "webPath": "skills/productivity/miro/en/custom-shapes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/custom-shapes/",
+      "assets": [
+        "skills/productivity/miro/en/custom-shapes/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "diagramming"
+    },
+    {
+      "id": "miro/en/custom-templates",
+      "slug": "custom-templates",
+      "name": "miro-custom-templates",
+      "title": "Custom templates, access levels and content reset",
+      "description": "Save a board or selection for reuse and clear sample values while preserving visual styling.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Custom templates",
+        "Selected layout",
+        "Clear content",
+        "Template access"
+      ],
+      "sources": [
+        {
+          "title": "Custom templates",
+          "url": "https://help.miro.com/hc/en-us/articles/360019018899-Custom-templates"
+        },
+        {
+          "title": "Templates",
+          "url": "https://help.miro.com/hc/en-us/articles/360017572134-Templates"
+        },
+        {
+          "title": "Working with objects",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730953-Working-with-objects"
+        }
+      ],
+      "path": "skills/productivity/miro/en/custom-templates/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/custom-templates/SKILL.md",
+      "webPath": "skills/productivity/miro/en/custom-templates/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/custom-templates/",
+      "assets": [
+        "skills/productivity/miro/en/custom-templates/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "connected"
+    },
+    {
+      "id": "miro/en/dependencies",
+      "slug": "dependencies",
+      "name": "miro-dependencies",
+      "title": "Blocking relationships in Tables and Timelines",
+      "description": "Trace predecessors and successors in both views without assuming automatic rescheduling.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Dependencies",
+        "Blocked by",
+        "Blocking",
+        "Timeline link"
+      ],
+      "sources": [
+        {
+          "title": "Tables",
+          "url": "https://help.miro.com/hc/en-us/articles/22760922335506-Tables"
+        },
+        {
+          "title": "Timeline",
+          "url": "https://help.miro.com/hc/en-us/articles/20185235301650-Timeline"
+        }
+      ],
+      "path": "skills/productivity/miro/en/dependencies/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/dependencies/SKILL.md",
+      "webPath": "skills/productivity/miro/en/dependencies/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/dependencies/",
+      "assets": [
+        "skills/productivity/miro/en/dependencies/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "planning"
+    },
+    {
+      "id": "miro/en/diagram-focus",
+      "slug": "diagram-focus",
+      "name": "miro-diagram-focus",
+      "title": "Diagramming panel, Diagram format and Focus mode",
+      "description": "Choose between loose shapes on the canvas and a Diagram that opens in its own workspace.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Diagramming Mode",
+        "Canvas shapes",
+        "Wrap as diagram",
+        "Focus mode"
+      ],
+      "sources": [
+        {
+          "title": "Miro Diagrams",
+          "url": "https://help.miro.com/hc/en-us/articles/25275263961874-Miro-Diagrams"
+        },
+        {
+          "title": "Formats & Focus modes",
+          "url": "https://help.miro.com/hc/en-us/articles/26711034117138-Formats-Focus-modes"
+        },
+        {
+          "title": "Miro for mapping & diagramming",
+          "url": "https://help.miro.com/hc/en-us/articles/4403634496402-Miro-for-mapping-diagramming"
+        }
+      ],
+      "path": "skills/productivity/miro/en/diagram-focus/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/diagram-focus/SKILL.md",
+      "webPath": "skills/productivity/miro/en/diagram-focus/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/diagram-focus/",
+      "assets": [
+        "skills/productivity/miro/en/diagram-focus/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "diagramming"
+    },
+    {
+      "id": "miro/en/docs",
+      "slug": "docs",
+      "name": "miro-docs",
+      "title": "Miro Docs blocks, embedded widgets and suggestions",
+      "description": "Convert canvas objects to document content and review edits before applying them.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Suggest changes",
+        "Document blocks",
+        "Live diagram",
+        "Review changes"
+      ],
+      "sources": [
+        {
+          "title": "Docs in Miro",
+          "url": "https://help.miro.com/hc/en-us/articles/20164660410898-Docs-in-Miro"
+        },
+        {
+          "title": "Formats & Focus modes",
+          "url": "https://help.miro.com/hc/en-us/articles/26711034117138-Formats-Focus-modes"
+        }
+      ],
+      "path": "skills/productivity/miro/en/docs/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/docs/SKILL.md",
+      "webPath": "skills/productivity/miro/en/docs/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/docs/",
+      "assets": [
+        "skills/productivity/miro/en/docs/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "connected"
+    },
+    {
+      "id": "miro/en/embed-start-view",
+      "slug": "embed-start-view",
+      "name": "miro-embed-start-view",
+      "title": "Board start view, embed regions and autoplay",
+      "description": "Set a first-visit viewport and give separate embeds of the same board different starting regions.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Full board",
+        "Start area",
+        "Slide autoplay"
+      ],
+      "sources": [
+        {
+          "title": "Sharing boards and inviting collaborators",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730813-Sharing-boards-and-inviting-collaborators"
+        },
+        {
+          "title": "Embed a Miro board",
+          "url": "https://help.miro.com/hc/en-us/articles/360016335640-Embed-a-Miro-board"
+        },
+        {
+          "title": "Toolbars",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730553-Toolbars"
+        }
+      ],
+      "path": "skills/productivity/miro/en/embed-start-view/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/embed-start-view/SKILL.md",
+      "webPath": "skills/productivity/miro/en/embed-start-view/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/embed-start-view/",
+      "assets": [
+        "skills/productivity/miro/en/embed-start-view/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sharing"
+    },
+    {
+      "id": "miro/en/erd-cardinality",
+      "slug": "erd-cardinality",
+      "name": "miro-erd-cardinality",
+      "title": "ERD entities, attribute rows and cardinality",
+      "description": "Anchor relationships to a whole entity or directly to the attributes that participate in a join.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Entity",
+        "Attribute rows",
+        "One to many"
+      ],
+      "sources": [
+        {
+          "title": "Miro for mapping & diagramming",
+          "url": "https://help.miro.com/hc/en-us/articles/4403634496402-Miro-for-mapping-diagramming"
+        },
+        {
+          "title": "Connection lines",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730733-Connection-lines"
+        }
+      ],
+      "path": "skills/productivity/miro/en/erd-cardinality/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/erd-cardinality/SKILL.md",
+      "webPath": "skills/productivity/miro/en/erd-cardinality/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/erd-cardinality/",
+      "assets": [
+        "skills/productivity/miro/en/erd-cardinality/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "diagramming"
+    },
+    {
+      "id": "miro/en/figma-embed",
+      "slug": "figma-embed",
+      "name": "miro-figma-embed",
+      "title": "Figma embeds, frame extraction and bookmark view",
+      "description": "Display a source design or prototype and narrow the embed to selected frames or sections.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Figma",
+        "Source embed",
+        "Pick frames",
+        "Full screen"
+      ],
+      "sources": [
+        {
+          "title": "Figma",
+          "url": "https://help.miro.com/hc/en-us/articles/25141400291858-Figma"
+        },
+        {
+          "title": "Embed integrations on a Miro board",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730993-Embed-integrations-on-a-Miro-board"
+        },
+        {
+          "title": "Collaborate around Figma design prototypes",
+          "url": "https://help.miro.com/hc/en-us/articles/22625238461330-Collaborate-around-Figma-design-prototypes"
+        }
+      ],
+      "path": "skills/productivity/miro/en/figma-embed/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/figma-embed/SKILL.md",
+      "webPath": "skills/productivity/miro/en/figma-embed/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/figma-embed/",
+      "assets": [
+        "skills/productivity/miro/en/figma-embed/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "connected"
+    },
+    {
+      "id": "miro/en/find-replace",
+      "slug": "find-replace",
+      "name": "miro-find-replace",
+      "title": "Command palette and filtered text replacement",
+      "description": "Find a command by name or narrow a board search to whole words in a specific object type.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Command palette",
+        "Find matches",
+        "Filter by type",
+        "Replace all"
+      ],
+      "sources": [
+        {
+          "title": "Searching text on the board",
+          "url": "https://help.miro.com/hc/en-us/articles/360018109534-Searching-text-on-the-board"
+        },
+        {
+          "title": "Toolbars",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730553-Toolbars"
+        },
+        {
+          "title": "Shortcuts and hotkeys",
+          "url": "https://help.miro.com/hc/en-us/articles/360017731033-Shortcuts-and-hotkeys"
+        }
+      ],
+      "path": "skills/productivity/miro/en/find-replace/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/find-replace/SKILL.md",
+      "webPath": "skills/productivity/miro/en/find-replace/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/find-replace/",
+      "assets": [
+        "skills/productivity/miro/en/find-replace/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "canvas"
+    },
+    {
+      "id": "miro/en/frame-geometry",
+      "slug": "frame-geometry",
+      "name": "miro-frame-geometry",
+      "title": "Frame containment, nesting and positional paste",
+      "description": "Move related objects as a unit and repeat a layout at the same offset across frames.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Frame selection",
+        "Nested frame",
+        "Same offset"
+      ],
+      "sources": [
+        {
+          "title": "Frames",
+          "url": "https://help.miro.com/hc/en-us/articles/360018261813-Frames"
+        },
+        {
+          "title": "Shortcuts and hotkeys",
+          "url": "https://help.miro.com/hc/en-us/articles/360017731033-Shortcuts-and-hotkeys"
+        },
+        {
+          "title": "Miro 遠距工作開視覺會議的免費強大白板，專案圖解實例教學",
+          "url": "https://www.playpcesor.com/2020/03/miro.html"
+        }
+      ],
+      "path": "skills/productivity/miro/en/frame-geometry/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/frame-geometry/SKILL.md",
+      "webPath": "skills/productivity/miro/en/frame-geometry/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/frame-geometry/",
+      "assets": [
+        "skills/productivity/miro/en/frame-geometry/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "present"
+    },
+    {
+      "id": "miro/en/frame-order",
+      "slug": "frame-order",
+      "name": "miro-frame-order",
+      "title": "Frame order, automatic sorting and staged reveal",
+      "description": "Control the sequence used for presenting and PDF pages without moving the frames on the canvas.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Organize frames",
+        "Frames panel",
+        "Reading order",
+        "Hidden frame"
+      ],
+      "sources": [
+        {
+          "title": "Frames",
+          "url": "https://help.miro.com/hc/en-us/articles/360018261813-Frames"
+        },
+        {
+          "title": "Toolbars",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730553-Toolbars"
+        }
+      ],
+      "path": "skills/productivity/miro/en/frame-order/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/frame-order/SKILL.md",
+      "webPath": "skills/productivity/miro/en/frame-order/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/frame-order/",
+      "assets": [
+        "skills/productivity/miro/en/frame-order/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "present"
+    },
+    {
+      "id": "miro/en/grid-cells",
+      "slug": "grid-cells",
+      "name": "miro-grid-cells",
+      "title": "Grid cell resizing, merging and widget placement",
+      "description": "Use a Grid to contain visual objects and control whether dropping one enlarges its cell.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Grid cells",
+        "Fit content",
+        "Merge cells"
+      ],
+      "sources": [
+        {
+          "title": "Grid",
+          "url": "https://help.miro.com/hc/en-us/articles/360011986519-Grid"
+        },
+        {
+          "title": "Tables",
+          "url": "https://help.miro.com/hc/en-us/articles/22760922335506-Tables"
+        }
+      ],
+      "path": "skills/productivity/miro/en/grid-cells/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/grid-cells/SKILL.md",
+      "webPath": "skills/productivity/miro/en/grid-cells/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/grid-cells/",
+      "assets": [
+        "skills/productivity/miro/en/grid-cells/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "planning"
+    },
+    {
+      "id": "miro/en/grid-guides",
+      "slug": "grid-guides",
+      "name": "miro-grid-guides",
+      "title": "Grid snapping, smart guides and pixel dimensions",
+      "description": "Use the grid for fixed increments and blue guides for spacing relative to nearby objects.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Smart guides",
+        "Dot grid",
+        "Snap to grid",
+        "Equal gaps"
+      ],
+      "sources": [
+        {
+          "title": "Miro for mapping & diagramming",
+          "url": "https://help.miro.com/hc/en-us/articles/4403634496402-Miro-for-mapping-diagramming"
+        },
+        {
+          "title": "Toolbars",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730553-Toolbars"
+        },
+        {
+          "title": "Shortcuts and hotkeys",
+          "url": "https://help.miro.com/hc/en-us/articles/360017731033-Shortcuts-and-hotkeys"
+        }
+      ],
+      "path": "skills/productivity/miro/en/grid-guides/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/grid-guides/SKILL.md",
+      "webPath": "skills/productivity/miro/en/grid-guides/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/grid-guides/",
+      "assets": [
+        "skills/productivity/miro/en/grid-guides/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "canvas"
+    },
+    {
+      "id": "miro/en/group-stack",
+      "slug": "group-stack",
+      "name": "miro-group-stack",
+      "title": "Group members and stacking order",
+      "description": "Move a set together, adjust one member and step through overlapping objects.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Group",
+        "Move one member",
+        "Bring to front"
+      ],
+      "sources": [
+        {
+          "title": "Structuring board content",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730973-Structuring-board-content"
+        },
+        {
+          "title": "Working with objects",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730953-Working-with-objects"
+        },
+        {
+          "title": "Shortcuts and hotkeys",
+          "url": "https://help.miro.com/hc/en-us/articles/360017731033-Shortcuts-and-hotkeys"
+        }
+      ],
+      "path": "skills/productivity/miro/en/group-stack/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/group-stack/SKILL.md",
+      "webPath": "skills/productivity/miro/en/group-stack/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/group-stack/",
+      "assets": [
+        "skills/productivity/miro/en/group-stack/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "canvas"
+    },
+    {
+      "id": "miro/en/image-export",
+      "slug": "image-export",
+      "name": "miro-image-export",
+      "title": "Image export areas, high-resolution JPG and SVG",
+      "description": "Control the crop separately from output resolution and avoid enlarging compressed bitmap sources.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "High resolution",
+        "Crop region",
+        "JPG pixels",
+        "SVG paths"
+      ],
+      "sources": [
+        {
+          "title": "How to export your board",
+          "url": "https://help.miro.com/hc/en-us/articles/360017572754-How-to-export-your-board"
+        },
+        {
+          "title": "Toolbars",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730553-Toolbars"
+        },
+        {
+          "title": "How to allow or restrict copying and exporting boards and content",
+          "url": "https://help.miro.com/hc/en-us/articles/360018350399-How-to-allow-or-restrict-copying-and-exporting-boards-and-content"
+        }
+      ],
+      "path": "skills/productivity/miro/en/image-export/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/image-export/SKILL.md",
+      "webPath": "skills/productivity/miro/en/image-export/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/image-export/",
+      "assets": [
+        "skills/productivity/miro/en/image-export/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sharing"
+    },
+    {
+      "id": "miro/en/jira-cards",
+      "slug": "jira-cards",
+      "name": "miro-jira-cards",
+      "title": "Jira Cards, JQL search and bulk conversion",
+      "description": "Import existing issues, create new ones from notes and update the Jira workflow in a browser.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "JQL",
+        "Find issues",
+        "Convert notes",
+        "Two-way sync"
+      ],
+      "sources": [
+        {
+          "title": "Jira Cards",
+          "url": "https://help.miro.com/hc/en-us/articles/360017572434-Jira-Cards"
+        },
+        {
+          "title": "Toolbars",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730553-Toolbars"
+        }
+      ],
+      "path": "skills/productivity/miro/en/jira-cards/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/jira-cards/SKILL.md",
+      "webPath": "skills/productivity/miro/en/jira-cards/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/jira-cards/",
+      "assets": [
+        "skills/productivity/miro/en/jira-cards/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "connected"
+    },
+    {
+      "id": "miro/en/jira-dependencies",
+      "slug": "jira-dependencies",
+      "name": "miro-jira-dependencies",
+      "title": "Draft and synced Jira dependencies",
+      "description": "Distinguish a proposed relationship on the board from an issue link saved in Jira.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Dependencies",
+        "Miro draft",
+        "Save to Jira",
+        "Filter links"
+      ],
+      "sources": [
+        {
+          "title": "Dependencies for Jira",
+          "url": "https://help.miro.com/hc/en-us/articles/10649083010834-Dependencies-for-Jira"
+        },
+        {
+          "title": "Jira Cards",
+          "url": "https://help.miro.com/hc/en-us/articles/360017572434-Jira-Cards"
+        }
+      ],
+      "path": "skills/productivity/miro/en/jira-dependencies/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/jira-dependencies/SKILL.md",
+      "webPath": "skills/productivity/miro/en/jira-dependencies/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/jira-dependencies/",
+      "assets": [
+        "skills/productivity/miro/en/jira-dependencies/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "connected"
+    },
+    {
+      "id": "miro/en/jira-fields",
+      "slug": "jira-fields",
+      "name": "miro-jira-fields",
+      "title": "Jira field mapping in Tables and Timelines",
+      "description": "Identify which fields write back to Jira and edit custom values from the record panel.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Drop Jira cards",
+        "Linked fields",
+        "Local fields"
+      ],
+      "sources": [
+        {
+          "title": "Jira cards in Tables and Timelines FAQ",
+          "url": "https://help.miro.com/hc/en-us/articles/33772179950482-Jira-cards-in-Tables-and-Timelines-FAQ"
+        },
+        {
+          "title": "Tables",
+          "url": "https://help.miro.com/hc/en-us/articles/22760922335506-Tables"
+        }
+      ],
+      "path": "skills/productivity/miro/en/jira-fields/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/jira-fields/SKILL.md",
+      "webPath": "skills/productivity/miro/en/jira-fields/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/jira-fields/",
+      "assets": [
+        "skills/productivity/miro/en/jira-fields/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "connected"
+    },
+    {
+      "id": "miro/en/kanban",
+      "slug": "kanban",
+      "name": "miro-kanban",
+      "title": "Kanban columns, swimlane groups and field updates",
+      "description": "Move cards between field values in Kanban or arrange a freestanding Columns widget.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Columns",
+        "Kanban columns",
+        "Change status",
+        "Swimlane groups"
+      ],
+      "sources": [
+        {
+          "title": "Kanban",
+          "url": "https://help.miro.com/hc/en-us/articles/29188841316114-Kanban"
+        },
+        {
+          "title": "Columns (formerly Kanban)",
+          "url": "https://help.miro.com/hc/en-us/articles/360022846473-Columns-formerly-Kanban"
+        },
+        {
+          "title": "Tables",
+          "url": "https://help.miro.com/hc/en-us/articles/22760922335506-Tables"
+        }
+      ],
+      "path": "skills/productivity/miro/en/kanban/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/kanban/SKILL.md",
+      "webPath": "skills/productivity/miro/en/kanban/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/kanban/",
+      "assets": [
+        "skills/productivity/miro/en/kanban/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "planning"
+    },
+    {
+      "id": "miro/en/layers",
+      "slug": "layers",
+      "name": "miro-layers",
+      "title": "Active layers, visibility and layer order",
+      "description": "Route new objects to an active layer and hide an entire overlay for everyone.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Active layer",
+        "Move selection",
+        "Hide overlay"
+      ],
+      "sources": [
+        {
+          "title": "Layers",
+          "url": "https://help.miro.com/hc/en-us/articles/20258488000786-Layers"
+        },
+        {
+          "title": "Toolbars",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730553-Toolbars"
+        }
+      ],
+      "path": "skills/productivity/miro/en/layers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/layers/SKILL.md",
+      "webPath": "skills/productivity/miro/en/layers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/layers/",
+      "assets": [
+        "skills/productivity/miro/en/layers/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "canvas"
+    },
+    {
+      "id": "miro/en/line-routing",
+      "slug": "line-routing",
+      "name": "miro-line-routing",
+      "title": "Elbow routing, curves, labels and line jumps",
+      "description": "Control bend points, clarify crossings and reuse a connector style across a selection.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Elbow routing",
+        "Orthogonal",
+        "Curved",
+        "Line jumps"
+      ],
+      "sources": [
+        {
+          "title": "Connection lines",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730733-Connection-lines"
+        },
+        {
+          "title": "Shortcuts and hotkeys",
+          "url": "https://help.miro.com/hc/en-us/articles/360017731033-Shortcuts-and-hotkeys"
+        }
+      ],
+      "path": "skills/productivity/miro/en/line-routing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/line-routing/SKILL.md",
+      "webPath": "skills/productivity/miro/en/line-routing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/line-routing/",
+      "assets": [
+        "skills/productivity/miro/en/line-routing/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "diagramming"
+    },
+    {
+      "id": "miro/en/linear",
+      "slug": "linear",
+      "name": "miro-linear",
+      "title": "Linear issue picker, edits and two-way sync",
+      "description": "Filter issues by project or owner and distinguish visual arrangement from a saved status change.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Linear",
+        "Issue picker",
+        "Edit details",
+        "Two-way sync"
+      ],
+      "sources": [
+        {
+          "title": "Get started with Linear",
+          "url": "https://help.miro.com/hc/en-us/articles/30629568232722-Get-started-with-Linear"
+        },
+        {
+          "title": "Linear overview",
+          "url": "https://help.miro.com/hc/en-us/articles/30596808532754-Linear-overview"
+        }
+      ],
+      "path": "skills/productivity/miro/en/linear/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/linear/SKILL.md",
+      "webPath": "skills/productivity/miro/en/linear/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/linear/",
+      "assets": [
+        "skills/productivity/miro/en/linear/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "connected"
+    },
+    {
+      "id": "miro/en/mermaid",
+      "slug": "mermaid",
+      "name": "miro-mermaid",
+      "title": "Mermaid editing, layout and free-form copies",
+      "description": "Keep code and native shapes linked until you need unrestricted manual placement.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Mermaid source",
+        "Linked shapes",
+        "Free-form copy"
+      ],
+      "sources": [
+        {
+          "title": "Create Mermaid diagrams",
+          "url": "https://help.miro.com/hc/en-us/articles/7004628130962-Create-Mermaid-diagrams"
+        },
+        {
+          "title": "Miro Diagrams",
+          "url": "https://help.miro.com/hc/en-us/articles/25275263961874-Miro-Diagrams"
+        }
+      ],
+      "path": "skills/productivity/miro/en/mermaid/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/mermaid/SKILL.md",
+      "webPath": "skills/productivity/miro/en/mermaid/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/mermaid/",
+      "assets": [
+        "skills/productivity/miro/en/mermaid/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "diagramming"
+    },
+    {
+      "id": "miro/en/mind-map",
+      "slug": "mind-map",
+      "name": "miro-mind-map",
+      "title": "Mind map branches, reassignment and auto layout",
+      "description": "Build a hierarchy from the keyboard and move a branch with or without changing its parent.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Auto layout",
+        "Child and sibling",
+        "New parent",
+        "Collapse branch"
+      ],
+      "sources": [
+        {
+          "title": "Mind map",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730753-Mind-map"
+        },
+        {
+          "title": "How to Mind Map in Miro (Guide + Tips)",
+          "url": "https://www.facilitator.school/blog/miro-mind-map"
+        }
+      ],
+      "path": "skills/productivity/miro/en/mind-map/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/mind-map/SKILL.md",
+      "webPath": "skills/productivity/miro/en/mind-map/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/mind-map/",
+      "assets": [
+        "skills/productivity/miro/en/mind-map/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "ideation"
+    },
+    {
+      "id": "miro/en/navigation",
+      "slug": "navigation",
+      "name": "miro-navigation",
+      "title": "Pan, minimap and zoom to selection",
+      "description": "Switch between the whole canvas, a selected detail and actual size without losing your bearings.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Minimap",
+        "Fit board",
+        "Fit selection"
+      ],
+      "sources": [
+        {
+          "title": "Using Miro with a mouse, trackpad, or touchscreen",
+          "url": "https://help.miro.com/hc/en-us/articles/360017731053-Using-Miro-with-a-mouse-trackpad-or-touchscreen"
+        },
+        {
+          "title": "Shortcuts and hotkeys",
+          "url": "https://help.miro.com/hc/en-us/articles/360017731033-Shortcuts-and-hotkeys"
+        },
+        {
+          "title": "Toolbars",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730553-Toolbars"
+        },
+        {
+          "title": "Language settings",
+          "url": "https://help.miro.com/hc/en-us/articles/4957762934802-Language-settings"
+        }
+      ],
+      "path": "skills/productivity/miro/en/navigation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/navigation/SKILL.md",
+      "webPath": "skills/productivity/miro/en/navigation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/navigation/",
+      "assets": [
+        "skills/productivity/miro/en/navigation/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "canvas"
+    },
+    {
+      "id": "miro/en/object-links",
+      "slug": "object-links",
+      "name": "miro-object-links",
+      "title": "Object links and canvas navigation targets",
+      "description": "Give a shape a clickable destination or share a direct link to a specific frame.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Copy target",
+        "Follow link",
+        "Edit destination"
+      ],
+      "sources": [
+        {
+          "title": "Internal and external linking",
+          "url": "https://help.miro.com/hc/en-us/articles/360017572354-Internal-and-external-linking"
+        },
+        {
+          "title": "Shortcuts and hotkeys",
+          "url": "https://help.miro.com/hc/en-us/articles/360017731033-Shortcuts-and-hotkeys"
+        }
+      ],
+      "path": "skills/productivity/miro/en/object-links/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/object-links/SKILL.md",
+      "webPath": "skills/productivity/miro/en/object-links/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/object-links/",
+      "assets": [
+        "skills/productivity/miro/en/object-links/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "canvas"
+    },
+    {
+      "id": "miro/en/pdf-export",
+      "slug": "pdf-export",
+      "name": "miro-pdf-export",
+      "title": "PDF page order, raster size and vector quality",
+      "description": "Choose frame pages or a single sheet and keep embedded links clickable in a vector PDF.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "PDF",
+        "One frame per page",
+        "Small file (raster)",
+        "Best quality (vector)"
+      ],
+      "sources": [
+        {
+          "title": "How to export your board",
+          "url": "https://help.miro.com/hc/en-us/articles/360017572754-How-to-export-your-board"
+        },
+        {
+          "title": "Frames",
+          "url": "https://help.miro.com/hc/en-us/articles/360018261813-Frames"
+        },
+        {
+          "title": "Toolbars",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730553-Toolbars"
+        }
+      ],
+      "path": "skills/productivity/miro/en/pdf-export/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/pdf-export/SKILL.md",
+      "webPath": "skills/productivity/miro/en/pdf-export/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/pdf-export/",
+      "assets": [
+        "skills/productivity/miro/en/pdf-export/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sharing"
+    },
+    {
+      "id": "miro/en/presentation-mode",
+      "slug": "presentation-mode",
+      "name": "miro-presentation-mode",
+      "title": "Interactive presentation, participant tools and handoff",
+      "description": "Move between guided slides and free canvas work while keeping a single presentation running.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Interactive Presentation Mode",
+        "Guided frame",
+        "Free canvas",
+        "Return to slide"
+      ],
+      "sources": [
+        {
+          "title": "Presentation mode",
+          "url": "https://help.miro.com/hc/en-us/articles/34307373858450-Presentation-mode"
+        },
+        {
+          "title": "Interactive Presentation Mode",
+          "url": "https://help.miro.com/hc/en-us/articles/8512850754962-Interactive-Presentation-Mode"
+        }
+      ],
+      "path": "skills/productivity/miro/en/presentation-mode/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/presentation-mode/SKILL.md",
+      "webPath": "skills/productivity/miro/en/presentation-mode/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/presentation-mode/",
+      "assets": [
+        "skills/productivity/miro/en/presentation-mode/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "present"
+    },
+    {
+      "id": "miro/en/private-mode",
+      "slug": "private-mode",
+      "name": "miro-private-mode",
+      "title": "Private mode, anonymous authors and selective reveal",
+      "description": "Hide sticky text temporarily and decide separately whether authorship can ever be recovered.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Make names anonymous",
+        "Private text",
+        "Reveal mine",
+        "Reveal all"
+      ],
+      "sources": [
+        {
+          "title": "Private mode",
+          "url": "https://help.miro.com/hc/en-us/articles/9794413310482-Private-mode"
+        },
+        {
+          "title": "Toolbars",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730553-Toolbars"
+        }
+      ],
+      "path": "skills/productivity/miro/en/private-mode/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/private-mode/SKILL.md",
+      "webPath": "skills/productivity/miro/en/private-mode/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/private-mode/",
+      "assets": [
+        "skills/productivity/miro/en/private-mode/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "facilitation"
+    },
+    {
+      "id": "miro/en/protected-lock",
+      "slug": "protected-lock",
+      "name": "miro-protected-lock",
+      "title": "Lock, Protected Lock and bulk unlock",
+      "description": "Control who can release a fixed object and which locks survive a board-wide unlock.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Standard lock",
+        "Protected Lock",
+        "Unlock all"
+      ],
+      "sources": [
+        {
+          "title": "Locking content on the board",
+          "url": "https://help.miro.com/hc/en-us/articles/4408887253778-Locking-content-on-the-board"
+        },
+        {
+          "title": "Shortcuts and hotkeys",
+          "url": "https://help.miro.com/hc/en-us/articles/360017731033-Shortcuts-and-hotkeys"
+        }
+      ],
+      "path": "skills/productivity/miro/en/protected-lock/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/protected-lock/SKILL.md",
+      "webPath": "skills/productivity/miro/en/protected-lock/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/protected-lock/",
+      "assets": [
+        "skills/productivity/miro/en/protected-lock/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "canvas"
+    },
+    {
+      "id": "miro/en/saved-files",
+      "slug": "saved-files",
+      "name": "miro-saved-files",
+      "title": "Saved content library and PDF page extraction",
+      "description": "Reuse uploads on other boards in the same team or lay out selected document pages for review.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Saved content",
+        "Uploaded document",
+        "Extract pages",
+        "Saved files"
+      ],
+      "sources": [
+        {
+          "title": "Uploading files to boards",
+          "url": "https://help.miro.com/hc/en-us/articles/360017731013-Uploading-files-to-boards"
+        },
+        {
+          "title": "Toolbars",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730553-Toolbars"
+        }
+      ],
+      "path": "skills/productivity/miro/en/saved-files/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/saved-files/SKILL.md",
+      "webPath": "skills/productivity/miro/en/saved-files/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/saved-files/",
+      "assets": [
+        "skills/productivity/miro/en/saved-files/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "connected"
+    },
+    {
+      "id": "miro/en/selection-filter",
+      "slug": "selection-filter",
+      "name": "miro-selection-filter",
+      "title": "Marquee, lasso and multi-select filters",
+      "description": "Separate small objects from their background by changing the coverage threshold or filtering the selection.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Lasso",
+        "Touch to select",
+        "90% coverage",
+        "Type filter"
+      ],
+      "sources": [
+        {
+          "title": "Working with objects",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730953-Working-with-objects"
+        },
+        {
+          "title": "Precise selection",
+          "url": "https://help.miro.com/hc/en-us/articles/41413288031122-Precise-selection"
+        },
+        {
+          "title": "Shortcuts and hotkeys",
+          "url": "https://help.miro.com/hc/en-us/articles/360017731033-Shortcuts-and-hotkeys"
+        }
+      ],
+      "path": "skills/productivity/miro/en/selection-filter/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/selection-filter/SKILL.md",
+      "webPath": "skills/productivity/miro/en/selection-filter/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/selection-filter/",
+      "assets": [
+        "skills/productivity/miro/en/selection-filter/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "canvas"
+    },
+    {
+      "id": "miro/en/sharing",
+      "slug": "sharing",
+      "name": "miro-sharing",
+      "title": "Board roles, public links and copy permissions",
+      "description": "Audit overlapping access paths and separate editing rights from copying, export and version recovery.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Direct invite",
+        "Link access",
+        "Copy controls"
+      ],
+      "sources": [
+        {
+          "title": "Sharing boards and inviting collaborators",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730813-Sharing-boards-and-inviting-collaborators"
+        },
+        {
+          "title": "How to allow or restrict copying and exporting boards and content",
+          "url": "https://help.miro.com/hc/en-us/articles/360018350399-How-to-allow-or-restrict-copying-and-exporting-boards-and-content"
+        },
+        {
+          "title": "Board history: versions",
+          "url": "https://help.miro.com/hc/en-us/articles/360021668819-Board-history-versions"
+        }
+      ],
+      "path": "skills/productivity/miro/en/sharing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/sharing/SKILL.md",
+      "webPath": "skills/productivity/miro/en/sharing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/sharing/",
+      "assets": [
+        "skills/productivity/miro/en/sharing/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sharing"
+    },
+    {
+      "id": "miro/en/slides-import",
+      "slug": "slides-import",
+      "name": "miro-slides-import",
+      "title": "Slides decks, frame conversion and PowerPoint import",
+      "description": "Build a separate Slides deck from frames or files and present from a specific slide.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Convert frames",
+        "Arrange lanes",
+        "Current slide"
+      ],
+      "sources": [
+        {
+          "title": "Miro Slides",
+          "url": "https://help.miro.com/hc/en-us/articles/25542531289234-Miro-Slides"
+        },
+        {
+          "title": "Formats & Focus modes",
+          "url": "https://help.miro.com/hc/en-us/articles/26711034117138-Formats-Focus-modes"
+        }
+      ],
+      "path": "skills/productivity/miro/en/slides-import/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/slides-import/SKILL.md",
+      "webPath": "skills/productivity/miro/en/slides-import/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/slides-import/",
+      "assets": [
+        "skills/productivity/miro/en/slides-import/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "present"
+    },
+    {
+      "id": "miro/en/smart-connectors",
+      "slug": "smart-connectors",
+      "name": "miro-smart-connectors",
+      "title": "Smart connectors and fixed or floating endpoints",
+      "description": "Use blue dots to extend a flow and decide how the line responds when a shape moves.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Quick connect",
+        "Fixed side",
+        "Center anchor"
+      ],
+      "sources": [
+        {
+          "title": "Connection lines",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730733-Connection-lines"
+        },
+        {
+          "title": "Miro for mapping & diagramming",
+          "url": "https://help.miro.com/hc/en-us/articles/4403634496402-Miro-for-mapping-diagramming"
+        },
+        {
+          "title": "Miro 遠距工作開視覺會議的免費強大白板，專案圖解實例教學",
+          "url": "https://www.playpcesor.com/2020/03/miro.html"
+        }
+      ],
+      "path": "skills/productivity/miro/en/smart-connectors/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/smart-connectors/SKILL.md",
+      "webPath": "skills/productivity/miro/en/smart-connectors/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/smart-connectors/",
+      "assets": [
+        "skills/productivity/miro/en/smart-connectors/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "diagramming"
+    },
+    {
+      "id": "miro/en/stickies-capture",
+      "slug": "stickies-capture",
+      "name": "miro-stickies-capture",
+      "title": "Stickies capture, contour repair and text recognition",
+      "description": "Separate photographed notes in the browser and preserve handwriting that recognition cannot convert.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Source photo",
+        "Adjust outlines",
+        "Text or image"
+      ],
+      "sources": [
+        {
+          "title": "Stickies capture",
+          "url": "https://help.miro.com/hc/en-us/articles/360017572074-Stickies-capture"
+        },
+        {
+          "title": "Toolbars",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730553-Toolbars"
+        }
+      ],
+      "path": "skills/productivity/miro/en/stickies-capture/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/stickies-capture/SKILL.md",
+      "webPath": "skills/productivity/miro/en/stickies-capture/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/stickies-capture/",
+      "assets": [
+        "skills/productivity/miro/en/stickies-capture/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "ideation"
+    },
+    {
+      "id": "miro/en/sticky-clusters",
+      "slug": "sticky-clusters",
+      "name": "miro-sticky-clusters",
+      "title": "Cluster stickies by tag, color, author or keywords",
+      "description": "Predict cluster names, duplicated notes and where untagged ideas will land.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Keywords",
+        "Multiple tags",
+        "Tag clusters",
+        "Author groups"
+      ],
+      "sources": [
+        {
+          "title": "Clustering",
+          "url": "https://help.miro.com/hc/en-us/articles/4409706795410-Clustering"
+        },
+        {
+          "title": "Sticky notes",
+          "url": "https://help.miro.com/hc/en-us/articles/360017572054-Sticky-notes"
+        },
+        {
+          "title": "Shortcuts and hotkeys",
+          "url": "https://help.miro.com/hc/en-us/articles/360017731033-Shortcuts-and-hotkeys"
+        }
+      ],
+      "path": "skills/productivity/miro/en/sticky-clusters/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/sticky-clusters/SKILL.md",
+      "webPath": "skills/productivity/miro/en/sticky-clusters/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/sticky-clusters/",
+      "assets": [
+        "skills/productivity/miro/en/sticky-clusters/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "ideation"
+    },
+    {
+      "id": "miro/en/synced-copies",
+      "slug": "synced-copies",
+      "name": "miro-synced-copies",
+      "title": "Synced copies, source permissions and local comments",
+      "description": "Distinguish a live read-only widget from an editable synced Table view or an independent paste.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Copy and Sync",
+        "Edit original",
+        "Local comments"
+      ],
+      "sources": [
+        {
+          "title": "Synced copies",
+          "url": "https://help.miro.com/hc/en-us/articles/21211471744018-Synced-copies"
+        },
+        {
+          "title": "Tables",
+          "url": "https://help.miro.com/hc/en-us/articles/22760922335506-Tables"
+        }
+      ],
+      "path": "skills/productivity/miro/en/synced-copies/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/synced-copies/SKILL.md",
+      "webPath": "skills/productivity/miro/en/synced-copies/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/synced-copies/",
+      "assets": [
+        "skills/productivity/miro/en/synced-copies/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "connected"
+    },
+    {
+      "id": "miro/en/table-analysis",
+      "slug": "table-analysis",
+      "name": "miro-table-analysis",
+      "title": "Table filters, grouped totals and row formulas",
+      "description": "Distinguish a calculation down a visible column from a formula across fields in every row.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Filter rows",
+        "Column total",
+        "Row formula"
+      ],
+      "sources": [
+        {
+          "title": "Tables",
+          "url": "https://help.miro.com/hc/en-us/articles/22760922335506-Tables"
+        },
+        {
+          "title": "Visual numbers in Tables",
+          "url": "https://help.miro.com/hc/en-us/articles/31356870414610-Visual-numbers-in-Tables"
+        }
+      ],
+      "path": "skills/productivity/miro/en/table-analysis/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/table-analysis/SKILL.md",
+      "webPath": "skills/productivity/miro/en/table-analysis/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/table-analysis/",
+      "assets": [
+        "skills/productivity/miro/en/table-analysis/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "planning"
+    },
+    {
+      "id": "miro/en/table-records",
+      "slug": "table-records",
+      "name": "miro-table-records",
+      "title": "Table import, field mapping and synced views",
+      "description": "Convert Excel data or canvas objects to records and choose whether pasted Tables share future edits.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Excel import",
+        "Source cells",
+        "Typed fields",
+        "Synced views"
+      ],
+      "sources": [
+        {
+          "title": "Tables",
+          "url": "https://help.miro.com/hc/en-us/articles/22760922335506-Tables"
+        },
+        {
+          "title": "Shortcuts and hotkeys",
+          "url": "https://help.miro.com/hc/en-us/articles/360017731033-Shortcuts-and-hotkeys"
+        }
+      ],
+      "path": "skills/productivity/miro/en/table-records/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/table-records/SKILL.md",
+      "webPath": "skills/productivity/miro/en/table-records/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/table-records/",
+      "assets": [
+        "skills/productivity/miro/en/table-records/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "planning"
+    },
+    {
+      "id": "miro/en/talktrack",
+      "slug": "talktrack",
+      "name": "miro-talktrack",
+      "title": "Talktrack capture, waveform edits and playback",
+      "description": "Record a tab or screen, cut a segment and place the recording next to its source on the board.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Talktrack",
+        "Recording area",
+        "Waveform cut",
+        "Board playback"
+      ],
+      "sources": [
+        {
+          "title": "Talktrack",
+          "url": "https://help.miro.com/hc/en-us/articles/35405180333202-Talktrack"
+        },
+        {
+          "title": "Toolbars",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730553-Toolbars"
+        }
+      ],
+      "path": "skills/productivity/miro/en/talktrack/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/talktrack/SKILL.md",
+      "webPath": "skills/productivity/miro/en/talktrack/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/talktrack/",
+      "assets": [
+        "skills/productivity/miro/en/talktrack/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "facilitation"
+    },
+    {
+      "id": "miro/en/timeline",
+      "slug": "timeline",
+      "name": "miro-timeline",
+      "title": "Timeline roadmap scales, date bars and milestones",
+      "description": "Change the visible planning horizon separately from a record’s dates or a milestone’s position.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Roadmap",
+        "Visible range",
+        "Change duration",
+        "Milestone date"
+      ],
+      "sources": [
+        {
+          "title": "Timeline",
+          "url": "https://help.miro.com/hc/en-us/articles/20185235301650-Timeline"
+        },
+        {
+          "title": "Tables",
+          "url": "https://help.miro.com/hc/en-us/articles/22760922335506-Tables"
+        }
+      ],
+      "path": "skills/productivity/miro/en/timeline/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/timeline/SKILL.md",
+      "webPath": "skills/productivity/miro/en/timeline/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/timeline/",
+      "assets": [
+        "skills/productivity/miro/en/timeline/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "planning"
+    },
+    {
+      "id": "miro/en/timer",
+      "slug": "timer",
+      "name": "miro-timer",
+      "title": "Shared timer, extensions and music",
+      "description": "Pause without losing remaining time, extend a running countdown or reset it for another round.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Timer",
+        "Start countdown",
+        "Pause",
+        "Add minutes"
+      ],
+      "sources": [
+        {
+          "title": "Timer",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730933-Timer"
+        },
+        {
+          "title": "Toolbars",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730553-Toolbars"
+        }
+      ],
+      "path": "skills/productivity/miro/en/timer/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/timer/SKILL.md",
+      "webPath": "skills/productivity/miro/en/timer/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/timer/",
+      "assets": [
+        "skills/productivity/miro/en/timer/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "facilitation"
+    },
+    {
+      "id": "miro/en/uml-swimlanes",
+      "slug": "uml-swimlanes",
+      "name": "miro-uml-swimlanes",
+      "title": "UML shape packs, pools and swimlanes",
+      "description": "Divide a process by responsibility and connect steps across horizontal or vertical lanes.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Shape packs",
+        "Pool and lanes",
+        "Cross-lane flow"
+      ],
+      "sources": [
+        {
+          "title": "Miro for mapping & diagramming",
+          "url": "https://help.miro.com/hc/en-us/articles/4403634496402-Miro-for-mapping-diagramming"
+        },
+        {
+          "title": "Connection lines",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730733-Connection-lines"
+        }
+      ],
+      "path": "skills/productivity/miro/en/uml-swimlanes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/uml-swimlanes/SKILL.md",
+      "webPath": "skills/productivity/miro/en/uml-swimlanes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/uml-swimlanes/",
+      "assets": [
+        "skills/productivity/miro/en/uml-swimlanes/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "diagramming"
+    },
+    {
+      "id": "miro/en/voting",
+      "slug": "voting",
+      "name": "miro-voting",
+      "title": "Anonymous voting areas, limits and results",
+      "description": "Restrict eligible objects, distribute a vote budget and preserve visible totals after the session.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Anonymous voting",
+        "Voting area",
+        "Vote budget",
+        "Ranked results"
+      ],
+      "sources": [
+        {
+          "title": "Voting",
+          "url": "https://help.miro.com/hc/en-us/articles/360017572274-Voting"
+        },
+        {
+          "title": "Toolbars",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730553-Toolbars"
+        }
+      ],
+      "path": "skills/productivity/miro/en/voting/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/voting/SKILL.md",
+      "webPath": "skills/productivity/miro/en/voting/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/voting/",
+      "assets": [
+        "skills/productivity/miro/en/voting/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "facilitation"
+    },
+    {
+      "id": "miro/en/workshop-widgets",
+      "slug": "workshop-widgets",
+      "name": "miro-workshop-widgets",
+      "title": "Dot voting, polls and draggable estimates",
+      "description": "Distinguish visible marks from poll results and widgets that write directly into card fields.",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "en",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Attached dots",
+        "Poll totals",
+        "Card field update"
+      ],
+      "sources": [
+        {
+          "title": "Intelligent Widgets",
+          "url": "https://help.miro.com/hc/en-us/articles/20509314090386-Intelligent-Widgets"
+        },
+        {
+          "title": "Toolbars",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730553-Toolbars"
+        }
+      ],
+      "path": "skills/productivity/miro/en/workshop-widgets/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/en/workshop-widgets/SKILL.md",
+      "webPath": "skills/productivity/miro/en/workshop-widgets/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/en/workshop-widgets/",
+      "assets": [
+        "skills/productivity/miro/en/workshop-widgets/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "ideation"
+    },
+    {
+      "id": "miro/zh-CN/action-shortcuts",
+      "slug": "action-shortcuts",
+      "name": "miro-action-shortcuts",
+      "title": "操作按钮、功能快捷入口与画框范围",
+      "description": "把命令放到画布上，为可复用按钮指定输入和输出画框。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "按钮名称",
+        "触发功能",
+        "画框范围"
+      ],
+      "sources": [
+        {
+          "title": "Action shortcuts",
+          "url": "https://help.miro.com/hc/en-us/articles/25581052586770-Action-shortcuts"
+        },
+        {
+          "title": "Custom templates",
+          "url": "https://help.miro.com/hc/en-us/articles/360019018899-Custom-templates"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/action-shortcuts/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/action-shortcuts/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/action-shortcuts/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/action-shortcuts/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/action-shortcuts/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "facilitation"
+    },
+    {
+      "id": "miro/zh-CN/align-distribute",
+      "slug": "align-distribute",
+      "name": "miro-align-distribute",
+      "title": "对齐、均匀分布与自动布局",
+      "description": "让多个对象共用一条边线，调整行列间距，或沿同一方向连续复制。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "自动布局",
+        "位置分散",
+        "顶端对齐",
+        "均匀分布"
+      ],
+      "sources": [
+        {
+          "title": "Structuring board content",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730973-Structuring-board-content"
+        },
+        {
+          "title": "Working with objects",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730953-Working-with-objects"
+        },
+        {
+          "title": "Shortcuts and hotkeys",
+          "url": "https://help.miro.com/hc/en-us/articles/360017731033-Shortcuts-and-hotkeys"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/align-distribute/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/align-distribute/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/align-distribute/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/align-distribute/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/align-distribute/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "canvas"
+    },
+    {
+      "id": "miro/zh-CN/attention",
+      "slug": "attention",
+      "name": "miro-attention",
+      "title": "跟随视角、召回一人或全员",
+      "description": "明确谁的视野会改变，以及参与者如何恢复自由浏览。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "注意力管理",
+        "跟随他人",
+        "召回一人",
+        "召回全员"
+      ],
+      "sources": [
+        {
+          "title": "Attention management",
+          "url": "https://help.miro.com/hc/en-us/articles/360013358479-Attention-management"
+        },
+        {
+          "title": "Toolbars",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730553-Toolbars"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/attention/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/attention/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/attention/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/attention/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/attention/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "present"
+    },
+    {
+      "id": "miro/zh-CN/board-backup",
+      "slug": "board-backup",
+      "name": "miro-board-backup",
+      "title": "下载与恢复 RTB 白板备份",
+      "description": "将可编辑白板归档为本地文件，在目标团队中恢复成新白板。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "白板备份",
+        "白板内容",
+        "RTB 归档",
+        "恢复副本"
+      ],
+      "sources": [
+        {
+          "title": "How to save board backup",
+          "url": "https://help.miro.com/hc/en-us/articles/360017572774-How-to-save-board-backup"
+        },
+        {
+          "title": "Board history: versions",
+          "url": "https://help.miro.com/hc/en-us/articles/360021668819-Board-history-versions"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/board-backup/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/board-backup/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/board-backup/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/board-backup/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/board-backup/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sharing"
+    },
+    {
+      "id": "miro/zh-CN/board-history",
+      "slug": "board-history",
+      "name": "miro-board-history",
+      "title": "活动记录找回与历史版本恢复",
+      "description": "在原位恢复被删对象，或把早期快照恢复成独立的带日期白板。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "版本历史",
+        "活动记录",
+        "原位恢复",
+        "独立旧版"
+      ],
+      "sources": [
+        {
+          "title": "Board history: activity",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730913-Board-history-activity"
+        },
+        {
+          "title": "Board history: versions",
+          "url": "https://help.miro.com/hc/en-us/articles/360021668819-Board-history-versions"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/board-history/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/board-history/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/board-history/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/board-history/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/board-history/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sharing"
+    },
+    {
+      "id": "miro/zh-CN/breakout-frames",
+      "slug": "breakout-frames",
+      "name": "miro-breakout-frames",
+      "title": "分组画框关联、人员分配与导航限制",
+      "description": "复用同一画框布局，控制成员能否离开指定区域浏览。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "分组画框",
+        "复制画框",
+        "分配小组",
+        "限制导航"
+      ],
+      "sources": [
+        {
+          "title": "Breakout frames (BETA)",
+          "url": "https://help.miro.com/hc/en-us/articles/4408994822546-Breakout-frames-BETA"
+        },
+        {
+          "title": "Toolbars",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730553-Toolbars"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/breakout-frames/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/breakout-frames/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/breakout-frames/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/breakout-frames/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/breakout-frames/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "facilitation"
+    },
+    {
+      "id": "miro/zh-CN/bulk-stickies",
+      "slug": "bulk-stickies",
+      "name": "miro-bulk-stickies",
+      "title": "便签批量模式、连续输入与表格粘贴",
+      "description": "按行批量建便签，用 Tab 连续输入，或将电子表格按单元格拆成便签。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "批量模式",
+        "一行一张",
+        "连续创建",
+        "一格一张"
+      ],
+      "sources": [
+        {
+          "title": "Sticky notes",
+          "url": "https://help.miro.com/hc/en-us/articles/360017572054-Sticky-notes"
+        },
+        {
+          "title": "Shortcuts and hotkeys",
+          "url": "https://help.miro.com/hc/en-us/articles/360017731033-Shortcuts-and-hotkeys"
+        },
+        {
+          "title": "7 Sticky Note Tricks Every Miro User Needs To Know (With Gifs)",
+          "url": "https://www.facilitator.school/blog/miro-sticky-notes-tricks"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/bulk-stickies/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/bulk-stickies/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/bulk-stickies/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/bulk-stickies/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/bulk-stickies/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "ideation"
+    },
+    {
+      "id": "miro/zh-CN/cards",
+      "slug": "cards",
+      "name": "miro-cards",
+      "title": "卡片转换、字段与指派",
+      "description": "将选区批量转成任务卡片，区分卡面标题与展开后的详情。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "原始便签",
+        "转换成卡片",
+        "负责人字段"
+      ],
+      "sources": [
+        {
+          "title": "Cards",
+          "url": "https://help.miro.com/hc/en-us/articles/360020911193-Cards"
+        },
+        {
+          "title": "Shortcuts and hotkeys",
+          "url": "https://help.miro.com/hc/en-us/articles/360017731033-Shortcuts-and-hotkeys"
+        },
+        {
+          "title": "Intelligent Widgets",
+          "url": "https://help.miro.com/hc/en-us/articles/20509314090386-Intelligent-Widgets"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/cards/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/cards/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/cards/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/cards/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/cards/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "planning"
+    },
+    {
+      "id": "miro/zh-CN/comment-threads",
+      "slug": "comment-threads",
+      "name": "miro-comment-threads",
+      "title": "锚定评论、提及与已解决讨论",
+      "description": "让评论随对象移动，限定提及范围并找回已解决的讨论。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "@提及",
+        "锚定评论",
+        "提及范围",
+        "解决讨论"
+      ],
+      "sources": [
+        {
+          "title": "Comments",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730873-Comments"
+        },
+        {
+          "title": "@Mentioning people on the board",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730893--Mentioning-people-on-the-board"
+        },
+        {
+          "title": "Shortcuts and hotkeys",
+          "url": "https://help.miro.com/hc/en-us/articles/360017731033-Shortcuts-and-hotkeys"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/comment-threads/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/comment-threads/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/comment-threads/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/comment-threads/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/comment-threads/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sharing"
+    },
+    {
+      "id": "miro/zh-CN/connector-navigation",
+      "slug": "connector-navigation",
+      "name": "miro-connector-navigation",
+      "title": "键盘导航与连线列表",
+      "description": "用键盘穿行嵌套编组，查找入线、出线和自环，无需用鼠标精确点中细线。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "进入容器",
+        "入向连线",
+        "自环连线"
+      ],
+      "sources": [
+        {
+          "title": "Miro for mapping & diagramming",
+          "url": "https://help.miro.com/hc/en-us/articles/4403634496402-Miro-for-mapping-diagramming"
+        },
+        {
+          "title": "Keyboard navigation while working on boards",
+          "url": "https://help.miro.com/hc/en-us/articles/11997028019858-Keyboard-navigation-while-working-on-boards"
+        },
+        {
+          "title": "Single-character shortcuts",
+          "url": "https://help.miro.com/hc/en-us/articles/41413288222354-Single-character-shortcuts"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/connector-navigation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/connector-navigation/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/connector-navigation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/connector-navigation/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/connector-navigation/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "diagramming"
+    },
+    {
+      "id": "miro/zh-CN/csv-export",
+      "slug": "csv-export",
+      "name": "miro-csv-export",
+      "title": "便签、卡片与表格的 CSV 导出",
+      "description": "把选中的文字和标签导出为扁平列表，或单独导出表格保留行列结构。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "CSV",
+        "筛选便签",
+        "白板文本列表",
+        "表格行列"
+      ],
+      "sources": [
+        {
+          "title": "How to export your board",
+          "url": "https://help.miro.com/hc/en-us/articles/360017572754-How-to-export-your-board"
+        },
+        {
+          "title": "Working with objects",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730953-Working-with-objects"
+        },
+        {
+          "title": "Toolbars",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730553-Toolbars"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/csv-export/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/csv-export/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/csv-export/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/csv-export/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/csv-export/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sharing"
+    },
+    {
+      "id": "miro/zh-CN/custom-shapes",
+      "slug": "custom-shapes",
+      "name": "miro-custom-shapes",
+      "title": "自定义 SVG 图形库与组织共享",
+      "description": "控制导入尺寸、图形名称以及可复用符号的共享范围。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "矢量尺寸",
+        "个人图形库",
+        "共享图形库"
+      ],
+      "sources": [
+        {
+          "title": "Custom Shapes for Diagramming",
+          "url": "https://help.miro.com/hc/en-us/articles/20352896814866-Custom-Shapes-for-Diagramming"
+        },
+        {
+          "title": "Miro for mapping & diagramming",
+          "url": "https://help.miro.com/hc/en-us/articles/4403634496402-Miro-for-mapping-diagramming"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/custom-shapes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/custom-shapes/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/custom-shapes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/custom-shapes/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/custom-shapes/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "diagramming"
+    },
+    {
+      "id": "miro/zh-CN/custom-templates",
+      "slug": "custom-templates",
+      "name": "miro-custom-templates",
+      "title": "自定义模板、共享范围与内容重置",
+      "description": "把整板或选区保存为模板，清除样例值并保留外观。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "自定义模板",
+        "选区布局",
+        "清空内容",
+        "模板权限"
+      ],
+      "sources": [
+        {
+          "title": "Custom templates",
+          "url": "https://help.miro.com/hc/en-us/articles/360019018899-Custom-templates"
+        },
+        {
+          "title": "Templates",
+          "url": "https://help.miro.com/hc/en-us/articles/360017572134-Templates"
+        },
+        {
+          "title": "Working with objects",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730953-Working-with-objects"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/custom-templates/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/custom-templates/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/custom-templates/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/custom-templates/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/custom-templates/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "connected"
+    },
+    {
+      "id": "miro/zh-CN/dependencies",
+      "slug": "dependencies",
+      "name": "miro-dependencies",
+      "title": "表格与时间线中的阻塞依赖",
+      "description": "在两种视图中追踪前置和后续记录，并区分依赖关系与实际排期。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "任务依赖",
+        "受前项阻塞",
+        "阻塞后项",
+        "时间线依赖"
+      ],
+      "sources": [
+        {
+          "title": "Tables",
+          "url": "https://help.miro.com/hc/en-us/articles/22760922335506-Tables"
+        },
+        {
+          "title": "Timeline",
+          "url": "https://help.miro.com/hc/en-us/articles/20185235301650-Timeline"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/dependencies/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/dependencies/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/dependencies/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/dependencies/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/dependencies/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "planning"
+    },
+    {
+      "id": "miro/zh-CN/diagram-focus",
+      "slug": "diagram-focus",
+      "name": "miro-diagram-focus",
+      "title": "绘图面板、图表容器与专注模式",
+      "description": "区分直接放在画布上的形状和能单独进入专注模式的 Diagram 容器。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "绘图模式",
+        "画布形状",
+        "包成图表",
+        "专注模式"
+      ],
+      "sources": [
+        {
+          "title": "Miro Diagrams",
+          "url": "https://help.miro.com/hc/en-us/articles/25275263961874-Miro-Diagrams"
+        },
+        {
+          "title": "Formats & Focus modes",
+          "url": "https://help.miro.com/hc/en-us/articles/26711034117138-Formats-Focus-modes"
+        },
+        {
+          "title": "Miro for mapping & diagramming",
+          "url": "https://help.miro.com/hc/en-us/articles/4403634496402-Miro-for-mapping-diagramming"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/diagram-focus/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/diagram-focus/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/diagram-focus/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/diagram-focus/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/diagram-focus/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "diagramming"
+    },
+    {
+      "id": "miro/zh-CN/docs",
+      "slug": "docs",
+      "name": "miro-docs",
+      "title": "Miro 文档区块、嵌入组件与修订建议",
+      "description": "把画布对象整理进文档，通过建议模式逐项审阅改动。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "建议模式",
+        "文档区块",
+        "同步图表",
+        "审阅修订"
+      ],
+      "sources": [
+        {
+          "title": "Docs in Miro",
+          "url": "https://help.miro.com/hc/en-us/articles/20164660410898-Docs-in-Miro"
+        },
+        {
+          "title": "Formats & Focus modes",
+          "url": "https://help.miro.com/hc/en-us/articles/26711034117138-Formats-Focus-modes"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/docs/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/docs/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/docs/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/docs/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/docs/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "connected"
+    },
+    {
+      "id": "miro/zh-CN/embed-start-view",
+      "slug": "embed-start-view",
+      "name": "miro-embed-start-view",
+      "title": "白板初始视野、嵌入区域与自动播放",
+      "description": "设置首次访问的视野，为同一白板的不同嵌入实例分别指定起始区域。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "整块白板",
+        "起始区域",
+        "自动放映"
+      ],
+      "sources": [
+        {
+          "title": "Sharing boards and inviting collaborators",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730813-Sharing-boards-and-inviting-collaborators"
+        },
+        {
+          "title": "Embed a Miro board",
+          "url": "https://help.miro.com/hc/en-us/articles/360016335640-Embed-a-Miro-board"
+        },
+        {
+          "title": "Toolbars",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730553-Toolbars"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/embed-start-view/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/embed-start-view/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/embed-start-view/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/embed-start-view/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/embed-start-view/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sharing"
+    },
+    {
+      "id": "miro/zh-CN/erd-cardinality",
+      "slug": "erd-cardinality",
+      "name": "miro-erd-cardinality",
+      "title": "实体关系图、属性行与关系基数",
+      "description": "将关系线接到整个实体，或直接指向参与关联的属性行。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "实体",
+        "属性行",
+        "一对多"
+      ],
+      "sources": [
+        {
+          "title": "Miro for mapping & diagramming",
+          "url": "https://help.miro.com/hc/en-us/articles/4403634496402-Miro-for-mapping-diagramming"
+        },
+        {
+          "title": "Connection lines",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730733-Connection-lines"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/erd-cardinality/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/erd-cardinality/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/erd-cardinality/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/erd-cardinality/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/erd-cardinality/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "diagramming"
+    },
+    {
+      "id": "miro/zh-CN/figma-embed",
+      "slug": "figma-embed",
+      "name": "miro-figma-embed",
+      "title": "嵌入 Figma、提取画框与书签视图",
+      "description": "展示源设计或原型，按需只嵌入选定画框或分区。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Figma",
+        "嵌入源文件",
+        "选取画框",
+        "全屏查看"
+      ],
+      "sources": [
+        {
+          "title": "Figma",
+          "url": "https://help.miro.com/hc/en-us/articles/25141400291858-Figma"
+        },
+        {
+          "title": "Embed integrations on a Miro board",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730993-Embed-integrations-on-a-Miro-board"
+        },
+        {
+          "title": "Collaborate around Figma design prototypes",
+          "url": "https://help.miro.com/hc/en-us/articles/22625238461330-Collaborate-around-Figma-design-prototypes"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/figma-embed/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/figma-embed/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/figma-embed/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/figma-embed/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/figma-embed/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "connected"
+    },
+    {
+      "id": "miro/zh-CN/find-replace",
+      "slug": "find-replace",
+      "name": "miro-find-replace",
+      "title": "命令面板与筛选替换",
+      "description": "按名称查找命令，或把白板上的替换范围限定到特定对象和完整单词。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "命令面板",
+        "查找匹配项",
+        "按类型筛选",
+        "全部替换"
+      ],
+      "sources": [
+        {
+          "title": "Searching text on the board",
+          "url": "https://help.miro.com/hc/en-us/articles/360018109534-Searching-text-on-the-board"
+        },
+        {
+          "title": "Toolbars",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730553-Toolbars"
+        },
+        {
+          "title": "Shortcuts and hotkeys",
+          "url": "https://help.miro.com/hc/en-us/articles/360017731033-Shortcuts-and-hotkeys"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/find-replace/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/find-replace/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/find-replace/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/find-replace/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/find-replace/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "canvas"
+    },
+    {
+      "id": "miro/zh-CN/frame-geometry",
+      "slug": "frame-geometry",
+      "name": "miro-frame-geometry",
+      "title": "画框容纳、嵌套与原位粘贴",
+      "description": "用画框整体移动相关内容，跨画框复制时保持相同的坐标偏移。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "选区建框",
+        "嵌套画框",
+        "相同偏移"
+      ],
+      "sources": [
+        {
+          "title": "Frames",
+          "url": "https://help.miro.com/hc/en-us/articles/360018261813-Frames"
+        },
+        {
+          "title": "Shortcuts and hotkeys",
+          "url": "https://help.miro.com/hc/en-us/articles/360017731033-Shortcuts-and-hotkeys"
+        },
+        {
+          "title": "Miro 遠距工作開視覺會議的免費強大白板，專案圖解實例教學",
+          "url": "https://www.playpcesor.com/2020/03/miro.html"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/frame-geometry/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/frame-geometry/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/frame-geometry/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/frame-geometry/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/frame-geometry/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "present"
+    },
+    {
+      "id": "miro/zh-CN/frame-order",
+      "slug": "frame-order",
+      "name": "miro-frame-order",
+      "title": "画框顺序、自动排序与分步揭示",
+      "description": "无需搬动画布上的画框，就能调整演示和 PDF 页序，并分步展示内容。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "画框排序",
+        "画框面板",
+        "阅读顺序",
+        "隐藏画框"
+      ],
+      "sources": [
+        {
+          "title": "Frames",
+          "url": "https://help.miro.com/hc/en-us/articles/360018261813-Frames"
+        },
+        {
+          "title": "Toolbars",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730553-Toolbars"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/frame-order/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/frame-order/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/frame-order/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/frame-order/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/frame-order/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "present"
+    },
+    {
+      "id": "miro/zh-CN/grid-cells",
+      "slug": "grid-cells",
+      "name": "miro-grid-cells",
+      "title": "网格组件的单元格缩放、合并与对象放置",
+      "description": "用 Grid 网格容纳可视对象，控制拖入内容时是否撑大单元格。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "网格单元格",
+        "适应内容",
+        "合并单元格"
+      ],
+      "sources": [
+        {
+          "title": "Grid",
+          "url": "https://help.miro.com/hc/en-us/articles/360011986519-Grid"
+        },
+        {
+          "title": "Tables",
+          "url": "https://help.miro.com/hc/en-us/articles/22760922335506-Tables"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/grid-cells/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/grid-cells/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/grid-cells/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/grid-cells/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/grid-cells/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "planning"
+    },
+    {
+      "id": "miro/zh-CN/grid-guides",
+      "slug": "grid-guides",
+      "name": "miro-grid-guides",
+      "title": "网格吸附、智能参考线与像素尺寸",
+      "description": "用网格固定移动间距，用蓝色参考线匹配相邻对象的位置和尺寸。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "智能参考线",
+        "点阵网格",
+        "吸附到格点",
+        "等距参考线"
+      ],
+      "sources": [
+        {
+          "title": "Miro for mapping & diagramming",
+          "url": "https://help.miro.com/hc/en-us/articles/4403634496402-Miro-for-mapping-diagramming"
+        },
+        {
+          "title": "Toolbars",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730553-Toolbars"
+        },
+        {
+          "title": "Shortcuts and hotkeys",
+          "url": "https://help.miro.com/hc/en-us/articles/360017731033-Shortcuts-and-hotkeys"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/grid-guides/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/grid-guides/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/grid-guides/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/grid-guides/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/grid-guides/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "canvas"
+    },
+    {
+      "id": "miro/zh-CN/group-stack",
+      "slug": "group-stack",
+      "name": "miro-group-stack",
+      "title": "编组、组内编辑与叠放次序",
+      "description": "整组移动后单独调整成员，按层级改变遮挡关系。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "整体编组",
+        "移动单个成员",
+        "置于顶层"
+      ],
+      "sources": [
+        {
+          "title": "Structuring board content",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730973-Structuring-board-content"
+        },
+        {
+          "title": "Working with objects",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730953-Working-with-objects"
+        },
+        {
+          "title": "Shortcuts and hotkeys",
+          "url": "https://help.miro.com/hc/en-us/articles/360017731033-Shortcuts-and-hotkeys"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/group-stack/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/group-stack/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/group-stack/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/group-stack/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/group-stack/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "canvas"
+    },
+    {
+      "id": "miro/zh-CN/image-export",
+      "slug": "image-export",
+      "name": "miro-image-export",
+      "title": "图片裁区、高分辨率 JPG 与 SVG 导出",
+      "description": "分别控制裁切范围和输出分辨率，避免把压缩位图当作可无限放大的矢量图。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "高分辨率",
+        "选择裁区",
+        "位图像素",
+        "矢量路径"
+      ],
+      "sources": [
+        {
+          "title": "How to export your board",
+          "url": "https://help.miro.com/hc/en-us/articles/360017572754-How-to-export-your-board"
+        },
+        {
+          "title": "Toolbars",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730553-Toolbars"
+        },
+        {
+          "title": "How to allow or restrict copying and exporting boards and content",
+          "url": "https://help.miro.com/hc/en-us/articles/360018350399-How-to-allow-or-restrict-copying-and-exporting-boards-and-content"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/image-export/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/image-export/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/image-export/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/image-export/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/image-export/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sharing"
+    },
+    {
+      "id": "miro/zh-CN/jira-cards",
+      "slug": "jira-cards",
+      "name": "miro-jira-cards",
+      "title": "Jira 卡片、JQL 搜索与批量转换",
+      "description": "导入已有事项，将便签批量转成新事项，在浏览器中更新 Jira 工作流。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "JQL",
+        "搜索事项",
+        "转换便签",
+        "双向同步"
+      ],
+      "sources": [
+        {
+          "title": "Jira Cards",
+          "url": "https://help.miro.com/hc/en-us/articles/360017572434-Jira-Cards"
+        },
+        {
+          "title": "Toolbars",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730553-Toolbars"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/jira-cards/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/jira-cards/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/jira-cards/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/jira-cards/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/jira-cards/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "connected"
+    },
+    {
+      "id": "miro/zh-CN/jira-dependencies",
+      "slug": "jira-dependencies",
+      "name": "miro-jira-dependencies",
+      "title": "Jira 依赖草稿与同步关系",
+      "description": "区分只保存在白板上的依赖提案和已写入 Jira 的事项链接。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Jira 依赖",
+        "白板草稿",
+        "写入 Jira",
+        "筛选关系"
+      ],
+      "sources": [
+        {
+          "title": "Dependencies for Jira",
+          "url": "https://help.miro.com/hc/en-us/articles/10649083010834-Dependencies-for-Jira"
+        },
+        {
+          "title": "Jira Cards",
+          "url": "https://help.miro.com/hc/en-us/articles/360017572434-Jira-Cards"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/jira-dependencies/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/jira-dependencies/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/jira-dependencies/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/jira-dependencies/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/jira-dependencies/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "connected"
+    },
+    {
+      "id": "miro/zh-CN/jira-fields",
+      "slug": "jira-fields",
+      "name": "miro-jira-fields",
+      "title": "表格与时间线的 Jira 字段映射",
+      "description": "识别会回写 Jira 的字段，通过记录侧栏编辑自定义值。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "拖入卡片",
+        "同步字段",
+        "本地字段"
+      ],
+      "sources": [
+        {
+          "title": "Jira cards in Tables and Timelines FAQ",
+          "url": "https://help.miro.com/hc/en-us/articles/33772179950482-Jira-cards-in-Tables-and-Timelines-FAQ"
+        },
+        {
+          "title": "Tables",
+          "url": "https://help.miro.com/hc/en-us/articles/22760922335506-Tables"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/jira-fields/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/jira-fields/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/jira-fields/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/jira-fields/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/jira-fields/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "connected"
+    },
+    {
+      "id": "miro/zh-CN/kanban",
+      "slug": "kanban",
+      "name": "miro-kanban",
+      "title": "看板列、泳道分组与字段联动",
+      "description": "在看板视图中移动卡片并更新字段，或用独立的 Columns 组件手动排布。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "旧版看板",
+        "看板分列",
+        "跨列改状态",
+        "泳道分组"
+      ],
+      "sources": [
+        {
+          "title": "Kanban",
+          "url": "https://help.miro.com/hc/en-us/articles/29188841316114-Kanban"
+        },
+        {
+          "title": "Columns (formerly Kanban)",
+          "url": "https://help.miro.com/hc/en-us/articles/360022846473-Columns-formerly-Kanban"
+        },
+        {
+          "title": "Tables",
+          "url": "https://help.miro.com/hc/en-us/articles/22760922335506-Tables"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/kanban/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/kanban/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/kanban/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/kanban/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/kanban/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "planning"
+    },
+    {
+      "id": "miro/zh-CN/layers",
+      "slug": "layers",
+      "name": "miro-layers",
+      "title": "活动图层、显隐与图层顺序",
+      "description": "指定新对象落在哪一层，并为所有协作者隐藏整层内容。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "活动图层",
+        "移动选中对象",
+        "隐藏上层"
+      ],
+      "sources": [
+        {
+          "title": "Layers",
+          "url": "https://help.miro.com/hc/en-us/articles/20258488000786-Layers"
+        },
+        {
+          "title": "Toolbars",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730553-Toolbars"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/layers/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/layers/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/layers/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/layers/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/layers/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "canvas"
+    },
+    {
+      "id": "miro/zh-CN/line-routing",
+      "slug": "line-routing",
+      "name": "miro-line-routing",
+      "title": "折线布线、曲线、标签与跨线桥",
+      "description": "调整拐点，用跨线桥区分交叉线，再将线条样式批量应用到选区。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "折线布线",
+        "直角折线",
+        "曲线",
+        "跨线桥"
+      ],
+      "sources": [
+        {
+          "title": "Connection lines",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730733-Connection-lines"
+        },
+        {
+          "title": "Shortcuts and hotkeys",
+          "url": "https://help.miro.com/hc/en-us/articles/360017731033-Shortcuts-and-hotkeys"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/line-routing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/line-routing/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/line-routing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/line-routing/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/line-routing/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "diagramming"
+    },
+    {
+      "id": "miro/zh-CN/linear",
+      "slug": "linear",
+      "name": "miro-linear",
+      "title": "Linear 事项筛选、编辑与双向同步",
+      "description": "按项目或负责人筛选事项，区分移动卡片和真正修改事项状态。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Linear",
+        "事项选择器",
+        "编辑详情",
+        "双向同步"
+      ],
+      "sources": [
+        {
+          "title": "Get started with Linear",
+          "url": "https://help.miro.com/hc/en-us/articles/30629568232722-Get-started-with-Linear"
+        },
+        {
+          "title": "Linear overview",
+          "url": "https://help.miro.com/hc/en-us/articles/30596808532754-Linear-overview"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/linear/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/linear/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/linear/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/linear/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/linear/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "connected"
+    },
+    {
+      "id": "miro/zh-CN/mermaid",
+      "slug": "mermaid",
+      "name": "miro-mermaid",
+      "title": "Mermaid 双向编辑、布局与自由绘图副本",
+      "description": "在源码和原生形状之间双向编辑，需要自由摆放时再转换副本。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Mermaid 源码",
+        "联动形状",
+        "自由绘图副本"
+      ],
+      "sources": [
+        {
+          "title": "Create Mermaid diagrams",
+          "url": "https://help.miro.com/hc/en-us/articles/7004628130962-Create-Mermaid-diagrams"
+        },
+        {
+          "title": "Miro Diagrams",
+          "url": "https://help.miro.com/hc/en-us/articles/25275263961874-Miro-Diagrams"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/mermaid/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/mermaid/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/mermaid/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/mermaid/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/mermaid/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "diagramming"
+    },
+    {
+      "id": "miro/zh-CN/mind-map",
+      "slug": "mind-map",
+      "name": "miro-mind-map",
+      "title": "思维导图分支、改挂节点与自动布局",
+      "description": "用键盘扩展层级，移动分支时选择是否更换父节点。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "自动布局",
+        "子节点与同级节点",
+        "改挂父节点",
+        "折叠分支"
+      ],
+      "sources": [
+        {
+          "title": "Mind map",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730753-Mind-map"
+        },
+        {
+          "title": "How to Mind Map in Miro (Guide + Tips)",
+          "url": "https://www.facilitator.school/blog/miro-mind-map"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/mind-map/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/mind-map/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/mind-map/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/mind-map/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/mind-map/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "ideation"
+    },
+    {
+      "id": "miro/zh-CN/navigation",
+      "slug": "navigation",
+      "name": "miro-navigation",
+      "title": "平移、小地图与缩放到选区",
+      "description": "在无限画布上切换全局、选区和原始比例，用小地图定位当前视野。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "小地图",
+        "适应全板",
+        "适应选区"
+      ],
+      "sources": [
+        {
+          "title": "Using Miro with a mouse, trackpad, or touchscreen",
+          "url": "https://help.miro.com/hc/en-us/articles/360017731053-Using-Miro-with-a-mouse-trackpad-or-touchscreen"
+        },
+        {
+          "title": "Shortcuts and hotkeys",
+          "url": "https://help.miro.com/hc/en-us/articles/360017731033-Shortcuts-and-hotkeys"
+        },
+        {
+          "title": "Toolbars",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730553-Toolbars"
+        },
+        {
+          "title": "Language settings",
+          "url": "https://help.miro.com/hc/en-us/articles/4957762934802-Language-settings"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/navigation/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/navigation/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/navigation/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/navigation/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/navigation/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "canvas"
+    },
+    {
+      "id": "miro/zh-CN/object-links",
+      "slug": "object-links",
+      "name": "miro-object-links",
+      "title": "对象链接与画布内跳转",
+      "description": "给形状设置可点击的目标，或直接分享指向某一画框的链接。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "复制目标地址",
+        "沿链接跳转",
+        "修改目标"
+      ],
+      "sources": [
+        {
+          "title": "Internal and external linking",
+          "url": "https://help.miro.com/hc/en-us/articles/360017572354-Internal-and-external-linking"
+        },
+        {
+          "title": "Shortcuts and hotkeys",
+          "url": "https://help.miro.com/hc/en-us/articles/360017731033-Shortcuts-and-hotkeys"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/object-links/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/object-links/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/object-links/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/object-links/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/object-links/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "canvas"
+    },
+    {
+      "id": "miro/zh-CN/pdf-export",
+      "slug": "pdf-export",
+      "name": "miro-pdf-export",
+      "title": "PDF 页序、栅格压缩与矢量质量",
+      "description": "按画框分页或输出整张单页，并用矢量 PDF 保持链接可点击。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "PDF",
+        "一框一页",
+        "压缩位图",
+        "高质量矢量"
+      ],
+      "sources": [
+        {
+          "title": "How to export your board",
+          "url": "https://help.miro.com/hc/en-us/articles/360017572754-How-to-export-your-board"
+        },
+        {
+          "title": "Frames",
+          "url": "https://help.miro.com/hc/en-us/articles/360018261813-Frames"
+        },
+        {
+          "title": "Toolbars",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730553-Toolbars"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/pdf-export/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/pdf-export/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/pdf-export/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/pdf-export/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/pdf-export/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sharing"
+    },
+    {
+      "id": "miro/zh-CN/presentation-mode",
+      "slug": "presentation-mode",
+      "name": "miro-presentation-mode",
+      "title": "互动演示、参与者工具与主讲交接",
+      "description": "在同一场演示内切换同步放映与自由协作，并将控制权交给其他主讲人。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "互动演示",
+        "同步放映",
+        "自由协作",
+        "回到幻灯片"
+      ],
+      "sources": [
+        {
+          "title": "Presentation mode",
+          "url": "https://help.miro.com/hc/en-us/articles/34307373858450-Presentation-mode"
+        },
+        {
+          "title": "Interactive Presentation Mode",
+          "url": "https://help.miro.com/hc/en-us/articles/8512850754962-Interactive-Presentation-Mode"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/presentation-mode/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/presentation-mode/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/presentation-mode/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/presentation-mode/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/presentation-mode/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "present"
+    },
+    {
+      "id": "miro/zh-CN/private-mode",
+      "slug": "private-mode",
+      "name": "miro-private-mode",
+      "title": "私密模式、永久匿名与分批公开",
+      "description": "临时隐藏便签正文，另行决定作者身份是否永久匿名。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "永久匿名",
+        "隐藏正文",
+        "只公开自己的",
+        "全部公开"
+      ],
+      "sources": [
+        {
+          "title": "Private mode",
+          "url": "https://help.miro.com/hc/en-us/articles/9794413310482-Private-mode"
+        },
+        {
+          "title": "Toolbars",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730553-Toolbars"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/private-mode/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/private-mode/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/private-mode/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/private-mode/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/private-mode/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "facilitation"
+    },
+    {
+      "id": "miro/zh-CN/protected-lock",
+      "slug": "protected-lock",
+      "name": "miro-protected-lock",
+      "title": "普通锁、保护锁与批量解锁",
+      "description": "区分普通锁与保护锁的解锁权限，判断整板解锁后哪些对象仍受保护。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "普通锁",
+        "保护锁",
+        "批量解锁"
+      ],
+      "sources": [
+        {
+          "title": "Locking content on the board",
+          "url": "https://help.miro.com/hc/en-us/articles/4408887253778-Locking-content-on-the-board"
+        },
+        {
+          "title": "Shortcuts and hotkeys",
+          "url": "https://help.miro.com/hc/en-us/articles/360017731033-Shortcuts-and-hotkeys"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/protected-lock/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/protected-lock/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/protected-lock/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/protected-lock/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/protected-lock/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "canvas"
+    },
+    {
+      "id": "miro/zh-CN/saved-files",
+      "slug": "saved-files",
+      "name": "miro-saved-files",
+      "title": "文件收藏库与 PDF 页面提取",
+      "description": "在同一团队的其他白板复用上传文件，或拆出指定页面平铺审阅。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "保存的内容",
+        "上传文档",
+        "拆出页面",
+        "收藏文件"
+      ],
+      "sources": [
+        {
+          "title": "Uploading files to boards",
+          "url": "https://help.miro.com/hc/en-us/articles/360017731013-Uploading-files-to-boards"
+        },
+        {
+          "title": "Toolbars",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730553-Toolbars"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/saved-files/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/saved-files/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/saved-files/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/saved-files/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/saved-files/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "connected"
+    },
+    {
+      "id": "miro/zh-CN/selection-filter",
+      "slug": "selection-filter",
+      "name": "miro-selection-filter",
+      "title": "框选、套索与多选筛选",
+      "description": "调整框选覆盖范围或筛选类型，单独选出背景上的小对象。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "套索",
+        "相交即选",
+        "覆盖约九成",
+        "类型筛选"
+      ],
+      "sources": [
+        {
+          "title": "Working with objects",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730953-Working-with-objects"
+        },
+        {
+          "title": "Precise selection",
+          "url": "https://help.miro.com/hc/en-us/articles/41413288031122-Precise-selection"
+        },
+        {
+          "title": "Shortcuts and hotkeys",
+          "url": "https://help.miro.com/hc/en-us/articles/360017731033-Shortcuts-and-hotkeys"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/selection-filter/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/selection-filter/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/selection-filter/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/selection-filter/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/selection-filter/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "canvas"
+    },
+    {
+      "id": "miro/zh-CN/sharing",
+      "slug": "sharing",
+      "name": "miro-sharing",
+      "title": "白板角色、公开链接与复制权限",
+      "description": "排查多种共享途径叠加的权限，区分编辑、复制、导出及版本恢复权限。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "定向邀请",
+        "链接访问",
+        "复制权限"
+      ],
+      "sources": [
+        {
+          "title": "Sharing boards and inviting collaborators",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730813-Sharing-boards-and-inviting-collaborators"
+        },
+        {
+          "title": "How to allow or restrict copying and exporting boards and content",
+          "url": "https://help.miro.com/hc/en-us/articles/360018350399-How-to-allow-or-restrict-copying-and-exporting-boards-and-content"
+        },
+        {
+          "title": "Board history: versions",
+          "url": "https://help.miro.com/hc/en-us/articles/360021668819-Board-history-versions"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/sharing/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/sharing/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/sharing/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/sharing/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/sharing/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "sharing"
+    },
+    {
+      "id": "miro/zh-CN/slides-import",
+      "slug": "slides-import",
+      "name": "miro-slides-import",
+      "title": "幻灯片集、画框转换与 PowerPoint 导入",
+      "description": "将画框或文件整理成独立幻灯片集，从指定页开始放映。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "转换画框",
+        "多行排布",
+        "当前页放映"
+      ],
+      "sources": [
+        {
+          "title": "Miro Slides",
+          "url": "https://help.miro.com/hc/en-us/articles/25542531289234-Miro-Slides"
+        },
+        {
+          "title": "Formats & Focus modes",
+          "url": "https://help.miro.com/hc/en-us/articles/26711034117138-Formats-Focus-modes"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/slides-import/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/slides-import/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/slides-import/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/slides-import/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/slides-import/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "present"
+    },
+    {
+      "id": "miro/zh-CN/smart-connectors",
+      "slug": "smart-connectors",
+      "name": "miro-smart-connectors",
+      "title": "智能连线与固定、浮动连接点",
+      "description": "用蓝点扩展流程，通过连接点决定移动形状时连线的走向。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "快速连接",
+        "固定侧边",
+        "中心锚点"
+      ],
+      "sources": [
+        {
+          "title": "Connection lines",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730733-Connection-lines"
+        },
+        {
+          "title": "Miro for mapping & diagramming",
+          "url": "https://help.miro.com/hc/en-us/articles/4403634496402-Miro-for-mapping-diagramming"
+        },
+        {
+          "title": "Miro 遠距工作開視覺會議的免費強大白板，專案圖解實例教學",
+          "url": "https://www.playpcesor.com/2020/03/miro.html"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/smart-connectors/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/smart-connectors/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/smart-connectors/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/smart-connectors/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/smart-connectors/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "diagramming"
+    },
+    {
+      "id": "miro/zh-CN/stickies-capture",
+      "slug": "stickies-capture",
+      "name": "miro-stickies-capture",
+      "title": "纸质便签采集、轮廓修正与文字识别",
+      "description": "在浏览器中拆分照片里的纸质便签，保留无法转成文字的手写内容。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "原始照片",
+        "修正轮廓",
+        "文字或图像"
+      ],
+      "sources": [
+        {
+          "title": "Stickies capture",
+          "url": "https://help.miro.com/hc/en-us/articles/360017572074-Stickies-capture"
+        },
+        {
+          "title": "Toolbars",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730553-Toolbars"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/stickies-capture/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/stickies-capture/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/stickies-capture/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/stickies-capture/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/stickies-capture/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "ideation"
+    },
+    {
+      "id": "miro/zh-CN/sticky-clusters",
+      "slug": "sticky-clusters",
+      "name": "miro-sticky-clusters",
+      "title": "按标签、颜色、作者或关键词聚类便签",
+      "description": "了解分组名的来源、多标签便签的复制规则和无标签内容的去向。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "关键词聚类",
+        "多重标签",
+        "按标签分组",
+        "按作者分组"
+      ],
+      "sources": [
+        {
+          "title": "Clustering",
+          "url": "https://help.miro.com/hc/en-us/articles/4409706795410-Clustering"
+        },
+        {
+          "title": "Sticky notes",
+          "url": "https://help.miro.com/hc/en-us/articles/360017572054-Sticky-notes"
+        },
+        {
+          "title": "Shortcuts and hotkeys",
+          "url": "https://help.miro.com/hc/en-us/articles/360017731033-Shortcuts-and-hotkeys"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/sticky-clusters/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/sticky-clusters/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/sticky-clusters/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/sticky-clusters/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/sticky-clusters/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "ideation"
+    },
+    {
+      "id": "miro/zh-CN/synced-copies",
+      "slug": "synced-copies",
+      "name": "miro-synced-copies",
+      "title": "同步副本、源白板权限与本地评论",
+      "description": "辨别只读的同步组件、可编辑的同步表格视图和普通粘贴副本。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "创建同步副本",
+        "编辑原件",
+        "副本独立评论"
+      ],
+      "sources": [
+        {
+          "title": "Synced copies",
+          "url": "https://help.miro.com/hc/en-us/articles/21211471744018-Synced-copies"
+        },
+        {
+          "title": "Tables",
+          "url": "https://help.miro.com/hc/en-us/articles/22760922335506-Tables"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/synced-copies/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/synced-copies/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/synced-copies/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/synced-copies/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/synced-copies/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "connected"
+    },
+    {
+      "id": "miro/zh-CN/table-analysis",
+      "slug": "table-analysis",
+      "name": "miro-table-analysis",
+      "title": "表格筛选、分组统计与行内公式",
+      "description": "区分沿可见列向下汇总和逐行跨字段计算，设置数值条的显示范围。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "筛选记录",
+        "纵向汇总",
+        "横向运算"
+      ],
+      "sources": [
+        {
+          "title": "Tables",
+          "url": "https://help.miro.com/hc/en-us/articles/22760922335506-Tables"
+        },
+        {
+          "title": "Visual numbers in Tables",
+          "url": "https://help.miro.com/hc/en-us/articles/31356870414610-Visual-numbers-in-Tables"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/table-analysis/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/table-analysis/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/table-analysis/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/table-analysis/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/table-analysis/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "planning"
+    },
+    {
+      "id": "miro/zh-CN/table-records",
+      "slug": "table-records",
+      "name": "miro-table-records",
+      "title": "表格导入、字段映射与同步视图",
+      "description": "将 Excel 数据或画布对象转成记录，粘贴表格时决定后续编辑是否同步。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Excel 导入",
+        "来源单元格",
+        "字段类型",
+        "同步视图"
+      ],
+      "sources": [
+        {
+          "title": "Tables",
+          "url": "https://help.miro.com/hc/en-us/articles/22760922335506-Tables"
+        },
+        {
+          "title": "Shortcuts and hotkeys",
+          "url": "https://help.miro.com/hc/en-us/articles/360017731033-Shortcuts-and-hotkeys"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/table-records/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/table-records/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/table-records/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/table-records/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/table-records/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "planning"
+    },
+    {
+      "id": "miro/zh-CN/talktrack",
+      "slug": "talktrack",
+      "name": "miro-talktrack",
+      "title": "Talktrack 录制、波形剪辑与回放",
+      "description": "录制标签页或屏幕，剪去片段，再把回放放在白板对应内容旁。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "Talktrack",
+        "录制范围",
+        "波形剪辑",
+        "白板回放"
+      ],
+      "sources": [
+        {
+          "title": "Talktrack",
+          "url": "https://help.miro.com/hc/en-us/articles/35405180333202-Talktrack"
+        },
+        {
+          "title": "Toolbars",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730553-Toolbars"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/talktrack/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/talktrack/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/talktrack/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/talktrack/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/talktrack/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "facilitation"
+    },
+    {
+      "id": "miro/zh-CN/timeline",
+      "slug": "timeline",
+      "name": "miro-timeline",
+      "title": "时间线路线图、日期条与里程碑",
+      "description": "分别调整路线图显示范围、记录起止日期和里程碑位置。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "路线图",
+        "显示范围",
+        "更改工期",
+        "里程碑日期"
+      ],
+      "sources": [
+        {
+          "title": "Timeline",
+          "url": "https://help.miro.com/hc/en-us/articles/20185235301650-Timeline"
+        },
+        {
+          "title": "Tables",
+          "url": "https://help.miro.com/hc/en-us/articles/22760922335506-Tables"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/timeline/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/timeline/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/timeline/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/timeline/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/timeline/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "planning"
+    },
+    {
+      "id": "miro/zh-CN/timer",
+      "slug": "timer",
+      "name": "miro-timer",
+      "title": "共享计时、延时与背景音乐",
+      "description": "保留剩余时间暂停，倒计时中途加时，或重置后开始下一轮。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "计时器",
+        "开始倒计时",
+        "保留余时",
+        "追加分钟"
+      ],
+      "sources": [
+        {
+          "title": "Timer",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730933-Timer"
+        },
+        {
+          "title": "Toolbars",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730553-Toolbars"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/timer/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/timer/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/timer/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/timer/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/timer/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "facilitation"
+    },
+    {
+      "id": "miro/zh-CN/uml-swimlanes",
+      "slug": "uml-swimlanes",
+      "name": "miro-uml-swimlanes",
+      "title": "UML 图形库、泳池与泳道",
+      "description": "按职责划分流程，在横向或纵向泳道间连接步骤。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "图形库",
+        "泳池与泳道",
+        "跨泳道流转"
+      ],
+      "sources": [
+        {
+          "title": "Miro for mapping & diagramming",
+          "url": "https://help.miro.com/hc/en-us/articles/4403634496402-Miro-for-mapping-diagramming"
+        },
+        {
+          "title": "Connection lines",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730733-Connection-lines"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/uml-swimlanes/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/uml-swimlanes/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/uml-swimlanes/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/uml-swimlanes/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/uml-swimlanes/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "diagramming"
+    },
+    {
+      "id": "miro/zh-CN/voting",
+      "slug": "voting",
+      "name": "miro-voting",
+      "title": "匿名投票区域、票数上限与结果",
+      "description": "限定投票对象、分配每人票数，并在结束后保留可见统计。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "匿名投票",
+        "投票范围",
+        "可用票数",
+        "得票排名"
+      ],
+      "sources": [
+        {
+          "title": "Voting",
+          "url": "https://help.miro.com/hc/en-us/articles/360017572274-Voting"
+        },
+        {
+          "title": "Toolbars",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730553-Toolbars"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/voting/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/voting/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/voting/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/voting/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/voting/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "facilitation"
+    },
+    {
+      "id": "miro/zh-CN/workshop-widgets",
+      "slug": "workshop-widgets",
+      "name": "miro-workshop-widgets",
+      "title": "贴点投票、问卷与拖放估点",
+      "description": "区分画布上的可见标记、投票结果和会直接写入卡片字段的组件。",
+      "app": "miro",
+      "appName": "Miro",
+      "appVersion": "2026",
+      "category": "productivity",
+      "lang": "zh-CN",
+      "os": [
+        "macos",
+        "windows"
+      ],
+      "tags": [
+        "附着的票点",
+        "投票统计",
+        "更新卡片字段"
+      ],
+      "sources": [
+        {
+          "title": "Intelligent Widgets",
+          "url": "https://help.miro.com/hc/en-us/articles/20509314090386-Intelligent-Widgets"
+        },
+        {
+          "title": "Toolbars",
+          "url": "https://help.miro.com/hc/en-us/articles/360017730553-Toolbars"
+        }
+      ],
+      "path": "skills/productivity/miro/zh-CN/workshop-widgets/SKILL.md",
+      "rawUrl": "https://raw.githubusercontent.com/xfey/skydive-skills/main/skills/productivity/miro/zh-CN/workshop-widgets/SKILL.md",
+      "webPath": "skills/productivity/miro/zh-CN/workshop-widgets/",
+      "webUrl": "https://xfey.github.io/skydive-skills/skills/productivity/miro/zh-CN/workshop-widgets/",
+      "assets": [
+        "skills/productivity/miro/zh-CN/workshop-widgets/assets/diagram.svg"
+      ],
+      "imageCount": 1,
+      "section": "ideation"
     },
     {
       "id": "notion/en/block-actions",
