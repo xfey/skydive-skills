@@ -1,0 +1,164 @@
+{
+  "id": "github-web",
+  "name": "GitHub Web",
+  "shortName": "GitHub",
+  "category": "web",
+  "aliases": [
+    "GitHub",
+    "GitHub.com",
+    "GitHub Web UI",
+    "github.dev",
+    "GitHub 网页版",
+    "GitHub 网页端"
+  ],
+  "description": {
+    "en": "Search code, review pull requests, plan work, publish releases and manage repository access on GitHub.com.",
+    "zh-CN": "在 GitHub 网页端搜索代码、审查拉取请求、规划项目、发布版本并管理存储库访问权限。"
+  },
+  "website": "https://github.com/",
+  "os": [
+    "macos",
+    "windows",
+    "linux"
+  ],
+  "brandColor": "#24292F",
+  "sections": [
+    {
+      "id": "code",
+      "title": {
+        "en": "Code & Search",
+        "zh-CN": "代码搜索"
+      },
+      "skills": [
+        "file-finder",
+        "command-palette",
+        "web-editor",
+        "symbols",
+        "line-permalinks",
+        "blame-history",
+        "compare",
+        "code-search",
+        "search-regex"
+      ]
+    },
+    {
+      "id": "review",
+      "title": {
+        "en": "Pull Requests",
+        "zh-CN": "拉取请求"
+      },
+      "skills": [
+        "draft-pr",
+        "diff-controls",
+        "suggestions",
+        "review-states",
+        "review-threads",
+        "codeowners",
+        "merge-conflicts",
+        "merge-methods",
+        "auto-merge",
+        "merge-queue"
+      ]
+    },
+    {
+      "id": "issues",
+      "title": {
+        "en": "Issues",
+        "zh-CN": "议题讨论"
+      },
+      "skills": [
+        "issue-filters",
+        "closing-keywords",
+        "sub-issues",
+        "saved-replies",
+        "issue-forms",
+        "discussion-answers"
+      ]
+    },
+    {
+      "id": "projects",
+      "title": {
+        "en": "Projects",
+        "zh-CN": "项目管理"
+      },
+      "skills": [
+        "project-items",
+        "project-layouts",
+        "project-fields",
+        "iterations",
+        "roadmap",
+        "project-views",
+        "project-workflows",
+        "project-insights"
+      ]
+    },
+    {
+      "id": "actions",
+      "title": {
+        "en": "Actions",
+        "zh-CN": "自动化"
+      },
+      "skills": [
+        "workflow-runs",
+        "rerun-jobs",
+        "job-logs",
+        "artifacts-caches",
+        "environment-rules",
+        "deployment-review",
+        "actions-secrets"
+      ]
+    },
+    {
+      "id": "repositories",
+      "title": {
+        "en": "Repositories",
+        "zh-CN": "存储库"
+      },
+      "skills": [
+        "pages-source",
+        "pages-domain",
+        "release-drafts",
+        "release-notes",
+        "immutable-releases",
+        "fork-sync",
+        "template-repos",
+        "transfer-archive"
+      ]
+    },
+    {
+      "id": "security",
+      "title": {
+        "en": "Rules & Security",
+        "zh-CN": "规则安全"
+      },
+      "skills": [
+        "ruleset-targets",
+        "branch-requirements",
+        "rule-insights",
+        "dependabot",
+        "secret-alerts",
+        "push-protection",
+        "code-scanning",
+        "private-reports",
+        "security-advisories"
+      ]
+    },
+    {
+      "id": "access",
+      "title": {
+        "en": "Access",
+        "zh-CN": "帐户权限"
+      },
+      "skills": [
+        "inbox-filters",
+        "watch-events",
+        "repository-roles",
+        "fine-grained-tokens",
+        "deploy-keys",
+        "account-keys",
+        "vigilant-mode",
+        "webhook-deliveries"
+      ]
+    }
+  ]
+}

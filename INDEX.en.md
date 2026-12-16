@@ -3319,6 +3319,74 @@ Curated GUI software tutorial index for OpenAI Skydive and computer-use agents, 
 - **[Worker environment variables and secrets](./skills/web/cloudflare/en/worker-secrets/SKILL.md)** — Choose visible runtime configuration or a write-only secret and rotate it across versions.
 - **[BIND zone file import and export](./skills/web/cloudflare/en/zone-files/SKILL.md)** — Preserve absolute targets and Cloudflare proxy attributes across a bulk DNS edit.
 
+### [GitHub Web](./skills/web/github-web/en/INDEX.md)
+
+- **[Account SSH and GPG public keys](./skills/web/github-web/en/account-keys/SKILL.md)** — Separate authentication keys from signing keys and review account registrations.
+- **[Repository and environment secrets and variables](./skills/web/github-web/en/actions-secrets/SKILL.md)** — Keep sensitive values in secrets and restrict deployment credentials to one environment.
+- **[Download artifacts and manage caches](./skills/web/github-web/en/artifacts-caches/SKILL.md)** — Retrieve run outputs and isolate cache entries by branch and key.
+- **[Auto-merge while reviews or checks are pending](./skills/web/github-web/en/auto-merge/SKILL.md)** — Schedule a merge when branch requirements pass and recognize cancellation triggers.
+- **[Blame and file history](./skills/web/github-web/en/blame-history/SKILL.md)** — Find the last edit to a line and step past unrelated changes.
+- **[Required checks, signatures and linear history](./skills/web/github-web/en/branch-requirements/SKILL.md)** — Combine review gates with checks and understand which merge methods remain available.
+- **[Closing keywords and manual PR links](./skills/web/github-web/en/closing-keywords/SKILL.md)** — Link issues to merges on the default branch and remove either kind of link.
+- **[Code scanning paths and alert resolution](./skills/web/github-web/en/code-scanning/SKILL.md)** — Interpret a finding by branch and distinguish a verified fix from a dismissal.
+- **[Code search scopes and symbol queries](./skills/web/github-web/en/code-search/SKILL.md)** — Combine repository, path and language qualifiers to isolate definitions or content.
+- **[CODEOWNERS precedence and review requests](./skills/web/github-web/en/codeowners/SKILL.md)** — Route reviews by path and distinguish automatic requests from required approval.
+- **[Command Palette scope and commands](./skills/web/github-web/en/command-palette/SKILL.md)** — Switch repository context, find resources and run page commands from the keyboard.
+- **[Compare branches, commits and forks](./skills/web/github-web/en/compare/SKILL.md)** — Choose a merge-base diff or an endpoint comparison and identify the receiving branch.
+- **[Dependabot alerts and security update PRs](./skills/web/github-web/en/dependabot/SKILL.md)** — Find vulnerable dependencies, inspect the patched version and follow an update through merge.
+- **[Repository deploy keys and write access](./skills/web/github-web/en/deploy-keys/SKILL.md)** — Review single-repository SSH credentials independently of personal accounts.
+- **[Review pending environment deployments](./skills/web/github-web/en/deployment-review/SKILL.md)** — Approve specific environments in a run or reject a pending job.
+- **[Diff layout, file filters and review progress](./skills/web/github-web/en/diff-controls/SKILL.md)** — Reduce whitespace noise, inspect one commit and track unread files.
+- **[Q&A categories and accepted answers](./skills/web/github-web/en/discussion-answers/SKILL.md)** — Highlight a solution in an answerable discussion and change the selection later.
+- **[Draft pull requests and review readiness](./skills/web/github-web/en/draft-pr/SKILL.md)** — Control when reviewers are notified and when merging becomes possible.
+- **[Deployment reviewers, timers and branch rules](./skills/web/github-web/en/environment-rules/SKILL.md)** — Restrict which refs can deploy and set the approval and delay requirements.
+- **[Repository shortcuts and File Finder](./skills/web/github-web/en/file-finder/SKILL.md)** — Jump between tabs and find a path on the selected branch.
+- **[Fine-grained personal access tokens and classic scopes](./skills/web/github-web/en/fine-grained-tokens/SKILL.md)** — Constrain a token to one owner, selected repositories and specific permissions.
+- **[Sync a fork and propose changes upstream](./skills/web/github-web/en/fork-sync/SKILL.md)** — Distinguish incoming upstream commits from a pull request back to the parent.
+- **[Immutable releases and attestations](./skills/web/github-web/en/immutable-releases/SKILL.md)** — Identify locked assets, editable metadata and the scope of a release attestation.
+- **[Inbox filters, Done and Saved](./skills/web/github-web/en/inbox-filters/SKILL.md)** — Separate unread updates from future subscriptions and save custom notification queries.
+- **[Issue search and triage filters](./skills/web/github-web/en/issue-filters/SKILL.md)** — Find unplanned work, exclude labels and check which issues have linked pull requests.
+- **[Issue template chooser and form fields](./skills/web/github-web/en/issue-forms/SKILL.md)** — Offer editable Markdown templates or structured issue forms on New issue.
+- **[Iteration lengths, breaks and rolling filters](./skills/web/github-web/en/iterations/SKILL.md)** — Set recurring periods and keep a view focused on the current interval.
+- **[Job log search, timestamps and line links](./skills/web/github-web/en/job-logs/SKILL.md)** — Search expanded steps, share an exact log line and retrieve raw output.
+- **[Commit permalinks and line ranges](./skills/web/github-web/en/line-permalinks/SKILL.md)** — Pin a file revision and quote precise lines in an issue or review.
+- **[Resolve line conflicts in the web editor](./skills/web/github-web/en/merge-conflicts/SKILL.md)** — Edit competing text and understand which branch receives the resolution.
+- **[Merge commits, squash and rebase](./skills/web/github-web/en/merge-methods/SKILL.md)** — Predict the base branch history produced by each merge method.
+- **[Merge queue order and combined checks](./skills/web/github-web/en/merge-queue/SKILL.md)** — Follow a queued pull request through checks against the latest base and earlier entries.
+- **[Custom domains, apex DNS and HTTPS](./skills/web/github-web/en/pages-domain/SKILL.md)** — Verify ownership, map DNS records and enable certificate-backed redirects.
+- **[Pages publishing source and deployment history](./skills/web/github-web/en/pages-source/SKILL.md)** — Choose a branch folder or a custom Actions build and locate deployment failures.
+- **[Private vulnerability reports and triage](./skills/web/github-web/en/private-reports/SKILL.md)** — Send a confidential report and move it into a draft advisory without public disclosure.
+- **[Single select, date and number fields](./skills/web/github-web/en/project-fields/SKILL.md)** — Define choices, schedule dates and calculate totals from numeric values.
+- **[Insights charts and numeric aggregation](./skills/web/github-web/en/project-insights/SKILL.md)** — Compare current totals or track changes in issue state over time.
+- **[Project items and draft conversion](./skills/web/github-web/en/project-items/SKILL.md)** — Add repository items in bulk or convert project-only drafts into issues.
+- **[Table and board layout controls](./skills/web/github-web/en/project-layouts/SKILL.md)** — Display one project as editable rows or cards grouped by a field.
+- **[Group, slice, sort and filter project views](./skills/web/github-web/en/project-views/SKILL.md)** — Build saved subsets and see which gestures edit the underlying items.
+- **[Auto-add, status updates and auto-archive](./skills/web/github-web/en/project-workflows/SKILL.md)** — Set event filters and predict whether existing items will be affected.
+- **[Push protection in the web commit dialog](./skills/web/github-web/en/push-protection/SKILL.md)** — Remove a blocked value or route a verified false positive through the repository’s exception process.
+- **[Release drafts, binaries and Latest](./skills/web/github-web/en/release-drafts/SKILL.md)** — Bind a release to a tag and choose how it appears to downloaders.
+- **[Generate release notes between tags](./skills/web/github-web/en/release-notes/SKILL.md)** — Select the comparison range and group merged changes by label.
+- **[Collaborators, teams and repository roles](./skills/web/github-web/en/repository-roles/SKILL.md)** — Grant the appropriate repository role and trace access inherited from teams.
+- **[Re-run failed jobs and enable debug logs](./skills/web/github-web/en/rerun-jobs/SKILL.md)** — Choose retry scope, preserve the original revision and compare attempts.
+- **[Submit reviews and dismiss stale decisions](./skills/web/github-web/en/review-states/SKILL.md)** — Separate pending feedback, approval requirements and dismissal history.
+- **[Resolve and revisit review conversations](./skills/web/github-web/en/review-threads/SKILL.md)** — Distinguish an obsolete line anchor from a completed review thread.
+- **[Roadmap bars and date markers](./skills/web/github-web/en/roadmap/SKILL.md)** — Map dates or iterations onto a timeline and adjust the schedule from the chart.
+- **[Rule Insights and individual rule runs](./skills/web/github-web/en/rule-insights/SKILL.md)** — Trace an operation to the precise rule that failed or used an exception.
+- **[Branch and tag ruleset targets and bypass lists](./skills/web/github-web/en/ruleset-targets/SKILL.md)** — Match refs by pattern, select enforcement and limit exceptions to specific actors.
+- **[Saved replies and keyboard insertion](./skills/web/github-web/en/saved-replies/SKILL.md)** — Insert a reusable Markdown response and customize only the current comment.
+- **[Regular expressions and Boolean code search](./skills/web/github-web/en/search-regex/SKILL.md)** — Group alternatives, exclude paths and match exact symbol names with anchors.
+- **[Secret scanning alerts and credential revocation](./skills/web/github-web/en/secret-alerts/SKILL.md)** — Trace exposed credentials and record the difference between revocation and alert closure.
+- **[Draft and publish security advisories](./skills/web/github-web/en/security-advisories/SKILL.md)** — Record affected versions, coordinate credit and request a CVE before publication.
+- **[Sub-issues and Markdown tasklists](./skills/web/github-web/en/sub-issues/SKILL.md)** — Choose between lightweight checkboxes and nested issues with independent state.
+- **[Multi-line suggestions and batch commits](./skills/web/github-web/en/suggestions/SKILL.md)** — Replace an exact line range and apply compatible suggestions in one commit.
+- **[Symbols, definitions and references](./skills/web/github-web/en/symbols/SKILL.md)** — Trace a call to its definition and locate other uses in the repository.
+- **[Template repositories and independent history](./skills/web/github-web/en/template-repos/SKILL.md)** — Generate a fresh repository from a file structure and choose which branches to copy.
+- **[Transfer ownership or archive a repository](./skills/web/github-web/en/transfer-archive/SKILL.md)** — Predict which URLs redirect after transfer and which operations freeze on archive.
+- **[Vigilant mode and signature badges](./skills/web/github-web/en/vigilant-mode/SKILL.md)** — Interpret verification status when authors and committers differ.
+- **[Watch events and thread subscriptions](./skills/web/github-web/en/watch-events/SKILL.md)** — Follow releases without receiving every repository update and adjust individual threads.
+- **[Branch edits in github.dev](./skills/web/github-web/en/web-editor/SKILL.md)** — Stage selected browser edits and publish them together to a branch.
+- **[Webhook payloads and delivery retries](./skills/web/github-web/en/webhook-deliveries/SKILL.md)** — Inspect the request and response for a specific delivery and replay an event safely.
+- **[Filter runs and dispatch a workflow](./skills/web/github-web/en/workflow-runs/SKILL.md)** — Locate a run by event, branch and status or launch a new run with inputs.
+
 ## Games (`games`)
 
 ### [League of Legends](./skills/games/league-of-legends/en/INDEX.md)

@@ -3319,6 +3319,74 @@
 - **[Worker 环境变量与机密](./skills/web/cloudflare/zh-CN/worker-secrets/SKILL.md)** — 选择可见运行配置或只写机密，并跨版本轮换。
 - **[BIND 区域文件导入与导出](./skills/web/cloudflare/zh-CN/zone-files/SKILL.md)** — 批量编辑 DNS 时保留完整目标域名和 Cloudflare 代理属性。
 
+### [GitHub Web](./skills/web/github-web/zh-CN/INDEX.md)
+
+- **[帐户 SSH 与 GPG 公钥](./skills/web/github-web/zh-CN/account-keys/SKILL.md)** — 区分身份验证与签名密钥，核对帐户登记的公钥。
+- **[存储库与环境的机密和变量](./skills/web/github-web/zh-CN/actions-secrets/SKILL.md)** — 按敏感程度选择存储方式，将访问范围限定到使用特定环境的作业。
+- **[下载工作流构件与管理缓存](./skills/web/github-web/zh-CN/artifacts-caches/SKILL.md)** — 获取指定运行的输出，按分支和键定位缓存条目。
+- **[等待审查或检查时启用自动合并](./skills/web/github-web/zh-CN/auto-merge/SKILL.md)** — 设置满足分支要求后自动合并，识别自动取消的情形。
+- **[逐行追溯与文件历史](./skills/web/github-web/zh-CN/blame-history/SKILL.md)** — 定位一行代码的最后修改，越过无关更改继续回溯。
+- **[必需检查、签名与线性历史](./skills/web/github-web/zh-CN/branch-requirements/SKILL.md)** — 组合审查与状态检查要求，判断仍可用的合并方式。
+- **[关闭关键字与手动关联拉取请求](./skills/web/github-web/zh-CN/closing-keywords/SKILL.md)** — 将议题关联到默认分支的合并操作，并按关联来源解除链接。
+- **[代码扫描路径与警报解决方式](./skills/web/github-web/zh-CN/code-scanning/SKILL.md)** — 按分支解读扫描结果，区分修复验证与忽略警报。
+- **[代码搜索范围与符号查询](./skills/web/github-web/zh-CN/code-search/SKILL.md)** — 结合存储库、路径和语言限定符查找定义或文件内容。
+- **[代码所有者匹配与自动审查请求](./skills/web/github-web/zh-CN/codeowners/SKILL.md)** — 按路径分派审查，并区分自动请求和强制批准。
+- **[命令面板的范围与命令](./skills/web/github-web/zh-CN/command-palette/SKILL.md)** — 用键盘切换存储库范围、查找资源并执行页面命令。
+- **[比较分支、提交与分支存储库](./skills/web/github-web/zh-CN/compare/SKILL.md)** — 选择基于共同祖先或两个端点的差异，确认接收更改的分支。
+- **[Dependabot 警报与安全更新拉取请求](./skills/web/github-web/zh-CN/dependabot/SKILL.md)** — 查找有漏洞的依赖项，核对修补版本并跟踪更新合并。
+- **[存储库部署密钥与写入权限](./skills/web/github-web/zh-CN/deploy-keys/SKILL.md)** — 独立于个人帐户管理单个存储库的 SSH 部署凭据。
+- **[审查等待中的环境部署](./skills/web/github-web/zh-CN/deployment-review/SKILL.md)** — 按环境批准运行中的部署，或拒绝等待中的作业。
+- **[差异布局、文件筛选与审查进度](./skills/web/github-web/zh-CN/diff-controls/SKILL.md)** — 隐藏空白差异，检查单次提交并跟踪未读文件。
+- **[问答讨论与标记答案](./skills/web/github-web/zh-CN/discussion-answers/SKILL.md)** — 在允许回答的讨论中突出显示解决办法，必要时更换答案。
+- **[拉取请求草稿与审查时机](./skills/web/github-web/zh-CN/draft-pr/SKILL.md)** — 控制何时请求审查，以及何时允许合并。
+- **[部署审查者、等待计时器与分支规则](./skills/web/github-web/zh-CN/environment-rules/SKILL.md)** — 限制可部署的分支与标记，设置审批和延迟条件。
+- **[存储库快捷键与文件查找器](./skills/web/github-web/zh-CN/file-finder/SKILL.md)** — 切换存储库选项卡，在指定分支上按路径查找文件。
+- **[细粒度个人访问令牌与经典范围](./skills/web/github-web/zh-CN/fine-grained-tokens/SKILL.md)** — 将令牌限定到一个资源所有者、指定存储库和具体权限。
+- **[同步分支存储库并向上游提议更改](./skills/web/github-web/zh-CN/fork-sync/SKILL.md)** — 区分从上游接收提交与向上游发起拉取请求。
+- **[不可变发行版与证明](./skills/web/github-web/zh-CN/immutable-releases/SKILL.md)** — 区分锁定资产、可编辑元数据与发行版证明的覆盖范围。
+- **[收件箱筛选、完成与保存](./skills/web/github-web/zh-CN/inbox-filters/SKILL.md)** — 区分未读状态与后续订阅，保存自定义通知查询。
+- **[议题搜索与分类筛选](./skills/web/github-web/zh-CN/issue-filters/SKILL.md)** — 查找未排期议题，排除指定标签，并筛出已关联拉取请求的议题。
+- **[议题模板选择器与表单字段](./skills/web/github-web/zh-CN/issue-forms/SKILL.md)** — 在新建议题时提供可编辑的 Markdown 模板或结构化表单。
+- **[迭代时长、间隔与动态筛选](./skills/web/github-web/zh-CN/iterations/SKILL.md)** — 设置周期与间隔，让视图始终显示当前迭代。
+- **[作业日志搜索、时间戳与行链接](./skills/web/github-web/zh-CN/job-logs/SKILL.md)** — 搜索展开的步骤，分享准确日志行并获取原始输出。
+- **[提交永久链接与行范围](./skills/web/github-web/zh-CN/line-permalinks/SKILL.md)** — 固定文件版本，在议题或审查中引用准确的代码行。
+- **[用网页编辑器解决行冲突](./skills/web/github-web/zh-CN/merge-conflicts/SKILL.md)** — 处理同一行的冲突，判断解决结果写入哪个分支。
+- **[合并提交、压缩与变基](./skills/web/github-web/zh-CN/merge-methods/SKILL.md)** — 根据合并方式预判基础分支的提交历史。
+- **[合并队列顺序与组合检查](./skills/web/github-web/zh-CN/merge-queue/SKILL.md)** — 跟踪排队的拉取请求如何与最新基础分支及前序更改一起接受检查。
+- **[自定义域、顶点域 DNS 与 HTTPS](./skills/web/github-web/zh-CN/pages-domain/SKILL.md)** — 验证域所有权，配置 DNS 记录并启用 HTTPS 重定向。
+- **[Pages 发布源与部署记录](./skills/web/github-web/zh-CN/pages-source/SKILL.md)** — 选择分支目录或自定义 Actions 构建，定位部署失败的环节。
+- **[私人漏洞报告与分类处理](./skills/web/github-web/zh-CN/private-reports/SKILL.md)** — 私下提交漏洞报告，并转入尚未公开的安全公告草稿。
+- **[单选、日期与数字字段](./skills/web/github-web/zh-CN/project-fields/SKILL.md)** — 配置选项、安排日期，并用数字字段计算合计值。
+- **[项目见解图表与数值汇总](./skills/web/github-web/zh-CN/project-insights/SKILL.md)** — 对比当前合计值，或按时间追踪议题状态变化。
+- **[项目条目与草稿转换](./skills/web/github-web/zh-CN/project-items/SKILL.md)** — 批量添加存储库条目，或把项目内草稿转为议题。
+- **[表格与看板布局控制](./skills/web/github-web/zh-CN/project-layouts/SKILL.md)** — 以可编辑表格或按字段分列的卡片查看同一项目。
+- **[项目视图的分组、切片、排序与筛选](./skills/web/github-web/zh-CN/project-views/SKILL.md)** — 保存项目子集，区分视图调整与实际条目修改。
+- **[自动添加、状态更新与自动存档](./skills/web/github-web/zh-CN/project-workflows/SKILL.md)** — 配置事件筛选条件，判断既有条目是否会受影响。
+- **[网页提交时的推送保护](./skills/web/github-web/zh-CN/push-protection/SKILL.md)** — 移除被阻止的值，或按存储库规则为确认的误报申请例外。
+- **[发行版草稿、二进制文件与最新版](./skills/web/github-web/zh-CN/release-drafts/SKILL.md)** — 绑定发行版标记，控制下载者看到的发布状态。
+- **[在两个标记间自动生成发行说明](./skills/web/github-web/zh-CN/release-notes/SKILL.md)** — 选择比较范围，按标签归类已合并的更改。
+- **[协作者、团队与存储库角色](./skills/web/github-web/zh-CN/repository-roles/SKILL.md)** — 分配适当的存储库角色并追踪团队继承的权限。
+- **[重新运行失败作业与启用调试日志](./skills/web/github-web/zh-CN/rerun-jobs/SKILL.md)** — 选择重试范围，沿用原提交并对比多次尝试。
+- **[提交审查与忽略过时审查](./skills/web/github-web/zh-CN/review-states/SKILL.md)** — 区分待发布评论、批准要求和审查撤销记录。
+- **[解决与重开审查对话](./skills/web/github-web/zh-CN/review-threads/SKILL.md)** — 判断评论是原定位已过时，还是反馈已处理。
+- **[路线图条形与日期标记](./skills/web/github-web/zh-CN/roadmap/SKILL.md)** — 把日期或迭代映射到时间线，在图中调整排期。
+- **[规则见解与单次规则运行](./skills/web/github-web/zh-CN/rule-insights/SKILL.md)** — 追踪某次操作中失败或被绕过的具体规则。
+- **[分支与标记规则集的目标和绕过列表](./skills/web/github-web/zh-CN/ruleset-targets/SKILL.md)** — 按模式匹配引用，选择强制实施状态，限定可例外处理的主体。
+- **[已保存回复与键盘插入](./skills/web/github-web/zh-CN/saved-replies/SKILL.md)** — 插入可复用的 Markdown 回复，单独调整本次评论。
+- **[正则表达式与布尔代码搜索](./skills/web/github-web/zh-CN/search-regex/SKILL.md)** — 组合备选条件、排除路径，用锚点匹配完整符号名。
+- **[机密扫描警报与凭据吊销](./skills/web/github-web/zh-CN/secret-alerts/SKILL.md)** — 定位泄露凭据，区分吊销凭据与关闭警报。
+- **[起草并发布安全公告](./skills/web/github-web/zh-CN/security-advisories/SKILL.md)** — 记录受影响版本，协调署名，并在发布前申请 CVE。
+- **[子议题与 Markdown 任务列表](./skills/web/github-web/zh-CN/sub-issues/SKILL.md)** — 选择简单复选框或拥有独立状态的多层子议题。
+- **[多行修改建议与批量提交](./skills/web/github-web/zh-CN/suggestions/SKILL.md)** — 精确替换选定行，把兼容的修改建议合成一次提交。
+- **[符号窗格、定义与引用](./skills/web/github-web/zh-CN/symbols/SKILL.md)** — 从调用处跳到定义，并在存储库中追踪其他引用。
+- **[模板存储库与独立历史](./skills/web/github-web/zh-CN/template-repos/SKILL.md)** — 从文件结构生成独立存储库，并决定复制哪些分支。
+- **[转让所有权或存档存储库](./skills/web/github-web/zh-CN/transfer-archive/SKILL.md)** — 判断转让后的网址重定向范围，以及存档后哪些操作被冻结。
+- **[警戒模式与签名验证徽章](./skills/web/github-web/zh-CN/vigilant-mode/SKILL.md)** — 作者与提交者不同时，判断签名验证状态的含义。
+- **[关注事件与对话订阅](./skills/web/github-web/zh-CN/watch-events/SKILL.md)** — 单独关注发行版，按需调整具体对话的订阅。
+- **[在 github.dev 中跨文件编辑](./skills/web/github-web/zh-CN/web-editor/SKILL.md)** — 在浏览器中暂存所选更改，一次提交到指定分支。
+- **[Webhook 有效负载与重新传递](./skills/web/github-web/zh-CN/webhook-deliveries/SKILL.md)** — 核对一次传递的请求和响应，判断是否适合重新传递事件。
+- **[筛选运行记录与手动触发工作流](./skills/web/github-web/zh-CN/workflow-runs/SKILL.md)** — 按事件、分支和状态定位运行记录，或填写输入参数发起新运行。
+
 ## 游戏 (`games`)
 
 ### [League of Legends](./skills/games/league-of-legends/zh-CN/INDEX.md)
