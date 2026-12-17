@@ -382,17 +382,35 @@ def update_readme_directories(apps: list[dict[str, Any]], check_only: bool) -> l
             groups[app["category"]].append(f'<kbd><a href="{index}">{icon} {name}</a> {count}</kbd>')
 
         app_count = sum(len(cards) for cards in groups.values())
-        summary = (
-            f"{len(groups)} 个分类 · {app_count} 款应用 · {skill_count:,} 项 CUA skills"
-            if lang == "zh-CN"
-            else f"{len(groups)} categories · {app_count} apps · {skill_count:,}&nbsp;CUA&nbsp;skills"
-        )
-        sections = [summary]
-        for category, labels in CATEGORIES.items():
-            if category in groups:
-                sections.append(f"**{labels[lang]}**<br>\n{' '.join(groups[category])}")
+        if lang == "zh-CN":
+            categories_label = f"{len(groups)} 个分类"
+            apps_label = f"{app_count} 款应用 · {skill_count:,}&nbsp;项&nbsp;CUA&nbsp;skills"
+        else:
+            categories_label = f"{len(groups)} categories"
+            apps_label = f"{app_count} apps · {skill_count:,}&nbsp;CUA&nbsp;skills"
 
-        content = "\n\n".join([before + start, *sections, end + after])
+        table = [
+            "<table>",
+            "  <thead><tr>",
+            f'    <th align="left" width="22%" nowrap>{categories_label}</th>',
+            f'    <th align="left">{apps_label}</th>',
+            "  </tr></thead>",
+        ]
+        for category, labels in CATEGORIES.items():
+            if category not in groups:
+                continue
+            # A separate body per category keeps GitHub's alternating row colors off.
+            table.extend([
+                "  <tbody><tr>",
+                f'    <th scope="row" align="left">{escape(labels[lang])}</th>',
+                "    <td>",
+                *(f"      {card}" for card in groups[category]),
+                "    </td>",
+                "  </tr></tbody>",
+            ])
+        table.append("</table>")
+
+        content = "\n\n".join([before + start, "\n".join(table), end + after])
         if write_if_changed(path, content, check_only):
             changed.append(path)
     return changed
