@@ -23,6 +23,7 @@ SKILLS_DIR = ROOT / "skills"
 REPO_OWNER = "xfey"
 REPO_NAME = "skydive-skills"
 SITE_BASE_URL = f"https://{REPO_OWNER}.github.io/{REPO_NAME}"
+APP_PAGES_URL = "https://skydive-skills.com/apps"
 RAW_BASE_URL = f"https://raw.githubusercontent.com/{REPO_OWNER}/{REPO_NAME}/main"
 
 CATEGORIES: dict[str, dict[str, str]] = {
@@ -377,9 +378,9 @@ def update_readme_directories(apps: list[dict[str, Any]], check_only: bool) -> l
             skill_count += count
             name = escape(app["shortName"])
             icon = f'<img src="./{app["icon"]}" width="16" height="16" alt="" align="absmiddle">'
-            index = f'./skills/{app["category"]}/{app["id"]}/{lang}/INDEX.md'
+            app_url = f'{APP_PAGES_URL}/{app["id"]}/'
             # GitHub renders kbd inline-block, keeping each icon, name and count together.
-            groups[app["category"]].append(f'<kbd><a href="{index}">{icon} {name}</a> {count}</kbd>')
+            groups[app["category"]].append(f'<kbd><a href="{app_url}">{icon} {name}</a> {count}</kbd>')
 
         app_count = sum(len(cards) for cards in groups.values())
         if lang == "zh-CN":
