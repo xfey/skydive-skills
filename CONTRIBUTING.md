@@ -45,6 +45,8 @@ python3 scripts/build_index.py
 
 This validates all `app.json` and `SKILL.md` files (including relative image links and cross-language parity checks) and regenerates `INDEX.<lang>.md`, per-app `INDEX.md`, `llms.txt`, and `catalog.json`.
 
+The same command refreshes the app directory and counts in [README.md](./README.md) and [README.zh-CN.md](./README.zh-CN.md). Each directory counts only guides in its own language. Keep manual edits outside the `<!-- apps:start -->` and `<!-- apps:end -->` markers.
+
 Run `python3 scripts/build_index.py --check` to validate without writing files. It fails if any generated files are stale.
 
 ## Website preview

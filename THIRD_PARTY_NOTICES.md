@@ -8,6 +8,8 @@ Product names, menu commands, UI labels, keyboard shortcuts, and file formats re
 
 Application icons stored under `skills/<category>/<app>/icon.svg` are custom minimalist vector emblems created solely for navigation inside the repository and static site.
 
+The README banner and book icon adapt the Skydive symbol shown in the macOS Dock and ChatGPT sidebar in OpenAI’s [Meet Skydive](https://openai.com/index/meet-skydive/). They identify Skydive as a supported product. Skydive Skills is an independent community project.
+
 ---
 
 ## Official Documentation & Open-Source Localization Sources

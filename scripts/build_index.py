@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate skills and generate INDEX.md files, llms.txt, and catalog.json."""
+"""Validate skills and generate the README directories, indexes and catalogs."""
 
 from __future__ import annotations
 
@@ -8,6 +8,7 @@ import json
 import re
 import sys
 from collections import defaultdict
+from html import escape
 from pathlib import Path
 from typing import Any
 
@@ -355,6 +356,48 @@ def write_if_changed(path: Path, content: str, check_only: bool) -> bool:
     return True
 
 
+def update_readme_directories(apps: list[dict[str, Any]], check_only: bool) -> list[Path]:
+    """Keep the app tables in sync while leaving the hand-written sections intact."""
+    start, end = "<!-- apps:start -->", "<!-- apps:end -->"
+    changed = []
+    for lang, filename in (("en", "README.md"), ("zh-CN", "README.zh-CN.md")):
+        path = ROOT / filename
+        text = path.read_text(encoding="utf-8")
+        if text.count(start) != 1 or text.count(end) != 1 or text.index(start) > text.index(end):
+            raise ValueError(f"{filename}: expected one app directory between {start} and {end}")
+        before, _, rest = text.partition(start)
+        _, _, after = rest.partition(end)
+
+        rows: dict[str, list[str]] = defaultdict(list)
+        skill_count = 0
+        for app in apps:
+            count = app["skillCounts"].get(lang, 0)
+            if not count:
+                continue
+            skill_count += count
+            name = escape(app["shortName"]).replace("|", "&#124;")
+            icon = f'<img src="./{app["icon"]}" width="16" height="16" alt="" align="absmiddle">'
+            index = f'./skills/{app["category"]}/{app["id"]}/{lang}/INDEX.md'
+            # GitHub renders kbd inline-block, keeping each icon, name and count together.
+            rows[app["category"]].append(f'<kbd><a href="{index}">{icon} {name}</a> {count}</kbd>')
+
+        app_count = sum(len(row) for row in rows.values())
+        header = (
+            f"| {len(rows)} 个分类 · {app_count} 款应用 · {skill_count:,} 项 CUA skills |"
+            if lang == "zh-CN"
+            else f"| {len(rows)} categories · {app_count} apps · {skill_count:,}&nbsp;CUA&nbsp;skills |"
+        )
+        table = [header, "| --- |"]
+        for category, labels in CATEGORIES.items():
+            if category in rows:
+                table.append(f"| **{labels[lang]}**<br>{' '.join(rows[category])} |")
+
+        content = "\n\n".join([before + start, "\n".join(table), end + after])
+        if write_if_changed(path, content, check_only):
+            changed.append(path)
+    return changed
+
+
 def generate_per_app_indices(
     apps: list[dict[str, Any]], skills: list[dict[str, Any]], check_only: bool
 ) -> list[Path]:
@@ -587,6 +630,7 @@ def main() -> int:
         return 1
 
     changed = []
+    changed.extend(update_readme_directories(apps, check_only=args.check))
     changed.extend(generate_per_app_indices(apps, skills, check_only=args.check))
     changed.extend(generate_global_indices(apps, skills, check_only=args.check))
 
