@@ -10,7 +10,7 @@ from pathlib import Path
 from jinja2 import Environment, FileSystemLoader, StrictUndefined
 from markdown_it import MarkdownIt
 
-from build_index import RAW_BASE_URL, ROOT, SITE_BASE_URL, parse_frontmatter
+from build_index import PUBLIC_SITE_URL, RAW_BASE_URL, ROOT, SITE_BASE_URL, parse_frontmatter
 from export_agent_skills import export_app_zips
 
 SITE = ROOT / "site"
@@ -150,7 +150,7 @@ def main():
     for skill in catalog["skills"]:
         topics[skill["app"], skill["slug"]][skill["lang"]] = skill
 
-    # The gallery uses short labels so the filter bar fits on one line.
+    # Keep the Chinese labels compact on filters and app cards.
     categories = {c["id"]: c["labels"].copy() for c in catalog["categories"]}
     for key, label in {
         "design": "矢量与 UI", "video": "视频剪辑", "3d": "3D 建模",
@@ -164,6 +164,7 @@ def main():
 
     TEMPLATES.globals.update(
         catalog=catalog, apps=apps,
+        llms_url=f"{PUBLIC_SITE_URL}/llms.txt",
         categories=categories,
         languages={lang["id"]: lang["label"] for lang in catalog["languages"]},
         platforms={"macos": "macOS", "windows": "Windows", "linux": "Linux"},
@@ -171,6 +172,7 @@ def main():
     if DIST.exists():
         shutil.rmtree(DIST)
     shutil.copytree(SITE / "static", DIST / "static")
+    shutil.copytree(ROOT / "assets" / "logo", DIST / "static" / "logo")
     (DIST / ".nojekyll").touch()
     indices = [f"INDEX.{lang['id']}.md" for lang in catalog["languages"]]
     for filename in ["llms.txt", "catalog.json", *indices]:

@@ -237,5 +237,8 @@ async function copy(button) {
 
 if (find(".searchbox")) setupSearch(find(".searchbox input"));
 if (find("dialog")) setupZoom(find("dialog"));
+find("footer details").addEventListener("toggle", event => {
+  if (event.target.open) event.target.scrollIntoView({ block: "nearest" });
+});
 all("a.language").forEach(link => link.onclick = () => saveLanguage(link.hreflang));
 all("[data-copy]").forEach(button => button.onclick = () => copy(button));

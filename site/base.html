@@ -52,14 +52,15 @@
   {% endif %}
   <title>{% block title %}{% endblock %}Skydive Skills</title>
   <meta name="description" content="{% block description %}Desktop app tutorials for Skydive and computer-use agents. Find exact menu paths, shortcuts and illustrated steps.{% endblock %}">
-  <link rel="icon" href="{{ root }}static/mark.svg">
+  <link rel="icon" type="image/svg+xml" href="{{ root }}static/logo/book.svg">
+  <link rel="icon" type="image/svg+xml" href="{{ root }}static/logo/book-white.svg" media="(prefers-color-scheme: dark)">
   <link rel="stylesheet" href="{{ root }}static/site.css">
   <script defer src="{{ root }}static/site.js"></script>
 </head>
 <body>
 <header>
   <div class="nav">
-    <a href="{{ root }}" class="brand"><img src="{{ root }}static/mark.svg" width="26" height="26" alt="">Skydive Skills</a>
+    <a href="{{ root }}" class="brand"><img src="{{ root }}static/logo/book.svg" width="30" height="30" alt="">Skydive Skills</a>
     <nav>
       <a class="github" href="https://github.com/{{ catalog.repo }}" aria-label="GitHub">{{ icon('github') }}<span>GitHub</span></a>
       {% if skill is defined %}
@@ -76,10 +77,15 @@
 <footer>
   <div class="container footer-inner">
     <details>
-      <summary>{{ icon('terminal') }}{{ tr('Use with Skydive', '在 Skydive 中使用') }}{{ icon('down') }}</summary>
-      <p>{{ tr('Skydive → Custom Instructions', 'Skydive → 自定义指令') }}</p>
-      <blockquote id="instructions">{{ tr('For complex desktop tasks, check ' ~ catalog.siteBaseUrl ~ '/llms.txt for a relevant tutorial and follow its SKILL.md for menu paths, shortcuts and settings.', '执行复杂的桌面操作时，请查阅 ' ~ catalog.siteBaseUrl ~ '/llms.txt，找到对应教程，参考 SKILL.md 中的菜单路径、快捷键和参数设置。') }}</blockquote>
-      {{ copy_button('Copy instructions', '复制指令', 'instructions') }}
+      <summary>{{ icon('sliders') }}{{ tr('Custom instructions', '自定义指令') }}{{ icon('down') }}</summary>
+      <p>{{ tr('In ChatGPT’s Skydive settings, select Edit next to Custom instructions and paste the text below.', '在 ChatGPT 的 Skydive 设置中，点击「自定义指令」旁的「编辑」，粘贴以下内容。') }}</p>
+      <div class="instruction-box">
+        <blockquote id="instructions">{{ tr(
+          'For unfamiliar desktop tasks, use ' ~ llms_url ~ ' to find the SKILL.md for the current app and interface language. Follow its menu paths, shortcuts and settings.',
+          '遇到不熟悉的桌面操作时，请先查阅 ' ~ llms_url ~ '，按应用和界面语言找到对应的 SKILL.md，再参考其中的菜单路径、快捷键和参数设置。'
+        ) }}</blockquote>
+        {{ copy_button('Copy instructions', '复制指令', 'instructions') }}
+      </div>
     </details>
     <div class="files">
       <a href="{{ root }}llms.txt">llms.txt</a>

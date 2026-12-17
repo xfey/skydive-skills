@@ -53,7 +53,7 @@ header { border-bottom: 1px solid var(--line); background: white; }
 .nav { height: 55px; justify-content: space-between; }
 .brand { font-size: 18px; font-weight: 700; letter-spacing: -.04em; }
 nav, .actions, .crumbs { gap: 10px; }
-nav a, .language, .tools a, .button, summary, .files a, .filters button {
+nav a, .language, .tools a, .button, summary, .filters button {
   border: 1px solid var(--control);
   border-radius: 8px;
   background: white;
@@ -64,7 +64,7 @@ nav a, .language, .tools a, .button, summary, .files a, .filters button {
   gap: 6px;
   box-shadow: 0 1px 2px #0f172a06;
 }
-:is(nav a, .language, .tools a, .button, summary, .files a, .filters button, .app, .row):hover {
+:is(nav a, .language, .tools a, .button, summary, .filters button, .app, .row):hover {
   border-color: #60a5fa;
   background: #f8fbff;
   color: var(--blue);
@@ -102,7 +102,13 @@ input:not(:placeholder-shown) ~ kbd { display: none; }
 input:not(:placeholder-shown) { grid-column-end: -1; }
 kbd, code { font-family: ui-monospace, "SFMono-Regular", Consolas, monospace; }
 .searchbox kbd { border: 1px solid var(--line); background: #f1f5f9; border-radius: 5px; width: 22px; text-align: center; font-size: 13px; line-height: 20px; }
-.filters { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; margin: 38px 0 28px; }
+.filters { gap: 8px; }
+.home .filters {
+  display: grid;
+  grid-template-columns: repeat(6, auto);
+  max-width: 800px;
+  margin: 28px auto;
+}
 .filters button { padding: 5px 11px; }
 .filters button[aria-pressed=true] { background: var(--ink); border-color: var(--ink); color: white; }
 .apps, .skills { display: grid; }
@@ -134,7 +140,7 @@ kbd, code { font-family: ui-monospace, "SFMono-Regular", Consolas, monospace; }
 .crumbs a { color: var(--ink); }
 .app-hero { justify-content: space-between; gap: 20px; padding-bottom: 21px; margin-bottom: 26px; border-bottom: 1px solid var(--line); }
 .overview:has(.section-filters) .app-hero { margin-bottom: 18px; }
-.section-filters { justify-content: flex-start; margin: 0 0 24px; gap: 8px; }
+.section-filters { display: flex; flex-wrap: wrap; margin: 0 0 24px; }
 .section-filters button { display: inline-flex; align-items: center; gap: 6px; padding: 5px 11px; }
 .section-filters .count { color: var(--muted); font-size: 12px; font-weight: 500; font-variant-numeric: tabular-nums; }
 .section-filters button[aria-pressed=true] .count { color: #cbd5e1; }
@@ -219,21 +225,24 @@ dialog button { position: fixed; top: 12px; right: 12px; background: #26364a; }
 /* Shared controls */
 footer { border-top: 1px solid var(--line); background: white; }
 .footer-inner { padding-block: 16px; align-items: start; justify-content: space-between; font-size: 14px; color: var(--muted); }
-footer .files { display: flex; gap: 8px; flex: none; }
-.files a { font: 12px/20px ui-monospace, monospace; padding-inline: 10px; color: #475569; border-color: var(--line); }
-details { min-width: 0; max-width: 700px; }
+footer .files { display: flex; gap: 18px; flex: none; }
+.files a { font: 12px/20px ui-monospace, monospace; padding-block: 7px; }
+.files a:hover { text-decoration: underline; }
+footer details { min-width: 0; max-width: 700px; scroll-margin-bottom: 16px; }
 summary { color: var(--ink); list-style: none; font-weight: 550; width: fit-content; }
 summary::-webkit-details-marker { display: none; }
 details[open] .down { transform: rotate(180deg); }
-details p { margin: 18px 0 12px; }
-blockquote { padding: 14px 18px; background: var(--soft); border-radius: 9px; margin-bottom: 14px; overflow-wrap: anywhere; }
+details p { margin: 16px 0 10px; }
+.instruction-box { padding: 16px; background: var(--soft); border: 1px solid var(--line); border-radius: 10px; }
+#instructions { color: var(--ink); line-height: 1.65; overflow-wrap: anywhere; }
+.instruction-box .button { margin-top: 12px; }
 .toast:not(:empty) { position: fixed; bottom: 22px; left: 50%; transform: translateX(-50%); background: var(--ink); padding: 9px 16px; color: white; font-size: 14px; border-radius: 10px; }
 
 /* Narrow layouts */
 @media (max-height: 800px) {
   .hero { padding-top: 26px; }
   .hero p { margin-bottom: 18px; }
-  .filters { margin-block: 24px 20px; }
+  .home .filters { margin-block: 24px 20px; }
 }
 @media (max-width: 1150px) {
   .filters { gap: 6px; }
@@ -246,7 +255,7 @@ blockquote { padding: 14px 18px; background: var(--soft); border-radius: 9px; ma
   .apps { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
   .hero { padding-top: 32px; }
   .hero p { font-size: 14px; margin-bottom: 20px; }
-  .filters { margin-block: 24px 20px; }
+  .home .filters { grid-template-columns: repeat(4, auto); max-width: 660px; margin-block: 24px 20px; }
   .tools { margin: 20px 0; }
   .app-hero { flex-direction: column; align-items: start; padding-bottom: 20px; margin-bottom: 20px; }
   .overview:has(.section-filters) .app-hero { margin-bottom: 14px; }
@@ -268,17 +277,20 @@ blockquote { padding: 14px 18px; background: var(--soft); border-radius: 9px; ma
 @media (max-width: 759px) {
   .skills { grid-template-columns: minmax(0, 1fr); }
 }
+@media (max-width: 539px) {
+  .home .filters { grid-template-columns: repeat(3, auto); }
+}
 @media (max-width: 519px) {
   .apps { grid-template-columns: minmax(0, 1fr); }
   .brand { font-size: 16px; gap: 5px; }
-  .brand img { width: 23px; height: 23px; }
+  .brand img { width: 26px; height: 26px; }
   .hero h1 { font-size: 34px; }
   .hero p { font-size: 13px; }
   .searchbox { padding-inline: 12px; gap: 9px; }
   .filters button { font-size: 12px; padding-inline: 7px; }
+  .home .filters button { padding-inline: 4px; letter-spacing: -.02em; }
   nav, .actions, .crumbs { gap: 6px; }
   .tools a, .button, nav a, .language { padding-inline: 8px; gap: 4px; font-size: 12px; }
-  .files a { font-size: 11px; padding-inline: 7px; }
   .identity { gap: 10px; }
   .identity .metadata { font-size: 12px; }
   .row { padding-inline: 13px; }
@@ -286,6 +298,10 @@ blockquote { padding: 14px 18px; background: var(--soft); border-radius: 9px; ma
 @media (max-width: 370px) {
   .filters button { padding-inline: 5px; }
   .github span, .actions .external { display: none; }
-  .tools a, .button, .files a { padding-inline: 5px; }
-  .files a { font-size: 10px; }
+  .tools a, .button { padding-inline: 5px; }
+  footer .files { gap: 12px; }
+  .files a { font-size: 11px; }
+}
+@media (max-width: 359px) {
+  .home .filters { grid-template-columns: repeat(2, auto); }
 }
